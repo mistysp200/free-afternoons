@@ -905,7 +905,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organiser once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates. <a href=\"review.html\">Research review queue</a>";
+$("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates.";
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
 render();renderSocial();loadWx();loadTides();
 const tripFromHash=()=>{const m=location.hash.match(/^#trip=([\w-]+)$/);if(m)openTrip(m[1])};tripFromHash();window.addEventListener("hashchange",tripFromHash);

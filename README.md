@@ -5,6 +5,6 @@ A day-trip planner for homeschooling families in midcoast Maine: pick a day and 
 - `index.html` — the site
 - `places.js` — the places, with hours, seasons, costs and notes
 - `towns.js` — Maine towns and ZIP codes, for "My location"
-- `review.html` + `queue.js` — the research review queue
+- `REVIEW.md` — rules for the monthly place review (a scheduled cloud task that opens a pull request)
 
 Hours and prices change: confirm before a group trip.
