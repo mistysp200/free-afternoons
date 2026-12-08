@@ -94,11 +94,18 @@ a{color:var(--sea2)}
 .clear{background:none;border:0;color:#fff;opacity:.85;text-decoration:underline;cursor:pointer;font-size:14px;min-height:36px}
 .sheet{margin-top:14px;background:var(--card);color:var(--ink);border-radius:16px;padding:18px;box-shadow:0 12px 32px rgba(0,0,0,.28)}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px 28px}
-.fsec h3{font-size:16px;margin-bottom:8px}
+.fsec h3{font-size:16px;margin:0}
+.fsec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:4px 0;border-radius:6px}
+.fsec>summary::-webkit-details-marker{display:none}
+.fsec>summary::before{content:"";flex:none;width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s;margin:0 4px 0 2px}
+.fsec[open]>summary::before{transform:rotate(45deg) translate(-2px,-2px)}
+.fsec[open]>summary{margin-bottom:8px}
+.fsec>summary:hover h3{color:var(--sea2)}
+.fsec .picked{font-weight:500;font-size:14px;color:var(--buoy)}
 .fsec .row{display:flex;flex-wrap:wrap;gap:6px}
 .fsec.wide{grid-column:1/-1}
 .sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
-.sfoot .link{margin-right:auto}
+.sfoot .btn{margin-left:auto}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px;white-space:nowrap}
 .chip:hover{border-color:var(--sea2)}
 .chip[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
@@ -299,7 +306,9 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .qbox input{width:100%}
  .rtools .sel{flex:1}
  .sheet{padding:14px}
- .sfoot{margin:-14px -14px 14px;padding:10px 14px}
+ .sfoot{margin:-14px -14px 14px;padding:10px 14px;gap:10px}
+ .sfoot .link{font-size:14px}
+ .sfoot .btn{white-space:nowrap;flex:none}
  .sfoot .btn{flex:1}
 }
 @media(max-width:560px){.npanel{position:fixed;left:12px;right:12px;top:62px;width:auto}}
@@ -487,6 +496,12 @@ let F=Object.assign({},DEF,{sort:typeof SAVED.sort==="string"?SAVED.sort:DEF.sor
 let HOME=store.get("fa.home.v2",null);
 if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store.get("fa.home.v1","Brunswick"),k=TOWNS[old]?old:"Brunswick";HOME={label:k,ll:TOWNS[k]}}
 let WX=null,TIDES=null,FOPEN=false,TALKALL=false,SHOWN=[];
+/* which filter sections are folded (true = collapsed); like the filters themselves, this resets each visit */
+const FCOL_DEF={show:false,drive:false,cost:false,set:false,topics:false,kind:false,prac:true,also:true};
+let FCOL=Object.assign({},FCOL_DEF);
+document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.sec;if(!k)return;FCOL[k]=!e.target.open;
+  const all=Object.keys(FCOL).every(x=>FCOL[x]),b=document.querySelector("[data-colall]");if(b)b.textContent=all?"Expand all":"Collapse all";
+  const h=e.target.querySelector(".picked");if(h&&!FCOL[k])h.remove();else if(FCOL[k])renderSheet()},true);
 const WANT=new Set(store.get("fa.want.v1",[]));const saveWant=()=>store.set("fa.want.v1",[...WANT]);
 const TODS=[["now","Now"],["am","Morning"],["pm","Afternoon"],["all","All day"],["custom","Custom"]];
 function setTod(t){F.tod=t;const now=new Date(),h=now.getHours()+now.getMinutes()/60;
@@ -566,16 +581,20 @@ function renderPlanner(){
   renderSheet()}
 function renderSheet(){const s=$("#sheet");if(!FOPEN){s.hidden=true;s.innerHTML="";return}s.hidden=false;
   const nW=WANT.size;
-  s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${SHOWN.length} place${SHOWN.length===1?"":"s"}</button></div>
+  /* each section folds open/closed; when folded, its heading says what's picked inside so nothing is hidden by surprise */
+  const sec=(k,title,body,picked,wide,extra="")=>`<details class="fsec${wide?" wide":""}" data-sec="${k}"${FCOL[k]?"":" open"}><summary><h3>${title}${picked&&FCOL[k]?` <span class="picked">· ${esc(picked)}</span>`:""}${extra}</h3></summary>${body}</details>`;
+  const nSel=n=>n?n+" selected":"";
+  const allClosed=Object.keys(FCOL_DEF).every(k=>FCOL[k]);
+  s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="link" data-colall="1">${allClosed?"Expand all":"Collapse all"}</button><button type="button" class="btn pri" data-close="1">Show ${SHOWN.length} place${SHOWN.length===1?"":"s"}</button></div>
   <div class="sgrid">
-    <div class="fsec"><h3>Show only</h3><div class="row"><button type="button" class="chip" data-hs="1" aria-pressed="${F.hs}">Places with homeschool programs<span class="n">${HSN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div></div>
-    <div class="fsec"><h3>How far will you drive?</h3><div class="range"><input type="range" id="dist" min="10" max="120" step="5" value="${F.maxMin}" aria-label="Maximum drive time"><output id="distOut">${F.maxMin>=120?"Any distance":"Within "+fmtMin(F.maxMin)}</output></div></div>
-    <div class="fsec"><h3>Cost per child</h3><div class="row">${chips(COST,v=>F.cost===v,"cost")}</div></div>
-    <div class="fsec"><h3>Indoors or out</h3><div class="row">${chips(SET,v=>F.setting===v,"set")}</div></div>
-    <div class="fsec wide"><h3>Learning topics <span class="note" style="display:inline">(select all you want, or <button type="button" class="link inl" data-cleartopics="1"${F.topics.length?"":" disabled"}>clear all</button>)</span></h3><div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div></div>
-    <div class="fsec wide"><h3>Kind of place</h3><div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div></div>
-    <div class="fsec"><h3>Practical</h3><div class="checks">${Object.entries(PRAC).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div></div>
-    <div class="fsec"><h3>Also show</h3><div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div></div>
+    ${sec("show","Show only",`<div class="row"><button type="button" class="chip" data-hs="1" aria-pressed="${F.hs}">Places with homeschool programs<span class="n">${HSN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.want))}
+    ${sec("drive","How far will you drive?",`<div class="range"><input type="range" id="dist" min="10" max="120" step="5" value="${F.maxMin}" aria-label="Maximum drive time"><output id="distOut">${F.maxMin>=120?"Any distance":"Within "+fmtMin(F.maxMin)}</output></div>`,FCOL.drive?(F.maxMin>=120?"any distance":"within "+fmtMin(F.maxMin)):"")}
+    ${sec("cost","Cost per child",`<div class="row">${chips(COST,v=>F.cost===v,"cost")}</div>`,F.cost!=="any"?(COST.find(c=>c[0]===F.cost)||[,""])[1]:"")}
+    ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set")}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
+    ${sec("topics","Learning topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,` <span class="note" style="display:inline">(select all you want, or <button type="button" class="link inl" data-cleartopics="1"${F.topics.length?"":" disabled"}>clear all</button>)</span>`)}
+    ${sec("kind","Kind of place",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
+    ${sec("prac","Practical",`<div class="checks">${Object.entries(PRAC).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
+    ${sec("also","Also show",`<div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div>`,[F.incCheck?"":"hiding places with no listed hours",F.showSeason?"showing out-of-season places":""].filter(Boolean).join(", "))}
   </div>`}
 
 /* ---------- results ---------- */
@@ -875,7 +894,7 @@ $("#freeWhen").innerHTML=freeOpts();
 
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-hs],[data-day],[data-tod],[data-close],[data-cost],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-tv],[data-want],[data-wantf],[data-rm],[data-clearall],[data-cleartopics],[data-talkall]");
+  const el=e.target.closest("[data-hs],[data-day],[data-tod],[data-close],[data-cost],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-tv],[data-want],[data-wantf],[data-rm],[data-clearall],[data-cleartopics],[data-colall],[data-talkall]");
   if(!el){if(FOPEN&&!e.target.closest("#sheet,#fbtn,.hero")){FOPEN=false;renderPlanner()}return}
   const d=el.dataset;
   if(d.hs){F.hs=!F.hs;render()}
@@ -888,7 +907,8 @@ document.addEventListener("click",e=>{
   else if(d.close){FOPEN=false;renderPlanner();$("#results").scrollIntoView({behavior:"smooth",block:"start"})}
   else if(d.cost){F.cost=d.cost;render()}
   else if(d.set){F.setting=d.set;render()}
-  else if(d.cleartopics){F.topics=[];render()}
+  else if(d.cleartopics){e.preventDefault();F.topics=[];render()}
+  else if(d.colall){const close=!Object.keys(FCOL).every(k=>FCOL[k]);Object.keys(FCOL).forEach(k=>FCOL[k]=close);renderSheet()}
   else if(d.top){F.topics=F.topics.includes(d.top)?F.topics.filter(x=>x!==d.top):F.topics.concat(d.top);render()}
   else if(d.type){F.types=F.types.includes(d.type)?F.types.filter(x=>x!==d.type):F.types.concat(d.type);render()}
   else if(d.open)openCard(d.open,false);
