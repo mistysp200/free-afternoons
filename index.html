@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="claude:search" content="A day-trip planner for homeschooling families in midcoast Maine. A blue banner titled Plan your adventure(s) carries a quiet row of interfaith symbols. Pick a day and time from a weather strip, open one Filters panel for drive time, cost, learning topics and homeschool programs, and browse what's open. A side column plans trips together: a switch between friends and everyone nearby (trips within 100 miles of your location, chat within 60), the next five days of trips, a month calendar and a group chat.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500&text=%E0%A5%90&display=swap" rel="stylesheet">
@@ -26,7 +29,13 @@ a{color:var(--sea2)}
 [hidden]{display:none!important}
 .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:12px;padding:10px max(3vw,16px);background:var(--sea);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
 .brand{font:800 20px Archivo,sans-serif;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;white-space:nowrap;min-width:0}
-.brand svg{width:26px;height:26px;flex:none}
+/* wordmark: Fraunces (SIL Open Font License), trimmed to just these letters and served from this site */
+@font-face{font-family:"FA Wordmark";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/fraunces-wordmark.woff2) format("woff2")}
+@font-face{font-family:"FA Wordmark";font-style:italic;font-weight:700;font-display:swap;src:url(fonts/fraunces-wordmark-italic.woff2) format("woff2")}
+.logo{width:42px;height:42px;flex:none;display:block}
+.bn{font-family:"FA Wordmark",Georgia,serif;font-size:28px;line-height:1.05;letter-spacing:-.01em}
+.bn .w1{font-style:italic;font-weight:700;color:#ffb070}
+.bn .w2{font-weight:800}
 .bt{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap}
 .tagline{font:400 14px Inter,sans-serif;letter-spacing:0;opacity:.75;white-space:normal}
 .from label{font-size:15px;opacity:.85}
@@ -289,6 +298,8 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 @media(max-width:600px){
  #fromIn{width:auto;flex:1;max-width:240px}
  .brand{font-size:17px;margin-right:auto;flex:1;min-width:0;white-space:normal}
+ .logo{width:36px;height:36px}
+ .bn{font-size:23px}
  .bt{flex-direction:column;gap:1px}
  .tagline{font-size:12.5px}
  .lede{font-size:15px}
@@ -317,7 +328,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#fff" opacity=".14"/><path d="M4 20c3 0 3-2.5 6-2.5s3 2.5 6 2.5 3-2.5 6-2.5 3 2.5 6 2.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M16 5l5 9h-10z" fill="#ff8b3d"/></svg><span class="bt"><span class="bn">Free Afternoons</span><span class="tagline">Find a place, plan a trip, bring friends old and new</span></span></div>
+  <div class="brand"><img class="logo" src="logo.svg" alt="" width="40" height="40"><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline">Find a place, plan a trip, bring friends old and new</span></span></div>
       <div class="faiths" role="img" aria-label="Families of every faith and none are welcome: symbols for Christianity, Taoism, Shinto, Native peoples, Humanism, Unitarian Universalism, Jainism, Judaism, Hinduism, Islam, Buddhism and Paganism">
         <svg viewBox="0 0 24 24"><title>Christianity</title><path d="M12 3v18M6.5 8.5h11" class="ln"/></svg>
         <svg viewBox="0 0 24 24"><title>Taoism</title><circle cx="12" cy="12" r="9" class="th"/><path d="M12 3a9 9 0 0 1 0 18a4.5 4.5 0 0 1 0-9a4.5 4.5 0 0 0 0-9zM12 15.1a1.4 1.4 0 1 0 0 2.8a1.4 1.4 0 1 0 0-2.8z" fill-rule="evenodd" class="fl"/><circle cx="12" cy="7.5" r="1.4" class="fl"/></svg>
@@ -420,7 +431,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
     <ul class="note privl">
       <li><b>Your settings stay with you.</b> My location, your Want to go list, and the friends, trips and posts are saved only in this browser on this device. Nobody else can see them, and clearing your browser data removes them.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
-      <li><b>Weather, tides and the map</b> are loaded straight from your browser from Open-Meteo, NOAA and OpenStreetMap, so those services see an ordinary web request, as with any website.</li>
+      <li><b>Weather, tides, the map and most fonts</b> are loaded straight from your browser from Open-Meteo, NOAA, OpenStreetMap and Google Fonts, so those services see an ordinary web request, as with any website.</li>
       <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
     </ul>
     <p class="note">Questions? Use “Suggest a place or idea” and leave your email.</p>
