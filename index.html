@@ -403,7 +403,9 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
     <label>Place or idea<input id="sgName" maxlength="120" required placeholder="e.g. Tumbling class in Topsham"></label>
     <label>Town (if it's a place)<input id="sgTown" maxlength="60" placeholder="e.g. Topsham"></label>
     <label>Details or a link<textarea id="sgDetails" rows="3" maxlength="2000" required placeholder="What's great about it, when it runs, a website…"></textarea></label>
-    <label>Your name (optional)<input id="sgFrom" maxlength="60"></label>
+    <div class="two"><label>Your name (optional)<input id="sgFrom" maxlength="60" autocomplete="name"></label>
+      <label>Email, for a reply (optional)<input id="sgEmail" type="email" maxlength="120" autocomplete="email"></label></div>
+    <input type="checkbox" id="sgBot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
     <p class="note" id="sgWhere"></p>
     <div style="display:flex;gap:8px;justify-content:flex-end">
       <button class="btn" type="button" id="sgCancel">Cancel</button>
@@ -878,39 +880,34 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&FOPEN){FOPEN=false;
 $("#bell").addEventListener("click",()=>{if($("#npanel").hidden)openBell();else closeBell()});
 document.addEventListener("click",e=>{if(!$("#npanel").hidden&&(!e.target.closest(".notif")||e.target.closest("[data-trip]")))closeBell()});
 
-/* ---------- suggestions: shared store on the hosted page, this browser otherwise ---------- */
-let SDB=null,SUID=null;
-(async()=>{try{if(!window.claude||typeof window.claude.use!=="function")return;const[db,u]=await Promise.all([window.claude.use("db"),window.claude.use("user")]);if(!db||!u)return;const id=await u.id();if(id){SDB=db;SUID=id}}catch(err){}})();
+/* ---------- suggestions: emailed to the organiser through Web3Forms (web3forms.com) ----------
+   The access key only lets this form email the organiser's inbox; it is meant to sit in public page code. */
+const SUGG_KEY="";
+const KIND_LABEL={place:"New place",homeschool:"Homeschool program",correction:"Correction",idea:"Idea for the site"};
 const sdlg=$("#sugg");
 function openSugg(){$("#suggForm").hidden=false;$("#sgThanks").hidden=true;$("#suggForm").reset();
-  $("#sgWhere").textContent=SDB?"Only the site's owner can read suggestions.":"This prototype saves your suggestion in this browser only, until the site has accounts.";
+  $("#sgWhere").textContent=SUGG_KEY?"Your suggestion goes straight to the site's organiser. Your email is only used to reply to you.":"Suggestions aren't switched on yet, so this one will be saved in your browser only.";
   if(sdlg.showModal)sdlg.showModal();else sdlg.setAttribute("open","");setTimeout(()=>$("#sgName").focus(),50)}
 async function saveSugg(s){
-  if(SDB&&SUID){try{const ref=SDB.doc("suggestions/"+SUID),snap=await ref.get(),prev=snap.exists&&Array.isArray(snap.data().items)?snap.data().items.slice():[];prev.push(s);await ref.set({items:prev.slice(-50),updated:s.at});return"sent"}catch(err){}}
-  const loc=store.get("fa.suggestions.v1",[]);loc.push(s);store.set("fa.suggestions.v1",loc);return SDB?"failed":"local"}
+  if(SUGG_KEY){try{const body={access_key:SUGG_KEY,subject:"Free Afternoons suggestion: "+KIND_LABEL[s.kind]+" · "+s.name,from_name:"Free Afternoons",
+      "Kind":KIND_LABEL[s.kind],"Place or idea":s.name,"Town":s.town||"(none)","Details":s.details,"From":s.from||"(no name)",botcheck:s.bot};
+    if(s.email){body.email=s.email;body.replyto=s.email}
+    const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)}),j=await r.json().catch(()=>({}));
+    if(r.ok&&j.success)return"sent"}catch(err){}
+    return"failed"}
+  const loc=store.get("fa.suggestions.v1",[]);loc.push(s);store.set("fa.suggestions.v1",loc);return"local"}
 $("#sgCancel").addEventListener("click",()=>sdlg.close());
 $("#sgDone").addEventListener("click",()=>sdlg.close());
 $("#sgAgain").addEventListener("click",openSugg);
 $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#sgSend");btn.disabled=true;btn.textContent="Sending…";
-  const s={kind:document.querySelector("input[name=kind]:checked").value,name:$("#sgName").value.trim(),town:$("#sgTown").value.trim(),details:$("#sgDetails").value.trim(),from:$("#sgFrom").value.trim(),at:new Date().toISOString()};
+  const s={kind:document.querySelector("input[name=kind]:checked").value,name:$("#sgName").value.trim(),town:$("#sgTown").value.trim(),details:$("#sgDetails").value.trim(),from:$("#sgFrom").value.trim(),email:$("#sgEmail").value.trim(),bot:$("#sgBot").checked,at:new Date().toISOString()};
   const r=await saveSugg(s);btn.disabled=false;btn.textContent="Send";
-  $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":r==="failed"?"It couldn't be sent from your account (you may only have view access), so it's saved in this browser for now.":"It's saved in this browser. Once the site has accounts, suggestions will go straight to the organiser.";
+  if(r==="failed"){$("#sgWhere").textContent="That didn't go through. Check your connection and press Send again.";return}
+  $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organiser once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#foot").innerHTML=`<b>Know a place we're missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places from your starter sheets and the research assistant. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates. <a href=\"review.html\">Research review queue</a>";
+$("#foot").innerHTML=`<b>Know a place we're missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates. <a href=\"review.html\">Research review queue</a>";
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
-/* temporary: save the site's own files, for the move to GitHub (shown only where the page may offer downloads) */
-(async()=>{let dl=null;try{if(window.claude&&typeof window.claude.use==="function")dl=await window.claude.use("downloads")}catch(err){}if(!dl)return;
-  const FILES=["places.js","towns.js","queue.js","review.html","index.html"],box=document.createElement("p");
-  box.style.cssText="margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center";
-  /* .js isn't an allowed download type, so all files go in one .json: {"places.js":"…", …} */
-  box.innerHTML=`<button type="button" class="btn sm" id="bkBtn">Download backup (all site files)</button><span id="bkMsg" class="note"></span>`;
-  $("#foot").appendChild(box);
-  $("#bkBtn").addEventListener("click",async()=>{const b=$("#bkBtn"),m=$("#bkMsg");b.disabled=true;m.textContent="Gathering files…";
-    try{const out={};for(const f of FILES){const r=await fetch(f);if(!r.ok)throw{code:"fetch "+f+" "+r.status};out[f]=await r.text()}
-      m.textContent="";await dl.save({filename:"free-afternoons-backup.json",data:new Blob([JSON.stringify(out)])});m.textContent="Saved ✓"}
-    catch(err){m.textContent="Couldn't save ("+(err&&(err.code||err.message)||"error")+"). Try again."}
-    b.disabled=false})})();
 render();renderSocial();loadWx();loadTides();
 const tripFromHash=()=>{const m=location.hash.match(/^#trip=([\w-]+)$/);if(m)openTrip(m[1])};tripFromHash();window.addEventListener("hashchange",tripFromHash);
 }
