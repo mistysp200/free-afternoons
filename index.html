@@ -138,7 +138,8 @@ a{color:var(--sea2)}
 .maplegend{margin:6px 2px 12px;font-size:13px;color:var(--mute)}
 .homepin{background:var(--sea);border:2px solid #fff;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .ringlbl{font-size:11px;font-weight:600;color:#2a4b5e;text-shadow:0 0 3px #fff,0 0 3px #fff;white-space:nowrap;text-align:center}
-.map svg text{font-size:12px;fill:var(--mute);paint-order:stroke;stroke:var(--soft);stroke-width:4px}
+.mapmsg{position:absolute;inset:0;z-index:1001;display:grid;place-content:center;justify-items:center;gap:8px;padding:20px;text-align:center;background:var(--soft);color:var(--ink);font-size:14px}
+.mapmsg span{color:var(--mute);max-width:32em}
 .list{display:grid;gap:10px}
 .card{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .card.flash{outline:3px solid var(--buoy)}
@@ -357,7 +358,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
       </div>
     </div>
     <div id="hints"></div>
-    <div id="mapwrap" hidden><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><svg id="mapsvg" role="img" aria-label="Map of matching places by drive time" hidden></svg></div>
+    <div id="mapwrap" hidden><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
       <p class="maplegend">Orange dots: open then · Hollow dots: check ahead · Rings: rough drive times from My location · Tap a dot for details</p></div>
     <div class="list" id="list"></div>
   </main>
@@ -652,20 +653,29 @@ function renderHints(){let h="";
   $("#hints").innerHTML=h}
 
 /* ---------- map ----------
-   A real street map (Leaflet + OpenStreetMap tiles), loaded only when someone opens the map.
-   If it can't load (offline, blocked), the simple hand-drawn map below is used instead. */
-let LMAP=null,LLAYER=null,LSTATE="";
+   A street map (Leaflet + OpenStreetMap tiles), loaded only when someone opens the map.
+   Leaflet comes from unpkg, or jsDelivr if unpkg is down; both are checked against the same integrity hashes.
+   If the map can't load, a plain message with a "Try again" button shows instead of a blank box. */
+let LMAP=null,LLAYER=null,LTILES=null,LSTATE="",TOK=false;
 const RINGS=[15,30,45,60,90],ringMiles=mn=>mn*38/60/1.3;
-function loadLeaflet(){if(LSTATE)return;LSTATE="loading";
-  const css=document.createElement("link");css.rel="stylesheet";css.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";css.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";css.crossOrigin="";document.head.appendChild(css);
-  const s=document.createElement("script");s.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";s.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";s.crossOrigin="";
-  s.onload=()=>{LSTATE=window.L?"ok":"fail";if(F.map)drawMap()};s.onerror=()=>{LSTATE="fail";if(F.map)drawMap()};document.head.appendChild(s)}
+const LEAF=["https://unpkg.com/leaflet@1.9.4/dist/","https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/"];
+const MAPFAIL=what=>`<b>${what}</b><span>Check your internet connection, then try again. The list below still has every place.</span><button type="button" class="btn sm" data-mapretry="1">Try again</button>`;
+function mapMsg(html){const m=$("#mapmsg");if(!html){m.hidden=true;m.innerHTML="";return}m.innerHTML=html;m.hidden=false}
+function loadLeaflet(i){LSTATE="loading";mapMsg("Loading the map…");const base=LEAF[i];
+  const css=document.createElement("link");css.rel="stylesheet";css.href=base+"leaflet.css";css.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";css.crossOrigin="";document.head.appendChild(css);
+  const s=document.createElement("script");s.src=base+"leaflet.js";s.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";s.crossOrigin="";
+  s.onload=()=>{if(window.L){LSTATE="ok";if(F.map)drawMap()}else s.onerror()};
+  s.onerror=()=>{css.remove();s.remove();if(i+1<LEAF.length)loadLeaflet(i+1);else{LSTATE="fail";if(F.map)drawMap()}};
+  document.head.appendChild(s)}
 function cssColor(v){const e=document.createElement("span");e.style.color=`var(${v})`;document.body.appendChild(e);const c=getComputedStyle(e).color;e.remove();return c}
-function drawMap(){if(LSTATE==="ok")return drawStreetMap();if(!LSTATE)loadLeaflet();$("#mapbox").hidden=true;$("#mapsvg").hidden=false;drawMapSvg()}
-function drawStreetMap(){const box=$("#mapbox");box.hidden=false;$("#mapsvg").hidden=true;if(!box.clientWidth)return;
+function drawMap(){if(LSTATE==="ok")return drawStreetMap();if(LSTATE==="fail")return mapMsg(MAPFAIL("The map couldn't load right now."));if(!LSTATE)loadLeaflet(0)}
+function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   if(!LMAP){LMAP=L.map(box,{scrollWheelZoom:false,preferCanvas:true,zoomSnap:.5});
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(LMAP);
+    LTILES=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'})
+      .on("tileload",()=>{if(!TOK){TOK=true;mapMsg("")}})
+      .on("tileerror",()=>{if(!TOK)mapMsg(MAPFAIL("The street map couldn't load right now."))}).addTo(LMAP);
     LLAYER=L.layerGroup().addTo(LMAP)}
+  if(TOK)mapMsg("");
   LMAP.invalidateSize();LLAYER.clearLayers();
   const home=HOME.ll,buoy=cssColor("--buoy"),sea2=cssColor("--sea2"),card="#ffffff",ring="#2a4b5e";
   RINGS.forEach(mn=>{const m=ringMiles(mn)*1609.34;L.circle(home,{radius:m,color:ring,weight:1.5,opacity:.55,dashArray:"4 6",fill:false,interactive:false}).addTo(LLAYER);
@@ -674,16 +684,8 @@ function drawStreetMap(){const box=$("#mapbox");box.hidden=false;$("#mapsvg").hi
     L.circleMarker(r.p.ll,{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card,fillOpacity:1}).bindTooltip(esc(r.p.n)+" · "+fmtMin(r.p.min)).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)});
   L.marker(home,{keyboard:false,icon:L.divIcon({className:"homepin",iconSize:[14,14]})}).bindTooltip(esc(HOME.label)).addTo(LLAYER);
   const b=L.latLngBounds([home].concat(SHOWN.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,20],maxZoom:12})}
-function drawMapSvg(){const s=$("#mapsvg"),W=s.clientWidth,H=s.clientHeight;if(!W)return;
-  const home=HOME.ll,kx=Math.cos(home[0]*Math.PI/180)*69,ky=69;
-  const pts=SHOWN.map(r=>({r,x:(r.p.ll[1]-home[1])*kx,y:-(r.p.ll[0]-home[0])*ky})),all=pts.concat([{x:0,y:0}]);
-  let x0=Math.min(...all.map(p=>p.x)),x1=Math.max(...all.map(p=>p.x)),y0=Math.min(...all.map(p=>p.y)),y1=Math.max(...all.map(p=>p.y));
-  const m=26;if(x1-x0<12){x0-=6;x1+=6}if(y1-y0<12){y0-=6;y1+=6}
-  const sc=Math.min((W-2*m)/(x1-x0),(H-2*m)/(y1-y0)),ox=W/2-sc*(x0+x1)/2,oy=H/2-sc*(y0+y1)/2,X=x=>ox+x*sc,Y=y=>oy+y*sc;
-  let g="";RINGS.forEach(mn=>{const r=ringMiles(mn)*sc;if(r<14||r>Math.max(W,H)*1.2)return;g+=`<circle cx="${X(0)}" cy="${Y(0)}" r="${r}" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 5"/>`;const ty=Y(0)-r+14;if(ty>12)g+=`<text x="${X(0)}" y="${ty}" text-anchor="middle">${mn} min</text>`});
-  g+=pts.map(({r,x,y})=>{const op=r.st.k==="open"||r.st.k==="any";return`<circle cx="${X(x).toFixed(1)}" cy="${Y(y).toFixed(1)}" r="7" fill="${op?"var(--buoy)":"var(--card)"}" stroke="${op?"var(--card)":"var(--sea2)"}" stroke-width="2" style="cursor:pointer" data-dot="${r.p.id}"><title>${esc(r.p.n)} · ${fmtMin(r.p.min)}</title></circle>`}).join("");
-  g+=`<rect x="${X(0)-7}" y="${Y(0)-7}" width="14" height="14" rx="3" fill="var(--sea)" stroke="var(--card)" stroke-width="2"/><text x="${X(0)+12}" y="${Y(0)+4}" style="fill:var(--ink);font-weight:600">${esc(HOME.label)}</text>`;
-  s.innerHTML=g}
+$("#mapmsg").addEventListener("click",e=>{if(!e.target.closest("[data-mapretry]"))return;
+  if(LSTATE==="ok"){TOK=false;mapMsg("Loading the map…");LTILES.redraw()}else{LSTATE="";drawMap()}});
 const roMap=new ResizeObserver(()=>{if(F.map)drawMap()});roMap.observe($("#mapfig"));
 
 /* ---------- weather & tides ---------- */
