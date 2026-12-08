@@ -585,7 +585,13 @@ function render(){
   const rows=PLACES.map(p=>({p,st:status(p)})).filter(r=>passes(r.p,r.st));
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1,wet=wi>=0?WX.precipitation_probability_max[wi]:null,warm=wi>=0?WX.temperature_2m_max[wi]:null;
   rows.forEach(r=>r.score=suggest(r.p,r.st,wet,warm));
-  if(F.sort==="suggested")rows.sort((a,b)=>b.score-a.score||a.p.min-b.p.min);else rows.sort((a,b)=>(rank[a.st.k]-rank[b.st.k])||(F.sort==="name"?a.p.n.localeCompare(b.p.n):F.sort==="cost"?((a.p.kc??99)+(a.p.ac??99)/10)-((b.p.kc??99)+(b.p.ac??99)/10)||a.p.min-b.p.min:a.p.min-b.p.min));
+  /* Suggested weighs openness, weather and more; the other sorts run straight through the whole list by their own key
+     (open-ness only breaks ties), so Closest really is closest first all the way down */
+  const cost=p=>(p.kc??99)+(p.ac??99)/10,tie=(a,b)=>(rank[a.st.k]-rank[b.st.k])||a.p.n.localeCompare(b.p.n);
+  if(F.sort==="suggested")rows.sort((a,b)=>b.score-a.score||a.p.min-b.p.min);
+  else if(F.sort==="name")rows.sort((a,b)=>a.p.n.localeCompare(b.p.n));
+  else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
+  else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
   SHOWN=rows;renderPlanner();
   const nOpen=rows.filter(r=>r.st.k==="open").length,chk=rows.length-nOpen;
   if(anyDay()){$("#rh").textContent="Places, any day";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
