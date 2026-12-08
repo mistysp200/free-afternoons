@@ -129,6 +129,7 @@ a{color:var(--sea2)}
 .btn.sm{min-height:34px;padding:4px 12px;font-size:14px}
 .btn.in{background:var(--spruce);border-color:var(--spruce);color:light-dark(#fff,#0b151c)}
 .link{background:none;border:0;padding:0;color:var(--sea2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;text-align:left}
+.link:disabled{color:inherit;text-decoration:none;cursor:default}
 .hint{background:var(--buoyBg);border:1px solid color-mix(in srgb,var(--buoy) 40%,transparent);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .hint button{border:0;background:var(--buoy);color:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;font-weight:600}
 .fig{position:relative}
@@ -571,7 +572,7 @@ function renderSheet(){const s=$("#sheet");if(!FOPEN){s.hidden=true;s.innerHTML=
     <div class="fsec"><h3>How far will you drive?</h3><div class="range"><input type="range" id="dist" min="10" max="120" step="5" value="${F.maxMin}" aria-label="Maximum drive time"><output id="distOut">${F.maxMin>=120?"Any distance":"Within "+fmtMin(F.maxMin)}</output></div></div>
     <div class="fsec"><h3>Cost per child</h3><div class="row">${chips(COST,v=>F.cost===v,"cost")}</div></div>
     <div class="fsec"><h3>Indoors or out</h3><div class="row">${chips(SET,v=>F.setting===v,"set")}</div></div>
-    <div class="fsec wide"><h3>Learning topics <span class="note" style="display:inline">(any of these)</span></h3><div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div></div>
+    <div class="fsec wide"><h3>Learning topics <span class="note" style="display:inline">(select all you want, or <button type="button" class="link inl" data-cleartopics="1"${F.topics.length?"":" disabled"}>clear all</button>)</span></h3><div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div></div>
     <div class="fsec wide"><h3>Kind of place</h3><div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div></div>
     <div class="fsec"><h3>Practical</h3><div class="checks">${Object.entries(PRAC).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div></div>
     <div class="fsec"><h3>Also show</h3><div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div></div>
@@ -874,7 +875,7 @@ $("#freeWhen").innerHTML=freeOpts();
 
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-hs],[data-day],[data-tod],[data-close],[data-cost],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-tv],[data-want],[data-wantf],[data-rm],[data-clearall],[data-talkall]");
+  const el=e.target.closest("[data-hs],[data-day],[data-tod],[data-close],[data-cost],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-tv],[data-want],[data-wantf],[data-rm],[data-clearall],[data-cleartopics],[data-talkall]");
   if(!el){if(FOPEN&&!e.target.closest("#sheet,#fbtn,.hero")){FOPEN=false;renderPlanner()}return}
   const d=el.dataset;
   if(d.hs){F.hs=!F.hs;render()}
@@ -887,6 +888,7 @@ document.addEventListener("click",e=>{
   else if(d.close){FOPEN=false;renderPlanner();$("#results").scrollIntoView({behavior:"smooth",block:"start"})}
   else if(d.cost){F.cost=d.cost;render()}
   else if(d.set){F.setting=d.set;render()}
+  else if(d.cleartopics){F.topics=[];render()}
   else if(d.top){F.topics=F.topics.includes(d.top)?F.topics.filter(x=>x!==d.top):F.topics.concat(d.top);render()}
   else if(d.type){F.types=F.types.includes(d.type)?F.types.filter(x=>x!==d.type):F.types.concat(d.type);render()}
   else if(d.open)openCard(d.open,false);
