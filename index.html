@@ -255,6 +255,8 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--sea);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100vw - 32px)}
 .toast.on{opacity:1}
 .foot{padding:20px max(3vw,16px) 32px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.foot .legal{margin:10px 0 0;font-size:13px}
+.privl{margin:0;padding-left:1.2em;display:grid;gap:8px}
 .bell:focus-visible,.btn:focus-visible,.chip:focus-visible,.chead:focus-visible,.dc:focus-visible,.tod:focus-visible,.md:focus-visible,.tabs button:focus-visible,.tview button:focus-visible,.ach:focus-visible,.wbtn:focus-visible,.tchip:focus-visible,.intb:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
 .fbtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:999px){
@@ -389,6 +391,20 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
   </form>
 </dialog>
 <dialog id="tripd" class="tripd" aria-labelledby="tripTitle"><div id="tripBody"></div></dialog>
+<dialog id="priv" aria-labelledby="privTitle">
+  <form method="dialog">
+    <h3 style="font-size:22px" id="privTitle">Privacy</h3>
+    <p class="note">Free Afternoons has no accounts, no cookies, no ads and no tracking.</p>
+    <ul class="note privl">
+      <li><b>Your settings stay with you.</b> My location, your Want to go list, and the friends, trips and posts are saved only in this browser on this device. Nobody else can see them, and clearing your browser data removes them.</li>
+      <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
+      <li><b>Weather and tides</b> are looked up straight from your browser at Open-Meteo and NOAA, so those services see an ordinary web request, as with any website.</li>
+      <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
+    </ul>
+    <p class="note">Questions? Use “Suggest a place or idea” and leave your email.</p>
+    <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
+  </form>
+</dialog>
 <dialog id="sugg">
   <form id="suggForm">
     <h3 style="font-size:22px">Share an idea or place</h3>
@@ -905,8 +921,10 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organiser once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates.";
+$("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates."+
+  `<p class="legal">© ${new Date().getFullYear()} Free Afternoons · An independent guide, not affiliated with the places listed · <a href="#" id="footPriv">Privacy</a> · Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> · Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a></p>`;
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
+$("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 render();renderSocial();loadWx();loadTides();
 const tripFromHash=()=>{const m=location.hash.match(/^#trip=([\w-]+)$/);if(m)openTrip(m[1])};tripFromHash();window.addEventListener("hashchange",tripFromHash);
 }
