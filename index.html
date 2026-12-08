@@ -25,9 +25,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 a{color:var(--sea2)}
 [hidden]{display:none!important}
 .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:12px;padding:10px max(3vw,16px);background:var(--sea);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
-.brand{font:800 20px Archivo,sans-serif;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;margin-right:auto;white-space:nowrap}
+.brand{font:800 20px Archivo,sans-serif;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;white-space:nowrap}
 .brand svg{width:26px;height:26px}
-.top label{font-size:14px;opacity:.85}
+.from label{font-size:15px;opacity:.85}
 .notif{position:relative}
 .bell{position:relative;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
 .bell:hover{background:rgba(255,255,255,.16)}
@@ -40,21 +40,20 @@ a{color:var(--sea2)}
 .nitem .s{color:var(--mute)}
 .nitem .why{color:var(--buoy);font-size:13px;font-weight:600}
 .nempty{padding:4px 10px 10px;font-size:14px;color:var(--mute);margin:0}
-.from{position:relative;display:flex;align-items:center;gap:8px}
+.from{position:relative;display:flex;align-items:center;gap:8px;margin-top:10px}
 #fromIn{width:190px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:7px 10px;color:#fff;font-size:16px}
 #fromIn::placeholder{color:rgba(255,255,255,.6)}
 #fromIn:focus{outline:2px solid var(--buoy);background:rgba(255,255,255,.2)}
-#fromList{position:absolute;right:0;top:calc(100% + 6px);width:min(300px,calc(100vw - 32px));max-height:340px;overflow:auto;margin:0;padding:4px;list-style:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:40}
+#fromList{position:absolute;left:0;top:calc(100% + 6px);width:min(300px,calc(100vw - 32px));max-height:340px;overflow:auto;margin:0;padding:4px;list-style:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:40}
 #fromList li{padding:8px 10px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-weight:600}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
 #fromList li[aria-selected=true],#fromList li:hover{background:var(--soft)}
 #fromList li.none{color:var(--mute);font-weight:400;cursor:default}
 .hero{background:var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
 .hin{max-width:1400px;margin:0 auto}
-.hrow{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
-.hrow h1{font-size:clamp(28px,3.4vw,40px)}
-.hrow p{margin:0;opacity:.85}
-.faiths{margin-left:auto;align-self:center;display:flex;flex-wrap:wrap;gap:9px;opacity:.5}
+.hin>h1{font-size:clamp(28px,3.4vw,40px)}
+.lede{margin:10px 0 0;opacity:.85}
+.faiths{margin:0 auto 0 6px;display:flex;flex-wrap:wrap;gap:9px;opacity:.5}
 .faiths svg{width:20px;height:20px;overflow:visible}
 .faiths .ln{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .faiths .th{fill:none;stroke:#fff;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
@@ -270,12 +269,12 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .tfacts{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:600px){
- .top label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
- #fromIn{width:140px}
- .brand{font-size:17px}
- .hrow p{font-size:15px}
- .faiths{margin-left:0;gap:7px}
- .faiths svg{width:18px;height:18px}
+ #fromIn{width:auto;flex:1;max-width:240px}
+ .brand{font-size:17px;margin-right:auto}
+ .lede{font-size:15px}
+ .top{flex-wrap:wrap;row-gap:6px}
+ .faiths{order:3;width:100%;margin:0;gap:0;justify-content:space-between;max-width:340px}
+ .faiths svg{width:16px;height:16px}
  .prow{flex-direction:column;align-items:stretch}
  .seg{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
  .seg>*{flex:none}
@@ -290,23 +289,12 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .sfoot .btn{flex:1}
 }
 @media(max-width:560px){.npanel{position:fixed;left:12px;right:12px;top:62px;width:auto}}
-@media(max-width:400px){.brand svg{display:none}#fromIn{width:118px}}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
 <body data-tab="places">
 <header class="top">
   <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#fff" opacity=".14"/><path d="M4 20c3 0 3-2.5 6-2.5s3 2.5 6 2.5 3-2.5 6-2.5 3 2.5 6 2.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M16 5l5 9h-10z" fill="#ff8b3d"/></svg>Free Afternoons</div>
-  <div class="from"><label for="fromIn">My location</label>
-    <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Town or ZIP">
-    <ul id="fromList" role="listbox" hidden></ul></div>
-  <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
-    <div class="npanel" id="npanel" hidden></div></div>
-</header>
-
-<section class="hero">
-  <div class="hin">
-    <div class="hrow"><h1>Plan your adventure(s)</h1><p>Pick a day and a time, then filter to what suits your crew.</p>
       <div class="faiths" role="img" aria-label="Families of every faith and none are welcome: symbols for Christianity, Taoism, Shinto, Native peoples, Humanism, Unitarian Universalism, Jainism, Judaism, Hinduism, Islam, Buddhism and Paganism">
         <svg viewBox="0 0 24 24"><title>Christianity</title><path d="M12 3v18M6.5 8.5h11" class="ln"/></svg>
         <svg viewBox="0 0 24 24"><title>Taoism</title><circle cx="12" cy="12" r="9" class="th"/><path d="M12 3a9 9 0 0 1 0 18a4.5 4.5 0 0 1 0-9a4.5 4.5 0 0 0 0-9zM12 15.1a1.4 1.4 0 1 0 0 2.8a1.4 1.4 0 1 0 0-2.8z" fill-rule="evenodd" class="fl"/><circle cx="12" cy="7.5" r="1.4" class="fl"/></svg>
@@ -319,7 +307,18 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
         <svg viewBox="0 0 24 24"><title>Hinduism</title><text x="12" y="18.5" text-anchor="middle" class="om">ॐ</text></svg>
         <svg viewBox="0 0 24 24"><title>Islam</title><path d="M13.89 5.01A8 8 0 1 0 13.89 18.99A7 7 0 1 1 13.89 5.01Z" class="fl"/><path d="M18.6 9L19.31 11.03L21.45 11.07L19.74 12.37L20.36 14.43L18.6 13.2L16.84 14.43L17.46 12.37L15.75 11.07L17.89 11.03Z" class="fl"/></svg>
         <svg viewBox="0 0 24 24"><title>Buddhism</title><circle cx="12" cy="12" r="8.5" class="ln"/><path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6L6 18" class="th"/><circle cx="12" cy="12" r="2.3" class="hub"/></svg>
-        <svg viewBox="0 0 24 24"><title>Paganism</title><circle cx="12" cy="12" r="9.2" class="th"/><path d="M12 3.5L17 18.88L3.92 9.37H20.08L7 18.88Z" class="th"/></svg>      </div></div>
+        <svg viewBox="0 0 24 24"><title>Paganism</title><circle cx="12" cy="12" r="9.2" class="th"/><path d="M12 3.5L17 18.88L3.92 9.37H20.08L7 18.88Z" class="th"/></svg></div>
+  <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
+    <div class="npanel" id="npanel" hidden></div></div>
+</header>
+
+<section class="hero">
+  <div class="hin">
+    <h1>Plan your adventure(s)</h1>
+    <div class="from"><label for="fromIn">My location</label>
+      <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Town or ZIP">
+      <ul id="fromList" role="listbox" hidden></ul></div>
+    <p class="lede">Pick a day and a time, then filter to what suits your crew.</p>
     <div class="days" id="days" aria-label="Day"></div>
     <div class="prow">
       <div class="seg" id="todSeg" aria-label="Time of day"></div>
@@ -906,7 +905,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organiser once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#foot").innerHTML=`<b>Know a place we're missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates. <a href=\"review.html\">Research review queue</a>";
+$("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates. <a href=\"review.html\">Research review queue</a>";
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
 render();renderSocial();loadWx();loadTides();
 const tripFromHash=()=>{const m=location.hash.match(/^#trip=([\w-]+)$/);if(m)openTrip(m[1])};tripFromHash();window.addEventListener("hashchange",tripFromHash);
