@@ -97,7 +97,7 @@ a{color:var(--sea2)}
 .fsec h3{font-size:16px;margin-bottom:8px}
 .fsec .row{display:flex;flex-wrap:wrap;gap:6px}
 .fsec.wide{grid-column:1/-1}
-.sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
 .sfoot .link{margin-right:auto}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px;white-space:nowrap}
 .chip:hover{border-color:var(--sea2)}
@@ -293,6 +293,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .qbox input{width:100%}
  .rtools .sel{flex:1}
  .sheet{padding:14px}
+ .sfoot{margin:-14px -14px 14px;padding:10px 14px}
  .sfoot .btn{flex:1}
 }
 @media(max-width:560px){.npanel{position:fixed;left:12px;right:12px;top:62px;width:auto}}
@@ -558,7 +559,8 @@ function renderPlanner(){
   renderSheet()}
 function renderSheet(){const s=$("#sheet");if(!FOPEN){s.hidden=true;s.innerHTML="";return}s.hidden=false;
   const nW=WANT.size;
-  s.innerHTML=`<div class="sgrid">
+  s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${SHOWN.length} place${SHOWN.length===1?"":"s"}</button></div>
+  <div class="sgrid">
     <div class="fsec"><h3>Show only</h3><div class="row"><button type="button" class="chip" data-hs="1" aria-pressed="${F.hs}">Places with homeschool programs<span class="n">${HSN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div></div>
     <div class="fsec"><h3>How far will you drive?</h3><div class="range"><input type="range" id="dist" min="10" max="120" step="5" value="${F.maxMin}" aria-label="Maximum drive time"><output id="distOut">${F.maxMin>=120?"Any distance":"Within "+fmtMin(F.maxMin)}</output></div></div>
     <div class="fsec"><h3>Cost per child</h3><div class="row">${chips(COST,v=>F.cost===v,"cost")}</div></div>
@@ -567,8 +569,7 @@ function renderSheet(){const s=$("#sheet");if(!FOPEN){s.hidden=true;s.innerHTML=
     <div class="fsec wide"><h3>Kind of place</h3><div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div></div>
     <div class="fsec"><h3>Practical</h3><div class="checks">${Object.entries(PRAC).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div></div>
     <div class="fsec"><h3>Also show</h3><div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div></div>
-  </div>
-  <div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${SHOWN.length} place${SHOWN.length===1?"":"s"}</button></div>`}
+  </div>`}
 
 /* ---------- results ---------- */
 function render(){
@@ -928,6 +929,8 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
 
 $("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates."+
   `<p class="legal">© ${new Date().getFullYear()} Free Afternoons · An independent guide, not affiliated with the places listed · <a href="#" id="footPriv">Privacy</a> · Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> · Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a></p>`;
+/* keep the filter panel's top bar just under the sticky header, whatever its height */
+{const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 render();renderSocial();loadWx();loadTides();
