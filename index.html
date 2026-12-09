@@ -43,6 +43,16 @@ a{color:var(--sea2)}
 .mtop{display:none}
 .bell{position:relative;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
 .bell:hover{background:rgba(255,255,255,.16)}
+.mybtn{flex:none;height:40px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.mybtn:hover{background:rgba(255,255,255,.16)}
+.mybtn span{color:#f5c04a}
+.mine h4{margin:6px 0 0;font-size:15px}
+.mlist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mlist li{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.mlist .mt{flex:1;min-width:0;text-align:left;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}
+.mlist .mt b{display:block;color:var(--sea2)}
+.mlist .mt span{font-size:13px;color:var(--mute)}
+.mlist .rm{flex:none;font-size:13px}
 .badge{position:absolute;top:-6px;right:-6px;background:var(--gold);color:var(--onGold);border-radius:999px;font:700 11px Inter,sans-serif;min-width:19px;height:19px;padding:0 5px;display:grid;place-items:center;border:2px solid var(--sea)}
 .npanel{position:absolute;right:0;top:calc(100% + 8px);width:min(340px,calc(100vw - 24px));max-height:70vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25);padding:8px;z-index:45}
 .npanel h3{font-size:16px;padding:6px 8px 8px}
@@ -282,11 +292,12 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 .foot{padding:20px max(3vw,16px) 32px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 .foot .legal{margin:10px 0 0;font-size:13px}
 .privl{margin:0;padding-left:1.2em;display:grid;gap:8px}
-.bell:focus-visible,.btn:focus-visible,.chip:focus-visible,.chead:focus-visible,.dc:focus-visible,.tod:focus-visible,.md:focus-visible,.tabs button:focus-visible,.tview button:focus-visible,.ach:focus-visible,.wbtn:focus-visible,.tchip:focus-visible,.intb:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
+.mybtn:focus-visible,.bell:focus-visible,.btn:focus-visible,.chip:focus-visible,.chead:focus-visible,.dc:focus-visible,.tod:focus-visible,.md:focus-visible,.tabs button:focus-visible,.tview button:focus-visible,.ach:focus-visible,.wbtn:focus-visible,.tchip:focus-visible,.intb:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
 .fbtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:999px){
- .tabs{display:flex;position:sticky;top:60px;z-index:25;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(3vw,16px)}
- .tabs button{flex:1;border:0;background:none;padding:12px 10px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+ .prow>*{min-width:0;max-width:100%}
+ .tabs{display:flex;position:sticky;top:var(--toph,60px);z-index:25;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(3vw,16px)}
+ .tabs button{flex:1;border:0;background:none;padding:12px 4px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
  .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--buoy)}
  .tabs .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--buoyBg);color:var(--buoy);font-size:12px}
  .cols{display:block;padding-top:16px}
@@ -302,6 +313,11 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .logo{width:45px;height:30px}
  .bn{font-size:23px}
  .top .tagline,.top .faiths{display:none}
+ .top{gap:8px}
+ .mybtn{display:grid;place-items:center;align-content:center;width:52px;padding:0;font-size:10.5px;line-height:1.1}
+ .mybtn span{font-size:15px}
+ .logo{width:39px;height:26px}
+ .bn{font-size:20px;white-space:nowrap}
  .top{padding-top:8px;padding-bottom:8px}
  .mtop{display:block;margin:-6px 0 18px}
  .mtag{margin:0 0 8px;font-size:14px;opacity:.8}
@@ -344,6 +360,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
         <svg viewBox="0 0 24 24"><title>Islam</title><path d="M13.89 5.01A8 8 0 1 0 13.89 18.99A7 7 0 1 1 13.89 5.01Z" class="fl"/><path d="M18.6 9L19.31 11.03L21.45 11.07L19.74 12.37L20.36 14.43L18.6 13.2L16.84 14.43L17.46 12.37L15.75 11.07L17.89 11.03Z" class="fl"/></svg>
         <svg viewBox="0 0 24 24"><title>Buddhism</title><circle cx="12" cy="12" r="8.5" class="ln"/><path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6L6 18" class="th"/><circle cx="12" cy="12" r="2.3" class="hub"/></svg>
         <svg viewBox="0 0 24 24"><title>Paganism</title><circle cx="12" cy="12" r="9.2" class="th"/><path d="M12 3.5L17 18.88L3.92 9.37H20.08L7 18.88Z" class="th"/></svg></div>
+  <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
@@ -426,6 +443,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
     </div>
   </form>
 </dialog>
+<dialog id="mine" class="mine" aria-labelledby="mineTitle"><form method="dialog" id="mineBody"></form></dialog>
 <dialog id="tripd" class="tripd" aria-labelledby="tripTitle"><div id="tripBody"></div></dialog>
 <dialog id="priv" aria-labelledby="privTitle">
   <form method="dialog">
@@ -1003,6 +1021,20 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
 $("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates."+
   `<p class="legal">© ${new Date().getFullYear()} Free Afternoons · An independent guide, not affiliated with the places listed · <a href="#" id="footPriv">Privacy</a> · Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> · Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a> · Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>)</p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
+/* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
+const mdlg=$("#mine");
+function renderMine(){
+  const trips=upTrips().filter(x=>x.going.includes("You")&&placeOf(x.pid));
+  const want=PLACES.filter(p=>WANT.has(p.n)).sort((a,b)=>a.min-b.min||a.n.localeCompare(b.n));
+  $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><button class="btn" value="ok">Close</button></div>
+    <h4>Trips you're going on (${trips.length})</h4>
+    ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} · ${x.going.length} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in!</b> on someone else's trip.</p>`}
+    <h4>Want to go (${want.length})</h4>
+    ${want.length?`<ul class="mlist">${want.map(p=>`<li><button type="button" class="mt" data-place="${p.id}"><b>${esc(p.n)}</b><span>${esc(p.t)} · ${fmtMin(p.min)}</span></button><button type="button" class="link rm" data-want="${p.id}" aria-label="Remove ${esc(p.n)} from Want to go">Remove</button></li>`).join("")}</ul>`:`<p class="note" style="margin:0">Nothing saved yet. Tap <b>☆ Want to go</b> on any place.</p>`}`}
+$("#mineBtn").addEventListener("click",()=>{renderMine();if(mdlg.showModal)mdlg.showModal();else mdlg.setAttribute("open","")});
+/* inside My trips: opening a trip or a place closes the list first; removing a place redraws it */
+mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-place]");if(b)mdlg.close()},true);
+mdlg.addEventListener("click",e=>{if(e.target.closest("[data-want]"))setTimeout(renderMine)});
 /* phones: the faith symbols sit at the top of the hero (scrolling away) instead of in the sticky header */
 $("#mtop").appendChild($(".top .faiths").cloneNode(true));
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
