@@ -32,7 +32,7 @@ a{color:var(--sea2)}
 /* wordmark: Fraunces (SIL Open Font License), trimmed to just these letters and served from this site */
 @font-face{font-family:"FA Wordmark";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/fraunces-wordmark.woff2) format("woff2")}
 @font-face{font-family:"FA Wordmark";font-style:italic;font-weight:700;font-display:swap;src:url(fonts/fraunces-wordmark-italic.woff2) format("woff2")}
-.logo{width:54px;height:36px;flex:none;display:block}
+.logo{width:54px;height:36px;flex:none;display:block;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 .bn{font-family:"FA Wordmark",Georgia,serif;font-size:28px;line-height:1.05;letter-spacing:-.01em}
 .bn .w1{font-style:italic;font-weight:700;color:#ffb070}
 .bn .w2{font-weight:800}
@@ -996,7 +996,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
 $("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates."+
-  `<p class="legal">© ${new Date().getFullYear()} Free Afternoons · An independent guide, not affiliated with the places listed · <a href="#" id="footPriv">Privacy</a> · Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> · Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a></p>`;
+  `<p class="legal">© ${new Date().getFullYear()} Free Afternoons · An independent guide, not affiliated with the places listed · <a href="#" id="footPriv">Privacy</a> · Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> · Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a> · Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>)</p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});

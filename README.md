@@ -5,7 +5,7 @@ A day-trip planner for homeschooling families in midcoast Maine: pick a day and 
 - `index.html` — the site
 - `places.js` — the places, with hours, seasons, costs and notes
 - `towns.js` — Maine towns and ZIP codes, for "My location"
-- `logo.svg` — the logo (also the browser-tab icon)
+- `logo.svg` — the logo and browser-tab icon: Maine's 1901–1909 flag, a public-domain vector redraw from Wikimedia Commons
 - `fonts/` — the wordmark letters from Fraunces (SIL Open Font License), trimmed to just "Free Afternoons"
 - `REVIEW.md` — rules for the monthly place review (a scheduled cloud task that opens a pull request)
 
