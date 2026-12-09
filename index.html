@@ -307,6 +307,8 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .tfacts{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:1000px){.faiths{gap:6px}.faiths svg{width:17px;height:17px}}
+/* the tagline only fits beside the name on wide screens; narrower ones show it at the top of the hero */
+@media(max-width:1279px){.top .tagline{display:none}.mtop{display:block;margin:-6px 0 18px}.mtag{margin:0;font-size:14px;opacity:.8}.mtop .faiths{display:none}}
 @media(max-width:600px){
  #fromIn{width:auto;flex:1;max-width:240px}
  .brand{font-size:17px;margin-right:auto;flex:1;min-width:0;white-space:normal}
@@ -321,7 +323,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .top{padding-top:8px;padding-bottom:8px}
  .mtop{display:block;margin:-6px 0 18px}
  .mtag{margin:0 0 8px;font-size:14px;opacity:.8}
- .mtop .faiths{margin:0;gap:0;justify-content:space-between;max-width:320px;opacity:.4}
+ .mtop .faiths{display:flex;margin:0;gap:0;justify-content:space-between;max-width:320px;opacity:.4}
  .mtop .faiths svg{width:15px;height:15px}
  .lede{font-size:15px}
  .prow{flex-direction:column;align-items:stretch}
@@ -346,7 +348,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><img class="logo" src="logo.svg" alt="" width="54" height="36"><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline">Find a place, plan a trip, bring friends old and new</span></span></div>
+  <div class="brand"><img class="logo" src="logo.svg" alt="" width="54" height="36"><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">365</span> places in Maine. Plan a trip and bring friends old and new.</span></span></div>
       <div class="faiths" role="img" aria-label="Families of every faith and none are welcome: symbols for Christianity, Taoism, Shinto, Native peoples, Humanism, Unitarian Universalism, Jainism, Judaism, Hinduism, Islam, Buddhism and Paganism">
         <svg viewBox="0 0 24 24"><title>Christianity</title><path d="M12 3v18M6.5 8.5h11" class="ln"/></svg>
         <svg viewBox="0 0 24 24"><title>Taoism</title><circle cx="12" cy="12" r="9" class="th"/><path d="M12 3a9 9 0 0 1 0 18a4.5 4.5 0 0 1 0-9a4.5 4.5 0 0 0 0-9zM12 15.1a1.4 1.4 0 1 0 0 2.8a1.4 1.4 0 1 0 0-2.8z" fill-rule="evenodd" class="fl"/><circle cx="12" cy="7.5" r="1.4" class="fl"/></svg>
@@ -367,7 +369,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 
 <section class="hero">
   <div class="hin">
-    <div class="mtop" id="mtop"><p class="mtag">Find a place, plan a trip, bring friends old and new</p></div>
+    <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">365</span> places in Maine. Plan a trip and bring friends old and new.</p></div>
     <h1>Plan your adventure(s)</h1>
     <div class="from"><label for="fromIn">My location</label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Town or ZIP">
@@ -1035,6 +1037,7 @@ $("#mineBtn").addEventListener("click",()=>{renderMine();if(mdlg.showModal)mdlg.
 /* inside My trips: opening a trip or a place closes the list first; removing a place redraws it */
 mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-place]");if(b)mdlg.close()},true);
 mdlg.addEventListener("click",e=>{if(e.target.closest("[data-want]"))setTimeout(renderMine)});
+document.querySelectorAll(".nplaces").forEach(e=>e.textContent=PLACES.length);
 /* phones: the faith symbols sit at the top of the hero (scrolling away) instead of in the sticky header */
 $("#mtop").appendChild($(".top .faiths").cloneNode(true));
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
