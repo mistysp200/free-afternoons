@@ -15,10 +15,10 @@
 /* VOICE everyday: a quick, friendly planner for families
    IDEA the harbour notice board: pick a day, see what's open, see who's going
    PICTURE the strip of days with their weather; one big Filters button beside the time of day
-   COLOUR harbour blue band, white ground, spruce support, buoy orange accent
+   COLOUR "Twilight": indigo-violet band, white ground, spruce green support, goldenrod accent (--gold fills with dark --onGold text; --buoy is the text-safe gold)
    TYPE Archivo 800 display + Inter text
    LAYOUT laptop: planner band, then results | plan-together column; under 1000px: two tabs */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b151c);--ink:light-dark(#13232d,#e3ebef);--mute:light-dark(#53656f,#9cadb7);--line:light-dark(#d9e2e6,#21313b);--soft:light-dark(#f0f5f6,#122029);--card:light-dark(#ffffff,#0f1c25);--sea:light-dark(#0d4767,#092a3d);--sea2:light-dark(#2a7aa6,#4b98c2);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#d9530a,#ff8b3d);--buoyBg:light-dark(#fff1e8,#3a2112)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#100f1b);--ink:light-dark(#1d1b33,#e7e5f3);--mute:light-dark(#5d5a78,#a9a5c4);--line:light-dark(#dedbeb,#29263f);--soft:light-dark(#f4f3fa,#17152a);--card:light-dark(#ffffff,#141226);--sea:light-dark(#2c2950,#1f1c3c);--sea2:light-dark(#5a50c0,#a39bf0);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a5a00,#f2c35a);--buoyBg:light-dark(#fbf1da,#2e2511);--gold:#f2b33d;--onGold:#2e1f02}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -34,15 +34,16 @@ a{color:var(--sea2)}
 @font-face{font-family:"FA Wordmark";font-style:italic;font-weight:700;font-display:swap;src:url(fonts/fraunces-wordmark-italic.woff2) format("woff2")}
 .logo{width:54px;height:36px;flex:none;display:block;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 .bn{font-family:"FA Wordmark",Georgia,serif;font-size:28px;line-height:1.05;letter-spacing:-.01em}
-.bn .w1{font-style:italic;font-weight:700;color:#ffb070}
+.bn .w1{font-style:italic;font-weight:700;color:#f5c04a}
 .bn .w2{font-weight:800}
 .bt{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap}
 .tagline{font:400 14px Inter,sans-serif;letter-spacing:0;opacity:.75;white-space:normal}
 .from label{font-size:15px;opacity:.85}
 .notif{position:relative}
+.mtop{display:none}
 .bell{position:relative;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
 .bell:hover{background:rgba(255,255,255,.16)}
-.badge{position:absolute;top:-6px;right:-6px;background:var(--buoy);color:#fff;border-radius:999px;font:700 11px Inter,sans-serif;min-width:19px;height:19px;padding:0 5px;display:grid;place-items:center;border:2px solid var(--sea)}
+.badge{position:absolute;top:-6px;right:-6px;background:var(--gold);color:var(--onGold);border-radius:999px;font:700 11px Inter,sans-serif;min-width:19px;height:19px;padding:0 5px;display:grid;place-items:center;border:2px solid var(--sea)}
 .npanel{position:absolute;right:0;top:calc(100% + 8px);width:min(340px,calc(100vw - 24px));max-height:70vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25);padding:8px;z-index:45}
 .npanel h3{font-size:16px;padding:6px 8px 8px}
 .nitem{display:grid;gap:2px;width:100%;text-align:left;border:0;background:transparent;border-radius:10px;padding:9px 10px;cursor:pointer;font-size:14px;color:var(--ink)}
@@ -54,7 +55,7 @@ a{color:var(--sea2)}
 .from{position:relative;display:flex;align-items:center;gap:8px;margin-top:10px}
 #fromIn{width:190px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:7px 10px;color:#fff;font-size:16px}
 #fromIn::placeholder{color:rgba(255,255,255,.6)}
-#fromIn:focus{outline:2px solid var(--buoy);background:rgba(255,255,255,.2)}
+#fromIn:focus{outline:2px solid var(--gold);background:rgba(255,255,255,.2)}
 #fromList{position:absolute;left:0;top:calc(100% + 6px);width:min(300px,calc(100vw - 32px));max-height:340px;overflow:auto;margin:0;padding:4px;list-style:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:40}
 #fromList li{padding:8px 10px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-weight:600}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
@@ -88,13 +89,13 @@ a{color:var(--sea2)}
 .tod[aria-pressed=true]{background:#fff;color:var(--sea);border-color:#fff;font-weight:600}
 .custom{display:flex;gap:6px;align-items:center;font-size:14px}
 .custom select{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;border-radius:8px;padding:6px;font-size:16px}
-.custom select option{color:#13232d}
-.fbtn{display:inline-flex;align-items:center;gap:12px;border:0;background:var(--buoy);color:#fff;border-radius:12px;padding:8px 18px 8px 14px;min-height:52px;cursor:pointer;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.2);line-height:1.2}
+.custom select option{color:#1d1b33}
+.fbtn{display:inline-flex;align-items:center;gap:12px;border:0;background:var(--gold);color:var(--onGold);border-radius:12px;padding:8px 18px 8px 14px;min-height:52px;cursor:pointer;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.2);line-height:1.2}
 .fbtn:hover{filter:brightness(1.08)}
 .fbtn svg{width:22px;height:22px;flex:none}
 .fbtn b{font:800 17px Archivo,sans-serif}
 .fbtn small{display:block;font-size:13px;opacity:.92}
-.fbtn .cnt{background:#fff;color:#b8430a;border-radius:999px;font:700 13px Inter,sans-serif;padding:1px 8px;margin-left:6px}
+.fbtn .cnt{background:var(--onGold);color:#ffd57a;border-radius:999px;font:700 13px Inter,sans-serif;padding:1px 8px;margin-left:6px}
 .fbtn[aria-expanded=true]{outline:3px solid #fff;outline-offset:2px}
 .achips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .ach{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:4px 6px 4px 12px;font-size:14px;cursor:pointer;white-space:nowrap}
@@ -140,14 +141,14 @@ a{color:var(--sea2)}
 .qbox input:focus{outline:2px solid var(--sea2);border-color:var(--sea2)}
 .sel{border:1px solid var(--line);border-radius:10px;padding:7px 8px;background:var(--card);font-size:15px;min-height:40px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;color:var(--ink);font-size:15px}
-.btn.pri{background:var(--buoy);border-color:var(--buoy);color:#fff}
+.btn.pri{background:var(--gold);border-color:var(--gold);color:var(--onGold)}
 .btn.sea{background:var(--sea);border-color:var(--sea);color:#fff}
 .btn.sm{min-height:34px;padding:4px 12px;font-size:14px}
 .btn.in{background:var(--spruce);border-color:var(--spruce);color:light-dark(#fff,#0b151c)}
 .link{background:none;border:0;padding:0;color:var(--sea2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;text-align:left}
 .link:disabled{color:inherit;text-decoration:none;cursor:default}
 .hint{background:var(--buoyBg);border:1px solid color-mix(in srgb,var(--buoy) 40%,transparent);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.hint button{border:0;background:var(--buoy);color:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;font-weight:600}
+.hint button{border:0;background:var(--gold);color:var(--onGold);border-radius:8px;padding:6px 10px;cursor:pointer;font-weight:600}
 .fig{position:relative}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .map{height:340px;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden;isolation:isolate}
@@ -215,7 +216,7 @@ a{color:var(--sea2)}
 .md:hover{background:var(--card)}
 .md.past{color:var(--mute);opacity:.55}
 .md.today{box-shadow:inset 0 0 0 2px var(--sea2)}
-.md.has::after{content:"";position:absolute;left:50%;bottom:4px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--buoy)}
+.md.has::after{content:"";position:absolute;left:50%;bottom:4px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--gold)}
 .md[aria-pressed=true]{background:var(--sea);color:#fff;opacity:1}
 .md[aria-pressed=true]::after{background:#fff}
 .dayv{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
@@ -257,7 +258,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 .thanks{padding:22px 18px;display:grid;gap:12px}
 .tripd{max-width:min(620px,calc(100vw - 24px))}
 .thd{background:var(--sea);color:#fff;padding:18px 20px 16px;position:relative}
-.thd .k{font-size:13px;font-weight:700;color:#ffb98a}
+.thd .k{font-size:13px;font-weight:700;color:#f5c04a}
 .thd h2{font-size:clamp(24px,4vw,30px);margin:4px 40px 6px 0}
 .thd .when2{font:700 17px Archivo,sans-serif}
 .thd .host{font-size:14px;opacity:.85;margin-top:2px}
@@ -300,12 +301,13 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
  .brand{font-size:17px;margin-right:auto;flex:1;min-width:0;white-space:normal}
  .logo{width:45px;height:30px}
  .bn{font-size:23px}
- .bt{flex-direction:column;gap:1px}
- .tagline{font-size:12.5px}
+ .top .tagline,.top .faiths{display:none}
+ .top{padding-top:8px;padding-bottom:8px}
+ .mtop{display:block;margin:-6px 0 18px}
+ .mtag{margin:0 0 8px;font-size:14px;opacity:.8}
+ .mtop .faiths{margin:0;gap:0;justify-content:space-between;max-width:320px;opacity:.4}
+ .mtop .faiths svg{width:15px;height:15px}
  .lede{font-size:15px}
- .top{flex-wrap:wrap;row-gap:6px}
- .faiths{order:3;width:100%;margin:0;gap:0;justify-content:space-between;max-width:340px}
- .faiths svg{width:16px;height:16px}
  .prow{flex-direction:column;align-items:stretch}
  .seg{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
  .seg>*{flex:none}
@@ -348,6 +350,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 
 <section class="hero">
   <div class="hin">
+    <div class="mtop" id="mtop"><p class="mtag">Find a place, plan a trip, bring friends old and new</p></div>
     <h1>Plan your adventure(s)</h1>
     <div class="from"><label for="fromIn">My location</label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Town or ZIP">
@@ -380,7 +383,7 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
     </div>
     <div id="hints"></div>
     <div id="mapwrap" hidden><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
-      <p class="maplegend">Orange dots: open then · Hollow dots: check ahead · Rings: rough drive times from My location · Tap a dot for details</p></div>
+      <p class="maplegend">Gold dots: open then · Hollow dots: check ahead · Rings: rough drive times from My location · Tap a dot for details</p></div>
     <div class="list" id="list"></div>
   </main>
 
@@ -619,7 +622,9 @@ function render(){
   /* Suggested weighs openness, weather and more; the other sorts run straight through the whole list by their own key
      (open-ness only breaks ties), so Closest really is closest first all the way down */
   const cost=p=>(p.kc??99)+(p.ac??99)/10,tie=(a,b)=>(rank[a.st.k]-rank[b.st.k])||a.p.n.localeCompare(b.p.n);
-  if(F.sort==="suggested")rows.sort((a,b)=>b.score-a.score||a.p.min-b.p.min);
+  /* Suggested leads with every place that has an upcoming planned trip (soonest trip first), then the rest by score */
+  if(F.sort==="suggested"){const nt={};upTrips().filter(inView).forEach(x=>{if(!(x.pid in nt))nt[x.pid]=x.date+x.time});
+    const tk=r=>nt[r.p.id];rows.sort((a,b)=>{const x=tk(a),y=tk(b);if(x&&y&&x!==y)return x<y?-1:1;if(!x!==!y)return x?-1:1;return b.score-a.score||a.p.min-b.p.min})}
   else if(F.sort==="name")rows.sort((a,b)=>a.p.n.localeCompare(b.p.n));
   else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
@@ -714,7 +719,7 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
     LLAYER=L.layerGroup().addTo(LMAP)}
   if(TOK)mapMsg("");
   LMAP.invalidateSize();LLAYER.clearLayers();
-  const home=HOME.ll,buoy=cssColor("--buoy"),sea2=cssColor("--sea2"),card="#ffffff",ring="#2a4b5e";
+  const home=HOME.ll,buoy=cssColor("--gold"),sea2=cssColor("--sea2"),card="#ffffff",ring="#2c2950";
   RINGS.forEach(mn=>{const m=ringMiles(mn)*1609.34;L.circle(home,{radius:m,color:ring,weight:1.5,opacity:.55,dashArray:"4 6",fill:false,interactive:false}).addTo(LLAYER);
     L.marker([home[0]+m/111320,home[1]],{interactive:false,keyboard:false,icon:L.divIcon({className:"ringlbl",html:mn+" min",iconSize:[50,14],iconAnchor:[25,16]})}).addTo(LLAYER)});
   SHOWN.forEach(r=>{const op=r.st.k==="open"||r.st.k==="any";
@@ -998,6 +1003,8 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
 $("#foot").innerHTML=`<b>Know a place that is missing?</b> <a href="#" id="footShare">Suggest a place or idea</a>. `+PLACES.length+" places across Maine. Hours and prices may be out of date: confirm before a group trip. Drive times are straight-line estimates."+
   `<p class="legal">© ${new Date().getFullYear()} Free Afternoons · An independent guide, not affiliated with the places listed · <a href="#" id="footPriv">Privacy</a> · Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> · Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a> · Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>)</p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
+/* phones: the faith symbols sit at the top of the hero (scrolling away) instead of in the sticky header */
+$("#mtop").appendChild($(".top .faiths").cloneNode(true));
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
