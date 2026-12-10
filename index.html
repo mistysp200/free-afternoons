@@ -364,6 +364,10 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 .hostc{margin:12px 0 10px;padding-top:10px;border-top:1px dashed var(--line)}
 .hostc .note{margin-top:6px}
 .hostc .link{font-size:13px}
+.tinfo{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:15px}
+.tinfo li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
+.tinfo li>svg{width:22px;height:22px;flex:none;margin-top:-1px;color:var(--mute)}
+.tinfo .mu{color:var(--mute);font-size:14px}
 .tfacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;font-size:15px}
 .tfacts b{display:block;font-size:13px;color:var(--mute);font-weight:600}
 .tfacts .w{grid-column:1/-1}
@@ -1046,33 +1050,36 @@ const tdlg=$("#tripd"),WXP={};let TRIP=null;
 async function placeWx(p){if(WXP[p.id])return WXP[p.id];
   const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.ll[0]}&longitude=${p.ll[1]}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunset&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=16`);WXP[p.id]=j.daily;return j.daily}
 async function fillTripWx(x){const box=$("#tripWx");if(!box)return;const p=placeOf(x.pid),d=parseYmd(x.date),n=Math.round((d-today())/864e5);
-  if(n<0){box.innerHTML=`<div class="sm2">This trip has already happened.</div>`;return}
-  if(n>15){box.innerHTML=`<div><div class="big">Check back soon</div><div class="sm2">The forecast for ${esc(MN[d.getMonth()]+" "+d.getDate())} opens about two weeks ahead (in ${n-15} day${n-15>1?"s":""}).</div></div>`;return}
-  box.innerHTML=`<div class="sm2">Loading the forecast for ${esc(p.t)}…</div>`;
+  const wl=t=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17.5h10a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.6-1A4 4 0 0 0 7 17.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="mu">${t}</span>`;
+  if(n<0){box.innerHTML=wl("This trip has already happened.");return}
+  if(n>15){box.innerHTML=wl("Forecast opens about two weeks before the trip.");return}
+  box.innerHTML=wl("Loading the forecast…");
   try{const w=await placeWx(p),i=w.time.indexOf(x.date);if(TRIP!==x.id)return;if(i<0)throw 0;
     const ss=w.sunset&&w.sunset[i]?new Date(w.sunset[i]):null;
-    box.innerHTML=`${wxIcon(w.weather_code[i])}<div><div class="big">${Math.round(w.temperature_2m_max[i])}° / ${Math.round(w.temperature_2m_min[i])}°</div><div class="sm2">${esc(wxWord(w.weather_code[i]))} · ${w.precipitation_probability_max[i]??0}% chance of rain or snow${ss?" · sunset "+fmtH(ss.getHours()+ss.getMinutes()/60):""}</div><div class="sm2">Forecast for ${esc(p.t)}${n>7?", a week or more out, so it may change":""}.</div></div>`}
-  catch(e){if(TRIP===x.id)box.innerHTML=`<div class="sm2">The forecast couldn't load here. It shows when the site runs on its own web host.</div>`}}
+    const pp=w.precipitation_probability_max[i]??0;
+    box.innerHTML=`${wxIcon(w.weather_code[i])}<span><b>${Math.round(w.temperature_2m_max[i])}° / ${Math.round(w.temperature_2m_min[i])}°</b> · ${esc(wxWord(w.weather_code[i]))}${pp>=20?" · "+pp+"% chance of rain or snow":""}${ss?" · sunset "+fmtH(ss.getHours()+ss.getMinutes()/60):""}${n>7?` <span class="mu">(early forecast)</span>`:""}</span>`}
+  catch(e){if(TRIP===x.id)box.innerHTML=wl("The forecast couldn't load right now.")}}
 const REMOVED={};
 const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label class="auchk"><input type="checkbox" data-tvis="${x.id}"${x.vis==="friends"?" checked":""}><span><b>Restrict to my friends and people I invite</b><br><span class="note">${x.vis==="friends"?"Only your friends can see this trip. Anyone already going stays on it.":"Anyone signed in can see this trip and join it."}</span></span></label>${r.length?`<p class="note">Removed: ${r.map(p=>`${esc(p.display_name||"A family")} <button type="button" class="link" data-letback="${p.user_id}">Let back</button>`).join(" · ")}</p>`:""}</div>`};
 async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("trip_removed_people",{trip:id});if(error)return;REMOVED[id]=data||[];if(TRIP===id)refreshTrip()}
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
-  const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?(h.dawn?"Dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
+  const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const dest=encodeURIComponent(p.n+", "+p.t+", Maine"),lt=p.fl.includes("tide")?lowTides(x.date):null;
-  return`<div class="thd"><div class="k">${x.vis==="all"?"Open trip · all members welcome":"Friends trip"}</div><h2 id="tripTitle">${esc(p.n)}</h2>
+  return`<div class="thd"><div class="k">${x.vis==="all"?"Open trip":"Friends trip"}</div><h2 id="tripTitle">${esc(p.n)}</h2>
     <div class="when2">${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} · ${fmtT(x.time)}</div><div class="host">${x.host?"Hosted by "+esc(x.host)+" · ":""}${esc(p.t)}</div>
     <button class="x" type="button" data-tripclose="1" aria-label="Close">×</button></div>
   <div class="tbd">
     ${x.note?`<p class="tnote">${esc(x.note)}</p>`:""}
-    <div class="tsec"><h3>Weather that day</h3><div class="twx" id="tripWx"></div></div>
-    <div class="tsec"><h3>Who's going (${x.n})</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${host&&m.id!==ME.id?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&x.n>x.members.length?`<p class="note" style="margin:0 0 10px">${x.members.length?(x.n-x.members.length)+" more going.":x.n===1?"1 family going.":x.n+" families going."} Join to see who${x.members.length?" else":""} is going.</p>`:""}
+    <ul class="tinfo">
+      <li id="tripWx" class="twx2"></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>${esc(hrs)} · ${esc(p.ct)}</span></li>
+      ${HOME.unset?"":`<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16v-4l2-5h10l2 5v4M5 16h14M5 16v2.5M19 16v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="13.5" r="1" fill="currentColor"/><circle cx="16" cy="13.5" r="1" fill="currentColor"/></svg><span>${fmtMin(p.min)} from ${esc(HOME.label)}</span></li>`}
+      ${p.pk?`<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="4.5" width="15" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 16.5v-9h2.8a2.6 2.6 0 0 1 0 5.2H10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mu">${esc(p.pk)}</span></li>`:""}
+      ${p.fl.includes("tide")?`<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>${lt?"Low tide "+esc(lt)+" (NOAA, Portland)":"Low tide matters here. Check a tide table."}</span></li>`:""}
+    </ul>
+    <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${host&&m.id!==ME.id?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0 0 10px">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see who's going and chat with them.</p>`:""}
       ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)?` <button type="button" class="btn" data-invite="${x.id}">Invite</button>`:""}<div id="invBox" class="invbox" hidden></div></div>
-    <div class="tsec"><h3>Trip chat</h3><div id="tripChat"></div></div>
-    <div class="tsec"><h3>About the place</h3><div class="tfacts">
-      <div><b>Hours that day</b>${esc(hrs)}</div><div><b>Cost</b>${esc(p.ct)}</div>
-      ${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)}</div>`}<div><b>Parking</b>${esc(p.pk)}</div>
-      ${p.fl.includes("tide")?`<div class="w"><b>Tides</b>${lt?"Low tide "+esc(lt)+" (NOAA, Portland station).":"Low tide matters here. Check a tide table before you go."}</div>`:""}
-      ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}</div></div>
+    <div class="tsec"${me?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
     <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   </div>`}
 /* ---------- trips and who's going, from the database ---------- */
@@ -1129,7 +1136,7 @@ function chatLogHTML(x){if(x.chatErr)return`<p class="chatnone">Messages couldn'
 function renderChatLog(x){const box=$("#chatLog");if(!box||TRIP!==x.id)return;box.innerHTML=chatLogHTML(x);const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight}
 function renderChat(x){const box=$("#tripChat");if(!box)return;
   if(!x.going.includes("You")){box.innerHTML=`<p class="chatnone">Tap <b>I'm in!</b> above to read the chat and talk with everyone going.</p>`;return}
-  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><form class="chatf" id="chatForm"><textarea id="chatIn" rows="1" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form><p class="sample">Only people going can read this chat. Avoid posting phone numbers or addresses unless everyone here should have them.</p>`;
+  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><form class="chatf" id="chatForm"><textarea id="chatIn" rows="1" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form><p class="sample">Only people going can read this. Think twice before sharing phone numbers or addresses.</p>`;
   renderChatLog(x)}
 function dropChatSub(){if(CHATSUB&&sb)sb.removeChannel(CHATSUB);CHATSUB=null;CHATSUBID=null}
 async function loadChat(id){const x=S.trips.find(t=>t.id===id);if(!x)return;x.chatErr=false;renderChatLog(x);
