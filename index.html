@@ -633,7 +633,7 @@ form[hidden]{display:none}
   <form id="auAcct" hidden>
     <h3 style="font-size:22px" id="auAcctH">Your account</h3>
     <p class="note" id="auAcctNote"></p>
-    <div class="privnote" id="auWho" hidden><b>Who sees what</b><ul><li>Your email address is never shown to anyone.</li><li>Other members see only the name you choose: on trips you share, as a friend, and in Find friends (you can turn that off).</li><li>When you post a trip, you choose: just your friends, or open to members. Open trips show the place and time, not who's going.</li><li>Only people going on a trip can read its chat.</li></ul></div>
+    <div class="privnote" id="auWho" hidden><b>Who sees what</b><ul><li>Your email address is never shown to anyone.</li><li>Other members see only the name you choose: on trips you share, as a friend, and in Find friends (you can turn that off).</li><li>When you post a trip, you choose: just your friends, or open to members. Open trips show the place and time, not who's going.</li><li>Only people going on a trip, and the site's organizer, can read its chat.</li></ul></div>
     <p class="note" id="auWhoL" hidden><button class="link" type="button" data-privopen="1">Who sees what</button></p>
     <div class="aunm" id="auNmView" hidden><span class="note">Name other members see</span><span class="aunmv"><b id="auNmTxt"></b><button class="link" type="button" id="auNmEdit" aria-label="Edit the name other members see">Edit</button></span></div>
     <label id="auNmL">Name other members see<input id="auName" required maxlength="40" autocomplete="off" placeholder="e.g. The Smith family"></label>
@@ -649,7 +649,7 @@ form[hidden]{display:none}
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. If you use Google, Google knows you signed in here and shares your email address, name and profile picture with our database provider. The site doesn't show your Google name or picture to anyone.</li>
-      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Visitors who aren't signed in see only how many open trips are coming up nearby, not where or when. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you, and opening someone's friend link sends them a request they accept. Find friends searches members by name (you can turn that off in Account) or by exact email address; it shows only names, never email addresses. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
+      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Visitors who aren't signed in see only how many open trips are coming up nearby, not where or when. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you, and opening someone's friend link sends them a request they accept. Find friends searches members by name (you can turn that off in Account) or by exact email address; it shows only names, never email addresses. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat, along with the site's organizer, who can hide a trip, remove someone from one or delete a message to keep things safe. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
@@ -1114,7 +1114,7 @@ async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("tri
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
   const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const dest=encodeURIComponent(p.n+", "+p.t+", Maine"),lt=p.fl.includes("tide")?lowTides(x.date):null;
-  return`<div class="thd"><div class="k">${x.vis==="all"?"Open trip":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
+  return`<div class="thd"><div class="k">${x.hidden?"Hidden · ":""}${x.vis==="all"?"Open trip":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
     <div class="when2">${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} · ${fmtT(x.time)}</div><div class="host">${x.host?"Hosted by "+esc(x.host)+" · ":""}${esc(p.t)}</div>
     <button class="x" type="button" data-tripclose="1" aria-label="Close">×</button></div>
   <div class="tbd">
@@ -1126,9 +1126,9 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
       ${p.pk?`<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="4.5" width="15" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 16.5v-9h2.8a2.6 2.6 0 0 1 0 5.2H10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mu">${esc(p.pk)}</span></li>`:""}
       ${p.fl.includes("tide")?`<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>${lt?"Low tide "+esc(lt)+" (NOAA, Portland)":"Low tide matters here. Check a tide table."}</span></li>`:""}
     </ul>
-    <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${host&&m.id!==ME.id?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0 0 10px">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see who's going and chat with them.</p>`:""}
+    <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${(host||ORG)&&m.id!==ME.id&&m.id!==x.hostId?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0 0 10px">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see who's going and chat with them.</p>`:""}
       ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)?` <button type="button" class="btn" data-invite="${x.id}">Invite</button>`:""}<div id="invBox" class="invbox" hidden></div></div>
-    <div class="tsec"${me?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
+    ${ORG?orgCtl(x):""}<div class="tsec"${me||ORG?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
     <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><button class="btn" type="button" data-ics="${x.id}" aria-haspopup="menu" aria-expanded="false">Add to calendar</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   </div>`}
 /* Add to calendar: pick Google, Outlook, or Apple/other (a 2-hour event file). Nothing is sent anywhere until you pick one. */
@@ -1156,9 +1156,11 @@ document.addEventListener("click",e=>{const open=$("#calMenu"),b=e.target.closes
 /* ---------- trips and who's going, from the database ---------- */
 function sbError(err,fallback){const m=err&&err.message||"";if(err&&err.code==="P0001"&&m)return m;return/too many messages/i.test(m)?"Too many messages. Wait a minute and try again.":/failed to fetch|network/i.test(m)?"Can't reach the server. Check your connection and try again.":fallback}
 let LOADSEQ=0,TRIPSIG="";
-async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;
+/* the site's organizer (checked by the database; this only decides which buttons to show) */
+let ORG=false,ORGFOR=null;
+async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;if(ORGFOR!==me){ORGFOR=me;const o=await sb.rpc("am_i_organizer");ORG=!o.error&&o.data===true}
   const since=ymd(addDays(today(),-30));
-  const[{data,error},cr]=await Promise.all([sb.from("trips").select("id,place_name,trip_date,trip_time,note,visibility,ages,host_id,created_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles(display_name))").gte("trip_date",since).order("trip_date").limit(1000),sb.rpc("trip_going_counts",{since})]);
+  const[{data,error},cr]=await Promise.all([sb.from("trips").select("id,place_name,trip_date,trip_time,note,visibility,ages,host_id,created_at,hidden_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles(display_name))").gte("trip_date",since).order("trip_date").limit(1000),sb.rpc("trip_going_counts",{since})]);
   /* how many are going, even when you can't see who (names show only to people going, and to friends) */
   const NGO=Object.fromEntries(((!cr.error&&cr.data)||[]).map(c=>[c.trip_id,c.going]));
   if(seq!==LOADSEQ||!ME||ME.id!==me)return;
@@ -1166,7 +1168,7 @@ async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;
   TRIPS_ERR=false;
   const old=Object.fromEntries(S.trips.map(x=>[x.id,x])),who=(id,n)=>id===me?"You":n||"A family";
   S.trips=data.filter(r=>PID_BY_NAME[r.place_name]).map(r=>{const ms=(r.trip_members||[]).slice().sort((a,b)=>a.joined_at.localeCompare(b.joined_at));
-    return{id:r.id,pid:PID_BY_NAME[r.place_name],date:r.trip_date,time:r.trip_time.slice(0,5),host:r.host_id===me?"You":r.host&&r.host.display_name||null,hostId:r.host_id,n:Math.max(NGO[r.id]||0,ms.length),note:r.note,vis:r.visibility,ages:r.ages||[],at:Date.parse(r.created_at),
+    return{id:r.id,pid:PID_BY_NAME[r.place_name],date:r.trip_date,time:r.trip_time.slice(0,5),host:r.host_id===me?"You":r.host&&r.host.display_name||null,hostId:r.host_id,n:Math.max(NGO[r.id]||0,ms.length),note:r.note,vis:r.visibility,hidden:!!r.hidden_at,ages:r.ages||[],at:Date.parse(r.created_at),
       going:ms.map(m=>who(m.user_id,m.profiles&&m.profiles.display_name)),members:ms.map(m=>({id:m.user_id,name:who(m.user_id,m.profiles&&m.profiles.display_name)})),names:Object.fromEntries(ms.map(m=>[m.user_id,m.profiles&&m.profiles.display_name])),chat:old[r.id]&&old[r.id].chat}});
   /* redraw only when something changed, so a refresh doesn't fold up an open place card */
   const sig=JSON.stringify(S.trips.map(({chat,...x})=>x));
@@ -1202,12 +1204,13 @@ const linkify=s=>esc(s).replace(/https?:\/\/[^\s<]*[^\s<.,!?;:)]/g,u=>`<a href="
 function chatLogHTML(x){if(x.chatErr)return`<p class="chatnone">Messages couldn't load. <button type="button" class="link" data-chatretry="1">Try again</button></p>`;
   if(!x.chat)return`<p class="chatnone">Loading messages…</p>`;
   if(!x.chat.length)return"";
-  const host=ME&&x.hostId===ME.id;
+  const host=ME&&x.hostId===ME.id||ORG;
   return`<ul class="chatlog" tabindex="0" aria-label="Trip chat messages">${x.chat.map(m=>{const mine=ME&&m.uid===ME.id,name=mine?"You":m.who;return`<li class="cm${mine?" me":""}">${av(name)}<div><div class="bub">${linkify(m.text)}</div><div class="meta"><span>${mine?"You":nmBtn(m.uid,name)} · ${ago(m.at)}</span>${mine||host?`<button type="button" class="link" data-chatdel="${m.id}" aria-label="Delete this message">Delete</button>`:""}</div></div></li>`}).join("")}</ul>`}
 function renderChatLog(x){const box=$("#chatLog");if(!box||TRIP!==x.id)return;box.innerHTML=chatLogHTML(x);const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight}
 function renderChat(x){const box=$("#tripChat");if(!box)return;
+  if(!x.going.includes("You")&&ORG){box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 0">You're reading this as the site's organizer. Join the trip to post.</p>`;renderChatLog(x);return}
   if(!x.going.includes("You")){box.innerHTML=`<p class="chatnone">Tap <b>I'm in!</b> above to read the chat and talk with everyone going.</p>`;return}
-  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going can read this. Think twice before sharing phone numbers or addresses.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="3" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
+  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going and the site's organizer can read this. Think twice before sharing phone numbers or addresses.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="3" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
   renderChatLog(x)}
 function dropChatSub(){if(CHATSUB&&sb)sb.removeChannel(CHATSUB);CHATSUB=null;CHATSUBID=null}
 async function loadChat(id){const x=S.trips.find(t=>t.id===id);if(!x)return;x.chatErr=false;renderChatLog(x);
@@ -1220,7 +1223,7 @@ async function addIncoming(id,m){const x=S.trips.find(t=>t.id===id);if(!x||!x.ch
   if(!who){const{data}=await sb.from("profiles").select("display_name").eq("id",m.user_id).maybeSingle();who=data&&data.display_name||"A family";if(x.chat.some(c=>c.id===m.id))return}
   x.chat.push({id:m.id,uid:m.user_id,who,text:m.body,at:Date.parse(m.created_at)});renderChatLog(x)}
 /* keep the live connection in step with the trip on screen and whether you're going */
-function syncChat(x){const going=x&&x.going.includes("You");
+function syncChat(x){const going=x&&(x.going.includes("You")||ORG);
   if(!going){dropChatSub();if(x)x.chat=undefined;return}
   if(CHATSUBID===x.id)return;
   dropChatSub();CHATSUBID=x.id;const id=x.id;
@@ -1621,13 +1624,13 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&FOPEN){const fl=FFL
 $("#bell").addEventListener("click",()=>{if($("#npanel").hidden)openBell();else closeBell()});
 document.addEventListener("click",e=>{if(!$("#npanel").hidden&&(!e.target.closest(".notif")||e.target.closest("[data-trip]")))closeBell()});
 
-/* ---------- suggestions: emailed to the organiser through Web3Forms (web3forms.com) ----------
-   The access key only lets this form email the organiser's inbox; it is meant to sit in public page code. */
+/* ---------- suggestions: emailed to the organizer through Web3Forms (web3forms.com) ----------
+   The access key only lets this form email the organizer's inbox; it is meant to sit in public page code. */
 const SUGG_KEY="6ddcec50-47f5-4bf9-905e-ab47c922ba3a";
 const KIND_LABEL={place:"New place",homeschool:"Homeschool program",correction:"Correction",idea:"Idea for the site"};
 const sdlg=$("#sugg");
 function openSugg(){$("#suggForm").hidden=false;$("#sgThanks").hidden=true;$("#suggForm").reset();
-  $("#sgWhere").textContent=SUGG_KEY?"Your suggestion goes straight to the site's organiser. Your email is only used to reply to you.":"Suggestions aren't switched on yet, so this one will be saved in your browser only.";
+  $("#sgWhere").textContent=SUGG_KEY?"Your suggestion goes straight to the site's organizer. Your email is only used to reply to you.":"Suggestions aren't switched on yet, so this one will be saved in your browser only.";
   if(sdlg.showModal)sdlg.showModal();else sdlg.setAttribute("open","");setTimeout(()=>$("#sgName").focus(),50)}
 async function saveSugg(s){
   if(SUGG_KEY){try{const body={access_key:SUGG_KEY,subject:"Free Afternoons suggestion: "+KIND_LABEL[s.kind]+" · "+s.name,from_name:"Free Afternoons",
@@ -1644,7 +1647,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   const s={kind:document.querySelector("input[name=kind]:checked").value,name:$("#sgName").value.trim(),town:$("#sgTown").value.trim(),details:$("#sgDetails").value.trim(),from:$("#sgFrom").value.trim(),email:$("#sgEmail").value.trim(),bot:$("#sgBot").checked,at:new Date().toISOString()};
   const r=await saveSugg(s);btn.disabled=false;btn.textContent="Send";
   if(r==="failed"){$("#sgWhere").textContent="That didn't go through. Check your connection and press Send again.";return}
-  $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organiser once they're switched on.";
+  $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
 $("#footT").innerHTML=`<a href="#" id="footShare">Suggest a place or idea</a> · <a href="#" data-share="1">Please share Free Afternoons with a friend!</a>`+
@@ -1682,6 +1685,12 @@ window.addEventListener("hashchange",tripFromHash);
 $("#banner").hidden=!!store.get("fa.banner.v1",false);
 $("#bannerX").addEventListener("click",()=>{$("#banner").hidden=true;store.set("fa.banner.v1",true)});
 $("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 400+ places in Maine for family adventures, homeschool programs included, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend!"));
+/* ---------- organizer tools (shown only to the organizer; the database checks too) ---------- */
+const orgCtl=x=>`<div class="tsec orgc"><h3>Organizer</h3><p class="note" style="margin:0 0 10px">${x.hidden?"This trip is hidden from everyone except organizers.":"Hide this trip from everyone, remove someone with the × beside their name, or delete a chat message."}</p><button type="button" class="btn" data-orghide="${x.id}" data-h="${x.hidden?0:1}">${x.hidden?"Show this trip again":"Hide this trip"}</button></div>`;
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-orghide]");if(!b||!ORG)return;const hide=b.dataset.h==="1";
+  if(hide&&!confirm("Hide this trip from everyone? The host and people going won't see it. You can show it again later."))return;
+  b.disabled=true;const{error}=await sb.rpc("organizer_hide_trip",{trip:b.dataset.orghide,hide});b.disabled=false;
+  if(error)return toast(sbError(error,"That didn't work. Try again."));toast(hide?"Trip hidden":"Trip showing again");loadTrips()});
 render();renderSocial();loadWx();loadTides();renderAuthBtn();
 if(sb)sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});else{AUTH_READY=true;renderSoon()}
 }
