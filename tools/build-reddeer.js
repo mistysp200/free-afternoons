@@ -53,12 +53,12 @@ function repRe(re, b, n = 1) {
 
 /* ---- head ---- */
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · Central Alberta</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
-rep(`content="400+ places for kids and families across Maine, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places for kids and families around central Alberta, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
+rep(`content="400+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · Central Alberta">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/reddeer/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/reddeer/preview.jpg"`);
 rep(`content="Jordan Pond and the Bubbles in Acadia National Park, Maine"`, `content="Snow-capped Rockies above Abraham Lake, Alberta"`);
-rep(`a planner for family adventures across Maine, made with homeschoolers in mind. Pick a day, time and drive time to see 400+ places`, `a planner for family adventures in central Alberta, around Red Deer, made with home-educators in mind. Pick a day, time and drive time to see ${NP} places`);
+rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see 400+ places`, `a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day, time and drive time to see ${NP} places`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
@@ -72,7 +72,8 @@ repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--b
 rep(`ring="#2c2950"`, `ring="#5e3a6e"`);
 
 /* ---- words on the page ---- */
-rep(`<span class="nplaces">400+</span> places in Maine.`, `<span class="nplaces">${NP}</span> places in central Alberta.`, 2);
+rep(`<span class="nplaces">400+</span> places in Maine for homeschool adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
+rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other home-ed families</b>`);
 rep(`<h1>Plan your Maine adventure(s)</h1>`, `<h1>Plan your Alberta adventure(s)</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest Alberta town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
@@ -89,8 +90,8 @@ rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting
   shareLink("Free Afternoons: adventures around Maine"`,
   `url="https://freeafternoons.org/reddeer/",text="Free Afternoons: adventures waiting all around Red Deer, and friends to go with.";
   shareLink("Free Afternoons: adventures around central Alberta"`);
-rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 400+ places in Maine for family adventures, homeschool programs included,`,
-  `shareLink("Free Afternoons: adventures around central Alberta","Free Afternoons: ${NP} places around Red Deer for family adventures, home-ed programs included,`);
+rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 400+ places in Maine for homeschool field trips and family adventures,`,
+  `shareLink("Free Afternoons: adventures around central Alberta","Free Afternoons: ${NP} places around Red Deer for home-ed field trips and family adventures,`);
 rep(`Free Afternoons is brand new and will get better with more users. Please share it with everyone you know! Thanks, Ryan`,
   `Free Afternoons is brand new to central Alberta and will get better with more families using it. Please share it with everyone you know!` + (RD.contact ? ` Thanks, ${RD.contact}` : ""));
 rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (Central Alberta) suggestion: "`);

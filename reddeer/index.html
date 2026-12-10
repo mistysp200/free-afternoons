@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
-<meta name="description" content="200+ places for kids and families around central Alberta, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta name="description" content="200+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">
 <meta property="og:title" content="Free Afternoons · Central Alberta">
-<meta property="og:description" content="200+ places for kids and families around central Alberta, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta property="og:description" content="200+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:url" content="https://freeafternoons.org/reddeer/">
 <meta property="og:image" content="https://freeafternoons.org/reddeer/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Snow-capped Rockies above Abraham Lake, Alberta">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Free Afternoons: a planner for family adventures in central Alberta, around Red Deer, made with home-educators in mind. Pick a day, time and drive time to see 200+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
+<meta name="claude:search" content="Free Afternoons: a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day, time and drive time to see 200+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
@@ -281,6 +281,10 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .st-likely,.st-check,.st-sched{color:var(--mute);border:1px dashed var(--line)}
 .shrbtns{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 2px}
 .shrbtns .btn{text-decoration:none}
+.tshare{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:12px 0 0;background:var(--soft)}
+.tshare p{margin:2px 0 8px;font-size:14px}
+.tshare .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tshare .btn{text-decoration:none}
 .schedh{margin:18px 2px 8px;padding-top:14px;border-top:1px solid var(--line)}
 .schedh h3{margin:0;font-size:17px}
 .schedh p{margin:2px 0 0;font-size:13px;color:var(--mute)}
@@ -516,7 +520,7 @@ form[hidden]{display:none}
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">200+</span> places in central Alberta.<br>Plan a trip and bring friends old and new.</span></span></div>
+  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">200+</span> places in central Alberta for home-ed adventures.<br>Plan a trip and bring friends old and new.</span></span></div>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
@@ -527,7 +531,7 @@ form[hidden]{display:none}
 
 <section class="hero">
   <div class="hin">
-    <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">200+</span> places in central Alberta.<br>Plan a trip and bring friends old and new.</p></div>
+    <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">200+</span> places in central Alberta for home-ed adventures.<br>Plan a trip and bring friends old and new.</p></div>
     <h1>Plan your Alberta adventure(s)</h1>
     <div class="from"><label for="fromIn">My location</label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your location">
@@ -601,7 +605,7 @@ form[hidden]{display:none}
     <p class="note" id="plAllNote">Anyone signed in can see this trip and join it.</p>
     <fieldset class="pf" id="plVisL" hidden><legend>Who's it for?</legend><div class="visc">
       <label><input type="radio" name="plvis" value="friends"><b>Just my friends</b><span>Only your friends see it. Invite them after posting.</span></label>
-      <label><input type="radio" name="plvis" value="all"><b>Open: meet new families</b><span>Members see the place and time. Names stay private.</span></label>
+      <label><input type="radio" name="plvis" value="all"><b>Open: meet other home-ed families</b><span>Members see the place and time. Names stay private.</span></label>
     </div><p class="auerr" id="plVisErr" role="alert" hidden>Choose who the trip is for.</p></fieldset>
     <div style="display:flex;gap:8px;justify-content:flex-end">
       <button class="btn" type="button" id="plCancel">Cancel</button>
@@ -705,6 +709,7 @@ form[hidden]{display:none}
     <div class="shrbtns">
       <a class="btn sea" id="shrGmail" target="_blank" rel="noopener">Gmail</a>
       <a class="btn" id="shrMail">Email app</a>
+      <a class="btn" id="shrSms">Text message</a>
       <button type="button" class="btn" id="shrCopy">Copy link</button>
     </div>
     <div style="display:flex;justify-content:flex-end"><button class="btn" value="ok">Close</button></div>
@@ -775,6 +780,10 @@ function setTod(t){F.tod=t;const now=new Date(),h=now.getHours()+now.getMinutes(
 /* open on Today/Now from 6am to 5pm (it's for day trips); otherwise on the next afternoon (today's before 6am, tomorrow's from 5pm) */
 {const hr=new Date().getHours();if(hr>=6&&hr<17)setTod("now");else{F.day=ymd(hr<6?today():addDays(today(),1));setTod("pm")}}
 const anyDay=()=>F.day==="any";
+/* "Indoors" set by the rain hint lasts only while the chosen day is rainy */
+let RAININ=false;
+const rainyDay=d=>{if(!WX||d==="any")return false;const i=WX.time.indexOf(d);return i>=0&&WX.precipitation_probability_max[i]>=60};
+function dayChanged(){if(RAININ&&!rainyDay(F.day)){F.setting="any";RAININ=false}}
 
 function status(p){
   if(anyDay())return{k:"any",label:""};
@@ -1146,7 +1155,7 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
       ${p.fl.includes("tide")?`<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>${lt?"Low tide "+esc(lt)+" (NOAA, Portland)":"Low tide matters here. Check a tide table."}</span></li>`:""}
     </ul>
     <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${(host||ORG)&&m.id!==ME.id&&m.id!==x.hostId?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0 0 10px">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see who's going and chat with them.</p>`:""}
-      ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)?` <button type="button" class="btn" data-invite="${x.id}">Invite</button>`:""}<div id="invBox" class="invbox" hidden></div></div>
+      ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)&&!me&&!host?` <button type="button" class="btn" data-invlink="${x.id}">Share</button>`:""}${canInvite(x)&&(me||host)?shareBox(x):""}<div id="invBox" class="invbox" hidden></div></div>
     ${ORG?orgCtl(x):""}<div class="tsec"${me||ORG?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
     <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><button class="btn" type="button" data-ics="${x.id}" aria-haspopup="menu" aria-expanded="false">Add to calendar</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   </div>`}
@@ -1367,10 +1376,11 @@ async function shareLink(subject,text,url,copied){
   const body=text+"\n\n"+url,d=$("#shr");
   $("#shrText").textContent=text+" "+url;
   $("#shrGmail").href="https://mail.google.com/mail/?view=cm&fs=1&su="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  $("#shrSms").href="sms:?&body="+encodeURIComponent(text+" "+url);
   $("#shrMail").href="mailto:?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
   $("#shrCopy").onclick=async()=>{try{await navigator.clipboard.writeText(text+" "+url);d.close();toast(copied)}catch(e){prompt("Copy this link:",url)}};
   if(d.showModal)d.showModal();else d.setAttribute("open","")}
-$("#shr").addEventListener("click",e=>{if(e.target.closest("#shrGmail,#shrMail"))setTimeout(()=>$("#shr").close(),300)});
+$("#shr").addEventListener("click",e=>{if(e.target.closest("#shrGmail,#shrMail,#shrSms"))setTimeout(()=>$("#shr").close(),300)});
 function shareFriendLink(){if(!MYCODE)return;shareLink("Add me as a friend on Free Afternoons","Add me as a friend on Free Afternoons, for planning adventures around central Alberta:",siteURL()+"#friend="+MYCODE,"Friend link copied. Paste it to a friend!")}
 /* opening someone's friend link (or a friends-trip invite): ask, then send them a friend request */
 async function addByLink(code,why){const{data:nm,error}=await sb.rpc("friend_link_name",{link:code});
@@ -1391,9 +1401,13 @@ window.addEventListener("hashchange",friendFromHash);
 /* ---------- invite people to a trip ---------- */
 /* open trips: anyone can share them. Friends trips: only the host, because the link also makes the guest the host's friend */
 const canInvite=x=>!!ME&&(x.vis==="all"||(x.hostId===ME.id&&!!MYCODE));
-function shareTrip(x){const p=placeOf(x.pid),d=parseYmd(x.date);
-  shareLink("Join us at "+p.n+" on "+DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate(),"Join us at "+p.n+" ("+p.t+") on "+DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()+" at "+fmtT(x.time)+". Details and who's going:",
-    siteURL()+"#trip="+x.id+(x.vis==="friends"?"&fr="+MYCODE:""),"Invite link copied. Paste it into a text or email!")}
+function tripMsg(x){const p=placeOf(x.pid),d=parseYmd(x.date);
+  return{subject:"Join us at "+p.n+" on "+DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate(),text:"Join us at "+p.n+" ("+p.t+") on "+DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()+" at "+fmtT(x.time)+". Details and who's going:",
+    url:siteURL()+"#trip="+x.id+(x.vis==="friends"?"&fr="+MYCODE:"")}}
+function shareTrip(x){const m=tripMsg(x);shareLink(m.subject,m.text,m.url,"Invite link copied. Paste it into a text or email.")}
+/* the share box on a trip you're in or hosting: text and email are one tap */
+function shareBox(x){const m=tripMsg(x),fr=invitable(x).length;
+  return`<div class="tshare"><b>Bring friends along</b><p>Send this trip by text or email. They'll see the details and can join.</p><div class="row2"><a class="btn sm sea" href="sms:?&body=${encodeURIComponent(m.text+" "+m.url)}">Text it</a><a class="btn sm" href="mailto:?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}">Email it</a><button type="button" class="btn sm" data-invlink="${x.id}">More ways</button>${fr?`<button type="button" class="btn sm" data-invite="${x.id}">Invite friends here</button>`:""}</div></div>`}
 /* friends who could be invited on the site: not already going; on a friends trip only the host invites */
 function invitable(x){if(!FR_OK||!x.going.includes("You"))return[];if(x.vis==="friends"&&x.hostId!==ME.id)return[];
   const going=new Set(x.members.map(m=>m.id));return[...FR].filter(([id,f])=>f.st==="friend"&&!going.has(id)).map(([id,f])=>({id,name:f.name})).sort((a,b)=>a.name.localeCompare(b.name))}
@@ -1606,10 +1620,10 @@ document.addEventListener("click",e=>{
   else if(d.want)toggleWant(d.want);
   else if(d.rm){removeChip(d.rm);render()}
   else if(d.clearall){const keep={day:F.day,tod:F.tod,s:F.s,e:F.e,sort:F.sort,map:F.map};F=Object.assign({},DEF,keep);$("#q").value="";render()}
-  else if(d.day){F.day=d.day;if(F.tod==="now"&&d.day!==ymd(today()))setTod("pm");render()}
+  else if(d.day){F.day=d.day;if(F.tod==="now"&&d.day!==ymd(today()))setTod("pm");dayChanged();render()}
   else if(d.close){FOPEN=false;renderPlanner();toResults(true)}
   else if(d.cost){F.cost=d.cost;render()}
-  else if(d.set){F.setting=d.set;render()}
+  else if(d.set){F.setting=d.set;RAININ=false;render()}
   else if(d.cleartopics){e.preventDefault();F.topics=[];render()}
   else if(d.top){F.topics=F.topics.includes(d.top)?F.topics.filter(x=>x!==d.top):F.topics.concat(d.top);render()}
   else if(d.type){F.types=F.types.includes(d.type)?F.types.filter(x=>x!==d.type):F.types.concat(d.type);render()}
@@ -1618,10 +1632,10 @@ document.addEventListener("click",e=>{
   else if(d.place||d.dot){if(tdlg.open)tdlg.close();showPlace(d.place||d.dot)}
   else if(d.trip)openTrip(d.trip);
   else if(d.tripclose)tdlg.close();
-  else if(d.hint){F.setting="in";render()}
+  else if(d.hint){F.setting="in";RAININ=true;render()}
   else if(d.cal){CSEL=CSEL===d.cal?null:d.cal;renderCal()}
   else if(d.calback){CSEL=null;renderCal()}
-  else if(d.findday){F.day=d.findday;FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:"smooth"})}
+  else if(d.findday){F.day=d.findday;dayChanged();FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:"smooth"})}
   else if(d.tabbtn)setTab(d.tabbtn);
   else if(d.join)joinTrip(d.join)});
 $("#fbtn").addEventListener("click",()=>{FOPEN=!FOPEN;renderPlanner()});
@@ -1630,7 +1644,7 @@ document.addEventListener("input",e=>{if(e.target.id==="dist"){const v=+e.target
 let qT;
 document.addEventListener("change",e=>{const t=e.target;
   if(t.id==="dist"){F.maxMin=+t.value;render()}
-  else if(t.id==="pickDate"&&t.value){F.day=t.value;render()}
+  else if(t.id==="pickDate"&&t.value){F.day=t.value;dayChanged();render()}
   else if(t.id==="incCheck"){F.incCheck=t.checked;render()}
   else if(t.id==="showSeason"){F.showSeason=t.checked;render()}
   else if(t.dataset.prac){const k=t.dataset.prac;F.prac=t.checked?F.prac.concat(k):F.prac.filter(x=>x!==k);render()}});
@@ -1710,7 +1724,7 @@ async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr
 window.addEventListener("hashchange",tripFromHash);
 $("#banner").hidden=!!store.get("fa.banner.v1",false);
 $("#bannerX").addEventListener("click",()=>{$("#banner").hidden=true;store.set("fa.banner.v1",true)});
-$("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: adventures around central Alberta","Free Afternoons: 200+ places around Red Deer for family adventures, home-ed programs included, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend!"));
+$("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: adventures around central Alberta","Free Afternoons: 200+ places around Red Deer for home-ed field trips and family adventures, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend!"));
 /* ---------- organizer tools (shown only to the organizer; the database checks too) ---------- */
 const orgCtl=x=>`<div class="tsec orgc"><h3>Organizer</h3><p class="note" style="margin:0 0 10px">${x.hidden?"This trip is hidden from everyone except organizers.":"Hide this trip from everyone, remove someone with the × beside their name, or delete a chat message."}</p><button type="button" class="btn" data-orghide="${x.id}" data-h="${x.hidden?0:1}">${x.hidden?"Show this trip again":"Hide this trip"}</button></div>`;
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-orghide]");if(!b||!ORG)return;const hide=b.dataset.h==="1";
