@@ -243,7 +243,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .rtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .qbox{position:relative}
 .qbox svg{position:absolute;left:10px;top:50%;width:16px;height:16px;margin-top:-8px;color:var(--mute);pointer-events:none}
-.qbox input{width:190px;border:1px solid var(--line);border-radius:10px;padding:8px 10px 8px 32px;background:var(--card);font-size:16px;min-height:40px}
+.qbox input{width:280px;border:1px solid var(--line);border-radius:10px;padding:8px 10px 8px 32px;background:var(--card);font-size:16px;min-height:40px}
 .qbox input:focus{outline:2px solid var(--sea2);border-color:var(--sea2)}
 .sel{border:1px solid var(--line);border-radius:10px;padding:7px 8px;background:var(--card);font-size:15px;min-height:40px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;color:var(--ink);font-size:15px}
@@ -304,6 +304,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .det div b{display:block;font-size:13px;color:var(--mute);font-weight:600}
 .det .w{grid-column:1/-1}
 .hsp{background:var(--buoyBg);border-radius:10px;padding:8px 10px}
+.res{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.res ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.res a{font-weight:600}.res a::after{content:" ↗";font-weight:400;opacity:.6}
 .acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
 .empty{padding:20px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px;font-size:15px}
 .phead{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
@@ -969,6 +970,7 @@ function closeBell(){$("#npanel").hidden=true;$("#bell").setAttribute("aria-expa
 function detHTML(p){
   const dest=encodeURIComponent(p.n+", "+p.t+", Alberta"),prac=p.fl.filter(k=>PRAC[k]&&k!=="tide").map(k=>PRAC[k]).concat(p.fl.includes("nodogs")?["No dogs"]:[]);
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}<a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
+  ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   <div><b>Hours</b>${esc(p.hs)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
   <div><b>Cost</b>${esc(p.ct)}</div>${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(p.mi*1.2*1.609)} km by road)</div>`}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}
