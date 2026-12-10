@@ -1130,13 +1130,13 @@ const CHATDRAFT={};let CHATSUB=null,CHATSUBID=null,SENDING=false;
 const linkify=s=>esc(s).replace(/https?:\/\/[^\s<]*[^\s<.,!?;:)]/g,u=>`<a href="${u}" target="_blank" rel="noopener nofollow">${u}</a>`);
 function chatLogHTML(x){if(x.chatErr)return`<p class="chatnone">Messages couldn't load. <button type="button" class="link" data-chatretry="1">Try again</button></p>`;
   if(!x.chat)return`<p class="chatnone">Loading messages…</p>`;
-  if(!x.chat.length)return`<p class="chatnone">No messages yet. Say hello, or share where to meet.</p>`;
+  if(!x.chat.length)return"";
   const host=ME&&x.hostId===ME.id;
   return`<ul class="chatlog" tabindex="0" aria-label="Trip chat messages">${x.chat.map(m=>{const mine=ME&&m.uid===ME.id,name=mine?"You":m.who;return`<li class="cm${mine?" me":""}">${av(name)}<div><div class="bub">${linkify(m.text)}</div><div class="meta"><span>${mine?"You":nmBtn(m.uid,name)} · ${ago(m.at)}</span>${mine||host?`<button type="button" class="link" data-chatdel="${m.id}" aria-label="Delete this message">Delete</button>`:""}</div></div></li>`}).join("")}</ul>`}
 function renderChatLog(x){const box=$("#chatLog");if(!box||TRIP!==x.id)return;box.innerHTML=chatLogHTML(x);const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight}
 function renderChat(x){const box=$("#tripChat");if(!box)return;
   if(!x.going.includes("You")){box.innerHTML=`<p class="chatnone">Tap <b>I'm in!</b> above to read the chat and talk with everyone going.</p>`;return}
-  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><form class="chatf" id="chatForm"><textarea id="chatIn" rows="1" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form><p class="sample">Only people going can read this. Think twice before sharing phone numbers or addresses.</p>`;
+  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going can read this. Think twice before sharing phone numbers or addresses.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="1" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
   renderChatLog(x)}
 function dropChatSub(){if(CHATSUB&&sb)sb.removeChannel(CHATSUB);CHATSUB=null;CHATSUBID=null}
 async function loadChat(id){const x=S.trips.find(t=>t.id===id);if(!x)return;x.chatErr=false;renderChatLog(x);
