@@ -708,7 +708,6 @@ function passes(p,st){
   if(F.q){const hay=(p.n+" "+p.t+" "+p.ed+" "+p.tip+" "+p.ct+" "+p.tp.map(t=>TOP[t]).join(" ")+" "+TYPES[p.ty]).toLowerCase();if(!F.q.toLowerCase().split(/\s+/).filter(Boolean).every(w=>hay.includes(w)))return false}
   if(!HOME.unset&&F.maxMin<ANYMIN&&p.min>F.maxMin&&!(F.q&&F.maxMin===DEF.maxMin))return false;
   if(F.cost==="free"&&!(p.kc===0&&p.ac===0))return false;
-  if(F.cost==="kids5"&&!(p.kc!=null&&p.kc<=5))return false;
   if(F.cost==="kids10"&&!(p.kc!=null&&p.kc<=10))return false;
   if(F.setting!=="any"&&p.s!==F.setting&&p.s!=="both")return false;
   if(F.topics.length&&!F.topics.some(t=>p.tp.includes(t)))return false;
@@ -720,7 +719,7 @@ function passes(p,st){
   return true}
 
 /* ---------- planner: days, time, one Filters sheet ---------- */
-const COST=[["any","Any cost"],["free","Free"],["kids5","Kids $5 or less"],["kids10","Kids $10 or less"]];
+const COST=[["free","Free"],["kids10","Kids $10 or less"],["any","Any cost"]];
 const SET=[["any","Indoors or out"],["in","Indoors"],["out","Outdoors"]];
 const chips=(arr,isOn,attr)=>arr.map(([v,l])=>`<button type="button" class="chip" data-${attr}="${v}" aria-pressed="${isOn(v)}">${esc(l)}</button>`).join("");
 function wxIcon(c){const sun='<circle cx="16" cy="14" r="6" fill="#ffc94a"/>',cloud='<path d="M9 23h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="#dfe8ee" stroke="#8aa3b3" stroke-width=".8"/>';
