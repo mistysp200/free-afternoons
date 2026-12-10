@@ -37,7 +37,7 @@ const switcherJS = `/* ---------- region switcher: tap the logo to change region
 
 const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
 const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.length").call(c); return c.n })();
-const NP = Math.floor(nPlaces / 10) * 10 + "+";
+const NP = (nPlaces >= 200 ? Math.floor(nPlaces / 100) * 100 : Math.floor(nPlaces / 10) * 10) + "+"; /* round hundreds, like Maine's 400+ */
 
 let s = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 function rep(a, b, n = 1) {
@@ -77,7 +77,7 @@ rep(`the site keeps only your nearest Maine town.`, `the site keeps only your ne
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?\(public domain\)\.<\/p>/,
-  ` Logo: a wild rose, Alberta's floral emblem, drawn for this site. Photo: Abraham Lake, by Joli Rumi (<a href="https://commons.wikimedia.org/wiki/File:Abraham_Lake_in_Alberta.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped).</p>`);
+  ` Logo: a prickly wild rose, Alberta's floral emblem, photographed by Jacob W. Frank for the U.S. National Park Service (<a href="https://commons.wikimedia.org/wiki/File:File-Rosa_acicularis-NPS_Jacob_W._Frank_(fe68d63b-1dd8-b71c-07dd-c34e31188901).jpg" rel="noopener">public domain</a>). Photo: Abraham Lake, by Joli Rumi (<a href="https://commons.wikimedia.org/wiki/File:Abraham_Lake_in_Alberta.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped).</p>`);
 rep(`Drive times are straight-line estimates.`, `Drive times are straight-line estimates. Prices are in Canadian dollars.`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of central Alberta.`);
@@ -96,7 +96,7 @@ rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (Central
 
 /* ---- units, time zone, tides ---- */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`);
-rep('(about ${Math.round(p.mi*1.3)} road mile${Math.round(p.mi*1.3)===1?"":"s"})', '(about ${Math.round(p.mi*1.25*1.609)} km by road)');
+rep('(about ${Math.round(p.mi*1.3)} road mile${Math.round(p.mi*1.3)===1?"":"s"})', '(about ${Math.round(p.mi*1.2*1.609)} km by road)');
 rep(`&temperature_unit=fahrenheit&timezone=America%2FNew_York`, `&temperature_unit=celsius&timezone=America%2FEdmonton`, 2);
 rep(`+", Maine")`, `+", Alberta")`, 3);
 rep(`p.t+", Maine",details:`, `p.t+", Alberta",details:`);
@@ -129,6 +129,10 @@ rep(`(Mainers drive)`, `(Albertans drive)`);
 
 /* ---- region switcher: tap the logo ---- */
 rep(switcherHTML("me"), switcherHTML("ab"));
+/* Alberta highways are faster than Maine back roads: about 90 km/h average, 1.2x road detour */
+rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.2/56*60));`);
+rep(`ringMiles=mn=>mn*38/60/1.3;`, `ringMiles=mn=>mn*56/60/1.2;`);
+rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
 
 /* ---- check: nothing Maine-specific left ---- */
 {
@@ -145,5 +149,5 @@ console.log(`reddeer/index.html built: ${nPlaces} places (${NP}), database ${RD.
 /* the menu under the logo; `here` is "me" or "ab". Shared with the Maine page at launch. */
 function switcherHTML(here) {
   const me = here === "me", base = me ? "" : "../";
-  return `<button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now ${me ? "Maine" : "Central Alberta"})"><img class="logo" src="logo.svg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="${base}"${me ? ' aria-current="page"' : ""}><img src="${base}logo.svg" alt="" width="36" height="24">Maine</a><a href="${base}reddeer/"${me ? "" : ' aria-current="page"'}><img src="${base}reddeer/logo.svg" alt="" width="36" height="24">Central Alberta</a></div>`;
+  return `<button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now ${me ? "Maine" : "Central Alberta"})"><img class="logo" src="${me ? "logo.svg" : "logo.jpg"}" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="${base}"${me ? ' aria-current="page"' : ""}><img src="${base}logo.svg" alt="" width="36" height="24">Maine</a><a href="${base}reddeer/"${me ? "" : ' aria-current="page"'}><img src="${base}reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div>`;
 }
