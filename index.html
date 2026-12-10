@@ -537,7 +537,7 @@ form[hidden]{display:none}
     </div>
     <label>Note<textarea id="plNote" rows="2" maxlength="500" placeholder="Join us if you want to! Bring a picnic."></textarea></label>
     <p class="note" id="plAllNote">Anyone signed in can see this trip and join it.</p>
-    <label id="plVisL" hidden>Who can see and join<select id="plVis"><option value="all">Any member</option><option value="friends">Only my friends</option></select></label>
+    <label class="auchk" id="plVisL" hidden><input type="checkbox" id="plVis"><span><b>Restrict to my friends and people I invite</b><br><span class="note" id="plVisN">Anyone signed in can see this trip and join it.</span></span></label>
     <div style="display:flex;gap:8px;justify-content:flex-end">
       <button class="btn" type="button" id="plCancel">Cancel</button>
       <button class="btn pri" type="submit" id="plPost">Post trip</button>
@@ -1362,12 +1362,14 @@ function setTab(t){document.body.dataset.tab=t;document.querySelectorAll("[data-
 /* ---------- plan dialog ---------- */
 const dlg=$("#plan");
 $("#plPlace").innerHTML=PLACES.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<option value="${p.id}">${esc(p.n)} (${esc(p.t)})</option>`).join("");
-function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";$("#plVis").value="all";$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+const visNote=r=>r?"Only your friends can see it. Use Invite to let them know.":"Anyone signed in can see this trip and join it.";
+$("#plVis").addEventListener("change",e=>{$("#plVisN").textContent=visNote(e.target.checked)});
+function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";$("#plVis").checked=false;$("#plVisN").textContent=visNote(false);$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
 $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
-  btn.disabled=true;const{data,error}=await sb.from("trips").insert({place_name:p.n,trip_date:date,trip_time:time,note:$("#plNote").value.trim(),visibility:FR_OK?$("#plVis").value:"all"}).select("id").single();btn.disabled=false;
+  btn.disabled=true;const{data,error}=await sb.from("trips").insert({place_name:p.n,trip_date:date,trip_time:time,note:$("#plNote").value.trim(),visibility:FR_OK&&$("#plVis").checked?"friends":"all"}).select("id").single();btn.disabled=false;
   if(error)return toast(sbError(error,"Your trip didn't post. Try again."));
-  dlg.close();const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();openTrip(data.id);toast(FR_OK&&$("#plVis").value==="friends"?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
+  dlg.close();const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();openTrip(data.id);toast(FR_OK&&$("#plVis").checked?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
 
 /* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */
 const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${fmtH(h)}</option>`;return o};
