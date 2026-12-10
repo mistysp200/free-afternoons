@@ -428,8 +428,13 @@ form[hidden]{display:none}
 .cm.me .meta{justify-content:flex-end}
 .cm .meta .link{font-size:12px}
 .chatnone{color:var(--mute);font-size:14px;margin:0 0 10px}
+.tacts{position:relative}
+.calm{position:absolute;z-index:30;bottom:calc(100% + 6px);left:0;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px;min-width:220px;display:flex;flex-direction:column}
+.calm a,.calm button{all:unset;cursor:pointer;padding:9px 12px;border-radius:8px;font-weight:600;color:var(--ink)}
+.calm a:hover,.calm button:hover,.calm a:focus-visible,.calm button:focus-visible{background:var(--soft)}
+.calm span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .chatf{display:flex;gap:8px;align-items:flex-end;margin-bottom:6px}
-.chatf textarea{flex:1;min-width:0;min-height:44px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
+.chatf textarea{flex:1;min-width:0;min-height:88px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--sea);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100vw - 32px)}
 .toast.on{opacity:1}
 .foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;padding:20px max(3vw,16px) 32px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
@@ -1124,16 +1129,29 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
     <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${host&&m.id!==ME.id?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0 0 10px">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see who's going and chat with them.</p>`:""}
       ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)?` <button type="button" class="btn" data-invite="${x.id}">Invite</button>`:""}<div id="invBox" class="invbox" hidden></div></div>
     <div class="tsec"${me?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
-    <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><button class="btn" type="button" data-ics="${x.id}">Add to calendar</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
+    <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><button class="btn" type="button" data-ics="${x.id}" aria-haspopup="menu" aria-expanded="false">Add to calendar</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   </div>`}
-/* Add to calendar: a 2-hour event file for the phone or computer calendar. Nothing is sent anywhere. */
+/* Add to calendar: pick Google, Outlook, or Apple/other (a 2-hour event file). Nothing is sent anywhere until you pick one. */
+const CAL_TZ="America/New_York";
+function calParts(x){const p=placeOf(x.pid),[hh,mm]=x.time.split(":").map(Number),end=Math.min(hh*60+mm+120,23*60+59),two=n=>String(n).padStart(2,"0"),d=x.date.replace(/-/g,"");
+  return{title:p.n+" (Free Afternoons trip)",where:p.n+", "+p.t+", Maine",details:(x.note?x.note+"\n\n":"")+siteURL()+"#trip="+x.id,
+    s:d+"T"+two(hh)+two(mm)+"00",e:d+"T"+two(Math.floor(end/60))+two(end%60)+"00",
+    si:x.date+"T"+two(hh)+":"+two(mm)+":00",ei:x.date+"T"+two(Math.floor(end/60))+":"+two(end%60)+":00"}}
+function calMenu(x){const c=calParts(x),q=encodeURIComponent;
+  const g="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+q(c.title)+"&dates="+c.s+"/"+c.e+"&ctz="+q(CAL_TZ)+"&details="+q(c.details)+"&location="+q(c.where);
+  const o="https://outlook.live.com/calendar/0/action/compose?subject="+q(c.title)+"&startdt="+q(c.si)+"&enddt="+q(c.ei)+"&body="+q(c.details)+"&location="+q(c.where);
+  return`<div class="calm" id="calMenu" role="menu"><a role="menuitem" href="${g}" target="_blank" rel="noopener">Google Calendar</a><a role="menuitem" href="${o}" target="_blank" rel="noopener">Outlook</a><button type="button" role="menuitem" data-icsfile="${x.id}">Apple Calendar or other<span>Downloads an event file to open</span></button></div>`}
 function icsFor(x){const p=placeOf(x.pid),[y,mo,da]=x.date.split("-"),[hh,mm]=x.time.split(":").map(Number),end=hh*60+mm+120;
   const t=(h,m)=>String(Math.floor(h)).padStart(2,"0")+String(m).padStart(2,"0")+"00",e=s=>String(s).replace(/[\\;,]/g,m=>"\\"+m).replace(/\n/g,"\\n");
   const st=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
   return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Free Afternoons//EN","BEGIN:VEVENT","UID:"+x.id+"@freeafternoons.org","DTSTAMP:"+st,
-    "DTSTART;TZID=America/New_York:"+y+mo+da+"T"+t(hh,mm),"DTEND;TZID=America/New_York:"+y+mo+da+"T"+t(Math.min(23,Math.floor(end/60)),end>=1440?59:end%60),
+    "DTSTART;TZID="+CAL_TZ+":"+y+mo+da+"T"+t(hh,mm),"DTEND;TZID="+CAL_TZ+":"+y+mo+da+"T"+t(Math.min(23,Math.floor(end/60)),end>=1440?59:end%60),
     "SUMMARY:"+e(p.n+" (Free Afternoons trip)"),"LOCATION:"+e(p.n+", "+p.t+", Maine"),"DESCRIPTION:"+e((x.note?x.note+"\n\n":"")+siteURL()+"#trip="+x.id),"END:VEVENT","END:VCALENDAR"].join("\r\n")}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-ics]");if(!b)return;const x=S.trips.find(t=>t.id===b.dataset.ics);if(!x)return;
+document.addEventListener("click",e=>{const open=$("#calMenu"),b=e.target.closest("[data-ics]");
+  if(open&&!e.target.closest("#calMenu")){open.remove();document.querySelectorAll("[data-ics]").forEach(n=>n.setAttribute("aria-expanded","false"));if(b)return}
+  if(open&&e.target.closest("#calMenu a")){setTimeout(()=>open.remove(),100);return}
+  if(b){const x=S.trips.find(t=>t.id===b.dataset.ics);if(!x)return;b.insertAdjacentHTML("afterend",calMenu(x));$("#calMenu").style.left=b.offsetLeft+"px";b.setAttribute("aria-expanded","true");$("#calMenu a").focus();return}
+  const f=e.target.closest("[data-icsfile]");if(!f)return;open.remove();const x=S.trips.find(t=>t.id===f.dataset.icsfile);if(!x)return;
   const u=URL.createObjectURL(new Blob([icsFor(x)],{type:"text/calendar"})),a=document.createElement("a");a.href=u;a.download="free-afternoons-trip.ics";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)});
 /* ---------- trips and who's going, from the database ---------- */
 function sbError(err,fallback){const m=err&&err.message||"";if(err&&err.code==="P0001"&&m)return m;return/too many messages/i.test(m)?"Too many messages. Wait a minute and try again.":/failed to fetch|network/i.test(m)?"Can't reach the server. Check your connection and try again.":fallback}
@@ -1189,7 +1207,7 @@ function chatLogHTML(x){if(x.chatErr)return`<p class="chatnone">Messages couldn'
 function renderChatLog(x){const box=$("#chatLog");if(!box||TRIP!==x.id)return;box.innerHTML=chatLogHTML(x);const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight}
 function renderChat(x){const box=$("#tripChat");if(!box)return;
   if(!x.going.includes("You")){box.innerHTML=`<p class="chatnone">Tap <b>I'm in!</b> above to read the chat and talk with everyone going.</p>`;return}
-  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going can read this. Think twice before sharing phone numbers or addresses.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="1" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
+  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going can read this. Think twice before sharing phone numbers or addresses.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="3" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
   renderChatLog(x)}
 function dropChatSub(){if(CHATSUB&&sb)sb.removeChannel(CHATSUB);CHATSUB=null;CHATSUBID=null}
 async function loadChat(id){const x=S.trips.find(t=>t.id===id);if(!x)return;x.chatErr=false;renderChatLog(x);
