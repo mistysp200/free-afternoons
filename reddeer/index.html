@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
-<meta name="description" content="200+ places in central Alberta. Plan a trip and bring friends old and new.">
+<meta name="description" content="200+ places for kids and families around central Alberta, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">
 <meta property="og:title" content="Free Afternoons · Central Alberta">
-<meta property="og:description" content="200+ places in central Alberta. Plan a trip and bring friends old and new.">
+<meta property="og:description" content="200+ places for kids and families around central Alberta, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:url" content="https://freeafternoons.org/reddeer/">
 <meta property="og:image" content="https://freeafternoons.org/reddeer/preview.jpg">
 <meta property="og:image:width" content="1200">
@@ -544,22 +544,22 @@ form[hidden]{display:none}
 </div>
 
 <nav class="tabs" role="tablist">
-  <button role="tab" data-tabbtn="places" aria-selected="true">Find a trip</button>
-  <button role="tab" data-tabbtn="plans" aria-selected="false">Adventure together!<span class="n" id="nPlan"></span></button>
+  <button role="tab" data-tabbtn="places" aria-selected="true">Places</button>
+  <button role="tab" data-tabbtn="plans" aria-selected="false">Trips<span class="n" id="nPlan"></span></button>
 </nav>
 
 <div class="cols">
   <main id="results">
     <div class="rhead"><div class="rtitle"><h2 id="rh">Places</h2><p id="count"></p></div>
       <div class="rtools">
-        <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Search by name" aria-label="Search places by name, town or topic"></form>
+        <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Search places, towns, topics" aria-label="Search places by name, town or topic"></form>
         <select class="sel" id="sort" aria-label="Sort"><option value="suggested">Suggested</option><option value="dist">Closest</option><option value="cost">Cheapest</option><option value="name">A to Z</option></select>
         <button class="btn" id="mapBtn" type="button" aria-pressed="false">Map</button>
       </div>
     </div>
     <div id="hints"></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
-      <p class="maplegend">Gold dots: open then · Hollow dots: check ahead · Rings: rough drive times from My location · Tap a dot for details</p></div>
+      <p class="maplegend">Gold: open then · Hollow: check ahead · Rings: drive times</p></div>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
   </main>
@@ -582,7 +582,7 @@ form[hidden]{display:none}
 
 <dialog id="plan">
   <form id="planForm">
-    <h3 style="font-size:22px">Awesome choice!</h3>
+    <h3 style="font-size:22px">Plan a trip</h3>
     <label>Place<select id="plPlace"></select></label>
     <div class="two">
       <label>Date<input type="date" id="plDate" required></label>
@@ -644,8 +644,10 @@ form[hidden]{display:none}
     <h3 style="font-size:22px" id="privTitle">Privacy &amp; credits</h3>
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
-      <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. If you use Google, Google knows you signed in here and shares your email address, name and profile picture with our database provider. The site doesn't show your Google name or picture to anyone.</li>
-      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Visitors who aren't signed in see only how many open trips are coming up nearby, not where or when. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you, and opening someone's friend link sends them a request they accept. Find friends searches members by name (you can turn that off in Account) or by exact email address; it shows only names, never email addresses. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone from one or delete a message to keep things safe. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
+      <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. Signing in with Google shares your email, name and photo with our database provider; the site never shows your Google name or photo.</li>
+      <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see only how many are coming up nearby. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time.</li>
+      <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites and cancelled trips show up in your notifications.</li>
+      <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message to keep things safe. Accounts, trips and messages are stored with our database provider, Supabase. Sign-in emails go through an email delivery service.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Alberta town.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
@@ -753,7 +755,7 @@ let HOME=store.get("fa.home.v2",null);
 if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store.get("fa.home.v1",null);HOME=old&&TOWNS[old]?{label:old,ll:TOWNS[old]}:{label:"",ll:[52.27,-113.81],unset:true}}
 let WX=null,TIDES=null,FOPEN=false,SHOWN=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
 /* which filter sections are folded (true = collapsed); like the filters themselves, this resets each visit */
-const FCOL_DEF={show:false,drive:false,cost:false,set:false,topics:true,kind:true,prac:true,also:true};
+const FCOL_DEF={show:false,drive:false,cost:false,set:false,topics:true,kind:true,prac:false,also:true};
 let FCOL=Object.assign({},FCOL_DEF);
 document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.sec;if(!k)return;FCOL[k]=!e.target.open;
   const h=e.target.querySelector(".picked");if(h&&!FCOL[k])h.remove();else if(FCOL[k])renderSheet()},true);
@@ -850,9 +852,9 @@ function renderSheet(){const s=$("#sheet");
     ${sec("drive","How far will you drive?",HOME.unset?`<p class="note" style="margin:0">Choose your location first.</p>`:`<div class="range"><input type="range" id="dist" min="10" max="${ANYMIN}" step="5" value="${F.maxMin}" aria-label="Maximum drive time"><output id="distOut">${F.maxMin>=ANYMIN?"Any distance":"Within "+fmtMin(F.maxMin)}</output></div>`,FCOL.drive?(F.maxMin>=ANYMIN?"any distance":"within "+fmtMin(F.maxMin)):"")}
     ${sec("cost","Cost per child",`<div class="row">${chips(COST,v=>F.cost===v,"cost")}</div>`,F.cost!=="any"?(COST.find(c=>c[0]===F.cost)||[,""])[1]:"")}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set")}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
-    ${sec("topics","Learning topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
+    ${sec("topics","Topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
     ${sec("kind","Kind of place",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
-    ${sec("prac","Practical",`<div class="checks">${Object.entries(PRAC).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
+    ${sec("prac","Amenities",`<div class="checks">${Object.entries(PRAC).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
     ${sec("also","Also show",`<div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div>`,[F.incCheck?"":"hiding places with no listed hours",F.showSeason?"showing out-of-season places":""].filter(Boolean).join(", "))}
   </div>`}
 
@@ -928,7 +930,7 @@ function suggest(p,st,wet,warm){let s=0;
   return s}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups and shows</h3><p>${nSch} more that run on set dates rather than open hours. Open one to see its schedule.</p></div>`:"")+cardHTML(r)}).join("")}
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups and shows</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
 function cardHTML({p,st}){
   const cost=p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc:"Fee varies";
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));

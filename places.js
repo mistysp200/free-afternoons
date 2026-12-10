@@ -453,7 +453,7 @@ const PLACES=[
 {n:"Christian Homeschoolers of Aroostook",same:"Homeschool Facebook groups around Maine"},
 {n:"Aroostook County Homeschoolers (ACH)",same:"Homeschool Facebook groups around Maine"},
 ];
-const TOP={hist:"History",ind:"Wabanaki & Indigenous",art:"Art",eng:"Engineering & physics",geo:"Geology",space:"Space",marine:"Marine science",eco:"Ecology",animals:"Birds & animals",bot:"Botany",ag:"Farms & food",geog:"Geography",civ:"Civics & service",pe:"Phys ed",lit:"Reading",perf:"Music, dance & theater",early:"Little ones"};
+const TOP={hist:"History",ind:"Wabanaki & Indigenous",art:"Art",eng:"Engineering & physics",geo:"Geology",space:"Space",marine:"Marine science",eco:"Ecology",animals:"Birds & animals",bot:"Botany",ag:"Farms & food",geog:"Geography",civ:"Community & helping",pe:"Sports & active play",lit:"Books & stories",perf:"Music, dance & theater",early:"Little ones"};
 const TYPES={museum:"Museum",historic:"Historic site",trail:"Trail & preserve",beach:"State park & beach",farm:"Farm & garden",play:"Playground",swim:"Swimming",skate:"Skating",rec:"Attraction",library:"Library",arts:"Music, dance & theater",lesson:"Classes & lessons",group:"Groups & co-ops",volunteer:"Volunteer"};
 const PRAC={acc:"Wheelchair accessible",stroller:"Stroller friendly",dogs:"Dogs allowed",bath:"Restrooms",picnic:"Picnic spot",freepark:"Free parking",libpass:"Library pass available",tide:"Tide-dependent"};
 const TOWNS={Brunswick:[43.9145,-69.9653],Topsham:[43.9276,-69.9759],Bath:[43.9109,-69.8206],Harpswell:[43.8000,-69.9800],Freeport:[43.8570,-70.1031],Wiscasset:[44.0029,-69.6656],Damariscotta:[44.0329,-69.5189],Augusta:[44.3106,-69.7795],Rockland:[44.1037,-69.1089],Portland:[43.6591,-70.2568]};

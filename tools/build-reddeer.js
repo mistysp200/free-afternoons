@@ -53,7 +53,7 @@ function repRe(re, b, n = 1) {
 
 /* ---- head ---- */
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · Central Alberta</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
-rep(`content="400+ places in Maine. Plan a trip and bring friends old and new."`, `content="${NP} places in central Alberta. Plan a trip and bring friends old and new."`, 2);
+rep(`content="400+ places for kids and families across Maine, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places for kids and families around central Alberta, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · Central Alberta">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/reddeer/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/reddeer/preview.jpg"`);
