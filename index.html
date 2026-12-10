@@ -349,6 +349,12 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 .whol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 10px;padding:0}
 .whol li{display:flex;align-items:center;gap:6px;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 3px;font-size:14px;font-weight:600}
 .whol .av{width:26px;height:26px;font-size:11px}
+.whol .rmv{border:0;background:transparent;color:var(--mute);font-size:17px;line-height:1;width:24px;height:24px;margin:0 -6px 0 0;border-radius:50%;cursor:pointer}
+.whol .rmv:hover{color:var(--ink);background:var(--line)}
+.whol .rmv:focus-visible{outline:3px solid var(--buoy);outline-offset:1px}
+.hostc{margin:12px 0 10px;padding-top:10px;border-top:1px dashed var(--line)}
+.hostc .note{margin-top:6px}
+.hostc .link{font-size:13px}
 .tfacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;font-size:15px}
 .tfacts b{display:block;font-size:13px;color:var(--mute);font-weight:600}
 .tfacts .w{grid-column:1/-1}
@@ -583,7 +589,7 @@ form[hidden]{display:none}
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. If you use Google, Google knows you signed in here and shares your email address, name and profile picture with our database provider. The site doesn't show your Google name or picture to anyone.</li>
-      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. Your friends list is visible only to you. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
+      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town.</li>
       <li><b>To delete your account</b> and everything posted with it, use “Suggest a place or idea” and leave the email you sign in with.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
@@ -1033,7 +1039,10 @@ async function fillTripWx(x){const box=$("#tripWx");if(!box)return;const p=place
     const ss=w.sunset&&w.sunset[i]?new Date(w.sunset[i]):null;
     box.innerHTML=`${wxIcon(w.weather_code[i])}<div><div class="big">${Math.round(w.temperature_2m_max[i])}° / ${Math.round(w.temperature_2m_min[i])}°</div><div class="sm2">${esc(wxWord(w.weather_code[i]))} · ${w.precipitation_probability_max[i]??0}% chance of rain or snow${ss?" · sunset "+fmtH(ss.getHours()+ss.getMinutes()/60):""}</div><div class="sm2">Forecast for ${esc(p.t)}${n>7?", a week or more out, so it may change":""}.</div></div>`}
   catch(e){if(TRIP===x.id)box.innerHTML=`<div class="sm2">The forecast couldn't load here. It shows when the site runs on its own web host.</div>`}}
-function tripHTML(x){const p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
+const REMOVED={};
+const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label class="auchk"><input type="checkbox" data-tvis="${x.id}"${x.vis==="friends"?" checked":""}><span><b>Restrict to my friends and people I invite</b><br><span class="note">${x.vis==="friends"?"Only your friends can see this trip. Anyone already going stays on it.":"Anyone signed in can see this trip and join it."}</span></span></label>${r.length?`<p class="note">Removed: ${r.map(p=>`${esc(p.display_name||"A family")} <button type="button" class="link" data-letback="${p.user_id}">Let back</button>`).join(" · ")}</p>`:""}</div>`};
+async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("trip_removed_people",{trip:id});if(error)return;REMOVED[id]=data||[];if(TRIP===id)refreshTrip()}
+function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
   const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?(h.dawn?"Dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const dest=encodeURIComponent(p.n+", "+p.t+", Maine"),lt=p.fl.includes("tide")?lowTides(x.date):null;
   return`<div class="thd"><div class="k">${x.vis==="all"?"Open trip · all members welcome":"Friends trip"}</div><h2 id="tripTitle">${esc(p.n)}</h2>
@@ -1042,8 +1051,8 @@ function tripHTML(x){const p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includ
   <div class="tbd">
     ${x.note?`<p class="tnote">${esc(x.note)}</p>`:""}
     <div class="tsec"><h3>Weather that day</h3><div class="twx" id="tripWx"></div></div>
-    <div class="tsec"><h3>Who's going (${x.n})</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${esc(m.name)}${frTag(m.id)}</li>`).join("")}</ul>`:""}${!me&&x.n>x.members.length?`<p class="note" style="margin:0 0 10px">${x.members.length?(x.n-x.members.length)+" more going.":x.n===1?"1 family going.":x.n+" families going."} Join to see who${x.members.length?" else":""} is going.</p>`:""}
-      ${ME&&x.hostId===ME.id?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)?` <button type="button" class="btn" data-invite="${x.id}">Invite</button>`:""}<div id="invBox" class="invbox" hidden></div></div>
+    <div class="tsec"><h3>Who's going (${x.n})</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${esc(m.name)}${frTag(m.id)}${host&&m.id!==ME.id?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&x.n>x.members.length?`<p class="note" style="margin:0 0 10px">${x.members.length?(x.n-x.members.length)+" more going.":x.n===1?"1 family going.":x.n+" families going."} Join to see who${x.members.length?" else":""} is going.</p>`:""}
+      ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)?` <button type="button" class="btn" data-invite="${x.id}">Invite</button>`:""}<div id="invBox" class="invbox" hidden></div></div>
     <div class="tsec"><h3>Trip chat</h3><div id="tripChat"></div></div>
     <div class="tsec"><h3>About the place</h3><div class="tfacts">
       <div><b>Hours that day</b>${esc(hrs)}</div><div><b>Cost</b>${esc(p.ct)}</div>
@@ -1070,7 +1079,7 @@ async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;
   /* redraw only when something changed, so a refresh doesn't fold up an open place card */
   const sig=JSON.stringify(S.trips.map(({chat,...x})=>x));
   if(sig!==TRIPSIG){TRIPSIG=sig;render();renderSocial();renderFriends()}else renderSoon();
-  if(tdlg.open&&TRIP){if(S.trips.some(x=>x.id===TRIP))refreshTrip();else{tdlg.close();toast("That trip was cancelled")}}}
+  if(tdlg.open&&TRIP){if(S.trips.some(x=>x.id===TRIP))refreshTrip();else{tdlg.close();toast("That trip is no longer available")}}}
 document.addEventListener("click",e=>{if(e.target.closest("[data-signin]"))askSignIn();else if(e.target.closest("[data-tripsretry]"))loadTrips()});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){loadTrips();loadNotifs()}});
 /* ---------- notifications stored for you in the database (the database writes them when a trip you're going on is cancelled) ---------- */
@@ -1132,7 +1141,7 @@ async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");
   SENDING=true;const{data,error}=await sb.from("trip_messages").insert({trip_id:x.id,body:v}).select("id,user_id,body,created_at").single();SENDING=false;
   if(error)return toast(sbError(error,"Your message didn't send. Try again."));
   delete CHATDRAFT[x.id];const now=$("#chatIn");if(now){now.value="";now.focus()}await addIncoming(x.id,data)}
-function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid)){toast("That trip isn't available");return}TRIP=id;$("#tripBody").innerHTML=tripHTML(x);renderChat(x);
+function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid)){toast("That trip isn't available");return}TRIP=id;$("#tripBody").innerHTML=tripHTML(x);renderChat(x);if(ME&&x.hostId===ME.id)loadRemoved(id);
   if(!tdlg.open){if(tdlg.showModal)tdlg.showModal();else tdlg.setAttribute("open","")}
   try{history.replaceState(null,"","#trip="+id)}catch(e){}fillTripWx(x);syncChat(x)}
 function refreshTrip(){if(!tdlg.open||!TRIP)return;const x=S.trips.find(t=>t.id===TRIP);if(!x)return;const keep=$("#tripWx")?$("#tripWx").innerHTML:"",inp=$("#chatIn"),typing=inp&&document.activeElement===inp,pos=inp&&inp.selectionStart;
@@ -1140,11 +1149,24 @@ function refreshTrip(){if(!tdlg.open||!TRIP)return;const x=S.trips.find(t=>t.id=
   const n=$("#chatIn");if(typing&&n){n.focus();n.setSelectionRange(pos,pos)}}
 tdlg.addEventListener("close",()=>{TRIP=null;dropChatSub();try{history.replaceState(null,"",location.href.split("#")[0])}catch(e){}});
 tdlg.addEventListener("submit",e=>{if(e.target.id==="chatForm"){e.preventDefault();sendChat()}});
+tdlg.addEventListener("change",async e=>{const cb=e.target.closest("[data-tvis]");if(!cb)return;const id=cb.dataset.tvis,vis=cb.checked?"friends":"all";cb.disabled=true;
+  const{error}=await sb.from("trips").update({visibility:vis}).eq("id",id);cb.disabled=false;
+  if(error){cb.checked=!cb.checked;return toast(sbError(error,"Couldn't change that. Try again."))}
+  toast(vis==="friends"?"Now only your friends can see this trip":"Now anyone signed in can see this trip");await loadTrips()});
 tdlg.addEventListener("input",e=>{if(e.target.id==="chatIn"&&TRIP)CHATDRAFT[TRIP]=e.target.value});
 tdlg.addEventListener("keydown",e=>{if(e.target.id==="chatIn"&&e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();sendChat()}});
 tdlg.addEventListener("click",async e=>{
   if(e.target.closest("[data-chatretry]")){if(TRIP)loadChat(TRIP);return}
   const c=e.target.closest("[data-canceltrip]");if(c){cancelTrip(c.dataset.canceltrip);return}
+  const rm=e.target.closest("[data-rmv]");if(rm&&TRIP){const id=TRIP,nm=rm.dataset.rmvn;
+    if(!confirm("Remove "+nm+" from this trip? They won't be able to see it or join it again unless you let them back."))return;
+    rm.disabled=true;const{error}=await sb.rpc("remove_from_trip",{trip:id,person:rm.dataset.rmv});
+    if(error){rm.disabled=false;return toast(sbError(error,"Couldn't remove them. Try again."))}
+    toast(nm+" was removed");await loadTrips();loadRemoved(id);return}
+  const lb=e.target.closest("[data-letback]");if(lb&&TRIP){const id=TRIP;lb.disabled=true;
+    const{error}=await sb.rpc("let_back_on_trip",{trip:id,person:lb.dataset.letback});
+    if(error){lb.disabled=false;return toast(sbError(error,"Couldn't do that. Try again."))}
+    toast("They can see and join this trip again");loadRemoved(id);return}
   const b=e.target.closest("[data-chatdel]");if(!b)return;
   if(!confirm("Delete this message for everyone?"))return;
   const id=+b.dataset.chatdel,x=S.trips.find(t=>t.id===TRIP),{error}=await sb.from("trip_messages").delete().eq("id",id);
