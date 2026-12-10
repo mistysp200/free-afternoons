@@ -92,6 +92,7 @@ a{color:var(--sea2)}
 .whol .frs{font-size:12px;font-weight:500;color:var(--mute);margin-left:2px}
 .invbox{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0 0;background:var(--soft)}
 .invbox .checks{display:grid;gap:4px;margin:4px 0 8px;max-height:180px;overflow:auto}
+.invbox .invall{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;margin:6px 0 2px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .invbox .checks label{display:flex;gap:8px;align-items:center;font-size:14px}
 .invbox .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .nempty{padding:4px 10px 10px;font-size:14px;color:var(--mute);margin:0}
@@ -371,6 +372,7 @@ dialog label.auchk input{flex:none;margin-top:3px}
 .gbtn svg{width:18px;height:18px;flex:none}
 .auor{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
 .auor::before,.auor::after{content:"";flex:1;border-top:1px solid var(--line)}
+.audel{margin:0;font-size:13px}.audel .link{color:var(--mute)}.audel .link:hover{color:var(--ink)}
 .auerr{margin:0;font-size:14px;color:var(--buoy);font-weight:600}
 form[hidden]{display:none}
 .chatlog{display:grid;gap:10px;list-style:none;margin:0 0 10px;padding:2px;max-height:280px;overflow-y:auto}
@@ -580,6 +582,7 @@ form[hidden]{display:none}
     <p class="note" id="auAcctNote"></p>
     <label>Name other members see<input id="auName" required maxlength="40" autocomplete="off" placeholder="e.g. The Smith family"></label>
     <p class="auerr" id="auNameErr" role="alert" hidden></p>
+    <p class="audel" id="auDelP"><button class="link" type="button" id="auDel">Delete my account</button></p>
     <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><button class="btn" type="button" id="auSignOut">Sign out</button><span style="display:flex;gap:8px"><button class="btn" type="button" id="auClose">Close</button><button class="btn pri" type="submit" id="auSave">Save name</button></span></div>
   </form>
 </dialog>
@@ -589,9 +592,9 @@ form[hidden]{display:none}
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. If you use Google, Google knows you signed in here and shares your email address, name and profile picture with our database provider. The site doesn't show your Google name or picture to anyone.</li>
-      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
+      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you, and opening someone's friend link sends them a request they accept. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town.</li>
-      <li><b>To delete your account</b> and everything posted with it, use “Suggest a place or idea” and leave the email you sign in with.</li>
+      <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
       <li><b>Weather, tides, the map, the sign-in code library and most fonts</b> load straight into your browser from Open-Meteo, NOAA, OpenStreetMap, jsDelivr and Google Fonts. Google's sign-in button loads from Google only when you open the sign-in box. These services see an ordinary web request, as with any website.</li>
       <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
@@ -1234,13 +1237,15 @@ async function shareLink(subject,text,url,copied){
   if(d.showModal)d.showModal();else d.setAttribute("open","")}
 $("#shr").addEventListener("click",e=>{if(e.target.closest("#shrGmail,#shrMail"))setTimeout(()=>$("#shr").close(),300)});
 function shareFriendLink(){if(!MYCODE)return;shareLink("Add me as a friend on Free Afternoons","Add me as a friend on Free Afternoons, for planning day trips around Maine:",siteURL()+"#friend="+MYCODE,"Friend link copied. Paste it to a friend!")}
-/* opening someone's friend link (or a friends-trip invite): ask, then become friends */
+/* opening someone's friend link (or a friends-trip invite): ask, then send them a friend request */
 async function addByLink(code,why){const{data:nm,error}=await sb.rpc("friend_link_name",{link:code});
   if(error||!nm){toast(error&&!/function|schema/i.test(error.message||"")?sbError(error,"That friend link didn't work."):"That friend link no longer works. Ask for a new one.");return false}
-  if(!confirm("Add "+nm+" as a friend"+(why||"")+"? Friends see each other's friends-only trips."))return false;
-  const r=await sb.rpc("use_friend_link",{link:code});
+  if(!confirm("Send "+nm+" a friend request"+(why||"")+"? Once they accept, you'll see each other's friends-only trips."))return false;
+  const r=await sb.rpc("request_by_friend_link",{link:code});
   if(r.error){toast(sbError(r.error,"That didn't work. Try again."));return false}
-  toast("You and "+nm+" are now friends");await loadFriends();return true}
+  await loadFriends();
+  if(r.data==="friends"){toast("You and "+nm+" are now friends");return true}
+  toast("Friend request sent to "+nm+(why?". You'll see the trip once they accept.":". You'll be friends once they accept."));return false}
 async function friendFromHash(){const m=location.hash.match(/^#friend=(\w+)$/);if(!m||!AUTH_READY)return;
   if(!ME)return askSignIn("Sign in to add your friend.",friendFromHash);
   try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}
@@ -1260,13 +1265,15 @@ function invitable(x){if(!FR_OK||!x.going.includes("You"))return[];if(x.vis==="f
 function openInvite(id){const x=S.trips.find(t=>t.id===id),box=$("#invBox");if(!x||!box)return;
   const fr=invitable(x);if(!fr.length){shareTrip(x);return}
   if(!box.hidden){box.hidden=true;return}
-  box.innerHTML=`<b style="font-size:14px">Invite friends</b><div class="checks">${fr.map(f=>`<label><input type="checkbox" value="${f.id}"> ${esc(f.name)}</label>`).join("")}</div>
+  box.innerHTML=`<b style="font-size:14px">Invite friends</b>${fr.length>1?`<label class="invall"><input type="checkbox" data-invall="1"> All my friends (${fr.length})</label>`:""}<div class="checks">${fr.map(f=>`<label><input type="checkbox" value="${f.id}"> ${esc(f.name)}</label>`).join("")}</div>
     <div class="row2"><button type="button" class="btn sm sea" data-invsend="${x.id}">Send invites</button><button type="button" class="link" data-invlink="${x.id}">Or share a link</button></div>
     <p class="note" style="margin:6px 0 0">They'll see your invite in their notifications here.</p>`;box.hidden=false}
 async function sendInvites(id){const box=$("#invBox"),ids=[...box.querySelectorAll("input:checked")].map(i=>i.value);if(!ids.length)return toast("Tick the friends to invite");
   const{data:n,error}=await sb.rpc("invite_friends",{trip:id,friends:ids});
   if(error)return toast(sbError(error,"Invites didn't send. Try again."));
   box.hidden=true;toast(n?"Invited "+n+(n===1?" friend":" friends"):"They've already been invited")}
+tdlg.addEventListener("change",e=>{const box=$("#invBox");if(!box||!box.contains(e.target))return;const all=box.querySelector("[data-invall]");if(!all)return;const cs=[...box.querySelectorAll(".checks input")];
+  if(e.target===all)cs.forEach(c=>c.checked=all.checked);else{all.checked=cs.every(c=>c.checked);all.indeterminate=!all.checked&&cs.some(c=>c.checked)}});
 tdlg.addEventListener("click",e=>{const b=e.target.closest("[data-invite],[data-invsend],[data-invlink]");if(!b)return;const d=b.dataset;
   if(d.invite)openInvite(d.invite);else if(d.invsend)sendInvites(d.invsend);else{const x=S.trips.find(t=>t.id===d.invlink);if(x)shareTrip(x)}});
 
@@ -1279,7 +1286,7 @@ function askSignIn(why,after){if(!sb){toast("Sign-in isn't available right now. 
   AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();syncGoogleBtn();$("#auAddr").focus()}
 function openAccount(first){$("#auAcctH").textContent=first?"What should we call you?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
-  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";authStep("auAcct");showAuth()}
+  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";authStep("auAcct");showAuth()}
 function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:"Sign in";$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
@@ -1302,6 +1309,11 @@ $("#auAcct").addEventListener("submit",async e=>{e.preventDefault();const name=$
   const{error}=await sb.from("profiles").update({display_name:name}).eq("id",ME.id);btn.disabled=false;
   if(error){authMsg("#auNameErr",sbError(error,"Couldn't save that name. Try again."));return}
   ME.name=name;adlg.close();await loadTrips();toast("Thanks, "+name);runAfterSignIn()});
+$("#auDel").addEventListener("click",async()=>{if(!ME)return;
+  if(!confirm("Delete your account?\n\nThis permanently removes your name, your friends list, the trips you host (anyone going is told they're cancelled), your place on other trips and your chat messages.\n\nThis can't be undone."))return;
+  const b=$("#auDel");b.disabled=true;const{error}=await sb.rpc("delete_my_account");b.disabled=false;
+  if(error)return toast(sbError(error,"Couldn't delete your account. Try again, or use Suggest a place or idea to ask."));
+  adlg.close();await sb.auth.signOut({scope:"local"});toast("Your account was deleted")});
 $("#auSignOut").addEventListener("click",async()=>{adlg.close();await sb.auth.signOut({scope:"local"});toast("You're signed out")});
 function runAfterSignIn(){const f=AFTER_SIGNIN;AFTER_SIGNIN=null;if(f)f()}
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
@@ -1386,12 +1398,12 @@ const dlg=$("#plan");
 $("#plPlace").innerHTML=PLACES.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<option value="${p.id}">${esc(p.n)} (${esc(p.t)})</option>`).join("");
 const visNote=r=>r?"Only your friends can see it. Use Invite to let them know.":"Anyone signed in can see this trip and join it.";
 $("#plVis").addEventListener("change",e=>{$("#plVisN").textContent=visNote(e.target.checked)});
-function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";$("#plVis").checked=false;$("#plVisN").textContent=visNote(false);$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";$("#plVis").checked=true;$("#plVisN").textContent=visNote(true);$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
 $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
   btn.disabled=true;const{data,error}=await sb.from("trips").insert({place_name:p.n,trip_date:date,trip_time:time,note:$("#plNote").value.trim(),visibility:FR_OK&&$("#plVis").checked?"friends":"all"}).select("id").single();btn.disabled=false;
   if(error)return toast(sbError(error,"Your trip didn't post. Try again."));
-  dlg.close();const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();openTrip(data.id);toast(FR_OK&&$("#plVis").checked?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
+  dlg.close();const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();openTrip(data.id);const nt=S.trips.find(t=>t.id===data.id),inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(inv?"Trip posted. Choose who to invite":FR_OK&&$("#plVis").checked?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
 
 /* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */
 const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${fmtH(h)}</option>`;return o};
