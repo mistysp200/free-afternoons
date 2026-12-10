@@ -1619,6 +1619,8 @@ document.addEventListener("change",e=>{const t=e.target;
   else if(t.id==="incCheck"){F.incCheck=t.checked;render()}
   else if(t.id==="showSeason"){F.showSeason=t.checked;render()}
   else if(t.dataset.prac){const k=t.dataset.prac;F.prac=t.checked?F.prac.concat(k):F.prac.filter(x=>x!==k);render()}});
+/* the date input is invisible over "Other date"; desktop browsers only open it from its own icon, so open the calendar on any click */
+document.addEventListener("click",e=>{const o=e.target.closest(".dc.other");const i=o&&o.querySelector("#pickDate");if(i&&typeof i.showPicker==="function"){e.preventDefault();try{i.showPicker()}catch(_){i.focus()}}});
 $("#q").addEventListener("input",e=>{clearTimeout(qT);qT=setTimeout(()=>{F.q=e.target.value.trim();render()},200)});
 $("#sform").addEventListener("submit",e=>{e.preventDefault();clearTimeout(qT);F.q=$("#q").value.trim();render();$("#q").blur()});
 $("#todSel").addEventListener("change",e=>{setTod(e.target.value);render()});
