@@ -285,6 +285,14 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .shrbtns{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 2px}
 .shrbtns .btn{text-decoration:none}
 .tshare{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:12px 0 0;background:var(--soft)}
+.pdone{padding:18px}
+.pdone h3{font-size:22px;margin:0 0 4px}
+.pdone .when{margin:0;color:var(--mute);font-size:15px}
+.pdone .tshare{padding:16px;margin:16px 0}
+.pdone .tshare b{font-size:18px}
+.pdone .tshare p{font-size:15px}
+.pdone .tshare .btn{font-size:16px;padding:10px 16px}
+.pdone .acts{display:flex;gap:8px;justify-content:flex-end}
 .tshare p{margin:2px 0 8px;font-size:14px}
 .tshare .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .tshare .btn{text-decoration:none}
@@ -442,6 +450,19 @@ form[hidden]{display:none}
 .cm .meta .link{font-size:12px}
 .chatnone{color:var(--mute);font-size:14px;margin:0 0 10px}
 .tacts{position:relative}
+.tacts.top{padding:12px 20px 0;gap:6px}
+.tacts.top .calm{bottom:auto;top:calc(100% + 6px)}
+.tjoin{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tjoin .tin{font-weight:700;color:var(--sea2,var(--ink))}
+.tjoin .link{font-size:14px}
+.thost{border-top:1px dashed var(--line);padding-top:10px}
+.thost summary{cursor:pointer;font-weight:600;color:var(--mute);font-size:14px}
+.thost .hostc{border-top:0;margin:8px 0}
+.thost .row2{display:flex;gap:8px;flex-wrap:wrap}
+.tshare.mini{padding:8px 10px}
+.tshare.mini p{display:none}
+.tshare.mini b{font-size:14px;margin-right:4px}
+.tshare.mini .row2{display:inline-flex}
 .calm{position:absolute;z-index:30;bottom:calc(100% + 6px);left:0;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px;min-width:220px;display:flex;flex-direction:column}
 .calm a,.calm button{all:unset;cursor:pointer;padding:9px 12px;border-radius:8px;font-weight:600;color:var(--ink)}
 .calm a:hover,.calm button:hover,.calm a:focus-visible,.calm button:focus-visible{background:var(--soft)}
@@ -595,6 +616,7 @@ form[hidden]{display:none}
 </footer>
 
 <dialog id="plan">
+  <div class="pdone" id="plDone" hidden></div>
   <form id="planForm">
     <h3 style="font-size:22px">Plan a trip</h3>
     <label>Place<select id="plPlace"></select></label>
@@ -610,7 +632,7 @@ form[hidden]{display:none}
     <fieldset class="pf" id="plVisL" hidden><legend>Who's it for?</legend><div class="visc">
       <label><input type="radio" name="plvis" value="friends"><b>Just my friends</b><span>Only your friends see it. Invite them after posting.</span></label>
       <label><input type="radio" name="plvis" value="all"><b>Open: meet other home-ed families</b><span>Members see the place and time. Names stay private.</span></label>
-      <label id="plPrivL"><input type="radio" name="plvis" value="private"><b>Just us</b><span>Only you see it. Open it up to others any time.</span></label>
+      <label id="plPrivL"><input type="radio" name="plvis" value="private"><b>Just my family</b><span>Only you see it. Open it up to others any time.</span></label>
     </div><p class="auerr" id="plVisErr" role="alert" hidden>Choose who the trip is for.</p></fieldset>
     <div style="display:flex;gap:8px;justify-content:flex-end">
       <button class="btn" type="button" id="plCancel">Cancel</button>
@@ -1072,7 +1094,7 @@ const S={trips:[]};
 const ago=ts=>{const m=Math.round((Date.now()-ts)/6e4);return m<1?"just now":m<60?m+" min ago":m<1440?Math.round(m/60)+" hr ago":Math.round(m/1440)+" d ago"};
 const av=w=>`<span class="av" style="background:${FRIENDS[w]||"#53656f"}" title="${esc(w)}">${esc(w.replace(/^The /,"")[0])}</span>`;
 const placeOf=id=>PLACES.find(p=>p.id===(SAMEAS[id]||id));
-const joinBtn=x=>{const me=x.going.includes("You");if(ME&&x.hostId===ME.id)return`<span class="ind">Your trip</span>`;return`<button type="button" class="btn sm${me?" in":""}" data-join="${x.id}">${me?"You're in ✓":"I'm in!"}</button>`};
+const joinBtn=x=>{const me=x.going.includes("You");if(ME&&x.hostId===ME.id)return`<span class="ind">Your trip</span>`;return`<button type="button" class="btn sm${me?" in":""}" data-join="${x.id}">${me?"You're in ✓":"I'm in"}</button>`};
 const going=x=>`<div class="go">${x.going.slice(0,4).map(av).join("")}<span class="cnt">${x.n} going</span>${joinBtn(x)}</div>`;
 function inLine(list){if(!list||!list.length)return"";const mine=list.includes("You"),n=mine?["You"].concat(list.filter(x=>x!=="You")):list;
   if(n.length===1)return mine?"":esc(n[0])+" is in";const shown=n.length>3?n.slice(0,2).concat([(n.length-2)+" others"]):n;return esc(shown.slice(0,-1).join(", "))+" and "+esc(shown[shown.length-1])+" are in"}
@@ -1091,7 +1113,7 @@ const near=(ll,r)=>!ll||HOME.unset||miles(HOME.ll,ll)<=r;
 const inView=x=>isFr(x)||near((placeOf(x.pid)||{}).ll,TRIP_RADIUS);
 const frTrip=x=>isFr(x)||(x.members||[]).some(m=>isFriend(m.id));
 const inPlan=x=>TV==="friends"&&FR_OK?frTrip(x):inView(x);
-document.addEventListener("click",e=>{if(e.target.closest("[data-soonall]")){SOON_ALL=!SOON_ALL;renderSoon()}const o=e.target.closest("[data-cardopen]");if(o){e.stopPropagation();const c=document.getElementById(o.dataset.cardopen),d=c&&c.querySelector(".det");if(d&&!d.hidden){c.querySelector(".det .ptrips")?.scrollIntoView({behavior:"smooth",block:"center"})}else openCard(o.dataset.cardopen,false)}});
+document.addEventListener("click",e=>{if(e.target.closest("[data-soonall]")){SOON_ALL=!SOON_ALL;renderSoon()}if(e.target.closest("[data-soonlater]")){SOON_LATER=!SOON_LATER;renderSoon()}const o=e.target.closest("[data-cardopen]");if(o){e.stopPropagation();const c=document.getElementById(o.dataset.cardopen),d=c&&c.querySelector(".det");if(d&&!d.hidden){c.querySelector(".det .ptrips")?.scrollIntoView({behavior:"smooth",block:"center"})}else openCard(o.dataset.cardopen,false)}});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tv]");if(!b)return;TV=b.dataset.tv==="friends"?"friends":"all";store.set("fa.tv.v1",TV);renderSoon();renderCal()});
 
 const AGEL={"0-4":[0,4],"5-8":[5,8],"9-12":[9,12],"13+":[13,99]};
@@ -1099,10 +1121,12 @@ function agesText(a){if(!a||!a.length)return"All ages";const r=a.map(k=>AGEL[k])
   return"Ages "+out.map(([lo,hi])=>hi>=99?lo+"+":lo+"–"+hi).join(", ")}
 function tripRow(x,showDate){const p=placeOf(x.pid),d=parseYmd(x.date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow";
   const tm=showDate?`${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(x.time)}</span>`:fmtT(x.time);
-  return`<div class="trip${x.going.includes("You")?" mine":""}"><div class="tm">${tm}</div><div><button class="link" type="button" data-trip="${x.id}">${esc(p?p.n:"Place")}</button><div class="sub">${x.host?esc(x.host)+(x.vis==="all"?" · open to all":""):x.vis==="all"?"Open to all members":"Friends trip"} · ${agesText(x.ages)}${x.note?" · "+esc(x.note):""}</div>${going(x)}</div></div>`}
+  return`<div class="trip${x.going.includes("You")?" mine":""}"><div class="tm">${tm}</div><div><button class="link" type="button" data-trip="${x.id}">${esc(p?p.n:"Place")}</button><div class="sub">${x.host?esc(x.host)+(x.vis==="all"?" · open to all":""):x.vis==="all"?"Open to all members":"Friends trip"}${x.rule?" · "+{weekly:"weekly",biweekly:"every 2 weeks",monthly:"monthly"}[x.rule]:""} · ${agesText(x.ages)}${x.note?" · "+esc(x.note.length>70?x.note.slice(0,68).trim()+"…":x.note):""}</div>${going(x)}</div></div>`}
 
 /* ---------- next 5 days, above the calendar ---------- */
-const SOON_DAYS=5,SOON_MAX=6;let SOON_ALL=false;
+const SOON_DAYS=5,SOON_MAX=6;let SOON_ALL=false,SOON_LATER=false;
+/* a repeating trip counts once: its next date stands for the whole series */
+const tripKey=x=>x.series||x.id,oncePer=l=>{const seen=new Set();return l.filter(x=>{const k=tripKey(x);if(seen.has(k))return false;seen.add(k);return true})};
 /* trips you'd most want to see: yours, then friends', then places on your Want to go list, then everyone else nearby */
 const tripRank=x=>x.host==="You"||x.going.includes("You")?0:frTrip(x)?1:WANT.has((placeOf(x.pid)||{}).n)?2:3;
 /* trips at one place on one day show as a single row */
@@ -1117,15 +1141,15 @@ async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HO
   const{data,error}=await sb.rpc("open_trip_count",{places:names,days:7});if(ME||key!==OPENKEY)return;OPENN=error?null:data;const el=$("#openCount");if(el)el.innerHTML=openCountText()}
 function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
   if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Plan together</h3><p class="howto">Pick a place, post a trip, and invite other families along.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
-  const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),later=up.length-list.length,all=upTrips().length;
+  const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),soonS=new Set(list.map(x=>x.series).filter(Boolean)),laterL=oncePer(up.filter(x=>parseYmd(x.date)>lim&&!soonS.has(x.series))),later=laterL.length,all=upTrips().length,nUp=oncePer(up).length;
   let h=`<h3>Next ${SOON_DAYS} days</h3>`;
   if(list.length){const gs=groupTrips(list),keep=SOON_ALL||gs.length<=SOON_MAX?gs:gs.slice().sort((a,b)=>Math.min(...a.map(tripRank))-Math.min(...b.map(tripRank))||(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time)).slice(0,SOON_MAX).sort((a,b)=>(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time));
     h+=keep.map(groupRow).join("");if(gs.length>SOON_MAX)h+=`<p class="pempty">${SOON_ALL?"":"Showing the "+SOON_MAX+" most relevant. "}<button class="link" type="button" data-soonall="1">${SOON_ALL?"Show fewer":"See all "+gs.length}</button></p>`}
   else h+=`${all?"":`<p class="howto">Pick a place, post a trip, and invite other families along.</p>`}<p class="pempty">${TV==="friends"?"No friends' trips in the next "+SOON_DAYS+" days.":"No trips in the next "+SOON_DAYS+" days."} Find a place and choose <b>Plan a trip here</b>.${TV==="friends"&&all>up.length?` <button class="link" type="button" data-tv="all">See everyone's trips</button>`:""}</p>`;
-  if(later)h+=`<p class="pempty">${later} more later on. Dots on the calendar mark them.</p>`;
+  if(later)h+=`<p class="pempty"><button class="link" type="button" data-soonlater="1" aria-expanded="${SOON_LATER}">${SOON_LATER?"Hide later trips":later+" more later on"}</button></p>`+(SOON_LATER?laterL.map(x=>groupRow([x])).join(""):"");
   $("#soon").innerHTML=h;
-  $("#nPlan").textContent=up.length||"";
-  $("#planSub").textContent=up.length+" trip"+(up.length===1?"":"s")+" coming up"+(TV==="friends"&&FR_OK?" with friends":HOME.unset?"":" within 160 km")}
+  $("#nPlan").textContent=nUp||"";
+  $("#planSub").textContent=nUp+" trip"+(nUp===1?"":"s")+" coming up"+(TV==="friends"&&FR_OK?" with friends":HOME.unset?"":" within 160 km")}
 
 /* ---------- trip page ---------- */
 const tdlg=$("#tripd"),WXP={};let TRIP=null;
@@ -1133,37 +1157,40 @@ async function placeWx(p){if(WXP[p.id])return WXP[p.id];
   const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.ll[0]}&longitude=${p.ll[1]}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunset&temperature_unit=celsius&timezone=America%2FEdmonton&forecast_days=16`);WXP[p.id]=j.daily;return j.daily}
 async function fillTripWx(x){const box=$("#tripWx");if(!box)return;const p=placeOf(x.pid),d=parseYmd(x.date),n=Math.round((d-today())/864e5);
   const wl=t=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17.5h10a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.6-1A4 4 0 0 0 7 17.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="mu">${t}</span>`;
-  if(n<0){box.innerHTML=wl("This trip has already happened.");return}
-  if(n>15){box.innerHTML=wl("Forecast opens about two weeks before the trip.");return}
-  box.innerHTML=wl("Loading the forecast…");
+  /* the forecast line shows only when there is a forecast: not for past trips, ones more than ~2 weeks out, or when it can't load */
+  box.hidden=true;box.innerHTML="";
+  if(n<0||n>15)return;
   try{const w=await placeWx(p),i=w.time.indexOf(x.date);if(TRIP!==x.id)return;if(i<0)throw 0;
     const ss=w.sunset&&w.sunset[i]?new Date(w.sunset[i]):null;
-    const pp=w.precipitation_probability_max[i]??0;
+    const pp=w.precipitation_probability_max[i]??0;box.hidden=false;
     box.innerHTML=`${wxIcon(w.weather_code[i])}<span><b>${Math.round(w.temperature_2m_max[i])}° / ${Math.round(w.temperature_2m_min[i])}°</b> · ${esc(wxWord(w.weather_code[i]))}${pp>=20?" · "+pp+"% chance of "+((c=>c>=71&&c<=77||c===85||c===86)(w.weather_code[i])?"snow":"rain"):""}${ss?" · sunset "+fmtH(ss.getHours()+ss.getMinutes()/60):""}${n>7?` <span class="mu">(early forecast)</span>`:""}</span>`}
-  catch(e){if(TRIP===x.id)box.innerHTML=wl("The forecast couldn't load right now.")}}
+  catch(e){}}
 const REMOVED={};
-const VISOPT=[["all","Open to all members"],["friends","My friends and people I invite"],["private","Just us"]];
+const VISOPT=[["all","Open to all members"],["friends","My friends and people I invite"],["private","Just my family"]];
 const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label class="hvis"><b>Who can see it${x.series?" (all upcoming dates)":""}</b><select data-tvis="${x.id}">${VISOPT.filter(o=>o[0]!=="private"||SERIES_OK).map(o=>`<option value="${o[0]}"${x.vis===o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label><span class="note">${x.vis==="friends"?"Only your friends can see this trip. Anyone already going stays on it.":x.vis==="private"?"Only you can see this trip.":"Anyone signed in can see this trip and join it."}</span>${r.length?`<p class="note">Removed: ${r.map(p=>`${esc(p.display_name||"A family")} <button type="button" class="link" data-letback="${p.user_id}">Let back</button>`).join(" · ")}</p>`:""}</div>`};
 async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("trip_removed_people",{trip:id});if(error)return;REMOVED[id]=data||[];if(TRIP===id)refreshTrip()}
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
   const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const dest=encodeURIComponent(p.n+", "+p.t+", Alberta"),lt=p.fl.includes("tide")?lowTides(x.date):null;
-  return`<div class="thd"><div class="k">${x.hidden?"Hidden · ":""}${x.vis==="all"?"Open trip":x.vis==="private"?"Just you":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
-    <div class="when2">${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} · ${fmtT(x.time)}</div>${x.rule?`<div class="rep">${esc(repLabel(x.rule,d))}</div>`:""}<div class="host">${x.host?"Hosted by "+esc(x.host)+" · ":""}${esc(p.t)}</div>
+  const sub=[esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())+" · "+fmtT(x.time)].concat(x.rule?[esc(repLabel(x.rule,d))]:[]).join(" · ");
+  const join=host?"":x.series&&FOLLOW.has(x.series)?`<span class="tin">You go every time ✓</span><button type="button" class="link" data-unfollow="${x.series}">Stop</button>`:me?`<span class="tin">You're in ✓</span><button type="button" class="link" data-join="${x.id}">Drop out</button>`:`<button type="button" class="btn pri" data-join="${x.id}">I'm in</button>${x.series&&x.vis!=="private"?`<button type="button" class="btn" data-follow="${x.series}">Every time</button>`:""}`;
+  const icon=(d2)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d2}</svg>`;
+  return`<div class="thd"><div class="k">${x.hidden?"Hidden · ":""}${x.vis==="all"?"Open trip":x.vis==="private"?"Just your family":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
+    <div class="when2">${sub}</div><div class="host">${x.host?"Hosted by "+esc(x.host)+" · ":""}${esc(p.t)}</div>
     <button class="x" type="button" data-tripclose="1" aria-label="Close">×</button></div>
+  <div class="tacts top"><button class="btn sm" type="button" data-place="${p.id}">Place details</button><button class="btn sm" type="button" data-ics="${x.id}" aria-haspopup="menu" aria-expanded="false">Add to calendar</button><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn sm" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   <div class="tbd">
+    ${join?`<div class="tjoin">${join}</div>`:""}
     ${x.note?`<p class="tnote">${esc(x.note)}</p>`:""}
     <ul class="tinfo">
-      <li id="tripWx" class="twx2"></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>${esc(hrs)} · ${esc(p.ct)}</span></li>
-      ${HOME.unset?"":`<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16v-4l2-5h10l2 5v4M5 16h14M5 16v2.5M19 16v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="13.5" r="1" fill="currentColor"/><circle cx="16" cy="13.5" r="1" fill="currentColor"/></svg><span>${fmtMin(p.min)} from ${esc(HOME.label)}</span></li>`}
-      ${p.pk?`<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="4.5" width="15" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 16.5v-9h2.8a2.6 2.6 0 0 1 0 5.2H10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="mu">${esc(p.pk)}</span></li>`:""}
-      ${p.fl.includes("tide")?`<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>${lt?"Low tide "+esc(lt)+" (NOAA, Portland)":"Low tide matters here. Check a tide table."}</span></li>`:""}
+      <li id="tripWx" class="twx2" hidden></li>
+      <li>${icon(`<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${esc(hrs)} · ${esc(p.ct)}${HOME.unset?"":" · "+fmtMin(p.min)+" away"}</span></li>
+      ${p.fl.includes("tide")?`<li>${icon(`<path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${lt?"Low tide "+esc(lt):"Low tide matters here. Check a tide table."}</span></li>`:""}
     </ul>
-    <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${(host||ORG)&&m.id!==ME.id&&m.id!==x.hostId?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0 0 10px">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see who's going and chat with them.</p>`:""}
-      ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel ${x.series?"this date":"this trip"}</button>${x.series?` <button type="button" class="btn" data-cancelseries="${x.series}">Cancel all dates</button>`:""}`:x.series&&FOLLOW.has(x.series)?`<button type="button" class="btn in" data-unfollow="${x.series}">You go every time ✓ (tap to stop)</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>${x.series&&x.vis!=="private"?` <button type="button" class="btn" data-follow="${x.series}">Every time</button>`:""}`}${canInvite(x)&&!me&&!host?` <button type="button" class="btn" data-invlink="${x.id}">Share</button>`:""}${canInvite(x)&&(me||host)?shareBox(x):""}<div id="invBox" class="invbox" hidden></div></div>
-    ${ORG?orgCtl(x):""}<div class="tsec"${me||ORG?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
-    <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><button class="btn" type="button" data-ics="${x.id}" aria-haspopup="menu" aria-expanded="false">Add to calendar</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
+    <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${(host||ORG)&&m.id!==ME.id&&m.id!==x.hostId?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see everyone and chat.</p>`:""}
+      ${canInvite(x)?shareBox(x,true):""}<div id="invBox" class="invbox" hidden></div></div>
+    <div class="tsec"${me||ORG?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
+    ${host?`<details class="thost"><summary>Host tools</summary>${hostCtl(x)}<div class="row2"><button type="button" class="btn sm" data-canceltrip="${x.id}">Cancel ${x.series?"this date":"this trip"}</button>${x.series?`<button type="button" class="btn sm" data-cancelseries="${x.series}">Cancel all dates</button>`:""}</div></details>`:""}${ORG?`<details class="thost"><summary>Organizer tools</summary>${orgCtl(x)}</details>`:""}
   </div>`}
 /* Add to calendar: pick Google, Outlook, or Apple/other (a 2-hour event file). Nothing is sent anywhere until you pick one. */
 const CAL_TZ="America/Edmonton";
@@ -1250,7 +1277,7 @@ function chatLogHTML(x){if(x.chatErr)return`<p class="chatnone">Messages couldn'
 function renderChatLog(x){const box=$("#chatLog");if(!box||TRIP!==x.id)return;box.innerHTML=chatLogHTML(x);const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight}
 function renderChat(x){const box=$("#tripChat");if(!box)return;
   if(!x.going.includes("You")&&ORG){box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 0">You're reading this as a moderator. Join the trip to post.</p>`;renderChatLog(x);return}
-  if(!x.going.includes("You")){box.innerHTML=`<p class="chatnone">Tap <b>I'm in!</b> above to read the chat and talk with everyone going.</p>`;return}
+  if(!x.going.includes("You")){box.innerHTML=`<p class="chatnone">Tap <b>I'm in</b> above to read the chat and talk with everyone going.</p>`;return}
   box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going (and moderators) can read this. Keep phone numbers and addresses private.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="3" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
   renderChatLog(x)}
 function dropChatSub(){if(CHATSUB&&sb)sb.removeChannel(CHATSUB);CHATSUB=null;CHATSUBID=null}
@@ -1281,7 +1308,7 @@ function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid))
   if(!tdlg.open){if(tdlg.showModal)tdlg.showModal();else tdlg.setAttribute("open","")}
   try{history.replaceState(null,"","#trip="+id)}catch(e){}fillTripWx(x);syncChat(x)}
 function refreshTrip(){if(!tdlg.open||!TRIP)return;const x=S.trips.find(t=>t.id===TRIP);if(!x)return;const keep=$("#tripWx")?$("#tripWx").innerHTML:"",inp=$("#chatIn"),typing=inp&&document.activeElement===inp,pos=inp&&inp.selectionStart;
-  $("#tripBody").innerHTML=tripHTML(x);$("#tripWx").innerHTML=keep;renderChat(x);syncChat(x);
+  $("#tripBody").innerHTML=tripHTML(x);$("#tripWx").innerHTML=keep;$("#tripWx").hidden=!keep;renderChat(x);syncChat(x);
   const n=$("#chatIn");if(typing&&n){n.focus();n.setSelectionRange(pos,pos)}}
 tdlg.addEventListener("close",()=>{TRIP=null;dropChatSub();try{history.replaceState(null,"",location.href.split("#")[0])}catch(e){}});
 tdlg.addEventListener("submit",e=>{if(e.target.id==="chatForm"){e.preventDefault();sendChat()}});
@@ -1421,8 +1448,8 @@ function tripMsg(x){const p=placeOf(x.pid),d=parseYmd(x.date);
     url:siteURL()+"#trip="+x.id+(x.vis==="friends"?"&fr="+MYCODE:"")}}
 function shareTrip(x){const m=tripMsg(x);shareLink(m.subject,m.text,m.url,"Invite link copied. Paste it into a text or email.")}
 /* the share box on a trip you're in or hosting: text and email are one tap */
-function shareBox(x){const m=tripMsg(x),fr=invitable(x).length;
-  return`<div class="tshare"><b>Bring friends along</b><p>Send this trip by text or email. They'll see the details and can join.</p><div class="row2"><a class="btn sm sea" href="sms:?&body=${encodeURIComponent(m.text+" "+m.url)}">Text it</a><a class="btn sm" href="mailto:?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}">Email it</a><button type="button" class="btn sm" data-invlink="${x.id}">More ways</button>${fr?`<button type="button" class="btn sm" data-invite="${x.id}">Invite friends here</button>`:""}</div></div>`}
+function shareBox(x,mini){const m=tripMsg(x),fr=invitable(x).length;
+  return`<div class="tshare${mini?" mini":""}"><b>Bring friends along</b><p>Send this trip by text or email. They'll see the details and can join.</p><div class="row2"><a class="btn sm sea" href="sms:?&body=${encodeURIComponent(m.text+" "+m.url)}">Text it</a><a class="btn sm" href="mailto:?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}">Email it</a><button type="button" class="btn sm" data-invlink="${x.id}">More ways</button>${fr?`<button type="button" class="btn sm" data-invite="${x.id}">Invite friends here</button>`:""}</div></div>`}
 /* friends who could be invited on the site: not already going; on a friends trip only the host invites */
 function invitable(x){if(!FR_OK||!x.going.includes("You")||x.vis==="private")return[];if(x.vis==="friends"&&x.hostId!==ME.id)return[];
   const going=new Set(x.members.map(m=>m.id));return[...FR].filter(([id,f])=>f.st==="friend"&&!going.has(id)).map(([id,f])=>({id,name:f.name})).sort((a,b)=>a.name.localeCompare(b.name))}
@@ -1578,10 +1605,11 @@ function nextDates(rule,d,count,n){const out=[],w=d.getDay();n=n||nthOf(d);
 function repOpts(){const v=$("#plDate").value,d=v?parseYmd(v):null;
   $("#plRepW").textContent=d?repLabel("weekly",d):"Every week";$("#plRepB").textContent=d?repLabel("biweekly",d):"Every 2 weeks";$("#plRepM").textContent=d?repLabel("monthly",d):"Every month"}
 let TOPPING=false;
+const TOPPED=new Set();/* each series is topped up at most once per visit, so a failed or unseen insert can never loop */
 async function topUpSeries(){if(TOPPING||!SERIES_OK||!ME)return;const t0=ymd(today()),by={},rows=[];
   S.trips.filter(x=>x.series&&x.rule&&x.hostId===ME.id).forEach(x=>(by[x.series]=by[x.series]||[]).push(x));
   for(const sid in by){const l=by[sid].sort((a,b)=>a.date.localeCompare(b.date)),fut=l.filter(x=>x.date>=t0),want=REP_AHEAD[l[0].rule]||0;
-    if(!fut.length||fut.length>=Math.ceil(want/2))continue;
+    if(!fut.length||fut.length>=Math.ceil(want/2)||TOPPED.has(sid))continue;TOPPED.add(sid);
     const last=l[l.length-1],p=placeOf(last.pid);if(!p)continue;
     nextDates(last.rule,parseYmd(last.date),want-fut.length,nthOf(parseYmd(l[0].date))).forEach(d=>rows.push({place_name:p.n,trip_date:ymd(d),trip_time:last.time,note:last.note,visibility:last.vis,ages:last.ages,series_id:sid,repeat_rule:last.rule}))}
   if(!rows.length)return;TOPPING=true;const{error}=await sb.from("trips").insert(rows);TOPPING=false;if(!error)loadTrips()}
@@ -1610,8 +1638,12 @@ function renderSame(){const box=$("#plSame"),p=placeOf($("#plPlace").value),date
   box.innerHTML=`<p><b>${fam} ${fam===1?"family is":"families are"} already going here that day.</b> Join them, or post your own below.</p>`+l.map(t=>`<div class="row"><span>${fmtT(t.time)} · ${t.n} going${t.host?" · "+esc(t.host):""}</span><button class="btn sm" type="button" data-trip="${t.id}">See trip</button></div>`).join("");box.hidden=false}
 $("#plDate").addEventListener("change",renderSame);$("#plDate").addEventListener("change",repOpts);$("#plPlace").addEventListener("change",renderSame);
 $("#plSame").addEventListener("click",e=>{if(e.target.closest("[data-trip]"))dlg.close()});
-function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#planForm").hidden=false;$("#plDone").hidden=true;$("#plDone").innerHTML="";$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
+$("#plDone").addEventListener("click",e=>{const b=e.target.closest("[data-pldone],[data-pltrip],[data-invite],[data-invlink]");if(!b)return;const d=b.dataset,id=d.pltrip||d.invite||d.invlink;
+  if(d.pldone){dlg.close();return}
+  if(d.invlink){const x=S.trips.find(t=>t.id===id);if(x)shareTrip(x);return}
+  dlg.close();openTrip(id);if(d.invite)openInvite(id)});
 $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
   if(FR_OK&&!planVis()){authMsg("#plVisErr","Choose who the trip is for.");document.querySelector('input[name="plvis"]').focus();return}
   btn.disabled=true;const rep=SERIES_OK?$("#plRep").value:"",base={place_name:p.n,trip_time:time,note:$("#plNote").value.trim(),visibility:FR_OK?planVis():"all",ages:planAges()};
@@ -1620,7 +1652,12 @@ $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)ret
   const res=await sb.from("trips").insert(rows).select("id,trip_date");btn.disabled=false;
   const error=res.error,data=res.data&&res.data.slice().sort((a,b)=>a.trip_date.localeCompare(b.trip_date))[0];
   if(error)return toast(sbError(error,"Your trip didn't post. Try again."));
-  dlg.close();const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();openTrip(data.id);const nt=S.trips.find(t=>t.id===data.id),inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Trip posted, with "+rows.length+" dates planned":inv?"Trip posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see this trip":FR_OK&&planVis()==="friends"?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
+  const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();const nt=S.trips.find(t=>t.id===data.id);
+  /* step 2 of the plan window: the trip is posted, now bring friends along (not for just-my-family trips) */
+  if(nt&&canInvite(nt)){const pl=placeOf(nt.pid);
+    $("#plDone").innerHTML=`<h3>Your trip is posted</h3><p class="when">${esc(pl.n)} · ${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} at ${fmtT(nt.time)}${nt.rule?" · "+esc(repLabel(nt.rule,d))+" ("+rows.length+" dates planned)":""}</p>${shareBox(nt)}<div class="acts"><button type="button" class="btn" data-pltrip="${nt.id}">See the trip</button><button type="button" class="btn pri" data-pldone="1">Done</button></div>`;
+    $("#planForm").hidden=true;$("#plDone").hidden=false;$("#plDone").querySelector(".tshare .btn").focus();return}
+  dlg.close();openTrip(data.id);const inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Trip posted, with "+rows.length+" dates planned":inv?"Trip posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see this trip":FR_OK&&planVis()==="friends"?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
 
 /* ---------- starting point: any central Alberta town (list in towns.js) ---------- */
 const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${fmtH(h)}</option>`;return o};
@@ -1752,7 +1789,7 @@ function renderMine(){
   const want=PLACES.filter(p=>WANT.has(p.n)).sort((a,b)=>a.min-b.min||a.n.localeCompare(b.n));
   $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><button class="btn" value="ok">Close</button></div>
     <h4>Trips you're going on (${trips.length})</h4>
-    ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in!</b> on someone else's trip.</p>`}
+    ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in</b> on someone else's trip.</p>`}
     <h4>Want to go (${want.length})</h4>
     ${want.length?`<ul class="mlist">${want.map(p=>`<li><button type="button" class="mt" data-place="${p.id}"><b>${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-want="${p.id}" aria-label="Remove ${esc(p.n)} from Want to go">Remove</button></li>`).join("")}</ul>`:`<p class="note" style="margin:0">Nothing saved yet. Tap <b>☆</b> on any place.</p>`}`}
 $("#mineBtn").addEventListener("click",()=>{renderMine();if(mdlg.showModal)mdlg.showModal();else mdlg.setAttribute("open","")});
