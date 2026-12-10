@@ -241,6 +241,8 @@ a{color:var(--sea2)}
 .st{grid-row:1/3;grid-column:2;align-self:start;font-size:13px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
 .st-open{background:color-mix(in srgb,var(--spruce) 16%,transparent);color:var(--spruce)}
 .st-likely,.st-check,.st-sched{color:var(--mute);border:1px dashed var(--line)}
+.shrbtns{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 2px}
+.shrbtns .btn{text-decoration:none}
 .schedh{margin:18px 2px 8px;padding-top:14px;border-top:1px solid var(--line)}
 .schedh h3{margin:0;font-size:17px}
 .schedh p{margin:2px 0 0;font-size:13px;color:var(--mute)}
@@ -610,6 +612,18 @@ form[hidden]{display:none}
     <p id="sgThanksMsg" style="margin:0"></p>
     <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" type="button" id="sgAgain">Send another</button><button class="btn sea" type="button" id="sgDone">Done</button></div>
   </div>
+</dialog>
+<dialog id="shr" aria-labelledby="shrTitle">
+  <form method="dialog">
+    <h3 style="font-size:22px" id="shrTitle">Share</h3>
+    <p class="note" id="shrText" style="margin:0"></p>
+    <div class="shrbtns">
+      <a class="btn sea" id="shrGmail" target="_blank" rel="noopener">Gmail</a>
+      <a class="btn" id="shrMail">Email app</a>
+      <button type="button" class="btn" id="shrCopy">Copy link</button>
+    </div>
+    <div style="display:flex;justify-content:flex-end"><button class="btn" value="ok">Close</button></div>
+  </form>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
@@ -1167,9 +1181,17 @@ frdlg.addEventListener("click",e=>{const v=e.target.closest("[data-frview],[data
   if(e.target.closest("[data-trip]"))frdlg.close()},true);
 frdlg.addEventListener("close",()=>{FRVIEW=null});
 const siteURL=()=>location.origin+location.pathname;
-async function shareLink(title,text,url,copied){try{if(navigator.share){await navigator.share({title,text,url});return}await navigator.clipboard.writeText(text+" "+url);toast(copied)}
-  catch(e){if(e&&e.name==="AbortError")return;prompt("Copy this link:",url)}}
-function shareFriendLink(){if(!MYCODE)return;shareLink("Free Afternoons","Add me as a friend on Free Afternoons, for planning day trips around Maine:",siteURL()+"#friend="+MYCODE,"Friend link copied. Paste it to a friend!")}
+const touchDevice=()=>matchMedia("(pointer:coarse)").matches;
+async function shareLink(subject,text,url,copied){
+  if(navigator.share&&touchDevice()){try{await navigator.share({title:subject,text,url});return}catch(e){if(e&&e.name==="AbortError")return}}
+  const body=text+"\n\n"+url,d=$("#shr");
+  $("#shrText").textContent=text+" "+url;
+  $("#shrGmail").href="https://mail.google.com/mail/?view=cm&fs=1&su="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  $("#shrMail").href="mailto:?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  $("#shrCopy").onclick=async()=>{try{await navigator.clipboard.writeText(text+" "+url);d.close();toast(copied)}catch(e){prompt("Copy this link:",url)}};
+  if(d.showModal)d.showModal();else d.setAttribute("open","")}
+$("#shr").addEventListener("click",e=>{if(e.target.closest("#shrGmail,#shrMail"))setTimeout(()=>$("#shr").close(),300)});
+function shareFriendLink(){if(!MYCODE)return;shareLink("Add me as a friend on Free Afternoons","Add me as a friend on Free Afternoons, for planning day trips around Maine:",siteURL()+"#friend="+MYCODE,"Friend link copied. Paste it to a friend!")}
 /* opening someone's friend link (or a friends-trip invite): ask, then become friends */
 async function addByLink(code,why){const{data:nm,error}=await sb.rpc("friend_link_name",{link:code});
   if(error||!nm){toast(error&&!/function|schema/i.test(error.message||"")?sbError(error,"That friend link didn't work."):"That friend link no longer works. Ask for a new one.");return false}
@@ -1188,7 +1210,7 @@ window.addEventListener("hashchange",friendFromHash);
 /* open trips: anyone can share them. Friends trips: only the host, because the link also makes the guest the host's friend */
 const canInvite=x=>!!ME&&(x.vis==="all"||(x.hostId===ME.id&&!!MYCODE));
 function shareTrip(x){const p=placeOf(x.pid),d=parseYmd(x.date);
-  shareLink("Free Afternoons","Join us at "+p.n+" ("+p.t+") on "+DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()+" at "+fmtT(x.time)+". Details and who's going:",
+  shareLink("Join us at "+p.n+" on "+DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate(),"Join us at "+p.n+" ("+p.t+") on "+DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()+" at "+fmtT(x.time)+". Details and who's going:",
     siteURL()+"#trip="+x.id+(x.vis==="friends"?"&fr="+MYCODE:""),"Invite link copied. Paste it into a text or email!")}
 /* friends who could be invited on the site: not already going; on a friends trip only the host invites */
 function invitable(x){if(!FR_OK||!x.going.includes("You"))return[];if(x.vis==="friends"&&x.hostId!==ME.id)return[];
@@ -1289,8 +1311,7 @@ if(/[#&?]error=/.test(location.hash+location.search)){takeGoogle();setTimeout(()
 /* ---------- share the site ---------- */
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-share]");if(!b)return;e.preventDefault();
   const url="https://freeafternoons.org/",text="Free Afternoons: day trips and places to explore in Maine, and friends to go with.";
-  try{if(navigator.share){await navigator.share({title:"Free Afternoons",text,url});return}await navigator.clipboard.writeText(url);toast("Link copied. Paste it to a friend!")}
-  catch(err){if(err&&err.name!=="AbortError")toast("Here's the link to share: "+url)}});
+  shareLink("Free Afternoons: day trips around Maine",text,url,"Link copied. Paste it to a friend!")});
 
 
 
