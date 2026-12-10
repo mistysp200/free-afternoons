@@ -57,6 +57,11 @@ a{color:var(--sea2)}
 .mybtn{flex:none;height:40px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
 .mybtn:hover{background:rgba(255,255,255,.16)}
 .mybtn span{color:#f5c04a}
+.mybtn[hidden]{display:none}
+.mybtn svg{width:15px;height:15px;vertical-align:-2px}
+.mlist .mt .who{display:block;font-size:13px;color:var(--mute)}
+.frback{font-size:14px;margin:0 0 2px}
+.frfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
 .mine h4{margin:6px 0 0;font-size:15px}
 .mlist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .mlist li{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
@@ -235,7 +240,10 @@ a{color:var(--sea2)}
 .meta b{color:var(--ink);font-weight:600}
 .st{grid-row:1/3;grid-column:2;align-self:start;font-size:13px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
 .st-open{background:color-mix(in srgb,var(--spruce) 16%,transparent);color:var(--spruce)}
-.st-likely,.st-check{color:var(--mute);border:1px dashed var(--line)}
+.st-likely,.st-check,.st-sched{color:var(--mute);border:1px dashed var(--line)}
+.schedh{margin:18px 2px 8px;padding-top:14px;border-top:1px solid var(--line)}
+.schedh h3{margin:0;font-size:17px}
+.schedh p{margin:2px 0 0;font-size:13px;color:var(--mute)}
 .st-season{background:var(--soft);color:var(--mute)}
 .tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:0 14px 12px}
 .tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--mute)}
@@ -390,6 +398,7 @@ form[hidden]{display:none}
  .top{gap:8px}
  .mybtn{display:grid;place-items:center;align-content:center;width:52px;padding:0;font-size:10.5px;line-height:1.1}
  .mybtn span{font-size:15px}
+ .mybtn svg{width:17px;height:17px;display:block}
  .logo{width:39px;height:26px}
  .bn{font-size:20px;white-space:nowrap}
  .top{padding-top:8px;padding-bottom:8px}
@@ -414,7 +423,9 @@ form[hidden]{display:none}
  .sfoot .btn{flex:1}
 }
 @media(max-width:560px){.npanel{position:fixed;left:12px;right:12px;top:62px;width:auto}}
-@media(max-width:400px){.top{gap:6px}.brand{gap:5px}.logo{width:33px;height:22px}.bn{font-size:17.5px}.mybtn{width:46px;font-size:10px}.bell{width:38px;height:38px}}
+@media(max-width:400px){.top{gap:4px}.brand{gap:5px}.logo{width:33px;height:22px}.bn{font-size:17px}.mybtn{width:44px;font-size:10px}.bell{width:38px;height:38px}}
+@media(max-width:400px){.dchips .dl{display:none}.dchips .chip{padding:4px 10px}}
+@media(max-width:372px){.bn{white-space:normal;line-height:1.02}.bn .w1,.bn .w2{display:block}}
 @media(max-width:345px){.top{gap:4px;padding-left:10px;padding-right:10px}.logo{width:27px;height:18px}.bn{font-size:15.5px}.mybtn{width:42px;font-size:9.5px}.bell{width:34px;height:34px}.tabs{padding:0 8px}.tabs button{font-size:14px;padding-left:2px;padding-right:2px}.tabs .n{min-width:16px;padding:0 4px;margin-left:3px}}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
@@ -424,6 +435,7 @@ form[hidden]{display:none}
   <div class="brand"><img class="logo" src="logo.svg" alt="" width="54" height="36"><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">400+</span> places in Maine.<br>Plan a trip and bring friends old and new.</span></span></div>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
+  <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
@@ -502,7 +514,7 @@ form[hidden]{display:none}
 
 <dialog id="plan">
   <form id="planForm">
-    <h3 style="font-size:22px">Plan a trip</h3>
+    <h3 style="font-size:22px">Awesome choice!</h3>
     <label>Place<select id="plPlace"></select></label>
     <div class="two">
       <label>Date<input type="date" id="plDate" required></label>
@@ -518,6 +530,7 @@ form[hidden]{display:none}
   </form>
 </dialog>
 <dialog id="mine" class="mine" aria-labelledby="mineTitle"><form method="dialog" id="mineBody"></form></dialog>
+<dialog id="frd" class="mine" aria-labelledby="frTitle"><form method="dialog" id="frBody"></form></dialog>
 <dialog id="tripd" class="tripd" aria-labelledby="tripTitle"><div id="tripBody"></div></dialog>
 <dialog id="auth" aria-labelledby="auTitle">
   <form id="auEmail">
@@ -546,7 +559,6 @@ form[hidden]{display:none}
     <p class="note" id="auAcctNote"></p>
     <label>Name other members see<input id="auName" required maxlength="40" autocomplete="off" placeholder="e.g. The Smith family"></label>
     <p class="auerr" id="auNameErr" role="alert" hidden></p>
-    <div class="frsec" id="auFriends" hidden></div>
     <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><button class="btn" type="button" id="auSignOut">Sign out</button><span style="display:flex;gap:8px"><button class="btn" type="button" id="auClose">Close</button><button class="btn pri" type="submit" id="auSave">Save name</button></span></div>
   </form>
 </dialog>
@@ -632,6 +644,12 @@ const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));
 const fmtMin=m=>m<60?m+" min":Math.floor(m/60)+" hr"+(m%60?" "+m%60+" min":"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
+/* Trails, preserves and beaches with no posted hours are open dawn to dusk, so they count as open, not "check ahead".
+   Classes, clubs, shows and volunteer groups with no open hours run on their own dates: they get "By schedule" and
+   a section of their own at the end of the list, instead of padding the "to check" count. */
+{const OUT=new Set(["trail","beach"]),SCH=new Set(["lesson","arts","volunteer"]),daysOnly=/^[\d*,-]+(;[\d*,-]+)*$/;
+  PLACES.forEach(p=>{if(OUT.has(p.ty)){if(p.h==null)p.h="* dawn-dusk";else if(typeof p.h==="string"&&daysOnly.test(p.h))p.h=p.h.split(";").map(x=>x+" dawn-dusk").join(";")}
+    p.sched=p.h==null&&(SCH.has(p.ty)||p.fl.includes("sched"))})}
 
 /* ---------- filter state ---------- */
 /* drive time: the slider and the map buttons share F.maxMin; ANYMIN (past 2 hr) means any distance */
@@ -662,6 +680,7 @@ function status(p){
   if(anyDay())return{k:"any",label:""};
   const d=parseYmd(F.day),mon=d.getMonth()+1;
   if(!inSeason(p,mon))return{k:"season",label:"Out of season · "+seasonText(p)};
+  if(p.sched)return{k:"sched",label:"By schedule"};
   const h=hoursOn(p,d);
   if(h.unknown)return{k:"check",label:"Check ahead"};
   if(!h.open)return{k:"closed",label:"Closed "+DN[d.getDay()]};
@@ -752,7 +771,7 @@ function render(){
   if(HOME.unset&&F.sort==="dist")F.sort="suggested";$("#sort option[value=dist]").disabled=!!HOME.unset;
   store.set("fa.filters.v2",{sort:F.sort,map:F.map});
   const home=HOME.ll;PLACES.forEach(p=>{p.mi=miles(home,p.ll);p.min=driveMin(p.mi)});
-  const rank={open:0,any:0,likely:1,check:2,season:3};
+  const rank={open:0,any:0,likely:1,check:2,season:3,sched:4};
   const rows=PLACES.map(p=>({p,st:status(p)})).filter(r=>passes(r.p,r.st));
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1,wet=wi>=0?WX.precipitation_probability_max[wi]:null,warm=wi>=0?WX.temperature_2m_max[wi]:null;
   rows.forEach(r=>r.score=suggest(r.p,r.st,wet,warm));
@@ -765,6 +784,7 @@ function render(){
   else if(F.sort==="name")rows.sort((a,b)=>a.p.n.localeCompare(b.p.n));
   else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
+  {const sch=rows.filter(r=>r.st.k==="sched");if(sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
   SHOWN=rows;renderPlanner();
   const nOpen=rows.filter(r=>r.st.k==="open").length;
   if(F.q){$("#rh").textContent="Search results";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
@@ -777,7 +797,7 @@ function render(){
   const psig=JSON.stringify([F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.want,F.prac,F.incCheck,F.showSeason,F.sort,HOME.ll]);
   if(psig!==PAGESIG){PAGESIG=psig;LIMIT=PAGE_SIZE}
   renderPager(rows.length);
-  $("#list").innerHTML=rows.length?rows.slice(0,LIMIT).map(cardHTML).join(""):F.want&&!WANT.size?`<div class="empty">Your Want to go list is empty. Tap <b>☆</b> on any place to save it.</div>`:`<div class="empty">${F.q?"Nothing in Maine matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
+  $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):F.want&&!WANT.size?`<div class="empty">Your Want to go list is empty. Tap <b>☆</b> on any place to save it.</div>`:`<div class="empty">${F.q?"Nothing in Maine matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
   $("#mapwrap").hidden=!F.map;$("#mapBtn").setAttribute("aria-pressed",F.map);$("#mapBtn").textContent=F.map?"Hide map":"Map";$("#sort").value=F.sort;
   if(F.map){renderDchips();drawMap()}renderCal();renderSoon();renderBell();updateFbar()}
 /* ---------- sticky filter bar: appears once the big Filters button has scrolled out of sight ---------- */
@@ -802,7 +822,7 @@ document.addEventListener("click",e=>{if(FOPEN&&FFLOAT&&!e.target.closest("#shee
 function renderPager(total){const nav=$("#pager");if(total<=PAGE_SIZE){nav.hidden=true;nav.innerHTML="";return}nav.hidden=false;const n=Math.min(LIMIT,total),left=total-n;
   nav.innerHTML=(left?`<button type="button" class="btn" data-more="1">Show ${Math.min(PAGE_SIZE,left)} more</button>`:"")+`<div class="ptot">Showing ${n} of ${total}</div>`}
 document.addEventListener("click",e=>{if(!e.target.closest("#pager [data-more]"))return;const from=LIMIT;LIMIT+=PAGE_SIZE;
-  $("#list").insertAdjacentHTML("beforeend",SHOWN.slice(from,LIMIT).map(cardHTML).join(""));renderPager(SHOWN.length);
+  $("#list").insertAdjacentHTML("beforeend",cardsHTML(from,LIMIT));renderPager(SHOWN.length);
   const c=$("#list").children[from];if(c)c.querySelector(".chead").focus({preventScroll:true})});
 function suggest(p,st,wet,warm){let s=0;
   if(F.q){const w=F.q.trim().toLowerCase();if(p.n.toLowerCase().includes(w))s+=100;else if(p.t.toLowerCase().includes(w))s+=50}
@@ -816,6 +836,9 @@ function suggest(p,st,wet,warm){let s=0;
   if(F.topics.length)s+=4*p.tp.filter(t=>F.topics.includes(t)).length;
   if(p.fl.includes("verify"))s-=6;if(p.hsp||p.tip)s+=2;
   return s}
+/* cards from SHOWN[from..to), with a heading before the first schedule-only place */
+function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, clubs and shows</h3><p>${nSch} more that run on set dates rather than open hours. Open one to see its schedule.</p></div>`:"")+cardHTML(r)}).join("")}
 function cardHTML({p,st}){
   const cost=p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc:"Fee varies";
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));
@@ -902,10 +925,11 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   const home=HOME.ll,buoy=cssColor("--gold"),sea2=cssColor("--sea2"),card="#ffffff",ring="#2c2950";
   if(!HOME.unset)RINGS.forEach(mn=>{const m=ringMiles(mn)*1609.34;const on=mn===F.maxMin;L.circle(home,{radius:m,color:ring,weight:on?2.5:1.5,opacity:on?.9:.45,dashArray:"4 6",fill:false,interactive:false}).addTo(LLAYER);
     L.marker([home[0]+m/111320,home[1]],{interactive:false,keyboard:false,icon:L.divIcon({className:"ringlbl",html:(DMINS.find(d=>d[0]===mn)||[,mn+" min"])[1],iconSize:[50,14],iconAnchor:[25,16]})}).addTo(LLAYER)});
-  SHOWN.forEach(r=>{const op=r.st.k==="open"||r.st.k==="any";
+  const ONMAP=SHOWN.filter(r=>r.st.k!=="sched");
+  ONMAP.forEach(r=>{const op=r.st.k==="open"||r.st.k==="any";
     L.circleMarker(r.p.ll,{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card,fillOpacity:1}).bindTooltip(esc(r.p.n)+(HOME.unset?"":" · "+fmtMin(r.p.min))).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)});
   if(!HOME.unset)L.marker(home,{keyboard:false,icon:L.divIcon({className:"homepin",iconSize:[14,14]})}).bindTooltip(esc(HOME.label)).addTo(LLAYER);
-  const b=L.latLngBounds((HOME.unset&&SHOWN.length?[]:[home]).concat(SHOWN.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,20],maxZoom:12})}
+  const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,20],maxZoom:12})}
 $("#mapmsg").addEventListener("click",e=>{if(!e.target.closest("[data-mapretry]"))return;
   if(LSTATE==="ok"){TOK=false;mapMsg("Loading the map…");LTILES.redraw()}else{LSTATE="";drawMap()}});
 const roMap=new ResizeObserver(()=>{if(F.map)drawMap()});roMap.observe($("#mapfig"));
@@ -1011,7 +1035,7 @@ async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;
       going:ms.map(m=>who(m.user_id,m.profiles&&m.profiles.display_name)),members:ms.map(m=>({id:m.user_id,name:who(m.user_id,m.profiles&&m.profiles.display_name)})),names:Object.fromEntries(ms.map(m=>[m.user_id,m.profiles&&m.profiles.display_name])),chat:old[r.id]&&old[r.id].chat}});
   /* redraw only when something changed, so a refresh doesn't fold up an open place card */
   const sig=JSON.stringify(S.trips.map(({chat,...x})=>x));
-  if(sig!==TRIPSIG){TRIPSIG=sig;render();renderSocial()}else renderSoon();
+  if(sig!==TRIPSIG){TRIPSIG=sig;render();renderSocial();renderFriends()}else renderSoon();
   if(tdlg.open&&TRIP){if(S.trips.some(x=>x.id===TRIP))refreshTrip();else{tdlg.close();toast("That trip was cancelled")}}}
 document.addEventListener("click",e=>{if(e.target.closest("[data-signin]"))askSignIn();else if(e.target.closest("[data-tripsretry]"))loadTrips()});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){loadTrips();loadNotifs()}});
@@ -1099,7 +1123,7 @@ async function loadFriends(){if(!sb||!ME)return;const me=ME.id;
   if(!ME||ME.id!==me)return;
   FR_OK=!r.error&&!c.error;MYCODE=FR_OK?c.data:"";FR=new Map();
   if(FR_OK)r.data.forEach(f=>{const out=f.requester_id===me,id=out?f.addressee_id:f.requester_id,p=out?f.ad:f.rq;FR.set(id,{name:p&&p.display_name||"A family",st:f.status==="accepted"?"friend":out?"out":"in"})});
-  renderFriends();refreshTrip();render()}
+  renderAuthBtn();renderFriends();refreshTrip();render()}
 /* beside a name on a trip: Friend, Request sent, Accept, or Add friend */
 function frTag(id){if(!FR_OK||!ME||id===ME.id)return"";const st=(FR.get(id)||{}).st;
   return st==="friend"?`<span class="frs">· friend</span>`:st==="out"?`<span class="frs">· request sent</span>`:st==="in"?`<button type="button" class="link frb" data-fraccept="${id}">Accept friend</button>`:`<button type="button" class="link frb" data-fradd="${id}">Add friend</button>`}
@@ -1109,20 +1133,39 @@ async function frAct(kind,id){if(!ME||!FR_OK)return;const f=FR.get(id),nm=f?f.na
   else if(kind==="accept")r=await sb.from("friendships").update({status:"accepted"}).eq("requester_id",id).eq("addressee_id",ME.id);
   else r=await sb.from("friendships").delete().or(`and(requester_id.eq.${id},addressee_id.eq.${ME.id}),and(requester_id.eq.${ME.id},addressee_id.eq.${id})`);
   if(r.error)return toast(sbError(r.error,"That didn't work. Try again."));
+  if(kind==="rm"&&FRVIEW===id)FRVIEW=null;
   toast(kind==="add"?"Friend request sent":kind==="accept"?"You and "+nm+" are now friends":kind==="decline"?"Request declined":f&&f.st==="out"?"Request cancelled":nm+" removed from your friends");
   await loadFriends();if(kind!=="add")loadTrips();if(kind==="accept"||kind==="decline")await loadNotifs();if(!$("#npanel").hidden)openBell()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-fradd],[data-fraccept],[data-frdecline],[data-frrm],[data-frlink]");if(!b)return;e.preventDefault();const d=b.dataset;
   if(d.frlink!==undefined)shareFriendLink();else if(d.fradd)frAct("add",d.fradd);else if(d.fraccept)frAct("accept",d.fraccept);else if(d.frdecline)frAct("decline",d.frdecline);else frAct("rm",d.frrm)});
 /* in Account: requests waiting for you, your friends, requests you've sent, and your friend link */
-function renderFriends(){const box=$("#auFriends");if(!box)return;if(!FR_OK||!ME){box.hidden=true;box.innerHTML="";return}
-  const all=[...FR].map(([id,f])=>({id,...f})).sort((a,b)=>a.name.localeCompare(b.name)),by=st=>all.filter(f=>f.st===st);
-  const li=(f,acts)=>`<li><span>${esc(f.name)}${f.st==="out"?' <span class="s">· request sent</span>':""}</span><span class="acts2">${acts}</span></li>`;
-  const inn=by("in"),fr=by("friend"),out=by("out");
-  box.innerHTML=`<h4>Friends${fr.length?" ("+fr.length+")":""}</h4>
-    ${inn.length?`<ul class="frl">${inn.map(f=>li({...f,name:f.name+" wants to be friends"},`<button type="button" class="link" data-fraccept="${f.id}">Accept</button><button type="button" class="link" data-frdecline="${f.id}">Decline</button>`)).join("")}</ul>`:""}
-    ${fr.length||out.length?`<ul class="frl">${fr.concat(out).map(f=>li(f,`<button type="button" class="link" data-frrm="${f.id}">${f.st==="out"?"Cancel":"Remove"}</button>`)).join("")}</ul>`:`<p class="note" style="margin:0 0 8px">Friends see each other's friends-only trips. Send someone your friend link, or tap <b>Add friend</b> beside a name on a trip.</p>`}
-    <button type="button" class="btn sm" data-frlink="1">Share my friend link</button>`;
-  box.hidden=false}
+/* Friends (header button): requests waiting for you, your friends, requests you've sent, and your friend link.
+   Tapping a friend shows their upcoming trips: the ones they host or are going on that you can see. */
+const frdlg=$("#frd");let FRVIEW=null;
+const tripsWith=id=>upTrips().filter(x=>placeOf(x.pid)&&x.members&&x.members.some(m=>m.id===id));
+function openFriends(id){if(!ME)return askSignIn("Sign in to see your friends.");FRVIEW=id||null;if(!frdlg.open){if(frdlg.showModal)frdlg.showModal();else frdlg.setAttribute("open","")}renderFriends();loadFriends()}
+function renderFriends(){if(!frdlg.open)return;const box=$("#frBody");
+  if(!FR_OK||!ME){box.innerHTML=`<p class="note">Friends couldn't load. Try again later.</p><div class="frfoot"><span></span><button class="btn" value="ok">Close</button></div>`;return}
+  const head=(title,back)=>`${back?`<button type="button" class="link frback" data-frlist="1">‹ All friends</button>`:""}<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="frTitle">${title}</h3><button class="btn" value="ok">Close</button></div>`;
+  const f=FRVIEW&&FR.get(FRVIEW);
+  if(f&&f.st==="friend"){const list=tripsWith(FRVIEW);
+    box.innerHTML=head(esc(f.name),true)+`<h4>Upcoming trips (${list.length})</h4>
+      ${list.length?`<ul class="mlist">${list.map(x=>{const p=placeOf(x.pid),me=x.going.includes("You");return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} · ${esc(p.t)}</span><span class="who">${x.hostId===FRVIEW?"They're hosting":"Hosted by "+esc(x.host)} · ${x.going.length} going${me?" · you're in":""}${x.vis==="friends"?" · friends trip":""}</span></button></li>`}).join("")}</ul>`
+        :`<p class="note" style="margin:0">No upcoming trips right now. Find a place, choose <b>Plan a trip here</b>, then tap <b>Invite</b> on your trip to ask them along.</p>`}
+      <div class="frfoot"><span></span><button type="button" class="link" data-frrm="${FRVIEW}">Remove friend</button></div>`;return}
+  FRVIEW=null;
+  const all=[...FR].map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name)),by=st=>all.filter(x=>x.st===st),inn=by("in"),fr=by("friend"),out=by("out");
+  const nTrips=id=>{const n=tripsWith(id).length;return n?n+" upcoming trip"+(n===1?"":"s"):"No upcoming trips"};
+  box.innerHTML=head("Friends"+(fr.length?" ("+fr.length+")":""))+
+    (inn.length?`<h4>Friend requests</h4><ul class="mlist">${inn.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>wants to be friends</span></span><span class="acts2"><button type="button" class="btn sm sea" data-fraccept="${x.id}">Accept</button><button type="button" class="link" data-frdecline="${x.id}">Decline</button></span></li>`).join("")}</ul>`:"")+
+    (fr.length?`${inn.length?"<h4>Your friends</h4>":""}<ul class="mlist">${fr.map(x=>`<li><button type="button" class="mt" data-frview="${x.id}"><b>${esc(x.name)}</b><span>${nTrips(x.id)}</span></button><span aria-hidden="true" style="color:var(--mute)">›</span></li>`).join("")}</ul>`
+      :`<p class="note" style="margin:0">Friends see each other's friends-only trips. Send someone your friend link, or tap <b>Add friend</b> beside a name on a trip.</p>`)+
+    (out.length?`<h4>Requests you've sent</h4><ul class="mlist">${out.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>waiting for them to accept</span></span><button type="button" class="link rm" data-frrm="${x.id}">Cancel</button></li>`).join("")}</ul>`:"")+
+    `<div class="frfoot"><button type="button" class="btn sm" data-frlink="1">Share my friend link</button></div>`}
+$("#frBtn").addEventListener("click",()=>openFriends());
+frdlg.addEventListener("click",e=>{const v=e.target.closest("[data-frview],[data-frlist]");if(v){e.preventDefault();FRVIEW=v.dataset.frview||null;renderFriends();frdlg.querySelector("button")?.focus();return}
+  if(e.target.closest("[data-trip]"))frdlg.close()},true);
+frdlg.addEventListener("close",()=>{FRVIEW=null});
 const siteURL=()=>location.origin+location.pathname;
 async function shareLink(title,text,url,copied){try{if(navigator.share){await navigator.share({title,text,url});return}await navigator.clipboard.writeText(text+" "+url);toast(copied)}
   catch(e){if(e&&e.name==="AbortError")return;prompt("Copy this link:",url)}}
@@ -1172,8 +1215,8 @@ function askSignIn(why,after){if(!sb){toast("Sign-in isn't available right now. 
   AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();syncGoogleBtn();$("#auAddr").focus()}
 function openAccount(first){$("#auAcctH").textContent=first?"What should we call you?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
-  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";if(first)$("#auFriends").hidden=true;else{renderFriends();loadFriends()}authStep("auAcct");showAuth()}
-function renderAuthBtn(){$("#authBtn").textContent=ME?"Account":"Sign in"}
+  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";authStep("auAcct");showAuth()}
+function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:"Sign in";$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
   btn.disabled=true;btn.textContent="Sending…";authMsg("#auEmailErr","");
