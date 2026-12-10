@@ -21,7 +21,6 @@ const RD = {
 const switcherCSS = `.brand{position:relative}
 .logob{all:unset;cursor:pointer;display:flex;align-items:center;gap:3px;border-radius:5px;flex:none}
 .logob:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.logob .sw{width:9px;height:6px;color:#fff;opacity:.8}
 .sitem{position:absolute;top:calc(100% + 8px);left:0;z-index:60;background:var(--bg,#fff);color:var(--ink,#1d2b33);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.22);padding:6px;min-width:200px;font:600 15px Inter,sans-serif;letter-spacing:0}
 .sitem a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:8px;color:inherit;text-decoration:none}
 .sitem a:hover,.sitem a:focus-visible{background:var(--soft,#eef3f1)}
@@ -129,9 +128,7 @@ rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of central
 rep(`(Mainers drive)`, `(Albertans drive)`);
 
 /* ---- region switcher: tap the logo ---- */
-rep(`<img class="logo" src="logo.svg" alt="" width="54" height="36">`, switcherHTML("ab"));
-rep(`</style>`, switcherCSS + `</style>`);
-rep(`render();renderSocial();loadWx();renderAuthBtn();`, switcherJS + `\nrender();renderSocial();loadWx();renderAuthBtn();`);
+rep(switcherHTML("me"), switcherHTML("ab"));
 
 /* ---- check: nothing Maine-specific left ---- */
 {
@@ -148,5 +145,5 @@ console.log(`reddeer/index.html built: ${nPlaces} places (${NP}), database ${RD.
 /* the menu under the logo; `here` is "me" or "ab". Shared with the Maine page at launch. */
 function switcherHTML(here) {
   const me = here === "me", base = me ? "" : "../";
-  return `<button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now ${me ? "Maine" : "Central Alberta"})"><img class="logo" src="logo.svg" alt="" width="54" height="36"><svg class="sw" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="sitem" id="siteMenu" hidden><a href="${base}"${me ? ' aria-current="page"' : ""}><img src="${base}logo.svg" alt="" width="36" height="24">Maine</a><a href="${base}reddeer/"${me ? "" : ' aria-current="page"'}><img src="${base}reddeer/logo.svg" alt="" width="36" height="24">Central Alberta</a></div>`;
+  return `<button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now ${me ? "Maine" : "Central Alberta"})"><img class="logo" src="logo.svg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="${base}"${me ? ' aria-current="page"' : ""}><img src="${base}logo.svg" alt="" width="36" height="24">Maine</a><a href="${base}reddeer/"${me ? "" : ' aria-current="page"'}><img src="${base}reddeer/logo.svg" alt="" width="36" height="24">Central Alberta</a></div>`;
 }
