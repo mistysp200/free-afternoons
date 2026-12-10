@@ -98,6 +98,36 @@ a{color:var(--sea2)}
 .frfind input:focus-visible{outline:3px solid var(--buoy);outline-offset:1px}
 .frfind .mlist{margin-top:8px}
 .frfind .note{margin-top:6px}
+.visc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.visc label{display:block;border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;font-weight:400;background:var(--card)}
+.visc label:has(input:checked){border-color:var(--buoy);background:var(--buoyBg)}
+.visc label:has(input:focus-visible){outline:3px solid var(--buoy);outline-offset:2px}
+.visc input{position:absolute;opacity:0;width:1px;height:1px}
+.visc b{display:block;font-size:15px}
+.visc span{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.agec{display:flex;flex-wrap:wrap;gap:6px}
+.agec .chip{min-height:34px;padding:5px 12px;font-size:14px}
+.agec .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold);font-weight:600}
+fieldset.pf{border:0;margin:0;padding:0;display:grid;gap:6px}
+fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
+.banner{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;background:var(--buoyBg);color:var(--ink);font-size:14px;padding:8px 44px 8px 14px;position:relative;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--buoy) 30%,transparent)}
+.banner[hidden]{display:none}
+.banner .btn{min-height:32px;padding:4px 12px;font-size:13px}
+.banner .bx{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;background:transparent;color:var(--mute);font-size:20px;border-radius:8px;cursor:pointer}
+.banner .bx:focus-visible{outline:3px solid var(--buoy)}
+.howto{font-size:14px;color:var(--mute);margin:0 0 10px}
+.privnote{margin:0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:13px;color:var(--mute)}
+.privnote ul{margin:4px 0 0;padding-left:18px}
+.chip.hsm{display:inline-flex;align-items:center;max-width:100%;white-space:normal;text-align:left;line-height:1.25;padding-top:6px;padding-bottom:6px}
+.hsm .spk,.hsm .n{flex:none}
+.chip.hsm{border-color:color-mix(in srgb,var(--buoy) 60%,var(--line));box-shadow:0 0 16px -5px color-mix(in srgb,var(--buoy) 75%,transparent)}
+.hsm .mag{background:linear-gradient(100deg,var(--buoy) 0%,var(--sea2) 25%,var(--buoy) 50%,#d96bbd 75%,var(--buoy) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;animation:magic 6s linear infinite}
+@keyframes magic{from{background-position:0 0}to{background-position:-200% 0}}
+.hsm .spk{display:inline-block;width:15px;height:15px;margin-right:6px;vertical-align:-2px;color:var(--buoy);animation:twinkle 2.6s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(.85) rotate(0);opacity:.75}50%{transform:scale(1.12) rotate(18deg);opacity:1}}
+.chip.hsm[aria-pressed=true] .mag{background-image:linear-gradient(100deg,#fff 0%,#ffd57a 25%,#fff 50%,#ffc2ea 75%,#fff 100%)}
+.chip.hsm[aria-pressed=true] .spk{color:#ffd57a}
+@media(prefers-reduced-motion:reduce){.hsm .mag,.hsm .spk{animation:none}}
 .invbox{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0 0;background:var(--soft)}
 .invbox .checks{display:grid;gap:4px;margin:4px 0 8px;max-height:180px;overflow:auto}
 .invbox .invall{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;margin:6px 0 2px;padding-bottom:6px;border-bottom:1px solid var(--line)}
@@ -473,6 +503,7 @@ form[hidden]{display:none}
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
+<div class="banner" id="banner" hidden><span>Free Afternoons is brand new and will get better with more users. Please share it with everyone you know! Thanks, Ryan</span><button type="button" class="btn sm" id="bannerShare">Share it</button><button type="button" class="bx" id="bannerX" aria-label="Hide this message">×</button></div>
 
 <section class="hero">
   <div class="hin">
@@ -557,8 +588,12 @@ form[hidden]{display:none}
       <label>Time<input type="time" id="plTime" required></label>
     </div>
     <label>Note<textarea id="plNote" rows="2" maxlength="500" placeholder="Join us if you want to! Bring a picnic."></textarea></label>
+    <fieldset class="pf"><legend>Recommended kids' ages</legend><div class="agec" id="plAges"><button type="button" class="chip" data-age="" aria-pressed="true">All ages</button><button type="button" class="chip" data-age="0-4" aria-pressed="false">0–4</button><button type="button" class="chip" data-age="5-8" aria-pressed="false">5–8</button><button type="button" class="chip" data-age="9-12" aria-pressed="false">9–12</button><button type="button" class="chip" data-age="13+" aria-pressed="false">13+</button></div></fieldset>
     <p class="note" id="plAllNote">Anyone signed in can see this trip and join it.</p>
-    <label class="auchk" id="plVisL" hidden><input type="checkbox" id="plVis"><span><b>Restrict to my friends and people I invite</b><br><span class="note" id="plVisN">Anyone signed in can see this trip and join it.</span></span></label>
+    <fieldset class="pf" id="plVisL" hidden><legend>Who's it for?</legend><div class="visc">
+      <label><input type="radio" name="plvis" value="friends"><b>Just my friends</b><span>Only your friends see it. Invite them after posting.</span></label>
+      <label><input type="radio" name="plvis" value="all"><b>Open: meet new families</b><span>Members see the place and time. Names stay private.</span></label>
+    </div><p class="auerr" id="plVisErr" role="alert" hidden>Choose who the trip is for.</p></fieldset>
     <div style="display:flex;gap:8px;justify-content:flex-end">
       <button class="btn" type="button" id="plCancel">Cancel</button>
       <button class="btn pri" type="submit" id="plPost">Post trip</button>
@@ -593,6 +628,8 @@ form[hidden]{display:none}
   <form id="auAcct" hidden>
     <h3 style="font-size:22px" id="auAcctH">Your account</h3>
     <p class="note" id="auAcctNote"></p>
+    <div class="privnote" id="auWho" hidden><b>Who sees what</b><ul><li>Your email address is never shown to anyone.</li><li>Other members see only the name you choose: on trips you share, as a friend, and in Find friends (you can turn that off).</li><li>When you post a trip, you choose: just your friends, or open to members. Open trips show the place and time, not who's going.</li><li>Only people going on a trip can read its chat.</li></ul></div>
+    <p class="note" id="auWhoL" hidden><button class="link" type="button" data-privopen="1">Who sees what</button></p>
     <div class="aunm" id="auNmView" hidden><span class="note">Name other members see</span><span class="aunmv"><b id="auNmTxt"></b><button class="link" type="button" id="auNmEdit" aria-label="Edit the name other members see">Edit</button></span></div>
     <label id="auNmL">Name other members see<input id="auName" required maxlength="40" autocomplete="off" placeholder="e.g. The Smith family"></label>
     <p class="auerr" id="auNameErr" role="alert" hidden></p>
@@ -607,7 +644,7 @@ form[hidden]{display:none}
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. If you use Google, Google knows you signed in here and shares your email address, name and profile picture with our database provider. The site doesn't show your Google name or picture to anyone.</li>
-      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you, and opening someone's friend link sends them a request they accept. Find friends searches members by name (you can turn that off in Account) or by exact email address; it shows only names, never email addresses. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
+      <li><b>Trips, friends and chat.</b> Anyone signed in can see open trips and how many people are going. Visitors who aren't signed in see only how many open trips are coming up nearby, not where or when. Names, including the host's, show only to the people going on that trip and to their friends. A friends-only trip is seen only by the host's friends and the people going. A host can make a trip friends-only at any time, and can remove someone from it; that person can no longer see or rejoin it. Your friends list is visible only to you, and opening someone's friend link sends them a request they accept. Find friends searches members by name (you can turn that off in Account) or by exact email address; it shows only names, never email addresses. Friend requests, invites and cancelled trips show up in your notifications here on the site. Only people going on a trip can read its chat. Accounts, trips and messages are stored with our database provider, Supabase, and the person who runs the site can see them to keep things working and safe. Sign-in emails go through an email delivery service.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
@@ -699,7 +736,7 @@ const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(!
 /* Trails, preserves and beaches with no posted hours are open dawn to dusk, so they count as open, not "check ahead".
    Classes, clubs, shows and volunteer groups with no open hours run on their own dates: they get "By schedule" and
    a section of their own at the end of the list, instead of padding the "to check" count. */
-{const OUT=new Set(["trail","beach"]),SCH=new Set(["lesson","arts","volunteer"]),daysOnly=/^[\d*,-]+(;[\d*,-]+)*$/;
+{const OUT=new Set(["trail","beach"]),SCH=new Set(["lesson","arts","volunteer","group"]),daysOnly=/^[\d*,-]+(;[\d*,-]+)*$/;
   PLACES.forEach(p=>{if(OUT.has(p.ty)){if(p.h==null)p.h="* dawn-dusk";else if(typeof p.h==="string"&&daysOnly.test(p.h))p.h=p.h.split(";").map(x=>x+" dawn-dusk").join(";")}
     p.sched=p.h==null&&(SCH.has(p.ty)||p.fl.includes("sched"))})}
 
@@ -808,7 +845,7 @@ function renderSheet(){const s=$("#sheet");
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row"><button type="button" class="chip" data-hs="1" aria-pressed="${F.hs}">Places with homeschool programs<span class="n">${HSN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.want))}
+    ${sec("show","Show only",`<div class="row"><button type="button" class="chip hsm" data-hs="1" aria-pressed="${F.hs}"><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/><path d="M19.5 2.5l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z" fill="currentColor" opacity=".7"/></svg><span class="mag">Homeschool programs</span><span class="n">${HSN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.want))}
     ${sec("drive","How far will you drive?",HOME.unset?`<p class="note" style="margin:0">Choose your location first.</p>`:`<div class="range"><input type="range" id="dist" min="10" max="${ANYMIN}" step="5" value="${F.maxMin}" aria-label="Maximum drive time"><output id="distOut">${F.maxMin>=ANYMIN?"Any distance":"Within "+fmtMin(F.maxMin)}</output></div>`,FCOL.drive?(F.maxMin>=ANYMIN?"any distance":"within "+fmtMin(F.maxMin)):"")}
     ${sec("cost","Cost per child",`<div class="row">${chips(COST,v=>F.cost===v,"cost")}</div>`,F.cost!=="any"?(COST.find(c=>c[0]===F.cost)||[,""])[1]:"")}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set")}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
@@ -890,7 +927,7 @@ function suggest(p,st,wet,warm){let s=0;
   return s}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, clubs and shows</h3><p>${nSch} more that run on set dates rather than open hours. Open one to see its schedule.</p></div>`:"")+cardHTML(r)}).join("")}
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups and shows</h3><p>${nSch} more that run on set dates rather than open hours. Open one to see its schedule.</p></div>`:"")+cardHTML(r)}).join("")}
 function cardHTML({p,st}){
   const cost=p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc:"Fee varies";
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));
@@ -1028,18 +1065,25 @@ const frTrip=x=>isFr(x)||(x.members||[]).some(m=>isFriend(m.id));
 const inPlan=x=>TV==="friends"&&FR_OK?frTrip(x):inView(x);
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tv]");if(!b)return;TV=b.dataset.tv==="friends"?"friends":"all";store.set("fa.tv.v1",TV);renderSoon();renderCal()});
 
+const AGEL={"0-4":[0,4],"5-8":[5,8],"9-12":[9,12],"13+":[13,99]};
+function agesText(a){if(!a||!a.length)return"All ages";const r=a.map(k=>AGEL[k]).filter(Boolean).sort((p,q)=>p[0]-q[0]);const out=[];r.forEach(([lo,hi])=>{const l=out[out.length-1];if(l&&lo===l[1]+1)l[1]=hi;else out.push([lo,hi])});
+  return"Ages "+out.map(([lo,hi])=>hi>=99?lo+"+":lo+"–"+hi).join(", ")}
 function tripRow(x,showDate){const p=placeOf(x.pid),d=parseYmd(x.date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow";
   const tm=showDate?`${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(x.time)}</span>`:fmtT(x.time);
-  return`<div class="trip${x.going.includes("You")?" mine":""}"><div class="tm">${tm}</div><div><button class="link" type="button" data-trip="${x.id}">${esc(p?p.n:"Place")}</button><div class="sub">${x.host?esc(x.host)+(x.vis==="all"?" · open to all":""):x.vis==="all"?"Open to all members":"Friends trip"}${x.note?" · "+esc(x.note):""}</div>${going(x)}</div></div>`}
+  return`<div class="trip${x.going.includes("You")?" mine":""}"><div class="tm">${tm}</div><div><button class="link" type="button" data-trip="${x.id}">${esc(p?p.n:"Place")}</button><div class="sub">${x.host?esc(x.host)+(x.vis==="all"?" · open to all":""):x.vis==="all"?"Open to all members":"Friends trip"} · ${agesText(x.ages)}${x.note?" · "+esc(x.note):""}</div>${going(x)}</div></div>`}
 
 /* ---------- next 5 days, above the calendar ---------- */
 const SOON_DAYS=5;
-function renderSoon(){const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
-  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Plan together</h3><p class="pempty">Sign in to plan trips together.</p><button type="button" class="btn sm sea" data-signin="1">Sign in</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
+let OPENN=null,OPENKEY="";
+const openCountText=()=>OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${HOME.unset?"in Maine":"within an hour of "+esc(HOME.label)} this week. Sign in to see where and join in.`:"Sign in to see trips near you and plan your own.";
+async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
+  const{data,error}=await sb.rpc("open_trip_count",{places:names,days:7});if(ME||key!==OPENKEY)return;OPENN=error?null:data;const el=$("#openCount");if(el)el.innerHTML=openCountText()}
+function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
+  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Plan together</h3><p class="howto">Find a place, post a trip, and other homeschool families join you.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
   const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),later=up.length-list.length,all=upTrips().length;
   let h=`<h3>Next ${SOON_DAYS} days</h3>`;
   if(list.length)h+=list.map(x=>tripRow(x,true)).join("");
-  else h+=`<p class="pempty">${TV==="friends"?"No friends' trips in the next "+SOON_DAYS+" days.":"No trips in the next "+SOON_DAYS+" days."} Find a place and choose <b>Plan a trip here</b>.${TV==="friends"&&all>up.length?` <button class="link" type="button" data-tv="all">See everyone's trips</button>`:""}</p>`;
+  else h+=`${all?"":`<p class="howto">Find a place, post a trip, and other homeschool families join you.</p>`}<p class="pempty">${TV==="friends"?"No friends' trips in the next "+SOON_DAYS+" days.":"No trips in the next "+SOON_DAYS+" days."} Find a place and choose <b>Plan a trip here</b>.${TV==="friends"&&all>up.length?` <button class="link" type="button" data-tv="all">See everyone's trips</button>`:""}</p>`;
   if(later)h+=`<p class="pempty">${later} more later on. Dots on the calendar mark them.</p>`;
   $("#soon").innerHTML=h;
   $("#nPlan").textContent=up.length||"";
@@ -1065,7 +1109,7 @@ async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("tri
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
   const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const dest=encodeURIComponent(p.n+", "+p.t+", Maine"),lt=p.fl.includes("tide")?lowTides(x.date):null;
-  return`<div class="thd"><div class="k">${x.vis==="all"?"Open trip":"Friends trip"}</div><h2 id="tripTitle">${esc(p.n)}</h2>
+  return`<div class="thd"><div class="k">${x.vis==="all"?"Open trip":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
     <div class="when2">${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} · ${fmtT(x.time)}</div><div class="host">${x.host?"Hosted by "+esc(x.host)+" · ":""}${esc(p.t)}</div>
     <button class="x" type="button" data-tripclose="1" aria-label="Close">×</button></div>
   <div class="tbd">
@@ -1080,14 +1124,23 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
     <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${host&&m.id!==ME.id?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0 0 10px">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see who's going and chat with them.</p>`:""}
       ${host?hostCtl(x):""}${host?`<button type="button" class="btn" data-canceltrip="${x.id}">Cancel this trip</button>`:`<button type="button" class="btn${me?" in":" pri"}" data-join="${x.id}">${me?"You're in ✓ (tap to drop out)":"I'm in!"}</button>`}${canInvite(x)?` <button type="button" class="btn" data-invite="${x.id}">Invite</button>`:""}<div id="invBox" class="invbox" hidden></div></div>
     <div class="tsec"${me?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
-    <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
+    <div class="tacts"><button class="btn sea" type="button" data-place="${p.id}">Place details</button><button class="btn" type="button" data-ics="${x.id}">Add to calendar</button><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   </div>`}
+/* Add to calendar: a 2-hour event file for the phone or computer calendar. Nothing is sent anywhere. */
+function icsFor(x){const p=placeOf(x.pid),[y,mo,da]=x.date.split("-"),[hh,mm]=x.time.split(":").map(Number),end=hh*60+mm+120;
+  const t=(h,m)=>String(Math.floor(h)).padStart(2,"0")+String(m).padStart(2,"0")+"00",e=s=>String(s).replace(/[\\;,]/g,m=>"\\"+m).replace(/\n/g,"\\n");
+  const st=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+  return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Free Afternoons//EN","BEGIN:VEVENT","UID:"+x.id+"@freeafternoons.org","DTSTAMP:"+st,
+    "DTSTART;TZID=America/New_York:"+y+mo+da+"T"+t(hh,mm),"DTEND;TZID=America/New_York:"+y+mo+da+"T"+t(Math.min(23,Math.floor(end/60)),end>=1440?59:end%60),
+    "SUMMARY:"+e(p.n+" (Free Afternoons trip)"),"LOCATION:"+e(p.n+", "+p.t+", Maine"),"DESCRIPTION:"+e((x.note?x.note+"\n\n":"")+siteURL()+"#trip="+x.id),"END:VEVENT","END:VCALENDAR"].join("\r\n")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ics]");if(!b)return;const x=S.trips.find(t=>t.id===b.dataset.ics);if(!x)return;
+  const u=URL.createObjectURL(new Blob([icsFor(x)],{type:"text/calendar"})),a=document.createElement("a");a.href=u;a.download="free-afternoons-trip.ics";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)});
 /* ---------- trips and who's going, from the database ---------- */
 function sbError(err,fallback){const m=err&&err.message||"";if(err&&err.code==="P0001"&&m)return m;return/too many messages/i.test(m)?"Too many messages. Wait a minute and try again.":/failed to fetch|network/i.test(m)?"Can't reach the server. Check your connection and try again.":fallback}
 let LOADSEQ=0,TRIPSIG="";
 async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;
   const since=ymd(addDays(today(),-30));
-  const[{data,error},cr]=await Promise.all([sb.from("trips").select("id,place_name,trip_date,trip_time,note,visibility,host_id,created_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles(display_name))").gte("trip_date",since).order("trip_date").limit(1000),sb.rpc("trip_going_counts",{since})]);
+  const[{data,error},cr]=await Promise.all([sb.from("trips").select("id,place_name,trip_date,trip_time,note,visibility,ages,host_id,created_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles(display_name))").gte("trip_date",since).order("trip_date").limit(1000),sb.rpc("trip_going_counts",{since})]);
   /* how many are going, even when you can't see who (names show only to people going, and to friends) */
   const NGO=Object.fromEntries(((!cr.error&&cr.data)||[]).map(c=>[c.trip_id,c.going]));
   if(seq!==LOADSEQ||!ME||ME.id!==me)return;
@@ -1095,7 +1148,7 @@ async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;
   TRIPS_ERR=false;
   const old=Object.fromEntries(S.trips.map(x=>[x.id,x])),who=(id,n)=>id===me?"You":n||"A family";
   S.trips=data.filter(r=>PID_BY_NAME[r.place_name]).map(r=>{const ms=(r.trip_members||[]).slice().sort((a,b)=>a.joined_at.localeCompare(b.joined_at));
-    return{id:r.id,pid:PID_BY_NAME[r.place_name],date:r.trip_date,time:r.trip_time.slice(0,5),host:r.host_id===me?"You":r.host&&r.host.display_name||null,hostId:r.host_id,n:Math.max(NGO[r.id]||0,ms.length),note:r.note,vis:r.visibility,at:Date.parse(r.created_at),
+    return{id:r.id,pid:PID_BY_NAME[r.place_name],date:r.trip_date,time:r.trip_time.slice(0,5),host:r.host_id===me?"You":r.host&&r.host.display_name||null,hostId:r.host_id,n:Math.max(NGO[r.id]||0,ms.length),note:r.note,vis:r.visibility,ages:r.ages||[],at:Date.parse(r.created_at),
       going:ms.map(m=>who(m.user_id,m.profiles&&m.profiles.display_name)),members:ms.map(m=>({id:m.user_id,name:who(m.user_id,m.profiles&&m.profiles.display_name)})),names:Object.fromEntries(ms.map(m=>[m.user_id,m.profiles&&m.profiles.display_name])),chat:old[r.id]&&old[r.id].chat}});
   /* redraw only when something changed, so a refresh doesn't fold up an open place card */
   const sig=JSON.stringify(S.trips.map(({chat,...x})=>x));
@@ -1328,7 +1381,7 @@ function askSignIn(why,after){if(!sb){toast("Sign-in isn't available right now. 
   AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();syncGoogleBtn();$("#auAddr").focus()}
 function openAccount(first){$("#auAcctH").textContent=first?"What should we call you?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
-  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;if(!first)loadFindable();$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);authStep("auAcct");showAuth()}
+  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;if(!first)loadFindable();$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
 function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:"Sign in";$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
@@ -1444,14 +1497,19 @@ function setTab(t){document.body.dataset.tab=t;document.querySelectorAll("[data-
 /* ---------- plan dialog ---------- */
 const dlg=$("#plan");
 $("#plPlace").innerHTML=PLACES.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<option value="${p.id}">${esc(p.n)} (${esc(p.t)})</option>`).join("");
-const visNote=r=>r?"Only your friends can see it. Use Invite to let them know.":"Anyone signed in can see this trip and join it.";
-$("#plVis").addEventListener("change",e=>{$("#plVisN").textContent=visNote(e.target.checked)});
-function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";$("#plVis").checked=true;$("#plVisN").textContent=visNote(true);$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+const planVis=()=>{const r=document.querySelector('input[name="plvis"]:checked');return r?r.value:""};
+const planAges=()=>[...document.querySelectorAll("#plAges [data-age]")].filter(b=>b.dataset.age&&b.getAttribute("aria-pressed")==="true").map(b=>b.dataset.age);
+$("#plAges").addEventListener("click",e=>{const b=e.target.closest("[data-age]");if(!b)return;const bs=[...document.querySelectorAll("#plAges [data-age]")];
+  if(!b.dataset.age)bs.forEach(x=>x.setAttribute("aria-pressed",String(!x.dataset.age)));
+  else{b.setAttribute("aria-pressed",String(b.getAttribute("aria-pressed")!=="true"));const any=bs.some(x=>x.dataset.age&&x.getAttribute("aria-pressed")==="true");bs[0].setAttribute("aria-pressed",String(!any))}});
+document.addEventListener("change",e=>{if(e.target.name==="plvis")authMsg("#plVisErr","")});
+function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
 $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
-  btn.disabled=true;const{data,error}=await sb.from("trips").insert({place_name:p.n,trip_date:date,trip_time:time,note:$("#plNote").value.trim(),visibility:FR_OK&&$("#plVis").checked?"friends":"all"}).select("id").single();btn.disabled=false;
+  if(FR_OK&&!planVis()){authMsg("#plVisErr","Choose who the trip is for.");document.querySelector('input[name="plvis"]').focus();return}
+  btn.disabled=true;const{data,error}=await sb.from("trips").insert({place_name:p.n,trip_date:date,trip_time:time,note:$("#plNote").value.trim(),visibility:FR_OK?planVis():"all",ages:planAges()}).select("id").single();btn.disabled=false;
   if(error)return toast(sbError(error,"Your trip didn't post. Try again."));
-  dlg.close();const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();openTrip(data.id);const nt=S.trips.find(t=>t.id===data.id),inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(inv?"Trip posted. Choose who to invite":FR_OK&&$("#plVis").checked?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
+  dlg.close();const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();openTrip(data.id);const nt=S.trips.find(t=>t.id===data.id),inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(inv?"Trip posted. Choose who to invite":FR_OK&&planVis()==="friends"?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
 
 /* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */
 const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${fmtH(h)}</option>`;return o};
@@ -1593,6 +1651,7 @@ mdlg.addEventListener("click",e=>{if(e.target.closest("[data-want]"))setTimeout(
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
 $("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
+document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
 function privFromHash(){if(location.hash!=="#privacy")return;const d=$("#priv");if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute("open","")}
@@ -1602,6 +1661,9 @@ async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr
   if(m[2]&&m[2]!==MYCODE&&!S.trips.some(x=>x.id===m[1])){if(!await addByLink(m[2]," to see this trip"))return;await loadTrips()}
   openTrip(m[1])}
 window.addEventListener("hashchange",tripFromHash);
+$("#banner").hidden=!!store.get("fa.banner.v1",false);
+$("#bannerX").addEventListener("click",()=>{$("#banner").hidden=true;store.set("fa.banner.v1",true)});
+$("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: day trips for Maine homeschool families","Free Afternoons: 400+ places in Maine for homeschool day trips, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend!"));
 render();renderSocial();loadWx();loadTides();renderAuthBtn();
 if(sb)sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});else{AUTH_READY=true;renderSoon()}
 }

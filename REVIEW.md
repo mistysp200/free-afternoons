@@ -11,7 +11,7 @@ Places whose details change often are checked more often. A place is due if any 
 | Group | Which places | Due when |
 |---|---|---|
 | **1. Past dates** | Its `hs`, `ct` or `hsp` names a specific date (such as "Dec 12", "Jan 4–8 2027" or "fall 2026") that is now in the past | Now, whatever its `checked` date |
-| **2. Scheduled** | `f` includes `sched` or `hsprog`, or it has an `hsp` field, or `ty` is `lesson` or `arts` (classes, clubs, shows, homeschool programs: terms and show dates change all the time) | 1 month after `checked` |
+| **2. Scheduled** | `f` includes `sched` or `hsprog`, or it has an `hsp` field, or `ty` is `lesson`, `arts` or `group` (classes, clubs, shows, homeschool groups and co-ops, homeschool programs: terms and dates change all the time) | 1 month after `checked` |
 | **3. Season about to turn** | `m` is a month range (such as `"5-10"`) rather than `"all"`, and next month is the first month of its season, or this month is the last | Now, if `checked` is more than 1 month old |
 | **4. Steady, year-round outdoors** | `ty` is `trail`, `beach`, `play` or `library`, and `m` is `"all"` | 6 months after `checked` |
 | **5. Everything else** | Museums, farms, rinks, pools, historic sites, attractions, volunteering | 3 months after `checked` |
