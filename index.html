@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Jordan Pond and the Bubbles in Acadia National Park, Maine">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Free Afternoons: a day-trip planner for homeschooling families across Maine. Pick a day, time and drive time to see 400+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
+<meta name="claude:search" content="Free Afternoons: a planner for family adventures across Maine, made with homeschoolers in mind. Pick a day, time and drive time to see 400+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
@@ -1084,11 +1084,11 @@ const openCountText=()=>OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${HO
 async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
   const{data,error}=await sb.rpc("open_trip_count",{places:names,days:7});if(ME||key!==OPENKEY)return;OPENN=error?null:data;const el=$("#openCount");if(el)el.innerHTML=openCountText()}
 function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
-  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Plan together</h3><p class="howto">Find a place, post a trip, and other homeschool families join you.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
+  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Plan together</h3><p class="howto">Find a place, post a trip, and other families join you.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
   const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),later=up.length-list.length,all=upTrips().length;
   let h=`<h3>Next ${SOON_DAYS} days</h3>`;
   if(list.length)h+=list.map(x=>tripRow(x,true)).join("");
-  else h+=`${all?"":`<p class="howto">Find a place, post a trip, and other homeschool families join you.</p>`}<p class="pempty">${TV==="friends"?"No friends' trips in the next "+SOON_DAYS+" days.":"No trips in the next "+SOON_DAYS+" days."} Find a place and choose <b>Plan a trip here</b>.${TV==="friends"&&all>up.length?` <button class="link" type="button" data-tv="all">See everyone's trips</button>`:""}</p>`;
+  else h+=`${all?"":`<p class="howto">Find a place, post a trip, and other families join you.</p>`}<p class="pempty">${TV==="friends"?"No friends' trips in the next "+SOON_DAYS+" days.":"No trips in the next "+SOON_DAYS+" days."} Find a place and choose <b>Plan a trip here</b>.${TV==="friends"&&all>up.length?` <button class="link" type="button" data-tv="all">See everyone's trips</button>`:""}</p>`;
   if(later)h+=`<p class="pempty">${later} more later on. Dots on the calendar mark them.</p>`;
   $("#soon").innerHTML=h;
   $("#nPlan").textContent=up.length||"";
@@ -1349,7 +1349,7 @@ async function shareLink(subject,text,url,copied){
   $("#shrCopy").onclick=async()=>{try{await navigator.clipboard.writeText(text+" "+url);d.close();toast(copied)}catch(e){prompt("Copy this link:",url)}};
   if(d.showModal)d.showModal();else d.setAttribute("open","")}
 $("#shr").addEventListener("click",e=>{if(e.target.closest("#shrGmail,#shrMail"))setTimeout(()=>$("#shr").close(),300)});
-function shareFriendLink(){if(!MYCODE)return;shareLink("Add me as a friend on Free Afternoons","Add me as a friend on Free Afternoons, for planning day trips around Maine:",siteURL()+"#friend="+MYCODE,"Friend link copied. Paste it to a friend!")}
+function shareFriendLink(){if(!MYCODE)return;shareLink("Add me as a friend on Free Afternoons","Add me as a friend on Free Afternoons, for planning adventures around Maine:",siteURL()+"#friend="+MYCODE,"Friend link copied. Paste it to a friend!")}
 /* opening someone's friend link (or a friends-trip invite): ask, then send them a friend request */
 async function addByLink(code,why){const{data:nm,error}=await sb.rpc("friend_link_name",{link:code});
   if(error||!nm){toast(error&&!/function|schema/i.test(error.message||"")?sbError(error,"That friend link didn't work."):"That friend link no longer works. Ask for a new one.");return false}
@@ -1483,8 +1483,8 @@ if(/[#&?]error=/.test(location.hash+location.search)){takeGoogle();setTimeout(()
 
 /* ---------- share the site ---------- */
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-share]");if(!b)return;e.preventDefault();
-  const url="https://freeafternoons.org/",text="Free Afternoons: day trips and places to explore in Maine, and friends to go with.";
-  shareLink("Free Afternoons: day trips around Maine",text,url,"Link copied. Paste it to a friend!")});
+  const url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting all over Maine, and friends to go with.";
+  shareLink("Free Afternoons: adventures around Maine",text,url,"Link copied. Paste it to a friend!")});
 
 
 
@@ -1681,7 +1681,7 @@ async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr
 window.addEventListener("hashchange",tripFromHash);
 $("#banner").hidden=!!store.get("fa.banner.v1",false);
 $("#bannerX").addEventListener("click",()=>{$("#banner").hidden=true;store.set("fa.banner.v1",true)});
-$("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: day trips for Maine homeschool families","Free Afternoons: 400+ places in Maine for homeschool day trips, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend!"));
+$("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 400+ places in Maine for family adventures, homeschool programs included, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend!"));
 render();renderSocial();loadWx();loadTides();renderAuthBtn();
 if(sb)sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});else{AUTH_READY=true;renderSoon()}
 }
