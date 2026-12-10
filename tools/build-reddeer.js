@@ -36,7 +36,7 @@ const switcherJS = `/* ---------- region switcher: tap the logo to change region
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){shut();b.focus()}})}`;
 
 const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
-const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.length").call(c); return c.n })();
+const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.filter(p=>!p.same).length").call(c); return c.n })();
 const NP = (nPlaces >= 200 ? Math.floor(nPlaces / 100) * 100 : Math.floor(nPlaces / 10) * 10) + "+"; /* round hundreds, like Maine's 400+ */
 
 let s = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
