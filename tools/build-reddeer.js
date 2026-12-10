@@ -14,7 +14,7 @@ const RD = {
   /* the local point person's first name, shown in the banner. Leave empty until launch. */
   contact: "",
   /* true once the site is announced: lets search engines list it */
-  launched: false,
+  launched: true,
 };
 
 /* region switcher styles and behaviour (shared with the Maine page at launch) */
