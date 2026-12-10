@@ -1,6 +1,6 @@
 # Free Afternoons
 
-A day-trip planner for homeschooling families in midcoast Maine: pick a day and time, filter by drive time, cost, learning topics and homeschool programs, then plan trips with friends.
+A day-trip planner for homeschooling families across Maine: pick a day and time, filter by drive time, cost, learning topics and homeschool programs, then plan trips with friends.
 
 - `index.html` — the site
 - `places.js` — the places, with hours, seasons, costs and notes

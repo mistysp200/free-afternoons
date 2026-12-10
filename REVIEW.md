@@ -4,16 +4,21 @@ A scheduled cloud task runs this once a month. It re-checks places whose details
 
 ## 1. Which places are due
 
-Every place in `places.js` has a `checked:"YYYY-MM-DD"` field (the date it was last confirmed). A place with no `checked` date is due now.
+Every place in `places.js` has a `checked:"YYYY-MM-DD"` field (the date it was last confirmed). A place with no `checked` date is due now. Skip any place that has a `same:` field: it is a duplicate the site hides.
 
-| Kind of place (`ty`) | Re-check every |
-|---|---|
-| `trail`, `beach`, `play` (trails, preserves, state parks, beaches, playgrounds) | 6 months |
-| everything else (museums, farms, classes, rinks, libraries, arts, attractions, swimming, historic sites, volunteer) | 3 months |
+Places whose details change often are checked more often. A place is due if any group it fits says so; count it under the first group (by number) that makes it due.
 
-A place is due when today is at or past its `checked` date plus its interval.
+| Group | Which places | Due when |
+|---|---|---|
+| **1. Past dates** | Its `hs`, `ct` or `hsp` names a specific date (such as "Dec 12", "Jan 4–8 2027" or "fall 2026") that is now in the past | Now, whatever its `checked` date |
+| **2. Scheduled** | `f` includes `sched` or `hsprog`, or it has an `hsp` field, or `ty` is `lesson` or `arts` (classes, clubs, shows, homeschool programs: terms and show dates change all the time) | 1 month after `checked` |
+| **3. Season about to turn** | `m` is a month range (such as `"5-10"`) rather than `"all"`, and next month is the first month of its season, or this month is the last | Now, if `checked` is more than 1 month old |
+| **4. Steady, year-round outdoors** | `ty` is `trail`, `beach`, `play` or `library`, and `m` is `"all"` | 6 months after `checked` |
+| **5. Everything else** | Museums, farms, rinks, pools, historic sites, attractions, volunteering | 3 months after `checked` |
 
-**At most 120 places per run**, oldest `checked` date first. If more are due, the rest wait for next month: say how many in the pull request.
+**At most 200 places per run.** Take the due places in group order (1 first, then 2, and so on), oldest `checked` date first within each group. If more are due, the rest wait for next month: say how many in the pull request, by group.
+
+When you re-check a group 1 place, also remove or update the past date so visitors never read about an event that has already happened. For example, drop a show that has ended, or change "Dec 8 and Jan 12 meetings" to "Jan 12 meeting". If the source gives the next date, use it.
 
 If nothing is due, stop: no branch, no pull request.
 
