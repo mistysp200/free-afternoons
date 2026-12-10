@@ -73,6 +73,7 @@ rep(`ring="#2c2950"`, `ring="#5e3a6e"`);
 
 /* ---- words on the page ---- */
 rep(`<span class="nplaces">400+</span> places in Maine.`, `<span class="nplaces">${NP}</span> places in central Alberta.`, 2);
+rep(`<h1>Plan your Maine adventure(s)</h1>`, `<h1>Plan your Alberta adventure(s)</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest Alberta town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
