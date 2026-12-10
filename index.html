@@ -316,10 +316,16 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .panel h3 .link{font:500 13px Inter,sans-serif;letter-spacing:0}
 .trip{display:grid;grid-template-columns:5.8em minmax(0,1fr);gap:2px 8px;padding:9px 0;border-top:1px solid var(--line)}
 .trip:first-of-type{border-top:0}
-.trip .tm{font:800 15px Archivo,sans-serif;white-space:nowrap}
-.trip .dt{display:block;font:500 12px Inter,sans-serif;color:var(--mute)}
+.trip .tm,.tgrp .tm{font:800 15px Archivo,sans-serif;white-space:nowrap}
+.trip .dt,.tgrp .dt{display:block;font:500 12px Inter,sans-serif;color:var(--mute)}
 .trip .sub{font-size:13px;color:var(--mute)}
-.trip.mine .tm{color:var(--buoy)}
+.trip.mine .tm,.tgrp .tm.mine{color:var(--buoy)}
+.tgrp{border-top:1px solid var(--line);padding:9px 0}.tgrp:first-of-type{border-top:0}
+.tgrp>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:5.8em minmax(0,1fr);gap:2px 8px}.tgrp>summary::-webkit-details-marker{display:none}
+.tgrp>summary .pl{font-weight:600}.tgrp>summary .sub{font-size:13px;color:var(--mute)}.tgrp>summary .sub::after{content:" ▾"}.tgrp[open]>summary .sub::after{content:" ▴"}
+.tgrp .trip{padding-left:12px}
+.same{background:var(--buoyBg);border-radius:10px;padding:8px 10px;margin:4px 0 10px;font-size:14px}.same p{margin:0 0 6px}.same .row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 0}
+.ptrips{display:flex;flex-wrap:wrap;gap:6px}.ptrips .link{font-weight:600}
 .go{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px}
 .go .av{width:26px;height:26px;font-size:11px;margin-right:-10px;border:2px solid var(--soft)}
 .go .cnt{margin-left:12px;font-size:13px;color:var(--mute)}
@@ -602,6 +608,7 @@ form[hidden]{display:none}
       <label>Date<input type="date" id="plDate" required></label>
       <label>Time<input type="time" id="plTime" required></label>
     </div>
+    <div class="same" id="plSame" hidden></div>
     <label>Note<textarea id="plNote" rows="2" maxlength="500" placeholder="Join us if you want to! Bring a picnic."></textarea></label>
     <fieldset class="pf"><legend>Recommended kids' ages</legend><div class="agec" id="plAges"><button type="button" class="chip" data-age="" aria-pressed="true">All ages</button><button type="button" class="chip" data-age="0-4" aria-pressed="false">0–4</button><button type="button" class="chip" data-age="5-8" aria-pressed="false">5–8</button><button type="button" class="chip" data-age="9-12" aria-pressed="false">9–12</button><button type="button" class="chip" data-age="13+" aria-pressed="false">13+</button></div></fieldset>
     <p class="note" id="plAllNote">Anyone signed in can see this trip and join it.</p>
@@ -950,7 +957,8 @@ function cardHTML({p,st}){
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));
   const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+wantT.slice(0,hs?1:2).map(t=>`<span class="tag tp">${esc(TOP[t])}</span>`).join("");
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
-  const strip=trips.length?`<div class="tstrip">${trips.map(x=>`<button type="button" class="tchip" data-trip="${x.id}">Trip planned: ${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} <span class="s">· ${x.n} going${x.going.includes("You")?", you're in":""}</span></button>`).join("")}</div>`:"";
+  const days=groupTrips(trips).sort((a,b)=>Math.min(...a.map(tripRank))-Math.min(...b.map(tripRank))||a[0].date.localeCompare(b[0].date)).slice(0,2).sort((a,b)=>a[0].date.localeCompare(b[0].date)),more=trips.length-days.reduce((a,g)=>a+g.length,0);
+  const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}">Trip planned: ${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}">${g.length} trips ${esc(fmtDay(parseYmd(x.date)).replace(/^(Today|Tomorrow)$/,s=>s.toLowerCase()).replace(/^(?!today|tomorrow)/,"on "))} <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip" data-cardopen="${p.id}">+${more} more</button>`:""}</div>`:"";
   const w=WANT.has(p.n);
   return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3>${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}<div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${esc(cost)}</div></button>${strip}<div class="tags">${tags}${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="Want to go" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
@@ -986,6 +994,7 @@ function detHTML(p){
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   <div><b>Hours</b>${esc(p.hs)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
   <div><b>Cost</b>${esc(p.ct)}</div>${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(p.mi*1.3)} road mile${Math.round(p.mi*1.3)===1?"":"s"})</div>`}
+  ${(()=>{const l=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];if(!l.length)return"";return`<div class="w"><b>Trips planned here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtT(t.time)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}
   <div class="w"><b>Parking & access</b>${esc(p.pk)}</div><div class="w"><b>Why go</b>${esc(p.ed)}</div><div class="w"><b>Local tip</b>${esc(p.tip)}</div>
   ${prac.length?`<div class="w"><b>Good to know</b>${esc(prac.join(" · "))}</div>`:""}
@@ -1081,6 +1090,7 @@ const near=(ll,r)=>!ll||HOME.unset||miles(HOME.ll,ll)<=r;
 const inView=x=>isFr(x)||near((placeOf(x.pid)||{}).ll,TRIP_RADIUS);
 const frTrip=x=>isFr(x)||(x.members||[]).some(m=>isFriend(m.id));
 const inPlan=x=>TV==="friends"&&FR_OK?frTrip(x):inView(x);
+document.addEventListener("click",e=>{if(e.target.closest("[data-soonall]")){SOON_ALL=!SOON_ALL;renderSoon()}const o=e.target.closest("[data-cardopen]");if(o){e.stopPropagation();const c=document.getElementById(o.dataset.cardopen),d=c&&c.querySelector(".det");if(d&&!d.hidden){c.querySelector(".det .ptrips")?.scrollIntoView({behavior:"smooth",block:"center"})}else openCard(o.dataset.cardopen,false)}});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tv]");if(!b)return;TV=b.dataset.tv==="friends"?"friends":"all";store.set("fa.tv.v1",TV);renderSoon();renderCal()});
 
 const AGEL={"0-4":[0,4],"5-8":[5,8],"9-12":[9,12],"13+":[13,99]};
@@ -1091,7 +1101,15 @@ function tripRow(x,showDate){const p=placeOf(x.pid),d=parseYmd(x.date),fd=fmtDay
   return`<div class="trip${x.going.includes("You")?" mine":""}"><div class="tm">${tm}</div><div><button class="link" type="button" data-trip="${x.id}">${esc(p?p.n:"Place")}</button><div class="sub">${x.host?esc(x.host)+(x.vis==="all"?" · open to all":""):x.vis==="all"?"Open to all members":"Friends trip"} · ${agesText(x.ages)}${x.note?" · "+esc(x.note):""}</div>${going(x)}</div></div>`}
 
 /* ---------- next 5 days, above the calendar ---------- */
-const SOON_DAYS=5;
+const SOON_DAYS=5,SOON_MAX=6;let SOON_ALL=false;
+/* trips you'd most want to see: yours, then friends', then places on your Want to go list, then everyone else nearby */
+const tripRank=x=>x.host==="You"||x.going.includes("You")?0:frTrip(x)?1:WANT.has((placeOf(x.pid)||{}).n)?2:3;
+/* trips at one place on one day show as a single row */
+function groupTrips(list){const m=new Map();list.forEach(x=>{const k=x.pid+"|"+x.date;if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return[...m.values()]}
+function groupRow(g){if(g.length===1)return tripRow(g[0],true);const x=g[0],p=placeOf(x.pid),d=parseYmd(x.date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow",n=g.reduce((a,t)=>a+t.n,0),mine=g.some(t=>t.going.includes("You"));
+  return`<details class="tgrp"><summary><div class="tm${mine?" mine":""}">${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(g[0].time)}–${fmtT(g[g.length-1].time)}</span></div><div><span class="pl">${esc(p?p.n:"Place")}</span><div class="sub">${g.length} trips · ${n} going</div></div></summary>${g.map(t=>tripRow(t,false)).join("")}</details>`}
+/* trips you could join at this place on this day (for the plan dialog and place cards) */
+const joinable=(pid,date)=>upTrips().filter(x=>x.pid===pid&&(!date||x.date===date)&&!x.hidden&&x.host!=="You");
 let OPENN=null,OPENKEY="";
 const openCountText=()=>OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${HOME.unset?"in Maine":"within an hour of "+esc(HOME.label)} this week. Sign in to see where and join in.`:"Sign in to see trips near you and plan your own.";
 async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
@@ -1100,7 +1118,8 @@ function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.
   if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Plan together</h3><p class="howto">Pick a place, post a trip, and invite other families along.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
   const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),later=up.length-list.length,all=upTrips().length;
   let h=`<h3>Next ${SOON_DAYS} days</h3>`;
-  if(list.length)h+=list.map(x=>tripRow(x,true)).join("");
+  if(list.length){const gs=groupTrips(list),keep=SOON_ALL||gs.length<=SOON_MAX?gs:gs.slice().sort((a,b)=>Math.min(...a.map(tripRank))-Math.min(...b.map(tripRank))||(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time)).slice(0,SOON_MAX).sort((a,b)=>(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time));
+    h+=keep.map(groupRow).join("");if(gs.length>SOON_MAX)h+=`<p class="pempty">${SOON_ALL?"":"Showing the "+SOON_MAX+" most relevant. "}<button class="link" type="button" data-soonall="1">${SOON_ALL?"Show fewer":"See all "+gs.length}</button></p>`}
   else h+=`${all?"":`<p class="howto">Pick a place, post a trip, and invite other families along.</p>`}<p class="pempty">${TV==="friends"?"No friends' trips in the next "+SOON_DAYS+" days.":"No trips in the next "+SOON_DAYS+" days."} Find a place and choose <b>Plan a trip here</b>.${TV==="friends"&&all>up.length?` <button class="link" type="button" data-tv="all">See everyone's trips</button>`:""}</p>`;
   if(later)h+=`<p class="pempty">${later} more later on. Dots on the calendar mark them.</p>`;
   $("#soon").innerHTML=h;
@@ -1520,7 +1539,7 @@ function renderCal(){
   const v=$("#dayv");if(!CSEL){v.hidden=true;v.innerHTML="";return}
   const list=(byDay[CSEL]||[]).sort((a,b)=>a.time.localeCompare(b.time)),d=parseYmd(CSEL);
   v.hidden=false;
-  v.innerHTML=`<h3>${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())}<button class="link" type="button" data-calback="1">Close</button></h3>${list.length?list.map(x=>tripRow(x,false)).join(""):ME?`<p class="pempty">Nothing planned yet.</p>`:`<p class="pempty">Sign in to see trips planned this day.</p><button type="button" class="btn sm sea" data-signin="1">Sign in</button>`}
+  v.innerHTML=`<h3>${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())}<button class="link" type="button" data-calback="1">Close</button></h3>${list.length?groupTrips(list).map(g=>g.length>1?groupRow(g):tripRow(g[0],false)).join(""):ME?`<p class="pempty">Nothing planned yet.</p>`:`<p class="pempty">Sign in to see trips planned this day.</p><button type="button" class="btn sm sea" data-signin="1">Sign in</button>`}
     ${d>=t?`<button class="btn sm sea" type="button" data-findday="${CSEL}" style="margin-top:8px">Find places open this day</button>`:""}`}
 
 function renderSocial(){renderSoon();renderCal()}
@@ -1537,7 +1556,12 @@ $("#plAges").addEventListener("click",e=>{const b=e.target.closest("[data-age]")
   if(!b.dataset.age)bs.forEach(x=>x.setAttribute("aria-pressed",String(!x.dataset.age)));
   else{b.setAttribute("aria-pressed",String(b.getAttribute("aria-pressed")!=="true"));const any=bs.some(x=>x.dataset.age&&x.getAttribute("aria-pressed")==="true");bs[0].setAttribute("aria-pressed",String(!any))}});
 document.addEventListener("change",e=>{if(e.target.name==="plvis")authMsg("#plVisErr","")});
-function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+function renderSame(){const box=$("#plSame"),p=placeOf($("#plPlace").value),date=$("#plDate").value,l=p&&date?joinable(p.id,date):[];
+  if(!l.length){box.hidden=true;box.innerHTML="";return}const fam=l.reduce((a,t)=>a+t.n,0);
+  box.innerHTML=`<p><b>${fam} ${fam===1?"family is":"families are"} already going here that day.</b> Join them, or post your own below.</p>`+l.map(t=>`<div class="row"><span>${fmtT(t.time)} · ${t.n} going${t.host?" · "+esc(t.host):""}</span><button class="btn sm" type="button" data-trip="${t.id}">See trip</button></div>`).join("");box.hidden=false}
+$("#plDate").addEventListener("change",renderSame);$("#plPlace").addEventListener("change",renderSame);
+$("#plSame").addEventListener("click",e=>{if(e.target.closest("[data-trip]"))dlg.close()});
+function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#plVisL").hidden=!FR_OK;$("#plAllNote").hidden=FR_OK;renderSame();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
 $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
   if(FR_OK&&!planVis()){authMsg("#plVisErr","Choose who the trip is for.");document.querySelector('input[name="plvis"]').focus();return}
