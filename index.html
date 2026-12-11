@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-XUH06ZHcsCc8rPqwiYuF+Cmzo6iYxE8KTkL1wbZkQOo=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DZed3/+CHm+dgtWefazkx4EfBmBtgc/CDmr6kuqkO2A=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -82,13 +82,6 @@ a{color:var(--sea2)}
 .nitem .s{color:var(--mute)}
 .nitem .why{color:var(--buoy);font-size:13px;font-weight:600}
 .nitem .nbtns{display:flex;gap:6px;margin-top:4px}
-.frl{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:2px}
-.frl li{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;padding:5px 0;border-bottom:1px solid var(--line)}
-.frl li:last-child{border-bottom:0}
-.frl .s{color:var(--mute);font-size:13px}
-.frl .acts2{display:flex;gap:10px;flex-shrink:0}
-.frsec{border-top:1px solid var(--line);margin-top:4px;padding-top:12px}
-.frsec h4{margin:0 0 6px;font-size:15px}
 .whol .frb{font-size:12px;font-weight:600;margin-left:2px}
 .whol .frs{font-size:12px;font-weight:500;color:var(--mute);margin-left:2px}
 .nmb{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
@@ -184,7 +177,6 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 #fromList{left:50%;transform:translateX(-50%)}
 .days>:first-child{margin-left:auto}
 .days>:last-child{margin-right:auto}
-.ptext{overflow-wrap:anywhere;white-space:pre-wrap}
 .todsel{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:7px 12px;font-size:16px;cursor:pointer;min-height:40px}
 .todsel:disabled{opacity:.5;cursor:default}
 .todsel option{color:#1d1b33;background:#fff}
@@ -415,9 +407,6 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .free{color:var(--spruce);font-weight:600}
 .acts2{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
 .ind{font-size:13px;color:var(--spruce);font-weight:600}
-.intb{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;cursor:pointer}
-.intb:hover{border-color:var(--spruce)}
-.intb.on{background:var(--spruce);border-color:var(--spruce);color:light-dark(#fff,#0b151c)}
 .acts2 .link{font-size:13px}
 .more{margin-top:10px;font-size:14px}
 .sample{font-size:13px;color:var(--mute);margin:0}
@@ -427,8 +416,6 @@ dialog form{display:grid;gap:12px;padding:18px}
 dialog label{display:grid;gap:4px;font-size:14px;font-weight:600}
 dialog input,dialog select,dialog textarea{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:16px;background:var(--card);font-weight:400}
 dialog .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-dialog .rad{display:flex;gap:16px}
-dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;font-weight:400}
 .note{font-size:13px;color:var(--mute);margin:0}
 .kinds{display:flex;flex-wrap:wrap;gap:6px}
 .kinds label{display:flex;flex-direction:row;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:500;cursor:pointer}
@@ -443,10 +430,6 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 .thd .x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:20px;cursor:pointer}
 .tbd{padding:16px 20px 20px;display:grid;gap:16px}
 .tsec h3{font-size:15px;color:var(--mute);font-family:Inter,sans-serif;letter-spacing:0;font-weight:600;margin-bottom:6px}
-.twx{display:flex;align-items:center;gap:14px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:64px}
-.twx svg{width:44px;height:44px;flex:none}
-.twx .big{font:800 22px Archivo,sans-serif}
-.twx .sm2{font-size:14px;color:var(--mute)}
 .tnote{margin:0;padding:10px 14px;border-left:3px solid var(--buoy);background:var(--buoyBg);border-radius:0 10px 10px 0}
 .whol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 10px;padding:0}
 .whol li{display:flex;align-items:center;gap:6px;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 3px;font-size:14px;font-weight:600}
@@ -461,9 +444,6 @@ dialog .rad label{display:flex;flex-direction:row;align-items:center;gap:6px;fon
 .tinfo li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
 .tinfo li>svg{width:22px;height:22px;flex:none;margin-top:-1px;color:var(--mute)}
 .tinfo .mu{color:var(--mute);font-size:14px}
-.tfacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;font-size:15px}
-.tfacts b{display:block;font-size:13px;color:var(--mute);font-weight:600}
-.tfacts .w{grid-column:1/-1}
 .tacts{display:flex;flex-wrap:wrap;gap:8px}
 dialog label.auchk{display:flex;align-items:flex-start;gap:8px;font-weight:400}
 dialog label.auchk input{flex:none;margin-top:3px}
@@ -535,10 +515,11 @@ form[hidden]{display:none}
 .foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;padding:20px max(3vw,16px) 32px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 .foot .legal{margin:10px 0 0;font-size:13px}
 .privl{margin:0;padding-left:1.2em;display:grid;gap:8px}
-.mybtn:focus-visible,.bell:focus-visible,.btn:focus-visible,.chip:focus-visible,.chead:focus-visible,.wstar:focus-visible,.todsel:focus-visible,.dc:focus-visible,.md:focus-visible,.tabs button:focus-visible,.ach:focus-visible,.wbtn:focus-visible,.tchip:focus-visible,.intb:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
+.mybtn:focus-visible,.bell:focus-visible,.btn:focus-visible,.chip:focus-visible,.chead:focus-visible,.wstar:focus-visible,.todsel:focus-visible,.dc:focus-visible,.md:focus-visible,.tabs button:focus-visible,.ach:focus-visible,.wbtn:focus-visible,.tchip:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
 .fbtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:999px){
  .prow>*{min-width:0;max-width:100%}
+ .vsw{display:none}
  .tabs{display:flex;position:sticky;top:var(--toph,60px);z-index:25;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(3vw,16px)}
  .tabs button{flex:1;border:0;background:none;padding:12px 4px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
  .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--buoy)}
@@ -547,7 +528,6 @@ form[hidden]{display:none}
  body[data-tab=places] #plans{display:none}
  body[data-tab=plans] #results{display:none}
  #plans{max-width:640px}
- .tfacts{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:1000px){.faiths{gap:6px}.faiths svg{width:17px;height:17px}}
 /* the tagline only fits beside the name on wide screens; narrower ones show it at the top of the hero */
@@ -671,7 +651,8 @@ form[hidden]{display:none}
 </div>
 
 <nav class="tabs" role="tablist">
-  <button role="tab" data-tabbtn="places" aria-selected="true">Places</button>
+  <button role="tab" data-tabbtn="places" data-tview="places" aria-selected="true">Places</button>
+  <button role="tab" data-tabbtn="places" data-tview="events" aria-selected="false">Events</button>
   <button role="tab" data-tabbtn="plans" aria-selected="false">Trips<span class="n" id="nPlan"></span></button>
 </nav>
 
@@ -1251,6 +1232,7 @@ function evNext(e,from,days){for(let k=0;k<days;k++){const d=addDays(from,k);if(
 function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)return"";
   const parts=e.r.split(",").map(t=>t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/)).filter(Boolean);
   if(parts.every(m=>!m[1]))return"Every "+parts.map(m=>DOWL[DOWS.indexOf(m[2])]).join(" and ");
+  if(parts.length>1&&parts.every(m=>m[1]&&m[1]!=="-1"&&m[2]===parts[0][2]))return"Every "+parts.map(m=>NTH[+m[1]]).join(" and ")+" "+DOWL[DOWS.indexOf(parts[0][2])];
   return parts.map(m=>(m[1]==="-1"?"Last ":"Every "+NTH[+m[1]]+" ")+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
 const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):"";
 const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
@@ -1262,7 +1244,9 @@ function evCard(e,d){const p=e.p;
   ${e.ed?`<p>${esc(e.ed)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Register ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button></div></div></article>`}
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
-  const on=anyDay()?[]:L.filter(e=>evOn(e,from)).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
+  const isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
+  /* an event that has already finished today drops out of the list (its next date shows under Coming up) */
+  const on=anyDay()?[]:L.filter(e=>evOn(e,from)&&!(isToday&&(e.e||e.s)&&(e.e||e.s)<hm)).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
   const later=L.filter(e=>!on.includes(e)).map(e=>({e,d:evNext(e,addDays(from,anyDay()?0:1),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
   const rd=relDay(from);$("#rh").textContent=F.q?"Events matching your search":anyDay()?"Events coming up":"Events "+rd;
   const n=on.length+later.length;$("#count").textContent=n?n+" event"+(n===1?"":"s"):"";
@@ -1271,7 +1255,7 @@ function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.fil
     +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest a place</b> above.</div>`)}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>({e,d:evNext(e,today(),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
-function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Search events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));render()}
+function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Search events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
 function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));
   openPlan(e.p.id);$("#plDate").value=date;if(e.s)$("#plTime").value=e.s;if(e.e&&END_OK){$("#plEndAdd").hidden=true;$("#plEndL").hidden=false;$("#plEnd").value=e.e}$("#plNote").value="For the "+e.n+".";renderSame()}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-evplan],[data-qclear]");if(!b)return;
@@ -1332,7 +1316,7 @@ function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll)
 function openCard(id,scroll){const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
   if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;b.setAttribute("aria-expanded","true");const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
   if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
-function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")))}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
+function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint">Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}. <button type="button" data-hint="in">Show indoor places</button></div>`}
   if(HOME.unset)h=`<div class="hint">Showing all of Maine. <button type="button" data-fromfocus="1">Choose your location</button></div>`;
@@ -1406,8 +1390,6 @@ const av=w=>`<span class="av" style="background:${FRIENDS[w]||"#53656f"}" title=
 const placeOf=id=>PLACES.find(p=>p.id===(SAMEAS[id]||id));
 const joinBtn=x=>{const me=x.going.includes("You");if(ME&&x.hostId===ME.id)return`<span class="ind">Your trip</span>`;return`<button type="button" class="btn sm${me?" in":""}" data-join="${x.id}">${me?"You're in ✓":"I'm in"}</button>`};
 const going=x=>`<div class="go">${x.going.slice(0,4).map(av).join("")}<span class="cnt">${x.n} going</span>${joinBtn(x)}</div>`;
-function inLine(list){if(!list||!list.length)return"";const mine=list.includes("You"),n=mine?["You"].concat(list.filter(x=>x!=="You")):list;
-  if(n.length===1)return mine?"":esc(n[0])+" is in";const shown=n.length>3?n.slice(0,2).concat([(n.length-2)+" others"]):n;return esc(shown.slice(0,-1).join(", "))+" and "+esc(shown[shown.length-1])+" are in"}
 const upTrips=()=>{const t=today();return S.trips.filter(x=>parseYmd(x.date)>=t).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))};
 /* one switch for the whole column: your friends, or every family in the area */
 /* friends, from the database. FR maps the other person's id to {name, st}: st is "friend", "in" (they asked you) or "out" (you asked them).
@@ -1466,7 +1448,6 @@ const tdlg=$("#tripd"),WXP={};let TRIP=null;
 async function placeWx(p){if(WXP[p.id])return WXP[p.id];
   const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${p.ll[0]}&longitude=${p.ll[1]}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunset&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=16`);WXP[p.id]=j.daily;return j.daily}
 async function fillTripWx(x){const box=$("#tripWx");if(!box)return;const p=placeOf(x.pid),d=parseYmd(x.date),n=Math.round((d-today())/864e5);
-  const wl=t=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17.5h10a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.6-1A4 4 0 0 0 7 17.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="mu">${t}</span>`;
   /* the forecast line shows only when there is a forecast: not for past trips, ones more than ~2 weeks out, or when it can't load */
   box.hidden=true;box.innerHTML="";
   if(n<0||n>15)return;
@@ -1938,7 +1919,9 @@ function renderCal(){
 function renderSocial(){renderSoon();renderCal()}
 
 let toastT;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("on"),2600)}
-function setTab(t){document.body.dataset.tab=t;document.querySelectorAll("[data-tabbtn]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tabbtn===t));if(t==="places"&&F.map)drawMap();syncFbar()}
+/* the phone tabs: Places and Events are both the list column, Trips is the trips column */
+function syncTabs(){const t=document.body.dataset.tab||"places";document.querySelectorAll("[data-tabbtn]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tabbtn===t&&(!b.dataset.tview||b.dataset.tview===VIEW))))}
+function setTab(t){document.body.dataset.tab=t;syncTabs();if(t==="places"&&F.map)drawMap();syncFbar()}
 
 /* ---------- plan dialog ---------- */
 const dlg=$("#plan");
@@ -2096,7 +2079,7 @@ document.addEventListener("click",e=>{
   else if(d.cal){CSEL=CSEL===d.cal?null:d.cal;renderCal()}
   else if(d.calback){CSEL=null;renderCal()}
   else if(d.findday){F.day=d.findday;dayChanged();FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:"smooth"})}
-  else if(d.tabbtn)setTab(d.tabbtn);
+  else if(d.tabbtn){setTab(d.tabbtn);if(d.tview&&d.tview!==VIEW)setView(d.tview)}
   else if(d.join)joinTrip(d.join)});
 $("#fbtn").addEventListener("click",()=>{FOPEN=!FOPEN;renderPlanner()});
 /* the slider only updates its label while dragging; results refresh on release */
@@ -2226,6 +2209,8 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-sketch]");
   box=document.createElement("div");box.className="skbox";box.innerHTML=sketchHTML(p,rowFor(p));b.closest(".dayof").after(box);b.textContent="Hide the sketch"});
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
+/* the Alberta footer has a Contact us link in place of About */
+{const fc=$("#footContact");if(fc)fc.addEventListener("click",e=>{e.preventDefault();openSugg("idea")})}
 {const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutContact").addEventListener("click",()=>{ad.close();openSugg("idea")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
