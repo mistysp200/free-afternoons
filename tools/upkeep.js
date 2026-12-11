@@ -25,7 +25,10 @@ for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"]]) {
 
   const last = e => e.d ? e.d.slice().sort().pop() : e.until || null;
   const over = E.filter(e => { const l = last(e); return l && l < today; });
-  const ending = E.filter(e => { const l = last(e); return (e.r || (e.d && e.d.length > 3 && e.hs)) && l && l >= today && l <= soon; });
+  const ending = E.filter(e => { const l = last(e); /* a series meets on a pattern (r) or lists dates about a week apart; a camp week or a show's run isn't one */
+    const span = e.d && e.d.length > 3 ? (new Date(l) - new Date(e.d.slice().sort()[0])) / 864e5 : 0;
+    const series = e.r || (span > 14 && span / (e.d.length - 1) >= 5);
+    return series && l && l >= today && l <= soon; });
   const stale = E.filter(e => !over.includes(e) && (!e.checked || e.checked < old2));
   const show = (t, L, f) => { if (L.length) console.log(`\n${t} (${L.length}):\n` + L.map(f).join("\n")); };
   show("Events that are over" + (PRUNE ? ", removed" : " (run with --prune to remove)"), over, e => `  - ${e.n} @ ${e.at} (last ${last(e)})`);
