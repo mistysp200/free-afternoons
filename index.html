@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-k3G+J9kcgRDhru/uDmNcdK7ch9KTWJlR2+y0cQzviRU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IqrOdXZESYJ7y0tXWLuPR5vgGGXnX3Im8exVbKdyalc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -771,6 +771,7 @@ form[hidden]{display:none}
     <label id="auNmL">Name other members see<input id="auName" required maxlength="40" autocomplete="off" placeholder="e.g. The Smith family"></label>
     <p class="auerr" id="auNameErr" role="alert" hidden></p>
     <label class="auchk" id="auFindL" hidden><input type="checkbox" id="auFind"><span>Let members find me by name in Find friends<br><span class="note">Anyone who knows your email address can still find you.</span></span></label>
+    <div id="auPush" hidden></div>
     <p class="audel" id="auDelP"><button class="link" type="button" id="auDel">Delete my account</button></p>
     <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><button class="btn" type="button" id="auSignOut">Sign out</button><span style="display:flex;gap:8px"><button class="btn" type="button" id="auClose">Close</button><button class="btn pri" type="submit" id="auSave">Save name</button></span></div>
   </form>
@@ -791,7 +792,7 @@ form[hidden]{display:none}
     <ul class="note privl">
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. Signing in with Google shares your email, name and photo with the site's database provider; the site never shows your Google name or photo.</li>
       <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time. Trips and their chat are deleted 90 days after the trip date.</li>
-      <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites, families joining your trips, new chat messages and cancelled trips show up in your notifications.</li>
+      <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites, families joining your trips, new chat messages and cancelled trips show up in your notifications. If you turn on phone notifications, your browser's own push service (from Google, Apple or Mozilla) delivers them. They show a family's name and the place, never what was written in a chat.</li>
       <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message to keep things safe. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails go through an email delivery service.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
@@ -1159,6 +1160,42 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-inst
   if(INSTP){const p=INSTP;INSTP=null;p.prompt();try{await p.userChoice}catch(_){}syncInstall()}
   else{const d=$("#instd");if(d.showModal)d.showModal()}});
 
+/* ---------- phone notifications (web push). sw.js shows them; the database's "push" function sends them ---------- */
+const VAPID="BFpGPio5EVQm_hcYQVmyEjUrYZGWgbmGaqrqErRojC1jkuWwOR62IFkJGTl-DDLJacreb83obYf3UEkmm3zREQo";
+const PUSHOK="serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
+let PUSHST="unsupported";   /* on, off, blocked, ios (needs the home-screen app first), unsupported */
+if(PUSHOK)navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator)navigator.serviceWorker.addEventListener("message",e=>{const h=e.data&&e.data.hash;if(!h)return;if(location.hash===h)window.dispatchEvent(new HashChangeEvent("hashchange"));else location.hash=h});
+const pushSub=async()=>{const reg=await navigator.serviceWorker.getRegistration();return reg?reg.pushManager.getSubscription():null};
+async function refreshPush(){
+  if(IOS&&!installed())PUSHST="ios";
+  else if(!PUSHOK)PUSHST="unsupported";
+  else if(Notification.permission==="denied")PUSHST="blocked";
+  else{try{PUSHST=Notification.permission==="granted"&&await pushSub()?"on":"off"}catch(e){PUSHST="off"}}
+  return PUSHST}
+refreshPush();
+const b64u=k=>{const t=atob(k.replace(/-/g,"+").replace(/_/g,"/"));return Uint8Array.from(t,c=>c.charCodeAt(0))};
+async function savePush(sub){const j=sub.toJSON();const{error}=await sb.rpc("save_push_sub",{endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth});return!error}
+async function pushOn(){
+  if(!sb||!ME||!PUSHOK)return;
+  if(await Notification.requestPermission()!=="granted"){await refreshPush();renderPushBox();toast("Notifications are blocked. Allow them in your browser's site settings, then try again.");return}
+  try{const reg=await navigator.serviceWorker.register("sw.js");await navigator.serviceWorker.ready;
+    const sub=await reg.pushManager.getSubscription()||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID)});
+    if(!await savePush(sub))toast("Couldn't turn on notifications. Try again.");
+    else toast("Notifications are on for this device")}catch(e){toast("Couldn't turn on notifications on this device")}
+  await refreshPush();renderPushBox()}
+async function pushOff(quiet){
+  try{const sub=PUSHOK&&await pushSub();if(sub){if(sb&&ME)await sb.rpc("remove_push_sub",{endpoint:sub.endpoint});await sub.unsubscribe()}}catch(e){}
+  await refreshPush();if(!quiet){renderPushBox();toast("Notifications are off for this device")}}
+async function pushResave(){try{if(PUSHOK&&Notification.permission==="granted"){const sub=await pushSub();if(sub)await savePush(sub)}}catch(e){}}
+async function renderPushBox(first){const box=$("#auPush");if(!box)return;if(first||!ME){box.hidden=true;return}await refreshPush();
+  box.hidden=PUSHST==="unsupported";
+  box.innerHTML=PUSHST==="ios"?`<p class="note"><b>Phone notifications</b><br>On iPhone and iPad, <button type="button" class="link" data-install="1">add Free Afternoons to your home screen</button> first, then open it from there to turn them on.</p>`
+    :PUSHST==="blocked"?`<p class="note"><b>Phone notifications</b><br>Notifications are blocked for this site. Allow them in your browser's site settings to turn them on.</p>`
+    :`<label class="auchk"><input type="checkbox" id="auPushC"${PUSHST==="on"?" checked":""}><span>Phone notifications on this device<br><span class="note">When someone invites you, joins your trip or writes in its chat, even when the site is closed.</span></span></label>`;
+  const c=$("#auPushC");if(c)c.addEventListener("change",()=>{c.disabled=true;(c.checked?pushOn():pushOff()).finally(()=>{c.disabled=false})})}
+document.addEventListener("click",e=>{if(e.target.closest("[data-pushon]")){closeBell();pushOn()}});
+
 /* ---------- notifications: trips planned at places on your Want to go list ---------- */
 let NSEEN=new Set(store.get("fa.notif.v1",[])),NOTIFS=[],NOTIFSUB=null;
 const notes=()=>upTrips().filter(x=>x.host!=="You"&&WANT.has((placeOf(x.pid)||{}).n));
@@ -1179,6 +1216,8 @@ function noteHTML(x){const un=x.read_at?"":" unread",who=esc(x.actor_name);
 function openBell(){const list=notes(),panel=$("#npanel"),gone=NOTIFS.slice();
   panel.innerHTML=`<h3>Notifications</h3>`+gone.map(noteHTML).join("")+(list.length?list.map(x=>{const p=placeOf(x.pid),d=parseYmd(x.date);
     return`<button type="button" class="nitem${NSEEN.has(x.id)?"":" unread"}" data-trip="${x.id}"><b>Trip planned at ${esc(p.n)}</b><span class="s">${esc(fmtDay(d))}, ${fmtTT(x)} ${x.host?" · "+esc(x.host):""} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span><span class="why">★ On your Want to go list</span></button>`}).join(""):gone.length?"":(ME?`<p class="nempty">Nothing yet. Tap <b>☆</b> on places you'd like to visit, and you'll see here when someone plans a trip to one.</p>`:`<p class="nempty">Sign in to hear when someone plans a trip to a place you've starred.</p>`));
+  if(ME&&PUSHST==="off")panel.insertAdjacentHTML("beforeend",`<p class="nempty"><button type="button" class="link" data-pushon="1">Get these on your phone</button>, even when the site is closed.</p>`);
+  else if(ME&&PUSHST==="ios")panel.insertAdjacentHTML("beforeend",`<p class="nempty">To get these on your iPhone, <button type="button" class="link" data-install="1">add Free Afternoons to your home screen</button>, then turn them on in Account.</p>`);
   panel.hidden=false;$("#bell").setAttribute("aria-expanded","true");
   list.forEach(x=>NSEEN.add(x.id));store.set("fa.notif.v1",[...NSEEN]);markNotifsRead();renderBell()}
 function closeBell(){$("#npanel").hidden=true;$("#bell").setAttribute("aria-expanded","false")}
@@ -1585,7 +1624,7 @@ async function markNotifsRead(){if(!sb||!ME||!NOTIFS.some(x=>!x.read_at))return;
 async function markTripNotes(id){const un=NOTIFS.filter(x=>x.trip_id===id&&!x.read_at&&(x.kind==="trip_joined"||x.kind==="trip_message"));if(!un.length||!sb||!ME)return;
   const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).in("id",un.map(x=>x.id));if(!error){un.forEach(x=>{x.read_at=at});renderBell()}}
 function dropNotifSub(){if(NOTIFSUB&&sb)sb.removeChannel(NOTIFSUB);NOTIFSUB=null}
-function subNotifs(){dropNotifSub();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id;
+function subNotifs(){dropNotifSub();pushResave();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id;
     if(!(here&&n.kind==="trip_message"))toast({friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name,trip_joined:n.actor_name+" is going to your trip at "+n.place_name,trip_message:n.actor_name+" posted in the chat for "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
     await loadNotifs();if(here)markTripNotes(TRIP);if(n.kind!=="trip_cancelled")await loadFriends();loadTrips();if(!$("#npanel").hidden)openBell()}).subscribe()}
 async function joinTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr)return;if(!ME)return askSignIn();
@@ -1837,7 +1876,7 @@ function askSignIn(why,after){if(!sb){toast("Sign-in isn't available right now. 
   AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();loadTs();syncGoogleBtn();$("#auAddr").focus()}
 function openAccount(first){$("#auAcctH").textContent=first?"What name should others see?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
-  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;if(!first)loadFindable();$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
+  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;if(!first)loadFindable();renderPushBox(first);$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
 function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:"Sign in";$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
@@ -1871,7 +1910,7 @@ $("#auDel").addEventListener("click",async()=>{if(!ME)return;
   const b=$("#auDel");b.disabled=true;const{error}=await sb.rpc("delete_my_account");b.disabled=false;
   if(error)return toast(sbError(error,"Couldn't delete your account. Try again, or use Suggest a place to ask."));
   adlg.close();await sb.auth.signOut({scope:"local"});toast("Your account was deleted")});
-$("#auSignOut").addEventListener("click",async()=>{adlg.close();await sb.auth.signOut({scope:"local"});toast("You're signed out")});
+$("#auSignOut").addEventListener("click",async()=>{adlg.close();await pushOff(true);await sb.auth.signOut({scope:"local"});toast("You're signed out")});
 function runAfterSignIn(){const f=AFTER_SIGNIN;AFTER_SIGNIN=null;if(f)f()}
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
   if(AUTH_READY&&uid===(ME&&ME.id))return;
