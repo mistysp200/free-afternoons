@@ -69,7 +69,6 @@ rep(`url(jordan-pond.jpg) center 15%/cover`, `url(hero.jpg) center 45%/cover`);
 rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent))`, `.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 72%,transparent),color-mix(in srgb,var(--sea) 52%,transparent))`);
 /* pink-lilac palette, light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#160f1a);--ink:light-dark(#2b1830,#f3e7f2);--mute:light-dark(#6f5876,#c0a9c3);--line:light-dark(#eedaec,#3a2840);--soft:light-dark(#fbf0f7,#221829);--card:light-dark(#ffffff,#1b1320);--sea:light-dark(#5e3a6e,#2e1c38);--sea2:light-dark(#a8448c,#f2a2d4);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230}`);
-rep(`ring="#2c2950"`, `ring="#5e3a6e"`);
 
 /* ---- words on the page ---- */
 rep(`<span class="nplaces">400+</span> places in Maine for homeschool adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
@@ -133,7 +132,6 @@ rep(`(Mainers drive)`, `(Albertans drive)`);
 rep(switcherHTML("me"), switcherHTML("ab"));
 /* Alberta highways are faster than Maine back roads: about 90 km/h average, 1.2x road detour */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.2/56*60));`);
-rep(`ringMiles=mn=>mn*38/60/1.3;`, `ringMiles=mn=>mn*56/60/1.2;`);
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
 
 /* ---- check: nothing Maine-specific left ---- */
