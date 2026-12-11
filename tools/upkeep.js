@@ -1,0 +1,67 @@
+/* Upkeep report for both sites: what needs attention, so a short session can go straight to it.
+   Usage: node tools/upkeep.js            (read-only; changes nothing)
+     node tools/upkeep.js --prune         also removes events that are fully over from the events files
+
+   Reports, per region:
+   - events that are over (every date past, or past their "until") — the site already hides them; --prune tidies the file
+   - events whose last date or "until" falls in the next 30 days (look for the next run or term)
+   - events not checked in over 2 months
+   - places whose text names a date that has passed (the monthly review's group 1)
+   - places not checked in over 6 months, and places with no drive times yet */
+const fs = require("fs"), path = require("path");
+const ROOT = path.join(__dirname, "..");
+const PRUNE = process.argv.includes("--prune");
+const today = new Date().toLocaleDateString("en-CA");
+const addDays = (ymd, n) => { const d = new Date(ymd + "T12:00:00"); d.setDate(d.getDate() + n); return d.toLocaleDateString("en-CA"); };
+const soon = addDays(today, 30), old2 = addDays(today, -61), old6 = addDays(today, -183);
+const MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
+
+for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"]]) {
+  const pf = path.join(ROOT, dir, "places.js"), ef = path.join(ROOT, dir, "events.js");
+  const P = new Function(fs.readFileSync(pf, "utf8") + ";return PLACES")();
+  const W = {}; let esrc = fs.readFileSync(ef, "utf8"); new Function("window", esrc)(W);
+  const E = W.EVENTS;
+  console.log(`\n=== ${label}: ${P.filter(p => !p.same && !p.gone).length} places, ${E.length} events`);
+
+  const last = e => e.d ? e.d.slice().sort().pop() : e.until || null;
+  const over = E.filter(e => { const l = last(e); return l && l < today; });
+  const ending = E.filter(e => { const l = last(e); return (e.r || (e.d && e.d.length > 3 && e.hs)) && l && l >= today && l <= soon; });
+  const stale = E.filter(e => !over.includes(e) && (!e.checked || e.checked < old2));
+  const show = (t, L, f) => { if (L.length) console.log(`\n${t} (${L.length}):\n` + L.map(f).join("\n")); };
+  show("Events that are over" + (PRUNE ? ", removed" : " (run with --prune to remove)"), over, e => `  - ${e.n} @ ${e.at} (last ${last(e)})`);
+  show("Repeating events ending in the next 30 days: look for the next term", ending, e => `  - ${e.n} @ ${e.at} (last ${last(e)})${e.web ? "  " + e.web : ""}`);
+  show("Events not checked in 2+ months", stale, e => `  - ${e.n} @ ${e.at} (checked ${e.checked || "never"})`);
+
+  // places whose visible text names a date that has passed, e.g. "Dec 12", "Jan 4–8 2027", "fall 2026"
+  const live = P.map((p, i) => ({ p, i })).filter(x => !x.p.same && !x.p.gone);
+  const past = [];
+  const y0 = +today.slice(0, 4);
+  for (const { p, i } of live) {
+    const txt = [p.hs, p.ct, p.hsp].filter(Boolean).join(" ");
+    for (const m of txt.matchAll(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:\s*[–-]\s*\d{1,2})?,?\s*(20\d\d)?/g)) {
+      const y = m[3] ? +m[3] : null; if (!y) continue; // only dates with a year are certain
+      const ymd = new Date(y, MON[m[1].toLowerCase()], +m[2]).toLocaleDateString("en-CA");
+      if (ymd < today) { past.push(`  - ${p.n} (p${i}): "${m[0].trim()}"`); break; }
+    }
+    if (/\b(spring|summer|fall|autumn|winter)\s+(20\d\d)\b/i.test(txt)) { const yy = +RegExp.$2; if (yy < y0) past.push(`  - ${p.n} (p${i}): "${RegExp.lastMatch}"`); }
+  }
+  if (past.length) console.log(`\nPlaces naming a date that has passed: recheck these (${past.length}):\n` + past.join("\n"));
+  const oldP = live.filter(x => !x.p.checked || x.p.checked < old6);
+  if (oldP.length) console.log(`\nPlaces not checked in 6+ months: ${oldP.length} (the monthly review works through these)`);
+
+  // drive-time coverage
+  const dd = path.join(ROOT, dir, "drive");
+  try { const f = fs.readdirSync(dd).find(n => n.endsWith(".json")); const j = JSON.parse(fs.readFileSync(path.join(dd, f), "utf8"));
+    const n = j.m.length;
+    if (n < P.length) console.log(`\nDrive times cover ${n} of ${P.length} place slots: run node tools/build-drive.js`);
+  } catch (e) { /* no drive folder */ }
+
+  if (PRUNE && over.length) {
+    const lines = esrc.split("\n"); let removed = 0;
+    for (const e of over) { const key = `{n:${JSON.stringify(e.n)},at:${JSON.stringify(e.at)},`; const k = lines.findIndex(l => l.startsWith(key)); if (k >= 0) { lines.splice(k, 1); removed++; } }
+    esrc = lines.join("\n").replace(/,\n\];/, "\n];");
+    new Function("window", esrc)({}); // still parses
+    fs.writeFileSync(ef, esrc); console.log(`\nRemoved ${removed} finished events from ${dir}/events.js`);
+  }
+}
+console.log("");

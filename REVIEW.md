@@ -43,7 +43,7 @@ Leave `ed`, `tip`, `pk`, `tp`, `ll` and the other descriptive fields alone unles
 - **Couldn't confirm** (site down, page gone, hours not published, sources disagree): change nothing and leave `checked` as it is, so the place is tried again next month. List it in the pull request.
 - **Seems to have closed for good:** do not delete it. Change nothing and list it at the top of the pull request for the owner to decide.
 
-Keep `places.js` exactly in its current format: one place per line, the same field names and order, UTF-8, no reformatting of lines you didn't change. Don't edit any other file.
+Keep `places.js` exactly in its current format: one place per line, the same field names and order, UTF-8, no reformatting of lines you didn't change. Apart from the events step below, don't edit any other file.
 
 ## 4. The pull request
 
@@ -55,3 +55,14 @@ Keep `places.js` exactly in its current format: one place per line, the same fie
   3. **Couldn't check**: place and why.
   4. **Confirmed unchanged**: just a count, plus the place names in a collapsed `<details>` list.
   5. **Still due**: how many places are waiting for next month, if any.
+
+## 5. Events (both regions)
+
+Events live in `events.js` (Maine) and `reddeer/events.js` (Central Alberta), one per line; the fields are explained at the top of each file. Run `node tools/upkeep.js` first: it lists what's due.
+
+- **Finished events:** run `node tools/upkeep.js --prune` to remove events whose dates are all past. (The site already hides them; this keeps the files tidy.)
+- **Repeating events ending within 30 days** (a term or season ends): check the event's `web` page. If the next term is posted, extend `until` or add the new dates, and set `checked`. If not, leave it; it will drop off on its own.
+- **Events not checked in 2 months:** confirm day, time, ages and cost on the official page, then set `checked` to today. If it has been cancelled, remove the line. At most 30 events per run, oldest `checked` first.
+- Same rules as places: official pages only, never guess a time or price, no research notes in visible text, no exclamation marks.
+- Run `node tools/check.js` before opening the pull request; it must say "All clear".
+- Add an **Events** section to the pull request body: removed, extended, changed (old → new with link), couldn't check.
