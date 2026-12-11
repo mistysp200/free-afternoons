@@ -284,6 +284,13 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .meta{font-size:14px;color:var(--mute);grid-column:1}
 .meta b{color:var(--ink);font-weight:600}
 .st{grid-row:1/3;grid-column:2;align-self:start;font-size:13px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.leaflet-tooltip.ptip{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.28);padding:9px 12px;font:13px/1.4 Inter,sans-serif;white-space:normal;width:max-content;max-width:240px}
+.leaflet-tooltip-top.ptip::before{border-top-color:var(--card)}
+.ptip b{display:block;font:700 15px/1.25 Archivo,sans-serif;margin-bottom:3px}
+.ptip span{display:block}.ptip .pt-m{color:var(--mute)}
+.ptip .pt-st{font-weight:600;color:var(--mute)}.ptip .pt-open,.ptip .pt-any{color:var(--spruce)}
+.ptip .pt-go{margin-top:4px;color:var(--sea2);font-weight:600;font-size:12px}
+.ptip .pt-tr{margin-top:5px;padding-top:5px;border-top:1px solid var(--line);color:var(--spruce);font-weight:600}
 .st-open{background:color-mix(in srgb,var(--spruce) 16%,transparent);color:var(--spruce)}
 .st-likely,.st-check,.st-sched{color:var(--mute);border:1px dashed var(--line)}
 .addend{margin:-2px 0 10px;font-size:14px}.addend[hidden]{display:none}
@@ -346,6 +353,8 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .tgrp .trip{padding-left:12px}
 .same{background:var(--buoyBg);border-radius:10px;padding:8px 10px;margin:4px 0 10px;font-size:14px}.same p{margin:0 0 6px}.same .row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 0}
 .ptrips{display:flex;flex-wrap:wrap;gap:6px}
+.w.hu{padding:8px 12px;border-left:3px solid var(--buoy);background:color-mix(in srgb,var(--buoy) 9%,var(--card));border-radius:0 10px 10px 0}
+.w.hu b{color:var(--buoy)}
 .w.nearby{margin-top:6px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--spruce) 16%,var(--card));border:1px solid color-mix(in srgb,var(--spruce) 50%,var(--line))}
 .nearby .dayof b,.nearby .nearh b{color:var(--spruce)}
 .nearby .skbox{background:var(--card)}
@@ -1080,6 +1089,7 @@ function detHTML(p){
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}
   <div class="w"><b>Parking & access</b>${esc(p.pk)}</div><div class="w"><b>Why go</b>${esc(p.ed)}</div><div class="w"><b>Local tip</b>${esc(p.tip)}</div>
+  ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${esc(p.hu.join(" · "))}</div>`:""}
   ${prac.length||p.ag||p.vt?`<div class="w"><b>Good to know</b>${esc(prac.concat(p.ag?["Best for ages "+p.ag.replace("-","–")]:[],p.vt?["Plan on about "+fmtMin(Math.round(p.vt*60))]:[]).join(" · "))}</div>`:""}
   ${p.fl.includes("tide")?`<div class="w"><b>Tides</b>Low tide matters here. Check a tide table before you go.</div>`:""}
   <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
@@ -1216,8 +1226,8 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   const tday=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
   const dot=(r,top)=>{const op=r.st.k==="open"||r.st.k==="any",t=TR[r.p.id];if(!!t!==top)return;
     const o=!t?{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}:t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
-    const tip=esc(r.p.n)+(HOME.unset?"":" · "+fmtMin(r.p.min))+(t?(t.me?"<br>You're going "+tday(t.me):"<br>Trip planned "+tday(t.fr)):"");
-    L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
+    const tip=`<b>${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${t.me?"You're going "+tday(t.me):"Trip planned "+tday(t.fr)}</span>`:""}<span class="pt-go">${touchDevice()?"Tap":"Click"} for details ›</span>`;
+    L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
   ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));
   const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
   if(lg)lg.innerHTML=(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
