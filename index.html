@@ -580,9 +580,17 @@ form[hidden]{display:none}
 .mcalh{display:flex;align-items:center;gap:8px;margin:6px 0}.mcalh b{min-width:130px;text-align:center}
 .mcleg{font-size:13px;color:var(--mute);display:flex;gap:14px;margin:4px 0 6px}.mcleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .tourhi{outline:3px solid var(--gold);outline-offset:4px;border-radius:10px;transition:outline-color .2s}
-.tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(420px,calc(100% - 24px));z-index:60;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:14px 16px}
-.tour p{margin:4px 0 12px;font-size:15px;line-height:1.45}.tour .tstep{font-size:12px;color:var(--mute);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(400px,calc(100% - 24px));z-index:60;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.28);padding:18px 18px 14px;animation:tourIn .25s ease-out}
+.tour.welcome{bottom:50%;transform:translate(-50%,50%);padding:24px 22px 16px}
+@keyframes tourIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:reduce){.tour{animation:none}}
+.tour h3{margin:0 28px 6px 0;font:700 18px/1.25 Archivo,system-ui,sans-serif}
+.tour.welcome h3{font-size:22px}
+.tour p{margin:0 0 14px;font-size:15px;line-height:1.5;color:var(--ink)}
+.tour .tx{position:absolute;top:10px;right:10px;width:30px;height:30px;border:0;background:none;color:var(--mute);font-size:20px;line-height:1;border-radius:8px;cursor:pointer}
+.tour .tx:hover{background:var(--soft);color:var(--ink)}
 .tour .tbtns{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tour .tdots{display:flex;gap:6px}.tour .tdots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.tour .tdots i.on{background:var(--sea2);width:18px;border-radius:4px}
 </style>
 </head>
 <body data-tab="places">
@@ -2057,21 +2065,23 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-orgh
   document.addEventListener("click",e=>{if(!m.hidden&&!e.target.closest("#siteMenu"))shut()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){shut();b.focus()}})}
 loadDrive();render();renderSocial();loadWx();loadTides();renderAuthBtn();
-/* ---------- first-visit tour: five short steps, shown once, replayable from the footer ---------- */
+/* ---------- first-visit tour: a welcome and five key features, shown once, replayable from the footer ---------- */
 const TOUR=[
-  ["#fromIn","Start with your town. Drive times are worked out by road from there."],
-  ["#days","Pick a day and a time of day. Places open then rise to the top, and the forecast helps on rainy days."],
-  ["#fbtn","Filters narrow things down: cost, indoors or out, topics, and what suits little ones."],
-  ["#list","Tap any place for hours, parking, a local tip and what else is nearby. ☆ Want to go saves it for later."],
-  ["#plans","Plan an adventure and invite other families, or keep it to just your family. Signing in takes a moment and needs no password."]];
+  [null,"Welcome to Free Afternoons","Hundreds of places for family adventures, each with hours, costs and drive times checked against official sources. Here's how to find a good one in under a minute."],
+  ["#fromIn","Start from home","Choose your town, or use your current location. Every place then shows its drive time by road, so you know what's realistic for an afternoon."],
+  ["#days","Pick a day","Choose a day and a part of the day to see what's open then. Each day shows the forecast, so a wet one can steer you indoors."],
+  ["#fbtn","Find the right fit","Filters narrow it down by cost, indoors or out, age, and learning topics. Homeschool programs finds places that run classes and days for homeschoolers."],
+  ["#list .card","Look closer","Open any place for hours, parking, why it's worth the trip and a local tip. Make a day of it pairs it with places nearby and sketches a timed plan. Map shows everything at once."],
+  ["#plans","Go together","Post a trip for your friends or for any family to join, or join one someone else has posted. Signing in takes a moment and needs no password."]];
 let TI=-1;
-function tourTarget(sel){let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent))el=$("#mineBtn");return el}
+function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el}
 function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.remove("tourhi"));let box=$("#tour");
   if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;store.set("fa.tour.v1",1);return}
-  const [sel,text]=TOUR[TI],el=tourTarget(sel);if(el){el.classList.add("tourhi");el.scrollIntoView({behavior:"smooth",block:"center"})}
-  if(!box){box=document.createElement("div");box.id="tour";box.className="tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");document.body.appendChild(box)}
+  const [sel,title,text]=TOUR[TI],el=tourTarget(sel);if(el){el.classList.add("tourhi");el.scrollIntoView({behavior:"smooth",block:"center"})}
+  if(!box){box=document.createElement("div");box.id="tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");box.setAttribute("aria-labelledby","tourH");document.body.appendChild(box)}
+  box.className="tour"+(sel?"":" welcome");
   const last=TI===TOUR.length-1;
-  box.innerHTML=`<span class="tstep">Quick tour · ${TI+1} of ${TOUR.length}</span><p>${esc(text)}</p><div class="tbtns"><button type="button" class="link" data-tourend="1">${last?"Close":"Skip the tour"}</button><span>${TI?`<button type="button" class="btn sm" data-tourback="1">Back</button> `:""}<button type="button" class="btn sm pri" data-tournext="1">${last?"Done":"Next"}</button></span></div>`;
+  box.innerHTML=`<button type="button" class="tx" data-tourend="1" aria-label="Close the tour">×</button><h3 id="tourH">${esc(title)}</h3><p>${esc(text)}</p><div class="tbtns">${TI?`<span class="tdots" aria-label="Step ${TI} of ${TOUR.length-1}">${TOUR.slice(1).map((_,i)=>`<i${i===TI-1?' class="on"':""}></i>`).join("")}</span>`:`<button type="button" class="link" data-tourend="1">Not now</button>`}<span>${TI>1?`<button type="button" class="btn sm" data-tourback="1">Back</button> `:""}<button type="button" class="btn sm pri" data-tournext="1">${TI?(last?"Get started":"Next"):"Show me"}</button></span></div>`;
   box.querySelector("[data-tournext]").focus({preventScroll:true})}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-tour],[data-tournext],[data-tourback],[data-tourend]");if(!t)return;e.preventDefault();
   if(t.dataset.tour){TI=0;window.scrollTo({top:0})}else if(t.dataset.tournext)TI++;else if(t.dataset.tourback)TI=Math.max(0,TI-1);else TI=-1;tourShow()});
