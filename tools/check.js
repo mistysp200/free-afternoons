@@ -31,7 +31,7 @@ for (const dir of [".", "reddeer"]) {
 
 /* wording: known, accepted hits are proper names (Theatre, Centre in Maine names; SING!, MAROONED!) */
 const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("\n")
-  .filter(l => / \| /.test(l) && !/CA spelling|US spelling|missing ed\/tip/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));
+  .filter(l => (/ \| /.test(l) || /missing ed\/tip/.test(l)) && !/CA spelling|US spelling/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));
 out.length ? console.log("! wording to look at:\n" + out.join("\n")) : ok("wording check");
 
 console.log(bad ? `\n${bad} problem(s): fix before publishing.` : "\nAll clear. Preview, then publish.");

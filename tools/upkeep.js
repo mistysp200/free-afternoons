@@ -38,11 +38,17 @@ for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"]]) {
   const y0 = +today.slice(0, 4);
   for (const { p, i } of live) {
     const txt = [p.hs, p.ct, p.hsp].filter(Boolean).join(" ");
-    for (const m of txt.matchAll(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:\s*[–-]\s*\d{1,2})?,?\s*(20\d\d)?/g)) {
-      const y = m[3] ? +m[3] : null; if (!y) continue; // only dates with a year are certain
-      const ymd = new Date(y, MON[m[1].toLowerCase()], +m[2]).toLocaleDateString("en-CA");
-      if (ymd < today) { past.push(`  - ${p.n} (p${i}): "${m[0].trim()}"`); break; }
+    /* every dated mention with a year; a range ("Nov 13, 2026 – Feb 12, 2027", "Dec 4–20, 2026") counts by its end.
+       A place is flagged only when its latest date has passed, so a range still running isn't a false alarm. */
+    const M = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\\.?";
+    const re = new RegExp(`\\b${M}\\s+(\\d{1,2})(?:,?\\s*(20\\d\\d))?(?:\\s*[–-]\\s*(?:${M}\\s+)?(\\d{1,2})(?:,?\\s*(20\\d\\d))?)?`, "g");
+    let latest = null, shown = "";
+    for (const m of txt.matchAll(re)) {
+      const [, m1, d1, y1, m2, d2, y2] = m; const y = +(y2 || y1); if (!y) continue; // only dates with a year are certain
+      const end = d2 ? new Date(y, MON[(m2 || m1).toLowerCase()], +d2) : new Date(y, MON[m1.toLowerCase()], +d1);
+      const ymd = end.toLocaleDateString("en-CA"); if (!latest || ymd > latest) { latest = ymd; shown = m[0].trim(); }
     }
+    if (latest && latest < today) past.push(`  - ${p.n} (p${i}): "${shown}"`);
     if (/\b(spring|summer|fall|autumn|winter)\s+(20\d\d)\b/i.test(txt)) { const yy = +RegExp.$2; if (yy < y0) past.push(`  - ${p.n} (p${i}): "${RegExp.lastMatch}"`); }
   }
   if (past.length) console.log(`\nPlaces naming a date that has passed: recheck these (${past.length}):\n` + past.join("\n"));
