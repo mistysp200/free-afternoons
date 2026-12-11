@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-YvkeXqQur9hrj62r3idNmcztiEf/kBIUWlkeSS+da+I=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/YBva2nIbi5efk13sp1ziXhGqP0tiHXVKf6GL7w02JU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="250+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -635,12 +635,14 @@ body.giftopen{overflow:hidden}
 #gift .gopen:focus-visible{outline:3px solid #f6e3a6;outline-offset:3px}
 @keyframes gpulse{0%,100%{box-shadow:0 0 0 0 rgba(246,227,166,.35)}50%{box-shadow:0 0 0 7px rgba(246,227,166,0)}}
 #gift.torn .gtop{opacity:0;transform:translateY(-4%) scale(1.06)}
-#gift.torn .gopen{opacity:0;pointer-events:none}
+#gift.torn .gopen,#gift.torn .gtop,#gift.torn .gh.l,#gift.torn .gh.r{pointer-events:none}
+#gift.torn .gopen{opacity:0}
 #gift.torn2 .gh.jl{transform-origin:0 0;animation:gtearL 1.5s cubic-bezier(.5,0,.3,1) forwards}
 #gift.torn2 .gh.jr{transform-origin:100% 0;animation:gtearR 1.5s cubic-bezier(.5,0,.3,1) forwards}
 #gift.shake:not(.torn2) .gh.jl,#gift.shake:not(.torn2) .gh.jr{animation:gshake .55s ease-in-out}
 @keyframes gshake{20%{transform:translateX(-3px)}40%{transform:translateX(3px)}60%{transform:translateX(-2px)}80%{transform:translateX(1px)}}
-#gift .gq{position:absolute;inset:0}
+#gift .gh.jl,#gift .gh.jr{pointer-events:none}
+#gift .gq{position:absolute;inset:0;pointer-events:auto}
 #gift .gj{position:absolute;inset:0;overflow:hidden;background:#fffbe0 repeating-linear-gradient(45deg,rgba(0,0,120,.035) 0 6px,transparent 6px 12px);color:#000080;font:15px/1.35 "Comic Sans MS","Comic Sans","Chalkboard SE",cursive}
 #gift .gj .jm{background:#000080;color:#ff6;white-space:nowrap;overflow:hidden;font:700 14px/26px "Times New Roman",serif}
 #gift .gj .jm span{display:inline-block;padding-left:100%;animation:jmq 16s linear infinite}
@@ -657,6 +659,7 @@ body.giftopen{overflow:hidden}
 #gift .gj .jt th{background:#36c;color:#fff;font:700 13px Arial,sans-serif;text-align:left;padding:5px 7px;border:1px solid #999}
 #gift .gj .jt td{border:1px solid #999;padding:5px 7px;vertical-align:top}
 #gift .gj .jt u,#gift .gj .jf u{color:#00e}
+#gift .gj .jel{cursor:pointer}
 #gift .gj .jrt{color:#f90;white-space:nowrap}
 #gift .gj .jnew{color:#f00;font:italic 700 11px Arial,sans-serif;animation:jbl 1s steps(1) infinite}
 @keyframes jbl{50%{visibility:hidden}}
@@ -2396,7 +2399,7 @@ if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||""
     return["polygon(0 0,"+P(pts.map(([x,y])=>[x+.15,y]))+",0 100%)","polygon("+P(pts)+",100% 100%,100% 0)"]};
   const [L,R]=tear(),[L2,R2]=tear();
   /* the decoy: a dated outings directory that looks like the gift for ten seconds */
-  const rows=[["Water tower","Look at it","★★"],["Gravel pit off Hwy 2","Viewing from the shoulder","★"],["Grain elevator","Count the boards","★★★"],["Hardware store <i class=\"jnew\">NEW!</i>","Seasonal aisle (Oct–Dec only)","★★★★"],["Large roadside sign","Photo opportunity","★★"],["Bank parking lot","Practise parallel parking","★"]];
+  const rows=[["Water tower","Look at it","★★"],["Gravel pit off Hwy 2","Viewing from the shoulder","★"],["<span class=\"jel\" data-gelev=\"1\">Grain elevator</span>","Count the boards","★★★"],["Hardware store <i class=\"jnew\">NEW!</i>","Seasonal aisle (Oct–Dec only)","★★★★"],["Large roadside sign","Photo opportunity","★★"],["Bank parking lot","Practise parallel parking","★"]];
   const joke=`<div class="gj" aria-hidden="true"><div class="jm"><span>★ Welcome to the Central Alberta Family Outings Directory ★ Now with 12 outings ★ Sign our guestbook ★ Site last updated March 2009 ★</span></div>
     <div class="jh"><h1>Central Alberta Family Outings</h1><p>The #1 directory of things near Red Deer!!</p></div>
     <div class="jb"><div class="jn"><span>Home</span><span>Outings</span><span>Guestbook</span><span>Webring</span><span>Links</span></div>
@@ -2419,7 +2422,9 @@ if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||""
   g.addEventListener("click",e=>{
     if(e.target.closest("[data-giftdone]")){store.set("fa.gift.v1",1);g.classList.add("bye");history.replaceState(null,"",location.pathname+location.search);
       setTimeout(()=>{g.remove();document.body.classList.remove("giftopen");if(!store.get("fa.tour.v1",0)&&HOME.unset&&TI<0){TI=0;tourShow()}},450);return}
-    if(g.classList.contains("torn"))return;g.classList.add("torn");setTimeout(()=>{g.classList.add("shake");setTimeout(()=>{g.classList.add("torn2");setTimeout(reveal,calm?300:1700)},calm?0:550)},calm?10300:11800)})}}
+    if(g.classList.contains("torn")){if(e.target.closest("[data-gelev]")&&!g.classList.contains("shake")){clearTimeout(gT);rip()}return}
+    g.classList.add("torn");gT=setTimeout(rip,(calm?300:1800)+120000)});
+  let gT=0;const rip=()=>{if(g.classList.contains("shake"))return;g.classList.add("shake");setTimeout(()=>{g.classList.add("torn2");setTimeout(reveal,calm?300:1700)},calm?0:550)}}}
 if(sb)sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});else{AUTH_READY=true;renderSoon()}
 }
 </script>
