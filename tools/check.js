@@ -1,5 +1,5 @@
 /* One command before publishing: node tools/check.js
-   1. builds reddeer/index.html (and refreshes Maine's place count and script fingerprint)
+   1. builds reddeer/index.html and nnj/index.html (and refreshes Maine's place count and script fingerprint)
    2. parse-checks the script in both pages
    3. checks both data sets: every event's host place exists, places parse, food parses
    4. runs the wording check (tools/lint.js) and prints only new kinds of problems
@@ -10,13 +10,15 @@ let bad = 0; const fail = m => { bad++; console.log("✗ " + m); }, ok = m => co
 
 try { execFileSync(process.execPath, ["tools/build-reddeer.js"], { stdio: "inherit" }); ok("Alberta page built"); }
 catch (e) { fail("build-reddeer failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" }); ok("North Jersey page built"); }
+catch (e) { fail("build-nnj failed (see above)"); }
 
-for (const f of ["index.html", "reddeer/index.html"]) {
+for (const f of ["index.html", "reddeer/index.html", "nnj/index.html"]) {
   const s = fs.readFileSync(f, "utf8"), m = s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
   try { new Function(m[1]); ok(f + " script parses"); } catch (e) { fail(f + ": " + e.message); }
 }
 
-for (const dir of [".", "reddeer"]) {
+for (const dir of [".", "reddeer", "nnj"]) {
   const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")();
   const live = new Set(P.filter(p => !p.same && !p.gone).map(p => p.n));
   const W = {}; new Function("window", fs.readFileSync(path.join(dir, "events.js"), "utf8"))(W);

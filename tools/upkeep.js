@@ -16,7 +16,7 @@ const addDays = (ymd, n) => { const d = new Date(ymd + "T12:00:00"); d.setDate(d
 const soon = addDays(today, 30), old2 = addDays(today, -61), old6 = addDays(today, -183);
 const MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
 
-for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"]]) {
+for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"], ["North Jersey", "nnj"]]) {
   const pf = path.join(ROOT, dir, "places.js"), ef = path.join(ROOT, dir, "events.js");
   const P = new Function(fs.readFileSync(pf, "utf8") + ";return PLACES")();
   const W = {}; let esrc = fs.readFileSync(ef, "utf8"); new Function("window", esrc)(W);

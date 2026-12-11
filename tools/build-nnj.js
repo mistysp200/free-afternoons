@@ -1,0 +1,140 @@
+/* Builds the North Jersey sister site (nnj/index.html) from the Maine page (index.html), the same way
+   build-reddeer.js builds Alberta. Run from the project folder:  node tools/build-nnj.js  (check.js runs it).
+   Every replacement must match exactly as many times as expected, or the build stops with an error.
+   Data lives in nnj/places.js, nnj/towns.js, nnj/events.js and nnj/eats.js; images in nnj/.
+   North Jersey is for all families: no homeschool wording or homeschool filter, and no About note.
+   Units, time zone and weather match Maine (US, Eastern). Places may sit in New York or Pennsylvania:
+   give those a state, st:"NY" or st:"PA" (default NJ), so maps and calendars find the right town. */
+const fs = require("fs"), path = require("path");
+const ROOT = path.join(__dirname, "..");
+const { setCsp, switcherHTML, placeCount, replacer } = require("./build-lib");
+
+/* ---- North Jersey settings ---- */
+const NJ = {
+  /* its own Supabase project, once it exists. Empty: the page runs without accounts and trips. */
+  sbUrl: "",
+  sbKey: "",
+  /* true once the site is announced: lets search engines list it, and puts it in the other sites' logo menus */
+  launched: false,
+};
+
+const { n: nPlaces, label: NP } = placeCount(fs.readFileSync(path.join(ROOT, "nnj/places.js"), "utf8"), 50);
+const MENP = placeCount(fs.readFileSync(path.join(ROOT, "places.js"), "utf8"), 100).label;
+
+const box = { s: fs.readFileSync(path.join(ROOT, "index.html"), "utf8") };
+const { rep, repRe } = replacer(box);
+
+/* ---- head ---- */
+repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
+rep(`<a href="#" id="footAbout">About</a> · `, `<a href="#" id="footContact">Contact us</a> · `);
+rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
+rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
+  `content="${NP} places around North Jersey for family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
+rep(`<meta name="theme-color" content="#2c2950"`, `<meta name="theme-color" content="#23446f"`);
+rep(`<meta name="theme-color" content="#1f1c3c"`, `<meta name="theme-color" content="#1a2b44"`);
+rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
+rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
+rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
+rep(`content="Jordan Pond and the Bubbles in Acadia National Park, Maine"`, `content="Free Afternoons · North Jersey"`); /* TODO with the hero photo */
+rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
+  `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties. Pick a day, time and drive time to see ${NP} places that are open, with cost and learning topics.`);
+rep(`href="fonts/`, `href="../fonts/`, 2);
+rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
+/* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
+repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
+repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
+/* no hero photo yet: a plain Jersey-blue band */
+rep(`,url(jordan-pond.jpg) center 15%/cover var(--sea);`, `,var(--sea);`);
+/* Jersey blue and buff (the state flag's colours), light and dark */
+repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#0e131b);--ink:light-dark(#1c2836,#e9edf3);--mute:light-dark(#5a6677,#a9b4c2);--line:light-dark(#e4e0d4,#2a3444);--soft:light-dark(#f5f0e3,#18202c);--card:light-dark(#ffffff,#141b26);--sea:light-dark(#23446f,#1a2b44);--sea2:light-dark(#2f5f9e,#9cc0ee);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a5a1c,#e8c88f);--buoyBg:light-dark(#f6ecd8,#2c2416);--gold:#e3c48a;--onGold:#2a2112}`);
+
+/* ---- words on the page: all families, no homeschool focus ---- */
+rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`,
+  `Trails, ledges, fire towers, lakes and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
+rep(`<span class="nplaces">${MENP}</span> places for Maine adventures.`, `<span class="nplaces">${NP}</span> places for North Jersey adventures.`, 2);
+rep(`<h1>Plan your Maine adventure(s)</h1>`, `<h1>Plan your North Jersey adventure(s)</h1>`);
+rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other families</b>`);
+rep(`<span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span>`,
+  `<span class="vp">A swimming hole, a class or a fix to a listing.</span><span class="ve">A family festival, a class series or a fix to a listing.</span>`);
+rep(`A swimming hole, a homeschool class, a correction, or an idea for the site.`, `A swimming hole, a class, a correction, or an idea for the site.`);
+rep(`<label><input type="radio" name="kind" value="homeschool"> Homeschool program</label>\n`, ``);
+rep(`homeschool:"Homeschool program",`, ``);
+rep(`Know a homeschool program, class or family event that should be here?`, `Know a class or family event that should be here?`);
+rep(` Homeschool programs finds places that run classes and days for homeschoolers.`, ``);
+/* the Homeschool programs filter button goes; its other labels (unused without hsprog places) turn neutral */
+repRe(/<button type="button" class="chip hsm" data-hs="1"[\s\S]*?<\/button>/, "");
+rep(`Homeschool programs`, `Classes and programs`, 4);
+rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
+rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
+rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
+repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?\(public domain\)\.<\/p>/, `</p>`); /* TODO logo and photo credits */
+rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
+rep(`Showing all of Maine.`, `Showing all of North Jersey.`);
+rep(`HOME.unset?"in Maine":`, `HOME.unset?"in North Jersey":`);
+rep(`for planning adventures around Maine:`, `for planning adventures around North Jersey:`);
+rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting all over Maine, and friends to go with.";
+  shareLink("Free Afternoons: adventures around Maine"`,
+  `url="https://freeafternoons.org/nnj/",text="Free Afternoons: adventures waiting all over North Jersey, and friends to go with.";
+  shareLink("Free Afternoons: adventures around North Jersey"`);
+rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: ${MENP} places in Maine for homeschool field trips and family adventures,`,
+  `shareLink("Free Afternoons: adventures around North Jersey","Free Afternoons: ${NP} places around North Jersey for family adventures,`);
+rep(`Free Afternoons is brand new and will get better with more users.`, `Free Afternoons is brand new to North Jersey and will get better with more families using it.`);
+rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (North Jersey) suggestion: "`);
+
+/* ---- places across state lines, drive speeds, no tides ---- */
+rep(`+", Maine")`, `+", "+(p.st||"NJ"))`, 3);
+rep(`p.t+", Maine",details:`, `p.t+", "+(p.st||"NJ"),details:`);
+/* denser roads and traffic than Maine: about 32 mph average on a 1.3x detour */
+rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.3/32*60));`);
+rep(`render();renderSocial();loadWx();loadTides();renderAuthBtn();`, `render();renderSocial();loadWx();renderAuthBtn();`);
+rep(`ll:[44.7,-69.4],unset:true}`, `ll:[40.98,-74.37],unset:true}`); /* Kinnelon */
+rep(`(Mainers drive)`, `(a North Jersey hour)`);
+rep(`const TRIP_RADIUS=100;`, `const TRIP_RADIUS=50;`);
+
+/* ---- this browser: keep North Jersey's saved settings apart from Maine's (same web address) ---- */
+rep(`const store={get(k,d){try{const v=localStorage.getItem(k);`, `const store={get(k,d){try{const v=localStorage.getItem("nj."+k);`);
+rep(`set(k,v){try{localStorage.setItem(k,JSON.stringify(v))`, `set(k,v){try{localStorage.setItem("nj."+k,JSON.stringify(v))`);
+
+/* ---- database ---- */
+rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";
+const sb=window.supabase?`, `const SB_URL=${JSON.stringify(NJ.sbUrl)},SB_KEY=${JSON.stringify(NJ.sbKey)};
+const sb=SB_URL&&window.supabase?`);
+
+/* ---- starting point: New Jersey towns and ZIPs ---- */
+rep(`/* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */`, `/* ---------- starting point: any North Jersey town or ZIP (list in towns.js) ---------- */`);
+rep(`const MT=typeof ME_TOWNS!=="undefined"?ME_TOWNS:[],MZ=typeof ME_ZIPS!=="undefined"?ME_ZIPS:[];`, `const MT=typeof NJ_TOWNS!=="undefined"?NJ_TOWNS:[],MZ=typeof NJ_ZIPS!=="undefined"?NJ_ZIPS:[];`);
+repRe(/const COMMON=\["Augusta",[^\]]*\];/, `const COMMON=${JSON.stringify(njCommon())};`);
+rep(`No Maine town or ZIP matches`, `No North Jersey town or ZIP matches`);
+rep(`Not listed? Type any Maine town or ZIP.`, `Not listed? Type any New Jersey town or ZIP.`);
+rep(`/* snaps to the nearest Maine town,`, `/* snaps to the nearest North Jersey town,`);
+rep(`if(!best||bd>50){toast("That looks outside Maine. Type a Maine town or ZIP instead.");return}`, `if(!best||bd>50){toast("That looks outside North Jersey. Type a New Jersey town or ZIP instead.");return}`);
+rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of North Jersey,`);
+
+/* ---- region switcher: tap the logo (this page lists every region; the others add North Jersey at launch) ---- */
+rep(switcherHTML("me", ["me", "ab"]), switcherHTML("nj", ["nj", "me", "ab"]));
+
+/* ---- check: nothing Maine-specific or homeschool left ---- */
+{
+  const t = box.s.replace(/>Maine<\/a>|aria-label="[^"]*Maine[^"]*"/g, "").replace(/\/\*[\s\S]*?\*\//g, "");
+  const hits = [/Maine/g, /homeschool|home-ed|home-educat/gi, /ME_TOWNS|ME_ZIPS/g, /villxtnwlhzvkhsgepbm/g, /jordan-pond/g]
+    .flatMap(re => [...t.matchAll(re)].map(m => "  ..." + t.slice(Math.max(0, m.index - 70), m.index + 40).replace(/\n/g, " ") + "..."));
+  if (hits.length) throw new Error("Still Maine-specific or homeschool:\n" + hits.join("\n"));
+}
+new Function(box.s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/)[1]); // parse check
+
+box.s = setCsp(box.s, "nnj/index.html");
+fs.writeFileSync(path.join(ROOT, "nnj/index.html"), box.s);
+console.log(`nnj/index.html built: ${nPlaces} places (${NP}), database ${NJ.sbUrl ? "set" : "not set yet"}, ${NJ.launched ? "launched" : "hidden from search"}.`);
+
+/* the quick-pick towns: the most populous towns in nnj/towns.js, or the ones it names in NJ_COMMON */
+function njCommon() {
+  const src = fs.readFileSync(path.join(ROOT, "nnj/towns.js"), "utf8");
+  return new Function(src + ";return typeof NJ_COMMON!=='undefined'?NJ_COMMON:NJ_TOWNS.map(t=>t[0]).slice(0,24)")().slice().sort();
+}
+
+{
+  const n = new Function(fs.readFileSync(path.join(ROOT, "nnj/places.js"), "utf8") + ";return PLACES.length")();
+  const f = path.join(ROOT, "nnj", "drive", "0.json");
+  const have = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")).m.length : 0;
+  if (have < n) console.warn(`Note: North Jersey road drive times cover ${have} of ${n} places. Run: node tools/build-drive.js`);
+}

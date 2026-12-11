@@ -2,7 +2,7 @@
    Usage: node tools/lint.js   (run from anywhere) */
 process.chdir(require("path").join(__dirname,".."));
 const fs=require('fs');
-for(const [f,ab] of [['places.js',0],['reddeer/places.js',1]]){global.window={};
+for(const [f,ab] of [['places.js',0],['reddeer/places.js',1],['nnj/places.js',0]]){global.window={};
 const P=new Function(fs.readFileSync(f,'utf8')+';return PLACES')();console.log('==',f);
 const rules=[[/!/,'exclamation'],[/hidden gem|something for everyone|fun for the whole family|step back in time|stepping back in time|must-see|perfect for/i,'stock'],[/isn't posted|not posted|sources disagree|unverified|unclear|couldn't confirm|TODO|\?\?/i,'research note'],[/  |\s[,.]/,'spacing'],[/\bouting/i,'outing']];
 if(ab)rules.push([/\brestroom|\bcenter\b|\bcolor\b|\btheater\b|\bfavorite/i,'US spelling']);else rules.push([/\bwashroom|\bcentre\b|\bcolour|\btheatre\b|\bfavourite/i,'CA spelling']);

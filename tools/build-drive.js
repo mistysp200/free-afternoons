@@ -4,19 +4,20 @@
    The site loads only the file for the visitor's town and falls back to a straight-line
    estimate for any place not in it.
 
-   Usage:  node tools/build-drive.js            Maine and Alberta, only places added since the last run
+   Usage:  node tools/build-drive.js            every region, only places added since the last run
            node tools/build-drive.js --all      recompute everything (about once a year)
-           node tools/build-drive.js rd         Alberta only (or "me" for Maine only)
+           node tools/build-drive.js rd         Alberta only ("me" Maine, "nj" North Jersey)
 
    Run it whenever places are added, before publishing. It uses the public OSRM demo server,
    politely (one request a second), so a full Maine build takes a few minutes. */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const ALL = process.argv.includes("--all");
-const only = process.argv.find(a => a === "me" || a === "rd");
+const only = process.argv.find(a => a === "me" || a === "rd" || a === "nj");
 const REGIONS = [
   { key: "me", dir: ROOT, towns: "ME_TOWNS" },
   { key: "rd", dir: path.join(ROOT, "reddeer"), towns: "AB_TOWNS" },
+  { key: "nj", dir: path.join(ROOT, "nnj"), towns: "NJ_TOWNS" },
 ].filter(r => !only || r.key === only);
 const OSRM = "https://router.project-osrm.org/table/v1/driving/";
 const PER = 10, CHUNK = 150; // towns and places per request (very long URLs fail)

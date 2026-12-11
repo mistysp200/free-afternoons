@@ -21,7 +21,7 @@ self.addEventListener("notificationclick", e => {
   const url = self.registration.scope + hash;
   e.waitUntil((async () => {
     const wins = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
-    const sc = self.registration.scope, w = wins.find(c => c.url.startsWith(sc) && (sc.endsWith("/reddeer/") || !c.url.includes("/reddeer/")));
+    const sc = self.registration.scope, w = wins.find(c => c.url.startsWith(sc) && (sc.endsWith("/reddeer/") || sc.endsWith("/nnj/") || !c.url.includes("/reddeer/") && !c.url.includes("/nnj/")));
     if (w) { await w.focus(); if (hash) w.postMessage({ hash }); return; }
     await self.clients.openWindow(url);
   })());

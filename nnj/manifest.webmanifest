@@ -1,0 +1,16 @@
+{
+  "name": "Free Afternoons North Jersey",
+  "short_name": "Free Afternoons",
+  "description": "Family adventures across North Jersey.",
+  "start_url": "/nnj/",
+  "scope": "/nnj/",
+  "id": "/nnj/",
+  "display": "standalone",
+  "background_color": "#23446f",
+  "theme_color": "#23446f",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

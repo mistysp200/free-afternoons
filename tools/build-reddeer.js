@@ -5,6 +5,9 @@
    and reddeer/towns.js; images in reddeer/. Fonts are shared with the Maine site (../fonts/). */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
+const { setCsp, switcherHTML } = require("./build-lib");
+/* regions in the logo menu on the Maine and Alberta pages; add "nj" when North Jersey launches */
+const MENU = ["me", "ab"];
 
 /* ---- Red Deer settings ---- */
 const RD = {
@@ -17,39 +20,10 @@ const RD = {
   launched: true,
 };
 
-/* region switcher styles and behaviour (shared with the Maine page at launch) */
-const switcherCSS = `.brand{position:relative}
-.logob{all:unset;cursor:pointer;display:flex;align-items:center;gap:3px;border-radius:5px;flex:none}
-.logob:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.sitem{position:absolute;top:calc(100% + 8px);left:0;z-index:60;background:var(--bg,#fff);color:var(--ink,#1d2b33);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.22);padding:6px;min-width:200px;font:600 15px Inter,sans-serif;letter-spacing:0}
-.sitem a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:8px;color:inherit;text-decoration:none}
-.sitem a:hover,.sitem a:focus-visible{background:var(--soft,#eef3f1)}
-.sitem a[aria-current]{background:var(--soft,#eef3f1)}
-.sitem a[aria-current]::after{content:"✓";margin-left:auto;color:var(--sea,#2b5c4a)}
-.sitem img{width:36px;height:24px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
-`;
-const switcherJS = `/* ---------- region switcher: tap the logo to change region ---------- */
-{const b=document.getElementById("siteSw"),m=document.getElementById("siteMenu");
-  const shut=()=>{m.hidden=true;b.setAttribute("aria-expanded","false")};
-  b.addEventListener("click",e=>{e.stopPropagation();const o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",String(o));if(o)m.querySelector("a").focus()});
-  document.addEventListener("click",e=>{if(!m.hidden&&!e.target.closest("#siteMenu"))shut()});
-  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){shut();b.focus()}})}`;
-
 const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
 const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.filter(p=>!p.same).length").call(c); return c.n })();
 const NP = Math.floor(nPlaces / 50) * 50 + "+"; /* rounded down to the fifty (Maine rounds to the hundred) */
 
-/* Content-Security-Policy: the page's one inline script is allowed by its SHA-256 fingerprint, so any other
-   inline script (say, one smuggled in through user text) won't run. The fingerprint changes with every edit,
-   so this refreshes it in the Maine page here and in the Alberta page before it's written. Browsers hash the
-   script with line endings as LF, hence the normalizing. If it's ever stale, the whole site stops working. */
-function setCsp(html, label) {
-  const m = html.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
-  const h = "sha256-" + require("crypto").createHash("sha256").update(m[1].replace(/\r\n?/g, "\n"), "utf8").digest("base64");
-  const re = /(script-src 'self' )'sha256-[A-Za-z0-9+/=]*'/g;
-  if ((html.match(re) || []).length !== 1) throw new Error(`${label}: expected one script-src fingerprint in the Content-Security-Policy`);
-  return html.replace(re, `$1'${h}'`);
-}
 /* Maine's place count ("500+") in the page's six spots follows places.js, rounded down to the hundred */
 const meSrc = fs.readFileSync(path.join(ROOT, "places.js"), "utf8");
 const meN = (() => { const c = {}; new Function(meSrc + ";this.n=PLACES.filter(p=>!p.same&&!p.gone).length").call(c); return c.n })();
@@ -165,7 +139,7 @@ rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of central
 rep(`(Mainers drive)`, `(Albertans drive)`);
 
 /* ---- region switcher: tap the logo ---- */
-rep(switcherHTML("me"), switcherHTML("ab"));
+rep(switcherHTML("me", MENU), switcherHTML("ab", MENU));
 /* Alberta highways are faster than Maine back roads: about 90 km/h average, 1.2x road detour */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.2/56*60));`);
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
@@ -183,11 +157,6 @@ s = setCsp(s, "reddeer/index.html");
 fs.writeFileSync(path.join(ROOT, "reddeer/index.html"), s);
 console.log(`reddeer/index.html built: ${nPlaces} places (${NP}), database ${RD.sbUrl ? "set" : "not set yet"}, ${RD.launched ? "launched" : "hidden from search"}.`);
 
-/* the menu under the logo; `here` is "me" or "ab". Shared with the Maine page at launch. */
-function switcherHTML(here) {
-  const me = here === "me", base = me ? "" : "../";
-  return `<button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now ${me ? "Maine" : "Central Alberta"})"><img class="logo" src="${me ? "logo.svg" : "logo.jpg"}" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="${base}"${me ? ' aria-current="page"' : ""}><img src="${base}logo.svg" alt="" width="36" height="24">Maine</a><a href="${base}reddeer/"${me ? "" : ' aria-current="page"'}><img src="${base}reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div>`;
-}
 
 /* remind whoever publishes to refresh the road drive times when places were added */
 for (const [dir, label] of [[ROOT, "Maine"], [path.join(ROOT, "reddeer"), "Alberta"]]) {

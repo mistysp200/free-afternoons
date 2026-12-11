@@ -1,7 +1,7 @@
-/* Recompute drive times to one place after its pin (ll) moved. Usage: node tools/reroute.js . "Place name"   or   node tools/reroute.js reddeer "Place name" */
+/* Recompute drive times to one place after its pin (ll) moved. Usage: node tools/reroute.js . "Place name"   or   node tools/reroute.js reddeer "Place name"   (nnj for North Jersey) */
 const fs=require('fs'),path=require('path');const [dir,name]=process.argv.slice(2);
 const load=(f,n)=>new Function(fs.readFileSync(f,'utf8')+`;return ${n}`)();
-const places=load(path.join(dir,'places.js'),'PLACES'),towns=load(path.join(dir,'towns.js'),dir.includes('reddeer')?'AB_TOWNS':'ME_TOWNS');
+const places=load(path.join(dir,'places.js'),'PLACES'),towns=load(path.join(dir,'towns.js'),dir.includes('reddeer')?'AB_TOWNS':dir.includes('nnj')?'NJ_TOWNS':'ME_TOWNS');
 const pi=places.findIndex(p=>p.n===name);if(pi<0)throw 'no place';const ll=places[pi].ll;
 (async()=>{for(let t=0;t<towns.length;t+=40){const b=towns.slice(t,t+40);
  const pts=b.map(x=>x[3].toFixed(5)+','+x[2].toFixed(5)).concat([ll[1].toFixed(5)+','+ll[0].toFixed(5)]).join(';');
