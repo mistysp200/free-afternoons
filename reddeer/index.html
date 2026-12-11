@@ -275,7 +275,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .pager .ptot{flex-basis:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:2px}
 .card{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .card:not(:has(.chead[aria-expanded=true])){cursor:pointer;transition:border-color .15s}.card:not(:has(.chead[aria-expanded=true])):hover{border-color:color-mix(in srgb,var(--sea2) 55%,var(--line))}
-.cmore{margin-left:auto;font-size:13px;font-weight:600;color:var(--sea2);white-space:nowrap}
+.cmore{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--sea2);white-space:nowrap}
 .card.flash{outline:3px solid var(--buoy)}
 .card.want{border-color:color-mix(in srgb,var(--buoy) 55%,var(--line))}
 .chead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;border:0;background:transparent;padding:12px 14px 6px;cursor:pointer}
@@ -311,14 +311,16 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .schedh h3{margin:0;font-size:17px}
 .schedh p{margin:2px 0 0;font-size:13px;color:var(--mute)}
 .st-season{background:var(--soft);color:var(--mute)}
-.tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:0 14px 12px}
+.tags{display:flex;align-items:flex-end;gap:10px;padding:0 14px 12px}
+.tgl{display:flex;flex-wrap:wrap;align-items:center;gap:5px;flex:1;min-width:0}
+@media (max-width:599px){.tags{flex-wrap:wrap;row-gap:2px}.tgl{flex-basis:100%}.tgl:empty{display:none}}
 .tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--mute)}
 .tag.tp{color:var(--sea2);background:color-mix(in srgb,var(--sea2) 10%,transparent)}
 .tag.hs{color:var(--buoy);background:var(--buoyBg)}
 .wbtn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;cursor:pointer;color:var(--mute);white-space:nowrap;min-height:30px}
 .wbtn:hover{border-color:var(--buoy);color:var(--buoy)}
 .wbtn[aria-pressed=true]{background:var(--buoyBg);border-color:var(--buoy);color:var(--buoy)}
-.wstar{margin-left:auto;border:0;background:none;padding:0;width:36px;height:36px;font-size:20px;line-height:1;cursor:pointer;color:var(--mute)}
+.wstar{flex:none;margin-left:-6px;border:0;background:none;padding:0;width:36px;height:36px;font-size:20px;line-height:1;cursor:pointer;color:var(--mute)}
 .wstar:hover,.wstar[aria-pressed=true]{color:var(--buoy)}
 .card:has(.chead[aria-expanded=true]) .tags{display:none}
 .vnote{margin:0;font-size:13px;color:var(--mute)}
@@ -1048,7 +1050,7 @@ function cardHTML({p,st}){
   const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}">Trip planned: ${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}">${g.length} trips ${esc(fmtDay(parseYmd(x.date)).replace(/^(Today|Tomorrow)$/,s=>s.toLowerCase()).replace(/^(?!today|tomorrow)/,"on "))} <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=WANT.has(p.n);
-  return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3>${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}<div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${esc(cost)}</div></button>${strip}<div class="tags">${tags}<span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3>${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}<div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${esc(cost)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="Want to go" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
 function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=!WANT.has(p.n);if(on)WANT.add(p.n);else WANT.delete(p.n);saveWant();
   if(F.want&&!on){render();return}
