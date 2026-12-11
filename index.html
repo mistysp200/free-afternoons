@@ -276,6 +276,17 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .pager[hidden]{display:none}
 .pager .ptot{flex-basis:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:2px}
 .card{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.vsw{display:inline-flex;gap:2px;padding:3px;margin:0 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
+.vsw button{border:0;background:none;color:var(--mute);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;cursor:pointer}
+.vsw button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=events] #mapwrap,body[data-view=events] #pager,body[data-view=events] #hints{display:none}
+.evh{margin:14px 2px 6px;font:700 13px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}.evh:first-child{margin-top:0}
+.ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:12px 14px}
+.evd{text-align:center;border-radius:10px;background:var(--buoyBg);color:var(--buoy);padding:6px 2px;align-self:start;line-height:1.15}.evd b{display:block;font:800 13px Archivo,sans-serif;text-transform:uppercase}.evd span{display:block;font-size:13px;font-weight:600}
+.ev h3{margin:0 0 2px;font-size:17px}.ev p{margin:6px 0 0;font-size:14.5px;line-height:1.45}
+.evx{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--mute)}
+.ev .acts{margin-top:10px}
+.w.evhere ul{margin:4px 0 0;padding-left:18px}.w.evhere li{margin:2px 0}
 .card:not(:has(.chead[aria-expanded=true])){cursor:pointer;transition:border-color .15s}.card:not(:has(.chead[aria-expanded=true])):hover{border-color:color-mix(in srgb,var(--sea2) 55%,var(--line))}
 .cmore{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--sea2);white-space:nowrap}
 .card.flash{outline:3px solid var(--buoy)}
@@ -364,6 +375,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .nearh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.nearh a{font-size:14px;font-weight:600}.nearh a::after{content:" ↗";font-weight:400;opacity:.6}
 .nrow{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .ncard{flex:0 0 168px;scroll-snap-align:start;text-align:left;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.fcard{text-decoration:none;flex-basis:190px}.fcard .fw{font-size:12.5px;line-height:1.35;color:var(--ink);opacity:.85}.dayof:empty{display:none}
 .ncard:hover{border-color:var(--sea2)}.ncard b{font-size:14px;line-height:1.25}.ncard span{font-size:13px;color:var(--mute)}.ptrips .link{font-weight:600}
 .go{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px}
 .go .av{width:26px;height:26px;font-size:11px;margin-right:-10px;border:2px solid var(--soft)}
@@ -659,6 +671,7 @@ form[hidden]{display:none}
 
 <div class="cols">
   <main id="results">
+    <div class="vsw" role="group" aria-label="Show places or events"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button></div>
     <div class="rhead"><div class="rtitle"><h2 id="rh">Places</h2><p id="count"></p></div>
       <div class="rtools">
         <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Search places, towns, topics" aria-label="Search places by name, town or topic"></form>
@@ -852,6 +865,8 @@ form[hidden]{display:none}
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
 <script src="places.js"></script>
+<script src="eats.js"></script>
+<script src="events.js"></script>
 <script src="towns.js"></script>
 <script>
 {
@@ -1032,6 +1047,7 @@ function render(){
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
   {const sch=rows.filter(r=>r.st.k==="sched");if(sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
   SHOWN=rows;renderPlanner();
+  if(VIEW==="events"){renderEvents();$("#mapwrap").hidden=true;renderCal();renderSoon();renderBell();updateFbar();return}
   const nOpen=rows.filter(r=>r.st.k==="open").length;
   if(F.q){$("#rh").textContent="Search results";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
   else if(anyDay()){$("#rh").textContent="Places, any day";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
@@ -1067,6 +1083,19 @@ document.addEventListener("click",e=>{if(FOPEN&&FFLOAT&&!e.target.closest("#shee
 /* Suggested: a common-sense score */
 function renderPager(total){const nav=$("#pager");if(total<=PAGE_SIZE){nav.hidden=true;nav.innerHTML="";return}nav.hidden=false;const n=Math.min(LIMIT,total),left=total-n;
   nav.innerHTML=(left?`<button type="button" class="btn" data-more="1">Show ${Math.min(PAGE_SIZE,left)} more</button>`:"")+`<div class="ptot">Showing ${n} of ${total}</div>`}
+/* A click outside an open place card closes it (and opening another card closes the first). Runs before the other
+   click handlers, and keeps the clicked card where it was on screen when a card above it folds up. Clicks inside
+   dialogs, the tour or a toast don't count, and nothing folds while a dialog is open. */
+document.addEventListener("click",e=>{if(document.querySelector("dialog[open]")||e.target.closest("dialog,.tour,.toast"))return;
+  const inCard=e.target.closest("article.card"),open=[...document.querySelectorAll("article.card .det:not([hidden])")].map(d=>d.closest("article.card")).filter(c=>c!==inCard);
+  if(!open.length)return;const y0=inCard?inCard.getBoundingClientRect().top:0;
+  open.forEach(c=>{c.querySelector(".det").hidden=true;const h=c.querySelector(".chead");if(h)h.setAttribute("aria-expanded","false")});
+  if(inCard){const dy=inCard.getBoundingClientRect().top-y0;if(Math.abs(dy)>1)window.scrollBy(0,dy)}},true);
+/* A click on the dimmed area around a dialog closes it, unless something has been typed into it */
+document.addEventListener("click",e=>{const d=e.target;if(!(d instanceof HTMLDialogElement)||!d.open)return;const b=d.getBoundingClientRect();
+  if(e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom)return;
+  const typed=[...d.querySelectorAll("textarea,input[type=text],input[type=email],input[type=search],input:not([type])")].some(f=>!f.hidden&&f.offsetParent&&f.value.trim()!==(f.defaultValue||"").trim());
+  if(!typed)d.close()});
 document.addEventListener("click",e=>{if(!e.target.closest("#pager [data-more]"))return;const from=LIMIT;LIMIT+=PAGE_SIZE;
   $("#list").insertAdjacentHTML("beforeend",cardsHTML(from,LIMIT));renderPager(SHOWN.length);
   const c=$("#list").children[from];if(c)c.querySelector(".chead").focus({preventScroll:true})});
@@ -1128,7 +1157,7 @@ function detHTML(p){
   <div><b>Hours</b>${esc(p.hs)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
   <div><b>Cost</b>${esc(p.ct)}</div>${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
-  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}
+  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}${evHere(p)}
   <div class="w"><b>Parking & access</b>${esc(p.pk)}</div><div class="w"><b>Why go</b>${esc(p.ed)}</div><div class="w"><b>Local tip</b>${esc(p.tip)}</div>
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${esc(p.hu.join(" · "))}</div>`:""}
   ${prac.length||p.ag||p.vt?`<div class="w"><b>Good to know</b>${esc(prac.concat(p.ag?["Best for ages "+p.ag.replace("-","–")]:[],p.vt?["Plan on about "+fmtMin(Math.round(p.vt*60))]:[]).join(" · "))}</div>`:""}
@@ -1136,7 +1165,7 @@ function detHTML(p){
   <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
   ${p.fl.includes("verify")?`<p class="w vnote">Details not fully confirmed yet.</p>`:""}
   ${ME?`<div class="w tips" data-tips="${p.id}" hidden></div>`:""}
-  <div class="w nearby"><p class="dayof" data-dayof="${p.id}">${dayOfHTML(p,null)}</p><div class="nearh"><b>Explore nearby</b></div><div class="nrow" data-near="${p.id}">${nearHTML(p,null)}</div></div>`}
+  <div class="w nearby"><p class="dayof" data-dayof="${p.id}">${dayOfHTML(p,null)}</p><div class="nearh"><b>Explore nearby</b></div><div class="nrow" data-near="${p.id}">${nearHTML(p,null)}</div><div data-food="${p.id}">${foodHTML(p)}</div></div>`}
 /* Tips from families (supabase/012_place_tips.sql): signed-in only, dated, newest first; older than 60 days fold into "Earlier".
    If the database doesn't have the tips table yet, the section stays hidden. */
 let TIPS_OK=null,TIPX=null;
@@ -1187,15 +1216,70 @@ function nearHTML(p,row){const at=q=>+q.id.slice(1);
     .filter(x=>x.ok).sort((a,b)=>a.d-b.d).slice(0,8);
   if(!l.length)return`<span class="note">Nothing else listed close by.</span>`;
   return l.map(({q})=>`<button type="button" class="ncard" data-place="${q.id}"><b>${esc(q.n)}</b><span>${esc(TYPES[q.ty]||"")}${q.t!==p.t?" · "+esc(q.t):""}</span></button>`).join("")}
+/* ---------- Events: things someone runs at a set time (a library homeschool social, a family concert, a kids-free day),
+   each hosted at a listed place, from events.js. A trip to an event is an ordinary trip at the host place, prefilled. ---------- */
+let VIEW="places";const QPH=$("#q").placeholder;
+const DOWS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],NTH=["","1st","2nd","3rd","4th"];
+const EVENTS=(window.EVENTS||[]).map((e,i)=>Object.assign({},e,{id:"e"+i,p:PLACES.find(q=>q.n===e.at)||null})).filter(e=>e.p&&e.p.ll);
+/* does event e happen on date d? r: "Thu" weekly, "Tue,Thu", "2Thu" nth weekday of the month, "-1Sat" last; d: explicit dates */
+function evOn(e,d){const y=ymd(d);if(e.from&&y<e.from)return false;if(e.until&&y>e.until)return false;if(e.skip&&e.skip.includes(y))return false;
+  if(e.m&&e.m!=="all"&&!inRange(e.m,d.getMonth()+1))return false;if(e.d)return e.d.includes(y);if(!e.r)return false;
+  return e.r.split(",").some(t=>{const m=t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/);if(!m)return false;const w=DOWS.indexOf(m[2]);if(d.getDay()!==w)return false;if(!m[1])return true;
+    const n=+m[1];if(n>0)return Math.ceil(d.getDate()/7)===n;return d.getDate()+7>new Date(d.getFullYear(),d.getMonth()+1,0).getDate()})}
+function evNext(e,from,days){for(let k=0;k<days;k++){const d=addDays(from,k);if(evOn(e,d))return d}return null}
+function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)return"";
+  const parts=e.r.split(",").map(t=>t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/)).filter(Boolean);
+  if(parts.every(m=>!m[1]))return"Every "+parts.map(m=>DOWL[DOWS.indexOf(m[2])]).join(" and ");
+  return parts.map(m=>(m[1]==="-1"?"Last ":"Every "+NTH[+m[1]]+" ")+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
+const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):"";
+const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
+function evMatch(e){if(F.q){const q=F.q.toLowerCase();if(![e.n,e.at,e.p.t,e.ed||""].some(x=>x.toLowerCase().includes(q)))return false}
+  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;return true}
+function evCard(e,d){const p=e.p;
+  return`<article class="card ev"><div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
+  <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),esc(e.at)+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
+  ${e.ed?`<p>${esc(e.ed)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Register ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}</div>
+  <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${e.web?`<a class="btn sm" href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page</a>`:""}</div></div></article>`}
+function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
+  const on=anyDay()?[]:L.filter(e=>evOn(e,from)).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
+  const later=L.filter(e=>!on.includes(e)).map(e=>({e,d:evNext(e,addDays(from,anyDay()?0:1),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
+  const rd=relDay(from);$("#rh").textContent=F.q?"Events matching your search":anyDay()?"Events coming up":"Events "+rd;
+  const n=on.length+later.length;$("#count").textContent=n?n+" event"+(n===1?"":"s"):"";
+  $("#list").innerHTML=(on.length?(anyDay()?"":`<h3 class="evh">${esc(rd==="today"||rd==="tomorrow"?rd[0].toUpperCase()+rd.slice(1):fmtDay(from))}</h3>`)+on.map(e=>evCard(e,from)).join(""):"")
+    +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Coming up":"Next 60 days"}</h3>`+later.map(x=>evCard(x.e,x.d)).join(""):"")
+    +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest a place</b> below.</div>`)}
+function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>({e,d:evNext(e,today(),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
+  return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
+function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Search events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));render()}
+function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));
+  openPlan(e.p.id);$("#plDate").value=date;if(e.s)$("#plTime").value=e.s;if(e.e&&END_OK){$("#plEndAdd").hidden=true;$("#plEndL").hidden=false;$("#plEnd").value=e.e}$("#plNote").value="For the "+e.n+".";renderSame()}
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-evplan],[data-qclear]");if(!b)return;
+  if(b.dataset.qclear){F.q="";$("#q").value="";render();return}
+  if(b.dataset.view){if(b.dataset.view!==VIEW)setView(b.dataset.view);return}
+  ev.preventDefault();ev.stopPropagation();openPlanEv(b.dataset.evplan,b.dataset.evd)},true);
+/* Food nearby: hand-picked family-friendly spots from eats.js (checked on their own sites), the nearest few that are
+   open in the chosen month, with a variety of kinds. Falls back to a map search for family restaurants. */
+const EATS=(window.EATS||[]).filter(e=>e.ll);
+const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";
+const foodMap=p=>`https://www.google.com/maps/search/family+restaurants/@${p.ll[0]},${p.ll[1]},13z`;
+function foodNear(p,n){const mon=(anyDay()?today():parseYmd(F.day)||today()).getMonth()+1,kc={},out=[];
+  for(const x of EATS.filter(e=>inSeason(e,mon)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>a.d-b.d)){
+    if(out.length===n)break;if((kc[x.e.k]||0)>=2)continue;kc[x.e.k]=(kc[x.e.k]||0)+1;out.push(x)}
+  return out}
+const eatUrl=e=>e.web?"https://"+e.web:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.n+", "+e.t)}`;
+function foodHTML(p){const l=foodNear(p,4);
+  const head=`<div class="nearh"><b>Food nearby</b><a href="${foodMap(p)}" target="_blank" rel="noopener">${l.length?"More on the map":"Search the map"}</a></div>`;
+  if(!l.length)return head+`<p class="note" style="margin:2px 0 4px">No picks close by yet.</p>`;
+  return head+`<div class="nrow">${l.map(({e,d})=>`<a class="ncard fcard" href="${eatUrl(e)}" target="_blank" rel="noopener"><b>${esc(e.n)}</b><span>${esc(e.k[0].toUpperCase()+e.k.slice(1))}${e.t!==p.t?" · "+esc(e.t):""} · ${fdist(d)}</span><span class="fw">${esc(e.w)}</span></a>`).join("")}</div>`}
 /* "Make a day of it": one or two other places open the same day, within about 20 minutes by road, preferring a different kind of place. */
-function dayOfHTML(p,row){const food=`<a href="https://www.google.com/maps/search/food/@${p.ll[0]},${p.ll[1]},14z" target="_blank" rel="noopener">find food nearby</a>`;
-  if(!row)return`Hungry after? ${food}.`;
+function dayOfHTML(p,row){
+  if(!row)return"";
   const DEST=["museum","historic","trail","beach","farm","play","swim","skate","rec"],st=status(p),c=PLACES.filter(q=>q!==p&&q.ll&&!q.sched&&DEST.includes(q.ty)&&!/YMCA|Community Cent|Youth &/i.test(q.n)).map(q=>{const m=row.m[+q.id.slice(1)];if(m==null||m>20)return null;const k=status(q).k;if(!["open","likely","any"].includes(k))return null;
       return{q,m,score:m+(q.ty===p.ty?25:0)+(k==="likely"?6:0)+(q.s&&p.s&&q.s===p.s?3:0)}}).filter(Boolean).sort((a,b)=>a.score-b.score);
   const pick=[];for(const x of c){if(pick.length===2)break;if(!pick.some(y=>y.q.ty===x.q.ty))pick.push(x)}
-  if(!pick.length||st.k==="season"||st.k==="closed")return`Hungry after? ${food}.`;
+  if(!pick.length||st.k==="season"||st.k==="closed")return"";
   const nm=x=>`<button type="button" class="link" data-place="${x.q.id}">${esc(x.q.n)}</button> (${x.m<=5?"a few":"about "+x.m} min)`;
-  return`<b>Make a day of it:</b> pair it with ${pick.map(nm).join(" or ")}, and ${food}. <button type="button" class="link" data-sketch="${p.id}">Sketch the day</button>`}
+  return`<b>Make a day of it:</b> pair it with ${pick.map(nm).join(" or ")}. <button type="button" class="link" data-sketch="${p.id}">Sketch the day</button>`}
 /* "Sketch the day" (the rules-based "Recommend a trip"): a timed outline for the chosen day. It fits real hours,
    allows a typical visit length for the kind of place, slots in lunch, adds the best second stop that's still open
    (indoors if rain is likely), and uses road drive times. No AI and no cost. */
@@ -1212,11 +1296,11 @@ function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
   if(row)for(const q of PLACES){if(q===p||!q.ll||q.sched||!DEST.includes(q.ty)||q.ty===p.ty||/YMCA|Community Cent|Youth &/i.test(q.n))continue;const m=row.m[+q.id.slice(1)];if(m==null||m>20)continue;
     const hq=hoursFit(q,d);if(!hq)continue;const t2=Math.ceil(Math.max(t2base+m/60,hq.o)*12)/12;if(hq.c-t2<0.75)continue;
     const score=m+(rain&&q.s==="out"?30:0)+(hq.guess?8:0)+(t2-(t2base+m/60))*20;if(!two||score<two.score)two={q,m,t2,e2:Math.min(t2+(q.vt||VISIT[q.ty]||1.5),hq.c,t2+2),guess:hq.guess,score}}
-  const food=`<a href="https://www.google.com/maps/search/food/@${p.ll[0]},${p.ll[1]},14z" target="_blank" rel="noopener">lunch nearby</a>`,dur=h=>fmtMin(Math.round(h*4)*15);
+  const fl=foodNear(p,4),ln=fl.find(x=>x.e.k!=="brewery")||fl[0],food=ln?`Lunch at <a href="${eatUrl(ln.e)}" target="_blank" rel="noopener">${esc(ln.e.n)}</a> (${esc(ln.e.k)}, ${fdist(ln.d)})`:`Find <a href="${foodMap(p)}" target="_blank" rel="noopener">lunch nearby</a>`,dur=h=>fmtMin(Math.round(h*4)*15);
   const li=(t,body)=>`<li><span class="skt">${fmtH(t)}</span><span>${body}</span></li>`;let h="";
   if(!HOME.unset)h+=li(Math.floor((t1-p.min/60)*12)/12,`Leave ${esc(HOME.label)} (${fmtMin(p.min)} drive)`);
   h+=li(t1,`<b>${esc(p.n)}</b>, about ${dur(e1-t1)}${hp.guess?" (check today's hours)":""}`);
-  if(lunch)h+=li(e1,`Find ${food}`);
+  if(lunch)h+=li(e1,food);
   if(two)h+=li(two.t2,`<button type="button" class="link" data-place="${two.q.id}">${esc(two.q.n)}</button>, about ${dur(two.e2-two.t2)} (${two.m<=5?"a few":two.m} min away)${two.guess?" (check hours)":""}`);
   const end=two?two.e2:e1;if(!HOME.unset&&two&&two.q.min!=null)h+=li(Math.ceil((end+two.q.min/60)*12)/12,"Home");else if(!HOME.unset)h+=li(Math.ceil((end+p.min/60)*12)/12,"Home");
   return`<p class="skh">${esc(fmtDay(d))}${rain?" · rain likely, so the second stop is indoors where possible":""}</p><ol class="sketch">${h}</ol><p class="note" style="margin:4px 0 0">A rough guide: times are estimates, and hours can change.</p>`}
@@ -1227,7 +1311,7 @@ function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll)
 function openCard(id,scroll){const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
   if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;b.setAttribute("aria-expanded","true");const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
   if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
-function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
+function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")))}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint">Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}. <button type="button" data-hint="in">Show indoor places</button></div>`}
   if(HOME.unset)h=`<div class="hint">Showing all of Maine. <button type="button" data-fromfocus="1">Choose your location</button></div>`;

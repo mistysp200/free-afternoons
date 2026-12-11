@@ -52,6 +52,8 @@ function repRe(re, b, n = 1) {
 }
 
 /* ---- head ---- */
+// Food nearby distances in km
+rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";`, `const fdist=mi=>mi<0.25?"steps away":(mi*1.609<9.95?(mi*1.609).toFixed(1):Math.round(mi*1.609))+" km";`);
 // The About note is Maine only
 repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
 rep(`<a href="#" id="footAbout">About</a> · `, "");
