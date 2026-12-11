@@ -812,7 +812,7 @@ const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.2;
 const fmtMin=m=>m<60?m+" min":Math.floor(m/60)+" hr"+(m%60?" "+m%60+" min":"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
-const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
+const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(p.gone){PLACES.splice(i,1);continue}if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
 /* Trails, preserves and beaches with no posted hours are open dawn to dusk, so they count as open, not "check ahead".
    Classes, clubs, shows and volunteer groups with no open hours run on their own dates: they get "By schedule" and
    a section of their own at the end of the list, instead of padding the "to check" count. */
