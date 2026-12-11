@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8FzrKmNMHAbWewvpUdxUN+HmBhW0JWada9YujxZn8tg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-XUH06ZHcsCc8rPqwiYuF+Cmzo6iYxE8KTkL1wbZkQOo=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -643,7 +643,7 @@ form[hidden]{display:none}
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
-<div class="banner" id="banner" hidden><span>Free Afternoons is brand new and will get better with more users. Please share it with everyone you know.</span><button type="button" class="btn sm" id="bannerShare">Share it</button><button type="button" class="bx" id="bannerX" aria-label="Hide this message">×</button></div>
+<div class="banner" id="banner" hidden><span>Free Afternoons is brand new and will get better with more users. Please share it with everyone you know!</span><button type="button" class="btn sm" id="bannerShare">Share it</button><button type="button" class="bx" id="bannerX" aria-label="Hide this message">×</button></div>
 
 <section class="hero">
   <div class="hin">
@@ -794,7 +794,7 @@ form[hidden]{display:none}
     <p>Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through facebook and yelp to get there.</p>
     <p>It's free, and it always will be. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
     <p class="note">Every listing is checked against the place's own website. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
-    <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">Get in touch</button><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>
 <dialog id="priv" aria-labelledby="privTitle">
@@ -2129,7 +2129,7 @@ document.addEventListener("click",e=>{if(!$("#npanel").hidden&&(!e.target.closes
 const SUGG_KEY="6ddcec50-47f5-4bf9-905e-ab47c922ba3a";
 const KIND_LABEL={place:"New place",event:"Event",homeschool:"Homeschool program",correction:"Correction",idea:"Idea for the site"};
 const sdlg=$("#sugg");
-function openSugg(){$("#suggForm").hidden=false;$("#sgThanks").hidden=true;$("#suggForm").reset();if(VIEW==="events")$('#suggForm input[value="event"]').checked=true;
+function openSugg(kind){$("#suggForm").hidden=false;$("#sgThanks").hidden=true;$("#suggForm").reset();const k=typeof kind==="string"?kind:VIEW==="events"?"event":"";if(k)$(`#suggForm input[value="${k}"]`).checked=true;
   $("#sgWhere").textContent=SUGG_KEY?"Your suggestion goes straight to the site's organizer. Your email is only used to reply to you.":"Suggestions aren't switched on yet, so this one will be saved in your browser only.";
   if(sdlg.showModal)sdlg.showModal();else sdlg.setAttribute("open","");setTimeout(()=>$("#sgName").focus(),50)}
 async function saveSugg(s){
@@ -2226,7 +2226,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-sketch]");
   box=document.createElement("div");box.className="skbox";box.innerHTML=sketchHTML(p,rowFor(p));b.closest(".dayof").after(box);b.textContent="Hide the sketch"});
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
-{const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
+{const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutContact").addEventListener("click",()=>{ad.close();openSugg("idea")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
 function privFromHash(){if(location.hash!=="#privacy")return;const d=$("#priv");if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute("open","")}
