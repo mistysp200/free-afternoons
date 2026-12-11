@@ -37,7 +37,7 @@ const switcherJS = `/* ---------- region switcher: tap the logo to change region
 
 const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
 const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.filter(p=>!p.same).length").call(c); return c.n })();
-const NP = (nPlaces >= 200 ? Math.floor(nPlaces / 100) * 100 : Math.floor(nPlaces / 10) * 10) + "+"; /* round hundreds, like Maine's 500+ */
+const NP = Math.floor(nPlaces / 50) * 50 + "+"; /* rounded down to the fifty (Maine rounds to the hundred) */
 
 /* Content-Security-Policy: the page's one inline script is allowed by its SHA-256 fingerprint, so any other
    inline script (say, one smuggled in through user text) won't run. The fingerprint changes with every edit,
