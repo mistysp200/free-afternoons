@@ -23,5 +23,9 @@ window.EATS=[
 {n:"Snake Lake Brewing",t:"Sylvan Lake",ll:[52.3162,-114.06958],k:"brewery",w:"All-ages taproom with board games and pub food",m:"all",web:"snakelake.beer"},
 {n:"2nd Wind Brewery & Eatery",t:"Sylvan Lake",ll:[52.30994,-114.09755],k:"brewery",w:"Minors welcome all hours; kitchen with a kids' menu",m:"all",web:"2ndwindbreweryandeatery.com"},
 {n:"Field & Forge Brewing",t:"Innisfail",ll:[52.02075,-113.98088],k:"brewery",w:"Family gastropub with a full children's menu",m:"all",web:"fieldandforge.ca"},
-{n:"Dark Woods Brewing & Coffee Roasting",t:"Innisfail",ll:[52.02806,-113.94374],k:"brewery",w:"Kids' menu and homemade food, open from breakfast",m:"all",web:"darkwoodsbrewing.com"}
+{n:"Dark Woods Brewing & Coffee Roasting",t:"Innisfail",ll:[52.02806,-113.94374],k:"brewery",w:"Kids' menu and homemade food, open from breakfast",m:"all",web:"darkwoodsbrewing.com"},
+{n:"Otherside Family Restaurant & Lounge",t:"Stettler",ll:[52.31786,-112.71863],k:"family restaurant",w:"Kids' menu of chicken fingers, grilled cheese and small pizzas, with ice cream as a side",m:"all",web:"othersidestettler.com"},
+{n:"Huckleberry's Cafe",t:"Wetaskiwin",ll:[52.95782,-113.39317],k:"family restaurant",w:"Sit-down restaurant since 1993 with house-made dishes; takes reservations for family groups",m:"all",web:"huckleberryscafe.com"},
+{n:"Sabrina's Pizzeria",t:"Blackfalds",ll:[52.37782,-113.79452],k:"pizza",w:"Family-owned pizzeria with gluten-free and keto options on request",m:"all",web:"facebook.com/Sabrinas-Pizzeria-981822078560970"},
+{n:"Bean Brokers Cappuccino Bar",t:"Olds",ll:[51.78989,-114.09665],k:"café",w:"Coffee bar since 1996 with muffins, giant cookies and smoothies",m:"all",web:"facebook.com/Bean-Brokers-44982028015"}
 ];
