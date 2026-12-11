@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IqrOdXZESYJ7y0tXWLuPR5vgGGXnX3Im8exVbKdyalc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PKVu/KseuRMiB2kaoj4JXoRusGd+B6llUA49to2c2+0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -229,9 +229,6 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .chip:hover{border-color:var(--sea2)}
 .chip[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
 .chip .n{opacity:.7;margin-left:4px}
-.range{display:flex;align-items:center;gap:12px}
-.range input{flex:1;accent-color:var(--buoy)}
-.range output{font-weight:600;white-space:nowrap;min-width:7.5em}
 .checks{display:grid;gap:2px}
 .checks label{display:flex;gap:8px;align-items:center;font-size:15px;min-height:34px}
 .checks input{width:18px;height:18px;accent-color:var(--sea2)}
@@ -643,6 +640,7 @@ form[hidden]{display:none}
     <p class="wxline" id="wxLine"></p>
     <div class="prow">
       <select class="todsel" id="todSel" aria-label="Time of day"></select>
+      <select class="todsel" id="driveSel" aria-label="Drive time" hidden></select>
       <div class="custom" id="custom" hidden><select id="fS" aria-label="From"></select>to<select id="fE" aria-label="Until"></select></div>
       <button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b id="fbtnT">Filters</b></span></button>
       <div class="achips" id="achips"></div>
@@ -924,7 +922,7 @@ if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store
 const FDESK=matchMedia("(min-width:1000px) and (pointer:fine)").matches;
 let DROW=null,DTOWN=-1,WX=null,TIDES=null,FOPEN=false,SHOWN=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
 /* which filter sections are folded (true = collapsed); like the filters themselves, this resets each visit */
-const FCOL_DEF={show:false,drive:false,cost:false,set:false,topics:true,kind:true,prac:false,also:true};
+const FCOL_DEF={show:false,cost:false,set:false,topics:true,kind:true,prac:false,also:true};
 let FCOL=FDESK?{}:Object.assign({},FCOL_DEF);
 document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.sec;if(!k)return;FCOL[k]=!e.target.open;
   const h=e.target.querySelector(".picked");if(h&&!FCOL[k])h.remove();else if(FCOL[k])renderSheet()},true);
@@ -991,19 +989,20 @@ const HSN=PLACES.filter(p=>p.fl.includes("hsprog")).length;
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
   if(F.hs)a.push(["hs","Homeschool programs"]);if(F.want)a.push(["want","★ Want to go"]);
-  if(F.maxMin!==DEF.maxMin)a.push(["dist",F.maxMin>=ANYMIN?"Any distance":"Within "+fmtMin(F.maxMin)]);
   if(F.cost!=="any")a.push(["cost",COST.find(c=>c[0]===F.cost)[1]]);
   if(F.setting!=="any")a.push(["setting",SET.find(c=>c[0]===F.setting)[1]]);
   F.topics.forEach(t=>a.push(["top:"+t,TOP[t]]));F.types.forEach(t=>a.push(["type:"+t,TYPES[t]]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
   if(!F.incCheck)a.push(["inc","Listed hours only"]);if(F.showSeason)a.push(["season","Incl. out of season"]);
   if(F.q)a.push(["q","“"+F.q+"”"]);return a}
 function removeChip(k){const[a,b]=k.split(":");
-  if(a==="hs")F.hs=false;else if(a==="want")F.want=false;else if(a==="dist")F.maxMin=DEF.maxMin;else if(a==="cost")F.cost="any";else if(a==="setting")F.setting="any";
+  if(a==="hs")F.hs=false;else if(a==="want")F.want=false;else if(a==="cost")F.cost="any";else if(a==="setting")F.setting="any";
   else if(a==="top")F.topics=F.topics.filter(x=>x!==b);else if(a==="type")F.types=F.types.filter(x=>x!==b);else if(a==="prac")F.prac=F.prac.filter(x=>x!==b);
   else if(a==="inc")F.incCheck=true;else if(a==="season")F.showSeason=false;else if(a==="q"){F.q="";$("#q").value=""}}
 function renderPlanner(){
   renderDays();$(".from").classList.toggle("need",!!HOME.unset);
   const ts=$("#todSel");if(!ts.options.length)ts.innerHTML=TODS.map(([v,l])=>`<option value="${v}">${l}</option>`).join("");ts.value=F.tod;ts.disabled=anyDay();
+  const ds=$("#driveSel"),dl=m=>m>=ANYMIN?"Any distance":"Within "+fmtMin(m),dv=DMINS.map(d=>d[0]);ds.hidden=!!HOME.unset;
+  ds.innerHTML=(dv.includes(F.maxMin)||F.maxMin>=ANYMIN?[]:[F.maxMin]).concat(dv).sort((a,b)=>a-b).map(v=>`<option value="${v}">${dl(v)}</option>`).join("");ds.value=String(Math.min(F.maxMin,ANYMIN));
   $("#custom").hidden=F.tod!=="custom"||anyDay();$("#fS").value=F.s;$("#fE").value=F.e;
   const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length;
   $("#fbtnT").innerHTML="Filters"+(nf?`<span class="cnt">${nf} on</span>`:"");
@@ -1022,7 +1021,6 @@ function renderSheet(){const s=$("#sheet");
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
   <div class="sgrid">
     ${sec("show","Show only",`<div class="row"><button type="button" class="chip hsm" data-hs="1" aria-pressed="${F.hs}"><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/><path d="M19.5 2.5l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z" fill="currentColor" opacity=".7"/></svg><span class="mag">Homeschool programs</span><span class="n">${HSN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.want))}
-    ${sec("drive","How far will you drive?",HOME.unset?`<p class="note" style="margin:0">Choose your location first.</p>`:`<div class="range"><input type="range" id="dist" min="10" max="${ANYMIN}" step="5" value="${F.maxMin}" aria-label="Maximum drive time"><output id="distOut">${F.maxMin>=ANYMIN?"Any distance":"Within "+fmtMin(F.maxMin)}</output></div>`,FCOL.drive?(F.maxMin>=ANYMIN?"any distance":"within "+fmtMin(F.maxMin)):"")}
     ${sec("cost","Cost per child",`<div class="row">${chips(COST,v=>F.cost===v,"cost")}</div>`,F.cost!=="any"?(COST.find(c=>c[0]===F.cost)||[,""])[1]:"")}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set")}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
     ${sec("topics","Topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
@@ -2144,7 +2142,7 @@ document.addEventListener("click",e=>{
   else if(d.wantf){F.want=!F.want;render()}
   else if(d.want)toggleWant(d.want);
   else if(d.rm){removeChip(d.rm);render()}
-  else if(d.clearall){const keep={day:F.day,tod:F.tod,s:F.s,e:F.e,sort:F.sort,map:F.map};F=Object.assign({},DEF,keep);$("#q").value="";render()}
+  else if(d.clearall){const keep={day:F.day,tod:F.tod,s:F.s,e:F.e,sort:F.sort,map:F.map,maxMin:F.maxMin};F=Object.assign({},DEF,keep);$("#q").value="";render()}
   else if(d.day){F.day=d.day;if(F.tod==="now"&&d.day!==ymd(today()))setTod("pm");dayChanged();render()}
   else if(d.close){FOPEN=false;renderPlanner();toResults(true)}
   else if(d.cost){F.cost=d.cost;render()}
@@ -2165,11 +2163,9 @@ document.addEventListener("click",e=>{
   else if(d.join)joinTrip(d.join)});
 $("#fbtn").addEventListener("click",()=>{FOPEN=!FOPEN;renderPlanner()});
 /* the slider only updates its label while dragging; results refresh on release */
-document.addEventListener("input",e=>{if(e.target.id==="dist"){const v=+e.target.value;$("#distOut").textContent=v>=ANYMIN?"Any distance":"Within "+fmtMin(v)}});
 let qT;
 document.addEventListener("change",e=>{const t=e.target;
-  if(t.id==="dist"){F.maxMin=+t.value;render()}
-  else if(t.id==="pickDate"&&t.value){F.day=t.value;dayChanged();render()}
+  if(t.id==="pickDate"&&t.value){F.day=t.value;dayChanged();render()}
   else if(t.id==="incCheck"){F.incCheck=t.checked;render()}
   else if(t.id==="showSeason"){F.showSeason=t.checked;render()}
   else if(t.dataset.prac){const k=t.dataset.prac;F.prac=t.checked?F.prac.concat(k):F.prac.filter(x=>x!==k);render()}});
@@ -2178,6 +2174,7 @@ document.addEventListener("click",e=>{const o=e.target.closest(".dc.other");cons
 $("#q").addEventListener("input",e=>{clearTimeout(qT);qT=setTimeout(()=>{F.q=e.target.value.trim();render()},200)});
 $("#sform").addEventListener("submit",e=>{e.preventDefault();clearTimeout(qT);F.q=$("#q").value.trim();render();$("#q").blur()});
 $("#todSel").addEventListener("change",e=>{setTod(e.target.value);render()});
+$("#driveSel").addEventListener("change",e=>{F.maxMin=+e.target.value;render()});
 $("#fS").addEventListener("change",e=>{F.s=+e.target.value;if(F.e<=F.s)F.e=Math.min(22,F.s+1);render()});
 $("#fE").addEventListener("change",e=>{F.e=+e.target.value;if(F.e<=F.s)F.s=Math.max(6,F.e-1);render()});
 $("#sort").addEventListener("change",e=>{F.sort=e.target.value;render()});
@@ -2322,10 +2319,10 @@ loadDrive();render();renderSocial();loadWx();loadTides();renderAuthBtn();
 /* ---------- first-visit tour: a welcome and five key features, shown once, replayable from the footer ---------- */
 const TOUR=[
   [null,"Welcome to Free Afternoons","Hundreds of places for family adventures, each with hours, costs and drive times checked against official sources. Here's how to find a good one in under a minute."],
-  ["#fromIn","Start from home","Choose your town, or use your current location. Every place then shows its drive time by road, so you know what's realistic for an afternoon."],
-  ["#days","Pick a day","Choose a day and a part of the day to see what's open then. Each day shows the forecast, so a wet one can steer you indoors."],
+  ["#fromIn","Start from home","Choose your town, or use your current location, then set how far you'll drive. Every place shows its drive time by road."],
+  ["#days","Pick a day","Choose a day and time to see what's open. Each day shows the forecast, so a wet one can steer you indoors."],
   ["#fbtn","Find the right fit","Filters narrow it down by cost, indoors or out, age, and learning topics. Homeschool programs finds places that run classes and days for homeschoolers."],
-  ["#list .card","Look closer","Open any place for hours, parking, why it's worth the trip and a local tip. Make a day of it pairs it with places nearby and sketches a timed plan. Map shows everything at once."],
+  ["#list .card","Look closer","Open any place for hours, parking and a local tip. Make a day of it suggests nearby stops and a timed plan."],
   ["#plans","Go together","Post a trip for your friends or for any family to join, or join one someone else has posted. Signing in takes a moment and needs no password."]];
 let TI=-1;
 function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el}
