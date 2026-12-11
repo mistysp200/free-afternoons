@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Kt8Ryr3BTTc8wWZVSX5mAEpwPtvEGYeRe95ZncsV52w=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4l/xcuC/IB7sstBKXk9l4oxN9KuaaKfMEzBgCfI7TUs=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="200+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -1080,8 +1080,21 @@ document.addEventListener("click",e=>{const d=e.target;if(!(d instanceof HTMLDia
 document.addEventListener("click",e=>{if(!e.target.closest("#pager [data-more]"))return;const from=LIMIT;LIMIT+=PAGE_SIZE;
   $("#list").insertAdjacentHTML("beforeend",cardsHTML(from,LIMIT));renderPager(SHOWN.length);
   const c=$("#list").children[from];if(c)c.querySelector(".chead").focus({preventScroll:true})});
-function suggest(p,st,wet,warm){let s=0;
-  if(F.q){const w=F.q.trim().toLowerCase();if(p.n.toLowerCase().includes(w))s+=100;else if(p.t.toLowerCase().includes(w))s+=50}
+/* Searching covers the whole state, so it ranks differently from browsing: how well the place matches (name, then
+   town, then topic or type, then only its description), minus one point per 6 minutes of driving. Not being open
+   counts as extra driving rather than a wall: out of season = an hour more, closed that day = half an hour. */
+const SRCH_PEN={open:0,any:0,likely:15,check:20,closed:30,season:60,sched:0};
+function searchScore(p,st){const q=F.q.trim().toLowerCase(),ws=q.split(/\s+/).filter(Boolean),nm=p.n.toLowerCase();
+  const inName=nm.includes(q)?1:ws.filter(w=>nm.includes(w)).length/ws.length;
+  const lab=(p.tp.map(t=>TOP[t]).join(" ")+" "+TYPES[p.ty]).toLowerCase();
+  let s=inName>0?60*inName:p.t.toLowerCase().includes(q)?50:ws.some(w=>lab.includes(w))?45:0;
+  s-=((HOME.unset?0:p.min)+(SRCH_PEN[st.k]??0))/6;
+  if(WANT.has(p.n))s+=8;
+  if(typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)))s+=8;
+  if(p.fl.includes("hsprog"))s+=3;
+  if(F.topics.length)s+=4*p.tp.filter(t=>F.topics.includes(t)).length;
+  return s}
+function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);let s=0;
   s+={open:30,any:22,likely:16,check:8,season:-40,closed:-60}[st.k]??0;
   if(!HOME.unset)s+=28*Math.exp(-p.min/35);
   if(WANT.has(p.n))s+=20;
