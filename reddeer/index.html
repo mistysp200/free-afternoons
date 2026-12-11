@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rsOCzKmhbt4vFCXNUk2ab+XCnWzJdfSAAkIk1b6qPGo=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="200+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -270,7 +271,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .mapmsg{position:absolute;inset:0;z-index:1001;display:grid;place-content:center;justify-items:center;gap:8px;padding:20px;text-align:center;background:var(--soft);color:var(--ink);font-size:14px}
 .mapmsg span{color:var(--mute);max-width:32em}
 .list{display:grid;gap:10px}
-.suggbar{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;margin:18px 0 6px;padding:14px 16px;border:1px dashed color-mix(in srgb,var(--sea2) 55%,var(--line));border-radius:14px;background:color-mix(in srgb,var(--sea2) 7%,transparent)}.suggbar p{margin:0;flex:1 1 260px;font-size:15px;color:var(--mute)}.suggbar b{color:var(--ink)}
+.suggbar{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin:4px 0 14px;padding:14px 16px;border:1px dashed color-mix(in srgb,var(--sea2) 55%,var(--line));border-radius:14px;background:color-mix(in srgb,var(--sea2) 7%,transparent)}.suggbar p{margin:0;flex:1 1 260px;font-size:15px;color:var(--mute)}.suggbar b{color:var(--ink)}
 .pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:16px 0 4px}
 .pager[hidden]{display:none}
 .pager .ptot{flex-basis:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:2px}
@@ -679,11 +680,11 @@ form[hidden]{display:none}
       </div>
     </div>
     <div id="hints"></div>
+    <div class="suggbar"><p><b>Know a place we're missing?</b> A swimming hole, a homeschool class or a fix to a listing. Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn">Suggest a place</button></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
       <p class="maplegend">Pink: open then · Hollow: check ahead<span id="mltrips"></span></p></div>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
-    <div class="suggbar"><p><b>Know a place we're missing?</b> A swimming hole, a homeschool class or a fix to a listing. Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn">Suggest a place</button></div>
   </main>
 
   <aside id="plans">
@@ -783,7 +784,7 @@ form[hidden]{display:none}
       <li><b>Weather, the map, the sign-in code library and most fonts</b> load straight into your browser from Open-Meteo, OpenStreetMap, jsDelivr and Google Fonts. Google's sign-in button loads from Google only when you open the sign-in box. These services see an ordinary web request, as with any website.</li>
       <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
     </ul>
-    <p class="note">Questions? Use “Suggest a place” under the list and leave your email.</p>
+    <p class="note">Questions? Use “Suggest a place” at the top of the list and leave your email.</p>
     <h3 style="font-size:18px">Using Free Afternoons</h3>
     <ul class="note privl">
       <li><b>Check before you go.</b> Listings come from official sources, but hours, prices, trails and conditions change. Confirm with the place, especially before a group trip.</li>
@@ -1225,7 +1226,7 @@ function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.fil
   const n=on.length+later.length;$("#count").textContent=n?n+" event"+(n===1?"":"s"):"";
   $("#list").innerHTML=(on.length?(anyDay()?"":`<h3 class="evh">${esc(rd==="today"||rd==="tomorrow"?rd[0].toUpperCase()+rd.slice(1):fmtDay(from))}</h3>`)+on.map(e=>evCard(e,from)).join(""):"")
     +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Coming up":"Next 60 days"}</h3>`+later.map(x=>evCard(x.e,x.d)).join(""):"")
-    +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest a place</b> below.</div>`)}
+    +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest a place</b> above.</div>`)}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>({e,d:evNext(e,today(),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
 function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Search events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));render()}

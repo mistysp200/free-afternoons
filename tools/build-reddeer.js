@@ -39,6 +39,22 @@ const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
 const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.filter(p=>!p.same).length").call(c); return c.n })();
 const NP = (nPlaces >= 200 ? Math.floor(nPlaces / 100) * 100 : Math.floor(nPlaces / 10) * 10) + "+"; /* round hundreds, like Maine's 400+ */
 
+/* Content-Security-Policy: the page's one inline script is allowed by its SHA-256 fingerprint, so any other
+   inline script (say, one smuggled in through user text) won't run. The fingerprint changes with every edit,
+   so this refreshes it in the Maine page here and in the Alberta page before it's written. Browsers hash the
+   script with line endings as LF, hence the normalizing. If it's ever stale, the whole site stops working. */
+function setCsp(html, label) {
+  const m = html.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
+  const h = "sha256-" + require("crypto").createHash("sha256").update(m[1].replace(/\r\n?/g, "\n"), "utf8").digest("base64");
+  const re = /(script-src 'self' )'sha256-[A-Za-z0-9+/=]*'/g;
+  if ((html.match(re) || []).length !== 1) throw new Error(`${label}: expected one script-src fingerprint in the Content-Security-Policy`);
+  return html.replace(re, `$1'${h}'`);
+}
+{
+  const f = path.join(ROOT, "index.html"), was = fs.readFileSync(f, "utf8"), now = setCsp(was, "index.html");
+  if (now !== was) { fs.writeFileSync(f, now); console.log("index.html: script fingerprint refreshed"); }
+}
+
 let s = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 function rep(a, b, n = 1) {
   const got = s.split(a).length - 1;
@@ -152,6 +168,7 @@ rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" 
 }
 new Function(s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/)[1]); // parse check
 
+s = setCsp(s, "reddeer/index.html");
 fs.writeFileSync(path.join(ROOT, "reddeer/index.html"), s);
 console.log(`reddeer/index.html built: ${nPlaces} places (${NP}), database ${RD.sbUrl ? "set" : "not set yet"}, ${RD.launched ? "launched" : "hidden from search"}.`);
 
