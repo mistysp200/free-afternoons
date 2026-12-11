@@ -3,12 +3,12 @@
    Afterwards run node tools/build-drive.js, then node tools/check.js. */
 // node picadd.js <places.js> <research.json> [fixes.json] : append researched places (notes stripped) before the closing "];"
 const fs=require('fs');const [file,res,fx]=process.argv.slice(2);let a=require(require('path').resolve(res));const fix=fx?JSON.parse(fs.readFileSync(fx,'utf8')):{};
-const K=['n','t','ll','ty','tp','kc','ac','ct','hs','h','m','s','f','pk','ed','tip','hu','ag','vt','hsp','res','web','src','checked'];
+const K=['n','t','st','ll','ty','tp','kc','ac','ct','hs','h','m','s','f','pk','ed','tip','hu','ag','vt','hsp','res','web','src','checked'];
 const P=new Function(fs.readFileSync(file,'utf8')+';return PLACES')();
 const lines=a.filter(e=>!(fix[e.n]&&fix[e.n].drop)).map(e=>{Object.assign(e,fix[e.n]||{});if(P.some(p=>p.n===e.n))throw 'dupe '+e.n;
  for(const k of ['ed','tip','ct','hs','pk'])if(e[k]&&/!|isn't posted|sources disagree|unclear|unconfirmed/i.test(e[k]))throw e.n+' '+k+': '+e[k];
  if(e.web)e.web=e.web.replace(/^https?:\/\//,'').replace(/\/$/,'');
  return '{'+K.filter(k=>e[k]!==undefined&&!(k==='hu'&&!e[k].length)).map(k=>k+':'+JSON.stringify(e[k])).join(',')+'}'});
 let s=fs.readFileSync(file,'utf8');const i=s.indexOf('\n];\nconst TOP');if(i<0)throw 'end';
-const before=s.slice(0,i).replace(/,?\s*$/,'');s=before+',\n'+lines.join(',\n')+s.slice(i);fs.writeFileSync(file,s);
+const before=s.slice(0,i).replace(/,?\s*$/,'');s=before+(before.endsWith('[')?'\n':',\n')+lines.join(',\n')+s.slice(i);fs.writeFileSync(file,s);
 console.log('added',lines.length,'now',new Function(s+';return PLACES')().length);
