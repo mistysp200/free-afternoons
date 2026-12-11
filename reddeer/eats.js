@@ -19,5 +19,9 @@ window.EATS=[
 {n:"Bernie & the Boys Bistro",t:"Drumheller",ll:[51.46488,-112.71344],k:"diner",w:"Burger bistro with over 75 handcrafted milkshakes",m:"all",web:"bernieandtheboys.com"},
 {n:"Yavis Family Restaurant",t:"Drumheller",ll:[51.46382,-112.71797],k:"family restaurant",w:"Family dining since 1917, now in its fourth generation",m:"all",web:"yavisrestaurant.com"},
 {n:"Willow Tea Room at the East Coulee School Museum",t:"East Coulee",ll:[51.3385,-112.49515],k:"café",w:"Heritage tea room with old-fashioned floats for kids",m:"5-9",web:"ecsmuseum.ca"},
-{n:"Harvest House Restaurant",t:"Three Hills",ll:[51.70501,-113.26738],k:"family restaurant",w:"Family restaurant with a kids' menu and family-size pizzas",m:"all",web:"harvesthouse.restaurant"}
+{n:"Harvest House Restaurant",t:"Three Hills",ll:[51.70501,-113.26738],k:"family restaurant",w:"Family restaurant with a kids' menu and family-size pizzas",m:"all",web:"harvesthouse.restaurant"},
+{n:"Snake Lake Brewing",t:"Sylvan Lake",ll:[52.3162,-114.06958],k:"brewery",w:"All-ages taproom with board games and pub food",m:"all",web:"snakelake.beer"},
+{n:"2nd Wind Brewery & Eatery",t:"Sylvan Lake",ll:[52.30994,-114.09755],k:"brewery",w:"Minors welcome all hours; kitchen with a kids' menu",m:"all",web:"2ndwindbreweryandeatery.com"},
+{n:"Field & Forge Brewing",t:"Innisfail",ll:[52.02075,-113.98088],k:"brewery",w:"Family gastropub with a full children's menu",m:"all",web:"fieldandforge.ca"},
+{n:"Dark Woods Brewing & Coffee Roasting",t:"Innisfail",ll:[52.02806,-113.94374],k:"brewery",w:"Kids' menu and homemade food, open from breakfast",m:"all",web:"darkwoodsbrewing.com"}
 ];

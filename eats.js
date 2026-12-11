@@ -59,5 +59,15 @@ window.EATS=[
 {n:"Trenton Bridge Lobster Pound",t:"Trenton",ll:[44.43243,-68.36878],k:"seafood shack",w:"Roadside lobster pound run by one family since 1956",m:"6-10",web:"www.trentonbridgelobster.com"},
 {n:"Jordan's Snack Bar",t:"Ellsworth",ll:[44.52841,-68.38672],k:"seafood shack",w:"Takeout stand with a playground, game room and soft-serve",m:"all",web:"www.jordanssnackbar.com"},
 {n:"Helen's Restaurant",t:"Machias",ll:[44.71924,-67.45091],k:"family restaurant",w:"Down East family restaurant known for its pies",web:"www.helensrestaurantmachias.com"},
-{n:"El El Frijoles",t:"Sargentville",ll:[44.30599,-68.67128],k:"family restaurant",w:"Casual Mexican food with picnic tables and a fire pit",m:"6-8",web:"www.elelfrijoles.com"}
+{n:"El El Frijoles",t:"Sargentville",ll:[44.30599,-68.67128],k:"family restaurant",w:"Casual Mexican food with picnic tables and a fire pit",m:"6-8",web:"www.elelfrijoles.com"},
+{n:"Allagash Brewing Company",t:"Portland",ll:[43.7031,-70.31785],k:"brewery",w:"Family backyard and a lobster roll food truck",m:"all",web:"allagash.com"},
+{n:"Flight Deck Brewing",t:"Brunswick",ll:[43.89919,-69.92745],k:"brewery",w:"Two acres of grass and wood-fired pizza; kids welcome",m:"all",web:"flightdeckbrewing.com"},
+{n:"Flight Deck Brewing Pizza and Beer Garden",t:"Bath",ll:[43.89384,-69.81593],k:"brewery",w:"Summer pizza garden at the Maritime Museum; kids welcome",m:"6-8",web:"flightdeckbrewing.com"},
+{n:"Brickyard Hollow Brewing",t:"Yarmouth",ll:[43.8009,-70.18842],k:"brewery",w:"Children's meals and a roomy patio, steps from the river park",m:"all",web:"brickyardhollow.com/yarmouth"},
+{n:"Nonesuch River Brewing",t:"Scarborough",ll:[43.61715,-70.34345],k:"brewery",w:"Kids' menu for 12 and under and a seasonal deck",m:"all",web:"nonesuchriverbrewing.com"},
+{n:"Nonesuch River Brewing",t:"Poland",ll:[44.03621,-70.37101],k:"brewery",w:"Kids' menu and summer picnic tables by the lake",m:"all",web:"nonesuchriverbrewing.com"},
+{n:"Footbridge Brewery",t:"Boothbay Harbor",ll:[43.85242,-69.62695],k:"brewery",w:"Barbecue kitchen with a kids' menu",m:"all",web:"footbridgebrewery.com"},
+{n:"Brickyard Hollow Brewing",t:"Augusta",ll:[44.34455,-69.78868],k:"brewery",w:"Kids' menu of pizza, burgers and chicken tenders",m:"all",web:"brickyardhollow.com/augusta"},
+{n:"Atlantic Brewing Company",t:"Bar Harbor",ll:[44.39979,-68.33364],k:"brewery",w:"Playground and on-site barbecue on a ten-acre farm",m:"6-8",web:"atlanticbrewing.com"},
+{n:"Norway Brewing Company",t:"Norway",ll:[44.21235,-70.53691],k:"brewery",w:"Family-friendly taproom with a kitchen and summer beer garden",m:"all",web:"norwaybrewing.com"}
 ];
