@@ -473,6 +473,25 @@ form[hidden]{display:none}
 .cm.me .meta{justify-content:flex-end}
 .cm .meta .link{font-size:12px}
 .chatnone{color:var(--mute);font-size:14px;margin:0 0 10px}
+.team .tmh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.team .tmh h3{font-size:22px;margin:0}
+.team .tmsub{margin:4px 0 14px;color:var(--mute);font-size:14px}
+.tmk{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.tmk button,.tmf button{border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.tmk button[aria-pressed=true],.tmf button[aria-pressed=true]{background:var(--sea2);border-color:var(--sea2);color:var(--card)}
+.tmform{display:flex;gap:8px;align-items:flex-end;margin-bottom:16px}
+.tmform textarea{flex:1;min-width:0;min-height:72px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);color:var(--ink);font:inherit}
+.tmf{display:flex;gap:6px;margin:0 0 10px;border-top:1px solid var(--line);padding-top:14px}
+.tmlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tmi{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}
+.tmi.done{opacity:.6}
+.tmi .tmt{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;margin:4px 0 6px}
+.tmi .tmm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--mute)}
+.tmi .tmm .link{font-size:12px}
+.tmc{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:6px;padding:1px 7px;background:var(--soft);color:var(--mute)}
+.tmc.idea{background:color-mix(in srgb,var(--sea2) 14%,transparent);color:var(--sea2)}
+.tmc.request{background:var(--buoyBg);color:var(--buoy)}
+.tmc.fix{background:color-mix(in srgb,#c0392b 14%,transparent);color:light-dark(#a3271b,#f08a7e)}
 .tacts{position:relative}
 .tacts.top{padding:12px 20px 0;gap:6px}
 .tacts.top .calm{bottom:auto;top:calc(100% + 6px)}
@@ -711,6 +730,7 @@ form[hidden]{display:none}
 </dialog>
 <dialog id="mine" class="mine" aria-labelledby="mineTitle"><form method="dialog" id="mineBody"></form></dialog>
 <dialog id="frd" class="mine" aria-labelledby="frTitle"><form method="dialog" id="frBody"></form></dialog>
+<dialog id="team" class="mine team" aria-labelledby="teamTitle"><div id="teamBody"></div></dialog>
 <dialog id="tripd" class="tripd" aria-labelledby="tripTitle"><div id="tripBody"></div></dialog>
 <dialog id="auth" aria-labelledby="auTitle">
   <form id="auEmail">
@@ -1393,11 +1413,11 @@ document.addEventListener("click",e=>{const open=$("#calMenu"),b=e.target.closes
 function sbError(err,fallback){const m=err&&err.message||"";if(err&&err.code==="P0001"&&m)return m;return/too many messages/i.test(m)?"Too many messages. Wait a minute and try again.":/failed to fetch|network/i.test(m)?"Can't reach the server. Check your connection and try again.":fallback}
 let LOADSEQ=0,TRIPSIG="";
 /* the site's organizer (checked by the database; this only decides which buttons to show) */
-let ORG=false,ORGFOR=null;
+let ORG=false,ORGFOR=null,TEAM_OK=false;
 let SERIES_OK=true,END_OK=true,FOLLOW=new Set();
 const TRIPCOLS="id,place_name,trip_date,trip_time,note,visibility,ages,host_id,created_at,hidden_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles(display_name))";
 const tripQuery=since=>sb.from("trips").select(TRIPCOLS+(SERIES_OK?",series_id,repeat_rule":"")+(END_OK?",end_time":"")).gte("trip_date",since).order("trip_date").limit(1000);
-async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;if(ORGFOR!==me){ORGFOR=me;const o=await sb.rpc("am_i_organizer");ORG=!o.error&&o.data===true}
+async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;if(ORGFOR!==me){ORGFOR=me;const o=await sb.rpc("am_i_organizer");ORG=!o.error&&o.data===true;TEAM_OK=false;if(ORG){const t=await sb.from("team_notes").select("id",{head:true,count:"exact"});TEAM_OK=!t.error}}
   const since=ymd(addDays(today(),-30));
   let[{data,error},cr]=await Promise.all([tripQuery(since),sb.rpc("trip_going_counts",{since})]);
   /* before the database has update 11, load trips without the repeating-trip columns */
@@ -2009,7 +2029,7 @@ const mdlg=$("#mine");
 function renderMine(){
   const trips=upTrips().filter(x=>x.going.includes("You")&&placeOf(x.pid));
   const want=PLACES.filter(p=>WANT.has(p.n)).sort((a,b)=>a.min-b.min||a.n.localeCompare(b.n));
-  $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><button class="btn" value="ok">Close</button></div>
+  $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><span style="display:flex;gap:8px">${ORG&&TEAM_OK?`<button type="button" class="btn" data-team="1">Team notes</button>`:""}<button class="btn" value="ok">Close</button></span></div>
     ${ME?mineCalHTML():""}
     <h4>Trips you're going on (${trips.length})</h4>
     ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in</b> on someone else's trip.</p>`}
@@ -2031,6 +2051,40 @@ function mineCalHTML(){const t=today(),y=MCM.getFullYear(),m=MCM.getMonth(),firs
 mdlg.addEventListener("click",e=>{const n=e.target.closest("[data-mcalnav]"),c=e.target.closest("[data-mcal]");if(!n&&!c)return;e.preventDefault();
   if(n){MCM=new Date(MCM.getFullYear(),MCM.getMonth()+ +n.dataset.mcalnav,1);MSEL=null}else MSEL=MSEL===c.dataset.mcal?null:c.dataset.mcal;renderMine()});
 $("#mineBtn").addEventListener("click",()=>{renderMine();if(mdlg.showModal)mdlg.showModal();else mdlg.setAttribute("open","")});
+/* ---------- Team notes: a private board for the site's organizers (the database lets only them read or post) ---------- */
+const teamDlg=$("#team"),TMK={note:"Note",idea:"Idea",request:"Request",fix:"Fix"};
+let TEAM={list:null,err:false,kind:"note",view:"open",draft:""},TEAMSUB=null,TEAMSENDING=false;
+function teamHTML(){const l=TEAM.list||[],open=l.filter(n=>!n.done),done=l.filter(n=>n.done),show=TEAM.view==="open"?open:done;
+  return`<div class="tmh"><h3 id="teamTitle">Team notes</h3><button type="button" class="btn" data-teamclose="1">Close</button></div>
+  <p class="tmsub">Only the site's organizers can see this. Jot down ideas, things families ask for, and fixes.</p>
+  <form id="teamForm"><div class="tmk" role="group" aria-label="Kind of note">${Object.entries(TMK).map(([k,v])=>`<button type="button" data-tmk="${k}" aria-pressed="${TEAM.kind===k}">${v}</button>`).join("")}</div>
+  <div class="tmform"><textarea id="teamIn" maxlength="2000" aria-label="New team note" placeholder="Add a note for the team…">${esc(TEAM.draft)}</textarea><button class="btn pri" type="submit">Post</button></div></form>
+  <div class="tmf" role="group" aria-label="Which notes to show"><button type="button" data-tmv="open" aria-pressed="${TEAM.view==="open"}">Open (${open.length})</button><button type="button" data-tmv="done" aria-pressed="${TEAM.view==="done"}">Done (${done.length})</button></div>
+  ${TEAM.err?`<p class="chatnone">Notes couldn't load. <button type="button" class="link" data-tmretry="1">Try again</button></p>`:!TEAM.list?`<p class="chatnone">Loading notes…</p>`:!show.length?`<p class="chatnone">${TEAM.view==="open"?"Nothing open. Add the first note above.":"Nothing marked done yet."}</p>`:
+  `<ul class="tmlist">${show.map(n=>{const mine=ME&&n.uid===ME.id;return`<li class="tmi${n.done?" done":""}"><span class="tmc ${n.kind}">${TMK[n.kind]||"Note"}</span><div class="tmt">${linkify(n.text)}</div><div class="tmm"><span>${mine?"You":esc(n.who)} · ${ago(n.at)}</span><button type="button" class="link" data-tmdone="${n.id}" data-d="${n.done?0:1}">${n.done?"Reopen":"Mark done"}</button>${mine?`<button type="button" class="link" data-tmdel="${n.id}">Delete</button>`:""}</div></li>`}).join("")}</ul>`}`}
+function renderTeam(){const inp=$("#teamIn"),typing=inp&&document.activeElement===inp;$("#teamBody").innerHTML=teamHTML();if(typing){const n=$("#teamIn");n.focus();n.setSelectionRange(n.value.length,n.value.length)}}
+async function loadTeam(){TEAM.err=false;const{data,error}=await sb.from("team_notes").select("id,kind,body,done_at,created_at,user_id,profiles(display_name)").order("created_at",{ascending:false}).limit(300);
+  if(error){TEAM.err=true;renderTeam();return}
+  TEAM.list=data.map(n=>({id:n.id,uid:n.user_id,kind:n.kind,text:n.body,done:!!n.done_at,at:Date.parse(n.created_at),who:n.profiles&&n.profiles.display_name||"An organizer"}));renderTeam()}
+function openTeam(){if(!ORG||!TEAM_OK)return;if(mdlg.open)mdlg.close();renderTeam();if(teamDlg.showModal)teamDlg.showModal();else teamDlg.setAttribute("open","");
+  if(!TEAMSUB)TEAMSUB=sb.channel("team-notes").on("postgres_changes",{event:"*",schema:"public",table:"team_notes"},()=>loadTeam()).subscribe();loadTeam()}
+async function postTeam(){const inp=$("#teamIn"),v=inp&&inp.value.trim();if(!v||TEAMSENDING)return;TEAMSENDING=true;
+  const{error}=await sb.from("team_notes").insert({kind:TEAM.kind,body:v});TEAMSENDING=false;
+  if(error)return toast(sbError(error,"Your note didn't post. Try again."));TEAM.draft="";TEAM.view="open";const n=$("#teamIn");if(n)n.value="";await loadTeam()}
+teamDlg.addEventListener("close",()=>{if(TEAMSUB&&sb)sb.removeChannel(TEAMSUB);TEAMSUB=null});
+teamDlg.addEventListener("submit",e=>{e.preventDefault();postTeam()});
+teamDlg.addEventListener("input",e=>{if(e.target.id==="teamIn")TEAM.draft=e.target.value});
+teamDlg.addEventListener("keydown",e=>{if(e.target.id==="teamIn"&&e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault();postTeam()}});
+teamDlg.addEventListener("click",async e=>{const t=e.target;
+  if(t.closest("[data-teamclose]")){teamDlg.close();return}
+  if(t.closest("[data-tmretry]")){loadTeam();return}
+  const k=t.closest("[data-tmk]");if(k){TEAM.kind=k.dataset.tmk;renderTeam();$("#teamIn").focus();return}
+  const v=t.closest("[data-tmv]");if(v){TEAM.view=v.dataset.tmv;renderTeam();return}
+  const d=t.closest("[data-tmdone]");if(d){d.disabled=true;const{error}=await sb.from("team_notes").update({done_at:d.dataset.d==="1"?new Date().toISOString():null}).eq("id",+d.dataset.tmdone);
+    if(error){d.disabled=false;return toast(sbError(error,"Couldn't change that. Try again."))}await loadTeam();return}
+  const x=t.closest("[data-tmdel]");if(x){if(!confirm("Delete this note for everyone on the team?"))return;const{error}=await sb.from("team_notes").delete().eq("id",+x.dataset.tmdel);
+    if(error)return toast(sbError(error,"Couldn't delete that note. Try again."));await loadTeam()}});
+mdlg.addEventListener("click",e=>{if(e.target.closest("[data-team]")){e.preventDefault();openTeam()}});
 /* inside My trips: opening a trip or a place closes the list first; removing a place redraws it */
 mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-place]");if(b)mdlg.close()},true);
 mdlg.addEventListener("click",e=>{if(e.target.closest("[data-want]"))setTimeout(renderMine)});
