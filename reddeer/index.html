@@ -268,6 +268,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .mapmsg{position:absolute;inset:0;z-index:1001;display:grid;place-content:center;justify-items:center;gap:8px;padding:20px;text-align:center;background:var(--soft);color:var(--ink);font-size:14px}
 .mapmsg span{color:var(--mute);max-width:32em}
 .list{display:grid;gap:10px}
+.suggbar{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;margin:18px 0 6px;padding:14px 16px;border:1px dashed color-mix(in srgb,var(--sea2) 55%,var(--line));border-radius:14px;background:color-mix(in srgb,var(--sea2) 7%,transparent)}.suggbar p{margin:0;flex:1 1 260px;font-size:15px;color:var(--mute)}.suggbar b{color:var(--ink)}
 .pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:16px 0 4px}
 .pager[hidden]{display:none}
 .pager .ptot{flex-basis:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:2px}
@@ -544,7 +545,11 @@ form[hidden]{display:none}
 .sitem a[aria-current]::after{content:"✓";margin-left:auto;color:var(--sea,#2b5c4a)}
 .sitem img{width:36px;height:24px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
 .tips ul{list-style:none;margin:6px 0;padding:0;display:grid;gap:8px}.tip{border-left:3px solid var(--line);padding:2px 0 2px 10px}.tip p{margin:0 0 2px}.tip .s{font-size:13px;color:var(--mute)}.tip.hid{opacity:.55}
+.tip.stale p{color:var(--mute)}.tip .tc{opacity:.8}.tipv [aria-pressed=true]{font-weight:700;text-decoration:none}.tipf{flex-wrap:wrap}.tipf .tipwhen{flex:0 0 auto}
+.dayof{margin:0 0 10px;font-size:15px;line-height:1.5}.dayof .link{font:inherit}
 .tips details summary{cursor:pointer;font-size:14px;color:var(--mute);margin:4px 0}.tipf{display:flex;gap:8px;align-items:flex-end;margin-top:6px}.tipf textarea{flex:1;min-height:44px;font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
+.grnm{display:grid;gap:4px;font-size:14px;color:var(--mute);margin-bottom:8px}.grnm input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.grchecks{max-height:46vh;overflow:auto}.invgr{display:flex;flex-wrap:wrap;gap:2px 14px}
 .mcal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center;max-width:340px}
 .mcal .dow{font-size:11px;color:var(--mute)}
 .mcd{position:relative;height:34px;border:0;background:transparent;border-radius:8px;font:inherit;font-size:13px;color:var(--ink);cursor:default;font-variant-numeric:tabular-nums}
@@ -615,6 +620,7 @@ form[hidden]{display:none}
       <p class="maplegend">Pink: open then · Hollow: check ahead<span id="mltrips"></span></p></div>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
+    <div class="suggbar"><p><b>Know a place we're missing?</b> A swimming hole, a homeschool class or a fix to a listing. Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn">Suggest a place</button></div>
   </main>
 
   <aside id="plans">
@@ -711,7 +717,7 @@ form[hidden]{display:none}
       <li><b>Weather, the map, the sign-in code library and most fonts</b> load straight into your browser from Open-Meteo, OpenStreetMap, jsDelivr and Google Fonts. Google's sign-in button loads from Google only when you open the sign-in box. These services see an ordinary web request, as with any website.</li>
       <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
     </ul>
-    <p class="note">Questions? Use “Suggest a place or idea” and leave your email.</p>
+    <p class="note">Questions? Use “Suggest a place” under the list and leave your email.</p>
     <h3 style="font-size:18px">Using Free Afternoons</h3>
     <ul class="note privl">
       <li><b>Check before you go.</b> Listings come from official sources, but hours, prices, trails and conditions change. Confirm with the place, especially before a group trip.</li>
@@ -1051,24 +1057,42 @@ function detHTML(p){
   <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
   ${p.fl.includes("verify")?`<p class="w vnote">Details not fully confirmed yet.</p>`:""}
   ${ME?`<div class="w tips" data-tips="${p.id}" hidden></div>`:""}
-  <div class="w nearby"><div class="nearh"><b>Explore nearby</b><a href="https://www.google.com/maps/search/food/@${p.ll[0]},${p.ll[1]},14z" target="_blank" rel="noopener">Food nearby</a></div><div class="nrow" data-near="${p.id}">${nearHTML(p,null)}</div></div>`}
+  <div class="w nearby"><p class="dayof" data-dayof="${p.id}">${dayOfHTML(p,null)}</p><div class="nearh"><b>Explore nearby</b></div><div class="nrow" data-near="${p.id}">${nearHTML(p,null)}</div></div>`}
 /* Tips from families (supabase/012_place_tips.sql): signed-in only, dated, newest first; older than 60 days fold into "Earlier".
    If the database doesn't have the tips table yet, the section stays hidden. */
-let TIPS_OK=null;
+let TIPS_OK=null,TIPX=null;
+/* Extras (supabase/014_tip_extras.sql): visit month, "Still true?" votes and tip counts. Without them tips still work. */
 async function loadTips(pid,el){if(!sb||!ME||TIPS_OK===false)return;
-  const{data,error}=await sb.from("place_tips").select("id,user_id,name,body,created_at,hidden_at").eq("place_id",pid).order("created_at",{ascending:false}).limit(40);
-  if(error){TIPS_OK=false;return}TIPS_OK=true;if(!el.isConnected)return;el.innerHTML=tipsHTML(pid,data||[]);el.hidden=false}
+  const q=c=>sb.from("place_tips").select(c).eq("place_id",pid).order("created_at",{ascending:false}).limit(40),base="id,user_id,name,body,created_at,hidden_at";
+  let r=TIPX===false?await q(base):await q(base+",visited");
+  if(r.error&&TIPX!==false){TIPX=false;r=await q(base)}else if(!r.error&&TIPX===null)TIPX=true;
+  if(r.error){TIPS_OK=false;return}TIPS_OK=true;const list=r.data||[];let votes=[],counts={};
+  if(TIPX&&list.length){const[v,c]=await Promise.all([sb.from("place_tip_votes").select("tip_id,user_id,still_true,created_at").in("tip_id",list.map(x=>x.id)),
+      sb.rpc("tip_counts",{people:[...new Set(list.map(x=>x.user_id))]})]);
+    if(!v.error)votes=v.data||[];if(!c.error)(c.data||[]).forEach(x=>counts[x.user_id]=x.n)}
+  if(!el.isConnected)return;el.innerHTML=tipsHTML(pid,list,votes,counts);el.hidden=false}
 function tipDate(iso){const d=new Date(iso),y=d.getFullYear()!==new Date().getFullYear();return d.toLocaleDateString("en-US",y?{month:"short",day:"numeric",year:"numeric"}:{month:"short",day:"numeric"})}
-function tipsHTML(pid,list){const cut=Date.now()-60*864e5,li=x=>{const own=ME&&x.user_id===ME.id;
-    return`<li class="tip${x.hidden_at?" hid":""}"><p>${esc(x.body)}</p><span class="s">${esc(x.name||"A family")} · ${tipDate(x.created_at)}${x.hidden_at?" · hidden":""}${own?` · <button type="button" class="link" data-tipdel="${x.id}">Delete</button>`:` · <button type="button" class="link" data-tiprep="${x.id}">Report</button>`}${ORG?` · <button type="button" class="link" data-tiphide="${x.id}" data-h="${x.hidden_at?0:1}">${x.hidden_at?"Restore":"Hide"}</button>`:""}</span></li>`};
-  const recent=list.filter(x=>+new Date(x.created_at)>=cut),older=list.filter(x=>+new Date(x.created_at)<cut);
+const tipMonth=v=>{const[y,m]=v.split("-");return new Date(+y,+m-1,1).toLocaleDateString("en-US",{month:"long",year:"numeric"})};
+function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const now=Date.now(),DAY=864e5;
+  const info=x=>{const vs=votes.filter(v=>v.tip_id===x.id),yes=vs.filter(v=>v.still_true),no=vs.filter(v=>!v.still_true),mine=vs.find(v=>ME&&v.user_id===ME.id);
+    const fresh=Math.max(x.visited?+new Date(x.visited+"T12:00"):0,+new Date(x.created_at),...yes.map(v=>+new Date(v.created_at)));
+    return{yes:yes.length,no:no.length,mine,fresh,stale:no.length>=2&&no.length>yes.length}};
+  const li=x=>{const own=ME&&x.user_id===ME.id,i=info(x),n=counts[x.user_id]||0,old=now-new Date(x.created_at)>=30*DAY;
+    const ask=TIPX&&old&&!x.hidden_at?(own?[i.yes?i.yes+(i.yes===1?" says":" say")+" still true":"",i.no?i.no+(i.no===1?" says":" say")+" not anymore":""].filter(Boolean).map(t=>" · "+t).join(""):
+      ` · <span class="tipv">Still true? <button type="button" class="link" data-tipvote="${x.id}" data-v="1" aria-pressed="${!!(i.mine&&i.mine.still_true)}">Yes${i.yes?" ("+i.yes+")":""}</button> <button type="button" class="link" data-tipvote="${x.id}" data-v="0" aria-pressed="${!!(i.mine&&!i.mine.still_true)}">Not anymore${i.no?" ("+i.no+")":""}</button></span>`):"";
+    return`<li class="tip${x.hidden_at?" hid":""}${i.stale?" stale":""}"><p>${esc(x.body)}</p><span class="s">${esc(x.name||"A family")}${n>1?` <span class="tc">(${n} tips)</span>`:""} · <span title="Posted ${tipDate(x.created_at)}">${x.visited?"Visited "+tipMonth(x.visited):tipDate(x.created_at)}</span>${i.stale?" · may be out of date":""}${x.hidden_at?" · hidden":""}${ask}${own?` · <button type="button" class="link" data-tipdel="${x.id}">Delete</button>`:` · <button type="button" class="link" data-tiprep="${x.id}">Report</button>`}${ORG?` · <button type="button" class="link" data-tiphide="${x.id}" data-h="${x.hidden_at?0:1}">${x.hidden_at?"Restore":"Hide"}</button>`:""}</span></li>`};
+  const cur=x=>{const i=info(x);return!i.stale&&i.fresh>=now-60*DAY},recent=list.filter(cur),older=list.filter(x=>!cur(x));
+  const d=new Date(),opts=[...Array(12)].map((_,k)=>{const m=new Date(d.getFullYear(),d.getMonth()-k,1);return`<option value="${m.getFullYear()}-${String(m.getMonth()+1).padStart(2,"0")}-01">${k?m.toLocaleDateString("en-US",{month:"long",year:"numeric"}):"This month"}</option>`}).join("");
   return`<b>Tips from families</b>${list.length?"":`<p class="note" style="margin:4px 0">No tips yet. Been lately? Share what other families should know.</p>`}
     ${recent.length?`<ul>${recent.map(li).join("")}</ul>`:""}${older.length?`<details><summary>Earlier (${older.length})</summary><ul>${older.map(li).join("")}</ul></details>`:""}
-    <div class="tipf"><textarea maxlength="300" rows="2" aria-label="Your tip" placeholder="Trail conditions, parking, what the kids loved…"></textarea><button type="button" class="btn sm sea" data-tippost="${pid}">Share tip</button></div>`}
-document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide]");if(!b||!sb||!ME)return;e.preventDefault();
+    <div class="tipf"><textarea maxlength="300" rows="2" aria-label="Your tip" placeholder="Trail conditions, parking, what the kids loved…"></textarea>${TIPX?`<select class="sel tipwhen" aria-label="When were you there?"><option value="">When were you there?</option>${opts}</select>`:""}<button type="button" class="btn sm sea" data-tippost="${pid}">Share tip</button></div>`}
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide],[data-tipvote]");if(!b||!sb||!ME)return;e.preventDefault();
   const box=b.closest("[data-tips]"),pid=box&&box.dataset.tips;if(!pid)return;let r;
-  if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim();if(!body){ta.focus();return}b.disabled=true;
-    r=await sb.from("place_tips").insert({place_id:pid,body});b.disabled=false;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Wait a few minutes and try again.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
+  if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}b.disabled=true;
+    r=await sb.from("place_tips").insert(visited?{place_id:pid,body,visited}:{place_id:pid,body});b.disabled=false;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Wait a few minutes and try again.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
+  else if(b.dataset.tipvote){const id=+b.dataset.tipvote,v=b.dataset.v==="1";
+    r=b.getAttribute("aria-pressed")==="true"?await sb.from("place_tip_votes").delete().eq("tip_id",id).eq("user_id",ME.id):await sb.from("place_tip_votes").upsert({tip_id:id,still_true:v},{onConflict:"tip_id,user_id"});
+    if(r.error)return toast("Couldn't save that. Try again.")}
   else if(b.dataset.tipdel){if(!confirm("Delete your tip?"))return;r=await sb.from("place_tips").delete().eq("id",+b.dataset.tipdel);if(r.error)return toast("Couldn't delete it. Try again.")}
   else if(b.dataset.tiprep){if(!confirm("Report this tip? Two reports hide it until the organizer checks it."))return;r=await sb.from("place_tip_reports").insert({tip_id:+b.dataset.tiprep});
     toast(r.error?(r.error.code==="23505"?"You've already reported this tip.":"Couldn't send the report. Try again."):"Thanks. It's been reported.");if(r.error)return}
@@ -1084,8 +1108,17 @@ function nearHTML(p,row){const at=q=>+q.id.slice(1);
     .filter(x=>x.ok).sort((a,b)=>a.d-b.d).slice(0,8);
   if(!l.length)return`<span class="note">Nothing else listed close by.</span>`;
   return l.map(({q})=>`<button type="button" class="ncard" data-place="${q.id}"><b>${esc(q.n)}</b><span>${esc(TYPES[q.ty]||"")}${q.t!==p.t?" · "+esc(q.t):""}</span></button>`).join("")}
+/* "Make a day of it": one or two other places open the same day, within about 20 minutes by road, preferring a different kind of place. */
+function dayOfHTML(p,row){const food=`<a href="https://www.google.com/maps/search/food/@${p.ll[0]},${p.ll[1]},14z" target="_blank" rel="noopener">find food nearby</a>`;
+  if(!row)return`Hungry after? ${food}.`;
+  const DEST=["museum","historic","trail","beach","farm","play","swim","skate","rec"],st=status(p),c=PLACES.filter(q=>q!==p&&q.ll&&!q.sched&&DEST.includes(q.ty)&&!/YMCA|Community Cent|Youth &/i.test(q.n)).map(q=>{const m=row.m[+q.id.slice(1)];if(m==null||m>20)return null;const k=status(q).k;if(!["open","likely","any"].includes(k))return null;
+      return{q,m,score:m+(q.ty===p.ty?25:0)+(k==="likely"?6:0)+(q.s&&p.s&&q.s===p.s?3:0)}}).filter(Boolean).sort((a,b)=>a.score-b.score);
+  const pick=[];for(const x of c){if(pick.length===2)break;if(!pick.some(y=>y.q.ty===x.q.ty))pick.push(x)}
+  if(!pick.length||st.k==="season"||st.k==="closed")return`Hungry after? ${food}.`;
+  const nm=x=>`<button type="button" class="link" data-place="${x.q.id}">${esc(x.q.n)}</button> (${x.m<=5?"a few":"about "+x.m} min)`;
+  return`<b>Make a day of it:</b> pair it with ${pick.map(nm).join(" or ")}, and ${food}.`}
 function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);if(i<0)return;
-  const go=row=>{if(el.isConnected&&row)el.innerHTML=nearHTML(p,row)};
+  const go=row=>{if(el.isConnected&&row){el.innerHTML=nearHTML(p,row);const d=el.parentElement.querySelector("[data-dayof]");if(d)d.innerHTML=dayOfHTML(p,row)}};
   if(NEARROWS.has(i))return go(NEARROWS.get(i));
   getJSON("drive/"+i+".json").then(j=>{if(j&&Array.isArray(j.m)){NEARROWS.set(i,j);go(j)}}).catch(()=>{})}
 function openCard(id,scroll){const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
@@ -1171,7 +1204,7 @@ const upTrips=()=>{const t=today();return S.trips.filter(x=>parseYmd(x.date)>=t)
 /* one switch for the whole column: your friends, or every family in the area */
 /* friends, from the database. FR maps the other person's id to {name, st}: st is "friend", "in" (they asked you) or "out" (you asked them).
    FR_OK is false until the friends update (supabase/004_friends.sql) is in the database, which keeps every friends control hidden. */
-let FR=new Map(),FR_OK=false,MYCODE="";
+let FR=new Map(),FR_OK=false,MYCODE="",GR=[],GR_OK=false,GRVIEW=null;
 const isFriend=id=>(FR.get(id)||{}).st==="friend";
 let TV=store.get("fa.tv.v1","all")==="friends"?"friends":"all";
 const isFr=x=>x.host==="You"||isFriend(x.hostId)||x.going.includes("You");
@@ -1413,7 +1446,11 @@ async function loadFriends(){if(!sb||!ME)return;const me=ME.id;
   if(!ME||ME.id!==me)return;
   FR_OK=!r.error&&!c.error;MYCODE=FR_OK?c.data:"";FR=new Map();
   if(FR_OK)r.data.forEach(f=>{const out=f.requester_id===me,id=out?f.addressee_id:f.requester_id,p=out?f.ad:f.rq;FR.set(id,{name:p&&p.display_name||"A family",st:f.status==="accepted"?"friend":out?"out":"in"})});
-  renderAuthBtn();renderFriends();refreshTrip();render()}
+  renderAuthBtn();renderFriends();refreshTrip();render();loadGroups()}
+/* Friend groups (supabase/013_friend_groups.sql): private labels on your own friends list. If the table is missing, groups stay hidden. */
+async function loadGroups(){if(!sb||!ME)return;const me=ME.id,{data,error}=await sb.from("friend_groups").select("id,name,members").order("name");
+  if(!ME||ME.id!==me)return;GR_OK=!error;GR=GR_OK?data||[]:[];renderFriends()}
+const grFriends=g=>(g.members||[]).filter(isFriend);
 const nmBtn=(id,name)=>!ME||!FR_OK||!id||id===ME.id?esc(name):`<button type="button" class="nmb" data-frname="${id}" data-nm="${esc(name)}">${esc(name)}</button>`;
 document.addEventListener("click",e=>{const b=e.target.closest("[data-frname]");if(!b)return;e.preventDefault();const id=b.dataset.frname,nm=b.dataset.nm,st=(FR.get(id)||{}).st;
   if(st==="friend"){openFriends(id);return}
@@ -1465,6 +1502,12 @@ function renderFriends(){if(!frdlg.open)return;const box=$("#frBody"),qf=documen
       ${list.length?`<ul class="mlist">${list.map(x=>{const p=placeOf(x.pid),me=x.going.includes("You");return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} · ${esc(p.t)}</span><span class="who">${x.hostId===FRVIEW?"They're hosting":x.host?"Hosted by "+esc(x.host):"They're going"} · ${x.n} going${me?" · you're in":""}${x.vis==="friends"?" · friends trip":""}</span></button></li>`}).join("")}</ul>`
         :`<p class="note" style="margin:0">No upcoming trips right now. Find a place, choose <b>Plan a trip here</b>, then tap <b>Invite</b> on your trip to ask them along.</p>`}
       <div class="frfoot"><span></span><button type="button" class="link" data-frrm="${FRVIEW}">Remove friend</button></div>`;return}
+  if(GRVIEW&&GR_OK){const g=GRVIEW==="new"?null:GR.find(x=>x.id===+GRVIEW),fl=[...FR].filter(([,x])=>x.st==="friend").map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name)),on=new Set(g?g.members:[]);
+    if(GRVIEW==="new"||g){box.innerHTML=head(g?"Edit group":"New group",true)+`<p class="note" style="margin:0 0 8px">Only you can see your groups. Use them to invite everyone in one tap when you plan a trip.</p>
+      <label class="grnm">Group name <input id="grName" maxlength="40" value="${esc(g?g.name:"")}" placeholder="Tuesday hikers" autocomplete="off"></label>
+      ${fl.length?`<div class="checks grchecks">${fl.map(x=>`<label><input type="checkbox" value="${x.id}"${on.has(x.id)?" checked":""}> ${esc(x.name)}</label>`).join("")}</div>`:`<p class="note">Add some friends first, then group them here.</p>`}
+      <div class="frfoot">${g?`<button type="button" class="link" data-grdel="${g.id}">Delete group</button>`:"<span></span>"}<button type="button" class="btn sm sea" data-grsave="${g?g.id:"new"}">Save group</button></div>`;return}
+    GRVIEW=null}
   FRVIEW=null;
   const all=[...FR].map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name)),by=st=>all.filter(x=>x.st===st),inn=by("in"),fr=by("friend"),out=by("out");
   const nTrips=id=>{const n=tripsWith(id).length;return n?n+" upcoming trip"+(n===1?"":"s"):"No upcoming trips"};
@@ -1473,13 +1516,22 @@ function renderFriends(){if(!frdlg.open)return;const box=$("#frBody"),qf=documen
     (inn.length?`<h4>Friend requests</h4><ul class="mlist">${inn.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>wants to be friends</span></span><span class="acts2"><button type="button" class="btn sm sea" data-fraccept="${x.id}">Accept</button><button type="button" class="link" data-frdecline="${x.id}">Decline</button></span></li>`).join("")}</ul>`:"")+
     (fr.length?`${inn.length?"<h4>Your friends</h4>":""}<ul class="mlist">${fr.map(x=>`<li><button type="button" class="mt" data-frview="${x.id}"><b>${esc(x.name)}</b><span>${nTrips(x.id)}</span></button><span aria-hidden="true" style="color:var(--mute)">›</span></li>`).join("")}</ul>`
       :`<p class="note" style="margin:0">Friends see each other's friends-only trips. Search above, send someone your friend link, or tap a name on a trip.</p>`)+
+    (GR_OK&&(fr.length>1||GR.length)?`<h4>Groups</h4>${GR.length?`<ul class="mlist">${GR.map(g=>{const n=grFriends(g).length;return`<li><button type="button" class="mt" data-grview="${g.id}"><b>${esc(g.name)}</b><span>${n} friend${n===1?"":"s"}</span></button><span aria-hidden="true" style="color:var(--mute)">›</span></li>`}).join("")}</ul>`:`<p class="note" style="margin:0 0 6px">Group friends you often go with, then invite them all at once.</p>`}<button type="button" class="btn sm" data-grview="new">New group</button>`:"")+
     (out.length?`<h4>Requests you've sent</h4><ul class="mlist">${out.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>waiting for them to accept</span></span><button type="button" class="link rm" data-frrm="${x.id}">Cancel</button></li>`).join("")}</ul>`:"")+
     `<div class="frfoot"><button type="button" class="btn sm" data-frlink="1">Share my friend link</button></div>`;
   if(qf){const i=$("#frQ");if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}}}
 $("#frBtn").addEventListener("click",()=>openFriends());
-frdlg.addEventListener("click",e=>{const v=e.target.closest("[data-frview],[data-frlist]");if(v){e.preventDefault();FRVIEW=v.dataset.frview||null;renderFriends();frdlg.querySelector("button")?.focus();return}
+frdlg.addEventListener("click",e=>{const v=e.target.closest("[data-frview],[data-frlist]");if(v){e.preventDefault();FRVIEW=v.dataset.frview||null;GRVIEW=null;renderFriends();frdlg.querySelector("button")?.focus();return}
   if(e.target.closest("[data-trip]"))frdlg.close()},true);
-frdlg.addEventListener("close",()=>{FRVIEW=null});
+frdlg.addEventListener("close",()=>{FRVIEW=null;GRVIEW=null});
+frdlg.addEventListener("click",async e=>{const b=e.target.closest("[data-grview],[data-grsave],[data-grdel]");if(!b||!sb||!ME)return;e.preventDefault();const d=b.dataset;
+  if(d.grview){GRVIEW=d.grview;renderFriends();const i=$("#grName");if(i&&d.grview==="new")i.focus();return}
+  if(d.grdel){const g=GR.find(x=>x.id===+d.grdel);if(!g||!confirm("Delete the group "+g.name+"? Your friends stay your friends."))return;
+    const r=await sb.from("friend_groups").delete().eq("id",g.id);if(r.error)return toast("Couldn't delete the group. Try again.");GRVIEW=null;toast("Group deleted");return loadGroups()}
+  const name=($("#grName").value||"").trim(),members=[...frdlg.querySelectorAll(".grchecks input:checked")].map(i=>i.value);
+  if(!name){$("#grName").focus();return toast("Give the group a name")}if(!members.length)return toast("Tick at least one friend");
+  b.disabled=true;const r=d.grsave==="new"?await sb.from("friend_groups").insert({name,members}):await sb.from("friend_groups").update({name,members}).eq("id",+d.grsave);b.disabled=false;
+  if(r.error)return toast(/30 groups/.test(r.error.message)?"You can have up to 30 groups.":"Couldn't save the group. Try again.");GRVIEW=null;toast("Group saved");loadGroups()});
 const siteURL=()=>location.origin+location.pathname;
 const touchDevice=()=>matchMedia("(pointer:coarse)").matches;
 async function shareLink(subject,text,url,copied){
@@ -1525,15 +1577,19 @@ function invitable(x){if(!FR_OK||!x.going.includes("You")||x.vis==="private")ret
 function openInvite(id){const x=S.trips.find(t=>t.id===id),box=$("#invBox");if(!x||!box)return;
   const fr=invitable(x);if(!fr.length){shareTrip(x);return}
   if(!box.hidden){box.hidden=true;return}
-  box.innerHTML=`<b style="font-size:14px">Invite friends</b>${fr.length>1?`<label class="invall"><input type="checkbox" data-invall="1"> All my friends (${fr.length})</label>`:""}<div class="checks">${fr.map(f=>`<label><input type="checkbox" value="${f.id}"> ${esc(f.name)}</label>`).join("")}</div>
+  const ok=new Set(fr.map(f=>f.id)),gs=GR_OK?GR.map(g=>({g,ids:g.members.filter(i=>ok.has(i))})).filter(x=>x.ids.length):[];
+  box.innerHTML=`<b style="font-size:14px">Invite friends</b>${gs.length?`<div class="invgr">${gs.map(x=>`<label class="invall"><input type="checkbox" data-invgrp="${x.ids.join(",")}"> ${esc(x.g.name)} (${x.ids.length})</label>`).join("")}</div>`:""}${fr.length>1?`<label class="invall"><input type="checkbox" data-invall="1"> All my friends (${fr.length})</label>`:""}<div class="checks">${fr.map(f=>`<label><input type="checkbox" value="${f.id}"> ${esc(f.name)}</label>`).join("")}</div>
     <div class="row2"><button type="button" class="btn sm sea" data-invsend="${x.id}">Send invites</button><button type="button" class="link" data-invlink="${x.id}">Or share a link</button></div>
     <p class="note" style="margin:6px 0 0">They'll see your invite in their notifications here.</p>`;box.hidden=false}
 async function sendInvites(id){const box=$("#invBox"),ids=[...box.querySelectorAll("input:checked")].map(i=>i.value);if(!ids.length)return toast("Tick the friends to invite");
   const{data:n,error}=await sb.rpc("invite_friends",{trip:id,friends:ids});
   if(error)return toast(sbError(error,"Invites didn't send. Try again."));
   box.hidden=true;toast(n?"Invited "+n+(n===1?" friend":" friends"):"They've already been invited")}
-tdlg.addEventListener("change",e=>{const box=$("#invBox");if(!box||!box.contains(e.target))return;const all=box.querySelector("[data-invall]");if(!all)return;const cs=[...box.querySelectorAll(".checks input")];
-  if(e.target===all)cs.forEach(c=>c.checked=all.checked);else{all.checked=cs.every(c=>c.checked);all.indeterminate=!all.checked&&cs.some(c=>c.checked)}});
+tdlg.addEventListener("change",e=>{const box=$("#invBox");if(!box||!box.contains(e.target))return;const all=box.querySelector("[data-invall]"),cs=[...box.querySelectorAll(".checks input")],t=e.target;
+  if(t.dataset.invgrp){const ids=new Set(t.dataset.invgrp.split(","));cs.forEach(c=>{if(ids.has(c.value))c.checked=t.checked})}
+  else if(all&&t===all)cs.forEach(c=>c.checked=all.checked);
+  if(all){all.checked=cs.every(c=>c.checked);all.indeterminate=!all.checked&&cs.some(c=>c.checked)}
+  box.querySelectorAll("[data-invgrp]").forEach(g=>{const ids=g.dataset.invgrp.split(","),on=cs.filter(c=>ids.includes(c.value)&&c.checked).length;g.checked=on===ids.length;g.indeterminate=on>0&&on<ids.length})});
 tdlg.addEventListener("click",e=>{const b=e.target.closest("[data-invite],[data-invsend],[data-invlink]");if(!b)return;const d=b.dataset;
   if(d.invite)openInvite(d.invite);else if(d.invsend)sendInvites(d.invsend);else{const x=S.trips.find(t=>t.id===d.invlink);if(x)shareTrip(x)}});
 
@@ -1578,7 +1634,7 @@ $("#auFind").addEventListener("change",async e=>{if(!ME)return;const on=e.target
 $("#auDel").addEventListener("click",async()=>{if(!ME)return;
   if(!confirm("Delete your account?\n\nThis permanently removes your name, your friends list, the trips you host (anyone going is told they're cancelled), your place on other trips and your chat messages.\n\nThis can't be undone."))return;
   const b=$("#auDel");b.disabled=true;const{error}=await sb.rpc("delete_my_account");b.disabled=false;
-  if(error)return toast(sbError(error,"Couldn't delete your account. Try again, or use Suggest a place or idea to ask."));
+  if(error)return toast(sbError(error,"Couldn't delete your account. Try again, or use Suggest a place to ask."));
   adlg.close();await sb.auth.signOut({scope:"local"});toast("Your account was deleted")});
 $("#auSignOut").addEventListener("click",async()=>{adlg.close();await sb.auth.signOut({scope:"local"});toast("You're signed out")});
 function runAfterSignIn(){const f=AFTER_SIGNIN;AFTER_SIGNIN=null;if(f)f()}
@@ -1854,7 +1910,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footShare">Suggest a place or idea</a> · <a href="#" data-share="1">Share Free Afternoons with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
+$("#footT").innerHTML=`<a href="#" data-share="1">Share Free Afternoons with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="#" id="footPriv">Privacy &amp; terms</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
@@ -1890,7 +1946,7 @@ mdlg.addEventListener("click",e=>{if(e.target.closest("[data-want]"))setTimeout(
 /* phones: the faith symbols sit at the top of the hero (scrolling away) instead of in the sticky header */
 
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
-$("#footShare").addEventListener("click",e=>{e.preventDefault();openSugg()});
+$("#suggBtn").addEventListener("click",()=>openSugg());
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
