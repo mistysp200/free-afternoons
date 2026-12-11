@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8PXj4bsIFkbrIzqOdB3awk/hSyPuVHYdILOey47/BX4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GYxaBKjnjTforewJ7XW9VyWJ1Y12Wwn8hadwuRf87p4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="400+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -272,6 +272,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .mapmsg{position:absolute;inset:0;z-index:1001;display:grid;place-content:center;justify-items:center;gap:8px;padding:20px;text-align:center;background:var(--soft);color:var(--ink);font-size:14px}
 .mapmsg span{color:var(--mute);max-width:32em}
 .list{display:grid;gap:10px}
+.auts{min-height:65px;margin:2px 0 10px}.auts:empty{min-height:0}
 .suggbar{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin:4px 0 14px;padding:14px 16px;border:1px dashed color-mix(in srgb,var(--sea2) 55%,var(--line));border-radius:14px;background:color-mix(in srgb,var(--sea2) 7%,transparent)}.suggbar p{margin:0;flex:1 1 260px;font-size:15px;color:var(--mute)}.suggbar b{color:var(--ink)}
 .pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:16px 0 4px}
 .pager[hidden]{display:none}
@@ -752,6 +753,7 @@ form[hidden]{display:none}
     <h3 style="font-size:22px" id="auTitle">Sign in or join</h3>
     <p class="note" id="auWhy"></p>
     <label class="auchk"><input id="auAdult" type="checkbox" required> I'm a parent or guardian, 18 or older. Accounts are for adults.</label>
+    <div class="auts" id="auTs" hidden></div>
     <div class="gwrap" id="auGoogleWrap" hidden>
       <div class="gsi" id="auGsi" hidden></div>
       <button class="gbtn" type="button" id="auGoogle"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Continue with Google</button>
@@ -1790,15 +1792,15 @@ function authStep(s){["auEmail","auCode","auAcct"].forEach(i=>$("#"+i).hidden=i!
 function authMsg(id,m){const e=$(id);e.textContent=m||"";e.hidden=!m}
 function showAuth(){if(!adlg.open){if(adlg.showModal)adlg.showModal();else adlg.setAttribute("open","")}}
 function askSignIn(why,after){if(!sb){toast("Sign-in isn't available right now. Try again later.");return}
-  AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();syncGoogleBtn();$("#auAddr").focus()}
+  AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();loadTs();syncGoogleBtn();$("#auAddr").focus()}
 function openAccount(first){$("#auAcctH").textContent=first?"What should we call you?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
   $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;if(!first)loadFindable();$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
 function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:"Sign in";$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
-  btn.disabled=true;btn.textContent="Sending…";authMsg("#auEmailErr","");
-  const{error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:true,data:{adult_confirmed:true}}});
+  authMsg("#auEmailErr","");const ct=tsToken();if(ct===null)return;btn.disabled=true;btn.textContent="Sending…";
+  const{error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:true,data:{adult_confirmed:true},...(ct?{captchaToken:ct}:{})}});
   btn.disabled=false;btn.textContent="Email me a code";
   if(error){const m=error.message||"";console.warn("Sign-in email failed:",error.status,error.code,m);authMsg("#auEmailErr",error.status===429||/rate limit|security purposes/i.test(m)?"Too many sign-in emails just now. Wait a little while and try again.":/not authorized/i.test(m)?"Sign-in email isn't open to this address yet. Please check back soon.":error.status>=500?"We couldn't send the email just now. Please try again in a few minutes.":"That didn't work. Check the address and try again.");return}
   AUTHEMAIL=em;$("#auSentTo").textContent=em;$("#auToken").value="";authMsg("#auCodeErr","");authStep("auCode");$("#auToken").focus()});
@@ -1851,6 +1853,19 @@ if(sb)fetch(SB_URL+"/auth/v1/settings",{headers:{apikey:SB_KEY}}).then(r=>r.json
    Each try carries a one-time nonce: Google seals its hash into the sign-in token and the database checks it, so a
    captured token can't be replayed. Until the 18+ box is ticked, or if Google's code can't load, the plain button
    below shows instead, and with the box ticked it falls back to the older redirect sign-in. */
+/* Sign-in check (Cloudflare Turnstile): with CAPTCHA protection on in Supabase, emailed codes and the Google
+   button each need a fresh token from this check. Usually it passes on its own without a puzzle. Tokens are
+   single-use, so the widget resets after each try. Empty TS_KEY = off (nothing loads, no token is sent). */
+const TS_KEY="0x4AAAAAAGqQirQz828FY3tF";
+let TS="",TSW=null,TSTOK="";
+function loadTs(){if(!TS_KEY)return;if(TS==="ok")return tsRender();if(TS)return;TS="loading";const sc=document.createElement("script");
+  sc.src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";sc.async=true;
+  sc.onload=()=>{TS=window.turnstile?"ok":"fail";tsRender()};sc.onerror=()=>{sc.remove();TS="fail"};document.head.appendChild(sc)}
+function tsRender(){const box=$("#auTs");if(TS!=="ok"||TSW!==null)return;box.hidden=false;
+  try{TSW=turnstile.render(box,{sitekey:TS_KEY,theme:"auto",size:"flexible",callback:t=>{TSTOK=t;authMsg("#auEmailErr","")},"expired-callback":()=>{TSTOK=""},"error-callback":()=>{TSTOK=""}})}catch(e){TS="fail"}}
+/* the token for one sign-in try, or null (with a message shown) when the check isn't done yet */
+function tsToken(){if(!TS_KEY)return"";if(!TSTOK){authMsg("#auEmailErr",TS==="fail"?"The sign-in check couldn't load. Check your connection, then close this and try again.":"One moment: the quick check above isn't finished yet.");return null}
+  const t=TSTOK;TSTOK="";try{if(TSW!==null)turnstile.reset(TSW)}catch(e){}return t}
 const GCLIENT="337111033477-t47ik9uln85utg0in3g170e3968gvsnv.apps.googleusercontent.com";
 let GSI="",GNONCE="";
 const hex=b=>Array.from(b,x=>x.toString(16).padStart(2,"0")).join("");
@@ -1862,8 +1877,9 @@ async function gsiRender(){const box=$("#auGsi");try{
   google.accounts.id.initialize({client_id:GCLIENT,nonce:hashed,callback:gsiDone,ux_mode:"popup",context:"signin",itp_support:true});
   box.innerHTML="";google.accounts.id.renderButton(box,{type:"standard",theme:"outline",size:"large",text:"continue_with",shape:"rectangular",logo_alignment:"center",width:Math.min(400,Math.max(220,box.clientWidth||300))})}
   catch(e){console.warn("Google button failed:",e);GSI="fail";syncGoogleBtn()}}
-async function gsiDone(r){authMsg("#auEmailErr","");try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
-  const{error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:GNONCE});
+async function gsiDone(r){authMsg("#auEmailErr","");const ct=tsToken();if(ct===null){$("#auGsi").innerHTML="";syncGoogleBtn();return}
+  try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
+  const{error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:GNONCE,...(ct?{options:{captchaToken:ct}}:{})});
   $("#auGsi").innerHTML="";
   if(error){takeGoogle();console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr","Google sign-in didn't work just now. Try again, or use the emailed code.");syncGoogleBtn()}}
 $("#auAdult").addEventListener("change",()=>{authMsg("#auEmailErr","");syncGoogleBtn()});
