@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9XRfsAO/ACvpfugLkBZzGx8tzfk9XWXiWTsKExy5z3w=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0yTyQ51H7dGC93hpSnaow6iLvWfm0AYo7GNykP1+LjA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="250+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -382,6 +382,7 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .go .av{width:26px;height:26px;font-size:11px;margin-right:-10px;border:2px solid var(--soft)}
 .go .cnt{margin-left:12px;font-size:13px;color:var(--mute)}
 .pempty{font-size:14px;color:var(--mute);margin:6px 0}
+.inst{display:none}body.caninst .inst{display:inline}body.caninst p.inst{display:block}.instl{padding-left:20px;line-height:1.7}
 .tvsw{display:flex;gap:2px;width:max-content;margin:0 0 12px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
 .tvsw[hidden]{display:none}
 .tvsw button{border:0;background:transparent;color:var(--mute);font:600 13px Inter,sans-serif;padding:5px 12px;border-radius:999px;cursor:pointer}
@@ -767,8 +768,8 @@ form[hidden]{display:none}
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. Signing in with Google shares your email, name and photo with the site's database provider; the site never shows your Google name or photo.</li>
-      <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see only how many are coming up nearby. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time. Trips and their chat are deleted 90 days after the trip date.</li>
-      <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites and cancelled trips show up in your notifications.</li>
+      <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time. Trips and their chat are deleted 90 days after the trip date.</li>
+      <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites, families joining your trips, new chat messages and cancelled trips show up in your notifications.</li>
       <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message to keep things safe. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails go through an email delivery service.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Alberta town.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
@@ -819,6 +820,14 @@ form[hidden]{display:none}
     <p id="sgThanksMsg" style="margin:0"></p>
     <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" type="button" id="sgAgain">Send another</button><button class="btn sea" type="button" id="sgDone">Done</button></div>
   </div>
+</dialog>
+<dialog id="instd" aria-labelledby="instTitle">
+  <form method="dialog">
+    <h3 style="font-size:22px" id="instTitle">Add to your home screen</h3>
+    <ol class="note instl"><li>Tap the Share button <svg viewBox="0 0 24 24" width="18" height="18" aria-label="Share" style="vertical-align:-3px"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M6 11H5v10h14V11h-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> in your browser.</li><li>Scroll down and choose <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol>
+    <p class="note">Free Afternoons then opens from its own icon, full screen.</p>
+    <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
+  </form>
 </dialog>
 <dialog id="shr" aria-labelledby="shrTitle">
   <form method="dialog">
@@ -1116,11 +1125,24 @@ function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=
   const tr=on&&upTrips().find(x=>x.pid===p.id&&x.host!=="You");
   toast(on?(tr?"Saved. Heads up: there's a trip here "+fmtDay(parseYmd(tr.date))+" (see the bell)":ME?"Saved. You'll be notified here when someone plans a trip to this place":"Saved on this device. Sign in to hear when someone plans a trip here"):"Removed from your Want to go list")}
 
+/* ---------- add to home screen: the browser's own prompt where there is one (Android, desktop Chrome and Edge), the steps on iPhone and iPad ---------- */
+let INSTP=null;
+const installed=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+function syncInstall(){document.body.classList.toggle("caninst",!installed()&&(!!INSTP||IOS))}
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();INSTP=e;syncInstall()});
+addEventListener("appinstalled",()=>{INSTP=null;syncInstall()});
+syncInstall();
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-install]");if(!b)return;e.preventDefault();
+  if(INSTP){const p=INSTP;INSTP=null;p.prompt();try{await p.userChoice}catch(_){}syncInstall()}
+  else{const d=$("#instd");if(d.showModal)d.showModal()}});
+
 /* ---------- notifications: trips planned at places on your Want to go list ---------- */
 let NSEEN=new Set(store.get("fa.notif.v1",[])),NOTIFS=[],NOTIFSUB=null;
 const notes=()=>upTrips().filter(x=>x.host!=="You"&&WANT.has((placeOf(x.pid)||{}).n));
 function renderBell(){const n=notes().filter(x=>!NSEEN.has(x.id)).length+NOTIFS.filter(x=>!x.read_at).length,b=$("#bellN");b.hidden=!n;b.textContent=n>9?"9+":n;
-  $("#bell").setAttribute("aria-label",n?"Notifications, "+n+" new":"Notifications")}
+  $("#bell").setAttribute("aria-label",n?"Notifications, "+n+" new":"Notifications");
+  if("setAppBadge" in navigator)(n?navigator.setAppBadge(n):navigator.clearAppBadge()).catch(()=>{})}
 function cancelNote(x){const d=parseYmd(x.trip_date);return`<div class="nitem nstatic${x.read_at?"":" unread"}"><b>Trip cancelled: ${esc(x.place_name)}</b><span class="s">${esc(fmtDay(d))}, ${fmtT(x.trip_time.slice(0,5))} · cancelled by ${esc(x.actor_name)}</span></div>`}
 function noteHTML(x){const un=x.read_at?"":" unread",who=esc(x.actor_name);
   if(x.kind==="friend_request"){const st=(FR.get(x.actor_id)||{}).st;
@@ -1128,6 +1150,9 @@ function noteHTML(x){const un=x.read_at?"":" unread",who=esc(x.actor_name);
   if(x.kind==="friend_added")return`<div class="nitem nstatic${un}"><b>You and ${who} are now friends</b><span class="s">You'll each see the other's friends-only trips.</span></div>`;
   if(x.kind==="trip_invite"){const d=parseYmd(x.trip_date),when=esc(fmtDay(d))+", "+fmtT(x.trip_time.slice(0,5)),live=upTrips().some(t=>t.id===x.trip_id);
     return live?`<button type="button" class="nitem${un}" data-trip="${x.trip_id}"><b>${who} invited you to ${esc(x.place_name)}</b><span class="s">${when}</span></button>`:`<div class="nitem nstatic${un}"><b>${who} invited you to ${esc(x.place_name)}</b><span class="s">${when} · this trip has passed or was cancelled</span></div>`}
+  if(x.kind==="trip_joined"||x.kind==="trip_message"){const d=parseYmd(x.trip_date),when=esc(fmtDay(d))+", "+fmtT(x.trip_time.slice(0,5)),live=upTrips().some(t=>t.id===x.trip_id),
+      what=x.kind==="trip_joined"?`${who} is going to your trip at ${esc(x.place_name)}`:`${who} posted in the chat for ${esc(x.place_name)}`;
+    return live?`<button type="button" class="nitem${un}" data-trip="${x.trip_id}"><b>${what}</b><span class="s">${when}</span></button>`:`<div class="nitem nstatic${un}"><b>${what}</b><span class="s">${when} · this trip has passed or was cancelled</span></div>`}
   return cancelNote(x)}
 function openBell(){const list=notes(),panel=$("#npanel"),gone=NOTIFS.slice();
   panel.innerHTML=`<h3>Notifications</h3>`+gone.map(noteHTML).join("")+(list.length?list.map(x=>{const p=placeOf(x.pid),d=parseYmd(x.date);
@@ -1410,12 +1435,21 @@ function groupRow(g){if(g.length===1)return tripRow(g[0],true);const x=g[0],p=pl
   return`<details class="tgrp"><summary><div class="tm${mine?" mine":""}">${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(g[0].time)}–${fmtT(g[g.length-1].time)}</span></div><div><span class="pl">${esc(p?p.n:"Place")}</span><div class="sub">${g.length} trips · ${n} going</div></div></summary>${g.map(t=>tripRow(t,false)).join("")}</details>`}
 /* trips you could join at this place on this day (for the plan dialog and place cards) */
 const joinable=(pid,date)=>upTrips().filter(x=>x.pid===pid&&(!date||x.date===date)&&!x.hidden&&x.host!=="You");
-let OPENN=null,OPENKEY="";
-const openCountText=()=>OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${HOME.unset?"in central Alberta":"within an hour of "+esc(HOME.label)} this week. Sign in to see where and join in.`:"Sign in to see trips near you and plan your own.";
+let OPENN=null,OPENKEY="",OPENL=null;
+const openWhere=()=>HOME.unset?"in central Alberta":"within an hour of "+esc(HOME.label);
+function openRow(t){const pid=PID_BY_NAME[t.place_name],p=placeOf(pid),d=parseYmd(t.trip_date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow";
+  return`<div class="trip"><div class="tm">${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(t.trip_time.slice(0,5))}</span></div><div><button class="link" type="button" data-place="${pid}">${esc(p.n)}</button><div class="sub">${t.going} going · ${agesText(t.ages)}</div></div></div>`}
+function openCountText(){
+  if(OPENL){const l=OPENL.filter(t=>placeOf(PID_BY_NAME[t.place_name]));
+    if(!l.length)return`<p class="pempty">No open trips ${openWhere()} in the next two weeks yet. Sign in to plan one, and other families can join you.</p>`;
+    return`<p class="pempty"><b>${l.length} open trip${l.length===1?"":"s"}</b> ${openWhere()} in the next two weeks. Sign in to see who's going and join in.</p>`+l.slice(0,6).map(openRow).join("")+(l.length>6?`<p class="pempty">and ${l.length-6} more</p>`:"")}
+  return`<p class="pempty">${OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${openWhere()} this week. Sign in to see where and join in.`:"Sign in to see trips near you and plan your own."}</p>`}
 async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
-  const{data,error}=await sb.rpc("open_trip_count",{places:names,days:7});if(ME||key!==OPENKEY)return;OPENN=error?null:data;const el=$("#openCount");if(el)el.innerHTML=openCountText()}
+  const pv=await sb.rpc("open_trips_preview",{places:names,days:14});if(ME||key!==OPENKEY)return;
+  if(!pv.error){OPENL=pv.data||[]}else{OPENL=null;const{data,error}=await sb.rpc("open_trip_count",{places:names,days:7});if(ME||key!==OPENKEY)return;OPENN=error?null:data}
+  const el=$("#openCount");if(el)el.innerHTML=openCountText()}
 function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
-  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Trips</h3><p class="howto">Join a trip another family has posted. To plan your own, open any place.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
+  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Trips</h3><p class="howto">Join a trip another family has posted. To plan your own, open any place.</p><div id="openCount">${openCountText()}</div><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
   const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),soonS=new Set(list.map(x=>x.series).filter(Boolean)),laterL=oncePer(up.filter(x=>parseYmd(x.date)>lim&&!soonS.has(x.series))),later=laterL.length,all=upTrips().length,nUp=oncePer(up).length;
   let h=`<h3>Next ${SOON_DAYS} days</h3>`;
   if(list.length){const gs=groupTrips(list),keep=SOON_ALL||gs.length<=SOON_MAX?gs:gs.slice().sort((a,b)=>Math.min(...a.map(tripRank))-Math.min(...b.map(tripRank))||(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time)).slice(0,SOON_MAX).sort((a,b)=>(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time));
@@ -1525,9 +1559,13 @@ async function loadNotifs(){if(!sb||!ME)return;const me=ME.id,{data,error}=await
   if(error||!ME||ME.id!==me)return;NOTIFS=data;renderBell()}
 async function markNotifsRead(){if(!sb||!ME||!NOTIFS.some(x=>!x.read_at))return;const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).eq("user_id",ME.id).is("read_at",null);
   if(!error){NOTIFS.forEach(x=>{if(!x.read_at)x.read_at=at});renderBell()}}
+/* opening a trip clears its "joined" and chat notices */
+async function markTripNotes(id){const un=NOTIFS.filter(x=>x.trip_id===id&&!x.read_at&&(x.kind==="trip_joined"||x.kind==="trip_message"));if(!un.length||!sb||!ME)return;
+  const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).in("id",un.map(x=>x.id));if(!error){un.forEach(x=>{x.read_at=at});renderBell()}}
 function dropNotifSub(){if(NOTIFSUB&&sb)sb.removeChannel(NOTIFSUB);NOTIFSUB=null}
-function subNotifs(){dropNotifSub();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new;toast({friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
-    await loadNotifs();if(n.kind!=="trip_cancelled")await loadFriends();loadTrips();if(!$("#npanel").hidden)openBell()}).subscribe()}
+function subNotifs(){dropNotifSub();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id;
+    if(!(here&&n.kind==="trip_message"))toast({friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name,trip_joined:n.actor_name+" is going to your trip at "+n.place_name,trip_message:n.actor_name+" posted in the chat for "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
+    await loadNotifs();if(here)markTripNotes(TRIP);if(n.kind!=="trip_cancelled")await loadFriends();loadTrips();if(!$("#npanel").hidden)openBell()}).subscribe()}
 async function joinTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr)return;if(!ME)return askSignIn();
   const joining=!tr.going.includes("You");
   const{error}=joining?await sb.from("trip_members").insert({trip_id:id}):await sb.from("trip_members").delete().eq("trip_id",id).eq("user_id",ME.id);
@@ -1580,7 +1618,7 @@ async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");
   SENDING=true;const{data,error}=await sb.from("trip_messages").insert({trip_id:x.id,body:v}).select("id,user_id,body,created_at").single();SENDING=false;
   if(error)return toast(sbError(error,"Your message didn't send. Try again."));
   delete CHATDRAFT[x.id];const now=$("#chatIn");if(now){now.value="";now.focus()}await addIncoming(x.id,data)}
-function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid)){toast("That trip isn't available");return}TRIP=id;$("#tripBody").innerHTML=tripHTML(x);renderChat(x);if(ME&&x.hostId===ME.id)loadRemoved(id);
+function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid)){toast("That trip isn't available");return}TRIP=id;markTripNotes(id);$("#tripBody").innerHTML=tripHTML(x);renderChat(x);if(ME&&x.hostId===ME.id)loadRemoved(id);
   if(!tdlg.open){if(tdlg.showModal)tdlg.showModal();else tdlg.setAttribute("open","")}
   try{history.replaceState(null,"","#trip="+id)}catch(e){}fillTripWx(x);syncChat(x)}
 function refreshTrip(){if(!tdlg.open||!TRIP)return;const x=S.trips.find(t=>t.id===TRIP);if(!x)return;const keep=$("#tripWx")?$("#tripWx").innerHTML:"",inp=$("#chatIn"),typing=inp&&document.activeElement===inp,pos=inp&&inp.selectionStart;
@@ -1985,7 +2023,7 @@ $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)ret
   if(invited){dlg.close();openTrip(data.id);toast("Trip posted. Invited "+invited+(invited===1?" friend":" friends"));return}
   /* step 2 of the plan window: the trip is posted, now bring friends along (not for just-my-family trips) */
   if(nt&&canInvite(nt)){const pl=placeOf(nt.pid);
-    $("#plDone").innerHTML=`<h3>Your trip is posted</h3><p class="when">${esc(pl.n)} · ${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} at ${fmtTT(nt)}${nt.rule?" · "+esc(repLabel(nt.rule,d))+" ("+rows.length+" dates planned)":""}</p>${shareBox(nt)}<div class="acts"><button type="button" class="btn" data-pltrip="${nt.id}">See the trip</button><button type="button" class="btn pri" data-pldone="1">Done</button></div>`;
+    $("#plDone").innerHTML=`<h3>Your trip is posted</h3><p class="when">${esc(pl.n)} · ${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} at ${fmtTT(nt)}${nt.rule?" · "+esc(repLabel(nt.rule,d))+" ("+rows.length+" dates planned)":""}</p>${shareBox(nt)}<p class="note inst">Tip: <a href="#" data-install="1">add Free Afternoons to your home screen</a> to get back to your trip and its chat in one tap.</p><div class="acts"><button type="button" class="btn" data-pltrip="${nt.id}">See the trip</button><button type="button" class="btn pri" data-pldone="1">Done</button></div>`;
     $("#planForm").hidden=true;$("#plDone").hidden=false;$("#plDone").querySelector(".tshare .btn").focus();return}
   dlg.close();openTrip(data.id);const inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Trip posted, with "+rows.length+" dates planned":inv?"Trip posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see this trip":FR_OK&&planVis()==="friends"?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
 
@@ -2116,7 +2154,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footContact">Contact us</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
+$("#footT").innerHTML=`<a href="#" id="footContact">Contact us</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="#" id="footPriv">Privacy &amp; terms</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
