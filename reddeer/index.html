@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-XQx35VzX9q1Eq1qhPLWDQhqtsWbrcc/AwOsNter7VRM=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Kt8Ryr3BTTc8wWZVSX5mAEpwPtvEGYeRe95ZncsV52w=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="200+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -631,7 +631,7 @@ form[hidden]{display:none}
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">200+</span> places in central Alberta for home-ed adventures.<br>Plan a trip and bring friends old and new.</span></span></div>
+  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">200+</span> places in central Alberta for home-ed adventures.</span></span></div>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
@@ -642,7 +642,7 @@ form[hidden]{display:none}
 
 <section class="hero">
   <div class="hin">
-    <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">200+</span> places in central Alberta for home-ed adventures.<br>Plan a trip and bring friends old and new.</p></div>
+    <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">200+</span> places in central Alberta for home-ed adventures.</p></div>
     <h1>Plan your Alberta adventure(s)</h1>
     <div class="from"><label for="fromIn">My location</label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your location">
@@ -1780,7 +1780,7 @@ $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$
   authMsg("#auEmailErr","");const ct=tsToken();if(ct===null)return;btn.disabled=true;btn.textContent="Sending…";
   const{error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:true,data:{adult_confirmed:true},...(ct?{captchaToken:ct}:{})}});
   btn.disabled=false;btn.textContent="Email me a code";
-  if(error){const m=error.message||"";console.warn("Sign-in email failed:",error.status,error.code,m);authMsg("#auEmailErr",error.status===429||/rate limit|security purposes/i.test(m)?"Too many sign-in emails just now. Wait a little while and try again.":/not authorized/i.test(m)?"Sign-in email isn't open to this address yet. Please check back soon.":error.status>=500?"We couldn't send the email just now. Please try again in a few minutes.":"That didn't work. Check the address and try again.");return}
+  if(error){const m=error.message||"";console.warn("Sign-in email failed:",error.status,error.code,m);authMsg("#auEmailErr",error.code==="captcha_failed"||/captcha/i.test(m)?"The sign-in check didn't go through. Wait for it to finish, then try again.":error.status===429||/rate limit|security purposes/i.test(m)?"Too many sign-in emails just now. Wait a little while and try again.":/not authorized/i.test(m)?"Sign-in email isn't open to this address yet. Please check back soon.":error.status>=500?"We couldn't send the email just now. Please try again in a few minutes.":"That didn't work. Check the address and try again.");return}
   AUTHEMAIL=em;$("#auSentTo").textContent=em;$("#auToken").value="";authMsg("#auCodeErr","");authStep("auCode");$("#auToken").focus()});
 $("#auCode").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auVerify"),token=$("#auToken").value.replace(/\s/g,"");if(!token)return;
   btn.disabled=true;authMsg("#auCodeErr","");
@@ -1859,7 +1859,7 @@ async function gsiDone(r){authMsg("#auEmailErr","");const ct=tsToken();if(ct===n
   try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
   const{error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:GNONCE,...(ct?{options:{captchaToken:ct}}:{})});
   $("#auGsi").innerHTML="";
-  if(error){takeGoogle();console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr","Google sign-in didn't work just now. Try again, or use the emailed code.");syncGoogleBtn()}}
+  if(error){takeGoogle();console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr",error.code==="captcha_failed"||/captcha/i.test(error.message||"")?"The sign-in check didn't go through. Wait for it to finish, then try again.":"Google sign-in didn't work just now. Try again, or use the emailed code.");syncGoogleBtn()}}
 $("#auAdult").addEventListener("change",()=>{authMsg("#auEmailErr","");syncGoogleBtn()});
 $("#auGoogle").addEventListener("click",async()=>{
   if(!$("#auAdult").checked){authMsg("#auEmailErr","Please tick the box above first.");$("#auAdult").focus();return}

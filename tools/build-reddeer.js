@@ -37,7 +37,7 @@ const switcherJS = `/* ---------- region switcher: tap the logo to change region
 
 const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
 const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.filter(p=>!p.same).length").call(c); return c.n })();
-const NP = (nPlaces >= 200 ? Math.floor(nPlaces / 100) * 100 : Math.floor(nPlaces / 10) * 10) + "+"; /* round hundreds, like Maine's 400+ */
+const NP = (nPlaces >= 200 ? Math.floor(nPlaces / 100) * 100 : Math.floor(nPlaces / 10) * 10) + "+"; /* round hundreds, like Maine's 500+ */
 
 /* Content-Security-Policy: the page's one inline script is allowed by its SHA-256 fingerprint, so any other
    inline script (say, one smuggled in through user text) won't run. The fingerprint changes with every edit,
@@ -74,12 +74,12 @@ rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))
 repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
 rep(`<a href="#" id="footAbout">About</a> · `, "");
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · Central Alberta</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
-rep(`content="400+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
+rep(`content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · Central Alberta">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/reddeer/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/reddeer/preview.jpg"`);
 rep(`content="Jordan Pond and the Bubbles in Acadia National Park, Maine"`, `content="Snow-capped Rockies above Abraham Lake, Alberta"`);
-rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see 400+ places`, `a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day, time and drive time to see ${NP} places`);
+rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see 500+ places`, `a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day, time and drive time to see ${NP} places`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
@@ -94,7 +94,7 @@ repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--b
 /* ---- words on the page ---- */
 rep(`<p class="maplegend">Gold: open then · Hollow: check ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Hollow: check ahead<span id="mltrips"></span></p>`);
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`, `Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
-rep(`<span class="nplaces">400+</span> places in Maine for homeschool adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
+rep(`<span class="nplaces">500+</span> places in Maine for homeschool adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
 rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other home-ed families</b>`);
 rep(`run classes and days for homeschoolers.`, `run classes and days for home-ed families.`);
 rep(`<h1>Plan your Maine adventure(s)</h1>`, `<h1>Plan your Alberta adventure(s)</h1>`);
@@ -114,7 +114,7 @@ rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting
   shareLink("Free Afternoons: adventures around Maine"`,
   `url="https://freeafternoons.org/reddeer/",text="Free Afternoons: adventures waiting all around Red Deer, and friends to go with.";
   shareLink("Free Afternoons: adventures around central Alberta"`);
-rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 400+ places in Maine for homeschool field trips and family adventures,`,
+rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 500+ places in Maine for homeschool field trips and family adventures,`,
   `shareLink("Free Afternoons: adventures around central Alberta","Free Afternoons: ${NP} places around Red Deer for home-ed field trips and family adventures,`);
 rep(`Free Afternoons is brand new and will get better with more users. Please share it with everyone you know!`,
   `Free Afternoons is brand new to central Alberta and will get better with more families using it. Please share it with everyone you know!` + (RD.contact ? ` Thanks, ${RD.contact}` : ""));
