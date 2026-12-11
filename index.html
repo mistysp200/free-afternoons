@@ -630,7 +630,7 @@ form[hidden]{display:none}
   </main>
 
   <aside id="plans">
-    <div class="phead"><h2>Plan an adventure together</h2><span id="planSub"></span></div>
+    <div class="phead"><h2>Plan or join an adventure</h2><span id="planSub"></span></div>
     <section class="panel">
       <div class="tvsw" id="tvsw" role="group" aria-label="Which trips to show" hidden><button type="button" data-tv="all" aria-pressed="true">All trips</button><button type="button" data-tv="friends" aria-pressed="false">Friends' trips</button></div>
       <div id="soon"></div>
@@ -1284,7 +1284,7 @@ const openCountText=()=>OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${HO
 async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
   const{data,error}=await sb.rpc("open_trip_count",{places:names,days:7});if(ME||key!==OPENKEY)return;OPENN=error?null:data;const el=$("#openCount");if(el)el.innerHTML=openCountText()}
 function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
-  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Plan together</h3><p class="howto">Pick a place, post a trip, and invite other families along.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
+  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Trips</h3><p class="howto">Join a trip another family has posted, or pick a place and plan your own.</p><p class="pempty" id="openCount">${openCountText()}</p><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
   const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),soonS=new Set(list.map(x=>x.series).filter(Boolean)),laterL=oncePer(up.filter(x=>parseYmd(x.date)>lim&&!soonS.has(x.series))),later=laterL.length,all=upTrips().length,nUp=oncePer(up).length;
   let h=`<h3>Next ${SOON_DAYS} days</h3>`;
   if(list.length){const gs=groupTrips(list),keep=SOON_ALL||gs.length<=SOON_MAX?gs:gs.slice().sort((a,b)=>Math.min(...a.map(tripRank))-Math.min(...b.map(tripRank))||(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time)).slice(0,SOON_MAX).sort((a,b)=>(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time));
