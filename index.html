@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OTGNf+km7/pdzWINNXEZvCiSRPXLJ72HoEDNiNKiT6Y=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-21/pEjT1/rkbPaF7S86sro52muYpCR2t5nxP5CfhxFA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -618,10 +618,10 @@ form[hidden]{display:none}
 
 /* gift link (#gift=Name): wrapped paper that tears open to a note, once per device */
 body.giftopen{overflow:hidden}
-#gift{position:fixed;inset:0;z-index:9999;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent;font-family:Archivo,system-ui,sans-serif}
+#gift{position:fixed;inset:0;z-index:9999;overflow:hidden;overflow:clip;cursor:pointer;-webkit-tap-highlight-color:transparent;font-family:Archivo,system-ui,sans-serif}
 #gift.torn{cursor:default}
 #gift .gh{position:absolute;inset:0}
-#gift.torn .gh{filter:drop-shadow(0 0 .8px #efe6d2) drop-shadow(0 0 .4px #efe6d2) drop-shadow(0 8px 16px rgba(0,0,0,.3))}
+#gift.torn .gh.l,#gift.torn .gh.r,#gift.torn2 .gh.jl,#gift.torn2 .gh.jr{filter:drop-shadow(0 0 .8px #efe6d2) drop-shadow(0 0 .4px #efe6d2) drop-shadow(0 8px 16px rgba(0,0,0,.3))}
 #gift .gp{position:absolute;inset:-3%;background-color:#1d4535;background-image:radial-gradient(circle at 25% 25%,rgba(232,200,115,.6) 0 2px,transparent 2.6px),radial-gradient(circle at 75% 75%,rgba(255,255,255,.16) 0 1.4px,transparent 2px),repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0 2px,transparent 2px 14px);background-size:44px 44px,44px 44px,auto;box-shadow:inset 0 0 140px rgba(0,0,0,.4)}
 #gift .grib{position:absolute;background:linear-gradient(90deg,#a87a28,#e3c06b 28%,#f6e3a6 50%,#e3c06b 72%,#a87a28);box-shadow:0 0 10px rgba(0,0,0,.25)}
 #gift .grib.v{top:0;bottom:0;left:50%;width:clamp(40px,9vw,68px);transform:translateX(-50%)}
@@ -637,6 +637,37 @@ body.giftopen{overflow:hidden}
 @keyframes gpulse{0%,100%{box-shadow:0 0 0 0 rgba(246,227,166,.35)}50%{box-shadow:0 0 0 7px rgba(246,227,166,0)}}
 #gift.torn .gtop{opacity:0;transform:translateY(-4%) scale(1.06)}
 #gift.torn .gopen{opacity:0;pointer-events:none}
+#gift.torn2 .gh.jl{transform-origin:0 0;animation:gtearL 1.5s cubic-bezier(.5,0,.3,1) forwards}
+#gift.torn2 .gh.jr{transform-origin:100% 0;animation:gtearR 1.5s cubic-bezier(.5,0,.3,1) forwards}
+#gift.shake:not(.torn2) .gh.jl,#gift.shake:not(.torn2) .gh.jr{animation:gshake .55s ease-in-out}
+@keyframes gshake{20%{transform:translateX(-3px)}40%{transform:translateX(3px)}60%{transform:translateX(-2px)}80%{transform:translateX(1px)}}
+#gift .gq{position:absolute;inset:0}
+#gift .gj{position:absolute;inset:0;overflow:hidden;background:#fffbe0 repeating-linear-gradient(45deg,rgba(0,0,120,.035) 0 6px,transparent 6px 12px);color:#000080;font:15px/1.35 "Comic Sans MS","Comic Sans","Chalkboard SE",cursive}
+#gift .gj .jm{background:#000080;color:#ff6;white-space:nowrap;overflow:hidden;font:700 14px/26px "Times New Roman",serif}
+#gift .gj .jm span{display:inline-block;padding-left:100%;animation:jmq 16s linear infinite}
+@keyframes jmq{to{transform:translateX(-100%)}}
+#gift .gj .jh{text-align:center;padding:14px 10px 4px}
+#gift .gj h1{margin:0;font-size:clamp(23px,5.4vw,40px);line-height:1.1;color:#c00;text-shadow:2px 2px 0 #fc0}
+#gift .gj .jh p{margin:6px 0 0;font-weight:700;color:#090}
+#gift .gj .jb{display:flex;gap:16px;max-width:900px;margin:10px auto 0;padding:0 14px}
+#gift .gj .jn{flex:none;width:130px;display:flex;flex-direction:column;gap:6px}
+#gift .gj .jn span{background:#c0c0c0;border:2px outset #fff;color:#000;font:13px/1.2 Arial,sans-serif;padding:6px;text-align:center}
+#gift .gj .jx{flex:1;min-width:0}
+#gift .gj .jx>p{margin:0 0 10px}
+#gift .gj .jt{width:100%;border-collapse:collapse;background:#fff;border:3px ridge #999}
+#gift .gj .jt th{background:#36c;color:#fff;font:700 13px Arial,sans-serif;text-align:left;padding:5px 7px;border:1px solid #999}
+#gift .gj .jt td{border:1px solid #999;padding:5px 7px;vertical-align:top}
+#gift .gj .jt u,#gift .gj .jf u{color:#00e}
+#gift .gj .jrt{color:#f90;white-space:nowrap}
+#gift .gj .jnew{color:#f00;font:italic 700 11px Arial,sans-serif;animation:jbl 1s steps(1) infinite}
+@keyframes jbl{50%{visibility:hidden}}
+#gift .gj .js{margin:6px 0 12px;font-size:12px;color:#666}
+#gift .gj .jw{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#gift .gj .jc{background:#000;color:#3f3;font:15px monospace;padding:3px 8px;letter-spacing:1px}
+#gift .gj .juc{padding:5px;background:repeating-linear-gradient(-45deg,#fc0 0 10px,#000 10px 20px)}
+#gift .gj .juc b{display:block;background:#fc0;color:#000;font:700 12px Arial,sans-serif;padding:3px 8px}
+#gift .gj .jf{text-align:center;font:12px "Times New Roman",serif;color:#555;margin:14px 10px}
+@media (max-width:600px){#gift .gj .jn{display:none}#gift .gj{font-size:14px}#gift .gj .jt td,#gift .gj .jt th{padding:4px 5px}}
 #gift.torn .gh.l{transform-origin:0 0;animation:gtearL 1.5s cubic-bezier(.5,0,.3,1) .3s forwards}
 #gift.torn .gh.r{transform-origin:100% 0;animation:gtearR 1.5s cubic-bezier(.5,0,.3,1) .3s forwards}
 @keyframes gtearL{0%{transform:none}18%{transform:translateX(-.8%) rotate(-.4deg)}80%{opacity:1}100%{transform:translate(-70%,6%) rotate(-5deg);opacity:0}}
@@ -652,7 +683,7 @@ body.giftopen{overflow:hidden}
 @keyframes gfade{from{opacity:0}}
 @keyframes gpop{from{opacity:0;transform:translateY(8px)}}
 #gift.bye{opacity:0;transition:opacity .4s}
-@media (prefers-reduced-motion:reduce){#gift .gopen{animation:none}#gift.torn .gh.l,#gift.torn .gh.r{animation:gout .3s forwards}#gift .gfl{display:none}#gift .gcard{animation:gfade .3s both}}
+@media (prefers-reduced-motion:reduce){#gift .gopen{animation:none}#gift.torn .gh.l,#gift.torn .gh.r,#gift.torn2 .gh.jl,#gift.torn2 .gh.jr{animation:gout .3s forwards}#gift .gj .jm span,#gift .gj .jnew{animation:none}#gift .gfl{display:none}#gift .gcard{animation:gfade .3s both}}
 @keyframes gout{to{opacity:0}}
 </style>
 </head>
@@ -2381,24 +2412,36 @@ if(!store.get("fa.tour.v1",0)&&HOME.unset&&!location.hash)setTimeout(()=>{if(TI<
 {const gm=location.hash.match(/^#gift(?:=([^&]*))?$/);
 if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||"").replace(/[+_]/g," ").trim().slice(0,40)}catch(e){}
   const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  /* one jagged tear down the middle, shared by both halves so they fit together */
-  const pts=[],f1=Math.random()*6,f2=Math.random()*6;for(let y=0;y<=100;y+=.5+Math.random()*.9)pts.push([50+2.6*Math.sin(y/100*4+f1)+.9*Math.sin(y*.35+f2)+(Math.random()-.5)*.8,+Math.min(y,100).toFixed(2)]);pts.push([pts[pts.length-1][0],100]);
+  /* a fine, wandering tear down the middle, shared by both halves so they fit together */
   const P=a=>a.map(([x,y])=>x.toFixed(1)+"% "+y+"%").join(",");
-  const L="polygon(0 0,"+P(pts)+",0 100%)",R="polygon("+P(pts)+",100% 100%,100% 0)";
+  const tear=()=>{const pts=[],f1=Math.random()*6,f2=Math.random()*6;for(let y=0;y<=100;y+=.5+Math.random()*.9)pts.push([50+2.6*Math.sin(y/100*4+f1)+.9*Math.sin(y*.35+f2)+(Math.random()-.5)*.8,+Math.min(y,100).toFixed(2)]);pts.push([pts[pts.length-1][0],100]);
+    return["polygon(0 0,"+P(pts.map(([x,y])=>[x+.15,y]))+",0 100%)","polygon("+P(pts)+",100% 100%,100% 0)"]};
+  const [L,R]=tear(),[L2,R2]=tear();
+  /* the decoy: a dated outings directory that looks like the gift for ten seconds */
+  const rows=[["Water tower","Look at it","★★"],["Gravel pit off Hwy 2","Viewing from the shoulder","★"],["Grain elevator","Count the boards","★★★"],["Hardware store <i class=\"jnew\">NEW!</i>","Seasonal aisle (Oct–Dec only)","★★★★"],["Large roadside sign","Photo opportunity","★★"],["Bank parking lot","Practise parallel parking","★"]];
+  const joke=`<div class="gj" aria-hidden="true"><div class="jm"><span>★ Welcome to the Central Alberta Family Outings Directory ★ Now with 12 outings ★ Sign our guestbook ★ Site last updated March 2009 ★</span></div>
+    <div class="jh"><h1>Central Alberta Family Outings</h1><p>The #1 directory of things near Red Deer!!</p></div>
+    <div class="jb"><div class="jn"><span>Home</span><span>Outings</span><span>Guestbook</span><span>Webring</span><span>Links</span></div>
+    <div class="jx"><p>Bored? Look no further!! We have compiled the BEST outings in the region. Click a place for directions.*</p>
+    <table class="jt"><tr><th>Place</th><th>What to do</th><th>Rating</th></tr>${rows.map(r=>`<tr><td><u>${r[0]}</u></td><td>${r[1]}</td><td class="jrt">${r[2]}</td></tr>`).join("")}</table>
+    <p class="js">*Directions coming soon</p>
+    <div class="jw"><span class="jc">You are visitor #000014</span><span class="juc"><b>UNDER CONSTRUCTION</b></span></div></div></div>
+    <p class="jf">Best viewed in Netscape Navigator at 800×600 · © 2009 · <u>Email the webmaster</u></p></div>`;
   const bow='<svg class="gbow" viewBox="0 0 200 120" aria-hidden="true"><defs><linearGradient id="gbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc9c"/><stop offset=".45" stop-color="#d4a94f"/><stop offset=".55" stop-color="#c39540"/><stop offset="1" stop-color="#e9cb80"/></linearGradient><linearGradient id="gbt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b98a35"/><stop offset=".5" stop-color="#e3c06b"/><stop offset="1" stop-color="#a87a28"/></linearGradient></defs><path d="M97 62 C88 78 80 96 70 116 L80 112 L86 119 C92 100 97 82 101 64Z" fill="url(#gbt)"/><path d="M103 62 C112 78 120 96 130 116 L120 112 L114 119 C108 100 103 82 99 64Z" fill="url(#gbt)"/><path d="M100 58 C80 30 38 22 30 40 C24 56 64 66 100 62Z" fill="url(#gbl)"/><path d="M100 58 C120 30 162 22 170 40 C176 56 136 66 100 62Z" fill="url(#gbl)"/><path d="M100 59 C82 40 52 35 46 44 C56 52 80 58 100 61Z" fill="rgba(80,52,10,.2)"/><path d="M100 59 C118 40 148 35 154 44 C144 52 120 58 100 61Z" fill="rgba(80,52,10,.2)"/><rect x="91" y="51" width="18" height="17" rx="5" fill="url(#gbt)"/></svg>';
   const g=document.createElement("div");g.id="gift";g.setAttribute("role","dialog");g.setAttribute("aria-modal","true");g.setAttribute("aria-label","A wrapped gift");
-  g.innerHTML=`<div class="gh l"><div class="gp" style="clip-path:${L}"></div></div><div class="gh r"><div class="gp" style="clip-path:${R}"></div></div>
+  g.innerHTML=`<div class="gh jl"><div class="gq" style="clip-path:${L2}">${joke}</div></div><div class="gh jr"><div class="gq" style="clip-path:${R2}">${joke}</div></div>
+    <div class="gh l"><div class="gp" style="clip-path:${L}"></div></div><div class="gh r"><div class="gp" style="clip-path:${R}"></div></div>
     <div class="gtop" aria-hidden="true"><div class="grib v"></div><div class="grib h"></div>${bow}<div class="gtag"><span>For</span><b>${esc(nm||"you")}</b></div></div>
     <button type="button" class="gopen">Open your gift</button>
     <div class="gnote" hidden><div class="gcard"><h2>Merry Christmas${nm?", "+esc(nm):""}!</h2><p>From your not-so-secret Santa 🙂</p><button type="button" class="btn pri" data-giftdone="1">Start exploring</button></div></div>`;
-  document.body.appendChild(g);document.body.classList.add("giftopen");g.querySelector(".gopen").focus({preventScroll:true});
+  document.body.appendChild(g);document.body.classList.add("giftopen");g.addEventListener("scroll",()=>{g.scrollTop=0;g.scrollLeft=0});g.querySelector(".gopen").focus({preventScroll:true});
   const reveal=()=>{const n=g.querySelector(".gnote");n.hidden=false;
     if(!calm)for(let k=0;k<30;k++){const f=document.createElement("i");f.className="gfl";f.style.left=Math.random()*100+"%";f.style.setProperty("--dx",(Math.random()*80-40)+"px");f.style.animationDuration=(6+Math.random()*4)+"s";f.style.animationDelay=(Math.random()*1.2)+"s";n.appendChild(f)}
     n.querySelector("[data-giftdone]").focus({preventScroll:true})};
   g.addEventListener("click",e=>{
     if(e.target.closest("[data-giftdone]")){store.set("fa.gift.v1",1);g.classList.add("bye");history.replaceState(null,"",location.pathname+location.search);
       setTimeout(()=>{g.remove();document.body.classList.remove("giftopen");if(!store.get("fa.tour.v1",0)&&HOME.unset&&TI<0){TI=0;tourShow()}},450);return}
-    if(g.classList.contains("torn"))return;g.classList.add("torn");setTimeout(reveal,calm?300:1300)})}}
+    if(g.classList.contains("torn"))return;g.classList.add("torn");setTimeout(()=>{g.classList.add("shake");setTimeout(()=>{g.classList.add("torn2");setTimeout(reveal,calm?300:1700)},calm?0:550)},calm?10300:11800)})}}
 if(sb)sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});else{AUTH_READY=true;renderSoon()}
 }
 </script>
