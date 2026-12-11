@@ -263,7 +263,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .map{height:340px;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden;isolation:isolate}
 #mapbox{position:absolute;inset:0;background:var(--soft);font:inherit}
 .dchips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 2px 8px}.dchips[hidden]{display:none}.dchips .chip{min-height:32px;padding:4px 12px;font-size:13px}.dchips .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold);font-weight:600}.dchips .dl{font-size:13px;color:var(--mute);margin-right:2px}
-.maplegend{margin:6px 2px 12px;font-size:13px;color:var(--mute)}
+.maplegend{margin:6px 2px 12px;font-size:13px;color:var(--mute)}.mlk{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mlk.me{background:var(--spruce)}.mlk.fr{box-shadow:inset 0 0 0 2.5px var(--spruce)}
 .homepin{background:var(--sea);border:2px solid #fff;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .mapmsg{position:absolute;inset:0;z-index:1001;display:grid;place-content:center;justify-items:center;gap:8px;padding:20px;text-align:center;background:var(--soft);color:var(--ink);font-size:14px}
 .mapmsg span{color:var(--mute);max-width:32em}
@@ -338,7 +338,11 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .tgrp>summary .pl{font-weight:600}.tgrp>summary .sub{font-size:13px;color:var(--mute)}.tgrp>summary .sub::after{content:" ▾"}.tgrp[open]>summary .sub::after{content:" ▴"}
 .tgrp .trip{padding-left:12px}
 .same{background:var(--buoyBg);border-radius:10px;padding:8px 10px;margin:4px 0 10px;font-size:14px}.same p{margin:0 0 6px}.same .row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 0}
-.ptrips{display:flex;flex-wrap:wrap;gap:6px}.ptrips .link{font-weight:600}
+.ptrips{display:flex;flex-wrap:wrap;gap:6px}
+.nearh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.nearh a{font-size:14px;font-weight:600}.nearh a::after{content:" ↗";font-weight:400;opacity:.6}
+.nrow{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.ncard{flex:0 0 168px;scroll-snap-align:start;text-align:left;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.ncard:hover{border-color:var(--sea2)}.ncard b{font-size:14px;line-height:1.25}.ncard span{font-size:13px;color:var(--mute)}.ptrips .link{font-weight:600}
 .go{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px}
 .go .av{width:26px;height:26px;font-size:11px;margin-right:-10px;border:2px solid var(--soft)}
 .go .cnt{margin-left:12px;font-size:13px;color:var(--mute)}
@@ -357,15 +361,15 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .md:hover{background:var(--card)}
 .md.past{color:var(--mute);opacity:.55}
 .md.today{box-shadow:inset 0 0 0 2px var(--sea2)}
-.md.has::after{content:"";position:absolute;left:50%;bottom:4px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--gold)}
+.md.has::after{content:"";position:absolute;left:50%;bottom:4px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--spruce)}
 .md[aria-pressed=true]{background:var(--sea);color:#fff;opacity:1}
-.md[aria-pressed=true]::after{background:#fff}
+.md[aria-pressed=true]::after{box-shadow:inset 0 0 0 2px #fff}
 .md.mine{background:color-mix(in srgb,var(--spruce) 16%,transparent);color:var(--ink);font-weight:700}
 .md.mine::after{background:var(--spruce)}
 .md.mine[aria-pressed=true]{background:var(--sea);color:#fff}
 .md.mine[aria-pressed=true]::after{background:#fff}
 .mleg{display:flex;gap:14px;margin:6px 2px 0;font-size:12px;color:var(--mute)}.mleg[hidden]{display:none}
-.mleg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--gold)}.mleg i.y{background:var(--spruce)}
+.mleg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;box-shadow:inset 0 0 0 2px var(--spruce)}.mleg i.y{background:var(--spruce)}
 .dayv{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
 .av{width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;font:700 14px Archivo,sans-serif;color:#fff;flex:none}
 .when{font-size:13px;color:var(--mute)}
@@ -539,6 +543,21 @@ form[hidden]{display:none}
 .sitem a[aria-current]{background:var(--soft,#eef3f1)}
 .sitem a[aria-current]::after{content:"✓";margin-left:auto;color:var(--sea,#2b5c4a)}
 .sitem img{width:36px;height:24px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.tips ul{list-style:none;margin:6px 0;padding:0;display:grid;gap:8px}.tip{border-left:3px solid var(--line);padding:2px 0 2px 10px}.tip p{margin:0 0 2px}.tip .s{font-size:13px;color:var(--mute)}.tip.hid{opacity:.55}
+.tips details summary{cursor:pointer;font-size:14px;color:var(--mute);margin:4px 0}.tipf{display:flex;gap:8px;align-items:flex-end;margin-top:6px}.tipf textarea{flex:1;min-height:44px;font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
+.mcal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center;max-width:340px}
+.mcal .dow{font-size:11px;color:var(--mute)}
+.mcd{position:relative;height:34px;border:0;background:transparent;border-radius:8px;font:inherit;font-size:13px;color:var(--ink);cursor:default;font-variant-numeric:tabular-nums}
+.mcd.past{opacity:.45}.mcd.today{box-shadow:inset 0 0 0 2px var(--sea2)}
+.mcd.me,.mcd.fr{cursor:pointer}.mcd.me{background:color-mix(in srgb,var(--spruce) 45%,transparent);font-weight:700}
+.mcd.fr::after{content:"";position:absolute;left:50%;bottom:3px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--spruce)}.mcd.me.fr::after{box-shadow:inset 0 0 0 2px var(--ink)}
+.mcd[aria-pressed=true]{outline:2px solid var(--sea2)}
+.mcalh{display:flex;align-items:center;gap:8px;margin:6px 0}.mcalh b{min-width:130px;text-align:center}
+.mcleg{font-size:13px;color:var(--mute);display:flex;gap:14px;margin:4px 0 6px}.mcleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.tourhi{outline:3px solid var(--gold);outline-offset:4px;border-radius:10px;transition:outline-color .2s}
+.tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(420px,calc(100% - 24px));z-index:60;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:14px 16px}
+.tour p{margin:4px 0 12px;font-size:15px;line-height:1.45}.tour .tstep{font-size:12px;color:var(--mute);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.tour .tbtns{display:flex;justify-content:space-between;align-items:center;gap:8px}
 </style>
 </head>
 <body data-tab="places">
@@ -593,7 +612,7 @@ form[hidden]{display:none}
     </div>
     <div id="hints"></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
-      <p class="maplegend">Gold: open then · Hollow: check ahead</p></div>
+      <p class="maplegend">Pink: open then · Hollow: check ahead<span id="mltrips"></span></p></div>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
   </main>
@@ -654,7 +673,7 @@ form[hidden]{display:none}
     </div>
     <label>Email<input id="auAddr" type="email" required maxlength="200" autocomplete="email"></label>
     <p class="auerr" id="auEmailErr" role="alert" hidden></p>
-    <p class="note">We'll email you a one-time code, so there's no password. <a href="#" id="auPriv">Privacy</a></p>
+    <p class="note">We'll email you a one-time code, so there's no password. <a href="#" id="auPriv">Privacy &amp; terms</a></p>
     <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" type="button" id="auCancel">Cancel</button><button class="btn pri" type="submit" id="auSend">Email me a code</button></div>
   </form>
   <form id="auCode" hidden>
@@ -679,7 +698,7 @@ form[hidden]{display:none}
 </dialog>
 <dialog id="priv" aria-labelledby="privTitle">
   <form method="dialog">
-    <h3 style="font-size:22px" id="privTitle">Privacy &amp; credits</h3>
+    <h3 style="font-size:22px" id="privTitle">Privacy, terms &amp; credits</h3>
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. Signing in with Google shares your email, name and photo with our database provider; the site never shows your Google name or photo.</li>
@@ -693,10 +712,17 @@ form[hidden]{display:none}
       <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
     </ul>
     <p class="note">Questions? Use “Suggest a place or idea” and leave your email.</p>
-    <h3 style="font-size:18px">Fine print</h3>
-    <p class="note">Free Afternoons is an independent guide, not affiliated with the places listed. Drive times are straight-line estimates. Prices are in Canadian dollars.</p>
+    <h3 style="font-size:18px">Using Free Afternoons</h3>
+    <ul class="note privl">
+      <li><b>Check before you go.</b> Listings come from official sources, but hours, prices, trails and conditions change. Confirm with the place, especially before a group trip.</li>
+      <li><b>Outdoors, you're the judge.</b> Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories, and keep an eye on your own children.</li>
+      <li><b>Trips are between families.</b> Free Afternoons helps families find each other but doesn't screen members. Use the same care you would at any public meetup, and each family looks after its own children.</li>
+      <li><b>Be kind.</b> No harassment, hateful content, spam or selling, and please don't share children's full names or personal details in chat. Moderators may remove messages, trips or accounts that break these rules.</li>
+      <li><b>No guarantees.</b> The site is free and offered as is. Free Afternoons is an independent guide, not affiliated with the places listed, and isn't responsible for what happens on trips or at the places you visit.</li>
+    </ul>
+    <p class="note">Drive times are by road from the centre of your town, so allow extra for traffic, weather and stops. Prices are in Canadian dollars.</p>
     <h3 style="font-size:18px">Credits</h3>
-    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Logo: a prickly wild rose, Alberta's floral emblem, photographed by Jacob W. Frank for the U.S. National Park Service (<a href="https://commons.wikimedia.org/wiki/File:File-Rosa_acicularis-NPS_Jacob_W._Frank_(fe68d63b-1dd8-b71c-07dd-c34e31188901).jpg" rel="noopener">public domain</a>). Photo: Abraham Lake, by Joli Rumi (<a href="https://commons.wikimedia.org/wiki/File:Abraham_Lake_in_Alberta.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped).</p>
+    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> roads. Logo: a prickly wild rose, Alberta's floral emblem, photographed by Jacob W. Frank for the U.S. National Park Service (<a href="https://commons.wikimedia.org/wiki/File:File-Rosa_acicularis-NPS_Jacob_W._Frank_(fe68d63b-1dd8-b71c-07dd-c34e31188901).jpg" rel="noopener">public domain</a>). Photo: Abraham Lake, by Joli Rumi (<a href="https://commons.wikimedia.org/wiki/File:Abraham_Lake_in_Alberta.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped).</p>
     <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>
@@ -771,6 +797,7 @@ function hoursOn(p,date){const mon=date.getMonth()+1,dow=date.getDay(),spec=spec
   return{open:false}}
 function miles(a,b){const R=3958.8,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(x))}
 const driveMin=mi=>Math.max(3,Math.round(mi*1.2/56*60));
+const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.2;
 const fmtMin=m=>m<60?m+" min":Math.floor(m/60)+" hr"+(m%60?" "+m%60+" min":"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
@@ -792,7 +819,7 @@ let F=Object.assign({},DEF,{sort:typeof SAVED.sort==="string"?SAVED.sort:DEF.sor
 let HOME=store.get("fa.home.v2",null);
 /* no location until someone chooses one: HOME.unset means show all of central Alberta, without drive times or local weather */
 if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store.get("fa.home.v1",null);HOME=old&&TOWNS[old]?{label:old,ll:TOWNS[old]}:{label:"",ll:[52.27,-113.81],unset:true}}
-let WX=null,TIDES=null,FOPEN=false,SHOWN=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
+let DROW=null,DTOWN=-1,WX=null,TIDES=null,FOPEN=false,SHOWN=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
 /* which filter sections are folded (true = collapsed); like the filters themselves, this resets each visit */
 const FCOL_DEF={show:false,drive:false,cost:false,set:false,topics:true,kind:true,prac:false,also:true};
 let FCOL=Object.assign({},FCOL_DEF);
@@ -905,7 +932,7 @@ function renderSheet(){const s=$("#sheet");
 function render(){
   if(HOME.unset&&F.sort==="dist")F.sort="suggested";$("#sort option[value=dist]").disabled=!!HOME.unset;
   store.set("fa.filters.v2",{sort:F.sort,map:F.map});
-  const home=HOME.ll;PLACES.forEach(p=>{p.mi=miles(home,p.ll);p.min=driveMin(p.mi)});
+  const home=HOME.ll;PLACES.forEach(p=>{p.mi=miles(home,p.ll);const j=+p.id.slice(1),m=DROW?DROW.m[j]:null;p.rk=m!=null?DROW.k[j]:null;p.min=m!=null?Math.max(3,m):driveMin(p.mi)});
   const rank={open:0,any:0,likely:1,check:2,season:3,sched:4};
   const rows=PLACES.map(p=>({p,st:status(p)})).filter(r=>passes(r.p,r.st));
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1,wet=wi>=0?WX.precipitation_probability_max[wi]:null,warm=wi>=0?WX.temperature_2m_max[wi]:null;
@@ -1015,16 +1042,54 @@ function detHTML(p){
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}<a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   <div><b>Hours</b>${esc(p.hs)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
-  <div><b>Cost</b>${esc(p.ct)}</div>${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(p.mi*1.2*1.609)} km by road)</div>`}
+  <div><b>Cost</b>${esc(p.ct)}</div>${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p)*1.609)} km by road)</div>`}
   ${(()=>{const l=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];if(!l.length)return"";return`<div class="w"><b>Trips planned here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtT(t.time)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}
   <div class="w"><b>Parking & access</b>${esc(p.pk)}</div><div class="w"><b>Why go</b>${esc(p.ed)}</div><div class="w"><b>Local tip</b>${esc(p.tip)}</div>
   ${prac.length?`<div class="w"><b>Good to know</b>${esc(prac.join(" · "))}</div>`:""}
   ${p.fl.includes("tide")?`<div class="w"><b>Tides</b>Low tide matters here. Check a tide table before you go.</div>`:""}
   <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
-  ${p.fl.includes("verify")?`<p class="w vnote">Details not fully confirmed yet.</p>`:""}`}
+  ${p.fl.includes("verify")?`<p class="w vnote">Details not fully confirmed yet.</p>`:""}
+  ${ME?`<div class="w tips" data-tips="${p.id}" hidden></div>`:""}
+  <div class="w nearby"><div class="nearh"><b>Explore nearby</b><a href="https://www.google.com/maps/search/food/@${p.ll[0]},${p.ll[1]},14z" target="_blank" rel="noopener">Food nearby</a></div><div class="nrow" data-near="${p.id}">${nearHTML(p,null)}</div></div>`}
+/* Tips from families (supabase/012_place_tips.sql): signed-in only, dated, newest first; older than 60 days fold into "Earlier".
+   If the database doesn't have the tips table yet, the section stays hidden. */
+let TIPS_OK=null;
+async function loadTips(pid,el){if(!sb||!ME||TIPS_OK===false)return;
+  const{data,error}=await sb.from("place_tips").select("id,user_id,name,body,created_at,hidden_at").eq("place_id",pid).order("created_at",{ascending:false}).limit(40);
+  if(error){TIPS_OK=false;return}TIPS_OK=true;if(!el.isConnected)return;el.innerHTML=tipsHTML(pid,data||[]);el.hidden=false}
+function tipDate(iso){const d=new Date(iso),y=d.getFullYear()!==new Date().getFullYear();return d.toLocaleDateString("en-US",y?{month:"short",day:"numeric",year:"numeric"}:{month:"short",day:"numeric"})}
+function tipsHTML(pid,list){const cut=Date.now()-60*864e5,li=x=>{const own=ME&&x.user_id===ME.id;
+    return`<li class="tip${x.hidden_at?" hid":""}"><p>${esc(x.body)}</p><span class="s">${esc(x.name||"A family")} · ${tipDate(x.created_at)}${x.hidden_at?" · hidden":""}${own?` · <button type="button" class="link" data-tipdel="${x.id}">Delete</button>`:` · <button type="button" class="link" data-tiprep="${x.id}">Report</button>`}${ORG?` · <button type="button" class="link" data-tiphide="${x.id}" data-h="${x.hidden_at?0:1}">${x.hidden_at?"Restore":"Hide"}</button>`:""}</span></li>`};
+  const recent=list.filter(x=>+new Date(x.created_at)>=cut),older=list.filter(x=>+new Date(x.created_at)<cut);
+  return`<b>Tips from families</b>${list.length?"":`<p class="note" style="margin:4px 0">No tips yet. Been lately? Share what other families should know.</p>`}
+    ${recent.length?`<ul>${recent.map(li).join("")}</ul>`:""}${older.length?`<details><summary>Earlier (${older.length})</summary><ul>${older.map(li).join("")}</ul></details>`:""}
+    <div class="tipf"><textarea maxlength="300" rows="2" aria-label="Your tip" placeholder="Trail conditions, parking, what the kids loved…"></textarea><button type="button" class="btn sm sea" data-tippost="${pid}">Share tip</button></div>`}
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide]");if(!b||!sb||!ME)return;e.preventDefault();
+  const box=b.closest("[data-tips]"),pid=box&&box.dataset.tips;if(!pid)return;let r;
+  if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim();if(!body){ta.focus();return}b.disabled=true;
+    r=await sb.from("place_tips").insert({place_id:pid,body});b.disabled=false;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Wait a few minutes and try again.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
+  else if(b.dataset.tipdel){if(!confirm("Delete your tip?"))return;r=await sb.from("place_tips").delete().eq("id",+b.dataset.tipdel);if(r.error)return toast("Couldn't delete it. Try again.")}
+  else if(b.dataset.tiprep){if(!confirm("Report this tip? Two reports hide it until the organizer checks it."))return;r=await sb.from("place_tip_reports").insert({tip_id:+b.dataset.tiprep});
+    toast(r.error?(r.error.code==="23505"?"You've already reported this tip.":"Couldn't send the report. Try again."):"Thanks. It's been reported.");if(r.error)return}
+  else{r=await sb.rpc("set_tip_hidden",{tip:+b.dataset.tiphide,hide:b.dataset.h==="1"});if(r.error)return toast("Couldn't change that tip.")}
+  loadTips(pid,box)});
+/* "Explore nearby": the closest places by road, using the drive-time row of the town nearest this place
+   (tools/build-drive.js). Until that loads, or where it has no answer, straight-line distance orders them. */
+const NEARROWS=new Map();
+function townIdx(ll){let bi=-1,bd=1e9;MT.forEach((t,i)=>{const d=(t[2]-ll[0])**2+((t[3]-ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}});return bi}
+function nearHTML(p,row){const at=q=>+q.id.slice(1);
+  /* road minutes (from this place's town) rule out places that are close only across the water; distance orders the rest */
+  const l=PLACES.filter(q=>q!==p&&q.ll&&!q.sched).map(q=>{const m=row?row.m[at(q)]:null,d=miles(p.ll,q.ll);return{q,d,ok:m!=null?m<=25:d<=12}})
+    .filter(x=>x.ok).sort((a,b)=>a.d-b.d).slice(0,8);
+  if(!l.length)return`<span class="note">Nothing else listed close by.</span>`;
+  return l.map(({q})=>`<button type="button" class="ncard" data-place="${q.id}"><b>${esc(q.n)}</b><span>${esc(TYPES[q.ty]||"")}${q.t!==p.t?" · "+esc(q.t):""}</span></button>`).join("")}
+function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);if(i<0)return;
+  const go=row=>{if(el.isConnected&&row)el.innerHTML=nearHTML(p,row)};
+  if(NEARROWS.has(i))return go(NEARROWS.get(i));
+  getJSON("drive/"+i+".json").then(j=>{if(j&&Array.isArray(j.m)){NEARROWS.set(i,j);go(j)}}).catch(()=>{})}
 function openCard(id,scroll){const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
-  if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;b.setAttribute("aria-expanded","true")}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
+  if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;b.setAttribute("aria-expanded","true");const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
   if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
 function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
@@ -1061,8 +1126,16 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   LMAP.invalidateSize();LLAYER.clearLayers();
   const home=HOME.ll,buoy=cssColor("--gold"),sea2=cssColor("--sea2"),card="#ffffff";
   const ONMAP=SHOWN.filter(r=>r.st.k!=="sched");
-  ONMAP.forEach(r=>{const op=r.st.k==="open"||r.st.k==="any";
-    L.circleMarker(r.p.ll,{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card,fillOpacity:1}).bindTooltip(esc(r.p.n)+(HOME.unset?"":" · "+fmtMin(r.p.min))).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)});
+  const spruce=cssColor("--spruce"),TR={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
+    const t=TR[x.pid]||(TR[x.pid]={me:null,fr:null});if(mine){if(!t.me||x.date<t.me)t.me=x.date}else if(!t.fr||x.date<t.fr)t.fr=x.date});
+  const tday=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
+  const dot=(r,top)=>{const op=r.st.k==="open"||r.st.k==="any",t=TR[r.p.id];if(!!t!==top)return;
+    const o=!t?{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}:t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
+    const tip=esc(r.p.n)+(HOME.unset?"":" · "+fmtMin(r.p.min))+(t?(t.me?"<br>You're going "+tday(t.me):"<br>Trip planned "+tday(t.fr)):"");
+    L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
+  ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));
+  const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
+  if(lg)lg.innerHTML=(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
   if(!HOME.unset)L.marker(home,{keyboard:false,icon:L.divIcon({className:"homepin",iconSize:[14,14]})}).bindTooltip(esc(HOME.label)).addTo(LLAYER);
   const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,20],maxZoom:12})}
 $("#mapmsg").addEventListener("click",e=>{if(!e.target.closest("[data-mapretry]"))return;
@@ -1673,7 +1746,13 @@ function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<l
   $("#fromIn").setAttribute("aria-expanded","true");$("#fromIn").setAttribute("aria-activedescendant",FACT>=0?"fo"+FACT:"");
   const a=FACT>=0&&$("#fo"+FACT);if(a){if(a.offsetTop<ul.scrollTop)ul.scrollTop=a.offsetTop;else if(a.offsetTop+a.offsetHeight>ul.scrollTop+ul.clientHeight)ul.scrollTop=a.offsetTop+a.offsetHeight-ul.clientHeight}}
 function closeFrom(){$("#fromList").hidden=true;$("#fromIn").setAttribute("aria-expanded","false");$("#fromIn").value=HOME.label}
-function pickFrom(o){HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();render();loadWx();toast("Drive times now from "+HOME.label)}
+/* road drive times: one small file per town, made by tools/build-drive.js from OpenStreetMap roads.
+   Until it loads, and for any place it does not cover yet, the straight-line estimate stands in. */
+function loadDrive(){if(HOME.unset){DROW=null;DTOWN=-1;return}let bi=-1,bd=1e9;
+  MT.forEach((t,i)=>{const d=(t[2]-HOME.ll[0])**2+((t[3]-HOME.ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}});
+  if(bi<0||bi===DTOWN)return;DTOWN=bi;DROW=null;
+  getJSON("drive/"+bi+".json").then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render()}}).catch(()=>{})}
+function pickFrom(o){HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();toast("Drive times now from "+HOME.label)}
 $("#fromIn").value=HOME.label;
 $("#geoBtn").hidden=!navigator.geolocation;
 /* snaps to the nearest Alberta town, so only a town is ever saved or sent to the weather service */
@@ -1775,8 +1854,8 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footShare">Suggest a place or idea</a> · <a href="#" data-share="1">Share Free Afternoons with a friend</a>`+
-  `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="#" id="footPriv">Privacy &amp; credits</a></p>`;
+$("#footT").innerHTML=`<a href="#" id="footShare">Suggest a place or idea</a> · <a href="#" data-share="1">Share Free Afternoons with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
+  `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="#" id="footPriv">Privacy &amp; terms</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
 const mdlg=$("#mine");
@@ -1784,10 +1863,26 @@ function renderMine(){
   const trips=upTrips().filter(x=>x.going.includes("You")&&placeOf(x.pid));
   const want=PLACES.filter(p=>WANT.has(p.n)).sort((a,b)=>a.min-b.min||a.n.localeCompare(b.n));
   $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><button class="btn" value="ok">Close</button></div>
+    ${ME?mineCalHTML():""}
     <h4>Trips you're going on (${trips.length})</h4>
     ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in</b> on someone else's trip.</p>`}
     <h4>Want to go (${want.length})</h4>
     ${want.length?`<ul class="mlist">${want.map(p=>`<li><button type="button" class="mt" data-place="${p.id}"><b>${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-want="${p.id}" aria-label="Remove ${esc(p.n)} from Want to go">Remove</button></li>`).join("")}</ul>`:`<p class="note" style="margin:0">Nothing saved yet. Tap <b>☆</b> on any place.</p>`}`}
+/* mini calendar: your trips shaded, friends' trips dotted; hover for a preview, tap for the list */
+let MCM=(()=>{const t=today();return new Date(t.getFullYear(),t.getMonth(),1)})(),MSEL=null;
+function mineByDay(){const me={},fr={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
+  if(mine)(me[x.date]=me[x.date]||[]).push(x);else if(frTrip(x))(fr[x.date]=fr[x.date]||[]).push(x)});return{me,fr}}
+function mineCalHTML(){const t=today(),y=MCM.getFullYear(),m=MCM.getMonth(),first=new Date(y,m,1),days=new Date(y,m+1,0).getDate(),{me,fr}=mineByDay();
+  const tip=l=>l.slice().sort((a,b)=>a.time.localeCompare(b.time)).map(x=>fmtT(x.time)+"  "+placeOf(x.pid).n).join("\n");
+  let h=["S","M","T","W","T","F","S"].map(d=>`<div class="dow">${d}</div>`).join("");for(let i=0;i<first.getDay();i++)h+="<div></div>";
+  for(let d=1;d<=days;d++){const dt=new Date(y,m,d),k=ymd(dt),a=me[k]||[],b=fr[k]||[],all=a.concat(b);
+    h+=`<button type="button" class="mcd${dt<t?" past":""}${+dt===+t?" today":""}${a.length?" me":""}${b.length?" fr":""}"${all.length?` data-mcal="${k}" title="${esc(tip(all))}" aria-pressed="${MSEL===k}"`:" disabled"} aria-label="${MN[m]} ${d}${a.length?", you're going":""}${b.length?", friends' trips":""}">${d}</button>`}
+  const sel=MSEL&&(me[MSEL]||[]).concat(fr[MSEL]||[]).sort((a,b)=>a.time.localeCompare(b.time));
+  return`<div class="mcalh"><button type="button" class="mnav" data-mcalnav="-1" aria-label="Previous month"${y===t.getFullYear()&&m===t.getMonth()?" disabled":""}>‹</button><b>${MN[m]} ${y}</b><button type="button" class="mnav" data-mcalnav="1" aria-label="Next month">›</button></div>
+    <div class="mcleg"><span><i style="background:color-mix(in srgb,var(--spruce) 45%,transparent)"></i>You're going</span><span><i style="box-shadow:inset 0 0 0 2px var(--spruce);border-radius:50%"></i>Friends' trips</span></div>
+    <div class="mcal">${h}</div>${sel&&sel.length?`<div class="mcday">${sel.map(x=>tripRow(x,false)).join("")}</div>`:""}`}
+mdlg.addEventListener("click",e=>{const n=e.target.closest("[data-mcalnav]"),c=e.target.closest("[data-mcal]");if(!n&&!c)return;e.preventDefault();
+  if(n){MCM=new Date(MCM.getFullYear(),MCM.getMonth()+ +n.dataset.mcalnav,1);MSEL=null}else MSEL=MSEL===c.dataset.mcal?null:c.dataset.mcal;renderMine()});
 $("#mineBtn").addEventListener("click",()=>{renderMine();if(mdlg.showModal)mdlg.showModal();else mdlg.setAttribute("open","")});
 /* inside My trips: opening a trip or a place closes the list first; removing a place redraws it */
 mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-place]");if(b)mdlg.close()},true);
@@ -1822,7 +1917,27 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-orgh
   b.addEventListener("click",e=>{e.stopPropagation();const o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",String(o));if(o)m.querySelector("a").focus()});
   document.addEventListener("click",e=>{if(!m.hidden&&!e.target.closest("#siteMenu"))shut()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){shut();b.focus()}})}
-render();renderSocial();loadWx();renderAuthBtn();
+loadDrive();render();renderSocial();loadWx();renderAuthBtn();
+/* ---------- first-visit tour: five short steps, shown once, replayable from the footer ---------- */
+const TOUR=[
+  ["#fromIn","Start with your town. Drive times are worked out by road from there."],
+  ["#days","Pick a day and a time of day. Places open then rise to the top, and the forecast helps on rainy days."],
+  ["#fbtn","Filters narrow things down: cost, indoors or out, topics, and what suits little ones."],
+  ["#list","Tap any place for hours, parking, a local tip and what else is nearby. ☆ Want to go saves it for later."],
+  ["#plans","Plan an adventure and invite other families, or keep it to just your family. Signing in takes a moment and needs no password."]];
+let TI=-1;
+function tourTarget(sel){let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent))el=$("#mineBtn");return el}
+function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.remove("tourhi"));let box=$("#tour");
+  if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;store.set("fa.tour.v1",1);return}
+  const [sel,text]=TOUR[TI],el=tourTarget(sel);if(el){el.classList.add("tourhi");el.scrollIntoView({behavior:"smooth",block:"center"})}
+  if(!box){box=document.createElement("div");box.id="tour";box.className="tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");document.body.appendChild(box)}
+  const last=TI===TOUR.length-1;
+  box.innerHTML=`<span class="tstep">Quick tour · ${TI+1} of ${TOUR.length}</span><p>${esc(text)}</p><div class="tbtns"><button type="button" class="link" data-tourend="1">${last?"Close":"Skip the tour"}</button><span>${TI?`<button type="button" class="btn sm" data-tourback="1">Back</button> `:""}<button type="button" class="btn sm pri" data-tournext="1">${last?"Done":"Next"}</button></span></div>`;
+  box.querySelector("[data-tournext]").focus({preventScroll:true})}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-tour],[data-tournext],[data-tourback],[data-tourend]");if(!t)return;e.preventDefault();
+  if(t.dataset.tour){TI=0;window.scrollTo({top:0})}else if(t.dataset.tournext)TI++;else if(t.dataset.tourback)TI=Math.max(0,TI-1);else TI=-1;tourShow()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&TI>=0){TI=-1;tourShow()}});
+if(!store.get("fa.tour.v1",0)&&HOME.unset&&!location.hash)setTimeout(()=>{if(TI<0&&!document.querySelector("dialog[open]")){TI=0;tourShow()}},900);
 if(sb)sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});else{AUTH_READY=true;renderSoon()}
 }
 </script>

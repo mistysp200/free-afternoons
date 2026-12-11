@@ -71,6 +71,8 @@ rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transpare
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#160f1a);--ink:light-dark(#2b1830,#f3e7f2);--mute:light-dark(#6f5876,#c0a9c3);--line:light-dark(#eedaec,#3a2840);--soft:light-dark(#fbf0f7,#221829);--card:light-dark(#ffffff,#1b1320);--sea:light-dark(#5e3a6e,#2e1c38);--sea2:light-dark(#a8448c,#f2a2d4);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230}`);
 
 /* ---- words on the page ---- */
+rep(`<p class="maplegend">Gold: open then · Hollow: check ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Hollow: check ahead<span id="mltrips"></span></p>`);
+rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`, `Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
 rep(`<span class="nplaces">400+</span> places in Maine for homeschool adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
 rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other home-ed families</b>`);
 rep(`<h1>Plan your Maine adventure(s)</h1>`, `<h1>Plan your Alberta adventure(s)</h1>`);
@@ -79,7 +81,8 @@ rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?\(public domain\)\.<\/p>/,
   ` Logo: a prickly wild rose, Alberta's floral emblem, photographed by Jacob W. Frank for the U.S. National Park Service (<a href="https://commons.wikimedia.org/wiki/File:File-Rosa_acicularis-NPS_Jacob_W._Frank_(fe68d63b-1dd8-b71c-07dd-c34e31188901).jpg" rel="noopener">public domain</a>). Photo: Abraham Lake, by Joli Rumi (<a href="https://commons.wikimedia.org/wiki/File:Abraham_Lake_in_Alberta.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped).</p>`);
-rep(`Drive times are straight-line estimates.`, `Drive times are straight-line estimates. Prices are in Canadian dollars.`);
+rep(`Drive times are by road from the center of your town, so allow extra for traffic, weather and stops.`, `Drive times are by road from the centre of your town, so allow extra for traffic, weather and stops. Prices are in Canadian dollars.`);
+rep(`const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.3;`, `const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.2;`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of central Alberta.`);
 rep(`HOME.unset?"in Maine":`, `HOME.unset?"in central Alberta":`);
@@ -97,7 +100,7 @@ rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (Central
 
 /* ---- units, time zone, tides ---- */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`);
-rep('(about ${Math.round(p.mi*1.3)} road mile${Math.round(p.mi*1.3)===1?"":"s"})', '(about ${Math.round(p.mi*1.2*1.609)} km by road)');
+rep('(about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})', '(about ${Math.round(roadMiles(p)*1.609)} km by road)');
 rep(`&temperature_unit=fahrenheit&timezone=America%2FNew_York`, `&temperature_unit=celsius&timezone=America%2FEdmonton`, 2);
 rep(`+", Maine")`, `+", Alberta")`, 3);
 rep(`p.t+", Maine",details:`, `p.t+", Alberta",details:`);
@@ -150,4 +153,12 @@ console.log(`reddeer/index.html built: ${nPlaces} places (${NP}), database ${RD.
 function switcherHTML(here) {
   const me = here === "me", base = me ? "" : "../";
   return `<button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now ${me ? "Maine" : "Central Alberta"})"><img class="logo" src="${me ? "logo.svg" : "logo.jpg"}" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="${base}"${me ? ' aria-current="page"' : ""}><img src="${base}logo.svg" alt="" width="36" height="24">Maine</a><a href="${base}reddeer/"${me ? "" : ' aria-current="page"'}><img src="${base}reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div>`;
+}
+
+/* remind whoever publishes to refresh the road drive times when places were added */
+for (const [dir, label] of [[ROOT, "Maine"], [path.join(ROOT, "reddeer"), "Alberta"]]) {
+  const n = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES.length")();
+  const f = path.join(dir, "drive", "0.json");
+  const have = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")).m.length : 0;
+  if (have < n) console.warn(`Note: ${label} road drive times cover ${have} of ${n} places. Run: node tools/build-drive.js`);
 }
