@@ -315,6 +315,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .tstrip{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
 .tchip{display:inline-flex;align-items:center;gap:8px;border:0;background:var(--spruce);color:light-dark(#fff,#0b151c);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:14px;font-weight:600;text-align:left}
 .tchip .s{font-weight:400;opacity:.92}
+.tchip.more{background:transparent;color:var(--spruce);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--spruce) 60%,transparent);font-weight:600}
 .det{border-top:1px solid var(--line);padding:12px 14px 14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-size:15px}
 .det div b{display:block;font-size:13px;color:var(--mute);font-weight:600}
 .det .w{grid-column:1/-1}
@@ -546,6 +547,8 @@ form[hidden]{display:none}
 .sitem img{width:36px;height:24px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
 .tips ul{list-style:none;margin:6px 0;padding:0;display:grid;gap:8px}.tip{border-left:3px solid var(--line);padding:2px 0 2px 10px}.tip p{margin:0 0 2px}.tip .s{font-size:13px;color:var(--mute)}.tip.hid{opacity:.55}
 .tip.stale p{color:var(--mute)}.tip .tc{opacity:.8}.tipv [aria-pressed=true]{font-weight:700;text-decoration:none}.tipf{flex-wrap:wrap}.tipf .tipwhen{flex:0 0 auto}
+.skbox{margin:-4px 0 12px;padding:10px 12px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}.skh{margin:0 0 6px;font-weight:700;font-size:15px}
+.sketch{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:15px}.sketch li{display:grid;grid-template-columns:4.6em 1fr;gap:8px}.skt{color:var(--mute);font-variant-numeric:tabular-nums;text-align:right}
 .dayof{margin:0 0 10px;font-size:15px;line-height:1.5}.dayof .link{font:inherit}
 .tips details summary{cursor:pointer;font-size:14px;color:var(--mute);margin:4px 0}.tipf{display:flex;gap:8px;align-items:flex-end;margin-top:6px}.tipf textarea{flex:1;min-height:44px;font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
 .grnm{display:grid;gap:4px;font-size:14px;color:var(--mute);margin-bottom:8px}.grnm input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
@@ -1012,8 +1015,8 @@ function cardHTML({p,st}){
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));
   const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+wantT.slice(0,hs?1:2).map(t=>`<span class="tag tp">${esc(TOP[t])}</span>`).join("");
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
-  const days=groupTrips(trips).sort((a,b)=>Math.min(...a.map(tripRank))-Math.min(...b.map(tripRank))||a[0].date.localeCompare(b[0].date)).slice(0,2).sort((a,b)=>a[0].date.localeCompare(b[0].date)),more=trips.length-days.reduce((a,g)=>a+g.length,0);
-  const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}">Trip planned: ${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}">${g.length} trips ${esc(fmtDay(parseYmd(x.date)).replace(/^(Today|Tomorrow)$/,s=>s.toLowerCase()).replace(/^(?!today|tomorrow)/,"on "))} <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip" data-cardopen="${p.id}">+${more} more</button>`:""}</div>`:"";
+  const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
+  const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}">Trip planned: ${esc(fmtDay(parseYmd(x.date)))}, ${fmtT(x.time)} <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}">${g.length} trips ${esc(fmtDay(parseYmd(x.date)).replace(/^(Today|Tomorrow)$/,s=>s.toLowerCase()).replace(/^(?!today|tomorrow)/,"on "))} <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=WANT.has(p.n);
   return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3>${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}<div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${esc(cost)}</div></button>${strip}<div class="tags">${tags}${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="Want to go" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
@@ -1116,7 +1119,31 @@ function dayOfHTML(p,row){const food=`<a href="https://www.google.com/maps/searc
   const pick=[];for(const x of c){if(pick.length===2)break;if(!pick.some(y=>y.q.ty===x.q.ty))pick.push(x)}
   if(!pick.length||st.k==="season"||st.k==="closed")return`Hungry after? ${food}.`;
   const nm=x=>`<button type="button" class="link" data-place="${x.q.id}">${esc(x.q.n)}</button> (${x.m<=5?"a few":"about "+x.m} min)`;
-  return`<b>Make a day of it:</b> pair it with ${pick.map(nm).join(" or ")}, and ${food}.`}
+  return`<b>Make a day of it:</b> pair it with ${pick.map(nm).join(" or ")}, and ${food}. <button type="button" class="link" data-sketch="${p.id}">Sketch the day</button>`}
+/* "Sketch the day" (the rules-based "Recommend a trip"): a timed outline for the chosen day. It fits real hours,
+   allows a typical visit length for the kind of place, slots in lunch, adds the best second stop that's still open
+   (indoors if rain is likely), and uses road drive times. No AI and no cost. */
+const VISIT={museum:2,historic:1.5,trail:2,beach:2.5,swim:2.5,farm:1.5,play:1.25,skate:1.5,rec:1.5,library:1};
+function rowFor(p){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);return NEARROWS.get(i)||null}
+function hoursFit(q,d){if(!inSeason(q,d.getMonth()+1))return null;const h=hoursOn(q,d);if(h.unknown||(h.open&&!h.times))return{o:10,c:16,guess:true};if(!h.open)return null;return{o:h.times[0],c:h.times[1]}}
+function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
+  if(!d){for(let k=0;k<14;k++){const x=addDays(today(),k);if(hoursFit(p,x)){d=x;break}}}
+  const hp=d&&hoursFit(p,d);if(!hp)return`<p class="note">${esc(p.n)} isn't open that day. Pick another day to sketch a plan.</p>`;
+  const rain=WX&&(()=>{const i=WX.time.indexOf(ymd(d));return i>=0&&WX.precipitation_probability_max[i]>=60})();
+  const t1=Math.max(hp.o,anyDay()?10:F.s,9.5);if(hp.c-t1<0.75)return`<p class="note">${esc(p.n)} closes too soon after your start time that day. Try an earlier start or another day.</p>`;
+  const e1=Math.min(t1+(VISIT[p.ty]||1.5),hp.c),lunch=t1<12.5&&e1>=11.25&&e1<=13.75,t2base=e1+(lunch?0.75:0.25);
+  const DEST=["museum","historic","trail","beach","farm","play","swim","skate","rec"];let two=null;
+  if(row)for(const q of PLACES){if(q===p||!q.ll||q.sched||!DEST.includes(q.ty)||q.ty===p.ty||/YMCA|Community Cent|Youth &/i.test(q.n))continue;const m=row.m[+q.id.slice(1)];if(m==null||m>20)continue;
+    const hq=hoursFit(q,d);if(!hq)continue;const t2=Math.ceil(Math.max(t2base+m/60,hq.o)*12)/12;if(hq.c-t2<0.75)continue;
+    const score=m+(rain&&q.s==="out"?30:0)+(hq.guess?8:0)+(t2-(t2base+m/60))*20;if(!two||score<two.score)two={q,m,t2,e2:Math.min(t2+(VISIT[q.ty]||1.5),hq.c,t2+2),guess:hq.guess,score}}
+  const food=`<a href="https://www.google.com/maps/search/food/@${p.ll[0]},${p.ll[1]},14z" target="_blank" rel="noopener">lunch nearby</a>`,dur=h=>fmtMin(Math.round(h*4)*15);
+  const li=(t,body)=>`<li><span class="skt">${fmtH(t)}</span><span>${body}</span></li>`;let h="";
+  if(!HOME.unset)h+=li(Math.floor((t1-p.min/60)*12)/12,`Leave ${esc(HOME.label)} (${fmtMin(p.min)} drive)`);
+  h+=li(t1,`<b>${esc(p.n)}</b>, about ${dur(e1-t1)}${hp.guess?" (check today's hours)":""}`);
+  if(lunch)h+=li(e1,`Find ${food}`);
+  if(two)h+=li(two.t2,`<button type="button" class="link" data-place="${two.q.id}">${esc(two.q.n)}</button>, about ${dur(two.e2-two.t2)} (${two.m<=5?"a few":two.m} min away)${two.guess?" (check hours)":""}`);
+  const end=two?two.e2:e1;if(!HOME.unset&&two&&two.q.min!=null)h+=li(Math.ceil((end+two.q.min/60)*12)/12,"Home");else if(!HOME.unset)h+=li(Math.ceil((end+p.min/60)*12)/12,"Home");
+  return`<p class="skh">${esc(fmtDay(d))}${rain?" · rain likely, so the second stop is indoors where possible":""}</p><ol class="sketch">${h}</ol><p class="note" style="margin:4px 0 0">A rough guide: times are estimates, and hours can change.</p>`}
 function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);if(i<0)return;
   const go=row=>{if(el.isConnected&&row){el.innerHTML=nearHTML(p,row);const d=el.parentElement.querySelector("[data-dayof]");if(d)d.innerHTML=dayOfHTML(p,row)}};
   if(NEARROWS.has(i))return go(NEARROWS.get(i));
@@ -1947,6 +1974,9 @@ mdlg.addEventListener("click",e=>{if(e.target.closest("[data-want]"))setTimeout(
 
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
 $("#suggBtn").addEventListener("click",()=>openSugg());
+document.addEventListener("click",e=>{const b=e.target.closest("[data-sketch]");if(!b)return;e.preventDefault();const p=PLACES.find(x=>x.id===b.dataset.sketch);if(!p)return;
+  const w=b.closest(".nearby");let box=w.querySelector(".skbox");if(box){box.remove();b.textContent="Sketch the day";return}
+  box=document.createElement("div");box.className="skbox";box.innerHTML=sketchHTML(p,rowFor(p));b.closest(".dayof").after(box);b.textContent="Hide the sketch"});
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
