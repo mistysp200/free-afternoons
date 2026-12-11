@@ -768,6 +768,15 @@ form[hidden]{display:none}
     <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><button class="btn" type="button" id="auSignOut">Sign out</button><span style="display:flex;gap:8px"><button class="btn" type="button" id="auClose">Close</button><button class="btn pri" type="submit" id="auSave">Save name</button></span></div>
   </form>
 </dialog>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <form method="dialog">
+    <h3 style="font-size:22px" id="aboutTitle">About Free Afternoons</h3>
+    <p>Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through Facebook groups and Yelp reviews to get there.</p>
+    <p>It's free, and it always will be. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
+    <p class="note">Every listing is checked against the place's own website. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
+    <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
+  </form>
+</dialog>
 <dialog id="priv" aria-labelledby="privTitle">
   <form method="dialog">
     <h3 style="font-size:22px" id="privTitle">Privacy, terms &amp; credits</h3>
@@ -2022,7 +2031,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" data-share="1">Share Free Afternoons with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share Free Afternoons with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="#" id="footPriv">Privacy &amp; terms</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
@@ -2098,6 +2107,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-sketch]");
   box=document.createElement("div");box.className="skbox";box.innerHTML=sketchHTML(p,rowFor(p));b.closest(".dayof").after(box);b.textContent="Hide the sketch"});
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
+{const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
 function privFromHash(){if(location.hash!=="#privacy")return;const d=$("#priv");if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute("open","")}

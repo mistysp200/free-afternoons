@@ -2085,6 +2085,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-sketch]");
   box=document.createElement("div");box.className="skbox";box.innerHTML=sketchHTML(p,rowFor(p));b.closest(".dayof").after(box);b.textContent="Hide the sketch"});
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
+{const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
 $("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
 function privFromHash(){if(location.hash!=="#privacy")return;const d=$("#priv");if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute("open","")}

@@ -52,6 +52,9 @@ function repRe(re, b, n = 1) {
 }
 
 /* ---- head ---- */
+// The About note is Maine only
+repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
+rep(`<a href="#" id="footAbout">About</a> · `, "");
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · Central Alberta</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="400+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · Central Alberta">`);
