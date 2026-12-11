@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Jz07/eI6wdim1jYtBa7CCcTg2lxM2azfr5F7SLoqdmc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8FzrKmNMHAbWewvpUdxUN+HmBhW0JWada9YujxZn8tg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -282,12 +282,13 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .vsw button{border:0;background:none;color:var(--mute);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;cursor:pointer}
 .vsw button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
 body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=events] #mapwrap,body[data-view=events] #pager,body[data-view=events] #hints{display:none}
+.ve,body[data-view=events] .vp{display:none}body[data-view=events] .ve{display:inline}
 .evh{margin:14px 2px 6px;font:700 13px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}.evh:first-child{margin-top:0}
 .ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:12px 14px}
 .evd{text-align:center;border-radius:10px;background:var(--buoyBg);color:var(--buoy);padding:6px 2px;align-self:start;line-height:1.15}.evd b{display:block;font:800 13px Archivo,sans-serif;text-transform:uppercase}.evd span{display:block;font-size:13px;font-weight:600}
 .ev h3{margin:0 0 2px;font-size:17px}.ev p{margin:6px 0 0;font-size:14.5px;line-height:1.45}
 .evx{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--mute)}
-.ev .acts{margin-top:10px}
+.ev .acts{margin-top:10px}.evx a{color:var(--sea2);font-weight:600}
 .w.evhere ul{margin:4px 0 0;padding-left:18px}.w.evhere li{margin:2px 0}
 .card:not(:has(.chead[aria-expanded=true])){cursor:pointer;transition:border-color .15s}.card:not(:has(.chead[aria-expanded=true])):hover{border-color:color-mix(in srgb,var(--sea2) 55%,var(--line))}
 .cmore{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--sea2);white-space:nowrap}
@@ -642,7 +643,7 @@ form[hidden]{display:none}
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
-<div class="banner" id="banner" hidden><span>Free Afternoons is brand new and will get better with more users. Please share it with everyone you know!</span><button type="button" class="btn sm" id="bannerShare">Share it</button><button type="button" class="bx" id="bannerX" aria-label="Hide this message">×</button></div>
+<div class="banner" id="banner" hidden><span>Free Afternoons is brand new and will get better with more users. Please share it with everyone you know.</span><button type="button" class="btn sm" id="bannerShare">Share it</button><button type="button" class="bx" id="bannerX" aria-label="Hide this message">×</button></div>
 
 <section class="hero">
   <div class="hin">
@@ -685,7 +686,7 @@ form[hidden]{display:none}
       </div>
     </div>
     <div id="hints"></div>
-    <div class="suggbar"><p><b>Know a place that should be here?</b> A swimming hole, a homeschool class or a fix to a listing. Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn">Suggest a place</button></div>
+    <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
       <p class="maplegend">Gold: open then · Hollow: check ahead<span id="mltrips"></span></p></div>
     <div class="list" id="list"></div>
@@ -832,6 +833,7 @@ form[hidden]{display:none}
     <p class="note">A swimming hole, a homeschool class, a correction, or an idea for the site. Every suggestion gets checked before it goes up.</p>
     <div class="kinds" role="radiogroup" aria-label="What kind of suggestion">
       <label><input type="radio" name="kind" value="place" checked> New place</label>
+      <label><input type="radio" name="kind" value="event"> Event</label>
       <label><input type="radio" name="kind" value="homeschool"> Homeschool program</label>
       <label><input type="radio" name="kind" value="correction"> Correction</label>
       <label><input type="radio" name="kind" value="idea"> Idea for the site</label>
@@ -1257,8 +1259,8 @@ function evMatch(e){if(F.q){const q=F.q.toLowerCase();if(![e.n,e.at,e.p.t,e.ed||
 function evCard(e,d){const p=e.p;
   return`<article class="card ev"><div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
   <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),esc(e.at)+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
-  ${e.ed?`<p>${esc(e.ed)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Register ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}</div>
-  <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${e.web?`<a class="btn sm" href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page</a>`:""}</div></div></article>`}
+  ${e.ed?`<p>${esc(e.ed)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Register ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
+  <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button></div></div></article>`}
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
   const on=anyDay()?[]:L.filter(e=>evOn(e,from)).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
   const later=L.filter(e=>!on.includes(e)).map(e=>({e,d:evNext(e,addDays(from,anyDay()?0:1),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
@@ -1384,7 +1386,7 @@ const roMap=new ResizeObserver(()=>{if(F.map)drawMap()});roMap.observe($("#mapfi
 /* ---------- weather & tides ---------- */
 async function getJSON(url){const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw new Error(r.status);return await r.json()}finally{clearTimeout(t)}}
 async function loadWx(){const[a,b]=HOME.ll;
-  try{const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${a}&longitude=${b}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=10`);WX=j.daily;render()}catch(e){WX=null}}
+  try{const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${a}&longitude=${b}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=10`);WX=j.daily;WX.weather_code=WX.weather_code.map((c,i)=>c>=51&&(WX.precipitation_probability_max[i]??0)<20?3:c);render()}catch(e){WX=null}}
 const parseT=s=>{const[d,t]=s.split(" "),[y,m,dd]=d.split("-").map(Number),[H,M]=t.split(":").map(Number);return new Date(y,m-1,dd,H,M)};
 async function loadTides(){const b=today(),bd=b.getFullYear()+pad(b.getMonth()+1)+pad(b.getDate());
   try{const j=await getJSON(`https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=open_afternoon_prototype&begin_date=${bd}&range=384&datum=MLLW&station=8418150&time_zone=lst_ldt&units=english&interval=hilo&format=json`);TIDES=(j.predictions||[]).map(p=>({t:parseT(p.t),v:+p.v,hi:p.type==="H"}))}catch(e){TIDES=[]}}
@@ -2125,9 +2127,9 @@ document.addEventListener("click",e=>{if(!$("#npanel").hidden&&(!e.target.closes
 /* ---------- suggestions: emailed to the organizer through Web3Forms (web3forms.com) ----------
    The access key only lets this form email the organizer's inbox; it is meant to sit in public page code. */
 const SUGG_KEY="6ddcec50-47f5-4bf9-905e-ab47c922ba3a";
-const KIND_LABEL={place:"New place",homeschool:"Homeschool program",correction:"Correction",idea:"Idea for the site"};
+const KIND_LABEL={place:"New place",event:"Event",homeschool:"Homeschool program",correction:"Correction",idea:"Idea for the site"};
 const sdlg=$("#sugg");
-function openSugg(){$("#suggForm").hidden=false;$("#sgThanks").hidden=true;$("#suggForm").reset();
+function openSugg(){$("#suggForm").hidden=false;$("#sgThanks").hidden=true;$("#suggForm").reset();if(VIEW==="events")$('#suggForm input[value="event"]').checked=true;
   $("#sgWhere").textContent=SUGG_KEY?"Your suggestion goes straight to the site's organizer. Your email is only used to reply to you.":"Suggestions aren't switched on yet, so this one will be saved in your browser only.";
   if(sdlg.showModal)sdlg.showModal();else sdlg.setAttribute("open","");setTimeout(()=>$("#sgName").focus(),50)}
 async function saveSugg(s){
@@ -2148,7 +2150,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share Free Afternoons with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="#" id="footPriv">Privacy &amp; terms</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */

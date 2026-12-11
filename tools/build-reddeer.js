@@ -116,8 +116,8 @@ rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting
   shareLink("Free Afternoons: adventures around central Alberta"`);
 rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 500+ places in Maine for homeschool field trips and family adventures,`,
   `shareLink("Free Afternoons: adventures around central Alberta","Free Afternoons: ${NP} places around Red Deer for home-ed field trips and family adventures,`);
-rep(`Free Afternoons is brand new and will get better with more users. Please share it with everyone you know!`,
-  `Free Afternoons is brand new to central Alberta and will get better with more families using it. Please share it with everyone you know!` + (RD.contact ? ` Thanks, ${RD.contact}` : ""));
+rep(`Free Afternoons is brand new and will get better with more users. Please share it with everyone you know.`,
+  `Free Afternoons is brand new to central Alberta and will get better with more families using it. Please share it with everyone you know.` + (RD.contact ? ` Thanks, ${RD.contact}` : ""));
 rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (Central Alberta) suggestion: "`);
 
 /* ---- units, time zone, tides ---- */
