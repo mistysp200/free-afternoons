@@ -105,7 +105,7 @@ repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--b
 /* ---- words on the page ---- */
 rep(`<p class="maplegend">Gold: open then · Hollow: check ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Hollow: check ahead<span id="mltrips"></span></p>`);
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`, `Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
-rep(`<span class="nplaces">${MENP}</span> places in Maine for homeschool adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
+rep(`<span class="nplaces">${MENP}</span> places for Maine adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
 rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other home-ed families</b>`);
 rep(`run classes and days for homeschoolers.`, `run classes and days for home-ed families.`);
 rep(`<h1>Plan your Maine adventure(s)</h1>`, `<h1>Plan your Alberta adventure(s)</h1>`);
