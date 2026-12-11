@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hI1JCiLE89voxb7UQChWoVKTr1wRsC77Kx1QgWcyVeI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SUVEz55e+X2vR58dKmKLd4n5hDNuYk5sXzfG7MI6thU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
@@ -2142,7 +2142,7 @@ const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${
 $("#fS").innerHTML=hourOpts();$("#fE").innerHTML=hourOpts();
 const MT=typeof NJ_TOWNS!=="undefined"?NJ_TOWNS:[],MZ=typeof NJ_ZIPS!=="undefined"?NJ_ZIPS:[];
 const nearTown=ll=>{let best=null,bd=1e9;for(const t of MT){const d=(t[2]-ll[0])**2+((t[3]-ll[1])*0.72)**2;if(d<bd){bd=d;best=t}}return best?best[0]:""};
-const COMMON=["Butler","Kinnelon","Morristown","Wayne"];
+const COMMON=["Bloomingdale","Boonton","Butler","Denville","Franklin Lakes","Jefferson","Kinnelon","Lincoln Park","Mahwah","Montclair","Montville","Morristown","Newton","Oakland","Parsippany","Pequannock","Pompton Lakes","Randolph","Ridgewood","Ringwood","Riverdale","Sparta","Wayne","West Milford"];
 const MCOM=COMMON.map(n=>{const t=MT.find(x=>x[0]===n);return t?{label:n,sub:"",ll:[t[2],t[3]]}:TOWNS[n]?{label:n,sub:"",ll:TOWNS[n]}:null}).filter(Boolean);
 let FOPTS=[],FACT=-1;
 function fromMatches(q){q=q.trim().toLowerCase();
