@@ -2,12 +2,62 @@
   "maine": {
     "tz": "America/New_York",
     "feeds": [
-      {"at": "Challenger Learning Center of Maine", "type": "squarespace", "url": "https://www.astronaut.org/events-hidden"},
-      {"at": "Hidden Valley Nature Center", "type": "squarespace", "url": "https://midcoastconservancy.org/events", "skip": "^(?!.*(hidden valley|hvnc))"},
-      {"at": "Portland Museum of Art", "type": "tribe", "url": "https://portlandmuseum.org"},
-      {"at": "Belfast Free Library", "type": "tribe", "url": "https://belfastlibrary.org"},
-      {"at": "Camden Public Library", "type": "tribe", "url": "https://librarycamden.org"},
-      {"at": "Skidompha Library", "type": "ical", "url": "https://skidompha.org/?ical=1"}
+      {
+        "at": "Challenger Learning Center of Maine",
+        "type": "squarespace",
+        "url": "https://www.astronaut.org/events-hidden"
+      },
+      {
+        "at": "Hidden Valley Nature Center",
+        "type": "squarespace",
+        "url": "https://midcoastconservancy.org/events",
+        "skip": "^(?!.*(hidden valley|hvnc))"
+      },
+      {
+        "at": "Portland Museum of Art",
+        "type": "tribe",
+        "url": "https://portlandmuseum.org"
+      },
+      {
+        "at": "Belfast Free Library",
+        "type": "tribe",
+        "url": "https://belfastlibrary.org"
+      },
+      {
+        "at": "Camden Public Library",
+        "type": "tribe",
+        "url": "https://librarycamden.org"
+      },
+      {
+        "at": "Skidompha Library",
+        "type": "ical",
+        "url": "https://skidompha.org/?ical=1"
+      },
+      {
+        "at": "Topsham Public Library",
+        "type": "tribe",
+        "url": "https://topshamlibrary.org"
+      },
+      {
+        "at": "Curtis Memorial Library",
+        "type": "ical",
+        "url": "https://curtislibrary.libcal.com/ical_subscribe.php?src=p&cid=11017"
+      },
+      {
+        "at": "Bangor Public Library",
+        "type": "ical",
+        "url": "https://bangorpubliclibrary.libcal.com/ical_subscribe.php?src=p&cid=15331"
+      },
+      {
+        "at": "Portland Public Library",
+        "type": "ical",
+        "url": "https://portlandme.librarycalendar.com/events/feed/ical"
+      },
+      {
+        "at": "Auburn Public Library",
+        "type": "ical",
+        "url": "https://www.auburnpubliclibrary.org/events/feed/ical"
+      }
     ]
   },
   "reddeer": {
