@@ -60,6 +60,7 @@ Keep `places.js` exactly in its current format: one place per line, the same fie
 
 Events live in `events.js` (Maine) and `reddeer/events.js` (Central Alberta), one per line; the fields are explained at the top of each file. Run `node tools/upkeep.js` first: it lists what's due.
 
+- **New events:** run `node tools/events-scan.js` (and `reddeer`). For each candidate worth listing, open its official page, confirm day, time, ages, cost and registration, and add it with `tools/add-events.js` (host must be a live place). Skip adult-only programs and one-off closures. Hosts without a feed (see `--probe`) get checked by hand from their own events page.
 - **Finished events:** run `node tools/upkeep.js --prune` to remove events whose dates are all past. (The site already hides them; this keeps the files tidy.)
 - **Repeating events ending within 30 days** (a term or season ends): check the event's `web` page. If the next term is posted, extend `until` or add the new dates, and set `checked`. If not, leave it; it will drop off on its own.
 - **Events not checked in 2 months:** confirm day, time, ages and cost on the official page, then set `checked` to today. If it has been cancelled, remove the line. At most 30 events per run, oldest `checked` first.

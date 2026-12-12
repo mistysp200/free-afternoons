@@ -1,0 +1,17 @@
+{
+  "maine": {
+    "tz": "America/New_York",
+    "feeds": [
+      {"at": "Challenger Learning Center of Maine", "type": "squarespace", "url": "https://www.astronaut.org/events-hidden"},
+      {"at": "Hidden Valley Nature Center", "type": "squarespace", "url": "https://midcoastconservancy.org/events", "skip": "^(?!.*(hidden valley|hvnc))"},
+      {"at": "Portland Museum of Art", "type": "tribe", "url": "https://portlandmuseum.org"},
+      {"at": "Belfast Free Library", "type": "tribe", "url": "https://belfastlibrary.org"},
+      {"at": "Camden Public Library", "type": "tribe", "url": "https://librarycamden.org"},
+      {"at": "Skidompha Library", "type": "ical", "url": "https://skidompha.org/?ical=1"}
+    ]
+  },
+  "reddeer": {
+    "tz": "America/Edmonton",
+    "feeds": []
+  }
+}
