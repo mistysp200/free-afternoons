@@ -45,7 +45,7 @@ rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 /* no hero photo yet: a plain Jersey-blue band */
-rep(`,url(jordan-pond.jpg) center 15%/cover var(--sea);`, `,var(--sea);`);
+rep(`,url(hero-maine.jpg) center 70%/cover var(--sea);`, `,var(--sea);`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#0e131b);--ink:light-dark(#1c2836,#e9edf3);--mute:light-dark(#5a6677,#a9b4c2);--line:light-dark(#e4e0d4,#2a3444);--soft:light-dark(#f5f0e3,#18202c);--card:light-dark(#ffffff,#141b26);--sea:light-dark(#23446f,#1a2b44);--sea2:light-dark(#2f5f9e,#9cc0ee);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a5a1c,#e8c88f);--buoyBg:light-dark(#f6ecd8,#2c2416);--gold:#e3c48a;--onGold:#2a2112}`);
 
@@ -68,7 +68,7 @@ rep(`Homeschool programs`, `Classes and programs`, 4);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
-repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?\(public domain\)\.<\/p>/, `</p>`); /* TODO logo and photo credits */
+repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/, `</p>`); /* TODO logo and photo credits */
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of North Jersey.`);
 rep(`HOME.unset?"in Maine":`, `HOME.unset?"in North Jersey":`);
@@ -117,7 +117,7 @@ rep(switcherHTML("me", ["me", "ab"]), switcherHTML("nj", ["nj", "me", "ab"]));
 /* ---- check: nothing Maine-specific or homeschool left ---- */
 {
   const t = box.s.replace(/>Maine<\/a>|aria-label="[^"]*Maine[^"]*"/g, "").replace(/\/\*[\s\S]*?\*\//g, "");
-  const hits = [/Maine/g, /homeschool|home-ed|home-educat/gi, /ME_TOWNS|ME_ZIPS/g, /villxtnwlhzvkhsgepbm/g, /jordan-pond/g]
+  const hits = [/Maine/g, /homeschool|home-ed|home-educat/gi, /ME_TOWNS|ME_ZIPS/g, /villxtnwlhzvkhsgepbm/g, /hero-maine/g]
     .flatMap(re => [...t.matchAll(re)].map(m => "  ..." + t.slice(Math.max(0, m.index - 70), m.index + 40).replace(/\n/g, " ") + "..."));
   if (hits.length) throw new Error("Still Maine-specific or homeschool:\n" + hits.join("\n"));
 }

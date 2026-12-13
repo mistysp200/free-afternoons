@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-iQuUrNIG8l8yawrqh4q2iheK2EguXAXx9Yfz2kfdTvI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ljX32bwn+PlEKBkUWiutDe7iaag+fXcxJfyNa5T8WmE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="600+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -114,7 +114,7 @@ a{color:var(--sea2)}
 fieldset.pf{border:0;margin:0;padding:0;display:grid;gap:6px}
 fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .banner{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;background:var(--buoyBg);color:var(--ink);font-size:14px;padding:8px 44px 8px 14px;position:relative;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--buoy) 30%,transparent)}
-.banner[hidden]{display:none}
+.banner[hidden]{display:none}.banner a{color:inherit;font-weight:600}
 .banner .btn{min-height:32px;padding:4px 12px;font-size:13px}
 .banner .bx{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;background:transparent;color:var(--mute);font-size:20px;border-radius:8px;cursor:pointer}
 .banner .bx:focus-visible{outline:3px solid var(--buoy)}
@@ -154,7 +154,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
 #fromList li[aria-selected=true],#fromList li:hover{background:var(--soft)}
 #fromList li.none{color:var(--mute);font-weight:400;cursor:default}
-.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent)),url(jordan-pond.jpg) center 15%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
+.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent)),url(hero-maine.jpg) center 70%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
 .hin{max-width:1400px;margin:0 auto}
 .hin>h1{font-size:clamp(28px,3.4vw,40px)}
 .faiths{margin-left:auto;display:flex;flex:none;gap:9px;opacity:.55;color:var(--mute)}
@@ -598,7 +598,7 @@ form[hidden]{display:none}
 .sitem a[aria-current]{background:var(--soft,#eef3f1)}
 .sitem a[aria-current]::after{content:"✓";margin-left:auto;color:var(--sea,#2b5c4a)}
 .sitem img{width:36px;height:24px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
-.tips ul{list-style:none;margin:6px 0;padding:0;display:grid;gap:8px}.tip{border-left:3px solid var(--line);padding:2px 0 2px 10px}.tip p{margin:0 0 2px}.tip .s{font-size:13px;color:var(--mute)}.tip.hid{opacity:.55}
+.tips ul{list-style:none;margin:6px 0;padding:0;display:grid;gap:8px}.tip{border-left:3px solid var(--line);padding:2px 0 2px 10px}.tip p{margin:0 0 2px}.tip .s{font-size:13px;color:var(--mute)}.tip.hid{opacity:.55}.solid{display:inline-block;font-size:12px;font-weight:700;color:var(--ink);background:var(--buoyBg);border:1px solid color-mix(in srgb,var(--buoy) 45%,transparent);border-radius:999px;padding:0 8px;line-height:20px}.tipwl{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--mute)}.tipwl input{font:inherit;font-size:14px;padding:5px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}.tipf{flex-wrap:wrap}
 .tip.stale p{color:var(--mute)}.tip .tc{opacity:.8}.tipv [aria-pressed=true]{font-weight:700;text-decoration:none}.tipf{flex-wrap:wrap}.tipf .tipwhen{flex:0 0 auto}
 .skbox{margin:-4px 0 12px;padding:10px 12px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}.skh{margin:0 0 6px;font-weight:700;font-size:15px}
 .sketch{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:15px}.sketch li{display:grid;grid-template-columns:4.6em 1fr;gap:8px}.skt{color:var(--mute);font-variant-numeric:tabular-nums;text-align:right}
@@ -712,6 +712,7 @@ body.giftopen{overflow:hidden}
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
+<div class="banner" id="betaBanner" hidden><span>Hello! If you have stumbled on this website, I hope you enjoy it! It's still in beta, so a few rough edges may turn up. Got a bug or an idea? <a href="#contact">Tell me here</a>. And your patience is appreciated&nbsp;:)</span><button type="button" class="bx" id="betaX" aria-label="Hide this message">×</button></div>
 <div class="banner" id="banner" hidden><span>Free Afternoons is brand new and will get better with more users. Please share it with everyone you know!</span><button type="button" class="btn sm" id="bannerShare">Share it</button><button type="button" class="bx" id="bannerX" aria-label="Hide this message">×</button></div>
 
 <section class="hero">
@@ -898,7 +899,7 @@ body.giftopen{overflow:hidden}
     </ul>
     <p class="note">Drive times are by road from the center of your town, so allow extra for traffic, weather and stops.</p>
     <h3 style="font-size:18px">Credits</h3>
-    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> roads. Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>). Photo: Jordan Pond, <a href="https://commons.wikimedia.org/wiki/File:Acadia_National_Park,_Jordan_Pond_and_the_Bubbles.jpg" rel="noopener">National Park Service</a> (public domain).</p>
+    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> roads. Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>).</p>
     <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>
@@ -1361,20 +1362,21 @@ async function loadTips(pid,el){if(!sb||!ME||TIPS_OK===false)return;
     if(!v.error)votes=v.data||[];if(!c.error)(c.data||[]).forEach(x=>counts[x.user_id]=x.n)}
   if(!el.isConnected)return;el.innerHTML=tipsHTML(pid,list,votes,counts);el.hidden=false}
 function tipDate(iso){const d=new Date(iso),y=d.getFullYear()!==new Date().getFullYear();return d.toLocaleDateString("en-US",y?{month:"short",day:"numeric",year:"numeric"}:{month:"short",day:"numeric"})}
-const tipMonth=v=>{const[y,m]=v.split("-");return new Date(+y,+m-1,1).toLocaleDateString("en-US",{month:"long",year:"numeric"})};
+const tipMonth=v=>{const[y,m,d]=v.split("-");return new Date(+y,+m-1,+d||1).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})};
 function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const now=Date.now(),DAY=864e5;
   const info=x=>{const vs=votes.filter(v=>v.tip_id===x.id),yes=vs.filter(v=>v.still_true),no=vs.filter(v=>!v.still_true),mine=vs.find(v=>ME&&v.user_id===ME.id);
     const fresh=Math.max(x.visited?+new Date(x.visited+"T12:00"):0,+new Date(x.created_at),...yes.map(v=>+new Date(v.created_at)));
     return{yes:yes.length,no:no.length,mine,fresh,stale:no.length>=2&&no.length>yes.length}};
   const li=x=>{const own=ME&&x.user_id===ME.id,i=info(x),n=counts[x.user_id]||0,old=now-new Date(x.created_at)>=30*DAY;
-    const ask=TIPX&&old&&!x.hidden_at?(own?[i.yes?i.yes+(i.yes===1?" says":" say")+" still true":"",i.no?i.no+(i.no===1?" says":" say")+" not anymore":""].filter(Boolean).map(t=>" · "+t).join(""):
+    const yesB=t=>`<button type="button" class="link" data-tipvote="${x.id}" data-v="1" aria-pressed="${!!(i.mine&&i.mine.still_true)}">${t}${i.yes?" ("+i.yes+")":""}</button>`,
+      ask=TIPX&&!x.hidden_at&&!old?(own&&!ORG?(i.yes?" · "+i.yes+" found this helpful":""):" · "+yesB("Helpful")):TIPX&&old&&!x.hidden_at?(own&&!ORG?[i.yes?i.yes+(i.yes===1?" says":" say")+" still true":"",i.no?i.no+(i.no===1?" says":" say")+" not anymore":""].filter(Boolean).map(t=>" · "+t).join(""):
       ` · <span class="tipv">Still true? <button type="button" class="link" data-tipvote="${x.id}" data-v="1" aria-pressed="${!!(i.mine&&i.mine.still_true)}">Yes${i.yes?" ("+i.yes+")":""}</button> <button type="button" class="link" data-tipvote="${x.id}" data-v="0" aria-pressed="${!!(i.mine&&!i.mine.still_true)}">Not anymore${i.no?" ("+i.no+")":""}</button></span>`):"";
-    return`<li class="tip${x.hidden_at?" hid":""}${i.stale?" stale":""}"><p>${esc(x.body)}</p><span class="s">${esc(x.name||"A family")}${n>1?` <span class="tc">(${n} tips)</span>`:""} · <span title="Posted ${tipDate(x.created_at)}">${x.visited?"Visited "+tipMonth(x.visited):tipDate(x.created_at)}</span>${i.stale?" · may be out of date":""}${x.hidden_at?" · hidden":""}${ask}${own?` · <button type="button" class="link" data-tipdel="${x.id}">Delete</button>`:` · <button type="button" class="link" data-tiprep="${x.id}">Report</button>`}${ORG?` · <button type="button" class="link" data-tiphide="${x.id}" data-h="${x.hidden_at?0:1}">${x.hidden_at?"Restore":"Hide"}</button>`:""}</span></li>`};
+    return`<li class="tip${x.hidden_at?" hid":""}${i.stale?" stale":""}"><p>${esc(x.body)}</p><span class="s">${i.yes>=2?`<span class="solid" title="Two or more families found this helpful">Solid tip</span> `:""}${esc(x.name||"A family")}${n>1?` <span class="tc">(${n} tips)</span>`:""} · <span title="Posted ${tipDate(x.created_at)}">${x.visited?"Visited "+tipMonth(x.visited):tipDate(x.created_at)}</span>${i.stale?" · may be out of date":""}${x.hidden_at?" · hidden":""}${ask}${own?` · <button type="button" class="link" data-tipdel="${x.id}">Delete</button>`:` · <button type="button" class="link" data-tiprep="${x.id}">Report</button>`}${ORG?` · <button type="button" class="link" data-tiphide="${x.id}" data-h="${x.hidden_at?0:1}">${x.hidden_at?"Restore":"Hide"}</button>`:""}</span></li>`};
   const cur=x=>{const i=info(x);return!i.stale&&i.fresh>=now-60*DAY},recent=list.filter(cur),older=list.filter(x=>!cur(x));
-  const d=new Date(),opts=[...Array(12)].map((_,k)=>{const m=new Date(d.getFullYear(),d.getMonth()-k,1);return`<option value="${m.getFullYear()}-${String(m.getMonth()+1).padStart(2,"0")}-01">${k?m.toLocaleDateString("en-US",{month:"long",year:"numeric"}):"This month"}</option>`}).join("");
+  const d=new Date(),today=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
   return`<b>Tips from families</b>${list.length?"":`<p class="note" style="margin:4px 0">No tips yet. Been lately? Share what other families should know.</p>`}
     ${recent.length?`<ul>${recent.map(li).join("")}</ul>`:""}${older.length?`<details><summary>Earlier (${older.length})</summary><ul>${older.map(li).join("")}</ul></details>`:""}
-    <div class="tipf"><textarea maxlength="300" rows="2" aria-label="Your tip" placeholder="Trail conditions, parking, what the kids loved…"></textarea>${TIPX?`<select class="sel tipwhen" aria-label="When were you there?"><option value="">When were you there?</option>${opts}</select>`:""}<button type="button" class="btn sm sea" data-tippost="${pid}">Share tip</button></div>`}
+    <div class="tipf"><textarea maxlength="300" rows="2" aria-label="Your tip" placeholder="Trail conditions, parking, what the kids loved…"></textarea>${TIPX?`<label class="tipwl">When were you there?<input type="date" class="tipwhen" min="2000-01-01" max="${today}"></label>`:""}<button type="button" class="btn sm sea" data-tippost="${pid}">Share tip</button></div>`}
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide],[data-tipvote]");if(!b||!sb||!ME)return;e.preventDefault();
   const box=b.closest("[data-tips]"),pid=box&&box.dataset.tips;if(!pid)return;let r;
   if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}if(!await agreeFirst())return;b.disabled=true;
@@ -2462,7 +2464,10 @@ async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr
   openTrip(m[1])}
 window.addEventListener("hashchange",tripFromHash);
 {let v=store.get("fa.visits.v1",0);try{if(!sessionStorage.getItem("fa.sess")){sessionStorage.setItem("fa.sess","1");v++;store.set("fa.visits.v1",v)}}catch(e){}
-  $("#banner").hidden=v<2||!!store.get("fa.banner.v1",false)}
+  const beta=!store.get("fa.beta.v1",false);$("#betaBanner").hidden=!beta;
+  /* the beta note comes first; the "share it" banner waits until it's dismissed */
+  $("#banner").hidden=beta||v<2||!!store.get("fa.banner.v1",false)}
+$("#betaX").addEventListener("click",()=>{$("#betaBanner").hidden=true;store.set("fa.beta.v1",true);if((store.get("fa.visits.v1",0)>=2)&&!store.get("fa.banner.v1",false))$("#banner").hidden=false});
 $("#bannerX").addEventListener("click",()=>{$("#banner").hidden=true;store.set("fa.banner.v1",true)});
 $("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 600+ places in Maine for homeschool field trips and family adventures, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend."));
 /* ---------- organizer tools (shown only to the organizer; the database checks too) ---------- */

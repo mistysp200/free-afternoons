@@ -71,7 +71,7 @@ rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
 repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
-rep(`url(jordan-pond.jpg) center 15%/cover`, `url(hero.jpg) center 45%/cover`);
+rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 45%/cover`);
 /* a lighter wash over the photo, so the Rockies show through */
 rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent))`, `.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 72%,transparent),color-mix(in srgb,var(--sea) 52%,transparent))`);
 /* pink-lilac palette, light and dark */
@@ -87,7 +87,7 @@ rep(`<h1>Plan a Maine adventure</h1>`, `<h1>Plan an Alberta adventure</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest Alberta town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
-repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?\(public domain\)\.<\/p>/,
+repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
   ` Logo: a prickly wild rose, Alberta's floral emblem, photographed by Jacob W. Frank for the U.S. National Park Service (<a href="https://commons.wikimedia.org/wiki/File:File-Rosa_acicularis-NPS_Jacob_W._Frank_(fe68d63b-1dd8-b71c-07dd-c34e31188901).jpg" rel="noopener">public domain</a>). Photo: Abraham Lake, by Joli Rumi (<a href="https://commons.wikimedia.org/wiki/File:Abraham_Lake_in_Alberta.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped).</p>`);
 rep(`Drive times are by road from the center of your town, so allow extra for traffic, weather and stops.`, `Drive times are by road from the centre of your town, so allow extra for traffic, weather and stops. Prices are in Canadian dollars.`);
 rep(`const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.3;`, `const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.2;`);
@@ -148,7 +148,7 @@ rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" 
 /* ---- check: nothing Maine-specific left ---- */
 {
   const t = s.replace(/>Maine<\/a>|aria-label="[^"]*Maine[^"]*"/g, "");
-  const hits = [/Maine/g, /New_York/g, /fahrenheit/g, /ME_TOWNS|ME_ZIPS/g, /villxtnwlhzvkhsgepbm/g, /jordan-pond/g]
+  const hits = [/Maine/g, /New_York/g, /fahrenheit/g, /ME_TOWNS|ME_ZIPS/g, /villxtnwlhzvkhsgepbm/g, /hero-maine/g]
     .flatMap(re => [...t.matchAll(re)].map(m => "  ..." + t.slice(Math.max(0, m.index - 70), m.index + 40).replace(/\n/g, " ") + "..."));
   if (hits.length) throw new Error("Still Maine-specific:\n" + hits.join("\n"));
 }
