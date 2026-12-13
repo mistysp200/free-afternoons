@@ -2,7 +2,7 @@
    1. builds reddeer/index.html and nnj/index.html (and refreshes Maine's place count and script fingerprint)
    2. parse-checks the script in both pages
    3. checks both data sets: every event's host place exists, places parse, food parses
-   4. runs the wording check (tools/lint.js) and prints only new kinds of problems
+   4. runs the search tests (tools/search-tests.js) and the wording check (tools/lint.js), printing only new kinds of wording problems
    Exits non-zero if anything is broken, so nothing broken gets published. */
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, ".."); process.chdir(ROOT);
@@ -95,6 +95,10 @@ for (const dir of [".", "reddeer", "nnj"]) {
       : fail(`${sqlf} is out of date: node tools/build-filter-sql.js, then run it again in both Supabase projects`);
   }
 }
+
+/* search: real searches on each built page must still put the right places on top (tools/search-tests.js, cases in search-cases.js) */
+try { const r = require("./search-tests.js").run(); r.bad ? fail(`search: ${r.bad} of ${r.n} tests fail:\n` + r.out.join("\n")) : ok(`search (${r.n} tests on the three sites)`); }
+catch (e) { fail("search tests: " + e.message); }
 
 /* wording: known, accepted hits are proper names (Theatre, Centre in Maine names; SING!, MAROONED!) */
 const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("\n")

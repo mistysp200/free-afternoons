@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-B54RnC+yfwjIp99VRsuQiMvi75L1JirNCsuum56PWGY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5wvRiFQjnfMe+96QuULLsDcOUH78GOe6y9LHOSliIIo=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
@@ -1036,10 +1036,266 @@ function status(p){
   const[o,c]=h.times;if(o===0&&c===24)return{k:"open",label:"Open 24 hrs"};
   const lbl=(h.dawn?"dawn":fmtH(o))+"–"+(h.dusk?"dusk":fmtH(c)),ov=Math.min(F.e,c)-Math.max(F.s,o);
   return ov>=Math.min(1,F.e-F.s)-1e-9?{k:"open",label:"Open "+lbl}:{k:"closed",label:"Closed then"}}
+/* ---------- search: one matcher for places and events. It touches nothing on the page, so tools/check.js can test it ----------
+   Words are compared whole, with plurals folded (museums = museum) and accents dropped. Any two words that a listing
+   also writes as one match each other both ways (skate park = skatepark, disc golf = discgolf). SYN groups mean the
+   same thing (bday = birthday, frisbee golf = disc golf); ALSO widens a search a little (pool also finds swimming) and
+   ranks those finds lower. A word found nowhere is read as the start of a word (mus = museum), then as a typo
+   (libary = library). Only when nothing at all matches does it try words that sound alike (skool = school).
+   Where a place matches sets its rank: name, then town, then its description, then its labels; drive time comes next. */
+const SRCH=(()=>{
+  const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['’`]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+  const KEEP=new Set("falls news series species canvas atlas lens".split(" "));
+  const IRR={geese:"goose",mice:"mouse",wolves:"wolf",leaves:"leaf",shelves:"shelf",people:"person",feet:"foot",teeth:"tooth",ponies:"pony"};
+  const stem=w=>IRR[w]||(w.length<4||KEEP.has(w)||/(ss|us|is)$/.test(w)?w:/ies$/.test(w)&&w.length>4?w.slice(0,-3)+"y":/ie$/.test(w)?w.slice(0,-2)+"y":/(ch|sh|x|z|ss)es$/.test(w)?w.slice(0,-2):/s$/.test(w)?w.slice(0,-1):w);
+  /* words that mean the same thing */
+  const SYN=`birthday|bday|b day|birthday party|bday party
+disc golf|discgolf|frisbee golf|frisbeegolf|frolf|folf|disk golf
+mini golf|minigolf|miniature golf|mini putt|miniputt|putt putt|puttputt|adventure golf|crazy golf
+skatepark|skate park|skateboard park|skate plaza|skateboarding park|bmx park
+playground|play ground|play area|play structure|play space|playspace|tot lot|jungle gym|play equipment|adventure playground|nature playground|natural playground
+splash pad|splashpad|spray park|spraypark|spray pad|spraypad|splash park|splashpark|sprayground|spray ground
+swim|swimming|swimmer|go swimming
+pool|swimming pool|swim pool|natatorium
+swimming hole|swimminghole|swim hole|swimhole|swimming spot|swim spot|swimming area|swim area
+wading pool|wadingpool|kiddie pool|paddling pool
+sled|sledding|sledging|sledge|sliding|sliding hill|sledding hill|sled hill|toboggan|tobogganing|toboggan hill
+tubing|snow tubing|tube park|tubing hill|snowtubing
+skate|skating|skater|ice skate|ice skating|skating rink|ice rink
+hike|hiking|hiker|go hiking
+walk|walking|stroll|strolling|ramble
+bike|biking|bicycle|bicycling|bicyclist|cycling|cyclist
+mountain bike|mountain biking|mtb|mountain biker
+fish|fishing|angling|angler|fisherman|fishermen|go fishing
+camping|campground|campsite|camp ground|camp site|campout
+paddle|paddling|paddler|paddleboard|paddle board|paddleboarding|stand up paddle
+kayak|kayaking|kayaker
+canoe|canoeing|canoeist
+ski|skiing|skier
+ski hill|ski area|ski resort|downhill skiing|alpine skiing|downhill ski
+cross country ski|cross country skiing|xc ski|xc skiing|nordic ski|nordic skiing|nordic|langlauf
+snowshoe|snowshoeing|snow shoe|snowshoer|snow shoeing
+climb|climbing|climber|rock climbing|climbing wall|rock wall|bouldering|climbing gym|rock climb
+bowling|bowling alley|candlepin|tenpin|ten pin|five pin|fivepin|5 pin
+trampoline|trampolining|trampoline park|jump park|bounce park
+bounce house|bouncy castle|bouncy house|inflatable|bounce castle
+arcade|video arcade|game room
+zoo|zoological|animal park|wildlife park|game farm|zoo park
+petting zoo|petting farm|farm animal|barnyard|animal farm
+aquarium|aquaria|touch tank|touch pool
+library|public library
+museum|museo
+lighthouse|light house|light station|lightstation
+tide pool|tidepool|tidepooling|tide pooling|rock pool|rockpool
+birding|birdwatching|bird watching|birder|bird watcher|birdwatcher
+pick your own|pickyourown|pyo|u pick|upick|you pick|youpick|berry picking|strawberry picking|blueberry picking|raspberry picking|peach picking|pick berries
+orchard|apple picking|apple orchard|pick apple
+pumpkin|pumpkin patch|pumpkin picking
+corn maze|cornmaze|corn maize|maize maze
+ice cream|icecream|creamery|gelato|soft serve|softserve|frozen custard
+train|railroad|railway|rail road|train ride
+planetarium|star show|dome show
+stargazing|star gazing|astronomy|astronomical|night sky|dark sky|observatory|telescope|star party
+dinosaur|dino|t rex|trex
+fossil|paleontology|palaeontology
+center|centre
+theater|theatre
+color|colour
+gray|grey
+harbor|harbour
+neighbor|neighbour
+program|programme
+favorite|favourite
+jewelry|jewellery
+meter|metre
+kilometer|kilometre
+restroom|bathroom|washroom|toilet|rest room|lavatory|outhouse|privy|porta potty|portapotty|portable toilet|loo
+stroller|pram|buggy|pushchair|baby jogger|stroller friendly
+wheelchair|wheelchair accessible|accessibility|barrier free
+dog|puppy|pet|dog friendly|pet friendly|dogs allowed|leashed dog
+dog park|dogpark|off leash|offleash|off leash area|dog run|leash free
+picnic|picnicking|picnic area|picnic table|picnic spot|picnic shelter|picnic site|picnic ground
+toddler|preschool|preschooler|pre k|prek|tot|little one|little kid|under 5|under five|young children|early years|early childhood
+storytime|story time|story hour|storyhour|lapsit|lap sit
+teen|teenager|tween|teenage
+free|no cost|no charge|free admission|admission free|free entry|no fee|gratis
+indoor|indoors|rainy day
+outdoor|outdoors|open air
+history|historic|historical|heritage
+art|artist|artwork|fine art|artsy
+gallery|art gallery
+science|scientific|stem
+nature|naturalist
+nature center|nature centre|interpretive center|interpretive centre
+wildlife|wild life
+animal|critter|creature
+maple|maple syrup|maple sugaring|sugaring|sugarhouse|sugar house|sugar shack|sugarshack|sugarbush|sugar bush|sap house|maple sunday
+mountain|mtn|mount|mt
+saint|st|ste
+fire tower|firetower|lookout tower|fire lookout|observation tower
+museum pass|library pass|librarypass|museumpass|lending pass
+horse|pony|equestrian|horseback|horseback riding|horse riding|pony ride|riding stable
+cave|cavern|caving|grotto
+mineral|gem|gemstone|rockhound|rockhounding|rock hounding|crystal|gem mine|gem mining
+boat|boating|boat ride|boat tour|cruise
+sail|sailing|sailboat|sailor
+ferry|ferry ride
+whale watch|whale watching|whalewatch|whale cruise
+waterfall|water fall|falls|cascade
+beach|seashore|beachfront|sandy beach
+water park|waterpark|aqua park|aquapark
+waterslide|water slide
+escape room|escaperoom|escape game
+laser tag|lasertag
+go kart|gokart|go cart|gocart|karting|go karting|kart
+batting cage|battingcage
+zip line|zipline|zip lining|ziplining
+ropes course|ropescourse|high ropes|aerial park|treetop adventure|treetop|aerial adventure
+pump track|pumptrack|bike park|bikepark
+basketball|basket ball|hoops
+baseball|ball park|ballpark
+pickleball|pickle ball
+movie|film|cinema|movie theater|movie theatre|drive in|drivein
+concert|live music|recital
+music|musical|musician
+dance|dancing|dancer
+craft|crafting|crafty|arts and crafts|art and craft
+makerspace|maker space
+class|lesson|workshop
+volunteer|volunteering|service project|community service
+coop|co op|cooperative
+field trip|fieldtrip|school trip|class trip|school group
+christmas|xmas|x mas|christmastime
+halloween|trick or treat|trunk or treat
+easter|egg hunt|easter egg hunt
+garden|botanical garden|botanic garden|botanical|botanic
+farm|farmstead|working farm
+farmers market|farmer market|farmersmarket
+childrens museum|kids museum|children museum|discovery museum
+science center|science centre|discovery center|discovery centre|science museum
+rec center|rec centre|recreation center|recreation centre|community center|community centre|recplex|leisure centre|leisure center|multiplex|ymca
+historic site|historical site|heritage site|historic village|living history|pioneer village|heritage village
+robot|robotics
+puppet|puppetry|marionette
+fair|fairground|county fair|agricultural fair
+rodeo|stampede
+fireworks|firework|fire works
+festival|fest
+geocaching|geocache|geo caching|letterboxing
+gymnastics|gymnastic|tumbling
+snack bar|concession|canteen|snack shack
+lookout|overlook|viewpoint|vista|scenic view|look out
+indigenous|native american|first nations|first nation|aboriginal|first peoples|native peoples`.split("\n").map(g=>g.split("|"));
+  /* a search for the first word also finds these, ranked a little lower */
+  const ALSO={pool:"swim|aquatic|wading pool",swim:"pool|beach|swimming hole|splash pad|swimming lesson",hike:"trail|walk|nature trail|summit",walk:"trail|boardwalk|path",
+    trail:"hike|walk|path",skate:"rink|arena|skatepark",rink:"skate|arena",sled:"tubing",playground:"splash pad",zoo:"petting zoo|aquarium",
+    animal:"zoo|petting zoo|wildlife|farm",bird:"birding|raptor|owl|eagle|puffin|aviary",museum:"gallery|exhibit",art:"gallery|studio|craft|sculpture|mural",
+    science:"planetarium|engineering|physics|discovery|science center",space:"planetarium|stargazing",star:"stargazing|planetarium",dinosaur:"fossil",
+    fossil:"dinosaur",boat:"ferry|kayak|canoe",ferry:"boat",apple:"orchard|pick your own",berry:"pick your own",strawberry:"pick your own",blueberry:"pick your own",
+    pumpkin:"corn maze|pick your own",maze:"corn maze",christmas:"santa|holiday|christmas tree",santa:"christmas",winter:"skate|sled|ski|snowshoe|tubing",
+    snow:"sled|ski|snowshoe|tubing",rainy:"indoor",rain:"indoor",inside:"indoor",cheap:"free",bowl:"bowling",frisbee:"disc golf",gym:"gymnastics|rec center",
+    book:"library|storytime",read:"library|storytime",reading:"library|storytime",story:"storytime",farm:"orchard|dairy|petting zoo",horse:"stable",fish:"hatchery",
+    nature:"wildlife|preserve|sanctuary|nature trail",history:"museum|fort",hockey:"arena|rink",show:"theater|concert",music:"concert|symphony",dance:"ballet",
+    party:"birthday",baby:"toddler",infant:"toddler",splash:"splash pad",spray:"splash pad",tide:"tide pool",mountain:"summit|peak",view:"lookout",scenic:"lookout",lunch:"picnic|snack bar|cafe",
+    food:"picnic|snack bar|cafe",eat:"picnic|snack bar|cafe",snack:"snack bar|picnic",climb:"climbing",robot:"coding|lego",lego:"robot",coding:"robot",
+    garden:"arboretum|greenhouse",flower:"garden",tree:"arboretum|forest",forest:"trail|woods",woods:"trail|forest",lake:"pond|beach",pond:"lake",river:"stream|brook",
+    stream:"river|brook",ocean:"beach|sea|coast",sea:"beach|ocean|coast",coast:"beach|shore",shore:"beach",sand:"beach"};
+  /* words that only narrow a search when a listing has them ("museum for kids" is about museums) */
+  const STOP=new Set("the a an and or of in at on for to with near by my me our your kid child children family place spot thing do go where what some any best good nice cool great around fun stuff activity open today things".split(" ").map(stem));
+  const MIS={liberry:"library",libery:"library",librery:"library",libarary:"library",lybrary:"library",musium:"museum",museaum:"museum",playgrnd:"playground",lite:"light",nite:"night",thru:"through"};
+  /* what the labels on a card mean, for search: just the kind itself, not the whole label ("beach", not "State park & beach") */
+  const KIND={museum:"museum",historic:"historic site",trail:"trail preserve",beach:"beach",farm:"farm garden",market:"market",play:"playground",swim:"swimming",
+    skate:"skating",game:"game sports",rec:"attraction",library:"library",arts:"music dance theater",lesson:"class lesson",group:"group coop",volunteer:"volunteer"};
+  const TOPIC={hist:"history",ind:"indigenous native",art:"art",eng:"engineering physics science",geo:"geology rocks",space:"space astronomy",marine:"marine ocean",
+    eco:"ecology nature",animals:"animal bird",bot:"botany plant",ag:"farm food",geog:"geography map",civ:"community",pe:"sports active",lit:"book story",
+    perf:"music dance theater",early:"toddler"};
+  const TDROP=new Set("and active play little ones helping community food".split(" "));
+  const AMEN={acc:"wheelchair accessible",stroller:"stroller",dogs:"dog",bath:"restroom",picnic:"picnic",freepark:"freeparking",libpass:"museum pass",tide:"tide tidal"};
+  const PH=new Map(),ALSOT={},FACT={};
+  SYN.forEach((g,i)=>g.forEach(t=>{const w=fold(t).split(" ").map(stem);PH.set(w.join(" "),i);if(w.length>1)PH.set(stem(w.join("")),i)}));
+  /* a term as the token an index holds: its group, or its words run together */
+  const term=t=>{const w=fold(t).split(" ").map(stem),g=PH.get(w.join(" "));return g!=null?FACT[g]||"~"+g:stem(w.join(""))};
+  [["free","#free"],["indoor","#in"],["outdoor","#out"]].forEach(([w,f])=>FACT[PH.get(w)]=f);
+  const keyOf=w=>{const g=PH.get(w);return g!=null?"~"+g:w};
+  for(const k in ALSO)ALSOT[keyOf(stem(k))]=ALSO[k].split("|").map(term);
+  /* the tokens of one field: each word, each pair of words run together, and the group of any SYN term (up to 3 words) */
+  function toks(s,syn){const w=fold(s).replace(/\b(free(?= parking| wifi| wi fi)|sliding(?= scale| fee| rate)|pool(?= table| noodle))/g,"$1x").split(" ").filter(Boolean).map(stem),o=new Set();
+    for(let i=0;i<w.length;i++){o.add(w[i]);if(i+1<w.length&&!STOP.has(w[i])&&!STOP.has(w[i+1]))o.add(stem(w[i]+w[i+1]));
+      if(syn)for(let n=1;n<=3&&i+n<=w.length;n++){const g=PH.get(w.slice(i,i+n).join(" "));if(g!=null)o.add("~"+g)}}
+    return o}
+  const labels=(p,TOP)=>[...(p.tp||[]).map(t=>(TOPIC[t]||"")+" "+fold(TOP&&TOP[t]).split(" ").filter(x=>!TDROP.has(x)).join(" ")),
+    ...(p.fl||[]).map(k=>AMEN[k]||""),].join(" ");
+  const facts=p=>[p.kc===0&&p.ac===0?"#free":"",p.s==="in"||p.s==="both"?"#in":"",p.s==="out"||p.s==="both"?"#out":""].filter(Boolean);
+  /* name, town, description, kind of place, other labels (and facts, kept with the description) */
+  const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,p.ct,...(p.hu||[])].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
+  const eventF=(e,TOP)=>[e.n+" "+e.at,e.p?e.p.t:"",[e.ed,e.ct].filter(Boolean).join(" "),e.p?KIND[e.p.ty]||"":"",e.p?labels(e.p,TOP):"",e.p?facts(e.p):[]];
+  const W=[4,3,2,2,1],IX=new WeakMap(),VX=new WeakMap();
+  const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));v.nm=fold(a[0]);IX.set(x,v)}return v};
+  function vocab(list,f){let v=VX.get(list);if(!v){const all=new Set(),one=new Set();
+      for(const x of list)for(const S of index(x,f))for(const t of S)if(t[0]!=="~"){all.add(t);if(!/\d/.test(t))one.add(t)}
+      v={all,one:[...one],snd:new Map()};for(const t of v.one){const k=sound(t);if(k.length>=2){if(!v.snd.has(k))v.snd.set(k,[]);v.snd.get(k).push(t)}}VX.set(list,v)}
+    return v}
+  /* Damerau-Levenshtein distance, stopping once it passes m */
+  function dl(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;const d=[];for(let i=0;i<=a.length;i++){d[i]=[i];for(let j=1;j<=b.length;j++)d[i][j]=i?0:j}
+    for(let i=1;i<=a.length;i++){let lo=m+1;for(let j=1;j<=b.length;j++){const c=a[i-1]===b[j-1]?0:1;let v=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);
+        if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,d[i-2][j-2]+1);d[i][j]=v;if(v<lo)lo=v}if(lo>m)return m+1}
+    return d[a.length][b.length]}
+  /* a rough sound key: letters that sound alike share a digit, vowels drop out (school = skool, library = liberry) */
+  function sound(w){w=w.replace(/^(kn|gn|pn|wr|ps)/,m=>m[1]).replace(/ph/g,"f").replace(/gh/g,"").replace(/ck/g,"k").replace(/sch/g,"sk").replace(/c(?=[eiy])/g,"s");
+    let k="",last="";for(const ch of w){const d="aeiouyhw".includes(ch)?"":"bfpv".includes(ch)?"1":"cgjkqsxz".includes(ch)?"2":"dt".includes(ch)?"3":ch==="l"?"4":"mn".includes(ch)?"5":ch==="r"?"6":"";
+      if(d&&d!==last)k+=d;if(d)last=d}return k}
+  /* the query as concepts; each is a map of token -> how good a match it is (1 = the word itself) */
+  function compile(q,V,snd){const w=fold(q).split(" ").filter(Boolean).map(x=>MIS[x]||x),s=w.map(stem),C=[];
+    const add=(m,t,v)=>{if(!(m.get(t)>=v))m.set(t,v)},also=(m,k)=>(ALSOT[k]||[]).forEach(t=>add(m,t,.4));
+    for(let i=0;i<w.length;){let n=0;
+      for(let k=Math.min(3,w.length-i);k>=2&&!n;k--){const g=PH.get(s.slice(i,i+k).join(" "));if(g!=null){const m=FACT[g]?new Map([[FACT[g],1]]):new Map([["~"+g,1],[stem(w.slice(i,i+k).join("")),1]]);also(m,"~"+g);C.push({m,opt:false});n=k}}
+      if(n){i+=n;continue}
+      const t=s[i],g=PH.get(t);if(FACT[g]){C.push({m:new Map([[FACT[g],1]]),opt:false});i++;continue}
+      const m=new Map([[t,1]]);
+      if(i>0)add(m,stem(w[i-1]+w[i]),1);if(i+1<w.length)add(m,stem(w[i]+w[i+1]),1);
+      if(g!=null){add(m,"~"+g,1);also(m,"~"+g)}else also(m,t);
+      if(!V.all.has(t)&&g==null){let found=false;
+        for(const x of [t.replace(/ing$/,""),t.replace(/(.)\1ing$/,"$1"),t.replace(/ing$/,"e"),t.replace(/ers?$/,""),t.replace(/ed$/,""),t.replace(/ed$/,"e")])
+          if(x!==t&&x.length>2){const gx=PH.get(x);if(gx!=null)add(m,"~"+gx,.7);else if(V.all.has(x))add(m,x,.7)}
+        if(t.length>=2)for(const x of V.all)if(x.length>t.length&&x.startsWith(t)){add(m,x,.85);found=true}
+        if(!found&&t.length>=4){const lim=t.length>=6?2:1;let best=lim+1,hits=[];
+          for(const x of V.one){const d=dl(t,x,lim);if(d===2&&(x[0]!==t[0]||x.slice(-1)!==t.slice(-1)))continue;if(d<best){best=d;hits=[x]}else if(d===best&&d<=lim)hits.push(x)}
+          if(best<=lim)hits.forEach(x=>{add(m,x,.7);const gx=PH.get(x);if(gx!=null)add(m,"~"+gx,.7)})}}
+      if(snd&&g==null){const k=sound(t);const lim2=Math.max(2,Math.floor(t.length/3));if(k.length>=2&&t.length>=4)(V.snd.get(k)||[]).forEach(x=>{if(dl(t,x,lim2)<=lim2&&(k.length>2||x[0]===t[0]&&x.slice(-1)===t.slice(-1))){add(m,x,.5);const gx=PH.get(x);if(gx!=null)add(m,"~"+gx,.5)}})}
+      C.push({m,opt:STOP.has(t)});i++}
+    if(C.every(c=>c.opt))C.forEach(c=>c.opt=false);
+    return{C,phrase:fold(w.join(" "))}}
+  /* how well one item matches: the average over the words of the best field x match quality (half a point more for a word
+     found in two of description, kind and labels), plus a little when the name has the whole phrase; then rounded to the
+     half point, so that within a rank, drive time decides */
+  function rel(ix,Q){let tot=0,n=0,extra=0;
+    for(const c of Q.C){let b=0,bf=0,lo=0;for(let f=0;f<5;f++){const S=ix[f];let h=0;for(const[t,v]of c.m)if(S.has(t)&&W[f]*v>h)h=W[f]*v;if(h>b){b=h;bf=f}if(f>1&&h>=1)lo++}
+      if(bf>1&&lo>1)b+=.5;
+      if(c.opt){if(b>=4)extra+=.25;continue}if(!b)return 0;tot+=b;n++}
+    let r=tot/n+extra;const nm=" "+ix.nm+" ",ph=" "+Q.phrase+" ";
+    if(Q.C.length>1&&(nm.includes(ph)||ix.nm.replace(/ /g,"").includes(Q.phrase.replace(/ /g,""))))r+=nm===ph?1:.5;
+    return Math.round(r*2)/2}
+  const memo=new WeakMap();
+  /* every item that matches q, as a Map item -> rank (higher is better). Sound-alikes only if nothing else matches. */
+  function run(q,list,f,TOP){const m=memo.get(list);if(m&&m.q===q)return m.res;
+    const fx=x=>f(x,TOP),V=vocab(list,fx),go=snd=>{const Q=compile(q,V,snd),r=new Map();if(!Q.C.length)return r;
+      for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,v)}return r};
+    let res=go(false),sounds=false;if(!res.size){res=go(true);sounds=res.size>0}
+    res.sounds=sounds;memo.set(list,{q,res});return res}
+  /* Browsing (no search): drive time leads. Score = -(minutes of driving + minutes for not being open then, rain on an outdoor
+     place, an unconfirmed listing) + a bonus worth at most a fifth of the drive and never more than 10 minutes, so no bonus
+     lifts a place over one that is clearly closer. With no home town set there is no drive, and the bonus decides. */
+  const PEN={open:0,any:0,likely:10,check:20,closed:90,season:60,sched:0};
+  function bonus(p,c){let b=0;if(c.want)b+=6;if(c.trip)b+=6;if((p.fl||[]).includes("hsprog"))b+=4;if(p.kc===0&&p.ac===0)b+=3;else if(p.kc!=null&&p.kc<=5)b+=1;
+    if(c.wet!=null){if(c.wet>=60&&p.s==="in")b+=4;else if(c.wet<25&&c.warm>=45&&p.s!=="in")b+=3}
+    if(c.topics&&c.topics.length)b+=2*(p.tp||[]).filter(t=>c.topics.includes(t)).length;if(p.hsp||p.tip)b+=1;return b}
+  function pen(p,k,c){let x=PEN[k]??0;if(c.wet!=null&&c.wet>=60&&p.s==="out")x+=20;if((p.fl||[]).includes("verify"))x+=5;return x}
+  const score=(min,x,b,unset)=>unset?b-x:-(min+x)+Math.min(b,10,min/5);
+  return{places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,fold,stem,sound}})();
 function passes(p,st){
   if(F.hs&&!p.fl.includes("hsprog"))return false;
   if(F.want&&!WANT.has(p.n))return false;
-  if(F.q){const hay=(p.n+" "+p.t+" "+p.ed+" "+p.tip+" "+p.ct+" "+p.tp.map(t=>TOP[t]).join(" ")+" "+TYPES[p.ty]).toLowerCase();if(!F.q.toLowerCase().split(/\s+/).filter(Boolean).every(w=>hay.includes(w)))return false}
+  if(F.q&&!SRCH.places(F.q,PLACES,TOP).has(p))return false;
   if(!HOME.unset&&F.maxMin<ANYMIN&&p.min>F.maxMin&&!(F.q&&F.maxMin===DEF.maxMin))return false;
   if(F.cost==="free"&&!(p.kc===0&&p.ac===0))return false;
   if(F.cost==="kids10"&&!(p.kc!=null&&p.kc<=10))return false;
@@ -1141,7 +1397,7 @@ function render(){
   SHOWN=rows;renderPlanner();
   if(VIEW==="events"){renderEvents();$("#mapwrap").hidden=true;renderCal();renderSoon();renderBell();updateFbar();return}
   const nOpen=rows.filter(r=>r.st.k==="open").length;
-  if(F.q){$("#rh").textContent="Search results";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
+  if(F.q){$("#rh").textContent=SRCH.places(F.q,PLACES,TOP).sounds?"Closest matches":"Search results";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
   else if(anyDay()){$("#rh").textContent="Places, any day";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
   else{const part={now:"now",am:"morning",pm:"afternoon",all:"any time"}[F.tod],d=parseYmd(F.day),rd=relDay(d);
     $("#rh").textContent=F.tod==="now"?"Places open now":rd==="today"&&(F.tod==="am"||F.tod==="pm")?"Places open this "+part:"Places open "+rd+(part?(rd===fmtDay(d)?", ":" ")+part:"");
@@ -1191,31 +1447,16 @@ document.addEventListener("click",e=>{const d=e.target;if(!(d instanceof HTMLDia
 document.addEventListener("click",e=>{if(!e.target.closest("#pager [data-more]"))return;const from=LIMIT;LIMIT+=PAGE_SIZE;
   $("#list").insertAdjacentHTML("beforeend",cardsHTML(from,LIMIT));renderPager(SHOWN.length);
   const c=$("#list").children[from];if(c)c.querySelector(".chead").focus({preventScroll:true})});
-/* Searching covers the whole state, so it ranks differently from browsing: how well the place matches (name, then
-   town, then topic or type, then only its description), minus one point per 6 minutes of driving. Not being open
-   counts as extra driving rather than a wall: out of season = an hour more, closed that day = half an hour. */
+/* Searching covers the whole state, so it ranks differently from browsing: first by where the place matches (SRCH: name,
+   then town, then its description, then its labels), then by drive time. Not being open counts as extra driving rather
+   than a wall: out of season = an hour more, closed that day = half an hour. */
 const SRCH_PEN={open:0,any:0,likely:15,check:20,closed:30,season:60,sched:0};
-function searchScore(p,st){const q=F.q.trim().toLowerCase(),ws=q.split(/\s+/).filter(Boolean),nm=p.n.toLowerCase();
-  const inName=nm.includes(q)?1:ws.filter(w=>nm.includes(w)).length/ws.length;
-  const lab=(p.tp.map(t=>TOP[t]).join(" ")+" "+TYPES[p.ty]).toLowerCase();
-  let s=inName>0?60*inName:p.t.toLowerCase().includes(q)?50:ws.some(w=>lab.includes(w))?45:0;
-  s-=((HOME.unset?0:p.min)+(SRCH_PEN[st.k]??0))/6;
-  if(WANT.has(p.n))s+=8;
-  if(typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)))s+=8;
-  if(p.fl.includes("hsprog"))s+=3;
-  if(F.topics.length)s+=4*p.tp.filter(t=>F.topics.includes(t)).length;
-  return s}
-function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);let s=0;
-  s+={open:30,any:22,likely:16,check:8,season:-40,closed:-60}[st.k]??0;
-  if(!HOME.unset)s+=28*Math.exp(-p.min/35);
-  if(WANT.has(p.n))s+=20;
-  if(typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)))s+=14;
-  if(p.fl.includes("hsprog"))s+=10;
-  if(p.kc===0&&p.ac===0)s+=6;else if(p.kc!=null&&p.kc<=5)s+=3;
-  if(wet!=null){if(wet>=60){if(p.s==="in")s+=14;else if(p.s==="out")s-=14}else if(wet<25&&warm>=45&&p.s!=="in")s+=8}
-  if(F.topics.length)s+=4*p.tp.filter(t=>F.topics.includes(t)).length;
-  if(p.fl.includes("verify"))s-=6;if(p.hsp||p.tip)s+=2;
-  return s}
+const sugCtx=(p,wet,warm)=>({want:WANT.has(p.n),trip:typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
+function searchScore(p,st){const c=sugCtx(p,null,null);
+  return SRCH.places(F.q,PLACES,TOP).get(p)*1000+SRCH.score(HOME.unset?0:p.min,SRCH_PEN[st.k]??0,SRCH.bonus(p,c),HOME.unset)}
+/* Browsing: drive time leads, and no bonus outranks a clearly closer place (SRCH.score) */
+function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p,wet,warm);
+  return SRCH.score(p.min,SRCH.pen(p,st.k,c),SRCH.bonus(p,c),HOME.unset)}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
   return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
@@ -1395,7 +1636,7 @@ function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)ret
 const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):"";
 const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
 /* games (pro and college teams) show only under the Games & sports chip, or when searched for by name */
-function evMatch(e){if(F.q){const q=F.q.toLowerCase();if(![e.n,e.at,e.p.t,e.ed||""].some(x=>x.toLowerCase().includes(q)))return false}
+function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
   if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length?!F.types.includes(e.p.ty):e.p.ty==="game"&&!F.q)return false;return true}
 function evCard(e,d){const p=e.p;
   return`<article class="card ev"><div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
