@@ -11,9 +11,10 @@ const { setCsp, switcherHTML, placeCount, replacer } = require("./build-lib");
 
 /* ---- North Jersey settings ---- */
 const NJ = {
-  /* its own Supabase project, once it exists. Empty: the page runs without accounts and trips. */
-  sbUrl: "",
-  sbKey: "",
+  /* Maine's Supabase project, shared (decided 2026-12-11: the free plan allows two projects). Needs supabase/025_kinnelon.sql
+     run there first. Empty: the page runs without accounts and trips. */
+  sbUrl: "https://villxtnwlhzvkhsgepbm.supabase.co",
+  sbKey: "sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf",
   /* true once the site is announced: lets search engines list it, and puts it in the other sites' logo menus */
   launched: false,
 };
@@ -31,8 +32,8 @@ rep(`<a href="#" id="footAbout">About</a> · `, `<a href="#" id="footContact">Co
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
   `content="${NP} places around North Jersey for family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
-rep(`<meta name="theme-color" content="#2c2950"`, `<meta name="theme-color" content="#23446f"`);
-rep(`<meta name="theme-color" content="#1f1c3c"`, `<meta name="theme-color" content="#1a2b44"`);
+rep(`<meta name="theme-color" content="#1f4d38"`, `<meta name="theme-color" content="#23446f"`);
+rep(`<meta name="theme-color" content="#143525"`, `<meta name="theme-color" content="#1a2b44"`);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
@@ -94,9 +95,10 @@ rep(`const store={get(k,d){try{const v=localStorage.getItem(k);`, `const store={
 rep(`set(k,v){try{localStorage.setItem(k,JSON.stringify(v))`, `set(k,v){try{localStorage.setItem("nj."+k,JSON.stringify(v))`);
 
 /* ---- database ---- */
-rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";
-const sb=window.supabase?`, `const SB_URL=${JSON.stringify(NJ.sbUrl)},SB_KEY=${JSON.stringify(NJ.sbKey)};
-const sb=SB_URL&&window.supabase?`);
+rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";`, `const SB_URL=${JSON.stringify(NJ.sbUrl)},SB_KEY=${JSON.stringify(NJ.sbKey)};`);
+rep(`const sb=window.supabase?`, `const sb=SB_URL&&window.supabase?`);
+/* Maine's database, shared (supabase/025_kinnelon.sql): North Jersey's trips, tips and trip notices are region "nj" */
+rep(`const REGION="me";`, `const REGION="nj";`);
 
 /* ---- starting point: New Jersey towns and ZIPs ---- */
 rep(`/* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */`, `/* ---------- starting point: any North Jersey town or ZIP (list in towns.js) ---------- */`);
@@ -114,7 +116,7 @@ rep(switcherHTML("me", ["me", "ab"]), switcherHTML("nj", ["nj", "me", "ab"]));
 /* ---- check: nothing Maine-specific or homeschool left ---- */
 {
   const t = box.s.replace(/>Maine<\/a>|aria-label="[^"]*Maine[^"]*"/g, "").replace(/\/\*[\s\S]*?\*\//g, "");
-  const hits = [/Maine/g, /homeschool|home-ed|home-educat/gi, /ME_TOWNS|ME_ZIPS/g, /villxtnwlhzvkhsgepbm/g, /hero-maine/g]
+  const hits = [/Maine/g, /homeschool|home-ed|home-educat/gi, /ME_TOWNS|ME_ZIPS/g,/hero-maine/g]
     .flatMap(re => [...t.matchAll(re)].map(m => "  ..." + t.slice(Math.max(0, m.index - 70), m.index + 40).replace(/\n/g, " ") + "..."));
   if (hits.length) throw new Error("Still Maine-specific or homeschool:\n" + hits.join("\n"));
 }

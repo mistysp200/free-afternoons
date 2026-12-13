@@ -8,7 +8,9 @@ if (process.argv.includes("--show")) {
   console.log("links:\n  " + R.link.split("|(?=\\(|\\[)").join("\n  ") + "\nwords:\n  " + R.words.join("\n  ") + "\nphrases: " + R.phrase + "\nallowed: " + R.except);
   process.exit(0);
 }
-const q = s => "'" + s.replace(/'/g, "''") + "'";                     // SQL string literal (standard_conforming_strings is on in Supabase)
+/* SQL string literal (standard_conforming_strings is on in Supabase). A $$ inside one (the test word a$$hole) is split into 'a$' || '$hole':
+   the SQL editor and some connectors cut scripts at a bare $$, whatever quotes it sits in */
+const q = s => "'" + s.replace(/'/g, "''").replace(/\$\$/g, () => "$' || '$") + "'";                     // SQL string literal (standard_conforming_strings is on in Supabase)
 for (const s of [...L.PASS, ...L.LINKS, ...L.WORDS]) if (T.problem(s) !== (L.PASS.includes(s) ? null : L.LINKS.includes(s) ? "link" : "word"))
   throw new Error("the page check fails its own test: " + JSON.stringify(s) + " (run node tools/check.js)");
 
@@ -36,7 +38,7 @@ begin;
 
 -- 1. The check itself: null when the text is fine, 'link' or 'word' when it isn't. Same steps as the page's TXT.problem.
 create or replace function private.text_problem(t text, links boolean default true) returns text
-language plpgsql immutable set search_path = '' as $$
+language plpgsql immutable set search_path = '' as $fa$
 declare
   link_re   constant text := ${q(R.link)};
   word_re   constant text := ${q(R.word)};
@@ -54,7 +56,7 @@ begin
   if links and s ~ link_re then return 'link'; end if;
   s := regexp_replace(s, except_re, ' ', 'g');                                  -- pussy willows, cock pheasant and the like
   if s ~ phrase_re then return 'word'; end if;
-  -- whole words, after undoing look-alike characters (sh!t, a$$); runs of single letters (f u c k, s.e.x) are joined and checked too
+  -- whole words, after undoing look-alike characters (sh!t, a$s); runs of single letters (f u c k, s.e.x) are joined and checked too
   foreach tok in array regexp_split_to_array(s, '[^a-z0-9@$!*]+') || array['']::text[] loop
     tok := regexp_replace(tok, '^[!*]+|[!*]+$', '', 'g');
     if tok ~ '[a-z]' then tok := translate(tok, '@$013457!', 'asoieasti'); end if;
@@ -66,11 +68,11 @@ begin
     end if;
   end loop;
   return null;
-end $$;
+end $fa$;
 
 -- 2. One trigger function for every field: refuse with a kind message the site shows, or blank the field, or fall back to "New family".
 create or replace function private.filter_member_text() returns trigger
-language plpgsql security definer set search_path = '' as $$
+language plpgsql security definer set search_path = '' as $fb$
 declare
   col text := tg_argv[0]; links boolean := tg_argv[1] = 'links'; mode text := tg_argv[2];
   val text := to_jsonb(new) ->> col; k text;
@@ -83,13 +85,13 @@ begin
   raise exception using errcode = 'P0001', hint = 'fa_' || k, message = case k
     when 'link' then ${q(T.MSG.link)}
     else ${q(T.MSG.word)} end;
-end $$;
+end $fb$;
 
 revoke all on function private.text_problem(text, boolean) from public, anon, authenticated;
 revoke all on function private.filter_member_text() from public, anon, authenticated;
 
 -- 3. The triggers, and a count of existing rows that wouldn't pass now (left as they are).
-do $$
+do $fc$
 declare c record; tn text; ev text; bad bigint;
 begin
   for c in select * from (values
@@ -107,10 +109,10 @@ ${FIELDS.map(f => "      (" + f.map(q).join(", ") + ")").join(",\n")}
       if bad > 0 then raise notice 'public.%.%: % existing row(s) would not pass now (left as they are)', c.tbl, c.col, bad; end if;
     end if;
   end loop;
-end $$;
+end $fc$;
 
 -- 4. Self-test: real names must pass, links and bad words must not. If any line fails, the whole update is undone.
-do $$
+do $fd$
 declare t text; k text;
 begin
   foreach t in array array[${L.PASS.map(q).join(", ")}]::text[] loop
@@ -124,10 +126,12 @@ begin
   end loop;
   if private.text_problem('see example.com', false) is not null then raise exception 'self-test: words-only mode refused a link'; end if;
   raise notice 'member text filter on: % names pass, % links and % words refused', ${L.PASS.length}, ${L.LINKS.length}, ${L.WORDS.length};
-end $$;
+end $fd$;
 
 commit;
 `;
+/* every block has its own tag ($fa$ … $fd$); a bare $$ anywhere broke this file once */
+if (sql.includes("$$")) throw new Error("023 SQL contains $$: give each block its own $tag$ and keep $$ out of comments and test words");
 const out = path.join(ROOT, "supabase", "023_content_filter.sql");
 fs.writeFileSync(out, sql);
 console.log("wrote " + out + " (" + sql.split("\n").length + " lines, rules " + R.print + ")");

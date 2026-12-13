@@ -73,7 +73,7 @@ repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+De
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 45%/cover`);
 /* a lighter wash over the photo, so the Rockies show through */
-rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent))`, `.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 72%,transparent),color-mix(in srgb,var(--sea) 52%,transparent))`);
+rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sky,var(--sea)) 78%,transparent),color-mix(in srgb,var(--sky,var(--sea)) 78%,transparent))`, `.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 72%,transparent),color-mix(in srgb,var(--sea) 52%,transparent))`);
 /* pink-lilac palette, light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#160f1a);--ink:light-dark(#2b1830,#f3e7f2);--mute:light-dark(#6f5876,#c0a9c3);--line:light-dark(#eedaec,#3a2840);--soft:light-dark(#fbf0f7,#221829);--card:light-dark(#ffffff,#1b1320);--sea:light-dark(#5e3a6e,#2e1c38);--sea2:light-dark(#a8448c,#f2a2d4);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230}`);
 
@@ -117,9 +117,10 @@ rep(`const store={get(k,d){try{const v=localStorage.getItem(k);`, `const store={
 rep(`set(k,v){try{localStorage.setItem(k,JSON.stringify(v))`, `set(k,v){try{localStorage.setItem("rd."+k,JSON.stringify(v))`);
 
 /* ---- database ---- */
-rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";
-const sb=window.supabase?`, `const SB_URL=${JSON.stringify(RD.sbUrl)},SB_KEY=${JSON.stringify(RD.sbKey)};
-const sb=SB_URL&&window.supabase?`);
+rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";`, `const SB_URL=${JSON.stringify(RD.sbUrl)},SB_KEY=${JSON.stringify(RD.sbKey)};`);
+rep(`const sb=window.supabase?`, `const sb=SB_URL&&window.supabase?`);
+/* Alberta has its own database, without the region column that Maine and North Jersey share */
+rep(`const REGION="me";`, `const REGION="";`);
 
 /* ---- starting point: Alberta towns, no ZIP codes ---- */
 rep(`/* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */`, `/* ---------- starting point: any central Alberta town (list in towns.js) ---------- */`);

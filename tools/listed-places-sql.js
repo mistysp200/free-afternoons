@@ -7,7 +7,10 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const REGIONS = { root: "places.js", reddeer: "reddeer/places.js", nnj: "nnj/places.js" };
-const want = process.argv[2] ? [process.argv[2]] : ["root", "reddeer"];
+/* North Jersey shares Maine's database (supabase/025_kinnelon.sql): each of those two files replaces only its own region's rows.
+   Alberta has its own database, with no region column. */
+const REGION = { root: "me", nnj: "nj" }, LABEL = { root: "Maine", nnj: "North Jersey", reddeer: "Alberta" };
+const want = process.argv[2] ? [process.argv[2]] : ["root", "nnj", "reddeer"];
 fs.mkdirSync(path.join(ROOT, "supabase"), { recursive: true });
 for (const r of want) {
   if (!REGIONS[r]) { console.error("Unknown region " + r); process.exit(1); }
@@ -15,10 +18,14 @@ for (const r of want) {
   const names = [...new Set(P.filter(p => !p.gone).map(p => p.n))].sort();
   if (names.length < 50) { console.error(r + ": only " + names.length + " places, refusing"); process.exit(1); }
   const q = s => "'" + s.replace(/'/g, "''") + "'";
-  const sql = `-- Places trips may meet at (${r === "root" ? "Maine" : r}): ${names.length} names from ${REGIONS[r]}.\n` +
-    `-- Replaces the whole list in one go. Trips already posted aren't affected.\n` +
-    `begin;\ndelete from private.listed_places;\ninsert into private.listed_places (name) values\n` +
-    names.map(n => "  (" + q(n) + ")").join(",\n") + ";\ncommit;\n";
+  const rg = REGION[r];
+  const sql = `-- Places trips may meet at (${LABEL[r]}): ${names.length} names from ${REGIONS[r]}.\n` +
+    (rg ? `-- Run in the MAINE project, after update 25. Replaces region '${rg}' only; the other region's list is left alone.\n`
+        : `-- Run in the Alberta project. Replaces the whole list in one go.\n`) +
+    `-- Trips already posted aren't affected.\n` +
+    `begin;\ndelete from private.listed_places${rg ? ` where region = '${rg}'` : ""};\n` +
+    `insert into private.listed_places (${rg ? "region, " : ""}name) values\n` +
+    names.map(n => "  (" + (rg ? `'${rg}', ` : "") + q(n) + ")").join(",\n") + ";\ncommit;\n";
   const out = path.join(ROOT, "supabase", "listed-places-" + (r === "root" ? "maine" : r) + ".sql");
   fs.writeFileSync(out, sql);
   console.log("Wrote " + path.relative(ROOT, out) + " (" + names.length + " places)");

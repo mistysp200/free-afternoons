@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mhPAxjIOCPx9fmKUQITsU+7bZo34N7bywhGSrajXzxk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-oP3CQNH+Lb98tCNgaPgHjPJzK5VoJjQp6E+RR72IDCU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="600+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -21,8 +21,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Free Afternoons">
-<meta name="theme-color" content="#2c2950" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1f1c3c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1f4d38" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#143525" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
    COLOUR "Twilight": indigo-violet band, white ground, spruce green support, goldenrod accent (--gold fills with dark --onGold text; --buoy is the text-safe gold)
    TYPE Archivo 800 display + Inter text
    LAYOUT laptop: planner band, then results | plan-together column; under 1000px: two tabs */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#100f1b);--ink:light-dark(#1d1b33,#e7e5f3);--mute:light-dark(#5d5a78,#a9a5c4);--line:light-dark(#dedbeb,#29263f);--soft:light-dark(#f4f3fa,#17152a);--card:light-dark(#ffffff,#141226);--sea:light-dark(#2c2950,#1f1c3c);--sea2:light-dark(#5a50c0,#a39bf0);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a5a00,#f2c35a);--buoyBg:light-dark(#fbf1da,#2e2511);--gold:#f2b33d;--warn:light-dark(#b3431b,#ff9466);--onGold:#2e1f02}
+:root{color-scheme:light dark;--bg:light-dark(#fbf8ee,#0f1a14);--ink:light-dark(#18291f,#e6efe8);--mute:light-dark(#566a5c,#a6b8ac);--line:light-dark(#e2dcc2,#25382d);--soft:light-dark(#f3efdc,#15241b);--card:light-dark(#fffdf5,#12201a);--sea:light-dark(#1f4d38,#143525);--sky:light-dark(#2f78b8,#1d4a72);--sea2:light-dark(#2f7d52,#8fd3a8);--spruce:light-dark(#245c9a,#8dbcf0);--buoy:light-dark(#8a5a00,#f2c35a);--buoyBg:light-dark(#fbf1da,#2e2511);--gold:#f2b33d;--warn:light-dark(#b3431b,#ff9466);--onGold:#2e1f02}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -154,7 +154,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
 #fromList li[aria-selected=true],#fromList li:hover{background:var(--soft)}
 #fromList li.none{color:var(--mute);font-weight:400;cursor:default}
-.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent)),url(hero-maine.jpg) center 70%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
+.hero{background:linear-gradient(color-mix(in srgb,var(--sky,var(--sea)) 78%,transparent),color-mix(in srgb,var(--sky,var(--sea)) 78%,transparent)),url(hero-maine.jpg) center 70%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
 .hin{max-width:1400px;margin:0 auto}
 .hin>h1{font-size:clamp(28px,3.4vw,40px)}
 .faiths{margin-left:auto;display:flex;flex:none;gap:9px;opacity:.55;color:var(--mute)}
@@ -187,10 +187,10 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .days>:last-child{margin-right:auto}
 .todsel{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:7px 12px;font-size:16px;cursor:pointer;min-height:40px}
 .todsel:disabled{opacity:.5;cursor:default}
-.todsel option{color:#1d1b33;background:#fff}
+.todsel option{color:#18291f;background:#fff}
 .custom{display:flex;gap:6px;align-items:center;font-size:14px}
 .custom select{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;border-radius:8px;padding:6px;font-size:16px}
-.custom select option{color:#1d1b33}
+.custom select option{color:#18291f}
 .fbtn{flex:1;justify-content:center;display:inline-flex;align-items:center;gap:12px;border:0;background:var(--gold);color:var(--onGold);border-radius:12px;padding:8px 18px;min-height:48px;cursor:pointer;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.2);line-height:1.2}
 .fbtn:hover{filter:brightness(1.08)}
 .fbtn svg{width:22px;height:22px;flex:none}
@@ -1614,7 +1614,7 @@ function detHTML(p){
 let TIPS_OK=null,TIPX=null;
 /* Extras (supabase/014_tip_extras.sql): visit month, "Still true?" votes and tip counts. Without them tips still work. */
 async function loadTips(pid,el){if(!sb||!ME||TIPS_OK===false)return;
-  const q=c=>sb.from("place_tips").select(c).eq("place_id",pid).order("created_at",{ascending:false}).limit(40),base="id,user_id,name,body,created_at,hidden_at";
+  const q=c=>inRegion(sb.from("place_tips").select(c)).eq("place_id",pid).order("created_at",{ascending:false}).limit(40),base="id,user_id,name,body,created_at,hidden_at";
   let r=TIPX===false?await q(base):await q(base+",visited");
   if(r.error&&TIPX!==false){TIPX=false;r=await q(base)}else if(!r.error&&TIPX===null)TIPX=true;
   if(r.error){TIPS_OK=false;return}TIPS_OK=true;const list=r.data||[];let votes=[],counts={};
@@ -1641,7 +1641,7 @@ function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide],[data-tipvote]");if(!b||!sb||!ME)return;e.preventDefault();
   const box=b.closest("[data-tips]"),pid=box&&box.dataset.tips;if(!pid)return;let r;
   if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}if(!TXT.ok(ta))return;if(!await agreeFirst())return;b.disabled=true;
-    r=await sb.from("place_tips").insert(visited?{place_id:pid,body,visited}:{place_id:pid,body});b.disabled=false;if(TXT.refused(ta,r.error))return;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Try again soon.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
+    r=await sb.from("place_tips").insert(withRegion(visited?{place_id:pid,body,visited}:{place_id:pid,body}));b.disabled=false;if(TXT.refused(ta,r.error))return;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Try again soon.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
   else if(b.dataset.tipvote){const id=+b.dataset.tipvote,v=b.dataset.v==="1";
     r=b.getAttribute("aria-pressed")==="true"?await sb.from("place_tip_votes").delete().eq("tip_id",id).eq("user_id",ME.id):await sb.from("place_tip_votes").upsert({tip_id:id,still_true:v},{onConflict:"tip_id,user_id"});
     if(r.error)return toast("Couldn't save that. Try again.")}
@@ -1824,6 +1824,10 @@ function lowTides(ds){if(!TIDES||!TIDES.length)return null;const d=parseYmd(ds),
 /* ---------- social (sample data, this browser only) ---------- */
 /* trips, who's going and chat live in Supabase. The publishable key is meant to be public: the database's own rules decide who sees what. */
 const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";
+/* North Jersey shares this database (supabase/025): trips, tips and trip notices carry a region, and each site reads and writes only its own.
+   Alberta has its own database without regions: its build sets this to "". */
+const REGION="me";
+const inRegion=q=>REGION?q.eq("region",REGION):q,withRegion=o=>REGION?Object.assign({},o,{region:REGION}):o,myNotices=q=>REGION?q.or("region.is.null,region.eq."+REGION):q,regArgs=o=>REGION?Object.assign({},o,{reg:REGION}):o;
 const sb=window.supabase?window.supabase.createClient(SB_URL,SB_KEY):null;
 let ME=null,AUTH_READY=false,TRIPS_ERR=false,AFTER_SIGNIN=null;
 const PID_BY_NAME={...SAMENAME,...Object.fromEntries(PLACES.map(p=>[p.n,p.id]))};
@@ -1881,8 +1885,8 @@ function openCountText(){
     return`<p class="pempty"><b>${l.length} open trip${l.length===1?"":"s"}</b> ${openWhere()} in the next two weeks. Sign in to see who's going and join in.</p>`+l.slice(0,6).map(openRow).join("")+(l.length>6?`<p class="pempty">and ${l.length-6} more</p>`:"")}
   return`<p class="pempty">${OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${openWhere()} this week. Sign in to see where and join in.`:"Sign in to see trips near you and plan your own."}</p>`}
 async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
-  const pv=await sb.rpc("open_trips_preview",{places:names,days:14});if(ME||key!==OPENKEY)return;
-  if(!pv.error){OPENL=pv.data||[]}else{OPENL=null;const{data,error}=await sb.rpc("open_trip_count",{places:names,days:7});if(ME||key!==OPENKEY)return;OPENN=error?null:data}
+  const pv=await sb.rpc("open_trips_preview",regArgs({places:names,days:14}));if(ME||key!==OPENKEY)return;
+  if(!pv.error){OPENL=pv.data||[]}else{OPENL=null;const{data,error}=await sb.rpc("open_trip_count",regArgs({places:names,days:7}));if(ME||key!==OPENKEY)return;OPENN=error?null:data}
   const el=$("#openCount");if(el)el.innerHTML=openCountText()}
 function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
   if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Trips</h3><p class="howto">Join a trip another family has posted. To plan your own, open any place.</p><div id="openCount">${openCountText()}</div><button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
@@ -1989,7 +1993,7 @@ let LOADSEQ=0,TRIPSIG="";
 let ORG=false,ORGFOR=null,TEAM_OK=false;
 let SERIES_OK=true,END_OK=true,FOLLOW=new Set();
 const TRIPCOLS="id,place_name,trip_date,trip_time,note,visibility,ages,host_id,created_at,hidden_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles(display_name))";
-const tripQuery=since=>sb.from("trips").select(TRIPCOLS+(SERIES_OK?",series_id,repeat_rule":"")+(END_OK?",end_time":"")).gte("trip_date",since).order("trip_date").limit(1000);
+const tripQuery=since=>inRegion(sb.from("trips").select(TRIPCOLS+(SERIES_OK?",series_id,repeat_rule":"")+(END_OK?",end_time":""))).gte("trip_date",since).order("trip_date").limit(1000);
 async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;if(ORGFOR!==me){ORGFOR=me;const o=await sb.rpc("am_i_organizer");ORG=!o.error&&o.data===true;TEAM_OK=false;if(ORG){const t=await sb.from("team_notes").select("id",{head:true,count:"exact"});TEAM_OK=!t.error}}
   const since=ymd(addDays(today(),-30));
   let[{data,error},cr]=await Promise.all([tripQuery(since),sb.rpc("trip_going_counts",{since})]);
@@ -2015,15 +2019,15 @@ async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;if(OR
 document.addEventListener("click",e=>{if(e.target.closest("[data-signin]"))askSignIn();else if(e.target.closest("[data-tripsretry]"))loadTrips()});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){loadTrips();loadNotifs()}});
 /* ---------- notifications stored for you in the database (the database writes them when a trip you're going on is cancelled) ---------- */
-async function loadNotifs(){if(!sb||!ME)return;const me=ME.id,{data,error}=await sb.from("notifications").select("id,kind,place_name,trip_date,trip_time,actor_id,actor_name,trip_id,created_at,read_at").order("created_at",{ascending:false}).limit(30);
+async function loadNotifs(){if(!sb||!ME)return;const me=ME.id,{data,error}=await myNotices(sb.from("notifications").select("id,kind,place_name,trip_date,trip_time,actor_id,actor_name,trip_id,created_at,read_at")).order("created_at",{ascending:false}).limit(30);
   if(error||!ME||ME.id!==me)return;NOTIFS=data;renderBell()}
-async function markNotifsRead(){if(!sb||!ME||!NOTIFS.some(x=>!x.read_at))return;const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).eq("user_id",ME.id).is("read_at",null);
+async function markNotifsRead(){if(!sb||!ME||!NOTIFS.some(x=>!x.read_at))return;const at=new Date().toISOString(),{error}=await myNotices(sb.from("notifications").update({read_at:at}).eq("user_id",ME.id).is("read_at",null));
   if(!error){NOTIFS.forEach(x=>{if(!x.read_at)x.read_at=at});renderBell()}}
 /* opening a trip clears its "joined" and chat notices */
 async function markTripNotes(id){const un=NOTIFS.filter(x=>x.trip_id===id&&!x.read_at&&(x.kind==="trip_joined"||x.kind==="trip_message"||x.kind==="chat_report"));if(!un.length||!sb||!ME)return;
   const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).in("id",un.map(x=>x.id));if(!error){un.forEach(x=>{x.read_at=at});renderBell()}}
 function dropNotifSub(){if(NOTIFSUB&&sb)sb.removeChannel(NOTIFSUB);NOTIFSUB=null}
-function subNotifs(){dropNotifSub();pushResave();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id;
+function subNotifs(){dropNotifSub();pushResave();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id;if(REGION&&n.region&&n.region!==REGION)return;
     if(!(here&&n.kind==="trip_message"))toast({friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name,trip_joined:n.actor_name+" is going to your trip at "+n.place_name,trip_message:n.actor_name+" posted in the chat for "+n.place_name,chat_report:"A message was reported in the chat for "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
     await loadNotifs();if(here)markTripNotes(TRIP);if(n.kind!=="trip_cancelled")await loadFriends();loadTrips();if(!$("#npanel").hidden)openBell()}).subscribe()}
 async function joinTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr)return;if(!ME)return askSignIn();
@@ -2468,7 +2472,7 @@ async function topUpSeries(){if(TOPPING||!SERIES_OK||!ME)return;const t0=ymd(tod
     if(!fut.length||fut.length>=Math.ceil(want/2)||TOPPED.has(sid))continue;TOPPED.add(sid);
     const last=l[l.length-1],p=placeOf(last.pid);if(!p)continue;
     nextDates(last.rule,parseYmd(last.date),want-fut.length,nthOf(parseYmd(l[0].date))).forEach(d=>rows.push({place_name:p.n,trip_date:ymd(d),trip_time:last.time,...(END_OK&&last.end?{end_time:last.end}:{}),note:last.note,visibility:last.vis,ages:last.ages,series_id:sid,repeat_rule:last.rule}))}
-  if(!rows.length)return;TOPPING=true;const{error}=await sb.from("trips").insert(rows);TOPPING=false;if(!error)loadTrips()}
+  if(!rows.length)return;TOPPING=true;const{error}=await sb.from("trips").insert(rows.map(withRegion));TOPPING=false;if(!error)loadTrips()}
 async function followSeries(sid){if(!ME)return askSignIn();
   const r=await sb.from("series_follows").insert({series_id:sid});if(r.error&&r.error.code!=="23505")return toast(sbError(r.error,"That didn't work. Try again."));
   const t0=ymd(today()),rows=S.trips.filter(x=>x.series===sid&&x.date>=t0&&!x.going.includes("You")).map(x=>({trip_id:x.id}));
@@ -2518,7 +2522,7 @@ $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)ret
   btn.disabled=true;const rep=SERIES_OK?$("#plRep").value:"",base={place_name:p.n,trip_time:time,...(end?{end_time:end}:{}),note:$("#plNote").value.trim(),visibility:FR_OK?planVis():"all",ages:planAges()};
   let rows=[Object.assign({trip_date:date},base)];
   if(rep){const sid=crypto.randomUUID(),d0=parseYmd(date);rows=[d0].concat(nextDates(rep,d0,REP_AHEAD[rep]-1)).map(d=>Object.assign({trip_date:ymd(d),series_id:sid,repeat_rule:rep},base))}
-  const res=await sb.from("trips").insert(rows).select("id,trip_date");btn.disabled=false;
+  const res=await sb.from("trips").insert(rows.map(withRegion)).select("id,trip_date");btn.disabled=false;
   const error=res.error,data=res.data&&res.data.slice().sort((a,b)=>a.trip_date.localeCompare(b.trip_date))[0];
   if(TXT.refused($("#plNote"),error))return;if(error)return toast(sbError(error,"Trip didn't post. Try again."));
   const who=base.visibility==="friends"?planWhoIds():[];let invited=0;
