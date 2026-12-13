@@ -77,9 +77,6 @@ rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting
   shareLink("Free Afternoons: adventures around Maine"`,
   `url="https://freeafternoons.org/nnj/",text="Free Afternoons: adventures waiting all over North Jersey, and friends to go with.";
   shareLink("Free Afternoons: adventures around North Jersey"`);
-rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: ${MENP} places in Maine for homeschool field trips and family adventures,`,
-  `shareLink("Free Afternoons: adventures around North Jersey","Free Afternoons: ${NP} places around North Jersey for family adventures,`);
-rep(`Free Afternoons is brand new and will get better with more users.`, `Free Afternoons is brand new to North Jersey and will get better with more families using it.`);
 rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (North Jersey) suggestion: "`);
 
 /* ---- places across state lines, drive speeds, no tides ---- */

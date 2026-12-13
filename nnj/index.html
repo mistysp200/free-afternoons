@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-D+Je7+sLCJQExuunSr8dUmpX3/ynwrGUZ3ZdYK3uhns=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BgquK2BDmCVNIM6mqcVD+17e7ZBXI6MAnFwj70TrdTM=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
@@ -713,7 +713,6 @@ body.giftopen{overflow:hidden}
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
 <div class="banner" id="betaBanner" hidden><span>Hello! If you have stumbled onto this website, I hope you enjoy it! It's brand new, so please do share it with friends, and <a href="#contact">send me suggestions or corrections</a> anytime. Your patience is appreciated&nbsp;:)</span><button type="button" class="bx" id="betaX" aria-label="Hide this message">×</button></div>
-<div class="banner" id="banner" hidden><span>Free Afternoons is brand new to North Jersey and will get better with more families using it. Please share it with everyone you know!</span><button type="button" class="btn sm" id="bannerShare">Share it</button><button type="button" class="bx" id="bannerX" aria-label="Hide this message">×</button></div>
 
 <section class="hero">
   <div class="hin">
@@ -2441,13 +2440,8 @@ async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr
   if(m[2]&&m[2]!==MYCODE&&!S.trips.some(x=>x.id===m[1])){if(!await addByLink(m[2]," to see this trip"))return;await loadTrips()}
   openTrip(m[1])}
 window.addEventListener("hashchange",tripFromHash);
-{let v=store.get("fa.visits.v1",0);try{if(!sessionStorage.getItem("fa.sess")){sessionStorage.setItem("fa.sess","1");v++;store.set("fa.visits.v1",v)}}catch(e){}
-  const beta=!store.get("fa.beta.v1",false);$("#betaBanner").hidden=!beta;
-  /* the beta note comes first; the "share it" banner waits until it's dismissed */
-  $("#banner").hidden=beta||v<2||!!store.get("fa.banner.v1",false)}
-$("#betaX").addEventListener("click",()=>{$("#betaBanner").hidden=true;store.set("fa.beta.v1",true);if((store.get("fa.visits.v1",0)>=2)&&!store.get("fa.banner.v1",false))$("#banner").hidden=false});
-$("#bannerX").addEventListener("click",()=>{$("#banner").hidden=true;store.set("fa.banner.v1",true)});
-$("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: adventures around North Jersey","Free Afternoons: 150+ places around North Jersey for family adventures, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend."));
+{const beta=!store.get("fa.beta.v1",false);$("#betaBanner").hidden=!beta}
+$("#betaX").addEventListener("click",()=>{$("#betaBanner").hidden=true;store.set("fa.beta.v1",true)});
 /* ---------- organizer tools (shown only to the organizer; the database checks too) ---------- */
 const orgCtl=x=>`<div class="tsec orgc"><h3>Organizer</h3><p class="note" style="margin:0 0 10px">${x.hidden?"This trip is hidden from everyone except organizers.":"Hide this trip from everyone, remove someone with the × beside their name, or delete a chat message."}</p><button type="button" class="btn" data-orghide="${x.id}" data-h="${x.hidden?0:1}">${x.hidden?"Show this trip again":"Hide this trip"}</button></div>`;
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-orghide]");if(!b||!ORG)return;const hide=b.dataset.h==="1";

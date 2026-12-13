@@ -24,11 +24,11 @@ const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
 const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.filter(p=>!p.same).length").call(c); return c.n })();
 const NP = Math.floor(nPlaces / 50) * 50 + "+"; /* rounded down to the fifty (Maine rounds to the hundred) */
 
-/* Maine's place count ("500+") in the page's six spots follows places.js, rounded down to the hundred */
+/* Maine's place count ("500+") in the page's five spots follows places.js, rounded down to the hundred */
 const meSrc = fs.readFileSync(path.join(ROOT, "places.js"), "utf8");
 const meN = (() => { const c = {}; new Function(meSrc + ";this.n=PLACES.filter(p=>!p.same&&!p.gone).length").call(c); return c.n })();
 const MENP = Math.floor(meN / 100) * 100 + "+";
-const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\+((?:<\/span>)? places)/g, 6];
+const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\+((?:<\/span>)? places)/g, 5];
 {
   const f = path.join(ROOT, "index.html"), orig = fs.readFileSync(f, "utf8");
   const hits = (orig.match(ME_COUNT[0]) || []).length;
@@ -100,10 +100,6 @@ rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting
   shareLink("Free Afternoons: adventures around Maine"`,
   `url="https://freeafternoons.org/reddeer/",text="Free Afternoons: adventures waiting all around Red Deer, and friends to go with.";
   shareLink("Free Afternoons: adventures around central Alberta"`);
-rep(`shareLink("Free Afternoons: adventures around Maine","Free Afternoons: ${MENP} places in Maine for homeschool field trips and family adventures,`,
-  `shareLink("Free Afternoons: adventures around central Alberta","Free Afternoons: ${NP} places around Red Deer for home-ed field trips and family adventures,`);
-rep(`Free Afternoons is brand new and will get better with more users. Please share it with everyone you know!`,
-  `Free Afternoons is brand new to central Alberta and will get better with more families using it. Please share it with everyone you know!` + (RD.contact ? ` Thanks, ${RD.contact}` : ""));
 rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (Central Alberta) suggestion: "`);
 
 /* ---- units, time zone, tides ---- */
