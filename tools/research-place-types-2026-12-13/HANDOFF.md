@@ -7,8 +7,14 @@ checklist of kinds; it stays in the repo). Start with `node tools/upkeep.js`. Op
 Read `REPORT.md` in the research folder first: it explains why these kinds were missed and what this pass did and didn't reach.
 
 ## 1. Add the places (all three sites)
-Files: `maine-south-places.json` + `maine-north-places.json` (21) → places.js; `reddeer-places.json` (26) → reddeer/places.js;
-`nnj-fun-places.json` + `nnj-base-places.json` (45) → nnj/places.js.
+Files (150 places in all; a cloud dry run added every one with no errors):
+- places.js (48): `maine-south-places.json`, `maine-north-places.json`, `maine-pass2-places.json`, `minigolf-places.json`, `named-places.json`
+  (includes Moose Mountain Adventure Park in Richmond and the Kenneth E. Stoddard Shell Museum).
+- reddeer/places.js (47): `reddeer-places.json`, `reddeer-pass2-places.json`.
+- nnj/places.js (55): `nnj-fun-places.json`, `nnj-base-places.json`, `nnj-pass2-places.json`.
+- Records with `verify` in `f` were read on their own site but are missing a detail (named in `_note`): fill it from the site or keep the flag.
+- Drop places whose domain now shows something else (pass 2 found rockinhorsemaine.com and All Play Belfast now show gambling sites; they
+  were not added). Check Escape Room Brunswick's contact page the same way before adding it.
 - **Geocode first.** Every record has `ll: null` and an `_addr` (geocoding was blocked from the cloud). Look each up (Nominatim),
   fill `ll` to 4 decimals, check it lands in the right town. add-places.js drops `_addr`, `_kind` and `_note`.
 - **Read every `_note`** and fix, drop or recheck on the place's own site. Watch for: addresses marked "from general knowledge"
@@ -16,11 +22,11 @@ Files: `maine-south-places.json` + `maine-north-places.json` (21) → places.js;
   Lakes, Family Time Dine & Play Auburn reopening, Treehouse Indoor Playground x3, Sky Zone Wayne vs. Pine Brook); Turtle Back Zoo prices
   read from an old copy; winter tubing parks with no 2026-27 opening date yet (Hermon, Sugarloaf, Bigrock, Mountain Creek, WinSport).
 - Where a price isn't stated, leave `kc`/`ac` out (never 0 unless it's free). Use "Check the website for prices" in `ct` if needed.
-- A dry run in the cloud added all 92 with no errors. Then `node tools/build-drive.js` and the region builds.
+- Then `node tools/build-drive.js` and the region builds.
 - Duplicate check: SEA LIFE and LEGOLAND are both inside American Dream; keep both as separate places, same `pk` address.
 
 ## 2. Discounts on listings (Opus) — ask Ryan before building if anything below is a new direction
-Files: `discounts-maine.json` (32), `discounts-reddeer.json` (33), `discounts-nnj.json` (28). Each has `venues` (place names; most match
+Files: `discounts-maine.json` (32), `discounts-reddeer.json` (33), `discounts-nnj.json` (28), `discounts-pass2.json` (33, with a `region` field; where it covers the same program as pass 1, e.g. Museums for All, pass 2 wins). Each has `venues` (place names; most match
 listed places exactly), a card `line`, `who`, `how`, `dates`, `src`.
 - Add an optional place field `dc`: an array of `[line, kind, url, until]` (`until` "YYYY-MM-DD" or ""). Write each program's line onto
   every listed venue it names. Skip venue names that aren't on the site yet (list them in the summary).
@@ -33,6 +39,16 @@ listed places exactly), a card `line`, `who`, `how`, `dates`, `src`.
 - Don't add programs whose `_note` says the terms or dates aren't confirmed for 2027 as dated events; keep them as `dc` lines without dates
   only if the program itself is ongoing (e.g. Slugger's Reading Challenge returns each summer).
 
+## 2b. Birthday parties and pavilions (Ryan asked for this)
+Files: `party-tags-A.json`, `party-tags-B.json` (records: region, n, party hosts|pavilion|both, line, url), `_party`/`_party_url` on
+`minigolf-places.json` records, and `pavilion-systems.md` (which park agencies rent shelters, and how).
+- Add two `f` flags, `party` (the place hosts birthday parties) and `pavilion` (a shelter or pavilion can be reserved), and a field
+  `pty` = `[line, url]` shown in the detail view ("Birthday party packages from $249" / "Picnic pavilion you can reserve").
+- Add a "Birthday parties" filter chip that shows both, with the card saying which: "Hosts parties" or "Pavilion rental".
+- Only tag from these files; they are all from each place's own site (some from an own-site search result; `_note` says so: open the page once).
+- Tagging is partial: 63 places checked of about 700 candidates (`party-candidates.txt`, not-reached lists in `party-tags-A.md` and `-B.md`).
+  The next cloud pass continues it; the PC session applies what exists.
+
 ## 3. Source maps and the checklist
 Add a "Kinds coverage" table to tools/sources-maine.md, sources-reddeer.md and sources-nnj.md from the `*-report.md` files:
 each kind from tools/place-types.md, how many places, and what's still to check. Fold the unconfirmed candidates in as the to-do list.
@@ -41,8 +57,10 @@ each kind from tools/place-types.md, how many places, and what's still to check.
 `node tools/check.js`. Ryan asked for this work, so publish to main once it says All clear, then tell him what went live
 (counts per site, and the deal line on a sample card). Spot-check an indoor play place and a deal line on a phone.
 
-## Still to research (second pass, cloud)
-This pass ran out of search and fetch limits about a third of the way through. The `*-report.md` files list the kinds and towns not reached:
+## Still to research (third pass, cloud)
+Both passes ran into the shared search and fetch limits. The `*-report.md` files list the kinds and towns not reached. Also left:
+mini golf in Alberta and North Jersey (`minigolf-report.md`), 20 places named in listings (`named-shortlist.md`, incl. Statue of Liberty /
+Ellis Island for NNJ), party tags for ~640 places, pavilion pages for Alberta Parks, Parks Canada, Edmonton, Red Deer and Maine towns. Earlier list:
 Maine candlepin bowling, rinks, climbing, mini golf, horseback, Lewiston/Augusta/Waterville fun centers; Alberta Calgary and Edmonton
 arcades, escape rooms, go-karts, library passes, team reading programs; North Jersey rinks, ski hills, farms, playgrounds, go-karts,
 ropes courses, Mountain Creek and American Dream deals.

@@ -1,0 +1,310 @@
+# Party and pavilion tags, list A (checked 2026-12-13)
+
+Tagged in party-tags-A.json: 32 places (31 hosts, 1 both, 0 pavilion only).
+Checked with no party or pavilion offer found: 15. Not reached: 283.
+
+Stopped because the shared WebSearch limit (200 per turn) and the shared WebFetch limit (400 per hour) both ran out, after about 31 searches and 35 fetches by this agent. Many records came from a search result URL on the place's own domain without a fetch; those say so in _note.
+
+## Checked, no party or pavilion offer found
+
+- maine | New Hermon Mountain Tubing Park | homepage fetched: no party or group rental mentioned (only an Events page)
+- maine | Bigrock Mountain | homepage fetched: no party or lodge rental mentioned
+- maine | Wild Acadia FunZone and Water Park | wildacadia.com homepage fetched: no party or pavilion mentioned (deeper pages not checked)
+- maine | Pirate's Cove Adventure Golf, Bar Harbor | search of own site: no party page found
+- maine | Bangor Pre-School Playtime (Open Gym) | search of city site: no party or pavilion offer for this program
+- maine | Sugarloaf Sports & Fitness Center (indoor pool) | search: only a general 'private events' page on sugarloaf.com, no kids' birthday offer
+- maine | Sugarloaf Snow Tubing | same as above
+- maine | Aquaboggan Water Park | homepage fetched: group sales for 25+ and cabana rentals, no birthday packages or pavilion rental stated
+- maine | Pirate's Cove Adventure Golf, Old Orchard Beach | location page fetched: no party offer (chain homepage only mentions birthday groups in general terms)
+- maine | Roy's All Steak Hamburgers and Golf Center | homepage fetched: no party mention
+- maine | It at Portland Adventure Ropes Course (Jordan's Furniture) | location page fetched: no party offer
+- maine | Carousel Horse Farm | homepage fetched: no birthday party offer (hayride picnic dinner add-on only)
+- maine | Palace Playland | homepage fetched: only a general Groups page, no birthday or pavilion offer stated
+- maine | Funtown Splashtown USA | homepage fetched: group rates, outings and a Rentals page, no birthday or pavilion offer stated (closed for 2026 season)
+- maine | The Escape Room Portland | site search: team-building page only, no birthday party offer
+
+## Not reached (in list order; resume from the top)
+
+- maine | Martel's Ice Cream and Mini Golf | Saco
+- maine | Cardinal Cove Mini Golf Center | Rockport
+- reddeer | Wilson Climbing Centre (University of Alberta) | Edmonton
+- reddeer | Rock Jungle Boulders | Edmonton
+- reddeer | PowerPlay Southcentre | Calgary
+- reddeer | Cochrane Lanes | Cochrane
+- reddeer | Lakeside Go-Karts and Mini Golf | Sylvan Lake
+- reddeer | Xzone | Sylvan Lake
+- reddeer | Ed's Bowling (West Edmonton Mall) | Edmonton
+- reddeer | Children's Makerspace at Stanley A. Milner Library | Edmonton
+- reddeer | Rothney Astrophysical Observatory Space Nights | Foothills County (near Priddis)
+- reddeer | Boundary Ranch | Kananaskis
+- reddeer | Next of Kiln Pottery Painting Studio | Sylvan Lake
+- reddeer | Jollyland Kidzpark | Red Deer
+- reddeer | Drop 'n' Hop Play Cafe | Sylvan Lake
+- reddeer | Trailhead Climbing (and Fun Zone) | Red Deer County
+- reddeer | Color Me Mine Red Deer | Red Deer
+- reddeer | Paint of Interest | Red Deer
+- reddeer | Boardwalk Entertainment Centre | Red Deer
+- reddeer | Boardwalk Raceway indoor go-karts | Red Deer
+- reddeer | Heritage Lanes | Red Deer
+- reddeer | Lockdown Escape Rooms Red Deer South | Red Deer
+- reddeer | Calaway Park | Calgary
+- reddeer | WinSport Servus Tube Park and ski hill (Canada Olympic Park) | Calgary
+- reddeer | Snow Valley Ski Club | Edmonton
+- reddeer | Rabbit Hill Snow Resort | Leduc County
+- reddeer | Galaxyland (West Edmonton Mall) | Edmonton
+- reddeer | Flying Squirrel North Calgary | Calgary
+- reddeer | Treehouse Indoor Playground Red Deer | Red Deer
+- reddeer | Treehouse Indoor Playground Edmonton South | Edmonton
+- reddeer | Treehouse Indoor Playground Calgary North | Calgary
+- reddeer | Fun Park Canada North Edmonton | Edmonton
+- reddeer | Fun Park Canada South Edmonton | Edmonton
+- reddeer | Fitset Ninja Calgary open gym | Calgary
+- reddeer | Fitset Ninja Edmonton open gym | Edmonton
+- reddeer | Bolder Climbing Community | Calgary
+- reddeer | The Millennium Lanes | Okotoks
+- reddeer | Snow Valley Aerial Park | Edmonton
+- reddeer | Dragon's Tale Blacklight Mini-Golf (West Edmonton Mall) | Edmonton
+- nnj | Laurelwood Arboretum | Wayne
+- nnj | Weis Center for Education, Arts & Recreation | Ringwood
+- nnj | Lorrimer Sanctuary (NJ Audubon) | Franklin Lakes
+- nnj | The Raptor Trust | Millington
+- nnj | Bergen County Zoo (Van Saun County Park) | Paramus
+- nnj | Turtle Back Zoo | West Orange
+- nnj | Space Farms Zoo and Museum | Sussex
+- nnj | Liberty Science Center | Jersey City
+- nnj | Reeves-Reed Arboretum | Summit
+- nnj | Presby Memorial Iris Gardens | Upper Montclair
+- nnj | Greenwood Gardens | Short Hills
+- nnj | Essex County Environmental Center | Roseland
+- nnj | Willowwood Arboretum | Chester Township
+- nnj | SEA LIFE New Jersey Aquarium at American Dream | East Rutherford
+- nnj | Bronx Zoo | Bronx
+- nnj | Raritan Valley Community College Planetarium | Branchburg
+- nnj | Kinnelon Public Library | Kinnelon
+- nnj | Butler Public Library | Butler
+- nnj | Pequannock Township Public Library | Pompton Plains
+- nnj | Montville Township Public Library | Montville
+- nnj | Denville Free Public Library | Denville
+- nnj | Wayne Public Library | Wayne
+- nnj | Kiddie Dome | Butler
+- nnj | Mamas Play | Succasunna
+- nnj | Huckleberry Play | Morris Plains
+- nnj | The Little Sandbox Club | Wayne
+- nnj | Urban Air Adventure Park Parsippany | Parsippany
+- nnj | Sky Zone Wayne | Wayne
+- nnj | Xtreme Energy Rockaway | Rockaway
+- nnj | New Jersey Rock Gym | Fairfield
+- nnj | Gravity Vault Montclair | Montclair
+- nnj | Holiday Bowl | Oakland
+- nnj | Rockaway Lanes | Rockaway
+- nnj | T-Bowl | Wayne
+- nnj | Boonton Lanes | Boonton
+- nnj | Sparta Lanes | Sparta
+- nnj | The Funplex East Hanover | East Hanover
+- nnj | Monster Mini Golf Fairfield | Fairfield
+- nnj | Monster Mini Golf Paramus | Paramus
+- nnj | Mountain Creek Snow Tubing | Vernon
+- nnj | LEGOLAND Discovery Center New Jersey | East Rutherford
+- nnj | Tac Ops Tactical Laser Tag Fairfield | Fairfield
+- nnj | Escape Room NJ Pompton Lakes | Pompton Lakes
+- nnj | The Land of Make Believe | Hope
+- nnj | Wild West City | Stanhope
+- nnj | Pompton Lakes Public Library | Pompton Lakes
+- nnj | West Milford Township Library | West Milford
+- nnj | Morris County Library | Whippany
+- nnj | Ice Vault Arena | Wayne
+- nnj | Essex County Codey Arena | West Orange
+- nnj | Campgaw Mountain Snow Tubing | Mahwah
+- nnj | TreEscape Aerial Adventure Park | Vernon
+- nnj | Brookhollow's Barnyard | Boonton Township
+- nnj | Alstede Farms | Chester
+- nnj | K1 Speed Totowa | Totowa
+- maine | Maine Wildlife Park | Gray
+- maine | Sabattus Disc Golf (Owl course) | Sabattus
+- maine | Brunswick Mall Ice Rink | Brunswick
+- maine | Goddard's Pond | Bath
+- maine | Lishness Hockey Rink | Brunswick
+- maine | Orland H. Blake Skating Pond | Yarmouth
+- maine | Thomas College Ice Vault | Hallowell
+- maine | Portland Pottery | Portland
+- maine | Happy Wheels Skate Center | Westbrook
+- maine | Midcoast Fencing | Topsham
+- maine | Firehouse Tumbling & Cheer | Topsham
+- maine | Orono Trampoline Park | Orono
+- maine | EVO Rock + Fitness | Portland
+- maine | Salt Pump Climbing Co. | Scarborough
+- maine | Bath Area Family YMCA | Bath
+- maine | Alfond Youth & Community Center | Waterville
+- maine | Midcoast Recreation Center | Rockport
+- maine | Lost Valley Ski Area | Auburn
+- maine | Black Mountain of Maine | Rumford
+- maine | Mt. Abram Ski Area | Greenwood
+- maine | Camden Snow Bowl | Camden
+- maine | Titcomb Mountain | Farmington
+- maine | Pleasant Mountain | Bridgton
+- maine | Sunday River | Newry
+- maine | Quarry Road Trails | Waterville
+- maine | Harris Farm XC Ski Center | Dayton
+- maine | Carter's XC Ski Center | Bethel
+- maine | Maine Warrior Gym | South Portland
+- maine | The Pitch Indoor Sports Center | Warren
+- maine | Sofive Saco | Saco
+- maine | Big 20 Bowling Center | Scarborough
+- maine | Interstate Bowling Center | Hallowell
+- maine | Dolphin Mini Golf | Boothbay
+- maine | York's Wild Kingdom | York
+- maine | Center for Wildlife | Cape Neddick
+- maine | Peace Ridge Sanctuary | Brooks
+- maine | Craig Brook National Fish Hatchery | Orland
+- maine | Maine State Society for the Protection of Animals | Windham
+- maine | Lucky Catch Lobstering Cruises | Portland
+- maine | Lulu Lobster Boat Ride | Bar Harbor
+- maine | Cap'n Fish's Cruises | Boothbay Harbor
+- maine | Hardy Boat Puffin & Seal Cruises | New Harbor
+- maine | Sawyer Arena | Bangor
+- maine | William B. Troubh Ice Arena | Portland
+- maine | Lee Twombly Pond (Family Ice Center) | Falmouth
+- maine | USM Ice Arena | Gorham
+- maine | Penobscot Ice Arena | Brewer
+- maine | Rollodrome | Auburn
+- maine | Urban Air Trampoline & Adventure Park | South Portland
+- maine | Penobscot Bay YMCA | Rockport
+- maine | Skowhegan Community Center (Homeschool Meet & Greet) | Skowhegan
+- maine | Maine Academy of Gymnastics | Westbrook
+- maine | Maine Solar System Model | Presque Isle
+- maine | Fort Kent Outdoor Center | Fort Kent
+- maine | Penobscot River Trails | Grindstone (near Medway)
+- maine | Rangeley Lakes Trails Center | Rangeley
+- maine | Brunswick Rec Center & MARC | Brunswick
+- maine | Buker Community Center | Augusta
+- reddeer | Bower Ponds skating pond | Red Deer
+- reddeer | Setters Place Ice Oval (Great Chief Park) | Red Deer
+- reddeer | Heritage Ranch sleigh, wagon & pony rides | Red Deer
+- reddeer | City Hall Park | Red Deer
+- reddeer | Collicutt Centre climbing walls | Red Deer
+- reddeer | Servus Arena free skate | Red Deer
+- reddeer | Canyon Ski Resort | Red Deer County
+- reddeer | Lacombe Public Skating (Gary Moe Auto Group Sportsplex) | Lacombe
+- reddeer | Mirror Lake Outdoor Skating | Camrose
+- reddeer | Skating on Sylvan Lake | Sylvan Lake
+- reddeer | Medicine River Wildlife Centre | Spruce View
+- reddeer | Rocky Regional Recreation Centre (public skating) | Rocky Mountain House
+- reddeer | Rocky Mountain House outdoor oval & rink | Rocky Mountain House
+- reddeer | Sundre Arena (public skating) | Sundre
+- reddeer | World's Largest Dinosaur | Drumheller
+- reddeer | Discovery Wildlife Park | Innisfail
+- reddeer | Innisfail Twin Arena – Public Skating | Innisfail
+- reddeer | Innisfail Outdoor Rinks | Innisfail
+- reddeer | Penhold Regional Multiplex – Public Skating | Penhold
+- reddeer | Olds Sportsplex – Public Skating | Olds
+- reddeer | Centennial Park Outdoor Rink | Olds
+- reddeer | Wilder Institute/Calgary Zoo | Calgary
+- reddeer | Edmonton Valley Zoo | Edmonton
+- reddeer | Alberta Prairie Railway Excursions | Stettler
+- reddeer | Victoria Park Disc Golf | Red Deer
+- reddeer | Sylvan Lake Disc Golf Course | Sylvan Lake
+- reddeer | Hartman Green Disc Golf | Olds
+- reddeer | Riverside Rotary Park Disc Golf | Ponoka
+- reddeer | Millennium Place | Sherwood Park
+- maine | Crystal Spring Farm | Brunswick
+- maine | Viles Arboretum | Augusta
+- maine | Wolfe's Neck Center | Freeport
+- maine | Range Pond State Park | Poland
+- maine | Coastal Maine Botanical Gardens | Boothbay
+- maine | Pineland Farms | New Gloucester
+- maine | Coffin Pond | Brunswick
+- maine | Deering Oaks Park Playground | Portland
+- maine | Fort Williams Park | Cape Elizabeth
+- maine | White's Beach & Campground | Brunswick
+- maine | Swan Lake State Park | Swanville
+- maine | Lake St. George State Park | Liberty
+- maine | Damariscotta Lake State Park | Jefferson
+- maine | Peaks-Kenny State Park | Dover-Foxcroft
+- maine | Echo Lake Beach (Acadia) | Mount Desert Island
+- maine | Smiling Hill Farm Barnyard | Westbrook
+- maine | Pumpkin Vine Family Farm | Somerville
+- maine | Goldfish Swim School Portland | Portland
+- maine | Smiling Hill Farm | Westbrook
+- maine | Treworgy Family Orchards | Levant
+- maine | Wiscasset Community Center | Wiscasset
+- maine | Lewiston Memorial Armory (Tot Time Open Gym) | Lewiston
+- maine | Children's Museum of Aroostook County | Caribou
+- maine | Lake George Regional Park | Canaan
+- maine | Winslow Park | Freeport
+- maine | Step Falls | Newry
+- maine | Barrett's Cove Beach | Camden
+- maine | Willard Beach | South Portland
+- maine | Pemaquid Beach Park | Bristol
+- maine | The Swimming Hole at Bristol Mills | Bristol
+- maine | Lake Grove Park | Auburn
+- maine | Woodbury Pond Park | Litchfield
+- maine | Stover's Point Preserve | Harpswell
+- maine | Lake Wood | Bar Harbor
+- maine | Rangeley Lake State Park | Rangeley
+- maine | Lily Bay State Park | Greenville
+- maine | Peacock Beach | Richmond
+- maine | Schoodic Beach at Donnell Pond | Franklin
+- maine | Tassel Top Park | Raymond
+- maine | Matthew Townsend Parker Memorial Skatepark | Bowdoinham
+- maine | South Portland Skatepark | South Portland
+- maine | Portland Skatepark (Dougherty Field) | Portland
+- maine | Payson Park Playground & Splash Pad | Portland
+- maine | Riverton Trolley Bike Park | Portland
+- maine | Riverside Bicentennial Park splash pad & playground | Presque Isle
+- maine | Knowlton Park splash pad & playground | Ellsworth
+- maine | Belfast City Park | Belfast
+- maine | Camden Skate Park | Camden
+- maine | Bath Skatepark (indoor) | Bath
+- maine | Kennedy Park skate park & splash pad | Lewiston
+- maine | Williams Park & Skate Park | Augusta
+- maine | Bangor Skate Park (Hayford Park) | Bangor
+- maine | Clifford Park | Biddeford
+- maine | Rotary Park (Biddeford) | Biddeford
+- maine | Kineowatha Park | Wilton
+- maine | Fort Foster Park | Kittery Point
+- maine | Bug Light Park | South Portland
+- maine | Rockport Marine Park | Rockport
+- maine | Coburn Park | Skowhegan
+- maine | Cascade Park | Bangor
+- maine | Waterfront Park (Bangor) | Bangor
+- maine | Collins Pond Park | Caribou
+- maine | Riverside Park (Fort Kent) | Fort Kent
+- maine | Mantle Lake Park | Presque Isle
+- maine | Reiche Community Pool (Hap Frank Pool) | Portland
+- maine | South Portland Community Center Pool | South Portland
+- maine | Richards Community Pool | Cape Elizabeth
+- maine | Greater Portland Branch YMCA | Portland
+- maine | Y Health Club & Spa (YMCA of Auburn-Lewiston) | Lewiston
+- maine | Kennebec Valley YMCA | Augusta
+- maine | Bangor Region YMCA | Bangor
+- maine | Down East Family YMCA, Wiggins Center | Ellsworth
+- maine | Down East Family YMCA, Lawrence Center | Blue Hill
+- maine | Waldo County YMCA | Belfast
+- maine | Boothbay Region YMCA | Boothbay Harbor
+- maine | Gentile Hall Pool, University of Maine at Presque Isle | Presque Isle
+- maine | Aldermere Farm | Rockport
+- reddeer | Bower Ponds | Red Deer
+- reddeer | Discovery Canyon | Red Deer
+- reddeer | Sunnybrook Farm Museum | Red Deer
+- reddeer | Collicutt Centre | Red Deer
+- reddeer | G.H. Dawe Community Centre | Red Deer
+- reddeer | Don Moore Recreation Centre (indoor pool) | Red Deer
+- reddeer | Don Moore Recreation Centre outdoor pool | Red Deer
+- reddeer | Michener Aquatic Centre | Red Deer
+- reddeer | Woody's Spray Park | Red Deer
+- reddeer | Central Spray and Play (Rotary Recreation Park) | Red Deer
+- reddeer | Rotary Picnic Park | Red Deer
+- reddeer | Abbey Centre Indoor Play Space | Blackfalds
+- reddeer | Kinsmen Aquatic Centre | Lacombe
+- reddeer | Ellis Nature Centre (Ellis Bird Farm) | Lacombe County
+- reddeer | Ponoka Aquaplex | Ponoka
+- reddeer | Manluk Centre | Wetaskiwin
+- reddeer | Mayer Aquatic Centre | Camrose
+- reddeer | NexSource Centre (pool & arenas) | Sylvan Lake
+- reddeer | Co-operative Aquatic Centre | Rocky Mountain House
+- reddeer | Sundre Aquaplex | Sundre
+- reddeer | Three Hills Aquatic Centre | Three Hills
+- reddeer | Innisfail Aquatic Centre | Innisfail
+- reddeer | Olds Aquatic Centre | Olds
+- reddeer | Rotary Park Inclusive Playground & Toboggan Hill | Olds
+- reddeer | Didsbury Aquatic Centre | Didsbury
