@@ -74,13 +74,14 @@ listed places exactly), a card `line`, `who`, `how`, `dates`, `src`.
   only if the program itself is ongoing (e.g. Slugger's Reading Challenge returns each summer).
 
 ## 2b. Birthday parties and pavilions (Ryan asked for this)
-Files: `party-tags-A.json`, `party-tags-B.json` (records: region, n, party hosts|pavilion|both, line, url), `_party`/`_party_url` on
+Files: `party-tags-A.json`, `party-tags-B.json`, `party-tags-C.json` (records: region, n, party hosts|pavilion|both, line, url), `_party`/`_party_url` on
 `minigolf-places.json` records, and `pavilion-systems.md` (which park agencies rent shelters, and how).
 - Add two `f` flags, `party` (the place hosts birthday parties) and `pavilion` (a shelter or pavilion can be reserved), and a field
   `pty` = `[line, url]` shown in the detail view ("Birthday party packages from $249" / "Picnic pavilion you can reserve").
 - Add a "Birthday parties" filter chip that shows both, with the card saying which: "Hosts parties" or "Pavilion rental".
 - Only tag from these files; they are all from each place's own site (some from an own-site search result; `_note` says so: open the page once).
-- Tagging is partial: 63 places checked of about 700 candidates (`party-candidates.txt`, not-reached lists in `party-tags-A.md` and `-B.md`).
+- Tagging is partial: 124 places checked of about 700 candidates (109 tagged; many `party-tags-C` records rest on a menu link to the
+  party page, which `_note` says: open it once) (`party-candidates.txt`, not-reached lists in `party-tags-A.md` and `-B.md`).
   The next cloud pass continues it; the PC session applies what exists.
 
 ## 3. Source maps and the checklist
@@ -94,11 +95,11 @@ each kind from tools/place-types.md, how many places, and what's still to check.
 ## Still to research (third pass, cloud)
 All passes ran into the shared search and fetch limits. The `*-report.md` files list the kinds and towns not reached. Also left:
 mini golf in Alberta and North Jersey (`minigolf-report.md`), 20 places named in listings (`named-shortlist.md`, incl. Statue of Liberty /
-Ellis Island for NNJ), party tags for ~640 places, pavilion pages for Alberta Parks, Parks Canada, Edmonton, Red Deer and Maine towns. Earlier list:
+Ellis Island for NNJ), party tags for ~590 places (resume from `party-tags-C.md`, "Not reached"), mini golf and Kennebec/Aroostook leads in `fill4-report.md`, pavilion pages for Alberta Parks, Parks Canada, Edmonton, Red Deer and Maine towns. Earlier list:
 Maine candlepin bowling, rinks, climbing, mini golf, horseback, Lewiston/Augusta/Waterville fun centers; Alberta Calgary and Edmonton
 arcades, escape rooms, go-karts, library passes, team reading programs; North Jersey rinks, ski hills, farms, playgrounds, go-karts,
 ropes courses, Mountain Creek and American Dream deals.
 Town parks still to walk: North Jersey pages not reached in `nnj-townparks-2.md` (Morris County directory, Passaic County parks, Lincoln Park, Parsippany); Maine Freeport to Rockport, Hallowell,
-Farmington, Orono, Old Town, Caribou. Thin-area fill: rest of Washington County (farms, Pembroke, Princeton, Danforth), Saco and the gaps in `thin-maine-report.md`, then Lewiston-Auburn, Somerset, Oxford, Kennebec,
+Farmington, Orono, Old Town, Caribou. Thin-area fill: rest of Washington County (farms, Pembroke, Princeton, Danforth), Saco and the gaps in `thin-maine-report.md`, then Kennebec,
 Aroostook. Breweries: North Jersey beyond Morris County, Lewiston-Auburn, Augusta, Midcoast, York County, Bar Harbor, Edmonton, Olds, Sylvan Lake, Calgary.
 Gear: New Jersey state park rentals (pages came back empty).
