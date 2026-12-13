@@ -33,8 +33,8 @@ place sites (`--probe --file`), since organizations change website platforms and
 | Nature centers & land trusts | Hidden Valley (Midcoast Conservancy), Merryspring, BTLT (Crystal Spring Farm), Coastal Rivers (Salt Bay Farm), Presumpscot (Black Brook), Kennebec LT (Howard Hill), Kennebec Estuary LT, Boothbay Region LT (Porter Preserve/Oak Point Farm), York LT, Kennebunk LT, Scarborough LT, Falmouth LT, Coastal Mountains LT, Freeport Conservation Trust, 7 Lakes Alliance, Portland Trails, Penobscot River Trails, Lake George Regional Park, Quarry Road Trails, Fort Williams Park | 1–25 each; land trusts post monthly, winter is light |
 | Farms & outdoors | Pumpkin Vine Family Farm, Treworgy Orchards (fall), Mt. Abram, Carter's XC, Midcoast Rec Center, Bath YMCA, Apprenticeshop | Ski areas post weekly in season |
 | Music, dance, theater | Portland Stage, 317 Main, Bay Chamber, Belfast Flying Shoes, Maine State Music Theatre (summer), Portland Odyssey Club | 317 Main ~60 in 90 days |
-| Libraries (listed) | Belfast, Camden, Skidompha, Topsham, Curtis, Bangor, Portland, Auburn, Freeport, Patten Free, Blue Hill, Boothbay Harbor, Thompson Free (Google Calendar), Lewiston (city calendar, empty in Dec) | 30–380 each; weekly story times dominate |
-| Not listed places yet (leads only) | Libraries: South Portland, Scarborough, York, Rice (Kittery), Baxter (Gorham), Merrill (Yarmouth), Ellsworth, Gardiner, Jesup (Bar Harbor), Walker (Westbrook). Others: Aldermere Farm, Schoodic Institute, MOFGA, Franco Center, Johnson Hall, Bangor/Augusta/Lewiston rec, Brunswick Town Mall, South Portland city | Add the place before adding events |
+| Libraries (listed) | South Portland, Scarborough, Rice (Kittery), Baxter (Gorham), Merrill (Yarmouth), Ellsworth (LibCal), Walker (Westbrook), Jesup (Bar Harbor), Belfast, Camden, Skidompha, Topsham, Curtis, Bangor, Portland, Auburn, Freeport, Patten Free, Blue Hill, Boothbay Harbor, Thompson Free (Google Calendar), Lewiston (city calendar, empty in Dec) | 30–380 each; weekly story times dominate |
+| Not listed places yet (leads only) | Libraries: York (its librarycalendar.com feed blocks scripts; check by hand), Gardiner (gardinerpubliclibrary.org uses a widget and Facebook, no feed). Others: Schoodic Institute (runs winter programs at Ellsworth Public Library; list them under the library), MOFGA, Franco Center, Bangor/Lewiston rec, South Portland city | Add the place before adding events |
 
 Town calendars: CivicPlus town sites (Bangor, Augusta, Lewiston, Brunswick, South Portland, Westbrook, Biddeford, Falmouth...)
 publish named iCal feeds; `--probe town.gov` lists them. Most are meetings; use only Recreation, Library or Events.
@@ -47,9 +47,10 @@ publish named iCal feeds; `--probe town.gov` lists them. Most are meetings; use 
 |---|---|---|
 | ★ Children's Museum & Theatre of Maine (Portland) | kitetails.org, events and theatre pages | [Blackbaud] Vacation-week programs, family shows |
 | ★ Maine Discovery Museum (Bangor) | mainediscoverymuseum.org/special-events and /daily-programs | [Wix] |
-| ★ Children's Discovery Museum (Augusta) | childrensdiscoverymuseum.org/programs | [Wix] |
+| ★ Children's Discovery Museum of Central Maine (Waterville) | childrensdiscoverymuseum.org/programs | [Wix] |
 | ★ Maine State Museum (Augusta) | mainestatemuseum.org/explore/exhibits-and-events/ | Homeschool days, vacation week |
 | ★ Coastal Maine Botanical Gardens | mainegardens.org/classes-and-events/ | [Spektrix] Gardens Aglow (Nov–Dec), kids' programs |
+| Aldermere Farm (Rockport) | aldermere.org/events | Its calendar feed is stale (newest item 2023); the events page is current |
 | ★ Pineland Farms | pinelandfarms.org/events/ and /education/family-programs/ | [EventON plugin; dates not exposed] |
 | ★ Wolfe's Neck Center | wolfesneck.org/calendar/ and /visit/events/ | |
 | ★ Gulf of Maine Research Institute | gmri.org/events/ | [Amilia] |
@@ -80,7 +81,7 @@ publish named iCal feeds; `--probe town.gov` lists them. Most are meetings; use 
 These look right but are not the organization, so never take facts from them:
 maineairmuseum.org (spam; real: maineairmuseum.com), creamaine.org (now a casino page), willowbrookmuseum.org (now an
 investment page), nordicheritagecenter.org (redirects to a slots site), visitbangormaine.com (parked domain),
-coastalchildrensmuseum.org and ecologyschool.org (dead Wix domains). The probe prints each page title; check it.
+coastalchildrensmuseum.org and ecologyschool.org (dead Wix domains). Out-of-state lookalikes: ellsworthlibrary.org is Ellsworth, Wisconsin (Maine's is ellsworthlibrary.net, LibCal at ellsworth.libcal.com), and gardinerlibrary.libcal.com is Gardiner, New York (Maine's is gardinerpubliclibrary.org). The probe prints each page title; check it.
 
 ## Aggregators (leads only, never a source of facts)
 
