@@ -80,12 +80,12 @@ rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transpare
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#160f1a);--ink:light-dark(#2b1830,#f3e7f2);--mute:light-dark(#6f5876,#c0a9c3);--line:light-dark(#eedaec,#3a2840);--soft:light-dark(#fbf0f7,#221829);--card:light-dark(#ffffff,#1b1320);--sea:light-dark(#5e3a6e,#2e1c38);--sea2:light-dark(#a8448c,#f2a2d4);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230}`);
 
 /* ---- words on the page ---- */
-rep(`<p class="maplegend">Gold: open then · Hollow: check ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Hollow: check ahead<span id="mltrips"></span></p>`);
+rep(`<p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Outline: call ahead<span id="mltrips"></span></p>`);
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`, `Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
 rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other home-ed families</b>`);
 rep(`run classes and days for homeschoolers.`, `run classes and days for home-ed families.`);
-rep(`<h1>Plan your Maine adventure(s)</h1>`, `<h1>Plan your Alberta adventure(s)</h1>`);
+rep(`<h1>Plan a Maine adventure</h1>`, `<h1>Plan an Alberta adventure</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest Alberta town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);

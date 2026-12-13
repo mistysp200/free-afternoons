@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-f3XQ4WF6CvdP2yz6+TjEQ850nPBb9BXUQOQuV0uxczk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8112Gy/oIuFaQ9SKExl1vqagBgC9lgl1vaoYiI12F1c=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -165,6 +165,8 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .faiths .hub{fill:var(--bg);stroke:currentColor;stroke-width:1.6}
 .faiths .om{fill:currentColor;font:500 18px "Noto Sans Devanagari","Nirmala UI","Devanagari Sangam MN",sans-serif}
 .days{display:flex;gap:6px;overflow-x:auto;padding:14px 2px 4px;scroll-snap-type:x proximity}
+.days.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
+@media(hover:none){.days{scrollbar-width:none}.days::-webkit-scrollbar{display:none}}
 .dc{flex:0 0 auto;scroll-snap-align:start;min-width:76px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);color:#fff;border-radius:12px;padding:7px 8px;text-align:center;cursor:pointer;line-height:1.25}
 .dc:hover{background:rgba(255,255,255,.14)}
 .dc b{display:block;font-size:14px}
@@ -255,6 +257,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .btn.in{background:var(--spruce);border-color:var(--spruce);color:light-dark(#fff,#0b151c)}
 .link{background:none;border:0;padding:0;color:var(--sea2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;text-align:left}
 .link:disabled{color:inherit;text-decoration:none;cursor:default}
+body.fromvis .hint .hloc{display:none}
 .hint{background:var(--buoyBg);border:1px solid color-mix(in srgb,var(--buoy) 40%,transparent);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .hint button{border:0;background:var(--gold);color:var(--onGold);border-radius:8px;padding:6px 10px;cursor:pointer;font-weight:600}
 .fig{position:relative}
@@ -514,7 +517,7 @@ form[hidden]{display:none}
 .calm span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .chatf{display:flex;gap:8px;align-items:flex-end;margin-bottom:6px}
 .chatf textarea{flex:1;min-width:0;min-height:88px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--sea);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100vw - 32px)}
+.toast{position:fixed;left:50%;top:calc(var(--toph,60px) + 56px);transform:translateX(-50%);background:var(--sea);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100vw - 32px)}
 .toast.on{opacity:1}
 .foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;padding:20px max(3vw,16px) 32px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 .foot .legal{margin:10px 0 0;font-size:13px}
@@ -580,6 +583,7 @@ form[hidden]{display:none}
 @media(max-width:372px){.bn{white-space:normal;line-height:1.02}.bn .w1,.bn .w2{display:block}}
 @media(max-width:345px){.top{gap:4px;padding-left:10px;padding-right:10px}.logo{width:27px;height:18px}.bn{font-size:15.5px}.mybtn{width:42px;font-size:9.5px}.bell{width:34px;height:34px}.tabs{padding:0 8px}.tabs button{font-size:14px;padding-left:2px;padding-right:2px}.tabs .n{min-width:16px;padding:0 4px;margin-left:3px}}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
+@media(max-width:560px){.toast{font-size:14px;padding:8px 14px}}
 .brand{position:relative}
 .logob{all:unset;cursor:pointer;display:flex;align-items:center;gap:3px;border-radius:5px;flex:none}
 .logob:focus-visible{outline:2px solid #fff;outline-offset:3px}
@@ -708,7 +712,7 @@ body.giftopen{overflow:hidden}
 <section class="hero">
   <div class="hin">
     <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">500+</span> places for Maine adventures.</p></div>
-    <h1>Plan your Maine adventure(s)</h1>
+    <h1>Plan a Maine adventure</h1>
     <div class="from"><label for="fromIn">My location</label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your location">
       <button class="geo" id="geoBtn" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3L13.5 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
@@ -749,7 +753,7 @@ body.giftopen{overflow:hidden}
     </div>
     <div id="hints"></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
-      <p class="maplegend">Gold: open then · Hollow: check ahead<span id="mltrips"></span></p></div>
+      <p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p></div>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
     <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
@@ -1009,8 +1013,9 @@ const TODS=[["now","Now"],["am","Morning"],["pm","Afternoon"],["all","Any time"]
 function setTod(t){F.tod=t;const now=new Date(),h=now.getHours()+now.getMinutes()/60;
   if(t==="now"){F.day=ymd(today());F.s=Math.max(6,Math.min(21,Math.round(h*2)/2));F.e=Math.min(22,F.s+3)}
   else if(t==="am"){F.s=9;F.e=12}else if(t==="pm"){F.s=12;F.e=17}else if(t==="all"){F.s=9;F.e=17}}
-/* open on Today/Now from 6am to 5pm (it's for day trips); otherwise on the next afternoon (today's before 6am, tomorrow's from 5pm) */
-{const hr=new Date().getHours();if(hr>=6&&hr<17)setTod("now");else{F.day=ymd(hr<6?today():addDays(today(),1));setTod("pm")}}
+/* open on Today/Now from 6am to 4:30pm (it's for day trips); otherwise on the next afternoon (today's before 6am, tomorrow's from 4:30pm) */
+let LATE=false;
+{const n=new Date(),hr=n.getHours()+n.getMinutes()/60;if(hr>=6&&hr<16.5)setTod("now");else{LATE=hr>=16.5;F.day=ymd(hr<6?today():addDays(today(),1));setTod("pm")}}
 const anyDay=()=>F.day==="any";
 /* "Indoors" set by the rain hint lasts only while the chosen day is rainy */
 let RAININ=false;
@@ -1054,6 +1059,7 @@ function wxIcon(c){const sun='<circle cx="16" cy="14" r="6" fill="#ffc94a"/>',cl
   const b=c<=1?sun:c===2?'<g transform="translate(5 -3)">'+sun+'</g>'+cloud:c<=48?cloud:(c>=71&&c<=77)||c===85||c===86?cloud+snow:cloud+rain;return`<svg viewBox="0 0 32 32" aria-hidden="true">${b}</svg>`}
 const wxWord=c=>c<=1?"Sunny":c===2?"Partly cloudy":c===3?"Cloudy":c<=48?"Fog":c<=67?"Rain":c<=77?"Snow":c<=82?"Showers":c<=86?"Snow showers":"Storms";
 const wxText=i=>`${wxWord(WX.weather_code[i])}, ${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°, ${WX.precipitation_probability_max[i]??0}% chance of ${(c=>c>=71&&c<=77||c===85||c===86)(WX.weather_code[i])?"snow":"rain"}`;
+function fadeDays(){const d=$("#days");d.classList.toggle("more",d.scrollWidth-d.clientWidth-d.scrollLeft>4)}
 function renderDays(){const t=today();let h="";
   for(let i=0;i<10;i++){const d=addDays(t,i),k=ymd(d),wi=WX?WX.time.indexOf(k):-1;
     const w=wi>=0?wxIcon(WX.weather_code[wi]):"";
@@ -1061,7 +1067,7 @@ function renderDays(){const t=today();let h="";
   const later=!anyDay()&&parseYmd(F.day)>addDays(t,9);
   h+=`<label class="dc other" aria-pressed="${later}"><b>${later?esc(fmtDay(parseYmd(F.day))):"Other date"}</b><input type="date" id="pickDate" min="${ymd(t)}" aria-label="Pick another date"></label>`;
   h+=`<button type="button" class="dc other" data-day="any" aria-pressed="${anyDay()}"><b>Any day</b></button>`;
-  $("#days").innerHTML=h;
+  $("#days").innerHTML=h;fadeDays();
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1;$("#wxLine").textContent=wi>=0?wxText(wi):""}
 const HSN=PLACES.filter(p=>p.fl.includes("hsprog")).length,GMN=PLACES.filter(p=>p.ty==="game").length;
 /* the ball on the "Games & sports" chip in Show only (the same filter as that chip under Kind of place) */
@@ -1135,7 +1141,7 @@ function render(){
   else if(anyDay()){$("#rh").textContent="Places, any day";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
   else{const part={now:"now",am:"morning",pm:"afternoon",all:"any time"}[F.tod],d=parseYmd(F.day),rd=relDay(d);
     $("#rh").textContent=F.tod==="now"?"Places open now":rd==="today"&&(F.tod==="am"||F.tod==="pm")?"Places open this "+part:"Places open "+rd+(part?(rd===fmtDay(d)?", ":" ")+part:"");
-    const nChk=rows.filter(r=>r.st.k==="check"||r.st.k==="likely").length;$("#count").textContent=nOpen+" open"+(nChk?" · "+nChk+" to check":"")}
+    const nChk=rows.filter(r=>r.st.k==="check"||r.st.k==="likely").length;$("#count").textContent=nOpen+" open"+(nChk?" · "+nChk+" to call ahead":"")}
   renderHints();
   /* 20 results, then Show more; any change to the search starts over, while a background refresh stays put. The map still shows every match. */
   const psig=JSON.stringify([F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.want,F.prac,F.incCheck,F.showSeason,F.sort,HOME.ll]);
@@ -1210,7 +1216,7 @@ function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);let s=0;
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
   return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows and games</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
 function cardHTML({p,st}){
-  const cost=p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc:"Fee varies";
+  const cost=p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc.toFixed(2):"Fee varies";
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));
   const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+wantT.slice(0,hs?1:2).map(t=>`<span class="tag tp">${esc(TOP[t])}</span>`).join("");
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
@@ -1224,7 +1230,7 @@ function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=
   const c=document.getElementById(id);if(c){c.classList.toggle("want",on);c.querySelectorAll("[data-want]").forEach(b=>{b.setAttribute("aria-pressed",on);b.textContent=b.classList.contains("wstar")?(on?"★":"☆"):on?"★ Want to go":"☆ Want to go"})}
   renderPlanner();renderBell();
   const tr=on&&upTrips().find(x=>x.pid===p.id&&x.host!=="You");
-  toast(on?(tr?"Saved. Heads up: there's a trip here "+fmtDay(parseYmd(tr.date))+" (see the bell)":ME?"Saved. You'll be notified here when someone plans a trip to this place":"Saved on this device. Sign in to hear when someone plans a trip here"):"Removed from your Want to go list")}
+  toast(on?(tr?"Saved. A trip is planned here "+fmtDay(parseYmd(tr.date))+" (see the bell)":ME?"Saved. We'll tell you about trips here":"Saved. Sign in to hear about trips here"):"Removed from your Want to go list")}
 
 /* ---------- add to home screen: the browser's own prompt where there is one (Android, desktop Chrome and Edge), the steps on iPhone and iPad ---------- */
 let INSTP=null;
@@ -1256,7 +1262,7 @@ const b64u=k=>{const t=atob(k.replace(/-/g,"+").replace(/_/g,"/"));return Uint8A
 async function savePush(sub){const j=sub.toJSON();const{error}=await sb.rpc("save_push_sub",{endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth});return!error}
 async function pushOn(){
   if(!sb||!ME||!PUSHOK)return;
-  if(await Notification.requestPermission()!=="granted"){await refreshPush();renderPushBox();toast("Notifications are blocked. Allow them in your browser's site settings, then try again.");return}
+  if(await Notification.requestPermission()!=="granted"){await refreshPush();renderPushBox();toast("Notifications are blocked. Allow them in your browser's settings.");return}
   try{const reg=await navigator.serviceWorker.register("sw.js");await navigator.serviceWorker.ready;
     const sub=await reg.pushManager.getSubscription()||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID)});
     if(!await savePush(sub))toast("Couldn't turn on notifications. Try again.");
@@ -1277,7 +1283,7 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-pushon]")){clos
 /* ---------- notifications: trips planned at places on your Want to go list ---------- */
 let NSEEN=new Set(store.get("fa.notif.v1",[])),NOTIFS=[],NOTIFSUB=null;
 const notes=()=>upTrips().filter(x=>x.host!=="You"&&WANT.has((placeOf(x.pid)||{}).n));
-function renderBell(){const n=notes().filter(x=>!NSEEN.has(x.id)).length+NOTIFS.filter(x=>!x.read_at).length,b=$("#bellN");b.hidden=!n;b.textContent=n>9?"9+":n;
+function renderBell(){document.querySelector(".notif").hidden=!ME;if(!ME&&!$("#npanel").hidden)closeBell();const n=notes().filter(x=>!NSEEN.has(x.id)).length+NOTIFS.filter(x=>!x.read_at).length,b=$("#bellN");b.hidden=!n;b.textContent=n>9?"9+":n;
   $("#bell").setAttribute("aria-label",n?"Notifications, "+n+" new":"Notifications");
   if("setAppBadge" in navigator)(n?navigator.setAppBadge(n):navigator.clearAppBadge()).catch(()=>{})}
 function cancelNote(x){const d=parseYmd(x.trip_date);return`<div class="nitem nstatic${x.read_at?"":" unread"}"><b>Trip cancelled: ${esc(x.place_name)}</b><span class="s">${esc(fmtDay(d))}, ${fmtT(x.trip_time.slice(0,5))} · cancelled by ${esc(x.actor_name)}</span></div>`}
@@ -1346,7 +1352,7 @@ function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide],[data-tipvote]");if(!b||!sb||!ME)return;e.preventDefault();
   const box=b.closest("[data-tips]"),pid=box&&box.dataset.tips;if(!pid)return;let r;
   if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}b.disabled=true;
-    r=await sb.from("place_tips").insert(visited?{place_id:pid,body,visited}:{place_id:pid,body});b.disabled=false;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Wait a few minutes and try again.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
+    r=await sb.from("place_tips").insert(visited?{place_id:pid,body,visited}:{place_id:pid,body});b.disabled=false;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Try again soon.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
   else if(b.dataset.tipvote){const id=+b.dataset.tipvote,v=b.dataset.v==="1";
     r=b.getAttribute("aria-pressed")==="true"?await sb.from("place_tip_votes").delete().eq("tip_id",id).eq("user_id",ME.id):await sb.from("place_tip_votes").upsert({tip_id:id,still_true:v},{onConflict:"tip_id,user_id"});
     if(r.error)return toast("Couldn't save that. Try again.")}
@@ -1395,10 +1401,10 @@ function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.fil
   /* an event that has already finished today drops out of the list (its next date shows under Coming up) */
   const on=anyDay()?[]:L.filter(e=>evOn(e,from)&&!(isToday&&(e.e||e.s)&&(e.e||e.s)<hm)).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
   const later=L.filter(e=>!on.includes(e)).map(e=>({e,d:evNext(e,addDays(from,anyDay()?0:1),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
-  const rd=relDay(from);$("#rh").textContent=F.q?"Events matching your search":anyDay()?"Events coming up":"Events "+rd;
+  const rd=relDay(from);$("#rh").textContent=F.q?"Events matching your search":anyDay()?"Events coming up":rd==="today"?"Coming up":"Events "+rd;
   const n=on.length+later.length;$("#count").textContent=n?n+" event"+(n===1?"":"s"):"";
   $("#list").innerHTML=(on.length?(anyDay()?"":`<h3 class="evh">${esc(rd==="today"||rd==="tomorrow"?rd[0].toUpperCase()+rd.slice(1):fmtDay(from))}</h3>`)+on.map(e=>evCard(e,from)).join(""):"")
-    +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Coming up":"Next 60 days"}</h3>`+later.map(x=>evCard(x.e,x.d)).join(""):"")
+    +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Later on":"Next 60 days"}</h3>`+later.map(x=>evCard(x.e,x.d)).join(""):"")
     +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>({e,d:evNext(e,today(),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
@@ -1466,7 +1472,8 @@ function openCard(id,scroll){const c=document.getElementById(id);if(!c)return fa
 function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint">Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}. <button type="button" data-hint="in">Show indoor places</button></div>`}
-  if(HOME.unset)h=`<div class="hint">Showing all of Maine. <button type="button" data-fromfocus="1">Choose your location</button></div>`;
+  if(LATE&&F.tod==="pm"&&F.day===ymd(addDays(today(),1)))h+=`<div class="hint">It's late in the day, so we're showing tomorrow afternoon. <button type="button" data-hint="today">Show today</button></div>`;
+  if(HOME.unset)h+=`<div class="hint">Showing all of Maine. <button type="button" class="hloc" data-fromfocus="1">Choose your location</button></div>`;
   $("#hints").innerHTML=h}
 
 /* ---------- map ----------
@@ -1768,7 +1775,7 @@ tdlg.addEventListener("submit",e=>{if(e.target.id==="chatForm"){e.preventDefault
 tdlg.addEventListener("change",async e=>{const cb=e.target.closest("[data-tvis]");if(!cb)return;const id=cb.dataset.tvis,vis=cb.value,x=S.trips.find(t=>t.id===id);cb.disabled=true;
   const q=sb.from("trips").update({visibility:vis}),{error}=await(x&&x.series?q.eq("series_id",x.series).gte("trip_date",ymd(today())):q.eq("id",id));cb.disabled=false;
   if(error){await loadTrips();return toast(sbError(error,"Couldn't change that. Try again."))}
-  toast(vis==="friends"?"Now only your friends can see this trip":vis==="private"?"Now only you can see this trip":"Now anyone signed in can see this trip");await loadTrips()});
+  toast(vis==="friends"?"Only friends can see this trip":vis==="private"?"Only you can see this trip":"Anyone signed in can see this trip");await loadTrips()});
 tdlg.addEventListener("click",e=>{const b=e.target.closest("[data-follow],[data-unfollow],[data-cancelseries]");if(!b)return;const d=b.dataset;
   if(d.follow)followSeries(d.follow);else if(d.unfollow)unfollowSeries(d.unfollow);else cancelSeries(d.cancelseries)});
 tdlg.addEventListener("input",e=>{if(e.target.id==="chatIn"&&TRIP)CHATDRAFT[TRIP]=e.target.value});
@@ -2048,7 +2055,7 @@ $("#auGoogle").addEventListener("click",async()=>{
   const{error}=await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}});
   if(error){console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr","Google sign-in isn't working just now. Try the emailed code instead.")}});
 function takeGoogle(){try{const v=sessionStorage.getItem(GKEY);if(v)sessionStorage.removeItem(GKEY);return v?JSON.parse(v):null}catch(e){return null}}
-if(/[#&?]error=/.test(location.hash+location.search)){takeGoogle();setTimeout(()=>{history.replaceState(null,"",location.pathname);toast("Google sign-in didn't finish. You can try again.")},500)}
+if(/[#&?]error=/.test(location.hash+location.search)){takeGoogle();setTimeout(()=>{history.replaceState(null,"",location.pathname);toast("Google sign-in didn't finish. Try again.")},500)}
 
 /* ---------- share the site ---------- */
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-share]");if(!b)return;e.preventDefault();
@@ -2155,16 +2162,16 @@ $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)ret
   if(rep){const sid=crypto.randomUUID(),d0=parseYmd(date);rows=[d0].concat(nextDates(rep,d0,REP_AHEAD[rep]-1)).map(d=>Object.assign({trip_date:ymd(d),series_id:sid,repeat_rule:rep},base))}
   const res=await sb.from("trips").insert(rows).select("id,trip_date");btn.disabled=false;
   const error=res.error,data=res.data&&res.data.slice().sort((a,b)=>a.trip_date.localeCompare(b.trip_date))[0];
-  if(error)return toast(sbError(error,"Your trip didn't post. Try again."));
+  if(error)return toast(sbError(error,"Trip didn't post. Try again."));
   const who=base.visibility==="friends"?planWhoIds():[];let invited=0;
   if(who.length){const ir=await sb.rpc("invite_friends",{trip:data.id,friends:who});if(ir.error)toast(sbError(ir.error,"Your trip posted, but the invites didn't send. Use Invite on the trip."));else invited=ir.data||0}
   const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();const nt=S.trips.find(t=>t.id===data.id);
-  if(invited){dlg.close();openTrip(data.id);toast("Trip posted. Invited "+invited+(invited===1?" friend":" friends"));return}
+  if(invited){dlg.close();openTrip(data.id);toast("Posted. Invited "+invited+(invited===1?" friend":" friends"));return}
   /* step 2 of the plan window: the trip is posted, now bring friends along (not for just-my-family trips) */
   if(nt&&canInvite(nt)){const pl=placeOf(nt.pid);
     $("#plDone").innerHTML=`<h3>Your trip is posted</h3><p class="when">${esc(pl.n)} · ${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} at ${fmtTT(nt)}${nt.rule?" · "+esc(repLabel(nt.rule,d))+" ("+rows.length+" dates planned)":""}</p>${shareBox(nt)}<p class="note inst">Tip: <a href="#" data-install="1">add Free Afternoons to your home screen</a> to get back to your trip and its chat in one tap.</p><div class="acts"><button type="button" class="btn" data-pltrip="${nt.id}">See the trip</button><button type="button" class="btn pri" data-pldone="1">Done</button></div>`;
     $("#planForm").hidden=true;$("#plDone").hidden=false;$("#plDone").querySelector(".tshare .btn").focus();return}
-  dlg.close();openTrip(data.id);const inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Trip posted, with "+rows.length+" dates planned":inv?"Trip posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see this trip":FR_OK&&planVis()==="friends"?"Trip posted for your friends. Tap Invite to let them know":"Trip posted for members in the area")});
+  dlg.close();openTrip(data.id);const inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Posted, with "+rows.length+" dates":inv?"Posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see it":FR_OK&&planVis()==="friends"?"Posted for your friends. Tap Invite":"Posted for members nearby")});
 
 /* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */
 const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${fmtH(h)}</option>`;return o};
@@ -2200,6 +2207,8 @@ $("#geoBtn").addEventListener("click",()=>{const b=$("#geoBtn");b.disabled=true;
     if(!best||bd>50){toast("That looks outside Maine. Type a Maine town or ZIP instead.");return}
     pickFrom({label:best[0],ll:[best[2],best[3]]})},
   ()=>{b.disabled=false;toast("Couldn't get your location. Type your town or ZIP instead.")},{timeout:10000,maximumAge:600000})});
+{const dy=$("#days");dy.addEventListener("scroll",fadeDays,{passive:true});window.addEventListener("resize",fadeDays);
+  if(window.IntersectionObserver)new IntersectionObserver(e=>document.body.classList.toggle("fromvis",e[0].isIntersecting),{threshold:.6}).observe($(".from"))}
 $("#hints").addEventListener("click",e=>{if(e.target.closest("[data-fromfocus]")){window.scrollTo({top:0});$("#fromIn").focus()}});
 $("#fromIn").addEventListener("focus",e=>{e.target.select();FOPTS=fromMatches("");FACT=FOPTS.findIndex(o=>o.label===HOME.label);renderFrom();
   const ul=$("#fromList"),a=FACT>=0&&$("#fo"+FACT);if(a)ul.scrollTop=a.offsetTop-ul.clientHeight/2+a.offsetHeight/2});
@@ -2235,7 +2244,7 @@ document.addEventListener("click",e=>{
   else if(d.place||d.dot){if(tdlg.open)tdlg.close();showPlace(d.place||d.dot)}
   else if(d.trip)openTrip(d.trip);
   else if(d.tripclose)tdlg.close();
-  else if(d.hint){F.setting="in";RAININ=true;render()}
+  else if(d.hint==="today"){LATE=false;setTod("now");dayChanged();render()}else if(d.hint){F.setting="in";RAININ=true;render()}
   else if(d.cal){CSEL=CSEL===d.cal?null:d.cal;renderCal()}
   else if(d.calback){CSEL=null;renderCal()}
   else if(d.findday){F.day=d.findday;dayChanged();FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:"smooth"})}
@@ -2384,7 +2393,8 @@ async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr
   if(m[2]&&m[2]!==MYCODE&&!S.trips.some(x=>x.id===m[1])){if(!await addByLink(m[2]," to see this trip"))return;await loadTrips()}
   openTrip(m[1])}
 window.addEventListener("hashchange",tripFromHash);
-$("#banner").hidden=!!store.get("fa.banner.v1",false);
+{let v=store.get("fa.visits.v1",0);try{if(!sessionStorage.getItem("fa.sess")){sessionStorage.setItem("fa.sess","1");v++;store.set("fa.visits.v1",v)}}catch(e){}
+  $("#banner").hidden=v<2||!!store.get("fa.banner.v1",false)}
 $("#bannerX").addEventListener("click",()=>{$("#banner").hidden=true;store.set("fa.banner.v1",true)});
 $("#bannerShare").addEventListener("click",()=>shareLink("Free Afternoons: adventures around Maine","Free Afternoons: 500+ places in Maine for homeschool field trips and family adventures, and an easy way to plan them with other families:",siteURL(),"Link copied. Paste it to a friend."));
 /* ---------- organizer tools (shown only to the organizer; the database checks too) ---------- */
@@ -2405,7 +2415,7 @@ const TOUR=[
   [null,"Welcome to Free Afternoons","Hundreds of places for family adventures, each with hours, costs and drive times checked against official sources. Here's how to find a good one in under a minute."],
   ["#fromIn","Start from home","Choose your town, or use your current location, then set how far you'll drive. Every place shows its drive time by road."],
   ["#days","Pick a day","Choose a day and time to see what's open. Each day shows the forecast, so a wet one can steer you indoors."],
-  ["#fbtn","Find the right fit","Filters narrow it down by cost, indoors or out, age, and learning topics. Homeschool programs finds places that run classes and days for homeschoolers."],
+  ["#fbtn","Find the right fit","Filters narrow it down by cost, indoors or out, and learning topics, including Little ones. Homeschool programs finds places that run classes and days for homeschoolers."],
   ["#list .card","Look closer","Open any place for hours, parking and a local tip. Make a day of it suggests nearby stops and a timed plan."],
   ["#plans","Go together","Post a trip for your friends or for any family to join, or join one someone else has posted. Signing in takes a moment and needs no password."]];
 let TI=-1;
