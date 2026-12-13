@@ -35,6 +35,18 @@ reddeer/places.js (83) `reddeer-townparks.json`; nnj/places.js (4) `nnj-townpark
   there for nothing, or drop them if they read as clutter.
 - Lake George Regional Park (Canaan) was found again; it's already listed and was left out.
 
+## 1c. Washington County, family breweries, gear rental and lending
+Files (a cloud dry run added all 56 on top of steps 1 and 1b): places.js `washington-places.json` (33), `breweries-maine.json` (7),
+`gear-maine.json` (7); reddeer/places.js `breweries-reddeer.json` (2), `gear-reddeer.json` (5); nnj/places.js `gear-nnj.json` (2).
+- Ryan's limit: "keep the commercial listings very, very tight and only vetted, real family places." Each brewery's own site says kids
+  are welcome (exact wording and URL in `breweries-report.md`); age or time limits go first in `tip`.
+- Maine Beer Company's kids' wording is thin (under-21s welcome with a parent; no kids' menu or play area). Ryan named it, so it's in;
+  ask him whether to keep it. Ricker Hill's cider shop may sit better inside a farm listing.
+- `gear-report.md` has "Add to existing cards": rentals at parks already listed (Pyramid Mountain snowshoes, Sunrise Lake boats,
+  Strathcona Wilderness Centre, Bower Ponds). Add a line to those cards rather than new listings. Merge Maine Bound Gear Library into
+  the existing Maine Bound card if that reads better. Katahdin Gear Library shows a "November 2026 Closure" image: check it's open.
+- **Maybe lists for Ryan** are in `breweries-report.md`, `gear-report.md` and `washington-report.md`. Leave those places out unless he says yes.
+
 ## Coverage by area
 `COVERAGE.md` has places per county (Maine) and per town (Alberta, North Jersey). Thin areas: York, Androscoggin (Lewiston-Auburn),
 Somerset, Oxford, Kennebec, Penobscot, Aroostook and Washington County in Maine; Calgary, Edmonton and the towns around them in Alberta;
@@ -80,5 +92,6 @@ Maine candlepin bowling, rinks, climbing, mini golf, horseback, Lewiston/Augusta
 arcades, escape rooms, go-karts, library passes, team reading programs; North Jersey rinks, ski hills, farms, playgrounds, go-karts,
 ropes courses, Mountain Creek and American Dream deals.
 Town parks still to walk: North Jersey from Rockaway on, plus Morris and Passaic county parks; Maine Freeport to Rockport, Hallowell,
-Farmington, Orono, Old Town, Caribou. Thin-area fill, Washington County first, then York, Lewiston-Auburn, Somerset, Oxford, Kennebec,
-Aroostook. Family-friendly breweries (own site must welcome kids) and gear rental at put-ins and gear libraries, all three regions.
+Farmington, Orono, Old Town, Caribou. Thin-area fill: rest of Washington County (farms, Pembroke, Princeton, Danforth), then York, Lewiston-Auburn, Somerset, Oxford, Kennebec,
+Aroostook. Breweries: North Jersey (not started), Lewiston-Auburn, Augusta, Midcoast, York County, Bar Harbor, Edmonton, Olds, Sylvan Lake, Calgary.
+Gear: New Jersey state park rentals (pages came back empty).
