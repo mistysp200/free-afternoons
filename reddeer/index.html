@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Y0DfpNuRsF4M+PuN+w4R4bEFSZ30Ae0sdt9ZRe/Cwzk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rcHak9RPG/Yx1/V+URQnVWyG1RGU0/wZa2kK3f8I+5M=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -343,6 +343,9 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .tstrip{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
 .tchip{display:inline-flex;align-items:center;gap:8px;border:0;background:var(--spruce);color:light-dark(#fff,#0b151c);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:14px;font-weight:600;text-align:left}
 .tchip .s{font-weight:400;opacity:.92}
+.tchip .tl{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;opacity:.8}
+.tchip .td{font-size:17px;font-weight:800;line-height:1.1}
+.tchip .tt{font-weight:600}
 .tchip.more{background:transparent;color:var(--spruce);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--spruce) 60%,transparent);font-weight:600}
 .det{border-top:1px solid var(--line);padding:12px 14px 14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-size:15px}
 .det div b{display:block;font-size:13px;color:var(--mute);font-weight:600}
@@ -1200,13 +1203,13 @@ function cardHTML({p,st}){
   const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+wantT.slice(0,hs?1:2).map(t=>`<span class="tag tp">${esc(TOP[t])}</span>`).join("");
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
   const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
-  const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}">Trip planned: ${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}">${g.length} trips ${esc(fmtDay(parseYmd(x.date)).replace(/^(Today|Tomorrow)$/,s=>s.toLowerCase()).replace(/^(?!today|tomorrow)/,"on "))} <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
+  const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=WANT.has(p.n);
   return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${esc(cost)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
-const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="Want to go" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
+const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
 function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=!WANT.has(p.n);if(on)WANT.add(p.n);else WANT.delete(p.n);saveWant();
   if(F.want&&!on){render();return}
-  const c=document.getElementById(id);if(c){c.classList.toggle("want",on);c.querySelectorAll("[data-want]").forEach(b=>{b.setAttribute("aria-pressed",on);b.textContent=b.classList.contains("wstar")?(on?"★":"☆"):on?"★ Want to go":"☆ Want to go"})}
+  const c=document.getElementById(id);if(c){c.classList.toggle("want",on);c.querySelectorAll("[data-want]").forEach(b=>{b.setAttribute("aria-pressed",on);b.title=on?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning";b.textContent=b.classList.contains("wstar")?(on?"★":"☆"):on?"★ Want to go":"☆ Want to go"})}
   renderPlanner();renderBell();
   const tr=on&&upTrips().find(x=>x.pid===p.id&&x.host!=="You");
   toast(on?(tr?"Saved. A trip is planned here "+fmtDay(parseYmd(tr.date))+" (see the bell)":ME?"Saved. We'll tell you about trips here":"Saved. Sign in to hear about trips here"):"Removed from your Want to go list")}
@@ -1368,8 +1371,9 @@ function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)ret
   return parts.map(m=>(m[1]==="-1"?"Last ":"Every "+NTH[+m[1]]+" ")+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
 const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):"";
 const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
+/* games (pro and college teams) show only under the Games & sports chip, or when searched for by name */
 function evMatch(e){if(F.q){const q=F.q.toLowerCase();if(![e.n,e.at,e.p.t,e.ed||""].some(x=>x.toLowerCase().includes(q)))return false}
-  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length&&!F.types.includes(e.p.ty))return false;return true}
+  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length?!F.types.includes(e.p.ty):e.p.ty==="game"&&!F.q)return false;return true}
 function evCard(e,d){const p=e.p;
   return`<article class="card ev"><div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
   <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),esc(e.at)+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
