@@ -43,13 +43,15 @@ Key = the `_kind` code research files use. "Type" = the `ty` value on the site t
 | gokart | Go-kart track (indoor electric karts too) | rec | Height minimums, junior karts |
 | minigolf | Outdoor mini golf | rec | Seasonal |
 | amusement | Amusement park, family rides, water park | rec | Discount days |
+| brewery | Family-friendly brewery, cidery or farm taproom | rec | Only where its own site welcomes kids (kids' menu, play area, lawn games, family hours); note age or time limits |
 | batting | Batting cages, driving range with kids' clubs | rec | |
 | paintball | Paintball, gel blaster, archery tag | rec | Minimum ages |
 | bike | Bike park, pump track, skate park | play | |
 | ski | Ski hill, tubing park, snowshoe and XC center | rec | Tubing hours, kids-ski-free deals |
 | sledding | Sledding hill | play | Town parks |
 | horseback | Trail rides, pony rides | rec | Ages and weight limits |
-| boat | Boat tours, ferries, paddle rentals | rec | Seasonal |
+| boat | Boat tours, ferries | rec | Seasonal |
+| gear | Gear rental at a put-in or trailhead (kayak, canoe, paddleboard, bike, snowshoe, ski) and outdoor gear libraries (e.g. Maine GearShare) | rec | Keep tight: only rentals at the water or trail, and lending programs; never ordinary outdoor shops |
 | fishing | Fishing ponds, ice fishing with gear loans | rec | Free fishing days |
 | corn | Corn maze, pumpkin patch, hayrides | farm | Fall |
 | pyo | Pick-your-own (berries, apples, Christmas trees) | farm | Seasonal |
@@ -82,6 +84,7 @@ Key = the `_kind` code research files use. "Type" = the `ty` value on the site t
 | beach | Beaches, state and provincial parks | beach |
 | swimhole | Lakes, swimming holes, splash pads | swim |
 | playground | Playgrounds, adventure playgrounds | play |
+| townpark | Town and city parks, rec areas, town forests, town beaches, splash pads, sledding hills | play / trail / swim | Walk every town's parks & rec page, not just state parks |
 
 ## Groups, classes and programs
 
@@ -93,6 +96,15 @@ Key = the `_kind` code research files use. "Type" = the `ty` value on the site t
 | volunteer | Family volunteering | volunteer |
 | sports | Pro, college and minor-league games | game |
 | market | Farmers' markets, craft fairs, agricultural fairs | market (proposed on research/markets-venues) |
+
+## Commercial listings stay tight
+Private businesses go in only when they are plainly built for families and kids and worth a trip (indoor play, mini golf, escape rooms with
+family rooms, ropes courses, family breweries whose site welcomes kids, rentals at a put-in). No shops (toy stores, outdoor stores).
+When unsure, leave it off and put it on the region's "maybe" list for the owner to decide.
+
+## Check coverage by area
+After each pass, count places per county (Maine, using towns.js) or per town (Alberta, North Jersey) against population, and fill
+the thin areas town by town with every row above. The latest table is in the research hand-off.
 
 ## How to search so businesses are not missed
 

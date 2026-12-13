@@ -7,7 +7,7 @@ checklist of kinds; it stays in the repo). Start with `node tools/upkeep.js`. Op
 Read `REPORT.md` in the research folder first: it explains why these kinds were missed and what this pass did and didn't reach.
 
 ## 1. Add the places (all three sites)
-Files (150 places in all; a cloud dry run added every one with no errors):
+Files (150 places in all, plus 171 town parks in step 1b; a cloud dry run added every one with no errors):
 - places.js (48): `maine-south-places.json`, `maine-north-places.json`, `maine-pass2-places.json`, `minigolf-places.json`, `named-places.json`
   (includes Moose Mountain Adventure Park in Richmond and the Kenneth E. Stoddard Shell Museum).
 - reddeer/places.js (47): `reddeer-places.json`, `reddeer-pass2-places.json`.
@@ -24,6 +24,21 @@ Files (150 places in all; a cloud dry run added every one with no errors):
 - Where a price isn't stated, leave `kc`/`ac` out (never 0 unless it's free). Use "Check the website for prices" in `ct` if needed.
 - Then `node tools/build-drive.js` and the region builds.
 - Duplicate check: SEA LIFE and LEGOLAND are both inside American Dream; keep both as separate places, same `pk` address.
+
+## 1b. Town and city parks (Ryan: "Do we not have town-level parks?!")
+Files (171 parks; a cloud dry run added every one, on top of step 1, with no errors): places.js (84) `maine-townparks-A.json`
+(Brunswick incl. Capt. William A. Fitzgerald Recreation & Conservation Area, Topsham, Bath) and `maine-townparks-B.json` (22 more towns);
+reddeer/places.js (83) `reddeer-townparks.json`; nnj/places.js (4) `nnj-townparks.json`. Each `.md` says which towns were walked.
+- Same geocode and `_note` rules as step 1. Nine Alberta parks carry `_party: "pavilion"`: tag them `pavilion` as in step 2b.
+- Belfast City Park is already listed and rents a pavilion (from $30): add the `pavilion` tag and `pty` from `maine-townparks-B.md`.
+- Two are for residents only (Bicentennial Nature Park, Augusta; Stonybrook Swim Club, Kinnelon): keep that first in `ct` so no one drives
+  there for nothing, or drop them if they read as clutter.
+- Lake George Regional Park (Canaan) was found again; it's already listed and was left out.
+
+## Coverage by area
+`COVERAGE.md` has places per county (Maine) and per town (Alberta, North Jersey). Thin areas: York, Androscoggin (Lewiston-Auburn),
+Somerset, Oxford, Kennebec, Penobscot, Aroostook and Washington County in Maine; Calgary, Edmonton and the towns around them in Alberta;
+nearly every North Jersey town. Add a check to check.js that prints this table, so thin areas show up after each pass.
 
 ## 2. Discounts on listings (Opus) — ask Ryan before building if anything below is a new direction
 Files: `discounts-maine.json` (32), `discounts-reddeer.json` (33), `discounts-nnj.json` (28), `discounts-pass2.json` (33, with a `region` field; where it covers the same program as pass 1, e.g. Museums for All, pass 2 wins). Each has `venues` (place names; most match
@@ -58,9 +73,12 @@ each kind from tools/place-types.md, how many places, and what's still to check.
 (counts per site, and the deal line on a sample card). Spot-check an indoor play place and a deal line on a phone.
 
 ## Still to research (third pass, cloud)
-Both passes ran into the shared search and fetch limits. The `*-report.md` files list the kinds and towns not reached. Also left:
+All passes ran into the shared search and fetch limits. The `*-report.md` files list the kinds and towns not reached. Also left:
 mini golf in Alberta and North Jersey (`minigolf-report.md`), 20 places named in listings (`named-shortlist.md`, incl. Statue of Liberty /
 Ellis Island for NNJ), party tags for ~640 places, pavilion pages for Alberta Parks, Parks Canada, Edmonton, Red Deer and Maine towns. Earlier list:
 Maine candlepin bowling, rinks, climbing, mini golf, horseback, Lewiston/Augusta/Waterville fun centers; Alberta Calgary and Edmonton
 arcades, escape rooms, go-karts, library passes, team reading programs; North Jersey rinks, ski hills, farms, playgrounds, go-karts,
 ropes courses, Mountain Creek and American Dream deals.
+Town parks still to walk: North Jersey from Rockaway on, plus Morris and Passaic county parks; Maine Freeport to Rockport, Hallowell,
+Farmington, Orono, Old Town, Caribou. Thin-area fill, Washington County first, then York, Lewiston-Auburn, Somerset, Oxford, Kennebec,
+Aroostook. Family-friendly breweries (own site must welcome kids) and gear rental at put-ins and gear libraries, all three regions.

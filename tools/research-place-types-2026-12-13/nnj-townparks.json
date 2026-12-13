@@ -1,0 +1,120 @@
+[
+ {
+  "n": "Stonybrook Swim Club",
+  "t": "Butler",
+  "_addr": "1 Grace Valley Rd, Butler, NJ 07405",
+  "ty": "swim",
+  "_kind": "swimhole",
+  "tp": [
+   "pe"
+  ],
+  "kc": 8,
+  "ac": 10,
+  "ct": "Day passes for Tri-Boro residents (Butler, Bloomingdale, Kinnelon): kids under 16 $8 weekdays, $10 weekends; adults $10 weekdays, $15 weekends; $5 flat after 4 pm on weekdays. Season memberships from $125 single, $300 family (2026)",
+  "hs": "Summer season: Sun-Thu park 11-6, swimming 11-5:45; Fri-Sat park 11-7, swimming 11-6:45",
+  "h": "0-4 11-18;5-6 11-19",
+  "m": "6-9",
+  "s": "out",
+  "f": "picnic bath",
+  "pk": "1 Grace Valley Rd, Butler.",
+  "ed": "Butler's lakeside swim club has a sandy beach, a full playground, volleyball, basketball, horseshoes and water basketball, with shaded picnic and grill areas.",
+  "tip": "Day admission is for Tri-Boro residents and guests of members, so bring proof of address. A refreshment stand is open daily in season, and members can buy group guest passes for birthday picnics.",
+  "web": "butlerborough.com",
+  "src": [
+   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17417",
+   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17420"
+  ],
+  "_note": "Season dates not posted; months 6-9 assumed for summer season. Fetched page was a stored copy dated 2026-12-10 showing 2026 fees. Group guest passes for parties, not a pavilion rental, so no _party tag.",
+  "ll": null,
+  "checked": "2026-12-13"
+ },
+ {
+  "n": "Bogue Pond Park Playground",
+  "t": "Bloomingdale",
+  "_addr": "17 Sandra Ln, Bloomingdale, NJ 07403",
+  "ty": "play",
+  "_kind": "playground",
+  "tp": [
+   "pe",
+   "early"
+  ],
+  "kc": 0,
+  "ac": 0,
+  "ct": "Free",
+  "hs": "Dawn to dusk",
+  "h": null,
+  "m": "all",
+  "s": "out",
+  "f": "verify",
+  "pk": "Sandra Ln at Bogue Dr, Bloomingdale.",
+  "ed": "A neighborhood playground beside Bogue Pond, which the borough plans to rebuild as an inclusive playground.",
+  "tip": "Check the borough's recreation office for the rebuild schedule before you go, since the equipment may change.",
+  "web": "bloomingdalenj.net",
+  "src": [
+   "https://www.bloomingdalenj.net/cn/webpage.cfm?TPID=18691"
+  ],
+  "_note": "Only source is the borough's Green Acres grant notice; current equipment and amenities not described. Borough recreation pages list no parks. Sloan Park (Main St) seen only in parcel records, not added.",
+  "ll": null,
+  "checked": "2026-12-13"
+ },
+ {
+  "n": "Foothills Park",
+  "t": "Pompton Plains",
+  "_addr": "West Pkwy and Mountain Ave, Pompton Plains, NJ 07444",
+  "ty": "play",
+  "_kind": "playground",
+  "tp": [
+   "pe",
+   "early",
+   "eco"
+  ],
+  "kc": 0,
+  "ac": 0,
+  "ct": "Free",
+  "hs": "Dawn to dusk",
+  "h": null,
+  "m": "all",
+  "s": "out",
+  "f": "dogs freepark verify",
+  "pk": "West Pkwy at Mountain Ave, Pompton Plains. Parking lot on site.",
+  "ed": "Pequannock Township's park at the foot of the mountain has a playground, a fenced dog park and a marked woodland trail.",
+  "tip": "The township posts a printable trail map for the Foothills Park Trail on its Township Trails page, handy to download before you go.",
+  "web": "peqtwp.org",
+  "src": [
+   "https://www.peqtwp.org/186/Township-Parks",
+   "https://www.peqtwp.org/226/Township-Trails"
+  ],
+  "_note": "Facility listing shows Dog Park, Parking, Playground 'plus 2 more' features; detail page not read (fetch budget). Hours not posted.",
+  "ll": null,
+  "checked": "2026-12-13"
+ },
+ {
+  "n": "Pompton Riverwalk",
+  "t": "Pompton Plains",
+  "_addr": "Pompton Plains, NJ 07444",
+  "ty": "trail",
+  "_kind": "trail",
+  "tp": [
+   "eco",
+   "pe"
+  ],
+  "kc": 0,
+  "ac": 0,
+  "ct": "Free",
+  "hs": "Dawn to dusk",
+  "h": null,
+  "m": "all",
+  "s": "out",
+  "f": "verify",
+  "pk": "See the township trail map for access points.",
+  "ed": "A township walking trail along the Pompton River, one of four trails Pequannock maps for residents and visitors.",
+  "tip": "Download the Pompton Riverwalk Trail Map from the township's Township Trails page to find the trailheads.",
+  "web": "peqtwp.org",
+  "src": [
+   "https://www.peqtwp.org/226/Township-Trails"
+  ],
+  "_note": "Trailhead address, length and parking not read; they are in a PDF map not fetched. Mountainside Park Trail and Aquatic Park Trail also listed there, not added for lack of detail.",
+  "ll": null,
+  "checked": "2026-12-13"
+ }
+]
