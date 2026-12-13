@@ -28,14 +28,29 @@ function from(D, town) {
   const t = D.T.find(x => x[0] === town); if (!t) throw new Error("no town " + town);
   D.L.forEach(p => p.min = D.driveMin(miles([t[2], t[3]], p.ll)));
 }
-/* the same order the page uses for a search: rank, then drive time (every place open) */
+/* the same order the page uses for a search: rank, then drive time (every place open), then the variety mix (mixKinds in index.html) */
 function search(D, q, town) {
   from(D, town || D.home);
   const r = D.SRCH.places(q, D.L, D.TOP), c = {};
-  const rows = [...r].map(([p, v]) => ({ p, v, s: v * 1000 + D.SRCH.score(p.min, 0, D.SRCH.bonus(p, c), false) }));
+  let rows = [...r].map(([p, v]) => ({ p, v, s: v * 1000 + D.SRCH.score(p.min, 0, D.SRCH.bonus(p, c), false) }));
   rows.sort((a, b) => b.s - a.s || a.p.n.localeCompare(b.p.n));
+  rows = D.SRCH.mix(rows, { kind: r => r.p.ty, score: r => r.s, tier: () => 0, gap: 1025, skip: D.SRCH.asked(q, D.L, D.TOP) });
   rows.sounds = r.sounds; return rows;
 }
+/* browsing as the page's Suggested sort does it: score, then the variety mix (no trips, every place open) */
+function browse(D, town, c = {}) {
+  from(D, town);
+  const rows = D.L.map(p => ({ p, score: D.SRCH.score(p.min, D.SRCH.pen(p, "open", c), D.SRCH.bonus(p, c), false) })).sort((a, b) => b.score - a.score);
+  return D.SRCH.mix(rows, { kind: r => r.p.ty, score: r => r.score, tier: () => 0, gap: 25, skip: new Set() });
+}
+/* the most of one kind in any 6 places in a row, at the top, the first 6 */
+function worstRun(rows, skip = new Set()) {
+  let w = 0, at = "";
+  for (let i = 0; i + 6 <= Math.min(rows.length, 6); i++) { const c = {}; rows.slice(i, i + 6).forEach(r => { c[r.p.ty] = (c[r.p.ty] || 0) + 1; }); for (const k in c) if (!skip.has(k) && c[k] > w) { w = c[k]; at = k; } }
+  return { w, at };
+}
+/* searches that don't ask for one kind of place, so their top results must be mixed */
+const MIXED = ["free", "indoor", "history", "kids", "rainy day", "outdoor", "animals"];
 
 const CASES = require("./search-cases.js");
 
@@ -61,6 +76,27 @@ function run(only) {
       if (!!x.sounds !== !!rows.sounds && !x.none) errs.push(x.sounds ? "expected sound-alike results" : "fell back to sound-alikes");
       if (errs.length) { bad++; out.push(`  ${k} "${q}"${town ? " from " + town : ""}: ${errs.join(", ")}\n      got: ${head.join("; ")}`); }
     }
+    /* variety: browsing and searches that don't ask for a kind never put more than 2 of one kind in any 6 in a row */
+    for (const town of [D.home]) {
+      n++; const v = worstRun(browse(D, town));
+      if (v.w > 2) { bad++; out.push(`  ${k} browsing from ${town}: ${v.w} of one kind (${v.at}) within 6 in a row`); }
+      const close = browse(D, town).slice(0, 20), plain = (from(D, town), D.L.map(p => ({ p, min: p.min })).sort((a, b) => a.min - b.min));
+      n++; if (close.some((r, i) => r.p.min > plain[i].min + 30)) { bad++; out.push(`  ${k} browsing from ${town}: the mix pushes a place more than 30 minutes behind the closest`); }
+    }
+    for (const q of MIXED) {
+      const rows = search(D, q), skip = D.SRCH.asked(q, D.L, D.TOP);
+      if (rows.length < 8) continue; n++; const v = worstRun(rows, skip);
+      if (v.w > 2) { bad++; out.push(`  ${k} "${q}": ${v.w} of one kind (${v.at}) within 6 in a row`); }
+    }
+    /* a search that asks for a kind may be all that kind (not held to 2 in 6) */
+    n++; { const rows = search(D, "library"), hits = rows.slice(0, 6).filter(r => r.p.ty === "library").length;
+      if (hits < 5) { bad++; out.push(`  ${k} "library": only ${hits} libraries in the top 6`); } }
+    /* rain: a very wet day never changes an outdoor place's score, and lifts an indoor one by at most 4 minutes' worth */
+    n++; { from(D, D.home); const sc = (p, c) => D.SRCH.score(p.min, D.SRCH.pen(p, "open", c), D.SRCH.bonus(p, c), false);
+      const out1 = D.L.filter(p => p.s === "out" && sc(p, { wet: 90, warm: 40 }) !== sc(p, { wet: 10, warm: 40 }) && sc(p, { wet: 90, warm: 40 }) !== sc(p, {}));
+      const in1 = D.L.filter(p => p.s === "in" && sc(p, { wet: 90, warm: 40 }) - sc(p, { wet: 10, warm: 40 }) > 4);
+      if (out1.length) { bad++; out.push(`  ${k}: rain changes the score of outdoor places: ${out1.slice(0, 3).map(p => p.n).join("; ")}`); }
+      if (in1.length) { bad++; out.push(`  ${k}: rain lifts indoor places by more than 4: ${in1.slice(0, 3).map(p => p.n).join("; ")}`); } }
     /* browsing: drive time leads, so no place sits ahead of one that is more than 10 minutes closer */
     for (const town of [D.home]) {
       from(D, town); n++; const c = {};

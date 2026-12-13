@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-O9BPMQMRTOZ40dguergonAOIADvLtmIIh2agCOOHtZk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-t1KTbz1TsdM9QDhTGioi79AF68c/2BmF0DZuewBPx8E=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -1289,9 +1289,23 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   function bonus(p,c){let b=0;if(c.want)b+=6;if(c.trip)b+=6;if((p.fl||[]).includes("hsprog"))b+=4;if(p.kc===0&&p.ac===0)b+=3;else if(p.kc!=null&&p.kc<=5)b+=1;
     if(c.wet!=null){if(c.wet>=60&&p.s==="in")b+=4;else if(c.wet<25&&c.warm>=45&&p.s!=="in")b+=3}
     if(c.topics&&c.topics.length)b+=2*(p.tp||[]).filter(t=>c.topics.includes(t)).length;if(p.hsp||p.tip)b+=1;return b}
-  function pen(p,k,c){let x=PEN[k]??0;if(c.wet!=null&&c.wet>=60&&p.s==="out")x+=20;if((p.fl||[]).includes("verify"))x+=5;return x}
+  /* no rain penalty: families still go out in the rain, and the indoor filter is there for those who don't (rain only adds the small indoor bonus above) */
+  function pen(p,k,c){let x=PEN[k]??0;if((p.fl||[]).includes("verify"))x+=5;return x}
   const score=(min,x,b,unset)=>unset?b-x:-(min+x)+Math.min(b,10,min/5);
-  return{places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,fold,stem,sound}})();
+  /* kinds of place (p.ty) the search itself asks for ("library", "skate park"): a list of those may be all one kind */
+  function asked(q,list,TOP){const V=vocab(list,x=>placeF(x,TOP)),Q=compile(q,V,false),out=new Set();
+    for(const ty in KIND){const T=toks(KIND[ty],true);if(Q.C.some(c=>!c.opt&&[...c.m.keys()].some(t=>T.has(t))))out.add(ty)}
+    return out}
+  /* Variety: rows come sorted best first. Walk down them and, where the next row would be a 3rd of one kind within any 6 in
+     a row, take the best later row of another kind instead, but only one that is nearly as good (same tier, score within
+     gap), so distance stays the main order. Kinds in "skip" (the search asked for them) are never held back.
+     o: {kind(r), score(r), tier(r), gap, cap (2), win (6), skip (Set)} */
+  function mix(rows,o){const cap=o.cap||2,win=o.win||6,out=[],rest=rows.slice();
+    while(rest.length){const h=rest[0],last=out.slice(1-win),ok=r=>{const k=o.kind(r);return o.skip&&o.skip.has(k)||last.filter(x=>o.kind(x)===k).length<cap};
+      let pick=0;if(!ok(h))for(let i=1;i<rest.length;i++){const r=rest[i];if(o.tier(r)!==o.tier(h)||o.score(h)-o.score(r)>o.gap)break;if(ok(r)){pick=i;break}}
+      out.push(rest.splice(pick,1)[0])}
+    return out}
+  return{places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,mix,asked,fold,stem,sound}})();
 function passes(p,st){
   if(F.hs&&!p.fl.includes("hsprog"))return false;
   if(F.want&&!WANT.has(p.n))return false;
@@ -1394,6 +1408,7 @@ function render(){
   else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
   {const sch=rows.filter(r=>r.st.k==="sched");if(sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
+  if(F.sort==="suggested")mixKinds(rows);
   SHOWN=rows;renderPlanner();
   if(VIEW==="events"){renderEvents();$("#mapwrap").hidden=true;renderCal();renderSoon();renderBell();updateFbar();return}
   const nOpen=rows.filter(r=>r.st.k==="open").length;
@@ -1455,6 +1470,12 @@ const sugCtx=(p,wet,warm)=>({want:WANT.has(p.n),trip:typeof S!=="undefined"&&upT
 function searchScore(p,st){const c=sugCtx(p,null,null);
   return SRCH.places(F.q,PLACES,TOP).get(p)*1000+SRCH.score(HOME.unset?0:p.min,SRCH_PEN[st.k]??0,SRCH.bonus(p,c),HOME.unset)}
 /* Browsing: drive time leads, and no bonus outranks a clearly closer place (SRCH.score) */
+/* Suggested (and search) spread the kinds out: no 3rd of one kind within 6 in a row unless the search asked for that kind, and
+   only swapping in places nearly as good (rows with a planned trip stay put; scheduled-only places stay at the end) */
+function mixKinds(rows){const n=rows.findIndex(r=>r.st.k==="sched"),m=n<0?rows.length:n,tr=new Set(upTrips().filter(inView).map(x=>x.pid)),
+    skip=F.q?SRCH.asked(F.q,PLACES,TOP):new Set(),rk=F.q?SRCH.places(F.q,PLACES,TOP):null;
+  const out=SRCH.mix(rows.slice(0,m),{kind:r=>r.p.ty,score:r=>r.score,tier:r=>tr.has(r.p.id)?r.p.id:0,gap:rk?1025:25,skip});
+  out.forEach((r,i)=>{rows[i]=r})}
 function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p,wet,warm);
   return SRCH.score(p.min,SRCH.pen(p,st.k,c),SRCH.bonus(p,c),HOME.unset)}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
