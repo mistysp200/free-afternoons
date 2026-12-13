@@ -61,3 +61,6 @@ Edmonton (none checked), Olds, most of Sylvan Lake and Lacombe, and most of Calg
 
 ## North Jersey: 0 added (breweries-nnj.json is empty)
 Not reached: the fetch limit ran out before this region started. Morris, Passaic, Sussex and northern Bergen and Essex counties all still need the full walk.
+
+
+Maine Beer Company: removed from breweries-maine.json. Ryan chose to leave it off (Dec 13), since its site only says under-21s are welcome with a parent.

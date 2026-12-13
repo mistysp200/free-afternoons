@@ -37,11 +37,18 @@ reddeer/places.js (83) `reddeer-townparks.json`; nnj/places.js (4) `nnj-townpark
 
 ## 1c. Washington County, family breweries, gear rental and lending
 Files (a cloud dry run added all 56 on top of steps 1 and 1b): places.js `washington-places.json` (33), `breweries-maine.json` (7),
-`gear-maine.json` (7); reddeer/places.js `breweries-reddeer.json` (2), `gear-reddeer.json` (5); nnj/places.js `gear-nnj.json` (2).
+`gear-maine.json` (7), `thin-maine-places.json` (58: Lewiston-Auburn, York County, Skowhegan, Madison, Oxford County); reddeer/places.js
+`breweries-reddeer.json` (2), `gear-reddeer.json` (5); nnj/places.js `gear-nnj.json` (2), `breweries-nnj.json` (6), `nnj-townparks-2.json` (59).
+A cloud dry run added all of them with no errors.
 - Ryan's limit: "keep the commercial listings very, very tight and only vetted, real family places." Each brewery's own site says kids
   are welcome (exact wording and URL in `breweries-report.md`); age or time limits go first in `tip`.
-- Maine Beer Company's kids' wording is thin (under-21s welcome with a parent; no kids' menu or play area). Ryan named it, so it's in;
-  ask him whether to keep it. Ricker Hill's cider shop may sit better inside a farm listing.
+- Maine Beer Company is left off by Ryan's choice (its site only says under-21s are welcome with a parent). Don't add it.
+  Ricker Hill's cider shop may sit better inside a farm listing. Krogh's (Sparta) is a brewpub kept for its kids' menu; drop it if it reads as a restaurant.
+- Residents-only swim spots (Bicentennial Nature Park, Stonybrook Swim Club, Mount Hope Pond, James Roe pool, Mountain Lakes beaches): say so
+  first in `ct`, or drop them if they read as clutter.
+- Pavilions to tag `pavilion` (`_party` in the records): 5 in `nnj-townparks-2.json`, 4 in `thin-maine-places.json`.
+- `thin-maine-report.md` has updates for existing cards: Lake Grove Park (Auburn) lends free canoes, kayaks and pedal boats; Kennedy Park
+  (Lewiston) has an outdoor pool.
 - `gear-report.md` has "Add to existing cards": rentals at parks already listed (Pyramid Mountain snowshoes, Sunrise Lake boats,
   Strathcona Wilderness Centre, Bower Ponds). Add a line to those cards rather than new listings. Merge Maine Bound Gear Library into
   the existing Maine Bound card if that reads better. Katahdin Gear Library shows a "November 2026 Closure" image: check it's open.
@@ -91,7 +98,7 @@ Ellis Island for NNJ), party tags for ~640 places, pavilion pages for Alberta Pa
 Maine candlepin bowling, rinks, climbing, mini golf, horseback, Lewiston/Augusta/Waterville fun centers; Alberta Calgary and Edmonton
 arcades, escape rooms, go-karts, library passes, team reading programs; North Jersey rinks, ski hills, farms, playgrounds, go-karts,
 ropes courses, Mountain Creek and American Dream deals.
-Town parks still to walk: North Jersey from Rockaway on, plus Morris and Passaic county parks; Maine Freeport to Rockport, Hallowell,
-Farmington, Orono, Old Town, Caribou. Thin-area fill: rest of Washington County (farms, Pembroke, Princeton, Danforth), then York, Lewiston-Auburn, Somerset, Oxford, Kennebec,
-Aroostook. Breweries: North Jersey (not started), Lewiston-Auburn, Augusta, Midcoast, York County, Bar Harbor, Edmonton, Olds, Sylvan Lake, Calgary.
+Town parks still to walk: North Jersey pages not reached in `nnj-townparks-2.md` (Morris County directory, Passaic County parks, Lincoln Park, Parsippany); Maine Freeport to Rockport, Hallowell,
+Farmington, Orono, Old Town, Caribou. Thin-area fill: rest of Washington County (farms, Pembroke, Princeton, Danforth), Saco and the gaps in `thin-maine-report.md`, then Lewiston-Auburn, Somerset, Oxford, Kennebec,
+Aroostook. Breweries: North Jersey beyond Morris County, Lewiston-Auburn, Augusta, Midcoast, York County, Bar Harbor, Edmonton, Olds, Sylvan Lake, Calgary.
 Gear: New Jersey state park rentals (pages came back empty).
