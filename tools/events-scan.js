@@ -5,6 +5,8 @@
 
    node tools/events-scan.js                  scan Maine feeds, next 90 days
    node tools/events-scan.js reddeer          scan Alberta feeds
+   node tools/events-scan.js nnj              scan North Jersey feeds
+   A feed with "floating": true reads iCal times that end in Z as local time (for calendars that label local times as UTC).
    node tools/events-scan.js --days 45        change the window
    node tools/events-scan.js --all            also show events we already have
    node tools/events-scan.js --probe site.org [more.org]   find which feed type a site offers
@@ -63,7 +65,7 @@ async function readIcal(f, tz) {
       const raw = line(k); if (!raw) return null;
       const v = raw.slice(raw.lastIndexOf(':') + 1), zone = (raw.match(/TZID=([^:;]+)/) || [])[1];
       const m = v.match(/^(\d{4})(\d\d)(\d\d)(?:T(\d\d)(\d\d)(?:\d\d)?)?(Z?)$/); if (!m) return null;
-      if (m[6]) return Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0));
+      if (m[6] && !f.floating) return Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0));
       return wall(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), zone && /^[A-Za-z]+\/[A-Za-z_]+$/.test(zone) ? zone : tz);
     };
     const un = (s) => s.replace(/\\n/g, ' ').replace(/\\,/g, ',').replace(/\\;/g, ';').replace(/\\\\/g, '\\');
@@ -155,13 +157,13 @@ async function probe(sites) {
 }
 
 (async () => {
-  if (flag('--probe')) { const list = val('--file') ? fs.readFileSync(val('--file'), 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : args.filter(a => !a.startsWith('--') && a !== 'reddeer'); return probe(list); }
-  const region = args.includes('reddeer') ? 'reddeer' : 'maine';
+  if (flag('--probe')) { const list = val('--file') ? fs.readFileSync(val('--file'), 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : args.filter(a => !a.startsWith('--') && a !== 'reddeer' && a !== 'nnj'); return probe(list); }
+  const region = args.includes('reddeer') ? 'reddeer' : args.includes('nnj') ? 'nnj' : 'maine';
   const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, 'event-feeds.json'), 'utf8'))[region];
-  const evFile = region === 'maine' ? 'events.js' : 'reddeer/events.js';
+  const evFile = region === 'maine' ? 'events.js' : region + '/events.js';
   const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, evFile), 'utf8'), ctx);
   const mine = ctx.window.EVENTS || [];
-  const pctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, region === 'maine' ? 'places.js' : 'reddeer/places.js'), 'utf8') + ';window.P=PLACES', pctx);
+  const pctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, region === 'maine' ? 'places.js' : region + '/places.js'), 'utf8') + ';window.P=PLACES', pctx);
   const placeNames = new Set(pctx.window.P.filter(p => !p.gone && !p.same).map(p => p.n));
   const days = +val('--days', 90), now = Date.now(), until = now + days * 864e5;
   let newCount = 0, total = 0;
