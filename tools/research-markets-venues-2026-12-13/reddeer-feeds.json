@@ -1,0 +1,11 @@
+[
+ {
+  "at": "Cow Palace (Olds Regional Exhibition)",
+  "type": "tribe",
+  "url": "https://oldsregionalexhibition.com",
+  "only": "market|rodeo|fair|family|kids|circus|show|festival|classic",
+  "skip": "sale|bull|heifer|charolais|angus|happy hour|beer",
+  "note": "Mostly livestock sales and horse shows; keep markets, rodeos and family events only. Also offers .ics export (post_type=tribe_events).",
+  "_tested": "WebFetch 2026-12-13: /wp-json/tribe/events/v1/events returned valid JSON, events array with 3 items (Dec 17-19 cattle sales)"
+ }
+]

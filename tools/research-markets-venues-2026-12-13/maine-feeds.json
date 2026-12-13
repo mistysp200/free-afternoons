@@ -1,0 +1,47 @@
+[
+ {
+  "at": "Cross Insurance Arena",
+  "type": "rss",
+  "url": "https://www.crossarenaportland.com/events/rss",
+  "only": "circus|disney on ice|on ice|monster|paw patrol|family|kids|sesame|bluey|cirque|magic|dinosaur|globetrotters|marvel|ice show|puppet|shrine",
+  "note": "Carbonhouse site. Offers an RSS 2.0 feed with an ev: event namespace (start/end dates), but the scanner has no rss reader yet; would need one, or use the HTML list at /events/all. Mixes Mariners hockey, concerts and WWE, so an only regex is needed.",
+  "_tested": "WebFetch 2026-12-13: /events/rss returned RSS 2.0 with items Disney On Ice (Dec 12-13 2026), Mariners games; no .ics or JSON-LD visible on /events"
+ },
+ {
+  "at": "Cross Insurance Center",
+  "type": "jsonld",
+  "url": "https://www.crossinsurancecenter.com/events",
+  "only": "circus|disney on ice|on ice|monster|paw patrol|family|kids|sesame|bluey|cirque|magic|dinosaur|globetrotters|marvel|ice show|puppet|shrine",
+  "note": "WordPress with a custom 'event' post type (not The Events Calendar). /wp-json/wp/v2/event lists posts but holds no event dates (acf empty), and /wp-json/tribe/events/v1/events errors. JSON-LD on /events not confirmed; probe with node tools/events-scan.js --probe crossinsurancecenter.com before relying on it. Mixes PBR, comedy, concerts and markets.",
+  "_tested": "WebFetch 2026-12-13: /events HTML list (12 events Dec 20 2026 - Apr 15 2027); /wp-json/wp/v2/event = 10 posts without dates; tribe endpoint client_error; no .ics links"
+ },
+ {
+  "at": "Augusta Civic Center",
+  "type": "squarespace",
+  "url": "https://www.augustaciviccenter.org/events",
+  "only": "circus|disney on ice|on ice|monster|paw patrol|family|kids|sesame|bluey|cirque|magic|dinosaur|globetrotters|marvel|ice show|puppet|shrine",
+  "note": "Squarespace events collection (each event has ?format=ical export). Mostly conferences, trade shows and craft fairs, so keep an only regex.",
+  "_tested": "WebFetch 2026-12-13: /events showed 36 Squarespace event items Sep 2026 - Feb 9 2027 with Google Calendar/ICS export links; ?format=json not fetchable by WebFetch (robots.txt disallow), so JSON untested"
+ },
+ {
+  "at": "Merrill Auditorium",
+  "type": "none",
+  "url": "https://porttix.com/whats-on-search/?genre=family",
+  "note": "PortTIX (city box office, WordPress) has no Events Calendar endpoints and no iCal/RSS; wp-json lists only core routes. The Family genre page is the best manual check.",
+  "_tested": "WebFetch 2026-12-13: /wp-json/tribe/events/v1/events client_error; /wp-json/ namespaces have no event routes; genre=family page lists 11 shows"
+ },
+ {
+  "at": "Collins Center for the Arts",
+  "type": "none",
+  "url": "https://www.collinscenterforthearts.com/events",
+  "note": "WordPress without The Events Calendar; paginated HTML list (/events/page/2/ to /4/). Ticketing on eVenue. Manual check, or probe for JSON-LD with events-scan --probe.",
+  "_tested": "WebFetch 2026-12-13: /events/?ical=1 returned HTML (no VCALENDAR); /wp-json/tribe/events/v1/events client_error; no iCal/RSS links on /events"
+ },
+ {
+  "at": "Waterville Opera House",
+  "type": "none",
+  "url": "https://www.watervillecreates.org/operahouse/events/",
+  "note": "WordPress (WooCommerce-style ticketing) with no Events Calendar markers and no iCal/RSS links; manual check. Mixes tribute bands, comedy and concerts with family shows (Missoula Children's Theatre, school shows, Peking Acrobats).",
+  "_tested": "WebFetch 2026-12-13: /operahouse/ and /operahouse/events/ list shows Dec 2026-Jun 2027; no feed links or tribe markers seen"
+ }
+]

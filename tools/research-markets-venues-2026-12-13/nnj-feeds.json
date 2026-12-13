@@ -1,0 +1,10 @@
+[
+ {
+  "at": "bergenPAC",
+  "type": "rss",
+  "url": "https://www.bergenpac.org/events/rss",
+  "only": "blippi|dinosaur|dino|harold|purple crayon|kids|jr\\.|disney|ballet|circus|cirque|magic|paw patrol|bluey|family|puppet|pete the cat|dog man|sesame",
+  "note": "RSS 2.0 with RSS Event module (ev:startdate in UTC, ev:location, ev:type). Needs an 'rss' scanner type; times are UTC so convert to America/New_York. Mostly concerts and comedy, so use the only regex.",
+  "_tested": "WebFetch 2026-12-13: 39 items, 2026-12-14 to 2027-11-26"
+ }
+]
