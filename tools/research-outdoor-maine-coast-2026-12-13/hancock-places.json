@@ -215,7 +215,10 @@
  {
   "n": "Church Land Preserve",
   "t": "Deer Isle",
-  "ll": null,
+  "ll": [
+   44.22374,
+   -68.67128
+  ],
   "_addr": "King Row, across from Mount Adams Cemetery, under 1 mi from Route 15, Deer Isle, ME 04627",
   "ty": "trail",
   "tp": [
@@ -240,8 +243,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Trust's map link points at King Row the road, not the lot, so no pin. Trail length given as 1.5 and 2.5 mi on the same page.",
-  "_pass": 1
+  "_note": "Trust's map link points at King Row the road, not the lot, so no pin. Trail length given as 1.5 and 2.5 mi on the same page. Pin (listing point): From the trust's own 'Get Directions' Google Maps link, which targets King Row (the road the preserve is on, across from Mount Adams Cemetery), not the lot itself. Place-marker numbers (!3d/!4d) used; the map-view @ center is 44.2244511,-68.6725436.",
+  "_pass": 1,
+  "_pinsrc": "https://www.islandheritagetrust.org/church-land-preserve/"
  },
  {
   "n": "Carrying Place Preserve",
@@ -457,7 +461,10 @@
  {
   "n": "Hundred Acre Wood Trail",
   "t": "Brooklin",
-  "ll": null,
+  "ll": [
+   44.31403,
+   -68.57916
+  ],
   "_addr": "High St, 0.1 mi from the four corners of Hales Wood Rd, River Rd and Hales Hill Rd, Brooklin, ME 04616",
   "ty": "trail",
   "tp": [
@@ -483,8 +490,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No coordinates on the trust or Trail Finder page; geocode from address.",
-  "_pass": 1
+  "_note": "No coordinates on the trust or Trail Finder page; geocode from address. Pin (listing point): Maine Trail Finder place point, not labeled as trailhead. About 5 km north of Brooklin village, near the Brooklin/Sedgwick line; check against the High St trailhead.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/hundred-acre-wood-trail"
  },
  {
   "n": "Ferry Landing Natural Area",
@@ -596,7 +604,10 @@
  {
   "n": "John B. Mountain",
   "t": "Brooksville",
-  "ll": null,
+  "ll": [
+   44.34654,
+   -68.76153
+  ],
   "_addr": "West side of Breezemere Rd, 0.8 mi from Route 176, Brooksville, ME 04617",
   "ty": "trail",
   "tp": [
@@ -622,8 +633,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No coordinates on trust or Trail Finder page. Town assigned from the trust's trails-by-town list (Brooksville).",
-  "_pass": 1
+  "_note": "No coordinates on trust or Trail Finder page. Town assigned from the trust's trails-by-town list (Brooksville). Pin (listing point): Maine Trail Finder place point; page says the small lot and trailhead are on the west side of Breezemere Rd 0.8 mi from ME-176, overflow lot 0.2 mi north. Point not labeled as the trailhead.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/john-b-mountain"
  },
  {
   "n": "Cooper Farm at Caterpillar Hill",
@@ -800,7 +812,10 @@
  {
   "n": "Hatch Cove Preserve",
   "t": "Castine",
-  "ll": null,
+  "ll": [
+   44.3973,
+   -68.8069
+  ],
   "_addr": "Route 166 just north of the British Canal, park on Wadsworth Cove Rd, Castine, ME 04421",
   "ty": "trail",
   "tp": [
@@ -825,8 +840,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No sourced pin; roadside parking only.",
-  "_pass": 1
+  "_note": "No sourced pin; roadside parking only. Pin (access site): Maine Coastal Public Access Guide sheet 'Hatch Cove Preserve, Castine' prints Lat/Long 44.3973, -68.8069; parking is along Wadsworth Cove Rd, preserve on the north side. Only 4 decimals printed.",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1050&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Penobscot Community Forest at Wallamatogus Mountain",
@@ -1009,7 +1025,10 @@
  {
   "n": "Meadowbrook Forest",
   "t": "Surry",
-  "ll": null,
+  "ll": [
+   44.51246,
+   -68.49165
+  ],
   "_addr": "Jill's Ln off Route 172, about 0.25 mi past the Surry Post Office toward Ellsworth, Surry, ME 04684",
   "ty": "trail",
   "tp": [
@@ -1034,8 +1053,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Trail Finder point (44.51246,-68.49165) is not tied to either trailhead, so no pin.",
-  "_pass": 1
+  "_note": "Trail Finder point (44.51246,-68.49165) is not tied to either trailhead, so no pin. Pin (listing point): Maine Trail Finder place point for the property, not tied to either trailhead (Surry trailhead: Jill's Ln off ME-172, 0.25 mi east of the Surry Post Office; Ellsworth trailhead: US-1, 2.8 mi west of downtown Ellsworth). Fine for the map, not for driving directions.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/meadowbrook-forest"
  },
  {
   "n": "Surry Forest",
@@ -1209,7 +1229,10 @@
  {
   "n": "Day Ridges Preserve",
   "t": "Gouldsboro",
-  "ll": null,
+  "ll": [
+   44.47496,
+   -68.05886
+  ],
   "_addr": "Route 1, 0.9 mi east of the Route 195 intersection, Gouldsboro, ME 04607",
   "ty": "trail",
   "tp": [
@@ -1234,8 +1257,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No coordinates on the page; geocode from address. Dog rule not stated.",
-  "_pass": 1
+  "_note": "No coordinates on the page; geocode from address. Dog rule not stated. Pin (listing point): Page prints 'GPS coordinates: 44.47495879, -68.0588592146' without saying lot or property; directions say lot and trailhead are 0.9 mi east of the Route 195/Route 1 intersection.",
+  "_pass": 1,
+  "_pinsrc": "https://frenchmanbay.org/preserve/day-ridges-preserve/"
  },
  {
   "n": "Mariaville Falls Preserve",
@@ -1344,7 +1368,10 @@
  {
   "n": "Schoodic Connector Trail (Lower Baker Hill)",
   "t": "Sullivan",
-  "ll": null,
+  "ll": [
+   44.54499,
+   -68.16521
+  ],
   "_addr": "Hiker lot on Punkinville Rd, 0.1 mi from Route 1, Sullivan, ME 04664",
   "ty": "trail",
   "tp": [
@@ -1369,8 +1396,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Page coordinates (44.54167,-68.16261) sit about 2 mi north of the described hiker lot, so not used. Dog rule not stated.",
-  "_pass": 1
+  "_note": "Page coordinates (44.54167,-68.16261) sit about 2 mi north of the described hiker lot, so not used. Dog rule not stated. Pin (listing point): Maine Trail Finder place point for the trail, not the lot. It agrees with the Frenchman Bay page's GPS (44.54167,-68.16261), which an earlier pass judged about 2 mi north of the Punkinville Rd hiker lot. Use as a general trail location, not for driving directions.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/schoodic-connector-trail"
  },
  {
   "n": "Schoodic Bog Preserve",
@@ -1515,7 +1543,10 @@
  {
   "n": "Frenchboro Preserve",
   "t": "Frenchboro",
-  "ll": null,
+  "ll": [
+   44.1137,
+   -68.3676
+  ],
   "_addr": "Frenchboro village at Lunt Harbor, Frenchboro Long Island, Frenchboro, ME 04635 (state ferry from Bass Harbor)",
   "ty": "trail",
   "tp": [
@@ -1540,8 +1571,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No coordinates on the MCHT page. Pets under control per MCHT.",
-  "_pass": 1
+  "_note": "No coordinates on the MCHT page. Pets under control per MCHT. Pin (access site): Maine Coastal Public Access Guide sheet 'Frenchboro Preserve, Frenchboro' prints Lat/Long 44.1137, -68.3676; trailheads on Gooseberry Point Rd and off the museum/library lot near the head of Lunt Harbor. Maine Trail Finder's listing point is 44.11378,-68.35501. Island reached by ferry from Bass Harbor.",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1103&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Kelley Farm Preserve",
@@ -1577,7 +1609,10 @@
  {
   "n": "Babson Creek Preserve",
   "t": "Mount Desert",
-  "ll": null,
+  "ll": [
+   44.3728,
+   -68.3309
+  ],
   "_addr": "Route 102, 0.2 mi north of the Route 3/198/102 junction, Somesville, Mount Desert, ME 04660",
   "ty": "trail",
   "tp": [
@@ -1602,13 +1637,17 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No coordinates or parking details on the MCHT page.",
-  "_pass": 1
+  "_note": "No coordinates or parking details on the MCHT page. Pin (access site): Maine Coastal Public Access Guide sheet 'Babson Creek Preserve, Mount Desert' prints Lat/Long 44.3728, -68.3309 (on-site parking for 1-5 cars). Maine Trail Finder's listing point is 44.37370,-68.32966. Only 4 decimals printed.",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1177&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Kittredge Brook Forest",
   "t": "Bar Harbor",
-  "ll": null,
+  "ll": [
+   44.38217,
+   -68.30464
+  ],
   "_addr": "Trailhead behind MDI High School by the tennis courts, Bar Harbor, ME 04609",
   "ty": "trail",
   "tp": [
@@ -1633,8 +1672,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No coordinates on MCHT page.",
-  "_pass": 1
+  "_note": "No coordinates on MCHT page. Pin (listing point): Maine Trail Finder place point; parking is by the tennis courts behind MDI High School, 1081 Eagle Lake Rd. Point not labeled as the lot.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/kittredge-brook-forest"
  },
  {
   "n": "Old Pond Preserve",
@@ -1822,7 +1862,10 @@
  {
   "n": "Cranberry Shores Preserve",
   "t": "Cranberry Isles",
-  "ll": null,
+  "ll": [
+   44.2378,
+   -68.25359
+  ],
   "_addr": "Town road about 1.6 mi east of the town dock, southern shore of Great Cranberry Island, Cranberry Isles, ME 04625",
   "ty": "trail",
   "tp": [
@@ -1846,8 +1889,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No coordinates on MCHT page.",
-  "_pass": 1
+  "_note": "No coordinates on MCHT page. Pin (listing point): Maine Trail Finder place point; trailhead is about 1.6 mi east of the town dock on the town road, southern shore of Great Cranberry Island (passenger ferry, walk in). Point not labeled as the trailhead.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/cranberry-shores"
  },
  {
   "n": "Preble Cove Preserve",

@@ -282,7 +282,10 @@
  {
   "n": "Geele Farm Preserve",
   "t": "Waldoboro",
-  "ll": null,
+  "ll": [
+   44.04302,
+   -69.39581
+  ],
   "_addr": "828 Gross Neck Road, Waldoboro, ME 04572 (green gate, about 1.5 mi down Gross Neck Rd)",
   "ty": "trail",
   "tp": [
@@ -307,8 +310,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No sourced pin (Trail Finder page has none); geocode 828 Gross Neck Rd. Dogs, length not stated.",
-  "_pass": 1
+  "_note": "No sourced pin (Trail Finder page has none); geocode 828 Gross Neck Rd. Dogs, length not stated. Pin (trailhead parking): Trail Finder page titled Geele Farm (town Waldoboro) does print a location point; earlier note said it had none.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/geele-farm"
  },
  {
   "n": "Clough Point Preserve",
@@ -506,7 +510,10 @@
  {
   "n": "Crooked Farm Preserve",
   "t": "Bristol",
-  "ll": null,
+  "ll": [
+   43.92226,
+   -69.50506
+  ],
   "_addr": "Old County Road, about 0.8 mi from Route 130 at the Bristol Library, just before Carpenter's Boatshop, Pemaquid, ME 04558",
   "ty": "trail",
   "tp": [
@@ -532,13 +539,17 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode Old County Road near Carpenter's Boatshop.",
-  "_pass": 1
+  "_note": "No sourced pin; geocode Old County Road near Carpenter's Boatshop. Pin (trailhead parking): Maine Trail Finder location point (town Bristol).",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/crooked-farm-preserve"
  },
  {
   "n": "Doyle Preserve",
   "t": "Damariscotta",
-  "ll": null,
+  "ll": [
+   44.05367,
+   -69.45126
+  ],
   "_addr": "Castaway Cove Road, 0.1 mi from Egypt Road (off Biscay Road), Damariscotta, ME 04543",
   "ty": "trail",
   "tp": [
@@ -563,13 +574,17 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode Castaway Cove Road at Egypt Road.",
-  "_pass": 1
+  "_note": "No sourced pin; geocode Castaway Cove Road at Egypt Road. Pin (trailhead parking): Maine Trail Finder location point (town Damariscotta).",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/doyle-preserve"
  },
  {
   "n": "Huston Landing",
   "t": "Damariscotta",
-  "ll": null,
+  "ll": [
+   44.00924,
+   -69.53249
+  ],
   "_addr": "Pull-off on the right of Bristol Road (Route 129), 1.6 mi south of Business Route 1, Damariscotta, ME 04543",
   "ty": "trail",
   "tp": [
@@ -595,8 +610,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode Route 129 1.6 mi south of Business Rt 1. 'Late spring' is my phrasing of 'spring'.",
-  "_pass": 1
+  "_note": "No sourced pin; geocode Route 129 1.6 mi south of Business Rt 1. 'Late spring' is my phrasing of 'spring'. Pin (trailhead parking): Maine Trail Finder location point (town Damariscotta).",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/huston-landing"
  },
  {
   "n": "Hilton O'Connor Trail",
@@ -632,7 +648,10 @@
  {
   "n": "Sarah Weston Kent Preserve",
   "t": "Bremen",
-  "ll": null,
+  "ll": [
+   44.02296,
+   -69.44364
+  ],
   "_addr": "Shared lot with Pemaquid Pond Preserve on Turner Road, about 0.6 mi from Biscay Road, Bremen, ME 04551",
   "ty": "trail",
   "tp": [
@@ -657,8 +676,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Shares the trailhead lot with the existing Pemaquid Pond Preserve record (pin 44.02208,-69.44179 there); owner page has a short Google Maps link not resolved here, so ll left null.",
-  "_pass": 1
+  "_note": "Shares the trailhead lot with the existing Pemaquid Pond Preserve record (pin 44.02208,-69.44179 there); owner page has a short Google Maps link not resolved here, so ll left null. Pin (trailhead parking): Pin is Trail Finder's Pemaquid Pond trailhead; Coastal Rivers says Sarah Weston Kent shares that Turner Road lot. Trail Finder page itself does not name Sarah Weston Kent.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/pemaquid-pond"
  },
  {
   "n": "Rutherford Island Preserve",

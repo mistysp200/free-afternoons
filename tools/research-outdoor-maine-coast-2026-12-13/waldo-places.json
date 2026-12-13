@@ -110,7 +110,10 @@
  {
   "n": "Newman Trail at Breslin Preserve",
   "t": "Northport",
-  "ll": null,
+  "ll": [
+   44.34427,
+   -69.02885
+  ],
   "_addr": "Small lot on Beech Hill Road, 3.8 mi from Route 1, Northport, ME (trail starts across the road)",
   "ty": "trail",
   "tp": [
@@ -134,9 +137,10 @@
    "https://www.mainetrailfinder.com/trails/trail/stover-preserve-2"
   ],
   "_kind": "preserve",
-  "_note": "No coordinates on the Trail Finder page; geocode Beech Hill Rd lot 3.8 mi from US-1.",
+  "_note": "No coordinates on the Trail Finder page; geocode Beech Hill Rd lot 3.8 mi from US-1. Pin (trailhead parking): Trail Finder page (slug stover-preserve-2) titled Newman Trail at Breslin Preserve, town Northport; does print a location point after all.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/stover-preserve-2"
  },
  {
   "n": "St. Clair Preserve",
@@ -1785,7 +1789,10 @@
  {
   "n": "Mount Tuck Preserve",
   "t": "Prospect",
-  "ll": null,
+  "ll": [
+   44.54473,
+   -68.81825
+  ],
   "_addr": "Meadow Road, 0.6 mi from US Route 1 (4.1 mi north of Stockton Springs), at the kiosk",
   "ty": "trail",
   "tp": [
@@ -1808,9 +1815,10 @@
    "https://www.coastalmountains.org/wp-content/uploads/2024/03/CMLT_Trail-Guide_2024_web.pdf"
   ],
   "_kind": "preserve",
-  "_note": "Guide lists it under 'Stockton Springs and Prospect'; directions (Rt 1 north 4.1 mi, Meadow Rd) suggest Prospect - verify town. No pin; dog rules not stated.",
+  "_note": "Guide lists it under 'Stockton Springs and Prospect'; directions (Rt 1 north 4.1 mi, Meadow Rd) suggest Prospect - verify town. No pin; dog rules not stated. Pin (trailhead parking): Trail Finder lists the town as Stockton Springs (borders Prospect); input town Prospect left as is - verify which town.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/mount-tuck"
  },
  {
   "n": "Penobscot Shore Preserve",

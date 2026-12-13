@@ -244,7 +244,10 @@
  {
   "n": "Farwell Forest",
   "t": "Cumberland",
-  "ll": null,
+  "ll": [
+   43.8247,
+   -70.26244
+  ],
   "_addr": "End of Greely Road Extension, Cumberland, ME (overflow at the Knight's Pond lot)",
   "ty": "trail",
   "tp": [
@@ -266,14 +269,18 @@
    "https://www.ccltmaine.org/farwell-forest"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode end of Greely Road Extension.",
+  "_note": "No sourced pin; geocode end of Greely Road Extension. Pin (trailhead parking): Point is the Knight's Pond Preserve lot at the end of Greely Road Extension, which CCLT names as Farwell Forest's overflow parking; Farwell's own entrance is nearby at the road's end.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/knights-pond-preserve"
  },
  {
   "n": "Bruce Hill",
   "t": "Cumberland",
-  "ll": null,
+  "ll": [
+   43.8247,
+   -70.26244
+  ],
   "_addr": "Knight's Pond Preserve lot, north side of Greely Road Extension, Cumberland, ME",
   "ty": "trail",
   "tp": [
@@ -296,9 +303,10 @@
    "https://www.ccltmaine.org/bruce-hill"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode Knight's Pond lot. Owned by FAA with easements.",
+  "_note": "No sourced pin; geocode Knight's Pond lot. Owned by FAA with easements. Pin (trailhead parking): Point is Maine Trail Finder's Knight's Pond Preserve trailhead (primary lot, 477 Greely Road Extension), which the CCLT page names as Bruce Hill parking.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/knights-pond-preserve"
  },
  {
   "n": "LongWoods Preserve",
@@ -394,7 +402,10 @@
  {
   "n": "The Hook (Indian Point)",
   "t": "Chebeague Island",
-  "ll": null,
+  "ll": [
+   43.7206,
+   -70.1393
+  ],
   "_addr": "Southwest tip of Chebeague Island at the sandbar to Little Chebeague",
   "ty": "trail",
   "tp": [
@@ -418,9 +429,10 @@
    "https://www.ccltmaine.org/indian-point"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin. Dogs on leash or strict voice control.",
+  "_note": "No sourced pin. Dogs on leash or strict voice control. Pin (access site): Coastal Public Access Guide sheet for Indian Point (4 decimals as printed); limited parking at the end of the road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1604&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Deer Point",
@@ -459,7 +471,10 @@
  {
   "n": "Gray Path (Fisherman's Beach)",
   "t": "Chebeague Island",
-  "ll": null,
+  "ll": [
+   43.7559,
+   -70.0991
+  ],
   "_addr": "1 South Road, Chebeague Island, ME",
   "ty": "trail",
   "tp": [
@@ -482,14 +497,18 @@
    "https://www.ccltmaine.org/gray-path"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin.",
+  "_note": "No sourced pin. Pin (access site): Coastal Public Access Guide sheet for The Gray Path (4 decimals as printed); park along South Road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1609&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Higgins Farm Beach",
   "t": "Chebeague Island",
-  "ll": null,
+  "ll": [
+   43.716,
+   -70.1194
+  ],
   "_addr": "Coleman's Cove off South Road, Chebeague Island, ME",
   "ty": "swim",
   "tp": [
@@ -511,9 +530,10 @@
    "https://www.ccltmaine.org/higgins-farm"
   ],
   "_kind": "beach",
-  "_note": "No sourced pin; no lifeguard mentioned.",
+  "_note": "No sourced pin; no lifeguard mentioned. Pin (access site): Coastal Public Access Guide sheet for Higgins Farm (4 decimals as printed); sheet says parking is extremely limited, leave vehicles on South Road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1603&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Royal River Park",
@@ -976,7 +996,10 @@
  {
   "n": "Mèmak Preserve",
   "t": "North Yarmouth",
-  "ll": null,
+  "ll": [
+   43.84845,
+   -70.2611
+  ],
   "_addr": "78 Lufkin Road, North Yarmouth, ME",
   "ty": "trail",
   "tp": [
@@ -999,9 +1022,10 @@
    "https://www.rrct.org/locations/memak-preserve"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin.",
+  "_note": "No sourced pin. Pin (listing point): Maine Trail Finder point; trailhead GPS address 78 Lufkin Road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/memak-preserve"
  },
  {
   "n": "Baston Park",
@@ -1035,7 +1059,10 @@
  {
   "n": "Dunn's Depot Trail",
   "t": "North Yarmouth",
-  "ll": null,
+  "ll": [
+   43.85263,
+   -70.21641
+  ],
   "_addr": "512 Memorial Highway (Route 9), North Yarmouth, ME (town boat launch lot)",
   "ty": "trail",
   "tp": [
@@ -1057,9 +1084,10 @@
    "https://www.rrct.org/locations/dunns-depot-trail"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin.",
+  "_note": "No sourced pin. Pin (listing point): Maine Trail Finder point; parking is at the town boat launch, 512 Memorial Highway (Route 9), trail starts across Route 9.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/dunn-s-depot-trail"
  },
  {
   "n": "Wescustogo Park",
@@ -1502,7 +1530,10 @@
  {
   "n": "Anna M. Tondreau Preserve",
   "t": "Harpswell",
-  "ll": null,
+  "ll": [
+   43.8379,
+   -69.9127
+  ],
   "_addr": "311 Harpswell Islands Rd (Route 24), Harpswell, ME 04079, across from Harpswell Community School",
   "ty": "trail",
   "tp": [
@@ -1527,14 +1558,18 @@
    "https://hhltmaine.org/preserve_access/land-only/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin (page gives a Google short link only); geocode the address.",
+  "_note": "No sourced pin (page gives a Google short link only); geocode the address. Pin (access site): Maine Coastal Public Access Guide sheet coordinates (4 decimals as printed); sheet shows parking for 6-10 cars.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1381&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Devil's Back Trail Area",
   "t": "Harpswell",
-  "ll": null,
+  "ll": [
+   43.78671,
+   -69.9492
+  ],
   "_addr": "1203 Harpswell Islands Rd (Route 24), Orr's Island, Harpswell, ME 04066",
   "ty": "trail",
   "tp": [
@@ -1558,14 +1593,18 @@
    "https://hhltmaine.org/get-outdoors/devils-back-trail-area/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode the address.",
+  "_note": "No sourced pin; geocode the address. Pin (trailhead parking): Coordinates printed in the page's trailhead text for the parking area at 1203 Harpswell Islands Rd; trail starts across the street.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/devil-s-back"
  },
  {
   "n": "Hackett and Minot Trails",
   "t": "Harpswell",
-  "ll": null,
+  "ll": [
+   43.80066,
+   -69.99014
+  ],
   "_addr": "Harpswell Historical Society lot, 929 Harpswell Neck Rd, Harpswell, ME 04079",
   "ty": "trail",
   "tp": [
@@ -1589,14 +1628,18 @@
    "https://hhltmaine.org/get-outdoors/hackett-minot-trails/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode the address.",
+  "_note": "No sourced pin; geocode the address. Pin (listing point): Maine Trail Finder point; parking is at the Harpswell Historical Society (929 Harpswell Neck Rd) and trails start ~400 ft down Littlefield Rd across the road, so the point may be the parking or the trail start.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/hackett-and-minot-trails"
  },
  {
   "n": "Houghton Graves Park",
   "t": "Harpswell",
-  "ll": null,
+  "ll": [
+   43.7606,
+   -69.977
+  ],
   "_addr": "1714 Harpswell Islands Rd, Orr's Island, Harpswell, ME 04066, opposite Lowell's Cove Rd",
   "ty": "trail",
   "tp": [
@@ -1618,14 +1661,18 @@
    "https://hhltmaine.org/get-outdoors/houghton-graves-park/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode the address.",
+  "_note": "No sourced pin; geocode the address. Pin (access site): Coastal Public Access Guide sheet coordinates (4 decimals as printed); small lot for about 1-5 cars.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1392&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Widgeon Cove Trail",
   "t": "Harpswell",
-  "ll": null,
+  "ll": [
+   43.81053,
+   -69.97285
+  ],
   "_addr": "709 Harpswell Neck Rd (Route 123), Harpswell, ME 04079",
   "ty": "trail",
   "tp": [
@@ -1648,14 +1695,18 @@
    "https://hhltmaine.org/get-outdoors/widgeon-cove-trail/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode the address.",
+  "_note": "No sourced pin; geocode the address. Pin (trailhead parking): Maine Trail Finder point; page puts the parking lot at 709 Harpswell Neck Road.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/widgeon-cove-trail"
  },
  {
   "n": "Wilson's Cove Trail",
   "t": "Harpswell",
-  "ll": null,
+  "ll": [
+   43.81347,
+   -69.9767
+  ],
   "_addr": "698 Harpswell Neck Rd (Route 123), Harpswell, ME 04079",
   "ty": "trail",
   "tp": [
@@ -1678,9 +1729,10 @@
    "https://hhltmaine.org/get-outdoors/wilsons-cove-trail/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode the address.",
+  "_note": "No sourced pin; geocode the address. Pin (trailhead parking): Maine Trail Finder point; page puts a small parking lot at 698 Harpswell Neck Road.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/wilson-s-cove-trail"
  },
  {
   "n": "Chase Reserve",
@@ -1823,7 +1875,10 @@
  {
   "n": "Blackstrap Hill Preserve and Community Forest",
   "t": "Falmouth",
-  "ll": null,
+  "ll": [
+   43.77906,
+   -70.31728
+  ],
   "_addr": "369 Blackstrap Rd, Falmouth, ME 04105 (Community Forest lot: 106 Hurricane Rd)",
   "ty": "trail",
   "tp": [
@@ -1847,9 +1902,10 @@
    "https://falmouthlandtrust.org/properties/blackstrap-hill-preserve"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode 369 Blackstrap Rd. Hours not posted.",
+  "_note": "No sourced pin; geocode 369 Blackstrap Rd. Hours not posted. Pin (listing point): Maine Trail Finder point for Blackstrap Community Forest; page lists two trailheads (Blackstrap Rd and Hurricane Rd) and does not say which this is.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/blackstrap-community-forest"
  },
  {
   "n": "Falmouth Community Park",
@@ -2891,7 +2947,10 @@
  {
   "n": "Mill Creek Park",
   "t": "South Portland",
-  "ll": null,
+  "ll": [
+   43.63607,
+   -70.25249
+  ],
   "_addr": "98 Hinckley Dr, South Portland, ME 04106",
   "ty": "skate",
   "tp": [
@@ -2915,14 +2974,18 @@
    "https://southportland.gov/320/Visiting-Parks"
   ],
   "_kind": "rink",
-  "_note": "No sourced pin; geocode the address. Ice conditions not described.",
+  "_note": "No sourced pin; geocode the address. Ice conditions not described. Pin (listing point): From the city page's Google Maps place link for 98 Hinckley Dr (!3d/!4d values); on-street parking on Ocean St and Hinckley Dr.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://southportland.gov/Facilities/Facility/Details/Mill-Creek-Park-14"
  },
  {
   "n": "Clark's Pond Trail",
   "t": "South Portland",
-  "ll": null,
+  "ll": [
+   43.63154,
+   -70.31393
+  ],
   "_addr": "South end of the Home Depot lot, Clark's Pond Pkwy, South Portland, ME 04106",
   "ty": "trail",
   "tp": [
@@ -2946,9 +3009,10 @@
    "https://southportland.gov/320/Visiting-Parks"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; dogs and hours not stated.",
+  "_note": "No sourced pin; dogs and hours not stated. Pin (listing point): Maine Trail Finder point for Clark's Pond and Red Brook Trails; page says primary parking is the south end of the Home Depot lot off Clark's Pond Pkwy.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/clark-s-pond-and-red-brook-trails"
  },
  {
   "n": "Petrlik Conservation Area",
@@ -3229,7 +3293,10 @@
  {
   "n": "South Beach (Long Island)",
   "t": "Long Island",
-  "ll": null,
+  "ll": [
+   43.6806,
+   -70.158
+  ],
   "_addr": "South Beach, south shore of Long Island, ME 04050 (Casco Bay Lines ferry to Mariner's Wharf)",
   "ty": "swim",
   "tp": [
@@ -3252,9 +3319,10 @@
    "https://www.Maine.gov/dacf/municipalplanning/comp_plans/Long_Island_2022.pdf"
   ],
   "_kind": "beach",
-  "_note": "No sourced pin or exact route from the ferry; owner not confirmed on an official page (news says state-owned). Visitor sheet is from 2021.",
+  "_note": "No sourced pin or exact route from the ferry; owner not confirmed on an official page (news says state-owned). Visitor sheet is from 2021. Pin (access site): Coastal Public Access Guide sheet (4 decimals as printed); sheet calls it also Sandy Beach, behind Vaill Island; park along the road.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1680&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Old Town House Park",
@@ -4458,7 +4526,10 @@
  {
   "n": "Deer Hollow Sanctuary",
   "t": "Windham",
-  "ll": null,
+  "ll": [
+   43.8557,
+   -70.43664
+  ],
   "_addr": "Mount Hunger Shores Road, between mailboxes 33 and 41, Windham, ME 04062",
   "ty": "trail",
   "tp": [
@@ -4482,9 +4553,10 @@
    "https://windhamoutdoors.com/trails/deer-hollow-sanctuary-trail/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin. Leash rule and snowshoeing from windhamoutdoors.com (town links to it; operator not named).",
+  "_note": "No sourced pin. Leash rule and snowshoeing from windhamoutdoors.com (town links to it; operator not named). Pin (trailhead parking): Maine Trail Finder point; page says parking and trailhead are on Mount Hunger Shore Road.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/deer-hollow-sanctuary"
  },
  {
   "n": "Mountain Division Trail (Windham)",

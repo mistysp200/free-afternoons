@@ -180,7 +180,10 @@
  {
   "n": "Plaisted Preserve",
   "t": "Owls Head",
-  "ll": null,
+  "ll": [
+   44.0848,
+   -69.0625
+  ],
   "_addr": "Small lot on the north side of North Shore Drive, about 2.5 mi from Route 73, Owls Head, ME",
   "ty": "trail",
   "tp": [
@@ -203,14 +206,18 @@
    "https://www.georgesriver.org/plaisted-preserve"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin found; geocode from address.",
+  "_note": "No sourced pin found; geocode from address. Pin (trailhead parking): Maine Coastal Public Access Guide sheet for Plaisted Preserve; small parking area at the trailhead.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1461&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Owls Head Harbor Park (Carver Park)",
   "t": "Owls Head",
-  "ll": null,
+  "ll": [
+   44.0843,
+   -69.0537
+  ],
   "_addr": "Lot off Lighthouse Road near Owls Head harbor; more spaces by the pier off Main and Wharf Streets, Owls Head, ME",
   "ty": "play",
   "tp": [
@@ -233,14 +240,18 @@
    "https://webgen1files1.revize.com/owlsheadme/Document/Community/Conservation%20Commission/parks-public-lands.pdf"
   ],
   "_kind": "landing",
-  "_note": "Town parks list PDF; no sourced pin, geocode. ty play is approximate (waterfront park, no playground mentioned).",
+  "_note": "Town parks list PDF; no sourced pin, geocode. ty play is approximate (waterfront park, no playground mentioned). Pin (access site): Maine Coastal Public Access Guide sheet 'Owls Head Harbor' (town lot at end of Wharf Street); sheet does not name Carver Park.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1459&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Crescent Beach",
   "t": "Owls Head",
-  "ll": null,
+  "ll": [
+   44.0661,
+   -69.0713
+  ],
   "_addr": "End of Crescent Beach Road, Owls Head, ME",
   "ty": "swim",
   "tp": [
@@ -263,9 +274,10 @@
    "https://webgen1files1.revize.com/owlsheadme/Document/Community/Conservation%20Commission/parks-public-lands.pdf"
   ],
   "_kind": "beach",
-  "_note": "Town parks list PDF; no amenities or lifeguards; no sourced pin.",
+  "_note": "Town parks list PDF; no amenities or lifeguards; no sourced pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Crescent Beach Right-of-Way'; limited on-street parking.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1457&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Bamford Preserve",
@@ -301,7 +313,10 @@
  {
   "n": "Fort Point and Robinson Trails",
   "t": "St. George",
-  "ll": null,
+  "ll": [
+   44.0227,
+   -69.199
+  ],
   "_addr": "Fort Point Trailhead on Route 131, St. George, ME (Robinson Trail starts across Route 131)",
   "ty": "trail",
   "tp": [
@@ -326,9 +341,10 @@
    "https://www.georgesriver.org/robinson-trail"
   ],
   "_kind": "preserve",
-  "_note": "Town / Conservation Commission trails; exact trailhead location on Route 131 not given on GRLT pages. No pin.",
+  "_note": "Town / Conservation Commission trails; exact trailhead location on Route 131 not given on GRLT pages. No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Fort Point Trail and Fort St. Georges State Historic Site'; point is for Fort Point Trail, not the Robinson Trail across Route 131.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1516&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Meadow Brook Preserve",
@@ -393,7 +409,10 @@
  {
   "n": "Weskeag Preserve",
   "t": "South Thomaston",
-  "ll": null,
+  "ll": [
+   44.0678,
+   -69.1286
+  ],
   "_addr": "Main lot on Buttermilk Road, 0.7 mi from Route 73 (0.6 mi north of South Thomaston village), South Thomaston, ME",
   "ty": "trail",
   "tp": [
@@ -417,14 +436,18 @@
    "https://www.mcht.org/preserve/weskeag/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin.",
+  "_note": "No sourced pin. Pin (access site): Maine Coastal Public Access Guide sheet for Weskeag Preserve; small parking area off Buttermilk Lane.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1512&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Weskeag Headlands Preserve",
   "t": "South Thomaston",
-  "ll": null,
+  "ll": [
+   44.0545,
+   -69.1371
+  ],
   "_addr": "South Thomaston, ME, on the Weskeag River (trailhead location not given on the land trust page)",
   "ty": "trail",
   "tp": [
@@ -448,14 +471,18 @@
    "https://www.georgesriver.org/weskeag-headlands"
   ],
   "_kind": "preserve",
-  "_note": "GRLT page gives no road or parking location; needs address and pin.",
+  "_note": "GRLT page gives no road or parking location; needs address and pin. Pin (access site): Maine Coastal Public Access Guide sheet for Weskeag Headlands Preserve; small parking area off Hopkins Drive.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1511&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Riverview Hayfields Preserve",
   "t": "South Thomaston",
-  "ll": null,
+  "ll": [
+   44.0738,
+   -69.1643
+  ],
   "_addr": "South Thomaston, ME, between the St. George River and Weskeag Marsh (parking location not given on the land trust page)",
   "ty": "trail",
   "tp": [
@@ -479,9 +506,10 @@
    "https://www.georgesriver.org/riverview-hayfields"
   ],
   "_kind": "preserve",
-  "_note": "No address or pin on owner page; needs geocoding.",
+  "_note": "No address or pin on owner page; needs geocoding. Pin (access site): Maine Coastal Public Access Guide sheet for Riverview Hayfields Preserve; sheet says parking is in the lot just off St. George Road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1510&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Jack Baker Woods Preserve",
@@ -521,7 +549,10 @@
  {
   "n": "Thomaston Town Forest",
   "t": "Thomaston",
-  "ll": null,
+  "ll": [
+   44.09235,
+   -69.18866
+  ],
   "_addr": "Southern trailhead at the end of Booker Street off Route 1 (Thomaston Pollution Control Plant), or Water Tower Road off Route 1, Thomaston, ME",
   "ty": "trail",
   "tp": [
@@ -545,9 +576,10 @@
    "https://www.mainetrailfinder.com/trails/trail/georges-highland-path-thomaston-town-forest"
   ],
   "_kind": "townforest",
-  "_note": "No sourced pin for the southern trailhead.",
+  "_note": "No sourced pin for the southern trailhead. Pin (listing point): Maine Trail Finder page's place-location point for the Georges Highland Path Thomaston Town Forest listing, not the Booker Street trailhead; page gives no parking coordinates.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/georges-highland-path-thomaston-town-forest"
  },
  {
   "n": "Rockland Bog Preserve",
@@ -901,7 +933,10 @@
  {
   "n": "Ragged Mountain Preserve (Round the Mountain Trail)",
   "t": "Camden",
-  "ll": null,
+  "ll": [
+   44.21295,
+   -69.14651
+  ],
   "_addr": "Thorndike Brook Trailhead, 223 Hope Street, Hope, ME; or Camden Snow Bowl trailhead, 20 Barnestown Road, Camden, ME",
   "ty": "trail",
   "tp": [
@@ -926,9 +961,10 @@
    "https://www.georgesriver.org/ragged-mountain"
   ],
   "_kind": "preserve",
-  "_note": "Spans Camden, Rockport, Hope. Some Goose River section trails closed until further notice. No pin; geocode 223 Hope St, Hope.",
+  "_note": "Spans Camden, Rockport, Hope. Some Goose River section trails closed until further notice. No pin; geocode 223 Hope St, Hope. Pin (listing point): Maine Trail Finder listing point for the Round the Mountain Trail, not either trailhead lot.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/round-the-mountain"
  },
  {
   "n": "Hatchet Mountain Preserve",
@@ -1039,7 +1075,10 @@
  {
   "n": "Rockland Breakwater Lighthouse",
   "t": "Rockland",
-  "ll": null,
+  "ll": [
+   44.1154,
+   -69.0821
+  ],
   "_addr": "Breakwater parking area at the end of Samoset Road (off Waldo Avenue), Rockland, ME",
   "ty": "historic",
   "tp": [
@@ -1063,9 +1102,10 @@
    "https://www.rocklandharborlights.org/directions/"
   ],
   "_kind": "lighthouse",
-  "_note": "Lighthouse interior open days/season not given on directions page; free breakwater walk. Dogs implied by 'water for yourself and your pet'. No pin.",
+  "_note": "Lighthouse interior open days/season not given on directions page; free breakwater walk. Dogs implied by 'water for yourself and your pet'. No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Rockland Breakwater Light'; parking area is along Samoset Road; unclear whether point is the lot or the breakwater.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1483&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Booth's Quarry and Narrows Town Park",
@@ -1133,7 +1173,10 @@
  {
   "n": "Geary's Beach Town Park (State Beach)",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.0589,
+   -68.7886
+  ],
   "_addr": "End of State Beach Road (off Poole's Hill Road), Vinalhaven, ME",
   "ty": "swim",
   "tp": [
@@ -1157,9 +1200,10 @@
    "https://vinalhavenlandtrust.org/hiking-preserves"
   ],
   "_kind": "beach",
-  "_note": "Parking not stated. No pin.",
+  "_note": "Parking not stated. No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'State Beach', Vinalhaven (sheet does not use the name Geary's Beach; map shows State Beach Rd).",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1548&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Middle Mountain Town Park",
@@ -1196,7 +1240,10 @@
  {
   "n": "Perry Creek Preserve",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.1061,
+   -68.8845
+  ],
   "_addr": "Park at Middle Mountain Town Park on North Haven Road (5 mi from ferry); North Perry Creek lot 2 mi farther on the right",
   "ty": "trail",
   "tp": [
@@ -1220,14 +1267,18 @@
    "https://vinalhavenlandtrust.org/perry-creek"
   ],
   "_kind": "preserve",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Perry Creek Conservation Area'; one point for the area, not either North Haven Road parking spot.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1545&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Granite Island Preserve and Story Trail",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.0573,
+   -68.8666
+  ],
   "_addr": "Gravel lot on the right of Old Harbor Road, 0.2 mi past where the pavement ends (2.2 mi from Sands Road), Vinalhaven, ME",
   "ty": "trail",
   "tp": [
@@ -1251,14 +1302,18 @@
    "https://vinalhavenlandtrust.org/granite-island"
   ],
   "_kind": "preserve",
-  "_note": "Dog policy not on page; VLT general rule says dogs welcome in most preserves under control. No pin.",
+  "_note": "Dog policy not on page; VLT general rule says dogs welcome in most preserves under control. No pin. Pin (listing point): Maine Coastal Public Access Guide sheet 'Basin Preserve, Vinalhaven' (one point for the preserve's four trailheads; VLT page lists Granite Island and Story Trails under The Basin Preserve). Not the Old Harbor Road lot itself. A separate 'Granite Island Bridge' sheet (44.0624, -68.8698, Granite Island Road kayak access) was not used because it does not name the preserve.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1538&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Tip Toe Mountain",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.1025,
+   -68.903
+  ],
   "_addr": "Small lot on the left of Tip Toe Mountain Road, 1.2 mi down the gravel road from North Haven Road (6.4 mi from Old Harbor Road), Vinalhaven, ME",
   "ty": "trail",
   "tp": [
@@ -1282,9 +1337,10 @@
    "https://vinalhavenlandtrust.org/hiking-preserves"
   ],
   "_kind": "preserve",
-  "_note": "Preserve page itself not fetched (budget). No pin.",
+  "_note": "Preserve page itself not fetched (budget). No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Tip Toe Mountain Town Park'; limited on-site parking.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1549&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Grimes Park",
@@ -1348,7 +1404,10 @@
  {
   "n": "Tar Tank Beach (Narrow Place Beach)",
   "t": "North Haven",
-  "ll": null,
+  "ll": [
+   44.122,
+   -68.9331
+  ],
   "_addr": "End of the paved part of Crabtree Point Road, 3.75 mi from the North Haven Grange, North Haven, ME",
   "ty": "swim",
   "tp": [
@@ -1371,14 +1430,18 @@
    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
   ],
   "_kind": "beach",
-  "_note": "Source is North Haven Conservation Partners trail map PDF on the town site. No pin.",
+  "_note": "Source is North Haven Conservation Partners trail map PDF on the town site. No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Narrow Place Beach (aka Tar Tank, aka Tank Five)'.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1446&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Burnt Island",
   "t": "North Haven",
-  "ll": null,
+  "ll": [
+   44.1499,
+   -68.8137
+  ],
   "_addr": "Small marked lot about 250 yards down Cooper's Lane, off Indian Point Road (via South Shore Road), North Haven, ME",
   "ty": "trail",
   "tp": [
@@ -1402,14 +1465,18 @@
    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
   ],
   "_kind": "preserve",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet for Burnt Island, North Haven; very limited parking signed on Coopers Lane.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1437&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Pulpit Harbor Preserve",
   "t": "North Haven",
-  "ll": null,
+  "ll": [
+   44.1573,
+   -68.8752
+  ],
   "_addr": "Public landing lot at North Shore Road and Pulpit Harbor Road, North Haven, ME",
   "ty": "swim",
   "tp": [
@@ -1432,14 +1499,18 @@
    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
   ],
   "_kind": "landing",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Pulpit Harbor Property'; park at the town dock.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1449&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Mill Stream Preserve",
   "t": "North Haven",
-  "ll": null,
+  "ll": [
+   44.1558,
+   -68.8742
+  ],
   "_addr": "Public landing lot at Middle Road and Pulpit Harbor Road; trail starts at stone steps 50 yards up from First Bridge, North Haven, ME",
   "ty": "trail",
   "tp": [
@@ -1463,14 +1534,18 @@
    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
   ],
   "_kind": "preserve",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Mill Stream Property'; sheet says parking at the nearby town dock.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1444&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "North Shore Preserve",
   "t": "North Haven",
-  "ll": null,
+  "ll": [
+   44.1668,
+   -68.8705
+  ],
   "_addr": "Small lot on North Shore Road, about 0.7 mi from the bridge at the top of Pulpit Harbor, North Haven, ME",
   "ty": "trail",
   "tp": [
@@ -1494,9 +1569,10 @@
    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
   ],
   "_kind": "preserve",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet for North Shore Preserve.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1447&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Sage Woods",
@@ -1531,7 +1607,10 @@
  {
   "n": "Peleg Thomas Farm Preserve",
   "t": "North Haven",
-  "ll": null,
+  "ll": [
+   44.1456,
+   -68.8709
+  ],
   "_addr": "Southern Harbor House lot, Main Street and Pulpit Harbor Road, about 1.4 mi from the village, North Haven, ME",
   "ty": "trail",
   "tp": [
@@ -1554,9 +1633,10 @@
    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
   ],
   "_kind": "preserve",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Peleg Thomas Fields and Shoreline'; parking off Pulpit Harbor Road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1448&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Miner Field",
@@ -1591,7 +1671,10 @@
  {
   "n": "Rockland Harbor Trail",
   "t": "Rockland",
-  "ll": null,
+  "ll": [
+   44.1073,
+   -69.08979
+  ],
   "_addr": "South end: Rockland Public Landing lot off Mechanic Street by Snow Marine Park; north end: Breakwater lot on Samoset Road, Rockland, ME",
   "ty": "trail",
   "tp": [
@@ -1616,14 +1699,18 @@
    "https://www11.maine.gov/dacf/municipalplanning/comp_plans/Rockland_2022.pdf"
   ],
   "_kind": "preserve",
-  "_note": "Facts from the Maine Trail Finder listing managed by the City of Rockland (no city page found; web search budget ran out). MTF pin 44.1073,-69.0898 looked offshore/east of downtown, so ll null.",
+  "_note": "Facts from the Maine Trail Finder listing managed by the City of Rockland (no city page found; web search budget ran out). MTF pin 44.1073,-69.0898 looked offshore/east of downtown, so ll null. Pin (listing point): Maine Trail Finder listing point for the trail as a whole; not a specific parking lot.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://mainetrailfinder.com/trails/trail/rockland-harbor-trail"
  },
  {
   "n": "Laite Memorial Beach",
   "t": "Camden",
-  "ll": null,
+  "ll": [
+   44.2032,
+   -69.0587
+  ],
   "_addr": "Bay View Street between Cedar Street and Chestnut Hill, Camden, ME",
   "ty": "swim",
   "tp": [
@@ -1647,9 +1734,10 @@
    "http://www.camdenmaine.gov/departments/parks___recreation/town_parks___beaches.php"
   ],
   "_kind": "beach",
-  "_note": "Town page lists location only. An unofficial guide mentions restrooms, a swing set, picnic tables, grills and a swim float, and leashed dogs only early morning and evening; not confirmed on a town page. Parking not stated. No pin.",
+  "_note": "Town page lists location only. An unofficial guide mentions restrooms, a swing set, picnic tables, grills and a swim float, and leashed dogs only early morning and evening; not confirmed on a town page. Parking not stated. No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Laite Memorial Beach Park'; street parking.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1343&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Shirttail Point",
@@ -1685,7 +1773,10 @@
  {
   "n": "Harbor Park and Amphitheatre",
   "t": "Camden",
-  "ll": null,
+  "ll": [
+   44.211,
+   -69.0643
+  ],
   "_addr": "Head of Camden Harbor, across from the Camden Public Library amphitheater, Camden, ME",
   "ty": "play",
   "tp": [
@@ -1710,9 +1801,10 @@
    "https://www.camdenmaine.gov/departments/town_parks___beaches/index.php"
   ],
   "_kind": "historic",
-  "_note": "Managed by Camden Public Library per NPS. ty play approximate (lawn park). No pin.",
+  "_note": "Managed by Camden Public Library per NPS. ty play approximate (lawn park). No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Camden Harbor Park & Amphitheatre'.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1337&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Martin Point Wildlife Reserve",
@@ -1789,7 +1881,10 @@
  {
   "n": "Lower Mill River Preserve",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.091,
+   -68.838
+  ],
   "_addr": "Three gravel lots near the North Haven Road / Calderwood Neck Road junction, 2.5 mi from Old Harbor Road, Vinalhaven, ME",
   "ty": "trail",
   "tp": [
@@ -1813,9 +1908,10 @@
    "https://vinalhavenlandtrust.org/lowermillriverpreserve"
   ],
   "_kind": "preserve",
-  "_note": "Dogs not mentioned on page (VLT general: dogs welcome in most preserves under control). No pin.",
+  "_note": "Dogs not mentioned on page (VLT general: dogs welcome in most preserves under control). No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Lower Mill River (Fish Hook) Preserve'; parking on Calderwood Neck Road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1543&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Watershed Preserve (Folly Pond)",
@@ -1851,7 +1947,10 @@
  {
   "n": "Starboard Rock Sanctuary",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.1045,
+   -68.8225
+  ],
   "_addr": "VLT lot on the right of Young Road (Calderwood Neck Road), 3.7 mi past the North Haven Road fork, Vinalhaven, ME",
   "ty": "trail",
   "tp": [
@@ -1875,14 +1974,18 @@
    "https://vinalhavenlandtrust.org/starboard-rock-sanctuary"
   ],
   "_kind": "preserve",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet for Starboard Rock Sanctuary; parking on Young Road after Ritz Road.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1547&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Whitmore Pond Sanctuary",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.1062,
+   -68.9018
+  ],
   "_addr": "Gravel lot below Little Tip Toe Mountain Town Park, about 1.2 mi down Tip Toe Mountain Road from North Haven Road, Vinalhaven, ME",
   "ty": "trail",
   "tp": [
@@ -1906,14 +2009,18 @@
    "https://vinalhavenlandtrust.org/whitmore-pond-sanctuary"
   ],
   "_kind": "preserve",
-  "_note": "No pin.",
+  "_note": "No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Whitmore Pond Bird Sanctuary'.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1550&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Walker Park",
   "t": "Rockport",
-  "ll": null,
+  "ll": [
+   44.1827,
+   -69.0754
+  ],
   "_addr": "Rockport Harbor area, Rockport, ME (street location not given on town page)",
   "ty": "play",
   "tp": [
@@ -1937,14 +2044,18 @@
    "https://rockportmaine.gov/index.asp?SEC=D2EBD47F-F620-4FA1-A131-EFB42CD772C3&DE=E459BC0C-A8B1-4CE2-B787-320B7ED1DBF6"
   ],
   "_kind": "playground",
-  "_note": "Town page gives amenities but no street location or parking; needs address and pin.",
+  "_note": "Town page gives amenities but no street location or parking; needs address and pin. Pin (access site): Maine Coastal Public Access Guide sheet for Walker Park; park on-site.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1494&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Goodie's Beach",
   "t": "Rockport",
-  "ll": null,
+  "ll": [
+   44.1858,
+   -69.0742
+  ],
   "_addr": "Beside the Harbormaster's office next to Rockport Marine Park, Pascal Avenue, Rockport, ME",
   "ty": "swim",
   "tp": [
@@ -1967,14 +2078,18 @@
    "https://rockportmaine.gov/harbor"
   ],
   "_kind": "beach",
-  "_note": "Next to Rockport Marine Park (already listed). Pascal Ave from Marine Park address on harbor page. No pin.",
+  "_note": "Next to Rockport Marine Park (already listed). Pascal Ave from Marine Park address on harbor page. No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Rockport Marine Park, Lime Kilns and Goodie's Beach' (one point for all three).",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1492&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Cramer Park",
   "t": "Rockport",
-  "ll": null,
+  "ll": [
+   44.1887,
+   -69.076
+  ],
   "_addr": "Along the Goose River, Rockport, ME (street location not given on town page)",
   "ty": "trail",
   "tp": [
@@ -1998,9 +2113,10 @@
    "https://rockportmaine.gov/index.asp?SEC=D2EBD47F-F620-4FA1-A131-EFB42CD772C3"
   ],
   "_kind": "preserve",
-  "_note": "No address/parking on town page; needs geocoding.",
+  "_note": "No address/parking on town page; needs geocoding. Pin (access site): Maine Coastal Public Access Guide sheet for Cramer Park; small parking area.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1490&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Glen Cove Park",
@@ -2132,7 +2248,10 @@
  {
   "n": "Eleanor L. Campbell Preserve (Polly Cove)",
   "t": "Vinalhaven",
-  "ll": null,
+  "ll": [
+   44.1149,
+   -68.8416
+  ],
   "_addr": "End of Zeke's Point Road (dirt), 0.08 mi off Calderwood Neck Road, about 1 mi past the Carrying Place Bridge, Vinalhaven, ME",
   "ty": "trail",
   "tp": [
@@ -2157,9 +2276,10 @@
    "https://vinalhavenlandtrust.org/hiking-preserves"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin found (no MTF listing, no map link on owner page); geocode from address. Dogs: VLT hiking page says dogs under control welcome in most preserves; not stated for this one, so no dogs flag.",
+  "_note": "No sourced pin found (no MTF listing, no map link on owner page); geocode from address. Dogs: VLT hiking page says dogs under control welcome in most preserves; not stated for this one, so no dogs flag. Pin (access site): Maine Coastal Public Access Guide sheet for Eleanor L. Campbell Preserve; small parking area on Zeke's Point Road.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1539&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Marcuse Wetlands Preserve",

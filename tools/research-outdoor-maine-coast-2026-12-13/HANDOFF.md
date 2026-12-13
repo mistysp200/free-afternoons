@@ -16,10 +16,12 @@ including the 48 Lincoln and Sagadahoc places in peninsulas-places.json there (3
 A dry run of tools/add-places.js on top of main added all 621 with no errors.
 
 ## Before adding
-1. **Geocode the 202 records with `ll: null`** from `_addr` (Nominatim; geocoding is blocked from the cloud), 4-5 decimals, at the
-   parking or entrance, and check each lands in its town. The 184 pinned records came from the owner's map link, Maine Trail Finder
-   trailhead coordinates or the state's Maine Coastal Public Access Guide (`_pinsrc`); where `_note` says the pin is the listing point
-   rather than the lot, move it to the lot if the map shows one.
+1. **Geocode the 188 records with `ll: null`** from `_addr` (Nominatim; geocoding is blocked from the cloud), 4-5 decimals, at the
+   parking or entrance, and check each lands in its town. The 433 pinned records came from the owner's map link, Maine Trail Finder
+   trailhead coordinates or the state's Maine Coastal Public Access Guide sheets (`_pinsrc`); where `_note` says the pin is a "listing
+   point" or "access site" rather than the lot, move it to the lot if the map shows one. Coastal Rivers, Maine Coast Heritage Trust,
+   Blue Hill Heritage Trust and most town pages give only street addresses or Google short links, so most of the 188 are theirs.
+   Hills to Sea Trail (Waldo section): the trail's own map says to park at the Savage Road kiosk, not Route 7; fix `_addr` and `pk`.
 2. **Read every `_note`.** Records with `verify` in `f` are missing one owner-site detail (named in `_note`): fill it or keep the flag.
    Notable: six Acadia trails (Bar Island, Ship Harbor, Wonderland, Jordan Pond Path, Ocean Path, Flying Mountain) rest on Maine Trail
    Finder because nps.gov didn't load; Emery Field Park (Kittery) playground opening not confirmed; Richardson Memorial (Thorndike)

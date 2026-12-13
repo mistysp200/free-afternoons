@@ -305,7 +305,10 @@
  {
   "n": "Mary's Woods at Cutting Creek",
   "t": "Phippsburg",
-  "ll": null,
+  "ll": [
+   43.85588,
+   -69.80695
+  ],
   "_addr": "Mary's Woods trailhead, Phippsburg, ME 04562 (see phippsburglandtrust.org/directions-marys-woods/)",
   "ty": "trail",
   "tp": [
@@ -329,8 +332,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Directions page not read (fetch budget ran out); parking, dogs, pin unconfirmed.",
-  "_pass": 1
+  "_note": "Directions page not read (fetch budget ran out); parking, dogs, pin unconfirmed. Pin (trailhead parking): Maine Trail Finder location point (town Phippsburg).",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/mary-s-woods-at-cutting-creek"
  },
  {
   "n": "Berry Woods Preserve",

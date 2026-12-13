@@ -496,8 +496,11 @@
  {
   "n": "Bauneg Beg Mountain Conservation Area South",
   "t": "North Berwick",
-  "ll": null,
-  "_pinsrc": null,
+  "ll": [
+   43.387,
+   -70.778
+  ],
+  "_pinsrc": "https://gwrlt.org/bauneg-beg-mountain-south",
   "_addr": "Ford Quint Rd, North Berwick, ME 03906 (designated lot; page lists lat 43.387, long -70.778)",
   "ty": "trail",
   "tp": [
@@ -523,7 +526,7 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Owner page gives parking only to 3 decimals (43.387,-70.778), so ll left null. Dog policy not stated.",
+  "_note": "Owner page gives parking only to 3 decimals (43.387,-70.778), so ll left null. Dog policy not stated. Pin (trailhead parking): Owner page gives parking as Lat 43.387 Long -70.778 (3 decimals, about 100 m precision); its Google Maps link gives the same point as 43 23'13.2\"N 70 46'40.8\"W, which is exactly 43.3870, -70.7780.",
   "_pass": 1
  },
  {
@@ -564,8 +567,11 @@
  {
   "n": "Negutaquet Conservation Area",
   "t": "North Berwick",
-  "ll": null,
-  "_pinsrc": null,
+  "ll": [
+   43.31667,
+   -70.7589
+  ],
+  "_pinsrc": "https://gwrlt.org/negutaquet-conservation-area",
   "_addr": "219 Lebanon Rd, North Berwick, ME 03906 (page lists lat 43.319, long -70.753)",
   "ty": "trail",
   "tp": [
@@ -590,7 +596,7 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Owner page gives parking only to 3 decimals, ll null. Dog policy for main trails not stated.",
+  "_note": "Owner page gives parking only to 3 decimals, ll null. Dog policy for main trails not stated. Pin (listing point): Center (ll=) of the owner's 'View Google Map' My Maps link, not the lot. Owner gives parking at 219 Lebanon Rd only to 3 decimals: 43.319, -70.753.",
   "_pass": 1
  },
  {
@@ -697,7 +703,10 @@
  {
   "n": "Cutts Island Trail (Rachel Carson National Wildlife Refuge)",
   "t": "Kittery",
-  "ll": null,
+  "ll": [
+   43.0879,
+   -70.6754
+  ],
   "_addr": "Seapoint Rd just past the Chauncey Creek bridge, Kittery Point, ME 03905",
   "ty": "trail",
   "tp": [
@@ -723,8 +732,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Separate refuge unit from the Wells headquarters trail already listed. No sourced pin. FWS gives 1.58 mi in table, 1.8 mi in text.",
-  "_pass": 1
+  "_note": "Separate refuge unit from the Wells headquarters trail already listed. No sourced pin. FWS gives 1.58 mi in table, 1.8 mi in text. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet for Cutts Island Trail, Kittery (guide entry 663).",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1662&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Emery Field Park",
@@ -876,7 +886,10 @@
   "_kind": "preserve",
   "n": "Lafcadio's Woods Preserve",
   "t": "York",
-  "ll": null,
+  "ll": [
+   43.12783,
+   -70.67203
+  ],
   "_addr": "33-69 Bartlett Rd, York, ME 03909 (lot on the right 0.3 mi from Southside Rd)",
   "tp": [
    "eco",
@@ -894,8 +907,9 @@
    "https://yorklandtrust.org/?p=8084",
    "https://yorklandtrust.org/?p=6781"
   ],
-  "_note": "No coordinates on owner page.",
-  "_pass": 1
+  "_note": "No coordinates on owner page. Pin (listing point): Location point (Google Maps destination=43.1278346,-70.6720304) of the Maine Trail Finder event page for the preserve's October 2023 grand opening; not labelled as the lot. Owner: lot on Bartlett Rd 0.3 mi from Southside Rd.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/calendar/event/1656"
  },
  {
   "n": "Wiggly Bridge and Steedman Woods",
@@ -1154,7 +1168,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "The Secret Garden Preserve",
-  "ll": null,
+  "ll": [
+   43.37215,
+   -70.50688
+  ],
   "_addr": "Back of Evergreen Cemetery, 1 Port Rd, Kennebunk, ME 04043",
   "tp": [
    "eco",
@@ -1169,8 +1186,9 @@
    "https://kennebunklandtrust.org/preserves/the-secret-garden/",
    "https://kennebunklandtrust.org/trails/"
   ],
-  "_note": "Trail restoration in progress per owner page. Winter parking closed. Dogs not stated.",
-  "_pass": 1
+  "_note": "Trail restoration in progress per owner page. Winter parking closed. Dogs not stated. Pin (listing point): Start point of the owner's Google Street View 'virtual walk' link (owner says access is at back of Evergreen Cemetery, Port Rd). Not labelled as the lot.",
+  "_pass": 1,
+  "_pinsrc": "https://kennebunklandtrust.org/preserves/the-secret-garden/"
  },
  {
   "t": "Kennebunk",
@@ -1185,7 +1203,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Kennebunk Plains Wildlife Management Area",
-  "ll": null,
+  "ll": [
+   43.39603,
+   -70.63898
+  ],
   "_addr": "Route 99 (Webber Hill Rd), West Kennebunk, ME 04043",
   "tp": [
    "eco",
@@ -1201,8 +1222,9 @@
    "https://kennebunklandtrust.org/preserves/kennebunk-wildlife-management-area/",
    "https://kennebunklandtrust.org/trails/"
   ],
-  "_note": "Managed by The Nature Conservancy with the state; KLT partner page used. No trailhead pin. Dogs, hours not stated.",
-  "_pass": 1
+  "_note": "Managed by The Nature Conservancy with the state; KLT partner page used. No trailhead pin. Dogs, hours not stated. Pin (listing point): Center of owner page's Location map embed, which is pinned to 'Kennebunk Plains Preserve'. Not a parking point; parking is on Route 99.",
+  "_pass": 1,
+  "_pinsrc": "https://kennebunklandtrust.org/preserves/kennebunk-wildlife-management-area/"
  },
  {
   "t": "Kennebunk",
@@ -1217,7 +1239,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Hope Woods Preserve",
-  "ll": null,
+  "ll": [
+   43.38954,
+   -70.54162
+  ],
   "_addr": "Barnard Lane at the back of Hope Cemetery, off Route 1 (Main St), Kennebunk, ME 04043",
   "tp": [
    "eco",
@@ -1232,8 +1257,9 @@
    "https://kennebunklandtrust.org/preserves/hope-woods-preserve/",
    "https://kennebunklandtrust.org/trails/"
   ],
-  "_note": "Parking not specified on owner page; no trailhead pin. Friends group trail map at hopewoodsfriends.org. Dogs not stated.",
-  "_pass": 1
+  "_note": "Parking not specified on owner page; no trailhead pin. Friends group trail map at hopewoodsfriends.org. Dogs not stated. Pin (listing point): Start point of the owner's Google Street View 'virtual walk' link. Owner lists four trailhead access points by street only.",
+  "_pass": 1,
+  "_pinsrc": "https://kennebunklandtrust.org/preserves/hope-woods-preserve/"
  },
  {
   "t": "Kennebunk",
@@ -1248,7 +1274,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Oxbow Preserve",
-  "ll": null,
+  "ll": [
+   43.39558,
+   -70.55724
+  ],
   "_addr": "Spiller Dr off Cat Mousam Rd, Kennebunk, ME 04043",
   "tp": [
    "eco",
@@ -1264,8 +1293,9 @@
    "https://kennebunklandtrust.org/preserves/oxbow-preserve/",
    "https://kennebunklandtrust.org/trails/"
   ],
-  "_note": "Loop length not given. Owner street-view link at 43.3955796,-70.5572408 not confirmed as lot; ll null. Dogs not stated.",
-  "_pass": 1
+  "_note": "Loop length not given. Owner street-view link at 43.3955796,-70.5572408 not confirmed as lot; ll null. Dogs not stated. Pin (listing point): Start point of the owner's Google Street View 'virtual walk' link, on Spiller Dr where the page says parking is at the trailhead. Not labelled as the lot.",
+  "_pass": 1,
+  "_pinsrc": "https://kennebunklandtrust.org/preserves/oxbow-preserve/"
  },
  {
   "t": "Kennebunk",
@@ -1280,7 +1310,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "For All Forever Preserve",
-  "ll": null,
+  "ll": [
+   43.40094,
+   -70.62821
+  ],
   "_addr": "Webber Hill Rd (Route 99) across from Wakefield Rd, Kennebunk, ME 04043",
   "tp": [
    "eco",
@@ -1295,8 +1328,9 @@
    "https://kennebunklandtrust.org/preserves/for-all-forever/",
    "https://kennebunklandtrust.org/trails/"
   ],
-  "_note": "Listed on KLT public trails page but owner page gives no trail length or open status; verify.",
-  "_pass": 1
+  "_note": "Listed on KLT public trails page but owner page gives no trail length or open status; verify. Pin (listing point): Center of owner page's Location map embed pinned to 'For All Forever Preserve'. Not a parking point.",
+  "_pass": 1,
+  "_pinsrc": "https://kennebunklandtrust.org/preserves/for-all-forever/"
  },
  {
   "t": "Kennebunk",
@@ -1311,7 +1345,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Tributary Preserve",
-  "ll": null,
+  "ll": [
+   43.41553,
+   -70.62066
+  ],
   "_addr": "End of Drala Dr off Alfred Rd, Kennebunk, ME 04043",
   "tp": [
    "eco",
@@ -1326,8 +1363,9 @@
    "https://kennebunklandtrust.org/preserves/tributary-preserve/",
    "https://kennebunklandtrust.org/trails/"
   ],
-  "_note": "No parking directions on owner page; no pin. Dogs, hours not stated.",
-  "_pass": 1
+  "_note": "No parking directions on owner page; no pin. Dogs, hours not stated. Pin (listing point): Center of owner page's Location map embed, which is centered on Drala Dr (the access road). Not a parking point.",
+  "_pass": 1,
+  "_pinsrc": "https://kennebunklandtrust.org/preserves/tributary-preserve/"
  },
  {
   "t": "Kennebunk",
@@ -1342,7 +1380,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Strawberry Island Preserve",
-  "ll": null,
+  "ll": [
+   43.3417,
+   -70.51052
+  ],
   "_addr": "Off Great Hill Rd, Kennebunk Beach, Kennebunk, ME 04043",
   "tp": [
    "marine",
@@ -1357,8 +1398,9 @@
    "https://kennebunklandtrust.org/preserves/strawberry-island/",
    "https://kennebunklandtrust.org/trails/"
   ],
-  "_note": "No parking specifics or trailhead pin on owner page.",
-  "_pass": 1
+  "_note": "No parking specifics or trailhead pin on owner page. Pin (listing point): Center of owner page's Location map embed, labelled Great Hill Rd, Kennebunk. Not a parking point.",
+  "_pass": 1,
+  "_pinsrc": "https://kennebunklandtrust.org/preserves/strawberry-island/"
  },
  {
   "t": "Kennebunkport",
@@ -1440,7 +1482,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Tyler Brook Preserve",
-  "ll": null,
+  "ll": [
+   43.38896,
+   -70.44951
+  ],
   "_addr": "Tyler Brook Rd, Kennebunkport, ME 04046",
   "tp": [
    "eco"
@@ -1454,8 +1499,9 @@
    "https://www.kporttrust.org/tyler-brook",
    "https://www.kporttrust.org/trails-trail-etiquette"
   ],
-  "_note": "Only KCT list page read; trail length, parking, features not confirmed.",
-  "_pass": 1
+  "_note": "Only KCT list page read; trail length, parking, features not confirmed. Pin (listing point): Maine Trail Finder page location point; page does not label it as a trailhead or lot. Owner: trailhead parking via Tyler Brook Lane off Route 9.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/tyler-brook-preserve"
  },
  {
   "t": "Kennebunkport",
@@ -1491,7 +1537,10 @@
  {
   "n": "Goose Rocks Beach",
   "t": "Kennebunkport",
-  "ll": null,
+  "ll": [
+   43.3984,
+   -70.4103
+  ],
   "_addr": "Kings Highway, Kennebunkport, ME 04046",
   "ty": "swim",
   "tp": [
@@ -1514,8 +1563,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "beach",
-  "_note": "Only KCT list page read. Parking rules, cost, restrooms not confirmed on town site; verify.",
-  "_pass": 1
+  "_note": "Only KCT list page read. Parking rules, cost, restrooms not confirmed on town site; verify. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet for Goose Rocks Beach, Kennebunkport (guide entry 655).",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1654&context=mcp_coastal_public_access_guide"
  },
  {
   "t": "Saco",
@@ -1530,7 +1580,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Horton Woods",
-  "ll": null,
+  "ll": [
+   43.56525,
+   -70.5152
+  ],
   "_addr": "464 Buxton Rd (Route 112), Saco, ME 04072",
   "tp": [
    "eco",
@@ -1546,8 +1599,9 @@
    "https://www.sacobaytrails.org/trails/hortonwoods",
    "https://www.sacobaytrails.org/trails"
   ],
-  "_note": "No coordinates on owner page. Adjoining Stone Bridge Trail is partly private, closed Mar 15-May 1.",
-  "_pass": 1
+  "_note": "No coordinates on owner page. Adjoining Stone Bridge Trail is partly private, closed Mar 15-May 1. Pin (listing point): Maine Trail Finder page location point (43.56525133550762, -70.51519502979994); page does not label it as the lot. Lot is a dirt drive at 464 Buxton Rd.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/horton-woods"
  },
  {
   "t": "Saco",
@@ -1562,7 +1616,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Cascade Falls",
-  "ll": null,
+  "ll": [
+   43.54304,
+   -70.40677
+  ],
   "_addr": "Cascade Rd (Route 98), about 0.25 mi east of US Route 1, Saco, ME 04072",
   "tp": [
    "geo",
@@ -1578,8 +1635,9 @@
    "https://www.sacobaytrails.org/trails/cascadefalls",
    "https://www.sacobaytrails.org/trails"
   ],
-  "_note": "No coordinates on owner page.",
-  "_pass": 1
+  "_note": "No coordinates on owner page. Pin (listing point): Maine Trail Finder page location point; page does not label it as a trailhead or lot. Owner: dirt lot on Cascade Rd about 0.25 mi east of Route 1.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/cascade-falls-trails"
  },
  {
   "t": "Saco",
@@ -1594,7 +1652,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Ferry Landing Trail",
-  "ll": null,
+  "ll": [
+   43.46917,
+   -70.3877
+  ],
   "_addr": "Route 9 (Beach St), just past Landing Rd before the marsh crossing, about 3.8 mi from downtown Saco, ME 04072",
   "tp": [
    "eco",
@@ -1609,8 +1670,9 @@
    "https://www.sacobaytrails.org/trails/ferrylanding",
    "https://www.sacobaytrails.org/trails"
   ],
-  "_note": "No coordinates on owner page; parking is a single small spot.",
-  "_pass": 1
+  "_note": "No coordinates on owner page; parking is a single small spot. Pin (listing point): Maine Trail Finder page location point; page does not label it as a trailhead or lot. Parking is a single small spot on Route 9.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/ferry-landing-trail"
  },
  {
   "t": "Saco",
@@ -1625,7 +1687,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Atlantic Way, Plymouth and Vines Trails",
-  "ll": null,
+  "ll": [
+   43.49137,
+   -70.39232
+  ],
   "_addr": "Kiosk at Plymouth Dr, 0.4 mi from Bayview Rd, Saco, ME 04072 (also Atlantic Way off Wildwood Dr, and Seaside Ave)",
   "tp": [
    "eco",
@@ -1640,8 +1705,9 @@
    "https://www.sacobaytrails.org/trails/atlanticway",
    "https://www.sacobaytrails.org/trails"
   ],
-  "_note": "No coordinates on owner page.",
-  "_pass": 1
+  "_note": "No coordinates on owner page. Pin (listing point): Maine Trail Finder page location point; page does not label it as a trailhead or lot. Several trailheads (Plymouth Dr kiosk, Wildwood Dr, Seaside Ave, Vines Rd).",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/atlantic-way-plymouth-and-vines-trails"
  },
  {
   "t": "Saco",
@@ -1656,7 +1722,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Wildwood Trail and Branch Brook Loop",
-  "ll": null,
+  "ll": [
+   43.49545,
+   -70.40198
+  ],
   "_addr": "Dead end of Wildwood Dr off Route 9 (Ferry Rd), Saco, ME 04072",
   "tp": [
    "eco",
@@ -1671,8 +1740,9 @@
    "https://www.sacobaytrails.org/trails/wildwood-branchbrook",
    "https://www.sacobaytrails.org/trails"
   ],
-  "_note": "No coordinates on owner page.",
-  "_pass": 1
+  "_note": "No coordinates on owner page. Pin (listing point): Maine Trail Finder page location point; page does not label it as a trailhead or lot. Kiosk is at the end of Wildwood Dr.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/wildwood-trail-and-branch-brook-loop"
  },
  {
   "t": "Saco",
@@ -1687,7 +1757,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Middle Goosefare Trails",
-  "ll": null,
+  "ll": [
+   43.52148,
+   -70.42958
+  ],
   "_addr": "US Route 1 North between the John Andrews Memorial Bridge and the Wagon Wheel Motel, about 2 mi from Main St, Saco, ME 04072",
   "tp": [
    "eco",
@@ -1702,8 +1775,9 @@
    "https://www.sacobaytrails.org/trails/middlegoosefare",
    "https://www.sacobaytrails.org/trails"
   ],
-  "_note": "No coordinates or clear parking on owner page.",
-  "_pass": 1
+  "_note": "No coordinates or clear parking on owner page. Pin (listing point): Maine Trail Finder page location point; page does not label it as a trailhead or lot.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/middle-goosefare-trails"
  },
  {
   "t": "Saco",
@@ -1718,7 +1792,10 @@
   "checked": "2026-12-13",
   "_kind": "preserve",
   "n": "Mary Merrill Trail",
-  "ll": null,
+  "ll": [
+   43.5568,
+   -70.52808
+  ],
   "_addr": "184 Simpson Rd (The Ecology School), Saco, ME 04072",
   "tp": [
    "eco",
@@ -1733,13 +1810,17 @@
    "https://www.sacobaytrails.org/trails/marymerrill",
    "https://www.sacobaytrails.org/trails"
   ],
-  "_note": "No coordinates on owner page.",
-  "_pass": 1
+  "_note": "No coordinates on owner page. Pin (listing point): Maine Trail Finder page location point; page does not label it as a trailhead or lot.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/mary-merrill-trail"
  },
  {
   "n": "Timber Point Trail (Rachel Carson National Wildlife Refuge)",
   "t": "Biddeford",
-  "ll": null,
+  "ll": [
+   43.4073,
+   -70.3956
+  ],
   "_addr": "End of Granite Point Rd, Biddeford, ME 04005",
   "ty": "trail",
   "tp": [
@@ -1765,8 +1846,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "preserve",
-  "_note": "Granite Point Rd is on the Biddeford/Kennebunkport line; FWS lists Biddeford. No sourced pin.",
-  "_pass": 1
+  "_note": "Granite Point Rd is on the Biddeford/Kennebunkport line; FWS lists Biddeford. No sourced pin. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet 'Timber Point Trail and Little River Fishing Access', Biddeford (guide entry 585). Point is on the Biddeford/Kennebunkport line.",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1584&context=mcp_coastal_public_access_guide"
  },
  {
   "ty": "trail",
@@ -1782,7 +1864,10 @@
   "web": "fsht.org",
   "n": "Sawyer Mountain Highlands",
   "t": "Limington",
-  "ll": null,
+  "ll": [
+   43.75147,
+   -70.74509
+  ],
   "_addr": "Route 117 at the sharp turn 2.5 mi south of the Route 25/117 junction, Limington, ME 04049 (also Sawyer Mountain Rd, 1.1 mi north of Emery's Corner, Limerick)",
   "tp": [
    "eco",
@@ -1798,8 +1883,9 @@
    "https://fsht.org/trails-and-maps/",
    "https://fsht.org/wp-content/uploads/2025/03/sawyer_2025-03-03_lettersize.pdf"
   ],
-  "_note": "Trail lengths, dogs not stated. No pin.",
-  "_pass": 1
+  "_note": "Trail lengths, dogs not stated. No pin. Pin (listing point): Maine Trail Finder page location point; not labelled as a trailhead. Trailheads on Route 117 (Limington) and Sawyer Mountain Rd (Limerick); page lists both towns.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/sawyer-mountain-highlands"
  },
  {
   "ty": "trail",
@@ -1815,7 +1901,10 @@
   "web": "fsht.org",
   "n": "Jagolinzer Preserve",
   "t": "Limington",
-  "ll": null,
+  "ll": [
+   43.78846,
+   -70.76163
+  ],
   "_addr": "Route 25 at Olive's Way, half a mile west of the Route 25/117 junction, Limington, ME 04049",
   "tp": [
    "eco",
@@ -1830,8 +1919,9 @@
    "https://fsht.org/explore-the-land/jagolinzer-preserve/",
    "https://fsht.org/trails-and-maps/"
   ],
-  "_note": "Parking arrangements unclear on owner page (access by right-of-way). Dogs not stated. No pin.",
-  "_pass": 1
+  "_note": "Parking arrangements unclear on owner page (access by right-of-way). Dogs not stated. No pin. Pin (listing point): Maine Trail Finder page location point; not labelled as a trailhead. Trailhead described as on Olive's Way off Route 25.",
+  "_pass": 1,
+  "_pinsrc": "https://www.mainetrailfinder.com/trails/trail/jagolinzer-preserve"
  },
  {
   "ty": "trail",
@@ -1869,7 +1959,10 @@
  {
   "n": "Wells Beach",
   "t": "Wells",
-  "ll": null,
+  "ll": [
+   43.3015,
+   -70.5664
+  ],
   "_addr": "End of Mile Rd, Wells, ME 04090",
   "ty": "swim",
   "tp": [
@@ -1890,13 +1983,17 @@
   ],
   "checked": "2026-12-13",
   "_kind": "beach",
-  "_note": "Town beaches page names the beach but details (lot locations, fees, restrooms, lifeguards, dogs) are on subpages not read due to fetch limits. Address is approximate from the 2019 York District Public Health guide; verify. No pin.",
-  "_pass": 1
+  "_note": "Town beaches page names the beach but details (lot locations, fees, restrooms, lifeguards, dogs) are on subpages not read due to fetch limits. Address is approximate from the 2019 York District Public Health guide; verify. No pin. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet for Wells Beach.",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1785&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Drakes Island Beach",
   "t": "Wells",
-  "ll": null,
+  "ll": [
+   43.3244,
+   -70.551
+  ],
   "_addr": "End of Drakes Island Rd, Wells, ME 04090",
   "ty": "swim",
   "tp": [
@@ -1917,13 +2014,17 @@
   ],
   "checked": "2026-12-13",
   "_kind": "beach",
-  "_note": "Town beaches page names the beach but details (lot locations, fees, restrooms, lifeguards, dogs) are on subpages not read due to fetch limits. Address is approximate from the 2019 York District Public Health guide; verify. No pin.",
-  "_pass": 1
+  "_note": "Town beaches page names the beach but details (lot locations, fees, restrooms, lifeguards, dogs) are on subpages not read due to fetch limits. Address is approximate from the 2019 York District Public Health guide; verify. No pin. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet for Drakes Island Beach, Wells.",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1778&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Crescent Beach (Wells)",
   "t": "Wells",
-  "ll": null,
+  "ll": [
+   43.2947,
+   -70.568
+  ],
   "_addr": "Webhannet Dr, Wells, ME 04090",
   "ty": "swim",
   "tp": [
@@ -1944,8 +2045,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "beach",
-  "_note": "Town beaches page names the beach but details (lot locations, fees, restrooms, lifeguards, dogs) are on subpages not read due to fetch limits. Address is approximate from the 2019 York District Public Health guide; verify. No pin.",
-  "_pass": 1
+  "_note": "Town beaches page names the beach but details (lot locations, fees, restrooms, lifeguards, dogs) are on subpages not read due to fetch limits. Address is approximate from the 2019 York District Public Health guide; verify. No pin. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet for Crescent Beach, Wells.",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1777&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Deering Pond Trails (Vigue and Hazen's Trails)",
@@ -2108,7 +2210,10 @@
  {
   "n": "Middle Beach (Biddeford)",
   "t": "Biddeford",
-  "ll": null,
+  "ll": [
+   43.4362,
+   -70.3678
+  ],
   "_addr": "Beach Ave lot, Biddeford, ME 04005",
   "ty": "swim",
   "tp": [
@@ -2130,8 +2235,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "beach",
-  "_note": "No pin.",
-  "_pass": 1
+  "_note": "No pin. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet for Middle Beach, Biddeford (guide entry 580).",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1579&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Spiller Farm",
@@ -2594,7 +2700,10 @@
  {
   "n": "Middle Beach (Kennebunk)",
   "t": "Kennebunk",
-  "ll": null,
+  "ll": [
+   43.3447,
+   -70.4868
+  ],
   "_addr": "Beach Ave off Routes 9 and 35, Kennebunk, ME 04043",
   "ty": "swim",
   "tp": [
@@ -2616,8 +2725,9 @@
   ],
   "checked": "2026-12-13",
   "_kind": "beach",
-  "_note": "Town page gives no lifeguard or restroom info for Middle Beach. 'Between Gooch's and Mother's' follows the town's listing order; verify. No pin.",
-  "_pass": 1
+  "_note": "Town page gives no lifeguard or restroom info for Middle Beach. 'Between Gooch's and Mother's' follows the town's listing order; verify. No pin. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet for Middle Beach Kennebunk (guide entry 641).",
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1640&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Ogunquit Beach (Main Beach)",
@@ -3503,7 +3613,10 @@
  {
   "n": "Eliot Boat Basin Park and Playground",
   "t": "Eliot",
-  "ll": null,
+  "ll": [
+   43.1113,
+   -70.7972
+  ],
   "_addr": "90 Hammond Ln, Eliot, ME 03903",
   "ty": "play",
   "tp": [
@@ -3527,9 +3640,10 @@
    "https://www.kitteryme.gov/sites/g/files/vyhlif10031/f/pages/parks_and_trails_on_the_seacoast_brochure_final.pdf"
   ],
   "_kind": "playground",
-  "_note": "Playground and bathrooms are shown in photos on the town page; a regional parks brochure on kitteryme.gov calls it 'Dead Duck Playground'. 'Piscataqua River' from the 2019 county guide/brochure context; verify. No sourced pin.",
+  "_note": "Playground and bathrooms are shown in photos on the town page; a regional parks brochure on kitteryme.gov calls it 'Dead Duck Playground'. 'Piscataqua River' from the 2019 county guide/brochure context; verify. No sourced pin. Pin (access site): Lat/Long from the Maine Coastal Public Access Guide sheet 'Eliot Municipal Sites' (state-owned ramp and floating dock run by the town; map labels Hammond Ln and Boat Basin). Sheet does not name the playground; point is the boat launch site.",
   "checked": "2026-12-13",
-  "_pass": 2
+  "_pass": 2,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1615&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Wells Barrens Preserve",

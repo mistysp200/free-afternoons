@@ -602,7 +602,10 @@
  {
   "n": "Bailey's Mistake Preserve",
   "t": "Lubec",
-  "ll": null,
+  "ll": [
+   44.7743,
+   -67.0585
+  ],
   "_addr": "Boot Cove Rd, 0.5 mi from Route 191, Lubec, ME 04652",
   "ty": "trail",
   "tp": [
@@ -625,9 +628,10 @@
    "https://www.mcht.org/preserve/baileys-mistake/"
   ],
   "_kind": "landing",
-  "_note": "No sourced pin. Earlier report called it a boat launch with little trail; MCHT page lists a sandy beach, so added as a landing/beach. Drop if too thin.",
+  "_note": "No sourced pin. Earlier report called it a boat launch with little trail; MCHT page lists a sandy beach, so added as a landing/beach. Drop if too thin. Pin (access site): Maine Coastal Public Access Guide sheet 'Bailey's Mistake, Lubec' prints Lat/Long 44.7743, -67.0585; parking for cars and trailers off Wallace Cove Rd (our record says Boot Cove Rd). Only 4 decimals printed.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1135&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Vining Lake Community Preserve",
@@ -706,7 +710,10 @@
  {
   "n": "Tide Mill Creek Preserve",
   "t": "Jonesboro",
-  "ll": null,
+  "ll": [
+   44.6558,
+   -67.5282
+  ],
   "_addr": "Roque Bluffs Rd (Great Cove Rd), about 1.5 mi from Old Route 1, Jonesboro, ME 04648",
   "ty": "trail",
   "tp": [
@@ -731,9 +738,10 @@
    "https://downeastcoastalconservancy.org/winter-access-guide/"
   ],
   "_kind": "preserve",
-  "_note": "No sourced pin; geocode from _addr. Dog rule from DCC winter access guide general rules.",
+  "_note": "No sourced pin; geocode from _addr. Dog rule from DCC winter access guide general rules. Pin (access site): Maine Coastal Public Access Guide sheet 'Tide Mill Creek, Jonesboro' prints Lat/Long 44.6558, -67.5282; trail starts at the lot by Great Cove Rd. Only 4 decimals printed.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1125&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Machias River Preserve",
@@ -869,7 +877,10 @@
  {
   "n": "Hardscrabble River Preserve (Cobscook Shores)",
   "t": "Dennysville",
-  "ll": null,
+  "ll": [
+   44.9255,
+   -67.2207
+  ],
   "_addr": "Hardscrabble River Preserve, Dennysville, ME 04628 (road not given on owner page)",
   "ty": "trail",
   "tp": [
@@ -894,14 +905,18 @@
    "https://cobscookshores.org/map-rules/"
   ],
   "_kind": "preserve",
-  "_note": "Town from Maine by Foot lead (owner page doesn't say) - verify. No pin or road.",
+  "_note": "Town from Maine by Foot lead (owner page doesn't say) - verify. No pin or road. Pin (access site): Maine Coastal Public Access Guide sheet 'Hardscrabble River Preserve, Dennysville' prints Lat/Long 44.9255, -67.2207 (confirms Dennysville). Parking 6-10 cars, restroom near the lot. Only 4 decimals printed.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1244&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Clark Point (Cobscook Shores)",
   "t": "Dennysville",
-  "ll": null,
+  "ll": [
+   44.9082,
+   -67.2172
+  ],
   "_addr": "Clark Point, mouth of the Dennys River, Dennysville, ME 04628 (road not given on owner page)",
   "ty": "trail",
   "tp": [
@@ -926,9 +941,10 @@
    "https://cobscookshores.org/map-rules/"
   ],
   "_kind": "preserve",
-  "_note": "Town from Maine by Foot lead (owner page doesn't say) - verify; mouth of the Dennys River may fall in Edmunds or Pembroke. No pin.",
+  "_note": "Town from Maine by Foot lead (owner page doesn't say) - verify; mouth of the Dennys River may fall in Edmunds or Pembroke. No pin. Pin (access site): Maine Coastal Public Access Guide sheet 'Clark Point Preserve, Dennysville' prints Lat/Long 44.9082, -67.2172 (confirms Dennysville). Parking for 1-5 cars; 700 ft wood-chip trail to a hand-carry launch. Only 4 decimals printed.",
   "checked": "2026-12-13",
-  "_pass": 1
+  "_pass": 1,
+  "_pinsrc": "https://digitalmaine.com/cgi/viewcontent.cgi?article=1245&context=mcp_coastal_public_access_guide"
  },
  {
   "n": "Leighton Field (Cobscook Shores)",
