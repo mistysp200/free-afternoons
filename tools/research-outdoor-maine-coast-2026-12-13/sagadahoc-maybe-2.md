@@ -1,0 +1,6 @@
+# Sagadahoc maybe list, pass 2
+- Gamble Preserve at West Point, Phippsburg | https://phippsburglandtrust.org/?p=672 | land trust directions page only: West Point Rd about 1.6 mi from Sebasco Rd, lot just past Carrying Place Cove Rd on the right; no description, trail length or rules on the owner site. Land trust says all its properties are open free, dawn to dusk (https://phippsburglandtrust.org/visit-the-land/), but Gamble isn't named on that page.
+- Bill Jayne Trail, Small Point, Phippsburg | (no owner page found) | pass 1 lead; only blog results.
+- South Pork Point Public Land, Bowdoinham | https://www.bowdoinham.com/business/south-pork-point-public-land | town marsh land off Pork Point Rd north of Billington Ln; roadside parking; town says best reached when the ground is frozen, deep mud otherwise. Better for birders than families.
+- Merrymeeting Bay WMA access points (Wilmot Brook, Pitts Center Rd, Richmond; River Rd, Bowdoinham; Lund and Wallace parcels, River Rd, and Chopps Point Rd, Woolwich; Robinson Parcel, Foreside Rd, Topsham) | https://www.maine.gov/IFW/docs/GPS_access_points_WMA.pdf | state wildlife land with coordinates printed; no walking trails described on an IFW page.
+- Richmond waterfront park | (no town page found) | still unverified after pass 2.

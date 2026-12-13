@@ -1,0 +1,19 @@
+# York County maybe list, pass 2
+
+- Indian Cellar Preserve, Hollis (Old Alfred Rd, ~3 mi of trails on the Saco River; conserved 2009 with Town of Hollis and Land for Maine's Future) - leads: https://www.nrcm.org/explore-maine-map/indian-cellar-preserve/ , https://mainebyfoot.com/indian-cellar-preserve-hollis - no owner page found; town Parks & Grounds page (https://www.hollismaine.org/1376/Parks-Grounds) does not list it.
+- Googins Woods Preserve, Hollis (99 Pleasant Hill Rd, ~2 mi of trails) - lead: https://mainebyfoot.com/googins-woods-preserve-hollis - no owner page found.
+- California Fields Wildlife Area, Hollis (Poland Spring land off 564 Plains Rd) - lead: https://mainebyfoot.com/california-fields-wildlife-area-hollis/ - corporate land; access rules not on an owner page.
+- Eagle Park and Hollis Sports Complex (walking path, playground per 2019 guide), Hollis - https://www.hollismaine.org/1376/Parks-Grounds - town page gives no addresses or amenities.
+- Kennebunk Pond beach, Lyman (Kennebunk Pond Rd) - https://lyman-me.gov/wp-content/uploads/2023/10/Kennebunk-Pond-Beach-Project-Summary-10-25-23.pdf - town committee doc describes it as a public recreation area with proposed dawn-to-dusk hours; no current facility page.
+- Newfield Public Beach (end of Coolidge Rd, Rock Haven Lake), Knox Mountain and Province Mountain trails, Newfield - lead: 2019 York District Public Health guide https://www1.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/phd/yph-physical-activity-guide.pdf - town site has no facility info.
+- Leavitt Plantation Forest, Parsonsfield (~8,600 acres, conservation easement held with TNC and Maine BPL; town plan says ~30 mi of walking/biking trails) - https://smpdc.org/vertical/Sites/%7B14E8B741-214C-42E2-BE74-5AA9EE0A3EFD%7D/uploads/Parsonsfield_Comp_Plan_2024.pdf , https://gmcg.org/leavitt-plantation/ - private working forest; no access rules, trailhead or parking from an owner.
+- Long Pond swimming beach (owned by West End House Camp, open to public), municipal building playground, Cedar Mountain (Merrill Hill Rd), Randall Mountain (Maplecrest Rd), Wiggin Mountain (off Stonewood Rd) trails, Parsonsfield - same comp plan URL - no owner pages.
+- Saco splash pad at the Saco Community Center (75 Franklin St; groundbreaking Nov 2024) - news leads: https://pressherald.com/2024/11/05/saco-celebrates-splash-pad-groundbreaking - not on city facility list; city pages blocked.
+- Jubilee Park (island park with covered footbridge), Diamond Riverside Park, Boothby Park, Pepperell Park, Saco - 2019 county guide only; sacomaine.org pages blocked to the fetcher.
+- J. Richard Martin Community Center playground, Biddeford (189 Alfred St; "open dawn to dusk daily") - https://biddefordme.myrec.com/info/facilities/default.aspx - playground at a community center; could be added as a play record.
+- Hills Beach, Biddeford - not on city facility list; access mostly via UNE / side streets per 2019 guide.
+- Frost Tufts Park, Eliot (195 Old Rd; playground and picnic per 2019 guide) - https://www.eliotme.gov/Facilities?clear=False lists only "Basketball Court" at that address.
+- Canal Street Park (playground ages 2-12) and Community Center Walking Trails (264 Lebanon Rd), North Berwick - 2019 guide only; https://www.townofnorthberwick.org/print/526 lists no facilities.
+- Fenderson Commons and Tilton Homestead Wildlife Commons, Wells - https://me-wells.civicplus.com/1012/Town-Owned-Lands names them but no trailheads; lead https://mainebyfoot.com/fenderson-east-trail-fenderson-wildlife-commons-wells/
+- West Kennebunk Recreational Field (playground) and Parson's Field & Roger's Park (playground), Kennebunk - town facility detail pages not reached (fetch rate limit).
+- Springvale Park and Carpentier Park playgrounds, Sanford - 2019 guide lists playgrounds; city MyRec pages show no amenities.

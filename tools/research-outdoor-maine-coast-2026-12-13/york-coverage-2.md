@@ -1,0 +1,27 @@
+# York County coverage, pass 2 (outdoor places)
+
+Budget used: 30 of 30 WebSearch calls. townofogunquit.org and several sacomaine.org pages could not be fetched (robots unreachable / robots disallowed). Key list sources: Maine Coastal Public Access Guide PDFs (Ogunquit-Wells, Kennebunk-Kennebunkport, Biddeford-OOB; state, with coordinates), town MyRec facility lists, Kennebunk and Eliot CivicEngage facility pages, Kennebunkport parks page, 2019 York District Public Health activity guide (leads only).
+
+town | places added | already listed (skipped) | skipped and why | not reached
+---|---|---|---|---
+Arundel | Arundel Town Hall Playground | Raptor Falls, School Around Us | "Alfred Park, 10 School St" (2019 guide; likely a heading error, not on Arundel's facility list) | town has no other parks on its facility list
+Cornish | (none) | | Town site (cornishme.com) lists no parks; Thompson Park (2019 guide lead) not confirmable; The Heath is filed under Limerick | nothing confirmable found
+Dayton | (none) | Harris Farm XC Ski Center | dayton-me.gov has only a Parks & Rec committee page; Dayton playground/soccer field at 33 Clarks Mills Rd (2019 guide lead) not confirmable | nothing confirmable found
+Hollis | (none) | | Indian Cellar Preserve, Googins Woods Preserve, California Fields (Poland Spring land): no owner page found; town Parks & Grounds page lists only ballfields and Eagle Park (maybe list) | owner-confirmed records not found
+Lebanon | Salmon Falls Reserve | | Gully Oven (2019 guide lead; no owner page) | 
+Lyman | Bunganut Park (Pine Grove) | Alewive Woods (filed under Kennebunk) | Kennebunk Pond beach (town project doc only; maybe list); Barkers Pond beach (lead only) | 
+Newfield | (none) | | Newfield Public Beach on Rock Haven Lake, Knox Mountain, Province Mountain: town site has no recreation facility info (maybe list); Vernon Walker WMA (state, no trails stated) | owner-confirmed records not found
+Parsonsfield | (none) | | Leavitt Plantation Forest, Long Pond beach (camp-owned, open to public), municipal building playground, Cedar/Randall/Wiggin Mountain trails: found only in 2024 town comprehensive plan (maybe list); Porter Hills (FSHT) is in Porter, Oxford County | owner-confirmed records not found
+Saco | Bayview Beach; Camp Ellis Beach and Jetty; Kinney Shores Beach; Goosefare Brook Wildlife Observation Platform | Ferry Beach SP, Wildwood Trail, etc. | Saco splash pad at Community Center, Jubilee Park, Diamond Riverside Park, Boothby/Pepperell parks: city facility list has none; city pages blocked (maybe list) |
+Biddeford | Park in the Pines at Hills Beach; Vines Landing; Mechanics Park at White's Wharf | Clifford Park (city list shows mini skate park + playground; already listed), Memorial Park, Pierson's Lane, Rotary Park, Biddeford Pool Beach, Fortunes Rocks, Middle Beach, East Point, Timber Point | Canopy Park, Liberty, City Square, Williams Court (benches only); Yates Street Park, Staples Street Beach (small/local); South Point Great Pond Sanctuary (land trust, out of scope here); J. Richard Martin Community Center playground (maybe) |
+Kennebunk | Rogers Pond Park (winter rink); Kennebunk Skatepark; Lloyd G. Nedeau Memorial Park; Lower Village Park; Rotary Park; Parsons Beach | beaches, preserves, Waterhouse rink | Ethelyn Stuart Marthia Park (beachside benches strip); Cannon Park; dog park; West Kennebunk field, Parson's Field & Roger's Park (facility pages not reached; rate limit) |
+Kennebunkport | Colony Beach; Parsons Way/Spouting Rock/Blowing Cave; Silas Perkins Park; Beachwood Avenue Park; Cape Porpoise Firefighter's Park; Parson's Field; Grist Mill Property | Goose Rocks Beach, preserves | Cleaves Cove (no parking/facilities) |
+Ogunquit | Ogunquit Beach (Main Beach); Footbridge Beach; Little Beach; Marginal Way | Beach Plum Farm, Payeur, Old Boston | Perkins Cove (harbor/shops); town site unreachable, so all four rely on the state access guide + town code (ecode360) + Maine Historic Preservation Commission, flagged verify |
+Sanford | (none) | Benton, Gowen, Holdsworth, Marcel's skatepark | Carpentier Park, Springvale Park, Central/Gateway/Pond #1: city MyRec pages list no amenities (pass 1 maybe list stands) |
+Eliot | Dixon Road Recreation Area (skatepark + rink); Eliot Boat Basin Park and Playground | Douglas Woods, Goodwin Forest | Frost Tufts Park (town list shows only a basketball court at 195 Old Rd; maybe); Murray-Rowe Park (ballfields) |
+Berwick | Memorial Park | | Great Falls Park (under development in 2019; no town page); Murdock Lake (launch only) |
+North Berwick | (none) | | Canal Street Park, Community Center trails (264 Lebanon Rd), Madeline Blaisdell walking trails: town Parks & Rec page lists no facilities (maybe) |
+Kittery | (none) | Fort Foster, Fort McClary, Emery Field, preserves, beaches | Frisbee Commons (2019 guide lead); school playgrounds skipped |
+York | (none) | beaches, Ellis Park, Benjamin Park, Goodrich Park, Mackey skating | Hartley Mason Reservation, Moulton Park (pass 1 decided: benches); no further town parks found |
+Wells | Wells Barrens Preserve | Walter Marsh, Harbor Park, Mile Road playground, beaches | Fenderson Commons and Tilton Homestead Wildlife Commons: town page names them but gives no trailheads or details (maybe) |
+Old Orchard Beach | Old Orchard Beach (main beach and pier) | skate park, preserves | Memorial Park (town page confirms only the dog park); Ocean Park and Surfside beach stretches (same beach, in state guide) |
