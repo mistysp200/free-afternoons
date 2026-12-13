@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n3c2R+Xl93hhJ77jKj6fcLCIjsGE3YUTGK294Ls4ZCw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-1yND+U+vbrKQ1D9pxHiKG6I+nnCO7RjivKDS47etzpw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
@@ -123,6 +123,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .privnote ul{margin:4px 0 0;padding-left:18px}
 .chip.hsm{display:inline-flex;align-items:center;max-width:100%;white-space:normal;text-align:left;line-height:1.25;padding-top:6px;padding-bottom:6px}
 .hsm .spk,.hsm .n{flex:none}
+.chip.gm{display:inline-flex;align-items:center}.gm .gi{flex:none;width:15px;height:15px;margin-right:6px}
 .chip.hsm{border-color:color-mix(in srgb,var(--buoy) 60%,var(--line));box-shadow:0 0 16px -5px color-mix(in srgb,var(--buoy) 75%,transparent)}
 .hsm .mag{background:linear-gradient(100deg,var(--buoy) 0%,var(--sea2) 25%,var(--buoy) 50%,#d96bbd 75%,var(--buoy) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;animation:magic 6s linear infinite}
 @keyframes magic{from{background-position:0 0}to{background-position:-200% 0}}
@@ -956,9 +957,9 @@ const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
 const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(p.gone){PLACES.splice(i,1);continue}if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
 /* Trails, preserves and beaches with no posted hours are open dawn to dusk, so they count as open, not "check ahead".
-   Classes, clubs, shows and volunteer groups with no open hours run on their own dates: they get "By schedule" and
+   Classes, clubs, shows, games and volunteer groups with no open hours run on their own dates: they get "By schedule" and
    a section of their own at the end of the list, instead of padding the "to check" count. */
-{const OUT=new Set(["trail","beach"]),SCH=new Set(["lesson","arts","volunteer","group"]),daysOnly=/^[\d*,-]+(;[\d*,-]+)*$/;
+{const OUT=new Set(["trail","beach"]),SCH=new Set(["lesson","arts","volunteer","group","game"]),daysOnly=/^[\d*,-]+(;[\d*,-]+)*$/;
   PLACES.forEach(p=>{if(OUT.has(p.ty)){if(p.h==null)p.h="* dawn-dusk";else if(typeof p.h==="string"&&daysOnly.test(p.h))p.h=p.h.split(";").map(x=>x+" dawn-dusk").join(";")}
     p.sched=p.h==null&&(SCH.has(p.ty)||p.fl.includes("sched"))})}
 
@@ -1039,7 +1040,9 @@ function renderDays(){const t=today();let h="";
   h+=`<button type="button" class="dc other" data-day="any" aria-pressed="${anyDay()}"><b>Any day</b></button>`;
   $("#days").innerHTML=h;
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1;$("#wxLine").textContent=wi>=0?wxText(wi):""}
-const HSN=PLACES.filter(p=>p.fl.includes("hsprog")).length;
+const HSN=PLACES.filter(p=>p.fl.includes("hsprog")).length,GMN=PLACES.filter(p=>p.ty==="game").length;
+/* the ball on the "Games & sports" chip in Show only (the same filter as that chip under Kind of place) */
+const BALL=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3v18M5.7 5.7c3.4 3.4 3.4 9.2 0 12.6M18.3 5.7c-3.4 3.4-3.4 9.2 0 12.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>`;
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
   if(F.hs)a.push(["hs","Classes and programs"]);if(F.want)a.push(["want","★ Want to go"]);
@@ -1074,7 +1077,7 @@ function renderSheet(){const s=$("#sheet");
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row"><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.want))}
+    ${sec("show","Show only",`<div class="row"><button type="button" class="chip gm" data-type="game" aria-pressed="${F.types.includes("game")}">${BALL}Games &amp; sports<span class="n">${GMN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.want+F.types.includes("game")))}
     ${sec("cost","Cost per child",`<div class="row">${chips(COST,v=>F.cost===v,"cost")}</div>`,F.cost!=="any"?(COST.find(c=>c[0]===F.cost)||[,""])[1]:"")}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set")}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
     ${sec("topics","Topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
@@ -1182,7 +1185,7 @@ function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);let s=0;
   return s}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups and shows</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows and games</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
 function cardHTML({p,st}){
   const cost=p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc:"Fee varies";
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));
@@ -1358,7 +1361,7 @@ function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)ret
 const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):"";
 const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
 function evMatch(e){if(F.q){const q=F.q.toLowerCase();if(![e.n,e.at,e.p.t,e.ed||""].some(x=>x.toLowerCase().includes(q)))return false}
-  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;return true}
+  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length&&!F.types.includes(e.p.ty))return false;return true}
 function evCard(e,d){const p=e.p;
   return`<article class="card ev"><div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
   <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),esc(e.at)+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
@@ -1409,7 +1412,7 @@ function dayOfHTML(p,row){
 /* "Sketch the day" (the rules-based "Recommend a trip"): a timed outline for the chosen day. It fits real hours,
    allows a typical visit length for the kind of place, slots in lunch, adds the best second stop that's still open
    (indoors if rain is likely), and uses road drive times. No AI and no cost. */
-const VISIT={museum:2,historic:1.5,trail:2,beach:2.5,swim:2.5,farm:1.5,play:1.25,skate:1.5,rec:1.5,library:1};
+const VISIT={museum:2,historic:1.5,trail:2,beach:2.5,swim:2.5,farm:1.5,play:1.25,skate:1.5,game:2.5,rec:1.5,library:1};
 function rowFor(p){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);return NEARROWS.get(i)||null}
 function hoursFit(q,d){if(!inSeason(q,d.getMonth()+1))return null;const h=hoursOn(q,d);if(h.unknown||(h.open&&!h.times))return{o:10,c:16,guess:true};if(!h.open)return null;return{o:h.times[0],c:h.times[1]}}
 function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
