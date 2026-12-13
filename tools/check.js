@@ -36,5 +36,8 @@ const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("
   .filter(l => (/ \| /.test(l) || /missing ed\/tip/.test(l)) && !/CA spelling|US spelling/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));
 out.length ? console.log("! wording to look at:\n" + out.join("\n")) : ok("wording check");
 
+/* the privacy page names who runs the site; warn (without blocking) while that is still a placeholder */
+if (fs.existsSync("privacy.html") && fs.readFileSync("privacy.html", "utf8").includes("[Owner's name or business]")) console.log("! privacy.html still has the owner placeholder: fill it in before publishing that page.");
+
 console.log(bad ? `\n${bad} problem(s): fix before publishing.` : "\nAll clear. Preview, then publish.");
 process.exit(bad ? 1 : 0);

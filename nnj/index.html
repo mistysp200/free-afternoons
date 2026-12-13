@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KvXRzhv5zrORFmZ+ERf5DW1lLOOe76mTwCAWUhpFhMw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n3c2R+Xl93hhJ77jKj6fcLCIjsGE3YUTGK294Ls4ZCw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
@@ -556,6 +556,9 @@ form[hidden]{display:none}
  .prow{gap:8px;margin-top:8px}
  .foot a{display:inline-block;padding:6px 0}
  .todsel{flex:none}
+ /* once the drive-time pill shows, the two pills share a row and Filters gets its own */
+ .prow.hasdrive .todsel{flex:1 1 0}
+ .prow.hasdrive .fbtn{flex-basis:100%}
  .fbtn{min-height:42px;padding:6px 14px}
  .det{grid-template-columns:minmax(0,1fr)}
  .st{grid-row:auto;grid-column:1;justify-self:start}
@@ -844,7 +847,7 @@ body.giftopen{overflow:hidden}
       <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time. Trips and their chat are deleted 90 days after the trip date.</li>
       <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites, families joining your trips, new chat messages and cancelled trips show up in your notifications. If you turn on phone notifications, your browser's own push service (from Google, Apple or Mozilla) delivers them. They show a family's name and the place, never what was written in a chat.</li>
       <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message to keep things safe. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails go through an email delivery service.</li>
-      <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest New Jersey town.</li>
+      <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest New Jersey town. The site also keeps a copy of its own pages in this browser so it can open without a connection.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
       <li><b>Weather, the map, the sign-in code library and most fonts</b> load straight into your browser from Open-Meteo, OpenStreetMap, jsDelivr and Google Fonts. Google's sign-in button loads from Google only when you open the sign-in box. These services see an ordinary web request, as with any website.</li>
@@ -1052,7 +1055,7 @@ function removeChip(k){const[a,b]=k.split(":");
 function renderPlanner(){
   renderDays();$(".from").classList.toggle("need",!!HOME.unset);
   const ts=$("#todSel");if(!ts.options.length)ts.innerHTML=TODS.map(([v,l])=>`<option value="${v}">${l}</option>`).join("");ts.value=F.tod;ts.disabled=anyDay();
-  const ds=$("#driveSel"),dl=m=>m>=ANYMIN?"Any distance":"Within "+fmtMin(m),dv=DMINS.map(d=>d[0]);ds.hidden=!!HOME.unset;
+  const ds=$("#driveSel"),dl=m=>m>=ANYMIN?"Any distance":"Within "+fmtMin(m),dv=DMINS.map(d=>d[0]);ds.hidden=!!HOME.unset;ds.parentElement.classList.toggle("hasdrive",!ds.hidden);
   ds.innerHTML=(dv.includes(F.maxMin)||F.maxMin>=ANYMIN?[]:[F.maxMin]).concat(dv).sort((a,b)=>a-b).map(v=>`<option value="${v}">${dl(v)}</option>`).join("");ds.value=String(Math.min(F.maxMin,ANYMIN));
   $("#custom").hidden=F.tod!=="custom"||anyDay();$("#fS").value=F.s;$("#fE").value=F.e;
   const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length;
@@ -1213,7 +1216,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-inst
 const VAPID="BFpGPio5EVQm_hcYQVmyEjUrYZGWgbmGaqrqErRojC1jkuWwOR62IFkJGTl-DDLJacreb83obYf3UEkmm3zREQo";
 const PUSHOK="serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
 let PUSHST="unsupported";   /* on, off, blocked, ios (needs the home-screen app first), unsupported */
-if(PUSHOK)navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});/* sw.js also keeps an offline copy */
 if("serviceWorker" in navigator)navigator.serviceWorker.addEventListener("message",e=>{const h=e.data&&e.data.hash;if(!h)return;if(location.hash===h)window.dispatchEvent(new HashChangeEvent("hashchange"));else location.hash=h});
 const pushSub=async()=>{const reg=await navigator.serviceWorker.getRegistration();return reg?reg.pushManager.getSubscription():null};
 async function refreshPush(){
@@ -2342,11 +2345,15 @@ document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))re
 /* the Alberta footer has a Contact us link in place of About */
 {const fc=$("#footContact");if(fc)fc.addEventListener("click",e=>{e.preventDefault();openSugg("idea")})}
 {const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutContact").addEventListener("click",()=>{ad.close();openSugg("idea")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
-$("#footPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
+/* the footer links to the privacy page where there is one, otherwise it opens the pop-up */
+{const fp=$("#footPriv");if(fp)fp.addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
 function privFromHash(){if(location.hash!=="#privacy")return;const d=$("#priv");if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute("open","")}
 $("#priv").addEventListener("close",()=>{if(location.hash==="#privacy")history.replaceState(null,"",location.pathname+location.search)});
 window.addEventListener("hashchange",privFromHash);privFromHash();
+/* freeafternoons.org/#contact opens the contact form (the privacy page links here) */
+function contactFromHash(){if(location.hash!=="#contact")return;history.replaceState(null,"",location.pathname+location.search);openSugg("idea")}
+window.addEventListener("hashchange",contactFromHash);contactFromHash();
 async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr=(\w+))?$/);if(!m||!AUTH_READY)return;if(!ME)return askSignIn("Sign in to see this trip.",tripFromHash);if(TRIP===m[1])return;
   if(m[2]&&m[2]!==MYCODE&&!S.trips.some(x=>x.id===m[1])){if(!await addByLink(m[2]," to see this trip"))return;await loadTrips()}
   openTrip(m[1])}
