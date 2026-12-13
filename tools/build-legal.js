@@ -112,7 +112,7 @@ ${acct ? `
   <li><b>Trip chat.</b> The messages people going on a trip send each other.</li>
   <li><b>Tips.</b> Tips you share about a place, when you were there if you say, and "still true?" votes on other families' tips.</li>
   <li><b>Friends.</b> Friend requests and your friends list, the private friend link you can share (you can reset it any time), friend groups (labels on your own friends list that only you see), and repeating trips you follow.</li>
-  <li><b>Keeping things safe.</b> Reports you send about a tip or a chat message, families you've blocked, and short-lived records that stop people from sending too many requests at once.</li>
+  <li><b>Reports and blocks.</b> Reports you send about a tip or a chat message, families you've blocked, and short-lived records that stop people from sending too many requests at once.</li>
   <li><b>Notifications.</b> Your notices about friends and trips. If you turn on phone notifications, the address your browser gives the site for sending them.</li>
 </ul>
 
@@ -120,7 +120,7 @@ ${acct ? `
 <ul>
   <li><b>Open trips.</b> Anyone signed in can see open trips and how many are going. Visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names.</li>
   <li><b>Names on trips.</b> Names, including the host's, show only to people going and to their friends. Friends-only trips are seen only by the host's friends and the people going. A host can switch a trip to friends-only, or remove someone, at any time.</li>
-  <li><b>Chat.</b> Only people going on a trip can read its chat, along with the site's moderators, who can read any chat to keep things safe.</li>
+  <li><b>Chat.</b> Only people going on a trip can read its chat, along with the site's moderators, who can read any chat to look into a report.</li>
   <li><b>Tips.</b> Anyone signed in can read tips, with the family name that posted them.</li>
   <li><b>Friends.</b> Your friends list and friend groups are visible only to you. Find friends searches by name (you can turn that off in Account) or exact email address, and shows only names.</li>
   <li><b>Blocks and reports.</b> The family you block or report isn't told. Moderators see reports, including who sent them.</li>
@@ -182,7 +182,7 @@ function terms(r) {
   return `
 ${intro(r)}
 
-<p>Free Afternoons helps families find places to go and other families to go with. These rules keep it friendly and safe. ${r.accounts ? "You agree to them before you first post a trip, a chat message or a tip, and they apply whenever you use the site or app." : "They apply whenever you use the site or app, and to trips, chat and tips once those open here."}</p>
+<p>Free Afternoons helps families find places to go and other families to go with. These rules keep it friendly. ${r.accounts ? "You agree to them before you first post a trip, a chat message or a tip, and they apply whenever you use the site or app." : "They apply whenever you use the site or app, and to trips, chat and tips once those open here."}</p>
 
 <h2>Who can join</h2>
 <p>Accounts are for parents, guardians and other adults, 18 or older. Please use a name other families will recognize, like "The Rivera family". One person shouldn't pretend to be another.</p>
@@ -200,7 +200,8 @@ ${intro(r)}
 <h2>Meeting up</h2>
 <p>Trips are families getting together, and most of the fun is meeting new people. Free Afternoons doesn't screen members or check who anyone is, so please use the same care you would at any public meetup:</p>
 <ul>
-  <li>Meet at the place listed for the trip, and get to know a family there before you meet anywhere more private.</li>
+  <li>Trips meet at a place listed on Free Afternoons, never at a home. Get to know a family there before you meet anywhere more private.</li>
+  <li>New accounts can host trips 3 days after joining, and can join open trips right away.</li>
   <li>Let someone know where you're going.</li>
   <li>Each family looks after its own children the whole time.</li>
   <li>If something feels off, trust that, and leave. You can leave a trip, block a family, or report a message at any time.</li>

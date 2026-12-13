@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0SgLvjIvaCbGQcw9I3KHRiGDF8527nB+ogYpvJdLa84=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7/vAYiSxGMLQLD+GCdH0V+FpcTaQidUx5gOXw3mwlnk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
@@ -793,6 +793,7 @@ body.giftopen{overflow:hidden}
     <label id="plRepL">Repeats<select id="plRep"><option value="">Doesn't repeat</option><option value="weekly" id="plRepW">Every week</option><option value="biweekly" id="plRepB">Every 2 weeks</option><option value="monthly" id="plRepM">Every month</option></select></label>
     <fieldset class="pf"><legend>Recommended kids' ages</legend><div class="agec" id="plAges"><button type="button" class="chip" data-age="" aria-pressed="true">All ages</button><button type="button" class="chip" data-age="0-4" aria-pressed="false">0–4</button><button type="button" class="chip" data-age="5-8" aria-pressed="false">5–8</button><button type="button" class="chip" data-age="9-12" aria-pressed="false">9–12</button><button type="button" class="chip" data-age="13+" aria-pressed="false">13+</button></div></fieldset>
     <p class="note" id="plAllNote">Anyone signed in can see this trip and join it.</p>
+    <p class="note">Trips meet at the place you picked, never at a home.</p>
     <fieldset class="pf" id="plVisL" hidden><legend>Who's it for?</legend><div class="visc">
       <label><input type="radio" name="plvis" value="friends"><b>Just my friends</b><span>Only your friends see it.</span></label>
       <label><input type="radio" name="plvis" value="all"><b>Open: meet other families</b><span>Members see the place and time. Names stay private.</span></label>
@@ -854,7 +855,7 @@ body.giftopen{overflow:hidden}
       <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. Signing in with Google shares your email, name and photo with the site's database provider; the site never shows your Google name or photo. Before your first post, you're asked to agree to the member rules.</li>
       <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time. Trips and their chat are deleted 90 days after the trip date.</li>
       <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites, families joining your trips, new chat messages and cancelled trips show up in your notifications. If you turn on phone notifications, your browser's own push service (from Google, Apple or Mozilla) delivers them. They show a family's name and the place, never what was written in a chat.</li>
-      <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message to keep things safe. You can report a message, which tells the moderators, or block a family so you stop seeing their messages, requests and invites. They aren't told. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails are sent by an email service called Resend.</li>
+      <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message that breaks the member rules. You can report a message, which tells the moderators, or block a family so you stop seeing their messages, requests and invites. They aren't told. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails are sent by an email service called Resend.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest New Jersey town. The site also keeps a copy of its own pages in this browser so it can open without a connection.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
@@ -880,11 +881,12 @@ body.giftopen{overflow:hidden}
 <dialog id="rules" aria-labelledby="rulesTitle">
   <div>
     <h3 style="font-size:22px" id="rulesTitle">Before you post</h3>
-    <p class="note">A few ground rules keep trips friendly and safe for everyone.</p>
+    <p class="note">A few ground rules keep trips friendly for everyone.</p>
     <ul class="note privl">
       <li><b>Be kind.</b> No harassment, hateful content, spam or selling.</li>
       <li><b>Keep kids' details private.</b> Skip children's full names and schools, and keep phone numbers and addresses out of chat.</li>
-      <li><b>Meet in public, and watch your own kids.</b> Members aren't screened, so take the care you would at any meetup.</li>
+      <li><b>Meet at the listed place, and watch your own kids.</b> Trips meet at a place on Free Afternoons, never at a home. Members aren't screened, so take the care you would at any meetup.</li>
+      <li><b>New accounts host after 3 days.</b> You can join open trips right away.</li>
       <li><b>What you post stays yours.</b> You let Free Afternoons show it to the people it's meant for. Moderators may remove anything that breaks the rules.</li>
     </ul>
     <p class="note">The full <a href="terms.html" target="_blank" rel="noopener">member rules</a> and <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a> have the details.</p>
@@ -1633,6 +1635,7 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
   <div class="tbd">
     ${join?`<div class="tjoin">${join}</div>`:""}
     ${x.note?`<p class="tnote">${esc(x.note)}</p>`:""}
+    <p class="sample tsafe">Meet at the listed place, tell someone where you're going, and report anything that feels off.</p>
     <ul class="tinfo">
       <li id="tripWx" class="twx2" hidden></li>
       <li>${icon(`<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${esc(hrs)} · ${esc(p.ct)}${HOME.unset?"":" · "+fmtMin(p.min)+" away"}</span></li>
@@ -1727,6 +1730,8 @@ async function cancelTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr||!ME||t
 const CHATDRAFT={};let CHATSUB=null,CHATSUBID=null,SENDING=false;
 /* Report and block (the chat-safety SQL in supabase/). Until those tables exist, the buttons stay hidden. */
 let BLOCKS=new Set(),BLK_OK=false;const CHATREP=new Set();
+/* New accounts wait 3 days before hosting (the database enforces it; this just explains it early) */
+let HOSTWAIT=null;async function loadHostWait(){HOSTWAIT=null;if(!sb||!ME)return;const{data,error}=await sb.rpc("my_host_wait");if(!error&&data)HOSTWAIT=new Date(data)}
 async function loadBlocks(){if(!sb||!ME)return;const me=ME.id,{data,error}=await sb.from("member_blocks").select("blocked_id");
   if(!ME||ME.id!==me)return;BLK_OK=!error;BLOCKS=new Set(BLK_OK?data.map(b=>b.blocked_id):[])}
 async function loadReports(x){if(!ORG||!BLK_OK||!x||!x.chat||!x.chat.length)return;
@@ -1747,7 +1752,7 @@ function renderChatLog(x){const box=$("#chatLog");if(!box||TRIP!==x.id)return;bo
 function renderChat(x){const box=$("#tripChat");if(!box)return;
   if(!x.going.includes("You")&&ORG){box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 0">You're reading this as a moderator. Join the trip to post.</p>`;renderChatLog(x);return}
   if(!x.going.includes("You")){box.innerHTML=`<p class="chatnone">Tap <b>I'm in</b> above to read the chat and talk with everyone going.</p>`;return}
-  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going (and moderators) can read this. Keep phone numbers and addresses private.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="3" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
+  box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 6px">Only people going (and moderators) can read this. Meet at the listed place, keep phone numbers and addresses private, and report anything that feels off.</p><form class="chatf" id="chatForm"><textarea id="chatIn" rows="3" maxlength="1000" aria-label="Message everyone going" placeholder="Message everyone going…">${esc(CHATDRAFT[x.id]||"")}</textarea><button type="submit" class="btn sea">Send</button></form>`;
   renderChatLog(x)}
 function dropChatSub(){if(CHATSUB&&sb)sb.removeChannel(CHATSUB);CHATSUB=null;CHATSUBID=null}
 async function loadChat(id){const x=S.trips.find(t=>t.id===id);if(!x)return;x.chatErr=false;renderChatLog(x);
@@ -2035,11 +2040,11 @@ $("#auBlk").addEventListener("click",async e=>{const b=e.target.closest("[data-u
   BLOCKS.delete(b.dataset.unblock);toast(b.dataset.nm+" is unblocked");renderBlocked();if(TRIP)loadChat(TRIP)});
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
   if(AUTH_READY&&uid===(ME&&ME.id))return;
-  if(!uid){ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;CHATREP.clear();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
+  if(!uid){ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
   const{data}=await sb.from("profiles").select("display_name").eq("id",uid).maybeSingle();
   ME={id:uid,email:session.user.email,name:data&&data.display_name||"New family",terms:(session.user.user_metadata||{}).terms||""};AUTH_READY=true;renderAuthBtn();
   if(adlg.open)adlg.close();
-  await Promise.all([loadTrips(),loadFriends(),loadBlocks()]);loadNotifs();subNotifs();
+  await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait()]);loadNotifs();subNotifs();
   const fromG=takeGoogle();if(fromG){sb.auth.updateUser({data:{adult_confirmed:true}}).catch(()=>{});
     if(/^#(trip|friend)=/.test(fromG.hash)&&!location.hash)history.replaceState(null,"",fromG.hash);
     if(ME.name!=="New family")toast("You're signed in")}
@@ -2183,7 +2188,7 @@ function renderSame(){const box=$("#plSame"),p=placeOf($("#plPlace").value),date
   box.innerHTML=`<p><b>${fam} ${fam===1?"family is":"families are"} already going here that day.</b> Join them, or post your own below.</p>`+l.map(t=>`<div class="row"><span>${fmtTT(t)} · ${t.n} going${t.host?" · "+esc(t.host):""}</span><button class="btn sm" type="button" data-trip="${t.id}">See trip</button></div>`).join("");box.hidden=false}
 $("#plDate").addEventListener("change",renderSame);$("#plDate").addEventListener("change",repOpts);$("#plPlace").addEventListener("change",renderSame);
 $("#plSame").addEventListener("click",e=>{if(e.target.closest("[data-trip]"))dlg.close()});
-function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plEnd").value="";$("#plEndL").hidden=true;$("#plEndAdd").hidden=!END_OK;$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");renderPlanWho();document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#planForm").hidden=false;$("#plDone").hidden=true;$("#plDone").innerHTML="";$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));if(HOSTWAIT&&HOSTWAIT>new Date())return toast("New accounts can host trips from "+HOSTWAIT.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+". You can join open trips now.");$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plEnd").value="";$("#plEndL").hidden=true;$("#plEndAdd").hidden=!END_OK;$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");renderPlanWho();document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#planForm").hidden=false;$("#plDone").hidden=true;$("#plDone").innerHTML="";$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
 $("#plDone").addEventListener("click",e=>{const b=e.target.closest("[data-pldone],[data-pltrip],[data-invite],[data-invlink],[data-invcopy]");if(!b)return;const d=b.dataset;if(d.invcopy){copyInvite(d.invcopy);return}const id=d.pltrip||d.invite||d.invlink;
   if(d.pldone){dlg.close();return}

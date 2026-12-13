@@ -15,6 +15,13 @@ Branch: `research/legal-fixes`. Delete this folder (`tools/legal-research-2026-1
   - Privacy pop-up names unpkg, Turnstile (Cloudflare) and Resend, mentions report and block, links both pages, and gives the contact email.
   - About and tour wording softened: no more "Every listing is checked against the place's own website".
   - Footer on all three sites: Privacy · Member rules (each region links its own pages).
+- Trip safety (all three sites):
+  - Every trip shows "Meet at the listed place, tell someone where you're going, and report anything that feels off." The chat note and the Plan form say the same.
+  - New accounts can host trips 3 days after joining (joining works right away). The Plan button explains the wait using the `my_host_wait` database function; with no such function it does nothing.
+  - The database refuses a trip whose place isn't on the site's list, and a trip from an account under 3 days old. Moderators can let a family host early in the SQL editor or console: `select approve_host('their email');`
+  - "Safe" wording softened in the rules box, the pop-up, the privacy page and the member rules.
+- `tools/listed-places-sql.js` (new): writes `supabase/listed-places-<region>.sql` (private folder, not in the repo) from places.js.
+  **After adding or renaming places, run it and paste the file into that region's Supabase SQL editor**, or trips at the new place will be refused.
 - `tools/build-reddeer.js`, `tools/build-nnj.js`: dropped the lines that swapped the privacy links for the pop-up.
 
 ## Before publishing
