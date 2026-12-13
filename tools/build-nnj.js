@@ -21,12 +21,15 @@ const NJ = {
 const { n: nPlaces, label: NP } = placeCount(fs.readFileSync(path.join(ROOT, "nnj/places.js"), "utf8"), 50);
 const MENP = placeCount(fs.readFileSync(path.join(ROOT, "places.js"), "utf8"), 100).label;
 
-const box = { s: fs.readFileSync(path.join(ROOT, "index.html"), "utf8") };
+const box = { s: fs.readFileSync(path.join(ROOT, "index.html"), "utf8").replace(/\r\n/g, "\n") }; /* Windows checkouts may be CRLF */
 const { rep, repRe } = replacer(box);
 
 /* ---- head ---- */
 repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
 rep(`<a href="#" id="footAbout">About</a> · `, `<a href="#" id="footContact">Contact us</a> · `);
+/* the privacy page is Maine's for now; this region's footer opens its own pop-up instead */
+rep(`<a href="privacy.html">Privacy &amp; terms</a>`, `<a href="#" id="footPriv">Privacy &amp; terms</a>`);
+rep(`    <p class="note" id="privPage">The <a href="privacy.html">full privacy policy</a> has the date it was last updated and who runs the site.</p>\n`, ``);
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
   `content="${NP} places around North Jersey for family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);

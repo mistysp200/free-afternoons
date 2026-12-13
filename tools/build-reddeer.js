@@ -40,7 +40,7 @@ const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\
   if (now !== was) console.log("index.html: script fingerprint refreshed");
 }
 
-let s = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+let s = fs.readFileSync(path.join(ROOT, "index.html"), "utf8").replace(/\r\n/g, "\n"); /* Windows checkouts may be CRLF */
 function rep(a, b, n = 1) {
   const got = s.split(a).length - 1;
   if (got !== n) throw new Error(`Expected ${n} match(es), found ${got}:\n  ${a.slice(0, 160)}`);
@@ -58,6 +58,9 @@ rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))
 // The About note is Maine only
 repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
 rep(`<a href="#" id="footAbout">About</a> · `, `<a href="#" id="footContact">Contact us</a> · `);
+/* the privacy page is Maine's for now; this region's footer opens its own pop-up instead */
+rep(`<a href="privacy.html">Privacy &amp; terms</a>`, `<a href="#" id="footPriv">Privacy &amp; terms</a>`);
+rep(`    <p class="note" id="privPage">The <a href="privacy.html">full privacy policy</a> has the date it was last updated and who runs the site.</p>\n`, ``);
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · Central Alberta</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · Central Alberta">`);
