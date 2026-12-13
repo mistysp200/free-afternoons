@@ -63,6 +63,39 @@ for (const dir of [".", "reddeer", "nnj"]) {
   }
 }
 
+/* member text check (tools/filter-lib.js): in every built page, real names pass, links and bad words are refused,
+   and the database SQL (supabase/023, private, so only where that folder exists) was built from the same rules */
+{
+  const L = require("./filter-lib.js"), prints = new Set();
+  const real = [];                                   // every real name on the three sites: places, towns, events, food spots
+  for (const dir of [".", "reddeer", "nnj"]) {
+    const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")();
+    const W = {}, F = {}; new Function("window", fs.readFileSync(path.join(dir, "events.js"), "utf8"))(W);
+    new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F);
+    real.push(...P.flatMap(p => [p.n, p.t]), ...W.EVENTS.map(e => e.n), ...F.EATS.map(e => e.n));
+  }
+  const names = [...new Set(real.filter(s => typeof s === "string" && s))];
+  for (const f of ["index.html", "reddeer/index.html", "nnj/index.html"]) {
+    try {
+      const T = L.load(f), miss = [];
+      for (const s of [...L.PASS, ...names]) if (T.problem(s)) miss.push(`"${s}" refused (${T.problem(s)})`);
+      for (const s of L.LINKS) if (T.problem(s) !== "link") miss.push(`link "${s}" not refused`);
+      for (const s of L.WORDS) if (T.problem(s) !== "word") miss.push(`word test "${L.r13(s)}" (rot13) not refused`);
+      if (T.problem("see example.com", false)) miss.push("words-only mode refused a link");
+      prints.add(L.rules(T).print);
+      miss.length ? fail(`${f} member text check: ` + miss.slice(0, 8).join("; ") + (miss.length > 8 ? ` (+${miss.length - 8} more)` : ""))
+                  : ok(`${f} member text check (${L.PASS.length + names.length} names pass, ${L.LINKS.length} links and ${L.WORDS.length} words refused)`);
+    } catch (e) { fail(`${f} member text check: ` + e.message); }
+  }
+  if (prints.size > 1) fail("the three pages have different member text rules: rebuild them");
+  const sqlf = "supabase/023_content_filter.sql";
+  if (fs.existsSync(sqlf) && prints.size === 1) {
+    const m = fs.readFileSync(sqlf, "utf8").match(/rules fingerprint: (\w+)/);
+    m && prints.has(m[1]) ? ok("database filter SQL matches the page rules")
+      : fail(`${sqlf} is out of date: node tools/build-filter-sql.js, then run it again in both Supabase projects`);
+  }
+}
+
 /* wording: known, accepted hits are proper names (Theatre, Centre in Maine names; SING!, MAROONED!) */
 const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("\n")
   .filter(l => (/ \| /.test(l) || /missing ed\/tip/.test(l)) && !/CA spelling|US spelling/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-YZys4oeavzuvC+q+wIqs9ayeaQPMuGmBR+YJVQz0x/4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-uElpFiiJxV/AyTRgKI0P08Y3nLVoOUQcxNQG2EONYqU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -1356,8 +1356,8 @@ function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const
     <div class="tipf"><textarea maxlength="300" rows="2" aria-label="Your tip" placeholder="Trail conditions, parking, what the kids loved…"></textarea>${TIPX?`<label class="tipwl">When were you there?<input type="date" class="tipwhen" min="2000-01-01" max="${today}"></label>`:""}<button type="button" class="btn sm sea" data-tippost="${pid}">Share tip</button></div>`}
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide],[data-tipvote]");if(!b||!sb||!ME)return;e.preventDefault();
   const box=b.closest("[data-tips]"),pid=box&&box.dataset.tips;if(!pid)return;let r;
-  if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}if(!await agreeFirst())return;b.disabled=true;
-    r=await sb.from("place_tips").insert(visited?{place_id:pid,body,visited}:{place_id:pid,body});b.disabled=false;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Try again soon.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
+  if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}if(!TXT.ok(ta))return;if(!await agreeFirst())return;b.disabled=true;
+    r=await sb.from("place_tips").insert(visited?{place_id:pid,body,visited}:{place_id:pid,body});b.disabled=false;if(TXT.refused(ta,r.error))return;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Try again soon.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
   else if(b.dataset.tipvote){const id=+b.dataset.tipvote,v=b.dataset.v==="1";
     r=b.getAttribute("aria-pressed")==="true"?await sb.from("place_tip_votes").delete().eq("tip_id",id).eq("user_id",ME.id):await sb.from("place_tip_votes").upsert({tip_id:id,still_true:v},{onConflict:"tip_id,user_id"});
     if(r.error)return toast("Couldn't save that. Try again.")}
@@ -1676,6 +1676,29 @@ document.addEventListener("click",e=>{const open=$("#calMenu"),b=e.target.closes
   const f=e.target.closest("[data-icsfile]");if(!f)return;open.remove();const x=S.trips.find(t=>t.id===f.dataset.icsfile);if(!x)return;
   const u=URL.createObjectURL(new Blob([icsFor(x)],{type:"text/calendar"})),a=document.createElement("a");a.href=u;a.download="free-afternoons-trip.ics";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)});
 /* ---------- trips and who's going, from the database ---------- */
+/* ---------- member text check: no links or web addresses, no curse or sexual words ----------
+   Every member text field runs through this before it's sent, and the databases refuse the same things (supabase/023, built from
+   this block by tools/build-filter-sql.js; tools/check.js tests it). Word rules are rot13 so the page source stays clean:
+   node tools/build-filter-sql.js --show prints them. Whole-word matches only, so Middlesex, Cockburn and Dickey pass. */
+const TXT=(()=>{const r13=s=>s.replace(/[a-z]/g,c=>String.fromCharCode((c.charCodeAt(0)-84)%26+97)),
+  LINK="(^|[^a-z0-9])h ?t ?t ?p ?s?([^a-z0-9]|$)|(^|[^a-z0-9])ftp ?:|(^|[^a-z0-9])w ?w ?w([^a-z0-9]|$)|[a-z0-9]\\.(com|net|org|edu|gov|info|biz|io|ca|uk|ly|gg|ai|xyz|ru|cn|de|fr|au|nz|eu|tk|ml|cf|ga|gq|cc|ws)([^a-z0-9]|$)|[a-z0-9] ?\\. ?(com|org)([^a-z0-9]|$)|[a-z0-9] \\. ?(net|ca|io|info|biz)([^a-z0-9]|$)|(^|[^a-z0-9])d[o0]t ?(com|net|org|ca|io|uk|info|biz|ly)([^a-z0-9]|$)|[a-z0-9]\\.(app|dev|site|online|shop|store|live|club|link|page|blog|news|tv|co|us|me|top|fun|art|space|website|tech|world|today|life|church|school|family|kids|farm|camp|events) ?/|(^|[^0-9.])\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}([^0-9]|$)",
+  WORDS="[n-m]*s+[h*]*p+x+[n-m]* s+[h*]+x+(f|rq|re|ref|vat|va|vatf)? cu+h+p+x+[n-m]* cu+h+x+(f|rq|vat)? zbgures[n-m*]* jgs+ fgsh tgsb (ohyy|ubefr|qbt|puvpxra|ncr|qvc|ong|ubyl|wnpx)?fu+[v*]+g+(f|r|rf|l|gl|gvre|gvrfg|gre|gref|gvat|grq|urnq|urnqf|ubyr|ubyrf|ont|ontf|snpr|snprq|fubj|fubjf|fgbez|ybnq|ybnqf|yvfg|nff)? [n*]+f+f+(rf|ubyr|ubyrf|ung|ungf|jvcr|jvcrf|pybja|pybjaf|snpr|urnq|urnqf|xvffre|xvffref|rq)? (qhzo|wnpx|fzneg|yneq|sng|onq|xvpx|unys|uneq|jvfr|xvff)n+f+f+(rf)? n+e+f+r+(f|q|ubyr|ubyrf)? o+[v*]+g+p+u+(rf|l|vat|rq|nff|va)? fbabsnovgpu fbahinovgpu o+n+f+g+n+e+q+f* (tbq)?q+n+z+a+(rq|vg|vat|f)? qnz+vg+ tbq+nz+(a|vg|zvg)? p+e+n+c+(f|cl|cvre|cvrfg|crq|cvat|cre)? c+[v*]+f+f+(rq|rf|vat|re|l|bss|urnq)? q+[v*]+p+x+(f|urnq|urnqf|ubyr|ubyrf|snpr|jnq|jnqf|vfu)? p+[b*]+p+x+(f|fhpxre|fhpxref|urnq|urnqf)? [n-m]*p+[h*]+a+g+(f|l)? gjng+f? jnax+(re|ref|vat|f|rq)? obyybpxf qbhpur(ont|ontf|f)? wrexbssf? fxnaxf? fxnaxl fyhgf? fyhggl juberf? juberubhfr frk frkl frkvre frkvrfg frkgvat frkgf? frkrq frkhny frkhnyyl frkhnyvgl c+[b*]+e+a+[n-m]* ahqrf? ahqvgl ahqvfgf? obbof obbovrf gvgf gvggl gvggvrf cravf cravfrf intvanf? intvany qvyqbf? betnfzf? betnfzvp ubeal ubeavrfg oybjwbof? unaqwbof? evzwbof? phz phzfubgf? phzfyhg nany enc(r|rq|rf|vfg|vfgf|vat) zvysf? afsj kkk uragnv rebgvpn? srgvfu srgvfurf oqfz xvaxl avccyrf? grfgvpyrf? fpebghz pyvgf? pyvgbevf chffl chffvrf a+[v*]+t+t+(n|nu|nf|nm|re|ref|hu) sntf? snttbgf? ergneqf? ergneqrq xvxrf? jrgonpxf? genaa(l|vrf)",
+  PHRASE="(^|[^n-m])((oybj|unaq|evz) ?wbof?|wrex(vat)? bss|fhpx zl onyyf)([^n-m]|$)",
+  EXCEPT="chffl[ -]?jvyybjf?|zbol qvpx|qvpx['’]?f fcbegvat|pbpx (curnfnag|tebhfr|ebova)f?",
+  L=new RegExp(LINK),W=new RegExp("^("+r13(WORDS).split(" ").join("|")+")$"),P=new RegExp(r13(PHRASE)),X=new RegExp(r13(EXCEPT),"g"),
+  leet=s=>s.replace(/[@$013457!]/g,c=>"asoieasti"["@$013457!".indexOf(c)]),
+  norm=t=>String(t||"").toLowerCase().replace(/[\u200b-\u200d\u2060\ufeff\u00ad]/g,"").replace(/[\uff0e\u3002\uff61\u2024]/g,".").replace(/[\s\u00a0]+/g," ").replace(/(\(|\[|\{) ?(\.|dot) ?(\)|\]|\})/g,".");
+  function problem(t,links=true){let s=norm(t);if(!s.trim())return null;if(links&&L.test(s))return"link";s=s.replace(X," ");if(P.test(s))return"word";
+    let run="",n=0;for(let w of s.split(/[^a-z0-9@$!*]+/).concat([""])){w=w.replace(/^[!*]+|[!*]+$/g,"");if(/[a-z]/.test(w))w=leet(w);if(w&&W.test(w))return"word";
+      if(w.length===1){run+=w;n++}else{if(n>=3&&W.test(leet(run)))return"word";run="";n=0}}
+    return null}
+  const MSG={link:"Links and web addresses aren't allowed here. Please take that part out and try again.",word:"That has a word that isn't allowed here. Please reword it and try again."};
+  /* the kind note sits just under the field (under its row when it shares one with a button, or under at) and goes away once they edit; what they typed stays */
+  function note(el,k,at){let p=el._txtNote;if(!p&&k){p=document.createElement("p");p.className="auerr";p.setAttribute("role","alert");const row=el.parentNode&&getComputedStyle(el.parentNode),host=at||(row&&row.display.includes("flex")&&!row.flexDirection.startsWith("column")?el.parentNode:el);host.after(p);el._txtNote=p;el.addEventListener("input",()=>{p.hidden=true},{passive:true})}
+    if(p){p.textContent=k?MSG[k]:"";p.hidden=!k}if(k)el.focus();return!k}
+  /* ok(el): checks before sending. refused(el,err): true when the database turned it down for the same reasons */
+  return{problem,MSG,LINK,WORDS,PHRASE,EXCEPT,ok:(el,o={})=>note(el,problem(el.value,o.links!==false),o.at),
+    refused:(el,err,at)=>{const k=err&&(err.hint==="fa_link"?"link":err.hint==="fa_word"?"word":err.message===MSG.link?"link":err.message===MSG.word?"word":null);if(k&&el)note(el,k,at);return!!k}}})();
 function sbError(err,fallback){const m=err&&err.message||"";if(err&&err.code==="P0001"&&m)return m;return/too many messages/i.test(m)?"Too many messages. Wait a minute and try again.":/failed to fetch|network/i.test(m)?"Can't reach the server. Check your connection and try again.":fallback}
 let LOADSEQ=0,TRIPSIG="";
 /* the site's organizer (checked by the database; this only decides which buttons to show) */
@@ -1781,9 +1804,9 @@ function syncChat(x){const going=x&&(x.going.includes("You")||ORG);
     .on("postgres_changes",{event:"DELETE",schema:"public",table:"trip_messages"},p=>{const t=S.trips.find(t=>t.id===id);if(t&&t.chat&&t.chat.some(c=>c.id===p.old.id)){t.chat=t.chat.filter(c=>c.id!==p.old.id);renderChatLog(t)}})
     .subscribe(st=>{if(st==="SUBSCRIBED")loadChat(id)});
   loadChat(id)}
-async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");if(SENDING||!x||!inp||!x.going.includes("You"))return;const v=inp.value.trim();if(!v)return;if(!await agreeFirst())return;
+async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");if(SENDING||!x||!inp||!x.going.includes("You"))return;const v=inp.value.trim();if(!v)return;if(!TXT.ok(inp))return;if(!await agreeFirst())return;
   SENDING=true;const{data,error}=await sb.from("trip_messages").insert({trip_id:x.id,body:v}).select("id,user_id,body,created_at").single();SENDING=false;
-  if(error)return toast(sbError(error,"Your message didn't send. Try again."));
+  if(TXT.refused($("#chatIn"),error))return;if(error)return toast(sbError(error,"Your message didn't send. Try again."));
   delete CHATDRAFT[x.id];const now=$("#chatIn");if(now){now.value="";now.focus()}await addIncoming(x.id,data)}
 function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid)){toast("That trip isn't available");return}TRIP=id;markTripNotes(id);$("#tripBody").innerHTML=tripHTML(x);renderChat(x);if(ME&&x.hostId===ME.id)loadRemoved(id);
   if(!tdlg.open){if(tdlg.showModal)tdlg.showModal();else tdlg.setAttribute("open","")}
@@ -1814,7 +1837,7 @@ tdlg.addEventListener("click",async e=>{
     if(error){lb.disabled=false;return toast(sbError(error,"Couldn't do that. Try again."))}
     toast("They can see and join this trip again");loadRemoved(id);return}
   const rp=e.target.closest("[data-chatrep]");if(rp){const id=+rp.dataset.chatrep,why=prompt("Report this message to the moderators?\n\nYou can say what's wrong if you like. It's optional.","");if(why===null)return;
-    rp.disabled=true;const{error}=await sb.from("chat_reports").insert({message_id:id,reason:why.trim().slice(0,300)||null});
+    rp.disabled=true;const{error}=await sb.from("chat_reports").insert({message_id:id,reason:TXT.problem(why)?null:why.trim().slice(0,300)||null});
     if(error&&error.code!=="23505"){rp.disabled=false;return toast(sbError(error,"Couldn't send that report. Try again."))}
     CHATREP.add(id);const x=S.trips.find(t=>t.id===TRIP);if(x)renderChatLog(x);toast("Thanks. A moderator will take a look.");return}
   const bk=e.target.closest("[data-chatblk]");if(bk){blockMember(bk.dataset.chatblk,bk.dataset.nm);return}
@@ -1916,9 +1939,9 @@ frdlg.addEventListener("click",async e=>{const b=e.target.closest("[data-grview]
   if(d.grdel){const g=GR.find(x=>x.id===+d.grdel);if(!g||!confirm("Delete the group "+g.name+"? Your friends stay your friends."))return;
     const r=await sb.from("friend_groups").delete().eq("id",g.id);if(r.error)return toast("Couldn't delete the group. Try again.");GRVIEW=null;toast("Group deleted");return loadGroups()}
   const name=($("#grName").value||"").trim(),members=[...frdlg.querySelectorAll(".grchecks input:checked")].map(i=>i.value);
-  if(!name){$("#grName").focus();return toast("Give the group a name")}if(!members.length)return toast("Tick at least one friend");
+  if(!name){$("#grName").focus();return toast("Give the group a name")}if(!members.length)return toast("Tick at least one friend");if(!TXT.ok($("#grName")))return;
   b.disabled=true;const r=d.grsave==="new"?await sb.from("friend_groups").insert({name,members}):await sb.from("friend_groups").update({name,members}).eq("id",+d.grsave);b.disabled=false;
-  if(r.error)return toast(/30 groups/.test(r.error.message)?"You can have up to 30 groups.":"Couldn't save the group. Try again.");GRVIEW=null;toast("Group saved");loadGroups()});
+  if(TXT.refused($("#grName"),r.error))return;if(r.error)return toast(/30 groups/.test(r.error.message)?"You can have up to 30 groups.":"Couldn't save the group. Try again.");GRVIEW=null;toast("Group saved");loadGroups()});
 const siteURL=()=>location.origin+location.pathname;
 const touchDevice=()=>matchMedia("(pointer:coarse)").matches;
 async function shareLink(subject,text,url,copied){
@@ -2011,6 +2034,7 @@ $("#auClose").addEventListener("click",()=>adlg.close());
 function nameLock(on){$("#auNmView").hidden=!on;$("#auNmL").hidden=on;$("#auSave").hidden=on;if(on&&ME)$("#auNmTxt").textContent=ME.name}
 $("#auNmEdit").addEventListener("click",()=>{nameLock(false);const i=$("#auName");i.focus();i.select()});
 $("#auAcct").addEventListener("submit",async e=>{e.preventDefault();const name=$("#auName").value.trim();if(!name||!ME)return;
+  {const k=TXT.problem(name);if(k){authMsg("#auNameErr",TXT.MSG[k]);$("#auName").focus();return}}
   const btn=$("#auSave");btn.disabled=true;authMsg("#auNameErr","");
   const{error}=await sb.from("profiles").update({display_name:name}).eq("id",ME.id);btn.disabled=false;
   if(error){authMsg("#auNameErr",sbError(error,"Couldn't save that name. Try again."));return}
@@ -2205,13 +2229,14 @@ $("#plEndBtn").addEventListener("click",()=>{$("#plEndAdd").hidden=true;$("#plEn
 $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,end=END_OK?$("#plEnd").value:"",p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
   if(end&&end<=time){toast("The end time needs to be after the start.");$("#plEnd").focus();return}
   if(FR_OK&&!planVis()){authMsg("#plVisErr","Choose who the trip is for.");document.querySelector('input[name="plvis"]').focus();return}
+  if(!TXT.ok($("#plNote")))return;
   if(!await agreeFirst())return;
   btn.disabled=true;const rep=SERIES_OK?$("#plRep").value:"",base={place_name:p.n,trip_time:time,...(end?{end_time:end}:{}),note:$("#plNote").value.trim(),visibility:FR_OK?planVis():"all",ages:planAges()};
   let rows=[Object.assign({trip_date:date},base)];
   if(rep){const sid=crypto.randomUUID(),d0=parseYmd(date);rows=[d0].concat(nextDates(rep,d0,REP_AHEAD[rep]-1)).map(d=>Object.assign({trip_date:ymd(d),series_id:sid,repeat_rule:rep},base))}
   const res=await sb.from("trips").insert(rows).select("id,trip_date");btn.disabled=false;
   const error=res.error,data=res.data&&res.data.slice().sort((a,b)=>a.trip_date.localeCompare(b.trip_date))[0];
-  if(error)return toast(sbError(error,"Trip didn't post. Try again."));
+  if(TXT.refused($("#plNote"),error))return;if(error)return toast(sbError(error,"Trip didn't post. Try again."));
   const who=base.visibility==="friends"?planWhoIds():[];let invited=0;
   if(who.length){const ir=await sb.rpc("invite_friends",{trip:data.id,friends:who});if(ir.error)toast(sbError(ir.error,"Your trip posted, but the invites didn't send. Use Invite on the trip."));else invited=ir.data||0}
   const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();const nt=S.trips.find(t=>t.id===data.id);
@@ -2343,7 +2368,7 @@ async function saveSugg(s){
 $("#sgCancel").addEventListener("click",()=>sdlg.close());
 $("#sgDone").addEventListener("click",()=>sdlg.close());
 $("#sgAgain").addEventListener("click",openSugg);
-$("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#sgSend");btn.disabled=true;btn.textContent="Sending…";
+$("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const id of["#sgName","#sgTown","#sgDetails","#sgFrom"])if(!TXT.ok($(id),{links:false}))return;const btn=$("#sgSend");btn.disabled=true;btn.textContent="Sending…";
   const s={kind:document.querySelector("input[name=kind]:checked").value,name:$("#sgName").value.trim(),town:$("#sgTown").value.trim(),details:$("#sgDetails").value.trim(),from:$("#sgFrom").value.trim(),email:$("#sgEmail").value.trim(),bot:$("#sgBot").checked,at:new Date().toISOString()};
   const r=await saveSugg(s);btn.disabled=false;btn.textContent="Send";
   if(r==="failed"){$("#sgWhere").textContent="That didn't go through. Check your connection and press Send again.";return}
@@ -2397,9 +2422,9 @@ async function loadTeam(){TEAM.err=false;const{data,error}=await sb.from("team_n
   TEAM.list=data.map(n=>({id:n.id,uid:n.user_id,kind:n.kind,text:n.body,done:!!n.done_at,at:Date.parse(n.created_at),who:n.profiles&&n.profiles.display_name||"An organizer"}));renderTeam()}
 function openTeam(){if(!ORG||!TEAM_OK)return;if(mdlg.open)mdlg.close();renderTeam();if(teamDlg.showModal)teamDlg.showModal();else teamDlg.setAttribute("open","");
   if(!TEAMSUB)TEAMSUB=sb.channel("team-notes").on("postgres_changes",{event:"*",schema:"public",table:"team_notes"},()=>loadTeam()).subscribe();loadTeam()}
-async function postTeam(){const inp=$("#teamIn"),v=inp&&inp.value.trim();if(!v||TEAMSENDING)return;TEAMSENDING=true;
+async function postTeam(){const inp=$("#teamIn"),v=inp&&inp.value.trim();if(!v||TEAMSENDING)return;if(!TXT.ok(inp,{links:false}))return;TEAMSENDING=true;
   const{error}=await sb.from("team_notes").insert({kind:TEAM.kind,body:v});TEAMSENDING=false;
-  if(error)return toast(sbError(error,"Your note didn't post. Try again."));TEAM.draft="";TEAM.view="open";const n=$("#teamIn");if(n)n.value="";await loadTeam()}
+  if(TXT.refused($("#teamIn"),error))return;if(error)return toast(sbError(error,"Your note didn't post. Try again."));TEAM.draft="";TEAM.view="open";const n=$("#teamIn");if(n)n.value="";await loadTeam()}
 teamDlg.addEventListener("close",()=>{if(TEAMSUB&&sb)sb.removeChannel(TEAMSUB);TEAMSUB=null});
 teamDlg.addEventListener("submit",e=>{e.preventDefault();postTeam()});
 teamDlg.addEventListener("input",e=>{if(e.target.id==="teamIn")TEAM.draft=e.target.value});
