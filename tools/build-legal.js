@@ -10,7 +10,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 
 /* the day these pages take effect: set it to the day they're published */
-const EFFECTIVE = "2026-12-20";
+const EFFECTIVE = "2026-12-12";
 const OWNER = "Ryan Knaus";
 const EMAIL = "freeafternoonsapp@gmail.com";
 

@@ -129,7 +129,7 @@ Scanner types for **Engaged Patrons** (Pequannock, Lincoln Park, Rockaway Townsh
 | Zoological Society of NJ | West Orange | Zoo friends group | https://zoologicalsocietyofnj.org/events-calendar/ | WordPress/Elementor | manual | fundraisers mostly | no winter events |
 | Newark Museum of Art | Newark | Museum + planetarium | https://newarkmuseumart.org/events/ | WordPress custom (no tribe; ?ical=1 HTML) | manual | ~6 weeks ahead; Junior Museum classes Jan 23 | planetarium $10 |
 | Morris Museum | Morristown | Museum/theater | https://morrismuseum.org/events | custom | manual | months ahead | 1 family concert in window |
-| Mayo Performing Arts Center | Morristown | Theater | https://www.mayoarts.org/events/ | WordPress custom | manual (no feed links) | full season posted | many family shows |
+| Mayo Performing Arts Center | Morristown | Theater | https://www.mayoarts.org/events/ | WordPress custom | manual (no feed links); listed place | full season posted | many family shows |
 | Bergen County Parks | Hackensack etc | County parks | https://bergencountynj.gov/events/ | WordPress | manual: tribe 4xx, events page renders empty | ? | |
 | Liberty Science Center | Jersey City | Science museum | https://lsc.org/ | Concrete CMS | manual | | no dated family events found |
 | NJ Audubon (Lorrimer Sanctuary) | Franklin Lakes | Nature center | https://njaudubon.org/calendar/category/lorrimer-sanctuary/list/ | WordPress The Events Calendar | ical https://njaudubon.org/calendar/category/lorrimer-sanctuary/list/?ical=1 tested 2026-12-13, 30 events (to Feb 21 2027); also tribe https://njaudubon.org (categories=lorrimer-sanctuary) JSON works. NOTE DTSTART carries TZID=UTC but values are local wall-clock times | ~10 weeks ahead | includes off-site walks (DeKorte) + adult workshops |
@@ -150,7 +150,7 @@ Scanner types for **Engaged Patrons** (Pequannock, Lincoln Park, Rockaway Townsh
 | Thomas Edison NHP | West Orange | NPS | https://www.nps.gov/edis/ | NPS | manual | | no current events pages found |
 | The Growing Stage | Netcong | Children's theater | https://growingstage.com/events/ | WordPress The Events Calendar | ical https://growingstage.com/events/?ical=1 tested 2026-12-13, 30 events (to May 23 2027) | whole season | includes class-registration all-day items -> skip regex |
 | Paper Mill Playhouse | Millburn | Theater | https://papermill.org/26-27_season/ | WordPress + Tessitura (my.papermill.org) | manual | full season | Theater for Young Audiences page JS-only |
-| bergenPAC | Englewood | Theater | https://www.bergenpac.org/events | custom | manual | to Mar 6+ | only student productions Dec 19 in window; family series not seen |
+| bergenPAC | Englewood | Theater | https://www.bergenpac.org/events/rss | Carbonhouse | **rss** (in the scanner; listed place) | to Mar 6+ | only student productions Dec 19 in window; family series not seen |
 | Aviation Hall of Fame & Museum of NJ | Teterboro | Museum | https://njahof.org/events/ | WordPress | manual | Open Cockpit 2027 dates TBD | |
 | Franklin Mineral Museum | Franklin | Museum | https://franklinmineralmuseum.com/calendar/ | WordPress The Events Calendar | stale (latest event 2020) | | |
 | Paterson Great Falls NHP | Paterson | NPS | https://home.nps.gov/pagr/planyourvisit/park-tours-and-special-programs.htm | NPS | manual | daily orientation walks as staffing permits | |
@@ -225,3 +225,10 @@ Also worth adding as places (no events entered this round): Duke Farms is alread
 - **Bear Mountain First Day Hike:** NY State Parks lists it 10:00-2:00 from Bear Mountain Inn (entered); Trailside Museums & Zoo separately lists a Jan 1 "Hike to Perkins Tower via Major Welch Trail" 10:00-1:30 with Eventbrite registration. Probably the same hike; the NY Parks page says Perkins Tower itself will be closed.
 - **Data oddities seen on host pages:** Morris Parks "Homeschool Days: The Science of Soil" shows 5:01 pm-3:00 pm; Morris Parks "Family Nature Walk" text mentions Pyramid Mountain but is listed at Great Swamp; MPAC pages show conflicting price ranges in page metadata vs the visible listing (visible listing used); First Night online sales cutoff stated as both 2 pm and 3 pm.
 - **Fetch budget:** the shared web-fetch budget (400/hour) ran out near the end, which is why the last few sources above are unread rather than checked.
+
+## Markets and venues (added Dec 2026)
+Markets are their own kind of place (`ty:"market"`, the Markets chip). Recheck summer markets in April for 2027 dates.
+- **In the scanner:** bergenPAC (rss, ev:type "Family" and kids' titles).
+- **By hand, monthly:** Mayo Performing Arts Center (mayoarts.org/events), NJPAC family filter, Prudential Center and MetLife Stadium (family entertainment), Sussex County Fairgrounds calendar (state fair Aug 6–14, 2027; hours and prices posted later), Warren County Farmers' Fair (2027 dates in spring).
+- **Facebook-only or unreadable:** KFRESH Kinnelon (facts from borough alerts), Wayne YMCA winter market, Bernardsville winter market.
+- **Not yet added:** Summit (only a stale 2025 page on a non-official address), Ridgewood, Glen Rock, Nutley (check nutleynj.org/farmersmarket in January), Maplewood, Sparta, Newton, Boonton, Morris Plains, Riverdale, Hoboken, Jersey City; Hunterdon 4-H Fair, Morris County Fair, Wellmont Theater, Meadowlands Expo; touring circuses (Garden Bros, Zerbini, UniverSoul).

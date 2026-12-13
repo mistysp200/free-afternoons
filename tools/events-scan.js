@@ -19,6 +19,8 @@
                     LibraryMarket  https://SITE/events/feed/ical   (Drupal; sites like NAME.librarycalendar.com or a library's own domain))
      tribe        site origin; uses /wp-json/tribe/events/v1/events  (WordPress "Events Calendar")
      jsonld       an events page that embeds schema.org Event data (many Wix, Squarespace and ticketing pages)
+     rss          an RSS feed with RSS Event module dates (ev:startdate), as Carbonhouse venue sites offer at /events/rss.
+                    Times read as written (they end in Z for UTC); "floating": true reads them as local. ev:type joins the description.
    --probe also finds Google Calendar embeds (public .ics), Tockify and any .ics/webcal link; it prints each page title to confirm the domain.
    Sites with no feed (Facebook-only, PDF calendars) stay on the manual list in REVIEW.md. */
 const fs = require('fs'), path = require('path'), vm = require('vm');
@@ -104,6 +106,19 @@ function jsonldEvents(html, base) {
   return out.filter(e => e.start && !isNaN(e.start));
 }
 async function readJsonld(f) { return jsonldEvents(await getText(f.url, 'text/html'), f.url); }
+// RSS with the RSS Event module (xmlns:ev): each <item> carries ev:startdate / ev:enddate. Items without dates are skipped.
+const xml = (s) => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#(\d+);/g, (_, c) => String.fromCharCode(+c)).replace(/&amp;/g, '&');
+function rssEvents(txt, f, tz) {
+  const out = [];
+  for (const m of txt.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)) {
+    const tag = (k) => { const x = m[1].match(new RegExp('<' + k + '\\b[^>]*>([\\s\\S]*?)<\\/' + k + '>', 'i')); return x ? xml(x[1]).trim() : ''; };
+    const when = (v) => { if (!v) return null; if (f && f.floating) { const d = v.match(/^(\d{4})-(\d\d)-(\d\d)(?:T(\d\d):(\d\d))?/); return d ? wall(+d[1], +d[2], +d[3], +(d[4] || 0), +(d[5] || 0), tz) : null; } const t = Date.parse(v); return isNaN(t) ? null : t; };
+    const start = when(tag('ev:startdate')); if (!start) continue;
+    out.push({ n: strip(tag('title')), start, end: when(tag('ev:enddate')), url: tag('link') || (f && f.url), desc: strip([tag('ev:type'), tag('description')].filter(Boolean).join(' | ')), loc: strip(tag('ev:location')) });
+  }
+  return out;
+}
+async function readRss(f, tz) { return rssEvents(await getText(f.url, 'application/rss+xml, application/xml, text/xml'), f, tz); }
 
 // Probe: which feed a site offers. Reads the home page and its likely events pages, looking for library platforms,
 // Google Calendar embeds, .ics / webcal links, Tockify, Squarespace, WordPress "Events Calendar" and JSON-LD events.
@@ -146,6 +161,9 @@ async function probeOne(s) {
   // WordPress "Events Calendar"
   try { const t = await (await get(origin + '/wp-json/tribe/events/v1/events?per_page=50')).text(); if (/"events"/.test(t)) { const n = (JSON.parse(t).events || []).length; return `✓ ${s}: tribe  ${origin}   (${n} upcoming)  [${title}]`; } } catch (e) {}
   for (const u of [origin + '/events/?ical=1', origin + '/?ical=1']) { const n = await tryIcs(u); if (n > 0) return `✓ ${s}: ical  ${u}   (${n} events)  [${title}]`; }
+  // RSS with event dates (Carbonhouse venue sites: /events/rss), from <link rel="alternate"> or the usual path
+  const rss = new Set([origin + '/events/rss']); for (const m of all.matchAll(/<link[^>]+type="application\/rss\+xml"[^>]*>/gi)) { const h = (m[0].match(/href="([^"]+)"/) || [])[1]; if (h) try { rss.add(new URL(h.replace(/&amp;/g, '&'), o).href); } catch (e) {} }
+  for (const u of rss) { try { const t = await (await get(u)).text(); const n = rssEvents(t, null, 'UTC').filter(e => e.start > Date.now() - 864e5).length; if (n > 0) return `✓ ${s}: rss  ${u}   (${n} upcoming)  [${title}]`; } catch (e) {} }
   // JSON-LD events
   for (const [p, h] of htmls) { const ev = jsonldEvents(h, p).filter(e => e.start > Date.now() - 864e5); if (ev.length >= 2) return `✓ ${s}: jsonld  ${p}   (${ev.length} upcoming in page data)  [${title}]`; }
   const hint = /myrec\.com|recdesk|activenet|civicrec|amilia|eventbrite|facebook\.com\/events|wix\.com|ticketleap|ludus|showclix|etix|ticketmaster|blackbaud|tessitura|givecloud|civicplus|CivicEngage/i.exec(all);
@@ -169,7 +187,7 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f) : f.type === 'rss' ? await readRss(f, cfg.tz) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
     const mineHere = mine.filter(m => m.at === f.at);
     const rows = evs.filter(e => e.start >= now - 864e5 && e.start <= until).sort((a, b) => a.start - b.start)
