@@ -8,12 +8,16 @@
    node tools/events-scan.js --days 45        change the window
    node tools/events-scan.js --all            also show events we already have
    node tools/events-scan.js --probe site.org [more.org]   find which feed type a site offers
-   Feeds live in tools/event-feeds.json. Feed types:
+   Feeds live in tools/event-feeds.json: {at, type, url, skip?, only?, note?}. skip/only are regexes (only also checks the
+   event's location and the start of its description), for calendars that cover many venues or many non-family events.
+   Feed types:
      squarespace  page URL; ?format=json is added      (Squarespace event collections)
      ical         a .ics URL                           (WordPress "Events Calendar" ?ical=1, Google Calendar, and library platforms:
                     LibCal  https://NAME.libcal.com/ical_subscribe.php?src=p&cid=ID   (ID is in the library's embed/calendar links)
                     LibraryMarket  https://SITE/events/feed/ical   (Drupal; sites like NAME.librarycalendar.com or a library's own domain))
      tribe        site origin; uses /wp-json/tribe/events/v1/events  (WordPress "Events Calendar")
+     jsonld       an events page that embeds schema.org Event data (many Wix, Squarespace and ticketing pages)
+   --probe also finds Google Calendar embeds (public .ics), Tockify and any .ics/webcal link; it prints each page title to confirm the domain.
    Sites with no feed (Facebook-only, PDF calendars) stay on the manual list in REVIEW.md. */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const root = path.join(__dirname, '..');
@@ -21,6 +25,8 @@ const args = process.argv.slice(2);
 const flag = (f) => args.includes(f);
 const val = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : d; };
 
+const cache = new Map();
+async function getText(url, accept) { if (!cache.has(url)) cache.set(url, get(url, accept).then(r => r.text())); return cache.get(url); }
 async function get(url, accept) {
   const r = await fetch(url, { redirect: 'follow', headers: { 'user-agent': 'FreeAfternoonsEventScan/1.0 (family adventure planner)', accept: accept || '*/*' }, signal: AbortSignal.timeout(20000) });
   if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -40,16 +46,16 @@ function wall(y, mo, d, h, mi, tz) {
 }
 
 async function readSquarespace(f) {
-  const j = await (await get(f.url + (f.url.includes('?') ? '&' : '?') + 'format=json')).json();
-  return [...(j.upcoming || []), ...(j.items || [])].map(e => ({ n: strip(e.title), start: e.startDate, end: e.endDate, url: e.fullUrl ? new URL(e.fullUrl, f.url).href : f.url, desc: strip(e.excerpt || e.body) }));
+  const j = JSON.parse(await getText(f.url + (f.url.includes('?') ? '&' : '?') + 'format=json'));
+  return [...(j.upcoming || []), ...(j.items || [])].map(e => ({ n: strip(e.title), start: e.startDate, end: e.endDate, url: e.fullUrl ? new URL(e.fullUrl, f.url).href : f.url, desc: strip(e.excerpt || e.body), loc: e.location ? strip([e.location.addressTitle, e.location.addressLine1].filter(Boolean).join(', ')) : '' }));
 }
 async function readTribe(f) {
   const u = new URL('/wp-json/tribe/events/v1/events', f.url); u.searchParams.set('per_page', '100'); u.searchParams.set('start_date', new Date().toISOString().slice(0, 10));
   const j = await (await get(u.href)).json();
-  return (j.events || []).map(e => ({ n: strip(e.title), start: new Date(e.utc_start_date.replace(' ', 'T') + 'Z').getTime(), end: new Date(e.utc_end_date.replace(' ', 'T') + 'Z').getTime(), url: e.url, desc: strip(e.description), cost: e.cost }));
+  return (j.events || []).map(e => ({ n: strip(e.title), start: new Date(e.utc_start_date.replace(' ', 'T') + 'Z').getTime(), end: new Date(e.utc_end_date.replace(' ', 'T') + 'Z').getTime(), url: e.url, desc: strip(e.description), cost: e.cost, loc: e.venue && e.venue.venue ? strip(e.venue.venue) : '' }));
 }
 async function readIcal(f, tz) {
-  const txt = (await (await get(f.url)).text()).replace(/\r?\n[ \t]/g, '');
+  const txt = (await getText(f.url)).replace(/\r?\n[ \t]/g, '');
   const out = [];
   for (const blk of txt.split('BEGIN:VEVENT').slice(1)) {
     const line = (k) => { const m = blk.match(new RegExp('^' + k + '([;:][^\\n]*)$', 'm')); return m ? m[1].replace(/\r$/, '') : ''; };
@@ -61,74 +67,123 @@ async function readIcal(f, tz) {
       return wall(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), zone && /^[A-Za-z]+\/[A-Za-z_]+$/.test(zone) ? zone : tz);
     };
     const un = (s) => s.replace(/\\n/g, ' ').replace(/\\,/g, ',').replace(/\\;/g, ';').replace(/\\\\/g, '\\');
-    out.push({ n: strip(un(line('SUMMARY').replace(/^[;:]/, ''))), start: t('DTSTART'), end: t('DTEND'), url: (line('URL').match(/https?:.*$/) || [f.url])[0], desc: strip(un(line('DESCRIPTION').replace(/^[;:]/, ''))), allday: /VALUE=DATE[:;]/.test(line('DTSTART')) || !/T/.test(line('DTSTART')) });
+    out.push({ n: strip(un(line('SUMMARY').replace(/^[;:]/, ''))), start: t('DTSTART'), end: t('DTEND'), url: (line('URL').match(/https?:.*$/) || [f.url])[0], desc: strip(un(line('DESCRIPTION').replace(/^[;:]/, ''))), loc: strip(un(line('LOCATION').replace(/^[;:]/, ''))), allday: /VALUE=DATE[:;]/.test(line('DTSTART')) || !/T/.test(line('DTSTART')) });
   }
   return out.filter(e => e.start);
 }
 
 const FAMILY = /famil|kid|child|preschool|toddler|baby|babies|story ?time|storytime|lego|homeschool|youth|all ages|playdate|puppet|stem|steam|craft|camp|science|mission|junior|junior ranger|workshop for|drop-in|school vacation|winter break|santa|holiday show|storywalk|wiggle|rhyme|nature|scout|game|club/i;
-const NOT_FAMILY = /adult|book club|knit|needlepoint|poetry|poets|writers|tai chi|qigong|zoom|career|closed|nursing|philosoph|yoga|sip and shop|director|donation|exhibit|reception|artist talk|PMA Films|(Past Event)|spanish conversation|songwriter|audubon|grieving|teen|tween|peer link|\bSTI\b|NAMI|bookstore|mahjong|riichi|chess|comix|stenciling|ukulele|embroidery|sashiko|seed|ASL|smartphone|computers|available anytime|cricut|d&d|dungeons|rug braiding|cards|hold-script|media club|safe voices|healthy relationships|bird club/i;
+const NOT_FAMILY = /adult|book club|knit|needlepoint|poetry|poets|writers|tai chi|qigong|zoom|career|closed|nursing|philosoph|yoga|sip and shop|director|donation|exhibit|reception|artist talk|PMA Films|(Past Event)|spanish conversation|songwriter|grieving|teen|tween|peer link|\bSTI\b|NAMI|bookstore|mahjong|riichi|chess|comix|stenciling|ukulele|embroidery|sashiko|seed|ASL|smartphone|computers|available anytime|cricut|d&d|dungeons|rug braiding|cards|hold-script|media club|safe voices|healthy relationships|bird club/i;
 const looksFamily = (e) => !NOT_FAMILY.test(e.n) && (FAMILY.test(e.n) || FAMILY.test((e.desc || '').slice(0, 400)));
 const words = (s) => new Set(String(s).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 3 && !['family', 'night', 'program', 'event', 'events', 'with'].includes(w)));
+// "Already have it" = same event page (link in src/web), or most of the title's words match one of ours.
+// (One shared word was too loose: "Family STEM Night" matched "Homeschool STEM Camp" and was hidden.)
+const bare = (u) => String(u || '').toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[?#].*$/, '').replace(/\/$/, '');
 function known(ev, mine) {
-  const w = words(ev.n);
-  return mine.some(m => { const mw = words(m.n); for (const x of w) if (mw.has(x)) return true; return false; });
+  const u = bare(ev.url), w = [...words(ev.n)];
+  return mine.some(m => {
+    if (u && [m.web, ...(m.src || [])].some(x => x && bare(x) === u)) return true;
+    const mw = words(m.n); if (!w.length || !mw.size) return false;
+    const hit = w.filter(x => mw.has(x)).length;
+    return hit >= Math.max(1, Math.ceil(0.6 * Math.max(w.length, mw.size)));
+  });
 }
 
-async function probe(sites) {
-  const tries = (o) => [
-    ['tribe', o + '/wp-json/tribe/events/v1/events?per_page=1', (t) => /"events"/.test(t)],
-    ['ical', o + '/events/?ical=1', (t) => t.startsWith('BEGIN:VCALENDAR')],
-    ['ical', o + '/?ical=1', (t) => t.startsWith('BEGIN:VCALENDAR')],
-    ['squarespace', o + '/events?format=json', (t) => /"upcoming"|"collection"/.test(t)],
-    ['squarespace', o + '/calendar?format=json', (t) => /"upcoming"|"collection"/.test(t)],
-    ['squarespace', o + '/events-hidden?format=json', (t) => /"upcoming"|"collection"/.test(t)],
-  ];
-  for (const s of sites) {
-    const o = /^https?:/.test(s) ? s.replace(/\/$/, '') : 'https://' + s.replace(/\/.*/, '');
-    let hit = null;
-    // Library platforms: read the home page for a LibCal host + calendar id, or a LibraryMarket site
-    try {
-      const res = await get(o), html = await res.text();
-      const lc = html.match(/([a-z0-9-]+\.libcal\.com)[^"'\s]*?[?&;]cid=(\d+)/i) || html.match(/([a-z0-9-]+\.libcal\.com)/i);
-      if (lc) {
-        const cid = (html.match(new RegExp(lc[1].replace(/\./g, '\\.') + '[^"\'\\s]*?[?&;]cid=(\\d+)', 'i')) || [])[1];
-        if (cid) { console.log(`✓ ${s}: ical  https://${lc[1]}/ical_subscribe.php?src=p&cid=${cid}   (LibCal)`); continue; }
-        console.log(`~ ${s}: LibCal at ${lc[1]} but no calendar id found; look for cid= in its calendar links`); continue;
-      }
-      const lm = /href="(?:https?:\/\/[a-z0-9.-]+)?\/event\/[a-z0-9-]+-\d+/i.test(html) && (html.match(/https?:\/\/[a-z0-9-]+\.librarycalendar\.com/i) || [res.url.replace(/\/$/, '')])[0];
-      if (lm) { const u = lm + '/events/feed/ical'; const t = (await (await get(u)).text()).trimStart(); if (t.startsWith('BEGIN:VCALENDAR')) { console.log(`✓ ${s}: ical  ${u}   (LibraryMarket)`); continue; } }
-    } catch (e) { /* fall through to the standard checks */ }
-    for (const [type, url, ok] of tries(o)) {
-      try { const t = (await (await get(url)).text()).trimStart(); if (ok(t)) { hit = { type, url: type === 'tribe' ? o : type === 'squarespace' ? url.replace('?format=json', '') : url }; break; } } catch (e) { /* next */ }
-    }
-    console.log(hit ? `✓ ${s}: ${hit.type}  ${hit.url}` : `· ${s}: no standard feed found (try the site's events page for a "subscribe" or calendar link, else manual)`);
+// Pull events out of a page's JSON-LD (schema.org Event): many CMSes (Squarespace, Wix, WordPress plugins, ticketing) embed it.
+function jsonldEvents(html, base) {
+  const out = [];
+  for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    let j; try { j = JSON.parse(m[1].trim()); } catch (e) { continue; }
+    const walk = (x) => { if (!x || typeof x !== 'object') return; if (Array.isArray(x)) return x.forEach(walk);
+      const t = [].concat(x['@type'] || []); if (t.some(y => /Event$/.test(y)) && x.startDate) out.push({ n: strip(x.name), start: Date.parse(x.startDate), end: x.endDate ? Date.parse(x.endDate) : null, url: x.url ? new URL(x.url, base).href : base, desc: strip(x.description), loc: strip([].concat(x.location || []).map(l => typeof l === 'string' ? l : [l.name, l.address && (l.address.streetAddress || l.address.addressLocality || (typeof l.address === 'string' ? l.address : ''))].filter(Boolean).join(', ')).join('; ')), allday: !/T/.test(x.startDate) });
+      for (const k of ['@graph', 'itemListElement', 'item', 'subEvent']) walk(x[k]); };
+    walk(j);
   }
+  return out.filter(e => e.start && !isNaN(e.start));
+}
+async function readJsonld(f) { return jsonldEvents(await getText(f.url, 'text/html'), f.url); }
+
+// Probe: which feed a site offers. Reads the home page and its likely events pages, looking for library platforms,
+// Google Calendar embeds, .ics / webcal links, Tockify, Squarespace, WordPress "Events Calendar" and JSON-LD events.
+// Prints the page title so a wrong or spam domain is obvious. Runs 8 sites at a time.
+const icsCount = (t) => (t.match(/BEGIN:VEVENT/g) || []).length;
+async function probeOne(s) {
+  const o = /^https?:/.test(s) ? s.replace(/\/$/, '') : 'https://' + s.replace(/\/$/, '');
+  const origin = new URL(o).origin;
+  let home = '', title = '?';
+  try { const r = await get(o, 'text/html'); home = await r.text(); title = strip((home.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').slice(0, 60); } catch (e) { return `· ${s}: site did not load (${e.message})`; }
+  const tryIcs = async (u) => { try { const t = (await (await get(u)).text()).trimStart(); return t.startsWith('BEGIN:VCALENDAR') ? icsCount(t) : -1; } catch (e) { return -1; } };
+  // likely events pages
+  const pages = new Set([o]);
+  for (const m of home.matchAll(/href="([^"#]+)"/gi)) { try { const u = new URL(m[1].replace(/&amp;/g, '&'), o); if (u.origin === origin && /event|calendar|whats-on|what-s-on|programs?\b|happening/i.test(u.pathname) && pages.size < 6) pages.add(u.href.replace(/\/$/, '')); } catch (e) {} }
+  for (const p of ['/events', '/calendar']) pages.add(origin + p);
+  const htmls = [[o, home]];
+  for (const p of [...pages].slice(1)) { try { htmls.push([p, await (await get(p, 'text/html')).text()]); } catch (e) {} }
+  const all = htmls.map(x => x[1]).join('\n');
+  // CivicPlus town sites: a page of named iCal feeds (City Calendar, Parks & Recreation, Library ...)
+  if (/civicplus|CivicEngage/i.test(home)) { try { const h = await (await get(origin + '/iCalendar.aspx', 'text/html')).text(); const cals = [...h.matchAll(/href="([^"]*iCalendar\.aspx\?catID=(\d+)&(?:amp;)?feed=calendar)"[^>]*>([^<]+)/gi)].map(m => `${strip(m[3])} = ${origin}/common/modules/iCalendar/iCalendar.aspx?catID=${m[2]}&feed=calendar`); if (cals.length) return `✓ ${s}: ical (CivicPlus; pick the family ones)  [${title}]\n      ` + cals.join('\n      '); } catch (e) {} }
+  // LibCal
+  const lc = all.match(/([a-z0-9-]+\.libcal\.com)[^"'\s]*?[?&;]cid=(\d+)/i);
+  if (lc) return `✓ ${s}: ical  https://${lc[1]}/ical_subscribe.php?src=p&cid=${lc[2]}   (LibCal)  [${title}]`;
+  // Google Calendar embed
+  const gc = all.match(/calendar\.google\.com\/calendar\/(?:u\/\d\/)?embed\?[^"']*?src=([^&"']+)/i);
+  if (gc) { const id = decodeURIComponent(gc[1].replace(/&amp;/g, '')); const u = `https://calendar.google.com/calendar/ical/${encodeURIComponent(id)}/public/basic.ics`; const n = await tryIcs(u); if (n >= 0) return `✓ ${s}: ical  ${u}   (Google Calendar, ${n} events)  [${title}]`; }
+  // Tockify
+  const tk = all.match(/tockify\.com\/(?:embed\/|api\/feeds\/ics\/)?([a-z0-9_-]+)/i) || all.match(/data-tockify-calendar="([^"]+)"/i);
+  if (tk) { const u = `https://tockify.com/api/feeds/ics/${tk[1]}`; const n = await tryIcs(u); if (n >= 0) return `✓ ${s}: ical  ${u}   (Tockify, ${n} events)  [${title}]`; }
+  // Squarespace events collection on any of the pages (before loose .ics links: each Squarespace event has a one-event ?format=ical)
+  const sqs = new Set(pages); for (const m of all.matchAll(/href="(\/[a-z0-9-]+)\/[a-z0-9-]+"/gi)) if (/event|calendar|program/i.test(m[1])) sqs.add(origin + m[1]);
+  if (/squarespace/i.test(home)) for (const p of sqs) { try { const j = JSON.parse(await (await get(p + '?format=json')).text()); if (j.upcoming || j.past) return `✓ ${s}: squarespace  ${p}   (${(j.upcoming || []).length} upcoming)  [${title}]`; } catch (e) {} }
+  // Any .ics / webcal / ical link on the pages
+  for (const m of all.matchAll(/(?:href|data-[a-z-]+)="((?:webcal:|https?:)?[^"]*?(?:\.ics\b|ical=1|[?&]ical\b|\/ical\/|feed\/ical|outlook-ical=1|format=ical)[^"]*)"/gi)) {
+    let u; try { u = new URL(m[1].replace(/&amp;/g, '&').replace(/^webcal:/, 'https:'), o).href; } catch (e) { continue; }
+    const n = await tryIcs(u); if (n > 0) return `✓ ${s}: ical  ${u}   (${n} events)  [${title}]`;
+  }
+  // LibraryMarket (Drupal)
+  if (/href="(?:https?:\/\/[a-z0-9.-]+)?\/event\/[a-z0-9-]+-\d+/i.test(all)) { const base = (all.match(/https?:\/\/[a-z0-9-]+\.librarycalendar\.com/i) || [origin])[0]; const n = await tryIcs(base + '/events/feed/ical'); if (n > 0) return `✓ ${s}: ical  ${base}/events/feed/ical   (LibraryMarket, ${n} events)  [${title}]`; }
+  // WordPress "Events Calendar"
+  try { const t = await (await get(origin + '/wp-json/tribe/events/v1/events?per_page=50')).text(); if (/"events"/.test(t)) { const n = (JSON.parse(t).events || []).length; return `✓ ${s}: tribe  ${origin}   (${n} upcoming)  [${title}]`; } } catch (e) {}
+  for (const u of [origin + '/events/?ical=1', origin + '/?ical=1']) { const n = await tryIcs(u); if (n > 0) return `✓ ${s}: ical  ${u}   (${n} events)  [${title}]`; }
+  // JSON-LD events
+  for (const [p, h] of htmls) { const ev = jsonldEvents(h, p).filter(e => e.start > Date.now() - 864e5); if (ev.length >= 2) return `✓ ${s}: jsonld  ${p}   (${ev.length} upcoming in page data)  [${title}]`; }
+  const hint = /myrec\.com|recdesk|activenet|civicrec|amilia|eventbrite|facebook\.com\/events|wix\.com|ticketleap|ludus|showclix|etix|ticketmaster|blackbaud|tessitura|givecloud|civicplus|CivicEngage/i.exec(all);
+  return `· ${s}: no feed found${hint ? ' (page uses ' + hint[0] + ')' : ''}  [${title}]`;
+}
+async function probe(sites) {
+  const q = [...sites], out = new Map();
+  await Promise.all(Array.from({ length: 8 }, async () => { while (q.length) { const s = q.shift(); out.set(s, await probeOne(s).catch(e => `· ${s}: error ${e.message}`)); console.log(out.get(s)); } }));
 }
 
 (async () => {
-  if (flag('--probe')) return probe(args.filter(a => !a.startsWith('--')).concat([]).filter(a => a !== 'reddeer'));
+  if (flag('--probe')) { const list = val('--file') ? fs.readFileSync(val('--file'), 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : args.filter(a => !a.startsWith('--') && a !== 'reddeer'); return probe(list); }
   const region = args.includes('reddeer') ? 'reddeer' : 'maine';
   const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, 'event-feeds.json'), 'utf8'))[region];
   const evFile = region === 'maine' ? 'events.js' : 'reddeer/events.js';
   const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, evFile), 'utf8'), ctx);
   const mine = ctx.window.EVENTS || [];
+  const pctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, region === 'maine' ? 'places.js' : 'reddeer/places.js'), 'utf8') + ';window.P=PLACES', pctx);
+  const placeNames = new Set(pctx.window.P.filter(p => !p.gone && !p.same).map(p => p.n));
   const days = +val('--days', 90), now = Date.now(), until = now + days * 864e5;
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
     const mineHere = mine.filter(m => m.at === f.at);
     const rows = evs.filter(e => e.start >= now - 864e5 && e.start <= until).sort((a, b) => a.start - b.start)
-      .filter(e => !(f.skip && new RegExp(f.skip, 'i').test(e.n)));
-    const fresh = rows.filter(e => !known(e, mineHere) && (flag('--everything') || looksFamily(e)));
+      .filter(e => !(f.skip && new RegExp(f.skip, 'i').test(e.n)))
+      .filter(e => !f.only || new RegExp(f.only, 'i').test(e.n + ' | ' + (e.loc || '') + ' | ' + (e.desc || '').slice(0, 300)));
+    // Small calendars (nature centers, museums) show everything but obvious adult items: their titles rarely say "family"
+    // ("Winter Solstice Lantern Walk" was hidden). The keyword filter is for big library and college calendars.
+    const small = rows.length <= 40;
+    const fresh = rows.filter(e => !known(e, mineHere) && (flag('--everything') || looksFamily(e) || (small && !NOT_FAMILY.test(e.n))));
     const shown = flag('--all') ? rows : fresh;
     // collapse a repeating series into one line
     const groups = new Map();
     for (const e of shown) { const k = e.n.toLowerCase(); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(e); }
     total += rows.length; newCount += groups.size;
-    console.log(`\n== ${f.at}  (${rows.length} upcoming in feed, ${groups.size} family-looking not in events.js)`);
+    const isPlace = placeNames.has(f.at);
+    console.log(`\n== ${f.at}${isPlace ? '' : '  [not a listed place yet: add it before its events]'}  (${rows.length} upcoming in feed, ${groups.size} family-looking not in events.js)`);
     for (const g of groups.values()) {
       const e = g[0], s = local(e.start, cfg.tz), en = e.end ? local(e.end, cfg.tz) : null;
       const dates = g.length > 1 ? `  [${g.length} dates: ${g.slice(0, 3).map(x => local(x.start, cfg.tz).date.slice(5)).join(', ')}${g.length > 3 ? ', ...' : ''}]` : '';

@@ -1,0 +1,88 @@
+# Maine event sources
+
+Where Maine family events come from: each organization's own calendar, never an aggregator.
+The feed list itself is `tools/event-feeds.json` (108 feeds, Dec 2026); `node tools/events-scan.js` reads them all.
+This file is the map around it: what each feed covers, and the important sources that have **no feed** and need a look by hand.
+
+Built Dec 12, 2026 by probing ~180 likely organizations plus the official website of every Maine place in `places.js`
+(`node tools/events-scan.js --probe --file list.txt`). "Posts" is how much each calendar held for the next 90 days at that time.
+
+## How to keep events current (the routine)
+
+**Every 2 weeks (about 20 minutes with Claude):**
+1. `node tools/upkeep.js`: anything ending, stale or past.
+2. `node tools/events-scan.js`: leads from all 108 feeds for the next 90 days. Small calendars (museums, nature centers) show
+   everything but obvious adult items; big ones (libraries, colleges) show only family-looking titles.
+3. Confirm each lead on its own page, add with `tools/add-events.js`, run `node tools/check.js`.
+
+**Once a month:** walk the "No feed: check by hand" list below (about 25 sites; the starred ones matter most).
+
+**Each season (Mar, Jun, Sep, Dec):** check the "Seasonal and annual" list for dates, and re-run the probe on the
+place sites (`--probe --file`), since organizations change website platforms and feeds move or break
+(Hidden Valley moved from /events to /events-list and returned nothing for weeks).
+
+**When a lead's host isn't a listed place,** the scanner says so: add the place first (research, `add-places.js`, drive times).
+
+## Feeds in the scanner (by type)
+
+| Kind | Hosts (feed type) | Posts |
+|---|---|---|
+| Science & space | Challenger Learning Center (Squarespace), Southworth Planetarium (USM iCal, filtered), Versant Power Astronomy Center (UMaine iCal, filtered), 4-H Science & Engineering Center (Extension iCal, statewide) | Challenger posts 2–6 weeks ahead; planetariums list vacation-week shows ~3 weeks ahead |
+| Museums | Maine Maritime, Farnsworth, Portland Museum of Art, Brick Store, Saco Museum, Ogunquit, Owls Head Transportation, Pejepscot, Penobscot Marine, Boothbay Railway Village, Seal Cove Auto, Seashore Trolley, Peary-MacMillan Arctic & Bowdoin Art (Bowdoin iCal, filtered), Hudson, Zillman, Dorr, Abbe, Tate House, Old Fort Western, Wiscasset Old Jail (Lincoln County Historical), Fifth Maine, Wilson, Somesville (MDI Historical), Acadian Village, Bangor Historical, CMCA, Langlais | 0–30 each; most summer museums post nothing until spring |
+| Audubon & birds | Gilsland Farm, Fields Pond, Scarborough Marsh (one Maine Audubon page, split by venue), Mid-Coast, Merrymeeting, Penobscot Valley, York County Audubon, Maine Young Birders, Birdsacre | 1–12 each |
+| Nature centers & land trusts | Hidden Valley (Midcoast Conservancy), Merryspring, BTLT (Crystal Spring Farm), Coastal Rivers (Salt Bay Farm), Presumpscot (Black Brook), Kennebec LT (Howard Hill), Kennebec Estuary LT, Boothbay Region LT (Porter Preserve/Oak Point Farm), York LT, Kennebunk LT, Scarborough LT, Falmouth LT, Coastal Mountains LT, Freeport Conservation Trust, 7 Lakes Alliance, Portland Trails, Penobscot River Trails, Lake George Regional Park, Quarry Road Trails, Fort Williams Park | 1–25 each; land trusts post monthly, winter is light |
+| Farms & outdoors | Pumpkin Vine Family Farm, Treworgy Orchards (fall), Mt. Abram, Carter's XC, Midcoast Rec Center, Bath YMCA, Apprenticeshop | Ski areas post weekly in season |
+| Music, dance, theater | Portland Stage, 317 Main, Bay Chamber, Belfast Flying Shoes, Maine State Music Theatre (summer), Portland Odyssey Club | 317 Main ~60 in 90 days |
+| Libraries (listed) | Belfast, Camden, Skidompha, Topsham, Curtis, Bangor, Portland, Auburn, Freeport, Patten Free, Blue Hill, Boothbay Harbor, Thompson Free (Google Calendar), Lewiston (city calendar, empty in Dec) | 30–380 each; weekly story times dominate |
+| Not listed places yet (leads only) | Libraries: South Portland, Scarborough, York, Rice (Kittery), Baxter (Gorham), Merrill (Yarmouth), Ellsworth, Gardiner, Jesup (Bar Harbor), Walker (Westbrook). Others: Aldermere Farm, Schoodic Institute, MOFGA, Franco Center, Johnson Hall, Bangor/Augusta/Lewiston rec, Brunswick Town Mall, South Portland city | Add the place before adding events |
+
+Town calendars: CivicPlus town sites (Bangor, Augusta, Lewiston, Brunswick, South Portland, Westbrook, Biddeford, Falmouth...)
+publish named iCal feeds; `--probe town.gov` lists them. Most are meetings; use only Recreation, Library or Events.
+
+## No feed: check by hand (monthly)
+
+★ = an important family source. Platform in brackets explains why there is no feed.
+
+| Source | Where to look | Notes |
+|---|---|---|
+| ★ Children's Museum & Theatre of Maine (Portland) | kitetails.org, events and theatre pages | [Blackbaud] Vacation-week programs, family shows |
+| ★ Maine Discovery Museum (Bangor) | mainediscoverymuseum.org/special-events and /daily-programs | [Wix] |
+| ★ Children's Discovery Museum (Augusta) | childrensdiscoverymuseum.org/programs | [Wix] |
+| ★ Maine State Museum (Augusta) | mainestatemuseum.org/explore/exhibits-and-events/ | Homeschool days, vacation week |
+| ★ Coastal Maine Botanical Gardens | mainegardens.org/classes-and-events/ | [Spektrix] Gardens Aglow (Nov–Dec), kids' programs |
+| ★ Pineland Farms | pinelandfarms.org/events/ and /education/family-programs/ | [EventON plugin; dates not exposed] |
+| ★ Wolfe's Neck Center | wolfesneck.org/calendar/ and /visit/events/ | |
+| ★ Gulf of Maine Research Institute | gmri.org/events/ | [Amilia] |
+| ★ Wells Reserve at Laudholm | wellsreserve.org/calendar | [Eventbrite] |
+| ★ Challenger: camps | astronaut.org/february-camp, /april-camps, /summer-camps | Camps are separate pages, outside the events feed |
+| ★ Maine state parks & Maine Wildlife Park | maine.gov/dacf/parks (events), maine.gov/ifw (Wildlife Park) | maine.gov blocks scripts; open in a browser |
+| ★ Acadia National Park | nps.gov/acad/planyourvisit/calendar.htm | Ranger programs (summer), Junior Ranger |
+| Friends of Acadia | friendsofacadia.org | [Blackbaud] |
+| Maine Mineral & Gem Museum (Bethel) | mainemineralmuseum.org | |
+| Penobscot Theatre (Bangor) | penobscottheatre.org | Blocks scripts; family shows, Homeschool Troupe |
+| Portland Ovations, Merrill Auditorium (PortTIX), Collins Center (Orono) | each site's season page | Family series a few times a year |
+| Portland Symphony (Kids Konzerts), Bangor Symphony | portlandsymphony.org, bangorsymphony.org | |
+| Maine State Ballet (Nutcracker, family shows) | mainestateballet.org | [Wix] |
+| Ski areas: Lost Valley, Camden Snow Bowl, Titcomb, Hermon, Pleasant Mountain, Sunday River, Sugarloaf | each site's events page | WinterKids days, torchlight, kids' races |
+| Lithgow (Augusta), Lewiston, Waterville libraries | lithgowlibrary.org, lplonline.org, watervillelibrary.org | No feed (Waterville uses Eventbrite) |
+| Topsham Public Library | topshamlibrary.org | Its "Events Calendar" feed went empty in Dec 2026; find where events moved |
+| Town recreation (MyRec / RecDesk sites) | e.g. bangorme.myrec.com, portlandmaine.gov rec | Vacation camps, holiday events; no public feeds |
+
+## Seasonal and annual (check each season)
+
+- **Winter:** WinterKids Family Days (winterkids.org), U.S. National Toboggan Championships (Camden, Feb), ice-fishing derbies, Maine Science Festival (Bangor, March; mainesciencefestival.org).
+- **Spring:** Maine Maple Sunday (mainemapleproducers.com, March), museum reopenings (May), Seashore Trolley (May 1).
+- **Summer:** Maine Lobster Festival, Acadia ranger programs, state park programs, Maine State Music Theatre.
+- **Fall:** Common Ground Country Fair (mofga.org, Sept), Fryeburg, Cumberland and Skowhegan fairs, orchards and corn mazes.
+
+## Do not use (wrong or hijacked domains)
+
+These look right but are not the organization, so never take facts from them:
+maineairmuseum.org (spam; real: maineairmuseum.com), creamaine.org (now a casino page), willowbrookmuseum.org (now an
+investment page), nordicheritagecenter.org (redirects to a slots site), visitbangormaine.com (parked domain),
+coastalchildrensmuseum.org and ecologyschool.org (dead Wix domains). The probe prints each page title; check it.
+
+## Aggregators (leads only, never a source of facts)
+
+Visit Portland, Bar Harbor Chamber, Visit Freeport, local newspaper calendars. Use them only to spot an organization
+missing from this map; then go to that organization's own site.

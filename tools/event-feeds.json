@@ -10,8 +10,9 @@
       {
         "at": "Hidden Valley Nature Center",
         "type": "squarespace",
-        "url": "https://midcoastconservancy.org/events",
-        "skip": "^(?!.*(hidden valley|hvnc))"
+        "url": "https://midcoastconservancy.org/events-list",
+        "only": "hidden valley|hvnc|jefferson",
+        "note": "Midcoast Conservancy runs several preserves; this keeps the Hidden Valley ones"
       },
       {
         "at": "Portland Museum of Art",
@@ -57,6 +58,521 @@
         "at": "Auburn Public Library",
         "type": "ical",
         "url": "https://www.auburnpubliclibrary.org/events/feed/ical"
+      },
+      {
+        "at": "Maine Maritime Museum",
+        "type": "squarespace",
+        "url": "https://mainemaritimemuseum.org/event"
+      },
+      {
+        "at": "Farnsworth Art Museum",
+        "type": "ical",
+        "url": "https://www.farnsworthmuseum.org/events-calendar/?ical=1"
+      },
+      {
+        "at": "Brick Store Museum",
+        "type": "ical",
+        "url": "https://www.brickstoremuseum.org/calendar/?ical=1"
+      },
+      {
+        "at": "Saco Museum",
+        "type": "ical",
+        "url": "https://dyersaco.librarycalendar.com/events/feed/ical",
+        "note": "Dyer Library and Saco Museum share one calendar; library events need a Dyer Library place"
+      },
+      {
+        "at": "Ogunquit Museum of American Art",
+        "type": "tribe",
+        "url": "https://ogunquitmuseum.org"
+      },
+      {
+        "at": "Owls Head Transportation Museum",
+        "type": "ical",
+        "url": "https://owlshead.org/new-events/?ical=1"
+      },
+      {
+        "at": "Pejepscot Museum & Research Center",
+        "type": "tribe",
+        "url": "https://pejepscothistorical.org"
+      },
+      {
+        "at": "Penobscot Marine Museum",
+        "type": "ical",
+        "url": "https://penobscotmarinemuseum.org/events-list/?ical=1"
+      },
+      {
+        "at": "Boothbay Railway Village",
+        "type": "ical",
+        "url": "https://railwayvillage.org/events/?ical=1"
+      },
+      {
+        "at": "Seal Cove Auto Museum",
+        "type": "ical",
+        "url": "https://sealcoveautomuseum.org/events/?ical=1"
+      },
+      {
+        "at": "Seashore Trolley Museum",
+        "type": "ical",
+        "url": "https://trolleymuseum.org/events/list/?ical=1"
+      },
+      {
+        "at": "Peary-MacMillan Arctic Museum",
+        "type": "ical",
+        "url": "https://calendar.bowdoin.edu/calendar/1.ics",
+        "only": "arctic museum|peary|macmillan",
+        "note": "Bowdoin's whole-college calendar"
+      },
+      {
+        "at": "Bowdoin College Museum of Art",
+        "type": "ical",
+        "url": "https://calendar.bowdoin.edu/calendar/1.ics",
+        "only": "museum of art",
+        "skip": "arctic"
+      },
+      {
+        "at": "Southworth Planetarium",
+        "type": "ical",
+        "url": "https://usm.maine.edu/calendar-of-events?ical=1",
+        "only": "planetarium|southworth"
+      },
+      {
+        "at": "Versant Power Astronomy Center",
+        "type": "ical",
+        "url": "https://umaine.edu/calendar/events/?ical=1",
+        "only": "astronomy|planetarium|star show|telescope"
+      },
+      {
+        "at": "Hudson Museum",
+        "type": "ical",
+        "url": "https://umaine.edu/calendar/events/?ical=1",
+        "only": "hudson museum"
+      },
+      {
+        "at": "4-H Science and Engineering Learning Center (Orono)",
+        "type": "ical",
+        "url": "https://extension.umaine.edu/events/list/?ical=1",
+        "only": "4-h|youth|kids|family",
+        "note": "Statewide Extension calendar; county 4-H events go to their county place"
+      },
+      {
+        "at": "Gilsland Farm Audubon Center",
+        "type": "jsonld",
+        "url": "https://maineaudubon.org/events",
+        "only": "gilsland|falmouth"
+      },
+      {
+        "at": "Fields Pond Audubon Center",
+        "type": "jsonld",
+        "url": "https://maineaudubon.org/events",
+        "only": "fields pond|holden"
+      },
+      {
+        "at": "Scarborough Marsh Audubon Center",
+        "type": "jsonld",
+        "url": "https://maineaudubon.org/events",
+        "only": "scarborough"
+      },
+      {
+        "at": "Merryspring Nature Center",
+        "type": "tribe",
+        "url": "https://merryspring.org"
+      },
+      {
+        "at": "Crystal Spring Farm",
+        "type": "ical",
+        "url": "https://www.btlt.org/all-events/?ical=1",
+        "note": "Brunswick-Topsham Land Trust, events at several preserves"
+      },
+      {
+        "at": "Salt Bay Farm",
+        "type": "ical",
+        "url": "https://www.coastalrivers.org/events/?ical=1",
+        "note": "Coastal Rivers, events at several preserves"
+      },
+      {
+        "at": "Black Brook Preserve",
+        "type": "squarespace",
+        "url": "https://prlt.org/events",
+        "note": "Presumpscot Regional Land Trust, events at several preserves"
+      },
+      {
+        "at": "Howard Hill Conservation Area",
+        "type": "squarespace",
+        "url": "https://tklt.org/upcomingevents",
+        "note": "Kennebec Land Trust, events at several properties"
+      },
+      {
+        "at": "Portland Trails public volunteer days",
+        "type": "tribe",
+        "url": "https://trails.org",
+        "note": "Portland Trails, events across the trail network"
+      },
+      {
+        "at": "Mt. Abram Ski Area",
+        "type": "ical",
+        "url": "https://www.mtabram.com/events/?ical=1"
+      },
+      {
+        "at": "Portland Stage",
+        "type": "ical",
+        "url": "https://www.portlandstage.org/events/photo/?ical=1"
+      },
+      {
+        "at": "Freeport Community Library",
+        "type": "ical",
+        "url": "https://freeportmaine.libcal.com/ical_subscribe.php?src=p&cid=12960"
+      },
+      {
+        "at": "Patten Free Library",
+        "type": "ical",
+        "url": "https://patten-lib.libcal.com/ical_subscribe.php?src=p&cid=19458"
+      },
+      {
+        "at": "Lewiston Public Library",
+        "type": "ical",
+        "url": "https://lewistonmaine.gov/common/modules/iCalendar/iCalendar.aspx?catID=33&feed=calendar",
+        "note": "City of Lewiston calendar; was empty Dec 2026, check lplonline.org by hand"
+      },
+      {
+        "at": "South Portland Public Library",
+        "type": "ical",
+        "url": "https://southportlandlibrary.com/events/?ical=1"
+      },
+      {
+        "at": "Scarborough Public Library",
+        "type": "ical",
+        "url": "https://scarboroughlibrary.libcal.com/ical_subscribe.php?src=p&cid=19666"
+      },
+      {
+        "at": "York Public Library",
+        "type": "ical",
+        "url": "https://yorkpl.librarycalendar.com/events/feed/ical"
+      },
+      {
+        "at": "Rice Public Library",
+        "type": "ical",
+        "url": "https://ricepl.librarycalendar.com/events/feed/ical"
+      },
+      {
+        "at": "Baxter Memorial Library",
+        "type": "ical",
+        "url": "https://baxterlibrary.org/events/?ical=1"
+      },
+      {
+        "at": "Merrill Memorial Library",
+        "type": "tribe",
+        "url": "https://yarmouthlibrary.org"
+      },
+      {
+        "at": "Ellsworth Public Library",
+        "type": "ical",
+        "url": "https://ellsworthlibrary.org/calendar/?ical=1"
+      },
+      {
+        "at": "Gardiner Public Library",
+        "type": "ical",
+        "url": "https://gardinerlibrary.libcal.com/ical_subscribe.php?src=p&cid=21138"
+      },
+      {
+        "at": "Jesup Memorial Library",
+        "type": "squarespace",
+        "url": "https://jesuplibrary.org/events"
+      },
+      {
+        "at": "Walker Memorial Library",
+        "type": "ical",
+        "url": "https://westbrookmaine.com/common/modules/iCalendar/iCalendar.aspx?catID=32&feed=calendar"
+      },
+      {
+        "at": "Aldermere Farm",
+        "type": "ical",
+        "url": "https://aldermere.org/events/?ical=1"
+      },
+      {
+        "at": "Schoodic Institute",
+        "type": "ical",
+        "url": "https://schoodicinstitute.org/events/list/?ical=1"
+      },
+      {
+        "at": "MOFGA (Common Ground Education Center)",
+        "type": "tribe",
+        "url": "https://mofga.org"
+      },
+      {
+        "at": "Franco Center",
+        "type": "ical",
+        "url": "https://francocenter.org/events/?ical=1"
+      },
+      {
+        "at": "Johnson Hall Performing Arts Center",
+        "type": "ical",
+        "url": "https://www.johnsonhall.org/events-archive/?ical=1"
+      },
+      {
+        "at": "Bangor Parks & Recreation",
+        "type": "ical",
+        "url": "https://bangormaine.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar"
+      },
+      {
+        "at": "Augusta Parks & Recreation",
+        "type": "ical",
+        "url": "https://augustamaine.gov/common/modules/iCalendar/iCalendar.aspx?catID=25&feed=calendar"
+      },
+      {
+        "at": "Lewiston Recreation",
+        "type": "ical",
+        "url": "https://lewistonmaine.gov/common/modules/iCalendar/iCalendar.aspx?catID=50&feed=calendar"
+      },
+      {
+        "at": "Brunswick Town Mall events",
+        "type": "ical",
+        "url": "https://brunswickme.gov/common/modules/iCalendar/iCalendar.aspx?catID=27&feed=calendar"
+      },
+      {
+        "at": "South Portland city events",
+        "type": "ical",
+        "url": "https://southportland.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
+      },
+      {
+        "at": "Wiscasset Old Jail",
+        "type": "ical",
+        "url": "https://www.lincolncountyhistory.org/events/?ical=1",
+        "note": "Lincoln County Historical Association (Old Jail and Pownalborough Court House)"
+      },
+      {
+        "at": "Old Fort Western",
+        "type": "tribe",
+        "url": "https://oldfortwestern.org"
+      },
+      {
+        "at": "Tate House Museum",
+        "type": "squarespace",
+        "url": "https://tatehouse.org/events"
+      },
+      {
+        "at": "Abbe Museum",
+        "type": "squarespace",
+        "url": "https://abbemuseum.org/events"
+      },
+      {
+        "at": "Fifth Maine Museum",
+        "type": "squarespace",
+        "url": "https://fifthmainemuseum.org/events"
+      },
+      {
+        "at": "Wilson Museum",
+        "type": "squarespace",
+        "url": "https://wilsonmuseum.org/events"
+      },
+      {
+        "at": "Somesville Museum & Gardens",
+        "type": "squarespace",
+        "url": "https://mdihistory.org/events",
+        "note": "Mount Desert Island Historical Society"
+      },
+      {
+        "at": "Dorr Museum of Natural History",
+        "type": "ical",
+        "url": "https://www.coa.edu/events/?ical=1",
+        "only": "dorr|museum|family|kids"
+      },
+      {
+        "at": "Zillman Art Museum",
+        "type": "tribe",
+        "url": "https://zam.umaine.edu"
+      },
+      {
+        "at": "Acadian Village",
+        "type": "squarespace",
+        "url": "https://acadianvillagemaine.org/upcoming-events"
+      },
+      {
+        "at": "Bangor Historical Society (Thomas A. Hill House)",
+        "type": "ical",
+        "url": "https://bangorhistoricalsociety.org/events/month/?ical=1"
+      },
+      {
+        "at": "Center for Maine Contemporary Art",
+        "type": "squarespace",
+        "url": "https://cmcanow.org/events-management"
+      },
+      {
+        "at": "Langlais Art Preserve",
+        "type": "squarespace",
+        "url": "https://langlaisartpreserve.org/programs-and-events"
+      },
+      {
+        "at": "Maine Young Birders Club",
+        "type": "squarespace",
+        "url": "https://maineyoungbirders.org/events"
+      },
+      {
+        "at": "Mid-Coast Audubon",
+        "type": "ical",
+        "url": "https://midcoast.maineaudubon.org/events/?ical=1"
+      },
+      {
+        "at": "Merrymeeting Audubon",
+        "type": "ical",
+        "url": "https://merrymeeting.maineaudubon.org/events/?ical=1"
+      },
+      {
+        "at": "Penobscot Valley Audubon",
+        "type": "ical",
+        "url": "https://pvc.maineaudubon.org/events/?ical=1"
+      },
+      {
+        "at": "York County Audubon",
+        "type": "ical",
+        "url": "https://www.yorkcountyaudubon.org/events/?ical=1"
+      },
+      {
+        "at": "Birdsacre (Stanwood Wildlife Sanctuary)",
+        "type": "squarespace",
+        "url": "https://birdsacre.com/onsite-programs"
+      },
+      {
+        "at": "Kennebec Estuary Land Trust events",
+        "type": "squarespace",
+        "url": "https://kennebecestuary.org/upcoming-events"
+      },
+      {
+        "at": "Porter Preserve",
+        "type": "ical",
+        "url": "https://bbrlt.org/events/?ical=1",
+        "note": "Boothbay Region Land Trust, events at several preserves"
+      },
+      {
+        "at": "Highland Farm Preserve",
+        "type": "ical",
+        "url": "https://www.yorklandtrust.org/events/?ical=1",
+        "note": "York Land Trust, events at several preserves"
+      },
+      {
+        "at": "Alewive Woods Preserve",
+        "type": "ical",
+        "url": "https://kennebunklandtrust.org/calendar/?ical=1",
+        "note": "Kennebunk Land Trust, events at several preserves"
+      },
+      {
+        "at": "Fuller Farm Preserve",
+        "type": "ical",
+        "url": "https://scarboroughlandtrust.org/events/?ical=1",
+        "note": "Scarborough Land Trust, events at several preserves"
+      },
+      {
+        "at": "Hadlock Community Forest",
+        "type": "squarespace",
+        "url": "https://falmouthlandtrust.org/events",
+        "note": "Falmouth Land Trust, events at several properties"
+      },
+      {
+        "at": "Beech Hill Preserve",
+        "type": "ical",
+        "url": "https://www.coastalmountains.org/events/?ical=1",
+        "note": "Coastal Mountains Land Trust, events at several preserves"
+      },
+      {
+        "at": "Florida Lake",
+        "type": "squarespace",
+        "url": "https://freeportconservationtrust.org/eventscalendar",
+        "note": "Freeport Conservation Trust"
+      },
+      {
+        "at": "French Mountain Trail",
+        "type": "tribe",
+        "url": "https://7lakesalliance.org",
+        "note": "7 Lakes Alliance, events at several properties"
+      },
+      {
+        "at": "Lake George Regional Park",
+        "type": "ical",
+        "url": "https://lakegeorgepark.org/events/?ical=1"
+      },
+      {
+        "at": "Penobscot River Trails",
+        "type": "tribe",
+        "url": "https://penobscotrivertrails.org"
+      },
+      {
+        "at": "Quarry Road Trails",
+        "type": "squarespace",
+        "url": "https://quarryroad.org/events-calendar"
+      },
+      {
+        "at": "Fort Williams Park",
+        "type": "tribe",
+        "url": "https://fortwilliams.org"
+      },
+      {
+        "at": "Pumpkin Vine Family Farm",
+        "type": "tribe",
+        "url": "https://pumpkinvinefamilyfarm.com"
+      },
+      {
+        "at": "Treworgy Family Orchards",
+        "type": "squarespace",
+        "url": "https://treworgyorchards.com/events"
+      },
+      {
+        "at": "Carter's XC Ski Center",
+        "type": "squarespace",
+        "url": "https://cartersxcski.com/events"
+      },
+      {
+        "at": "Midcoast Recreation Center",
+        "type": "squarespace",
+        "url": "https://midcoastrec.org/events"
+      },
+      {
+        "at": "Bath Area Family YMCA",
+        "type": "ical",
+        "url": "https://bathymca.org/events/?ical=1"
+      },
+      {
+        "at": "The Apprenticeshop (youth boatbuilding)",
+        "type": "squarespace",
+        "url": "https://apprenticeshop.org/calendar-1"
+      },
+      {
+        "at": "Belfast Flying Shoes First Friday Dances",
+        "type": "ical",
+        "url": "https://belfastflyingshoes.org/events/?ical=1"
+      },
+      {
+        "at": "317 Main Community Music Center",
+        "type": "squarespace",
+        "url": "https://317main.org/events"
+      },
+      {
+        "at": "Bay Chamber Music School",
+        "type": "squarespace",
+        "url": "https://baychamber.org/calendar"
+      },
+      {
+        "at": "Maine State Music Theatre",
+        "type": "tribe",
+        "url": "https://msmt.org"
+      },
+      {
+        "at": "Portland Odyssey Club (Odyssey of the Mind)",
+        "type": "squarespace",
+        "url": "https://portlandmaineodyssey.org/events-1"
+      },
+      {
+        "at": "Blue Hill Public Library",
+        "type": "ical",
+        "url": "https://bhpl.libcal.com/ical_subscribe.php?src=p&cid=13598"
+      },
+      {
+        "at": "Boothbay Harbor Memorial Library",
+        "type": "ical",
+        "url": "https://bbhlibrary.org/events/?ical=1"
+      },
+      {
+        "at": "Thompson Free Library (Homeschool Drop-in)",
+        "type": "ical",
+        "url": "https://calendar.google.com/calendar/ical/iqvvdcqql4phmfbt09rbu3b6a4%40group.calendar.google.com/public/basic.ics"
       }
     ]
   },
