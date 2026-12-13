@@ -87,3 +87,12 @@ coastalchildrensmuseum.org and ecologyschool.org (dead Wix domains). Out-of-stat
 
 Visit Portland, Bar Harbor Chamber, Visit Freeport, local newspaper calendars. Use them only to spot an organization
 missing from this map; then go to that organization's own site.
+
+## Markets and venues (added Dec 2026)
+Markets are their own kind of place (`ty:"market"`, the Markets chip). Most 2027 seasons were not posted when they were added: recheck the summer markets in March–April and set dates, and the winter markets each November.
+- **In the scanner:** Cross Insurance Arena (rss, touring family shows only), Augusta Civic Center (squarespace, family shows only).
+- **By hand, monthly:** Cross Insurance Center, Bangor (crossinsurancecenter.com/events; no feed; the Anah Shrine Circus usually plays here in late April, 2027 dates not out yet), Merrill Auditorium (porttix.com/whats-on-search/?genre=family), Collins Center for the Arts (collinscenterforthearts.com/events), Waterville Opera House (watervillecreates.org/operahouse/events/), Camden Opera House, Ogunquit Playhouse (2027 titles usually announced mid-January).
+- **Fairs:** each fairground's own site posts dates and prices in spring or summer. The state's agricultural fair license list gives 2027 dates earlier (Fryeburg, Topsham, Oxford, Union, Waterford, Pittston), but add a fair as an event only from the fair's own site.
+- **Facebook-only or unreachable markets (check by hand):** Bangor European Market, Bath winter market, Rockland (farmers' and makers'), Ellsworth, South Portland, Scarborough, Farmington and Wilton, Bethel, Bridgton, Presque Isle, Belgrade Lakes, Gorham winter market, Hampden, Greenwood, Dover Cove, Blue Hill winter market, United Farmers' Market (Belfast), Harraseeket Grange (Freeport).
+- **Not yet researched:** Topsham, Hallowell, Gardiner, Biddeford, York (summer), Cape Elizabeth, Caribou; Wayne (left out: no exact location); the Gracie, The Grand (Ellsworth) and Lincoln Theater.
+- Use rss feeds only where items carry `ev:startdate`; `--probe` finds them.

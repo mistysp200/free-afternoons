@@ -563,6 +563,20 @@
         "at": "Thompson Free Library (Homeschool Drop-in)",
         "type": "ical",
         "url": "https://calendar.google.com/calendar/ical/iqvvdcqql4phmfbt09rbu3b6a4%40group.calendar.google.com/public/basic.ics"
+      },
+      {
+        "at": "Cross Insurance Arena",
+        "type": "rss",
+        "url": "https://www.crossarenaportland.com/events/rss",
+        "only": "circus|disney on ice|on ice|monster|paw patrol|family|kids|sesame|bluey|cirque|magic|dinosaur|globetrotters|marvel|ice show|puppet|shrine",
+        "note": "Carbonhouse site: RSS with event dates. Mixes Mariners hockey, concerts and WWE, so only touring family shows pass."
+      },
+      {
+        "at": "Augusta Civic Center",
+        "type": "squarespace",
+        "url": "https://www.augustaciviccenter.org/events",
+        "only": "circus|disney on ice|on ice|monster|paw patrol|family|kids|sesame|bluey|cirque|magic|dinosaur|globetrotters|marvel|ice show|puppet|shrine",
+        "note": "Squarespace events: mostly conferences, trade shows and craft fairs, so only family shows pass."
       }
     ]
   },
@@ -596,6 +610,14 @@
         "at": "Alberta Aviation Museum",
         "type": "tribe",
         "url": "https://albertaaviationmuseum.com"
+      },
+      {
+        "at": "Cow Palace (Olds Regional Exhibition)",
+        "type": "tribe",
+        "url": "https://oldsregionalexhibition.com",
+        "only": "market|rodeo|fair|family|kids|circus|show|festival|classic",
+        "skip": "sale|bull|heifer|charolais|angus|happy hour|beer",
+        "note": "Mostly livestock sales and horse shows; keep markets, rodeos and family events only. Also offers .ics export (post_type=tribe_events)."
       }
     ]
   },
@@ -693,6 +715,13 @@
         "type": "tribe",
         "url": "https://seepassaiccounty.org",
         "skip": "WP Presents|Shea|Artist Talk|PCAC|Rea House|Waistcoat"
+      },
+      {
+        "at": "bergenPAC",
+        "type": "rss",
+        "url": "https://www.bergenpac.org/events/rss",
+        "only": "family|blippi|dinosaur|dino|harold|purple crayon|kids|jr\\.|disney|ballet|circus|cirque|magic|paw patrol|bluey|family|puppet|pete the cat|dog man|sesame",
+        "note": "Carbonhouse site: RSS with event dates (UTC). Mostly concerts and comedy; ev:type \"Family\" passes the only regex."
       }
     ]
   }

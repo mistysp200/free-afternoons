@@ -206,3 +206,10 @@ Scanner types for **BiblioCommons** (Red Deer and Edmonton public libraries) and
 - Canmore Nordic Centre: only races; Banff SnowDays covers the mountain-parks family events.
 - Muttart / Valley Zoo Family Day 2027: edmonton.ca Family Day page still shows 2026.
 - Confluence "Elf (2003) | Season's Screenings" Dec 13 2 pm at Burnswest Theatre: price and venue relationship unclear; not added.
+
+## Markets and venues (added Dec 2026)
+Markets are their own kind of place (`ty:"market"`, the Markets chip). Recheck summer markets in April for 2027 dates; Sylvan Lake's one-day winter market (Feb) in January.
+- **In the scanner:** Cow Palace, Olds Regional Exhibition (tribe; mostly livestock sales, so only/skip regexes keep markets, rodeos and family events).
+- **By hand:** Westerner Park calendar (Westerner Days 2027 dates not out yet), Southern and Northern Alberta Jubilee Auditoriums.
+- **Facebook-only:** The Market at Red Deer, Rocky Mountain House, Wetaskiwin, Ponoka (Christmas markets, Market on Main), Crossfield.
+- **Not yet added:** Millarville (left out: no exact location, and far), Innisfail, Airdrie, Drumheller, Edmonton markets (Bountiful, Downtown, 124 Grand, City list), Salisbury (Sherwood Park), Camrose's Rose City and Mirror Lake markets, Calgary community markets (Bearspaw, Cambrian Heights, Cranston, Dalhousie, Haysboro), Strathmore; BMO Centre / Stampede Park, Edmonton EXPO Centre, and the Camrose, Ponoka, Stettler, Wetaskiwin, Rocky Mountain House and Drumheller grounds; Stampede and K-Days 2027 dates.
