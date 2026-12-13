@@ -39,6 +39,8 @@ reddeer/places.js (83) `reddeer-townparks.json`; nnj/places.js (4) `nnj-townpark
 Files (a cloud dry run added all 56 on top of steps 1 and 1b): places.js `washington-places.json` (33), `breweries-maine.json` (7),
 `gear-maine.json` (7), `thin-maine-places.json` (58: Lewiston-Auburn, York County, Skowhegan, Madison, Oxford County); reddeer/places.js
 `breweries-reddeer.json` (2), `gear-reddeer.json` (5); nnj/places.js `gear-nnj.json` (2), `breweries-nnj.json` (6), `nnj-townparks-2.json` (59).
+Pass 4: places.js `peninsulas-places.json` (48, Lincoln and Sagadahoc land trust preserves, libraries, town parks) and
+`kennebec-aroostook-places.json` (26); reddeer/places.js `minigolf-reddeer.json` (6); nnj/places.js `minigolf-nnj.json` (5).
 A cloud dry run added all of them with no errors.
 - Ryan's limit: "keep the commercial listings very, very tight and only vetted, real family places." Each brewery's own site says kids
   are welcome (exact wording and URL in `breweries-report.md`); age or time limits go first in `tip`.
@@ -46,6 +48,11 @@ A cloud dry run added all of them with no errors.
   Ricker Hill's cider shop may sit better inside a farm listing. Krogh's (Sparta) is a brewpub kept for its kids' menu; drop it if it reads as a restaurant.
 - Residents-only swim spots (Bicentennial Nature Park, Stonybrook Swim Club, Mount Hope Pond, James Roe pool, Mountain Lakes beaches): say so
   first in `ct`, or drop them if they read as clutter.
+- Another research branch, `research/outdoor-maine-coast`, sweeps Maine's coastal counties. Merge whichever lands second with care:
+  add-places.js refuses exact-name duplicates, but check near-duplicates (same preserve, different name) by town.
+- Skip the Nylander Museum (Caribou says it's closed until further notice). Morris Farm (Wiscasset) was left out: its old domain now
+  shows a casino page and the farm has new private owners. WinSport Mini Golf can merge into the existing WinSport card.
+- Existing cards to tag `pavilion`: Collins Pond Park, Caribou (caribourec.org/?page_id=13); Riverside Park, Fort Kent (fortkent.org/recreation).
 - Pavilions to tag `pavilion` (`_party` in the records): 5 in `nnj-townparks-2.json`, 4 in `thin-maine-places.json`.
 - `thin-maine-report.md` has updates for existing cards: Lake Grove Park (Auburn) lends free canoes, kayaks and pedal boats; Kennedy Park
   (Lewiston) has an outdoor pool.
@@ -74,13 +81,13 @@ listed places exactly), a card `line`, `who`, `how`, `dates`, `src`.
   only if the program itself is ongoing (e.g. Slugger's Reading Challenge returns each summer).
 
 ## 2b. Birthday parties and pavilions (Ryan asked for this)
-Files: `party-tags-A.json`, `party-tags-B.json`, `party-tags-C.json` (records: region, n, party hosts|pavilion|both, line, url), `_party`/`_party_url` on
+Files: `party-tags-A.json` to `party-tags-D.json` (records: region, n, party hosts|pavilion|both, line, url), `_party`/`_party_url` on
 `minigolf-places.json` records, and `pavilion-systems.md` (which park agencies rent shelters, and how).
 - Add two `f` flags, `party` (the place hosts birthday parties) and `pavilion` (a shelter or pavilion can be reserved), and a field
   `pty` = `[line, url]` shown in the detail view ("Birthday party packages from $249" / "Picnic pavilion you can reserve").
 - Add a "Birthday parties" filter chip that shows both, with the card saying which: "Hosts parties" or "Pavilion rental".
 - Only tag from these files; they are all from each place's own site (some from an own-site search result; `_note` says so: open the page once).
-- Tagging is partial: 124 places checked of about 700 candidates (109 tagged; many `party-tags-C` records rest on a menu link to the
+- Tagging is partial: 196 places checked of about 700 candidates (146 tagged; many `party-tags-C` records rest on a menu link to the
   party page, which `_note` says: open it once) (`party-candidates.txt`, not-reached lists in `party-tags-A.md` and `-B.md`).
   The next cloud pass continues it; the PC session applies what exists.
 
@@ -92,10 +99,13 @@ each kind from tools/place-types.md, how many places, and what's still to check.
 `node tools/check.js`. Ryan asked for this work, so publish to main once it says All clear, then tell him what went live
 (counts per site, and the deal line on a sample card). Spot-check an indoor play place and a deal line on a phone.
 
-## Still to research (third pass, cloud)
+## Still to research (cloud)
+Ryan's ask: every county on all three sites, town by town, for parks and outdoor spots. Queue: Maine inland counties (Androscoggin,
+Oxford, Franklin, Kennebec, Somerset, Piscataquis, Penobscot, Aroostook), then Central Alberta, then North Jersey. Coastal Maine is on
+`research/outdoor-maine-coast`. Keep `COVERAGE.md` current per county.
 All passes ran into the shared search and fetch limits. The `*-report.md` files list the kinds and towns not reached. Also left:
 mini golf in Alberta and North Jersey (`minigolf-report.md`), 20 places named in listings (`named-shortlist.md`, incl. Statue of Liberty /
-Ellis Island for NNJ), party tags for ~590 places (resume from `party-tags-C.md`, "Not reached"), mini golf and Kennebec/Aroostook leads in `fill4-report.md`, pavilion pages for Alberta Parks, Parks Canada, Edmonton, Red Deer and Maine towns. Earlier list:
+Ellis Island for NNJ), party tags for ~510 places (resume from `party-tags-D.md`, "Not reached"), leads in `fill4-report.md` and `peninsulas-report.md`, pavilion pages for Alberta Parks, Parks Canada, Edmonton, Red Deer and Maine towns. Earlier list:
 Maine candlepin bowling, rinks, climbing, mini golf, horseback, Lewiston/Augusta/Waterville fun centers; Alberta Calgary and Edmonton
 arcades, escape rooms, go-karts, library passes, team reading programs; North Jersey rinks, ski hills, farms, playgrounds, go-karts,
 ropes courses, Mountain Creek and American Dream deals.

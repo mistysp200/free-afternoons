@@ -1,0 +1,563 @@
+# Party tags D (checked 2026-12-13)
+
+Continues party-tags-C.md (and party-tags-B.md's list). Records in party-tags-D.json: 37 (hosts 36, pavilion 0, both 1).
+Checked with no party or pavilion offer found: 35. Not reached: 147 from list A and 364 from list B.
+
+Method: fetched each place's own homepage (or the listed site page) and followed the party or rental link it named; a site: search only when the homepage showed nothing. Most records come from a homepage or menu link, not a read of the party page itself; those say so in _note.
+This pass used the full fetch budget (80 WebFetch) and 3 WebSearch calls. It covered list A from Lorrimer Sanctuary through Hardy Boat Puffin & Seal Cruises, including the four places and six libraries party-tags-C skipped. List B was not started. The Bronx Zoo record cites a birthday page found by a site: search; its in-person format is worth a recheck. Thomas College Ice Vault refused the fetch and is listed under none with that note; recheck by hand.
+
+## Checked, no party or pavilion offer found
+
+- nnj | Kinnelon Public Library | homepage fetched: meeting rooms and patio only, no party or pavilion offer
+- nnj | Butler Public Library | homepage fetched: no party or rental offer
+- nnj | Pequannock Township Public Library | homepage fetched: meeting room only, no party offer
+- nnj | Montville Township Public Library | homepage fetched: meeting and exhibit spaces only, no party offer
+- nnj | Denville Free Public Library | homepage fetched: no party or rental offer
+- nnj | Wayne Public Library | homepage fetched: meeting room reservations only, no party offer
+- nnj | Mountain Creek Snow Tubing | page fetched: private and semi-private tubing group sessions and banquets, no birthday party or pavilion offer stated
+- nnj | The Land of Make Believe | homepage and Group Trips page fetched: free picnic area and group lunch specials, no party or pavilion reservation
+- nnj | Ice Vault Arena | homepage fetched: no party offer seen
+- maine | Maine Wildlife Park | page fetched: no party or reservable picnic shelter mentioned
+- maine | Sabattus Disc Golf (Owl course) | homepage fetched: group outings and events only, no birthday or pavilion offer stated
+- maine | Brunswick Mall Ice Rink | Winter Activities page fetched: rink status only, no party or shelter reservation
+- maine | Goddard's Pond | page fetched: no party or shelter reservation mentioned
+- maine | Lishness Hockey Rink | facility page fetched: public rink, not shown as reservable, no party or shelter
+- maine | Orland H. Blake Skating Pond | page fetched: no party or shelter offer (a general Rentals page exists, not checked)
+- maine | Thomas College Ice Vault | homepage refused by the site's robots rule and a site: search found nothing on its domain; recheck by hand
+- maine | Midcoast Fencing | homepage fetched: memberships and courses only, no party offer
+- maine | Lost Valley Ski Area | homepage fetched: private functions and weddings only, no birthday offer stated
+- maine | Black Mountain of Maine | homepage fetched: private functions and whole-mountain rental only, no birthday or pavilion offer stated
+- maine | Mt. Abram Ski Area | homepage fetched: rent-the-mountain page only, no birthday offer stated
+- maine | Camden Snow Bowl | homepage fetched: no party or lodge rental offer (Events page not checked)
+- maine | Titcomb Mountain | homepage fetched: no party or lodge rental offer
+- maine | Pleasant Mountain | homepage fetched: no party offer
+- maine | Sunday River | homepage fetched: no kids party offer
+- maine | Quarry Road Trails | homepage fetched: general event hosting page only, no birthday or reservable shelter offer stated (Facilities page not checked)
+- maine | Harris Farm XC Ski Center | homepage fetched: no party or pavilion offer
+- maine | Carter's XC Ski Center | homepage fetched: group events for co-workers or clubs by phone and cabins, no birthday or pavilion offer
+- maine | Dolphin Mini Golf | homepage fetched: no party or picnic area offer (closed until May 2027)
+- maine | Peace Ridge Sanctuary | homepage fetched: special events and private group tours only, no party or pavilion offer
+- maine | York's Wild Kingdom | homepage and Group Rates page fetched: picnic area is first come, first served; no birthday offer seen (site: search found nothing)
+- maine | Craig Brook National Fish Hatchery | page fetched: free first-come picnic areas, no reservations or parties
+- maine | Maine State Society for the Protection of Animals | homepage fetched: visits by reservation only, no party or pavilion offer
+- maine | Lulu Lobster Boat Ride | homepage fetched: public tours only, no party or charter offer
+- maine | Cap'n Fish's Cruises | homepage fetched: private and event charters, but no birthday party offer stated
+- maine | Hardy Boat Puffin & Seal Cruises | homepage fetched: private charters, but no birthday party offer stated
+
+## Not reached (in list order; resume from the top)
+
+### From party-tags-A.md (format: region | name | town | type | site)
+- maine | Sawyer Arena | Bangor | skate | bangormaine.gov/676
+- maine | William B. Troubh Ice Arena | Portland | skate | portlandme.myrec.com/info/activities/program_details.aspx?ProgramID=29836
+- maine | Lee Twombly Pond (Family Ice Center) | Falmouth | skate | familyice.org/programs/public-skating/
+- maine | USM Ice Arena | Gorham | skate | usm.maine.edu/ice-arena/hours
+- maine | Penobscot Ice Arena | Brewer | skate | penobscoticearena.com/public-ice-events/public-skate/
+- maine | Rollodrome | Auburn | rec | rollodrome.com
+- maine | Urban Air Trampoline & Adventure Park | South Portland | rec | urbanair.com/maine-south-portland/
+- maine | Penobscot Bay YMCA | Rockport | rec | penbayymca.org
+- maine | Skowhegan Community Center (Homeschool Meet & Greet) | Skowhegan | rec | skowheganme.myrec.com/info/activities/program_details.aspx?ProgramID=29954
+- maine | Maine Academy of Gymnastics | Westbrook | rec | maineacademy.com/open-gym/
+- maine | Maine Solar System Model | Presque Isle | rec | mainesolarsystem.com
+- maine | Fort Kent Outdoor Center | Fort Kent | rec | fortkentoc.org
+- maine | Penobscot River Trails | Grindstone (near Medway) | rec | penobscotrivertrails.org
+- maine | Rangeley Lakes Trails Center | Rangeley | rec | rangeleylakestrailscenter.org
+- maine | Brunswick Rec Center & MARC | Brunswick | rec | brunswickme.gov/660/Brunswick-Rec-Center
+- maine | Buker Community Center | Augusta | rec | augustamaine.gov
+- reddeer | Bower Ponds skating pond | Red Deer | skate | reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/
+- reddeer | Setters Place Ice Oval (Great Chief Park) | Red Deer | skate | reddeer.ca/recreation-and-culture/recreation/recreation-facilities/setters-place-at-great-chief-park/
+- reddeer | Heritage Ranch sleigh, wagon & pony rides | Red Deer | rec | heritageranchreddeer.ca/ride/
+- reddeer | City Hall Park | Red Deer | rec | reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/multi-use-trails-and-parks/city-hall-park/
+- reddeer | Collicutt Centre climbing walls | Red Deer | rec | reddeer.ca/recreation-and-culture/recreation/recreation-facilities/collicutt-centre/collicutt-amenities/collicutt-climbing-and-bouldering/
+- reddeer | Servus Arena free skate | Red Deer | skate | reddeer.ca/recreation-and-culture/recreation/recreation-facilities/servus-arena/servus-free-skate/
+- reddeer | Canyon Ski Resort | Red Deer County | rec | canyonski.ca
+- reddeer | Lacombe Public Skating (Gary Moe Auto Group Sportsplex) | Lacombe | skate | lacombe.ca/159/Public-Skating
+- reddeer | Mirror Lake Outdoor Skating | Camrose | skate | tourismcamrose.com/winter-activities
+- reddeer | Skating on Sylvan Lake | Sylvan Lake | skate | experiencesylvanlake.ca
+- reddeer | Medicine River Wildlife Centre | Spruce View | rec | medicineriverwildlifecentre.ca
+- reddeer | Rocky Regional Recreation Centre (public skating) | Rocky Mountain House | skate | rockymtnhouse.com/p/recreation-centre
+- reddeer | Rocky Mountain House outdoor oval & rink | Rocky Mountain House | skate | rockymtnhouse.com/p/parks-playgrounds-and-facilities
+- reddeer | Sundre Arena (public skating) | Sundre | skate | sundre.com/p/arena
+- reddeer | World's Largest Dinosaur | Drumheller | rec | worldslargestdinosaur.com
+- reddeer | Discovery Wildlife Park | Innisfail | rec | discoverywildlifepark.com
+- reddeer | Innisfail Twin Arena – Public Skating | Innisfail | skate | innisfail.ca/arenas-outdoor-skating/
+- reddeer | Innisfail Outdoor Rinks | Innisfail | skate | innisfail.ca/arenas-outdoor-skating/
+- reddeer | Penhold Regional Multiplex – Public Skating | Penhold | skate | townofpenhold.ca/p/arena
+- reddeer | Olds Sportsplex – Public Skating | Olds | skate | olds.ca/recreation-culture-events/sportsplex-and-skating/
+- reddeer | Centennial Park Outdoor Rink | Olds | skate | olds.ca/recreation-culture-events/sportsplex-and-skating/outdoor-ice-rinks/
+- reddeer | Wilder Institute/Calgary Zoo | Calgary | rec | calgaryzoo.com
+- reddeer | Edmonton Valley Zoo | Edmonton | rec | edmonton.ca/attractions_events/edmonton-valley-zoo
+- reddeer | Alberta Prairie Railway Excursions | Stettler | rec | absteamtrain.com
+- reddeer | Victoria Park Disc Golf | Red Deer | rec | reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/disc-golf-sites/
+- reddeer | Sylvan Lake Disc Golf Course | Sylvan Lake | rec | sylvanlake.ca/explore-sylvan/parks-playgrounds-and-trails
+- reddeer | Hartman Green Disc Golf | Olds | rec | olds.ca/HartmanGreen
+- reddeer | Riverside Rotary Park Disc Golf | Ponoka | rec | ponoka.ca/p/disc-golf-course
+- reddeer | Millennium Place | Sherwood Park | rec | www.strathcona.ca/recreation-events/recreation-centres/millennium-place
+- maine | Crystal Spring Farm | Brunswick | farm | btlt.org/trails-crystal-spring-farm
+- maine | Viles Arboretum | Augusta | farm | vilesarboretum.org
+- maine | Wolfe's Neck Center | Freeport | farm | wolfesneck.org/visit
+- maine | Range Pond State Park | Poland | swim | maine.gov/rangepond
+- maine | Coastal Maine Botanical Gardens | Boothbay | farm | mainegardens.org
+- maine | Pineland Farms | New Gloucester | farm | pinelandfarms.org
+- maine | Coffin Pond | Brunswick | play | brunswickme.gov/Facilities/Facility/Details/Coffin-Pond-Recreation-Area-1
+- maine | Deering Oaks Park Playground | Portland | play | portlandmaine.gov/1218/5475/Deering-Oaks-Park
+- maine | Fort Williams Park | Cape Elizabeth | play | fortwilliams.org
+- maine | White's Beach & Campground | Brunswick | swim | whitesbeachandcampground.com
+- maine | Swan Lake State Park | Swanville | swim | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=24
+- maine | Lake St. George State Park | Liberty | swim | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=27
+- maine | Damariscotta Lake State Park | Jefferson | swim | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=5
+- maine | Peaks-Kenny State Park | Dover-Foxcroft | swim | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=20
+- maine | Echo Lake Beach (Acadia) | Mount Desert Island | swim | nps.gov/acad
+- maine | Smiling Hill Farm Barnyard | Westbrook | farm | smilinghill.com/barnyard/
+- maine | Pumpkin Vine Family Farm | Somerville | farm | pumpkinvinefamilyfarm.com
+- maine | Goldfish Swim School Portland | Portland | swim | goldfishswimschool.com/portland
+- maine | Smiling Hill Farm | Westbrook | farm | smilinghill.com
+- maine | Treworgy Family Orchards | Levant | farm | treworgyorchards.com
+- maine | Wiscasset Community Center | Wiscasset | swim | wiscassetme.myrec.com
+- maine | Lewiston Memorial Armory (Tot Time Open Gym) | Lewiston | play | lewistonme.myrec.com/info/activities/program_details.aspx?ProgramID=30018
+- maine | Children's Museum of Aroostook County | Caribou | play | childrensmuseumaroostook.com
+- maine | Lake George Regional Park | Canaan | swim | lakegeorgepark.org
+- maine | Winslow Park | Freeport | play | freeportmaine.com/245/Winslow-Park-Campground
+- maine | Step Falls | Newry | swim | mahoosuc.org/step-falls
+- maine | Barrett's Cove Beach | Camden | swim | camdenparksandrec.com/beaches/
+- maine | Willard Beach | South Portland | swim | southportland.gov/529/Willard-Beach-Waterfront
+- maine | Pemaquid Beach Park | Bristol | swim | bristolmaine.org/305/Pemaquid-Beach-Park
+- maine | The Swimming Hole at Bristol Mills | Bristol | swim | bristolmaine.org/303/The-Swimming-Hole
+- maine | Lake Grove Park | Auburn | swim | auburnmaine.gov/departments/parks/lake_grove_park.php
+- maine | Woodbury Pond Park | Litchfield | swim | litchfieldmaine.org/outdoors/woodbury-pond-park/
+- maine | Stover's Point Preserve | Harpswell | swim | hhltmaine.org/get-outdoors/stovers-point-preserve/
+- maine | Lake Wood | Bar Harbor | swim | nps.gov/thingstodo/swim-lake-wood.htm
+- maine | Rangeley Lake State Park | Rangeley | swim | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=25
+- maine | Lily Bay State Park | Greenville | swim | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=17
+- maine | Peacock Beach | Richmond | swim | richmondmaine.com/peacockbeach
+- maine | Schoodic Beach at Donnell Pond | Franklin | swim | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=48
+- maine | Tassel Top Park | Raymond | swim | tasseltoppark.com
+- maine | Matthew Townsend Parker Memorial Skatepark | Bowdoinham | play | bowdoinham.com
+- maine | South Portland Skatepark | South Portland | play | southportland.gov/Facilities/Facility/Details/-39
+- maine | Portland Skatepark (Dougherty Field) | Portland | play | portlandmaine.gov/portland-skatepark
+- maine | Payson Park Playground & Splash Pad | Portland | play | portlandmaine.gov/payson-park
+- maine | Riverton Trolley Bike Park | Portland | play | portlandmaine.gov/riverton-trolley-bike-park
+- maine | Riverside Bicentennial Park splash pad & playground | Presque Isle | play | pirec.org/facilities-and-parks/riverside-bicentennial-park.html
+- maine | Knowlton Park splash pad & playground | Ellsworth | play | ellsworthmaine.gov/?p=993
+- maine | Belfast City Park | Belfast | play | cityofbelfast.org/Facilities/Facility/Details/Belfast-City-Park-1
+- maine | Camden Skate Park | Camden | play | camdenmaine.gov/departments/parks___recreation/skate_park.php
+- maine | Bath Skatepark (indoor) | Bath | play | mycbathskatepark.com
+- maine | Kennedy Park skate park & splash pad | Lewiston | play | lewistonme.myrec.com/info/facilities/details.aspx?FacilityID=14702
+- maine | Williams Park & Skate Park | Augusta | play | augustamaine.gov/224/Parks
+- maine | Bangor Skate Park (Hayford Park) | Bangor | play | bangorme.myrec.com/info/facilities/details.aspx?FacilityID=8702
+- maine | Clifford Park | Biddeford | play | biddefordme.myrec.com/info/facilities/details.aspx?FacilityID=12697
+- maine | Rotary Park (Biddeford) | Biddeford | play | biddefordme.myrec.com/info/facilities/details.aspx?FacilityID=12684
+- maine | Kineowatha Park | Wilton | play | wiltonmaine.gov/departments/parks-recreation/
+- maine | Fort Foster Park | Kittery Point | play | kitteryme.gov/272/Fort-Foster-Park
+- maine | Bug Light Park | South Portland | play | southportland.org/Facilities/Facility/Details/Bug-Light-Park-12
+- maine | Rockport Marine Park | Rockport | play | rockportmaine.gov/index.asp?SEC=D2EBD47F-F620-4FA1-A131-EFB42CD772C3
+- maine | Coburn Park | Skowhegan | play | skowhegan.org/DocumentCenter/View/20
+- maine | Cascade Park | Bangor | play | bangormaine.gov/facilities/facility/details/cascadepark-58
+- maine | Waterfront Park (Bangor) | Bangor | play | bangormaine.gov/facilities/facility/details/waterfrontpark-43
+- maine | Collins Pond Park | Caribou | play | caribourec.org/?page_id=13
+- maine | Riverside Park (Fort Kent) | Fort Kent | play | fortkent.org/recreation
+- maine | Mantle Lake Park | Presque Isle | play | pirec.org/facilities-and-parks/mantle-lake-park
+- maine | Reiche Community Pool (Hap Frank Pool) | Portland | swim | portlandme.myrec.com/info/facilities/details.aspx?ActivityID=147875
+- maine | South Portland Community Center Pool | South Portland | swim | southportland.gov/567/Aquatics-Programs
+- maine | Richards Community Pool | Cape Elizabeth | swim | www.capecommunityservices.org/departments/richards-community-pool
+- maine | Greater Portland Branch YMCA | Portland | swim | www.ymcaofsouthernmaine.org/poolschedules
+- maine | Y Health Club & Spa (YMCA of Auburn-Lewiston) | Lewiston | swim | alymca.org/locations/hcs
+- maine | Kennebec Valley YMCA | Augusta | swim | kvymca.org/pools
+- maine | Bangor Region YMCA | Bangor | swim | bangory.org/open-swim
+- maine | Down East Family YMCA, Wiggins Center | Ellsworth | swim | www.defymca.org/programs/aquatics-programs/pool-facilities-rules
+- maine | Down East Family YMCA, Lawrence Center | Blue Hill | swim | www.defymca.org/programs/aquatics-programs/pool-facilities-rules
+- maine | Waldo County YMCA | Belfast | swim | www.waldocountyymca.org/schedules
+- maine | Boothbay Region YMCA | Boothbay Harbor | swim | boothbayregionymca.org/schedules.html
+- maine | Gentile Hall Pool, University of Maine at Presque Isle | Presque Isle | swim | www.umpi.edu/gentile-hall/pool
+- maine | Aldermere Farm | Rockport | farm | aldermere.org
+- reddeer | Bower Ponds | Red Deer | play | bowerponds.ca
+- reddeer | Discovery Canyon | Red Deer | swim | rbgra.ca/discovery-canyon
+- reddeer | Sunnybrook Farm Museum | Red Deer | farm | sunnybrookmuseum.ca
+- reddeer | Collicutt Centre | Red Deer | swim | reddeer.ca/recreation-and-culture/recreation/recreation-facilities/collicutt-centre/
+- reddeer | G.H. Dawe Community Centre | Red Deer | swim | reddeer.ca/recreation-and-culture/recreation/recreation-facilities/gh-dawe-community-centre/
+- reddeer | Don Moore Recreation Centre (indoor pool) | Red Deer | swim | reddeer.ca/recreation-and-culture/recreation/recreation-facilities/recreation-centre/
+- reddeer | Don Moore Recreation Centre outdoor pool | Red Deer | swim | reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/outdoor-water-fun/recreation-centre-outdoor-pool/
+- reddeer | Michener Aquatic Centre | Red Deer | swim | reddeer.ca/recreation-and-culture/recreation/recreation-facilities/michener-aquatic-centre/
+- reddeer | Woody's Spray Park | Red Deer | play | reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/outdoor-water-fun/
+- reddeer | Central Spray and Play (Rotary Recreation Park) | Red Deer | play | reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/playgrounds/rotary-recreation-park/
+- reddeer | Rotary Picnic Park | Red Deer | play | reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/playgrounds/rotary-picnic-park/
+- reddeer | Abbey Centre Indoor Play Space | Blackfalds | play | blackfaldsabbey.ca/indoor-play-space
+- reddeer | Kinsmen Aquatic Centre | Lacombe | swim | lacombe.ca/180/Kinsmen-Aquatic-Centre-KAC
+- reddeer | Ellis Nature Centre (Ellis Bird Farm) | Lacombe County | farm | ellisnaturecentre.ca
+- reddeer | Ponoka Aquaplex | Ponoka | swim | ponoka.ca/p/aquaplex
+- reddeer | Manluk Centre | Wetaskiwin | swim | wetaskiwin.ca/recreation-community/manluk-centre-wetaskiwin-regional-aquatics-fitness
+- reddeer | Mayer Aquatic Centre | Camrose | swim | camrose.ca/recreation-culture/aquatics-and-swimming
+- reddeer | NexSource Centre (pool & arenas) | Sylvan Lake | swim | sylvanlake.ca/explore-sylvan/nexsource-centre
+- reddeer | Co-operative Aquatic Centre | Rocky Mountain House | swim | rockymtnhouse.com/p/aquatic-centre
+- reddeer | Sundre Aquaplex | Sundre | swim | sundreaquaplex.com
+- reddeer | Three Hills Aquatic Centre | Three Hills | swim | threehills.ca/p/pool
+- reddeer | Innisfail Aquatic Centre | Innisfail | swim | innisfail.ca/aquatic-centre-spray-park/
+- reddeer | Olds Aquatic Centre | Olds | swim | olds.ca/recreation-culture-events/aquatic-centre-and-swimming/
+- reddeer | Rotary Park Inclusive Playground & Toboggan Hill | Olds | play | olds.ca/recreation-culture-events/parks-playgrounds-and-sports-fields/
+- reddeer | Didsbury Aquatic Centre | Didsbury | swim | didsbury.ca/p/Didsbury-Aquatic-Centre
+
+### From party-tags-B.md (top to bottom)
+- maine | Bowdoin College Museum of Art, Pejepscot Museum & Research Center, Maine Maritime Museum, Maine State Museum (fetches refused when the limit ran out)
+- reddeer | University of Alberta Botanic Garden | Parkland County | farm | ualberta.ca/en/botanic-garden
+- reddeer | Anderson Park | Gull Lake | play | lacombecounty.com/living-here/parks-and-recreation/parks-trails-and-lakes/
+- reddeer | West Stettler Park | Stettler | play | stettler.net/play/parks-playgrounds
+- reddeer | Optimist All Wheels Park & Bike Skills Park | Blackfalds | play | blackfalds.ca/parks-playgrounds
+- reddeer | Tayles Water Spray Park & Pirate Playground | Blackfalds | play | blackfalds.ca/parks-playgrounds
+- reddeer | Glendale Skatepark | Red Deer | play | reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/skateboard-parks/glendale-skatepark/
+- reddeer | Red Deer Skatepark | Red Deer | play | reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/skateboard-parks/red-deer-skatepark/
+- reddeer | Co-Operators Play Zone Spray Park (Pogadl Park) | Sylvan Lake | play | sylvanlake.ca/explore-sylvan/parks-playgrounds-and-trails
+- reddeer | Innisfail Skatepark | Innisfail | play | innisfail.ca/parks-trails/
+- reddeer | Centennial Park Splashpark & Skatepark | Olds | play | olds.ca/splashpark
+- reddeer | Ponoka Splash Park | Ponoka | play | ponoka.ca/p/ponoka-splash-park
+- reddeer | Ponoka Multi-Use Skate Park | Ponoka | play | ponoka.ca/p/multi-use-skate-park
+- reddeer | Lincoln Street Splash Park & Critters Corner | Penhold | play | townofpenhold.ca/p/lincoln-street-recreation-area
+- reddeer | Penhold Multi-Use All-Wheel Park (MAP) | Penhold | play | townofpenhold.ca/p/multi-use-all-wheel-park-map-
+- reddeer | Lacombe Spray Park | Lacombe | play | lacombe.ca/525/Spray-Park
+- reddeer | Action Sports Park (Four Seasons Park) | Sylvan Lake | play | sylvanlake.ca/explore-sylvan/parks-playgrounds-and-trails
+- reddeer | Camrose County Nature Conservation Centre | Camrose County | play | county.camrose.ab.ca/play-in-camrose-county/parks-campgrounds/nature-conservation-centre
+- reddeer | William J. Bagnall Wilderness Park | Water Valley | play | mountainviewcounty.com/p/parks
+- reddeer | World Waterpark | Edmonton | swim | www.wem.ca/worldwaterpark
+- reddeer | Terwillegar Community Recreation Centre | Edmonton | swim | www.edmonton.ca/terwillegarrec
+- reddeer | Mill Woods Recreation Centre | Edmonton | swim | www.edmonton.ca/activities_parks_recreation/mill-woods
+- reddeer | Clareview Community Recreation Centre | Edmonton | swim | www.edmonton.ca/activities_parks_recreation/clareview
+- reddeer | The Meadows Community Recreation Centre | Edmonton | swim | www.edmonton.ca/meadowsrec
+- reddeer | Commonwealth Community Recreation Centre | Edmonton | swim | www.edmonton.ca/commonwealthrec
+- reddeer | Servus Place (Bright Dental Aquatic Centre) | St. Albert | swim | stalbert.ca/rec/facilities/servus/amenities/aquatics
+- reddeer | TransAlta Tri Leisure Centre | Spruce Grove | swim | www.trileisure.com/aquatics
+- reddeer | Beaumont Sport and Recreation Centre | Beaumont | swim | www.beaumont.ab.ca/bsrc
+- reddeer | Leduc Recreation Centre (Woodbend Dental Aquatic Centre) | Leduc | swim | www.leduc.ca/node/442
+- reddeer | Harbour Pool | Fort Saskatchewan | swim | www.fortsask.ca/recreation-parks/harbour-pool
+- reddeer | Southland Leisure Centre | Calgary | swim | www.calgary.ca/rec-locations/pools/southland-hours.html
+- reddeer | Shane Homes YMCA at Rocky Ridge | Calgary | swim | www.ymcacalgary.org/node/42
+- reddeer | Brookfield Residential YMCA at Seton | Calgary | swim | www.ymcacalgary.org/node/35
+- reddeer | SLS Centre (Jayman Built Aquatic Centre) | Cochrane | swim | www.slscentre.com/facilities/jayman-built-aquatic-centre
+- reddeer | Okotoks Recreation Centre | Okotoks | swim | www.okotoks.ca/fees-admissionpasses
+- reddeer | Stettler Aquatic Centre (Stettler Recreation Centre) | Stettler | swim | www.stettler.net
+- reddeer | Drumheller Aquaplex | Drumheller | swim | www.drumheller.ca
+- nnj | DreamWorks Water Park at American Dream | East Rutherford | swim | www.americandream.com/venue/dreamworks-water-park
+- nnj | Five Star Swim School Oakland | Oakland | swim | fivestarswimschool.com/swim_school/our-locations/oakland-nj.html
+- nnj | Five Star Swim School East Hanover | East Hanover | swim | fivestarswimschool.com/swim_school/our-locations/east-hanover-nj.html
+- nnj | Goldfish Swim School Wayne | Wayne | swim | goldfishswimschool.com/wayne
+- nnj | Goldfish Swim School Wyckoff | Wyckoff | swim | goldfishswimschool.com/wyckoff/programs/family-swim
+- nnj | Goldfish Swim School Livingston | Livingston | swim | goldfishswimschool.com/livingston
+- nnj | Goldfish Swim School Springfield | Springfield | swim | goldfishswimschool.com/springfield
+- nnj | Goldfish Swim School Closter | Closter | swim | goldfishswimschool.com/closter
+- nnj | The Connection Recreational Swim | Summit | swim | www.theconnectionnj.org/recreational-swim
+- maine | Owls Head Transportation Museum | Owls Head | museum | owlshead.org
+- maine | Children's Museum & Theatre of Maine | Portland | museum | kitetails.org
+- maine | Project Puffin Visitor Center | Rockland | museum | audubon.org/project-puffin-center
+- maine | L.C. Bates Museum | Hinckley | museum | gwh.org/programs/lc-bates-museum
+- maine | Maine Mineral & Gem Museum | Bethel | museum | mainemineralmuseum.org
+- maine | Southworth Planetarium | Portland | museum | usm.maine.edu/southworth-planetarium
+- maine | Eartha (the giant globe) | Yarmouth | museum | maine.gov/sos/maineatlas/explore-the-atlas/eartha
+- maine | Maine State Aquarium | Boothbay Harbor | museum | maine.gov/dmr/programs/education-division/aquarium
+- maine | Bates College Museum of Art | Lewiston | museum | bates.edu/museum/learn-explore/k12-and-homeschooler-resources
+- maine | Sieur de Monts Nature Center & Wild Gardens of Acadia | Bar Harbor | museum | nps.gov/acad
+- maine | Portland Museum of Art | Portland | museum | portlandmuseum.org
+- maine | Ogunquit Museum of American Art | Ogunquit | museum | ogunquitmuseum.org
+- maine | Center for Maine Contemporary Art | Rockland | museum | cmcanow.org
+- maine | Maine Discovery Museum | Bangor | museum | mainediscoverymuseum.org
+- maine | Versant Power Astronomy Center | Orono | museum | umaine.edu/astronomycenter
+- maine | International Cryptozoology Museum | Bangor | museum | cryptozoologymuseum.com
+- maine | Dorr Museum of Natural History | Bar Harbor | museum | coa.edu/about/dorr-museum/
+- maine | Children's Discovery Museum | Waterville | museum | childrensdiscoverymuseum.org
+- maine | Wendell Gilley Museum | Southwest Harbor | museum | wendellgilleymuseum.org
+- maine | Hudson Museum | Orono | museum | umaine.edu/hudsonmuseum
+- maine | Zillman Art Museum | Bangor | museum | zam.umaine.edu
+- maine | ICA at Maine College of Art & Design | Portland | museum | meca.edu/ica
+- maine | Penobscot Marine Museum | Searsport | museum | penobscotmarinemuseum.org/about/
+- maine | Abbe Museum | Bar Harbor | museum | abbemuseum.org/visit
+- maine | Seashore Trolley Museum | Kennebunkport | museum | trolleymuseum.org/hours-and-admission/
+- maine | Brick Store Museum | Kennebunk | museum | brickstoremuseum.org/visit/
+- maine | Fifth Maine Museum | Peaks Island (Portland) | museum | fifthmainemuseum.org/visit
+- maine | Maine Military Museum and Learning Center | South Portland | museum | mainemilitarymuseum.org
+- maine | Maine MILL (Museum of Innovation, Learning and Labor) | Lewiston | museum | mainemill.org/visit/plan-your-visit/
+- maine | Maine Lighthouse Museum | Rockland | museum | mainelighthousemuseum.org
+- maine | Cole Land Transportation Museum | Bangor | museum | colemuseum.org/visit/
+- maine | Hudson Museum (UMaine) | Orono | museum | umaine.edu/hudsonmuseum/
+- maine | Seal Cove Auto Museum | Tremont (Mount Desert Island) | museum | sealcoveautomuseum.org/visit/
+- maine | Poland Spring Preservation Park | Poland Spring | museum | polandspringps.org/visit-us/
+- maine | Saco Museum | Saco | museum | dyerlibrarysacomuseum.org/about-saco-museum/
+- maine | Counting House Museum | South Berwick | museum | oldberwick.org
+- maine | Wilson Museum | Castine | museum | wilsonmuseum.org/visit
+- maine | Castine Historical Society | Castine | museum | castinehistoricalsociety.org
+- maine | Somesville Museum & Gardens | Mount Desert | museum | mdihistory.org/somesville-museum-gardens
+- maine | Stanley Museum | Kingfield | museum | stanleymuseum.org
+- maine | Waldoboro Historical Society Museum | Waldoboro | museum | waldoborohistoricalsociety.org
+- maine | Maine Historical Society & Wadsworth-Longfellow House | Portland | museum | mainehistory.org/plan-your-visit/
+- maine | Colby College Museum of Art | Waterville | museum | museum.colby.edu/visit
+- maine | Bethel Historical Society (Robinson House & Mason House) | Bethel | museum | bethelhistorical.org/hours-facilities/
+- maine | Matthews Museum of Maine Heritage | Union | museum | matthewsmuseum.org
+- maine | Loring Air Museum | Limestone | museum | loringairmuseum.com
+- maine | Southern Aroostook Agricultural Museum | Littleton | museum | thecounty.me/2023/06/22/community/agricultural-museum-readies-for-summer/
+- maine | Mi'kmaq Nation Museum (Cultural Community Education Center) | Presque Isle | museum | micmac-nsn.gov/museum
+- maine | Waponahki Museum and Resource Center | Perry (Sipayik) | museum | visitmaine.com/organization/waponahki-museum-resource-center/4222/
+- maine | Patten Lumbermen's Museum | Patten | museum | lumbermensmuseum.org
+- maine | Moosehead Marine Museum and Steamboat Katahdin | Greenville | museum | katahdincruises.com
+- maine | Center for Moosehead History | Greenville | museum | mooseheadhistory.org
+- maine | Maine Forestry Museum | Rangeley | museum | maineforestrymuseum.org
+- maine | Monhegan Museum and Lighthouse | Monhegan | museum | monheganmuseum.org
+- maine | Islesford Historical Museum, Acadia National Park | Islesford (Little Cranberry Island) | museum | nps.gov/acad/planyourvisit/islesford-historical-museum.htm
+- maine | Margaret Chase Smith Library | Skowhegan | museum | mcslibrary.org
+- maine | Maine Air Museum | Bangor | museum | maineairmuseum.com
+- reddeer | Red Deer Museum + Art Gallery (MAG) | Red Deer | museum | reddeermuseum.com
+- reddeer | Kerry Wood Nature Centre | Red Deer | museum | waskasoopark.ca/kerry-wood-nature-centre
+- reddeer | Alberta Sports Hall of Fame & Museum | Red Deer | museum | albertasportshall.ca
+- reddeer | Flatiron Building Museum | Lacombe | museum | lacombemuseum.com
+- reddeer | Fort Ostell Museum | Ponoka | museum | fortostellmuseum.com
+- reddeer | Reynolds-Alberta Museum | Wetaskiwin | museum | reynoldsmuseum.ca
+- reddeer | Alberta Central Railway Museum | Wetaskiwin | museum | abcentralrailway.com
+- reddeer | Wetaskiwin & District Heritage Museum | Wetaskiwin | museum | wetaskiwinmuseum.com
+- reddeer | Camrose & District Centennial Museum | Camrose | museum | camrose.ca/en/living-here/camrose-and-district-museum.aspx
+- reddeer | Stettler Town & Country Museum | Stettler | museum | stettlermuseum.com
+- reddeer | Historic Markerville Creamery Museum | Markerville | museum | historicmarkerville.com
+- reddeer | Dickson Store Museum | Dickson | museum | dicksonstoremuseum.com
+- reddeer | Danish Canadian National Museum | Dickson | museum | danishcanadianmuseum.com
+- reddeer | Rocky Mountain House Museum | Rocky Mountain House | museum | rockymuseum.com
+- reddeer | Caroline Wheels of Time Museum | Caroline | museum | carolinemuseum.ca
+- reddeer | Sundre & District Museum and Pioneer Village | Sundre | museum | sundremuseum.com
+- reddeer | Royal Tyrrell Museum of Palaeontology | Drumheller | museum | tyrrellmuseum.com
+- reddeer | Homestead Antique Museum | Drumheller | museum | homesteadantiquemuseum.com
+- reddeer | Kneehill Historical Museum | Three Hills | museum | kneehillmuseum.weebly.com
+- reddeer | Trochu & District Museum | Trochu | museum | town.trochu.ab.ca/trochu-museum/
+- reddeer | Bowden Pioneer Museum | Bowden | museum | bowden.ca/p/bowden-pioneer-museum-
+- reddeer | Mountain View Museum & Archives | Olds | museum | oldsmuseum.ca
+- reddeer | Didsbury Museum | Didsbury | museum | didsburymuseum.ca
+- reddeer | Carstairs Heritage Centre | Carstairs | museum | carstairsmuseum.ca
+- reddeer | TELUS Spark Science Centre | Calgary | museum | sparkscience.ca
+- reddeer | Studio Bell (National Music Centre) | Calgary | museum | studiobell.ca
+- reddeer | Royal Alberta Museum | Edmonton | museum | royalalbertamuseum.ca
+- reddeer | TELUS World of Science – Edmonton | Edmonton | museum | telusworldofscienceedmonton.ca
+- reddeer | Muttart Conservatory | Edmonton | museum | edmonton.ca/attractions_events/muttart-conservatory
+- reddeer | John Janzen Nature Centre | Edmonton | museum | edmonton.ca/attractions_events/john-janzen-nature-centre
+- reddeer | Alberta Aviation Museum | Edmonton | museum | albertaaviationmuseum.com/educators/homeschool-days/
+- reddeer | Bow Habitat Station & Sam Livingston Fish Hatchery | Calgary | museum | bowhabitat.alberta.ca
+- reddeer | The Military Museums | Calgary | museum | themilitarymuseums.ca
+- reddeer | Musée Héritage Museum | St. Albert | museum | artsandheritage.ca
+- reddeer | Canadian Energy Museum (Leduc No. 1) | Devon | museum | canadianenergymuseum.ca
+- reddeer | Alberta Railway Museum | Edmonton | museum | albertarailwaymuseum.com
+- reddeer | Banff Park Museum National Historic Site | Banff | museum | parks.canada.ca/lhn-nhs/ab/banff
+- reddeer | Whyte Museum of the Canadian Rockies | Banff | museum | whyte.org
+- reddeer | The Hangar Flight Museum | Calgary | museum | thehangarmuseum.ca
+- reddeer | Nose Creek Valley Museum | Airdrie | museum | nosecreekvalleymuseum.com
+- reddeer | Pioneer Acres of Alberta Museum | Irricana | museum | pioneeracres.ab.ca
+- reddeer | Hanna Pioneer Village & Museum | Hanna | museum | hanna.ca/pioneer-village-museum
+- reddeer | East Coulee School Museum | East Coulee | museum | ecsmuseum.ca
+- nnj | Morris Museum | Morristown | museum | morrismuseum.org
+- nnj | Sterling Hill Mining Museum | Ogdensburg | museum | sterlinghillminingmuseum.org
+- nnj | Paterson Museum | Paterson | museum | patersonmuseum.com
+- nnj | New York Hall of Science | Queens | museum | nysci.org/visit
+- nnj | Hudson River Museum | Yonkers | museum | hrm.org/visit
+- nnj | New York Transit Museum | Brooklyn | museum | nytransitmuseum.org
+- nnj | Newark Museum of Art | Newark | museum | newarkmuseumart.org/visit
+- nnj | Hoboken Historical Museum | Hoboken | museum | hobokenmuseum.org
+- nnj | Aviation Hall of Fame and Museum of New Jersey | Teterboro | museum | njahof.org/plan-your-visit
+- nnj | Montclair Art Museum | Montclair | museum | montclairartmuseum.org/hours-and-admission
+- nnj | Princeton University Art Museum | Princeton | museum | artmuseum.princeton.edu
+- nnj | Zimmerli Art Museum at Rutgers | New Brunswick | museum | zimmerli.rutgers.edu
+- nnj | Storm King Art Center | New Windsor | museum | stormking.org
+- nnj | Trailside Museums and Zoo at Bear Mountain | Bear Mountain | museum | parks.ny.gov/visit/nature-centers/trailside-museums-zoo-bear-mountain-state-park
+- maine | Waterfall Arts | Belfast | lesson | waterfallarts.org/make-art/kids-programming/
+- maine | Maine Adaptive Sports & Recreation | Newry | lesson | maineadaptive.org
+- maine | Apprenticeshop Youth Sailing | Rockland | lesson | apprenticeshop.org/youth-sailing
+- maine | SailMaine | Portland | lesson | sailmaine.org
+- maine | Abbot Fletcher Sailing School | Harpswell | lesson | obyc.org/afss
+- maine | H2Outfitters | Harpswell | lesson | h2outfitters.com
+- maine | Portland Paddle | Portland | lesson | portlandpaddle.net
+- maine | Midcoast Kayak | Damariscotta | lesson | midcoastkayak.com
+- maine | Maine Kayak | Boothbay Harbor | lesson | mainekayak.com
+- maine | Sailing Ships Maine | Freeport | lesson | sailingshipsmaine.org
+- maine | Riding To The Top Therapeutic Riding Center | Windham | lesson | ridingtothetop.org
+- maine | Forever Wild Yoga & Wellness (kids aerial) | Brunswick | lesson | foreverwild.yoga/kids-aerial
+- maine | Auburn Nordic Ski Association (Bill Koch Youth Ski Club) | Auburn | lesson | auburnnordicski.org/koch
+- maine | Seaspray Kayaking | Brunswick | lesson | seaspraykayaking.com
+- maine | 317 Main Community Music Center | Yarmouth | lesson | 317main.org
+- maine | Bay Chamber Music School | Camden | lesson | baychamber.org
+- maine | Portland Youth Symphony & Youth Ensembles (USM) | Portland | lesson | usm.maine.edu/osher-school-music/portland-youth-ensembles/
+- maine | Maine Academy of Modern Music | Portland | lesson | maineacademyofmodernmusic.org
+- maine | Bates Dance Festival Youth Arts Program | Lewiston | lesson | batesdancefestival.org/education/youth-arts-program/
+- maine | Casco Bay Movers | Portland | lesson | cascobaymovers.com
+- maine | The Apprenticeshop (youth boatbuilding) | Rockland | lesson | apprenticeshop.org/junio-apprenticeships
+- maine | Challenger Learning Center of Maine | Bangor | lesson | astronaut.org
+- maine | 4-H Science and Engineering Learning Center (Orono) | Orono | lesson | extension.umaine.edu/4h/science-center/
+- maine | Cumberland County 4-H Maker Series | Falmouth | lesson | extension.umaine.edu/cumberland/4h/mm/
+- maine | 4-H Lego Robotics Club (Falmouth) | Falmouth | lesson | extension.umaine.edu/cumberland/4h/clubs/
+- maine | STEM Coliseum | South Portland | lesson | stem-coliseum.odoo.com
+- maine | USM STEM Outreach camps (Maine Robotics) | Portland | lesson | usm.maine.edu/stem-outreach/stem-camps/
+- maine | Southern Maine Astronomers | Brunswick | lesson | southernmaineastronomers.org
+- maine | Astronomical Society of Northern New England | Kennebunk | lesson | asnne.org
+- maine | Central Maine Astronomical Society | Gardiner | lesson | maineastro.com
+- maine | Maine Young Birders Club | Kennebunkport | lesson | maineyoungbirders.org
+- maine | York County Audubon | Wells | lesson | yorkcountyaudubon.org
+- maine | Mid-Coast Audubon | Camden | lesson | midcoast.maineaudubon.org
+- maine | Penobscot Valley Audubon | Holden | lesson | pvc.maineaudubon.org
+- maine | Merrymeeting Audubon | Brunswick | lesson | merrymeeting.maineaudubon.org
+- maine | Maine Mineralogical & Geological Society | Portland | lesson | mainegem.squarespace.com
+- maine | Great Falls Model Railroad Club | Auburn | lesson | greatfallsmodelrrclub.org
+- maine | Portland Odyssey Club (Odyssey of the Mind) | Portland | lesson | portlandmaineodyssey.org
+- maine | Androscoggin & Sagadahoc 4-H | Lisbon Falls | lesson | extension.umaine.edu/androscoggin-sagadahoc/4h/
+- maine | Knox-Lincoln 4-H | Waldoboro | lesson | extension.umaine.edu/knox-lincoln/4h/
+- maine | Kennebec County 4-H | Augusta | lesson | extension.umaine.edu/kennebec/4h/
+- maine | Waldo County 4-H | Waldo | lesson | extension.umaine.edu/waldo/?p=109
+- maine | Penobscot County 4-H | Bangor | lesson | extension.umaine.edu/penobscot/4h/
+- maine | York County 4-H | Alfred | lesson | extension.umaine.edu/york/4-h/
+- maine | Hancock County 4-H | Ellsworth | lesson | extension.umaine.edu/hancock/?p=50
+- maine | Mill Studio Arts | Biddeford | lesson | millstudioarts.com
+- maine | Pond Cove Chess Tournament | Cape Elizabeth | lesson | chessmaine.org/play/events
+- maine | Portland Conservatory of Music | Portland | lesson | pcm.org
+- maine | KEA Dance Center | Camden | lesson | keadancecenter.com
+- maine | The Moving Company Dance Studio | Topsham | lesson | movingcompanydancestudio.com
+- maine | Midcoast Music Academy | Rockport | lesson | midcoastmusicacademy.com
+- maine | Buker Community Center (Homeschool PE) | Augusta | lesson | augustame.myrec.com/info/activities/program_details.aspx?ProgramID=30185
+- maine | Farmington Community Center (Homeschool Gym) | Farmington | lesson | farmingtonme.myrec.com/info/activities/program_details.aspx?ProgramID=29917
+- maine | Downeast Institute | Beals | lesson | downeastinstitute.org
+- maine | Children's Music of Bath Brunswick | Bath | lesson | childrensmusicofbathbrunswick.com
+- reddeer | Wild in the Woods (Kerry Wood Nature Centre) | Red Deer | lesson | waskasoopark.ca/kerry-wood-nature-centre/programs/wild-woods
+- reddeer | Kerry Wood Nature Preschool | Red Deer | lesson | waskasoopark.ca/kerry-wood-nature-centre/programs/pre-school
+- reddeer | Homeschool Sports Sampler (Collicutt Centre) | Red Deer | lesson | looknbook.reddeer.ca/RedDeer/public/category/browse/YOUTHP
+- reddeer | Homeschool Phys Ed (G.H. Dawe) | Red Deer | lesson | looknbook.reddeer.ca/RedDeer/public/category/browse/YOUTHP
+- reddeer | Culture Services Centre art & theatre classes | Red Deer | lesson | reddeer.ca/recreation-and-culture/arts-and-culture/arts-classes-and-camps/
+- reddeer | Kaykima Wilderness – Red Deer bushcraft classes | Red Deer | lesson | kaykima-wilderness.jumbula.com
+- reddeer | Trailblazer On The Farm | Sylvan Lake | lesson | chiton-cube-zwgd.squarespace.com/onthefarm
+- reddeer | 4-H Alberta clubs (central Alberta) | Red Deer | lesson | 4hab.com/new-to-4h/
+- maine | Portland Symphony Orchestra | Portland | arts | portlandsymphony.org/education-community/family-programs/
+- maine | Bangor Symphony Orchestra | Orono | arts | bangorsymphony.org
+- maine | Midcoast Symphony Orchestra | Topsham | arts | midcoastsymphony.org
+- maine | Maine State Ballet | Falmouth | arts | mainestateballet.org
+- maine | Portland Ballet | Portland | arts | portlandballet.org
+- maine | Maine State Music Theatre | Brunswick | arts | msmt.org
+- maine | The Theater Project | Brunswick | arts | theaterproject.com
+- maine | Chocolate Church Arts Center | Bath | arts | chocolatechurcharts.org
+- maine | Portland Stage | Portland | arts | portlandstage.org/education/
+- maine | Penobscot Theatre Company | Bangor | arts | penobscottheatre.org
+- maine | Opera Maine | Portland | arts | operamaine.org/opera-for-all/
+- maine | Portland Ovations | Portland | arts | portlandovations.org/calendar/school-time-performances/
+- maine | Mayo Street Arts | Portland | arts | mayostreetarts.org/puppetry/
+- maine | Lyric Music Theater | South Portland | arts | lyricmusictheater.org
+- maine | Waterville Opera House | Waterville | arts | watervillecreates.org/operahouse/
+- maine | The Public Theatre | Lewiston | arts | thepublictheatre.org/student-matinees/
+- maine | Strand Theatre | Rockland | arts | rocklandstrand.com/signature-series/family-series/
+- maine | Robinson Ballet | Bangor | arts | robinsonballet.org
+- maine | Belfast Flying Shoes First Friday Dances | Belfast | arts | belfastflyingshoes.org/first-friday-dances/
+- maine | Kotzschmar Memorial Organ (FOKO) | Portland | arts | foko.org/about/education/kids-program/
+- maine | Hackmatack Playhouse | Berwick | arts | hackmatackplayhouse.org/camp
+- maine | The Portland Players | South Portland | arts | portlandplayers.org
+- maine | Midcoast Youth Theater | Brunswick | arts | midcoastyouththeater.org
+- maine | Kennebec Valley Youth Symphony Orchestras | Augusta | arts | kvyso.org
+- maine | Bangor Area Youth Choirs | Bangor | arts | bangorareayouthchoirs.com
+- maine | Heartwood Regional Theater Company | Newcastle | arts | heartwoodtheater.org
+- maine | The Waldo Theatre | Waldoboro | arts | thewaldotheatre.org
+- maine | The Center Theatre | Dover-Foxcroft | arts | centertheatre.org/afterschool
+- maine | Merrill Auditorium | Portland | arts | porttix.com/venues/merrill-auditorium
+- maine | Westbrook Performing Arts Center | Westbrook | arts | porttix.com/venues/westbrook-pac
+- maine | Johnson Hall Performing Arts Center | Gardiner | arts | johnsonhall.org
+- reddeer | miniMAG preschool art drop-in | Red Deer | arts | reddeermuseum.com/minimag/
+- reddeer | Red Deer Symphony Orchestra | Red Deer | arts | rdso.ca
+- reddeer | Red Deer Memorial Centre | Red Deer | arts | reddeermemorialcentre.ca
+- reddeer | Fensala Hall Concert Series | Markerville | arts | historicmarkerville.com/fensala-hall.html
+- reddeer | Rosebud Theatre | Rosebud | arts | rosebudtheatre.com
+- reddeer | Art Gallery of Alberta | Edmonton | arts | youraga.ca
+- reddeer | Red Deer Polytechnic Arts Centre | Red Deer | arts | rdpolytech.ca
+- reddeer | Jeanne & Peter Lougheed Performing Arts Centre | Camrose | arts | camroselive.ca
+- reddeer | Southern Alberta Jubilee Auditorium | Calgary | arts | jubileeauditorium.com/calgary
+- reddeer | Northern Alberta Jubilee Auditorium | Edmonton | arts | jubileeauditorium.com/edmonton
+- reddeer | Jack Singer Concert Hall (Werklund Centre) | Calgary | arts | werklundcentre.ca
+- reddeer | Winspear Centre | Edmonton | arts | winspearcentre.com
+- reddeer | Citadel Theatre | Edmonton | arts | citadeltheatre.com
+- reddeer | StoryBook Theatre (Beddington Theatre Arts Centre) | Calgary | arts | storybooktheatre.org
+- reddeer | Art Gallery of St. Albert | St. Albert | arts | www.artsandheritage.ca/pages/art-gallery-of-st-albert
+- maine | Curtis Memorial Library | Brunswick | library | curtislibrary.com
+- maine | Patten Free Library | Bath | library | pattenfreelibrary.org
+- maine | Topsham Public Library | Topsham | library | topshamlibrary.org
+- maine | Freeport Community Library | Freeport | library | freeportlibrary.com
+- maine | Belfast Free Library | Belfast | library | belfastlibrary.org
+- maine | Bangor Public Library | Bangor | library | bangorpubliclibrary.org
+- maine | Lithgow Public Library | Augusta | library | lithgowlibrary.org
+- maine | Skidompha Library | Damariscotta | library | skidompha.org
+- maine | Lewiston Public Library | Lewiston | library | lplonline.org
+- maine | Homeschool Hub (Waterville Public Library) | Waterville | library | watervillelibrary.org/departments/children/
+- maine | Auburn Public Library | Auburn | library | auburnpubliclibrary.org
+- maine | Portland Public Library | Portland | library | portlandlibrary.org
+- maine | Camden Public Library | Camden | library | librarycamden.org
+- maine | Blue Hill Public Library | Blue Hill | library | bhpl.net
+- maine | Boothbay Harbor Memorial Library | Boothbay Harbor | library | bbhlibrary.org
+- maine | Caribou Public Library | Caribou | library | cariboupubliclibrary.org
+- maine | Thompson Free Library (Homeschool Drop-in) | Dover-Foxcroft | library | thompsonfreelibrary.org
+- maine | South Portland Public Library | South Portland | library | southportlandlibrary.com
+- maine | Scarborough Public Library | Scarborough | library | scarboroughlibrary.org
+- maine | Rice Public Library | Kittery | library | rice.lib.me.us
+- maine | Baxter Memorial Library | Gorham | library | baxterlibrary.org
+- maine | Merrill Memorial Library | Yarmouth | library | yarmouthlibrary.org
+- maine | Ellsworth Public Library | Ellsworth | library | ellsworthlibrary.net
+- maine | Walker Memorial Library | Westbrook | library | westbrookmaine.gov/936
+- maine | Jesup Memorial Library | Bar Harbor | library | jesuplibrary.org
+- reddeer | Red Deer Public Library – Downtown Branch | Red Deer | library | rdpl.org/locations/DOWNTOWN
+- reddeer | Red Deer Public Library – Dawe Branch | Red Deer | library | rdpl.org/locations/DAWE
+- reddeer | Red Deer Public Library – Timberlands Branch | Red Deer | library | rdpl.org/locations/TIMBERLAND
+- reddeer | Blackfalds Public Library | Blackfalds | library | prl.ab.ca/blackfalds
+- reddeer | Mary C. Moore Public Library | Lacombe | library | lacombelibrary.com
+- reddeer | Ponoka Jubilee Library | Ponoka | library | prl.ab.ca/ponoka
+- reddeer | Camrose Public Library | Camrose | library | prl.ab.ca/camrose
+- reddeer | Stettler Public Library | Stettler | library | stettlerpubliclibrary.ca
+- reddeer | Sylvan Lake Municipal Library | Sylvan Lake | library | sylvanlakelibrary.ca
+- reddeer | Eckville Municipal Library | Eckville | library | prl.ab.ca/Eckville
+- reddeer | Rocky Mountain House Public Library | Rocky Mountain House | library | prl.ab.ca/RockyMtnHouse
+- reddeer | Caroline Municipal Library | Caroline | library | prl.ab.ca/Caroline
+- reddeer | Sundre Municipal Library | Sundre | library | prl.ab.ca/Sundre
+- reddeer | Innisfail Public Library | Innisfail | library | prl.ab.ca/innisfail
+- reddeer | Penhold & District Public Library | Penhold | library | penholdlibrary.ca
+- reddeer | Olds Municipal Library | Olds | library | oldslibrary.ca
+- reddeer | Didsbury Municipal Library | Didsbury | library | didsburylibrary.ca
+- reddeer | Carstairs Public Library | Carstairs | library | carstairslibrary.ca
+- reddeer | Calgary Central Library | Calgary | library | calgarylibrary.ca/read-learn-and-explore/central-library
+- reddeer | Stanley A. Milner Library | Edmonton | library | epl.ca/locations/EPLMNA
+- maine | Popham Beach State Park | Phippsburg | beach | maine.gov/pophambeach
+- maine | Reid State Park | Georgetown | beach | maine.gov/reidstatepark
+- maine | Bradbury Mountain State Park | Pownal | beach | maine.gov/bradburymountain
+- maine | Wolfe's Neck Woods State Park | Freeport | beach | maine.gov/wolfesneckwoods
+- maine | Mackworth Island State Park | Falmouth | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=57
+- maine | Camden Hills State Park (Mt. Battie) | Camden | beach | maine.gov/camdenhills
+- maine | Crescent Beach State Park | Cape Elizabeth | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=4
+- maine | Two Lights State Park | Cape Elizabeth | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=28
+- maine | Ferry Beach State Park | Saco | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=8
+- maine | Owls Head State Park (Owls Head Light) | Owls Head | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=92
+- maine | Birch Point State Park | Owls Head | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=72
+- maine | Fort Point State Park | Stockton Springs | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=33
+- maine | Moose Point State Park | Searsport | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=19
+- maine | Sebago Lake State Park | Casco | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=26
+- maine | Mount Blue State Park | Weld | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=18
+- maine | Lamoine State Park | Lamoine | beach | apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=16
+- maine | Scarborough Beach State Park | Scarborough | beach | scarboroughbeachstatepark.com
+- maine | Sand Beach (Acadia) | Bar Harbor | beach | nps.gov/acad
+- maine | Johnson Field Preserve at Mackerel Cove | Harpswell | beach | hhltmaine.org/get-outdoors/johnson-field-preserve/
+- maine | Kettle Cove State Park | Cape Elizabeth | beach | maine.gov/dacf/parks/water_activities/tkc-beach-conditions.shtml
+- maine | Roque Bluffs State Park | Roque Bluffs | beach | mainetrailfinder.com/trails/trail/roque-bluffs-state-park
+- maine | Pine Point Beach (Hurd Park) | Scarborough | beach | scarboroughmaine.org/departments/community-services/beaches-parks-trails/beaches
+- maine | Cobscook Bay State Park | Edmunds Township | beach | maine.gov/cobscookbay
+- maine | Rangeley Town Park | Rangeley | beach | townofrangeley.com/180
+- reddeer | Aspen Beach Provincial Park | Gull Lake | beach | albertaparks.ca/parks/central/aspen-beach-pp
+- reddeer | Rochon Sands Provincial Park (Buffalo Lake) | Rochon Sands | beach | albertaparks.ca/parks/central/rochon-sands-pp
+- reddeer | Pigeon Lake Provincial Park | Pigeon Lake | beach | albertaparks.ca/parks/central/pigeon-lake-pp
+- reddeer | Miquelon Lake Provincial Park | Miquelon Lake | beach | albertaparks.ca/parks/central/miquelon-lake-pp
+- reddeer | Sylvan Lake Beachfront & Pier | Sylvan Lake | beach | experiencesylvanlake.ca/highlights-spotlights/sylvan-lake-beachfront/
+- reddeer | Gleniffer Reservoir Provincial Recreation Area | Dickson | beach | albertaparks.ca/parks/central/gleniffer-reservoir-pra/
+- reddeer | Crimson Lake Provincial Park | Rocky Mountain House | beach | albertaparks.ca/parks/central/crimson-lake-pp/
+- reddeer | Red Lodge Provincial Park | Bowden | beach | albertaparks.ca/parks/central/red-lodge-pp/
+- reddeer | Sandy Point Beach | Gull Lake | beach | lacombecounty.com/living-here/parks-and-recreation/sandy-point-beach/
+- reddeer | Pelican Point Park (Buffalo Lake) | Bashaw | beach | county.camrose.ab.ca/play-in-camrose-county/parks-campgrounds/pelican-point-park
+- reddeer | Medicine Lake Provincial Recreation Area | Rocky Mountain House | beach | albertaparks.ca/parks/central/medicine-lake-pra
+- reddeer | Strachan Provincial Recreation Area | Rocky Mountain House | beach | albertaparks.ca/parks/central/strachan-pra
+- reddeer | Fish Lake Provincial Recreation Area (Shunda Lake) | Nordegg | beach | albertaparks.ca/parks/central/fish-lake-pra
+- nnj | Hopatcong State Park | Landing | beach | dep.nj.gov/parksandforests/state-park/hopatcong-state-park
+- nnj | Wawayanda State Park | Hewitt | beach | dep.nj.gov/parksandforests/state-park/wawayanda-state-park
+- nnj | Ringwood State Park (Shepherd Lake) | Ringwood | beach | dep.nj.gov/parksandforests/state-park/ringwood-state-park
+- nnj | Darlington County Park | Mahwah | beach | bergencountynj.gov/bergen-county-department-of-parks/darlington-county-park
+- nnj | Liberty State Park | Jersey City | beach | nj.gov/dep/parksandforests/parks/libertystatepark.html
+- nnj | High Point State Park | Wantage | beach | dep.nj.gov/parksandforests/state-park/high-point-state-park
+- nnj | Swartswood State Park | Stillwater | beach | dep.nj.gov/parksandforests/state-park/swartswood-state-park
+- nnj | Harriman State Park (Lake Welch Beach) | Stony Point | beach | parks.ny.gov/visit/state-parks/lake-welch-beach-harriman-state-park
+- nnj | Bear Mountain State Park | Bear Mountain | beach | parks.ny.gov/visit/state-parks/bear-mountain-state-park
+- nnj | Rockland Lake State Park | Valley Cottage | beach | parks.ny.gov/parks/rocklandlake
+- nnj | Nyack Beach State Park | Upper Nyack | beach | parks.ny.gov/visit/state-parks/nyack-beach-state-park
+- nnj | Tallman Mountain State Park | Sparkill | beach | parks.ny.gov/visit/state-parks/tallman-mountain-state-park
+- nnj | Round Valley Recreation Area | Lebanon | beach | dep.nj.gov/parksandforests/state-park/round-valley-recreation-area
+- nnj | Spruce Run Recreation Area | Clinton | beach | dep.nj.gov/parksandforests/state-park/spruce-run-recreation-area
