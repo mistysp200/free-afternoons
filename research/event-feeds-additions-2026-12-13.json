@@ -1,0 +1,130 @@
+{
+  "nnj": {
+    "tz": "America/New_York",
+    "feeds": [
+      {
+        "at": "Franklin Lakes Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10284",
+        "skip": "\\bteen|adult|closed|board of trustees|grades 6-12"
+      },
+      {
+        "at": "Wyckoff Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10344",
+        "skip": "\\bteen|adult|closed|book club|board|monday movies|mah ?jongg|yoga|tech help"
+      },
+      {
+        "at": "Oakland Public Library (NJ)",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10316",
+        "skip": "\\bteen|adult|closed|scout|cub|pack \\d+|board|book club|tiny treasures"
+      },
+      {
+        "at": "Montclair Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10306",
+        "skip": "\\bteen|adult|senior|closed|board|book club|esl|tech|medicare|resume|job"
+      },
+      {
+        "at": "Morristown & Morris Township Library",
+        "type": "ical",
+        "url": "https://mmtlibrary.libcal.com/ical_subscribe.php?src=p&cid=21894",
+        "skip": "closed|book sale"
+      },
+      {
+        "at": "Wayne Public Library",
+        "type": "ical",
+        "url": "https://waynepubliclibrary.libcal.com/ical_subscribe.php?src=p&cid=16730",
+        "skip": "\\bteen|adult|senior|closed|board|book club|lunchbox learning|tech|esl|mah ?jongg|yoga|knit"
+      },
+      {
+        "at": "West Milford Township Library",
+        "type": "tribe",
+        "url": "https://www.wmtl.org",
+        "skip": "\\bteen|adult|closed|board of trustees|book club"
+      },
+      {
+        "at": "Ringwood Public Library",
+        "type": "tribe",
+        "url": "https://www.ringwoodlibrary.org",
+        "skip": "\\bteen|y\\.a\\.|adult|senior|closed|writing from the heart|french|mah ?jong|fiber arts|sketching|tech class|wellness evening"
+      },
+      {
+        "at": "Randolph Township Free Public Library",
+        "type": "tribe",
+        "url": "https://randolphlibrarynj.org",
+        "skip": "\\bteen|adult|closed|chair yoga|book club(?!.*grade)|comedy|tax"
+      },
+      {
+        "at": "NJ Audubon Lorrimer Sanctuary",
+        "type": "ical",
+        "url": "https://njaudubon.org/calendar/category/lorrimer-sanctuary/list/?ical=1",
+        "skip": "(?i)DeKorte|Barnegat|Fire Cider|Soap Making|Sowing|Phonograph|Wreath|Centerpiece|Coffee and Birds|Tree ID Hike"
+      },
+      {
+        "at": "Scherman Hoffman Wildlife Sanctuary",
+        "type": "ical",
+        "url": "https://njaudubon.org/?post_type=tribe_events&tribe_events_cat=scherman-hoffman-wildlife-sanctuary&ical=1&eventDisplay=list",
+        "skip": "(?i)Yoga|VIRTUAL|Photography|Lord Stirling|Hawk Rise|Duck Identification|Workshop|Lecture|Book"
+      },
+      {
+        "at": "The Growing Stage (Palace Theatre)",
+        "type": "ical",
+        "url": "https://growingstage.com/events/?ical=1",
+        "skip": "(?i)Classes Begin|Registration Opens|Creative Arts Academy"
+      },
+      {
+        "at": "Duke Farms",
+        "type": "tribe",
+        "url": "https://www.dukefarms.org",
+        "skip": "(?i)Campus Open|Campus Closed|Farm Barn Cafe|Wildlife & Ecosystem Recovery"
+      },
+      {
+        "at": "Alstede Farms",
+        "type": "tribe",
+        "url": "https://www.alstedefarms.com",
+        "skip": "(?i)Cut Your Own Christmas Tree"
+      },
+      {
+        "at": "Dey Mansion",
+        "type": "tribe",
+        "url": "https://seepassaiccounty.org",
+        "skip": "(?i)WP Presents|Shea|Artist Talk|PCAC|Rea House|Waistcoat"
+      }
+    ]
+  },
+  "reddeer": {
+    "tz": "America/Edmonton",
+    "feeds": [
+      {
+        "at": "Flatiron Building Museum",
+        "type": "tribe",
+        "url": "https://lacombemuseum.com",
+        "skip": "(?i)^(throwing clay|lacombe through the years)$"
+      },
+      {
+        "at": "Heritage Park Historical Village",
+        "type": "tribe",
+        "url": "https://heritagepark.ca",
+        "skip": "Murder at the Park|Love, Sex|Culturally Speaking|Holiday Tea|Breakfast Buffet|History Keepers"
+      },
+      {
+        "at": "Glenbow Ranch Provincial Park",
+        "type": "tribe",
+        "url": "https://grpf.ca"
+      },
+      {
+        "at": "Fish Creek Provincial Park – Bow Valley Ranch",
+        "type": "tribe",
+        "url": "https://friendsoffishcreek.org",
+        "skip": "Soundwalk|AGM|Annual General|Volunteer"
+      },
+      {
+        "at": "Alberta Aviation Museum",
+        "type": "tribe",
+        "url": "https://albertaaviationmuseum.com"
+      }
+    ]
+  }
+}
