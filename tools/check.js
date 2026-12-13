@@ -33,6 +33,36 @@ for (const dir of [".", "reddeer", "nnj"]) {
   catch (e) { fail(`${dir}/eats.js: ` + e.message); }
 }
 
+/* gap warnings (tools/gaps-log.md); they never block All clear. `node tools/check.js --gaps` lists them.
+   (a) pins with under 4 decimals (read from the source text, so 44.1230 counts as 4)
+   (b) places named in another listing's text (3+ word names ending in a kind of place, or ALLOW) with no listing of their own */
+{
+  const KIND = "Museum|Park|Center|Centre|Library|Preserve|Sanctuary|Gardens?|Zoo|Aquarium|Farm|Beach|Lighthouse|Recreation Area|Nature Area|Conservation Area|Wildlife Area|Historic Site|Arboretum|Planetarium|Observatory|Skatepark|Fairgrounds|Orchard|Forest|Refuge|Campground";
+  const SKIP = /\b(Medical|Health|Shopping|Transit|Hotel|Government|Commerce|Visitor|Welcome|Orientation|Information|Headquarters|Wellness|Education|Learning|Lending|Car Park|National Park|Regional Library|Dark Sky)\b/;
+  const LEAD = /^(?:[a-z]\S*|[A-Z]|The|At|Visit|Near|From|In|Try|Next|Inside|Across|Behind|Beside|Pair|Combine|Also|Nearby|Like|Then|Or|And|Both|Before|After|On|Up|Down|Past|By|Via|Use|Stop|See|Head|Walk|Drive|Just|Free|Its|This|Our|Your|With|Within|Beyond|For|To|Over|Under|Around|Unlike|Plus|Check|Formerly|Once|Each|Every|Some|Most|Many|Find|Ask|Bring|Park|Call|Book|Join|Meet|Explore|Hike|Swim|Skate|An?|Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday)\s+/;
+  const ALLOW = ["Fitzgerald Recreation Area"];
+  const norm = s => s.toLowerCase().replace(/’/g, "'").replace(/'s\b/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+  const re = new RegExp("((?:[A-Z][\\w'’-]*\\s+(?:of\\s+)?){2,6}(?:" + KIND + "))\\b", "g");
+  const list = process.argv.includes("--gaps");
+  for (const dir of [".", "reddeer", "nnj"]) {
+    const src = fs.readFileSync(path.join(dir, "places.js"), "utf8").replace(/ll:\[\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\]/g, 'll:["$1","$2"]');
+    const { P, T } = new Function(src + ";return{P:PLACES,T:typeof TOWNS==='object'?TOWNS:{}}")();
+    const live = P.filter(p => !p.same && !p.gone);
+    const rough = live.filter(p => Array.isArray(p.ll) && p.ll.some(v => (String(v).split(".")[1] || "").length < 4));
+    const known = [...P.map(p => p.n), ...Object.keys(T), ...live.map(p => p.t || "")].map(norm).filter(Boolean);
+    const listed = nm => { const n = norm(nm); return known.some(k => k === n || k.includes(n) || (n.includes(k) && k.includes(" "))); };
+    const miss = new Map();
+    for (const p of live) {
+      const txt = [p.ed, p.tip, ...(p.hu || []), p.hsp, p.pk].filter(x => typeof x === "string").join(" "), found = new Set();
+      for (const m of txt.matchAll(re)) { let nm = m[1].trim(); while (LEAD.test(nm)) nm = nm.replace(LEAD, ""); if (nm.split(/\s+/).length >= 3 && !SKIP.test(nm)) found.add(nm); }
+      for (const a of ALLOW) if (txt.includes(a)) found.add(a);
+      for (const nm of found) if (!listed(nm)) miss.set(nm, (miss.get(nm) || []).concat(p.n));
+    }
+    if (rough.length || miss.size) console.log(`! ${dir}: ${rough.length} pins under 4 decimals, ${miss.size} places named in listings but not listed` + (list ? "" : " (--gaps to list)"));
+    if (list) { rough.forEach(p => console.log(`    pin  ${p.n}: ${p.ll.join(", ")}`)); for (const [k, v] of miss) console.log(`    name ${k}  (in ${v.join("; ")})`); }
+  }
+}
+
 /* wording: known, accepted hits are proper names (Theatre, Centre in Maine names; SING!, MAROONED!) */
 const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("\n")
   .filter(l => (/ \| /.test(l) || /missing ed\/tip/.test(l)) && !/CA spelling|US spelling/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));

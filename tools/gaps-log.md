@@ -1,0 +1,15 @@
+# Gaps log
+
+Gaps in the listings or the way we work, why each happened, and the standing fix so it doesn't happen again. Add every new gap here as it's found.
+
+`node tools/check.js` warns (without blocking) about two of these on all three sites: pins under 4 decimals, and places named in a listing's text that have no listing of their own. `node tools/check.js --gaps` prints the lists.
+
+| Found | Gap | Why it happened | Standing fix |
+|---|---|---|---|
+| Dec 13 | Mini golf barely listed | No kind-of-place checklist | 60-kind checklist per region; family businesses included, not shops |
+| Dec 13 | Places named inside a listing but not listed (Stoddard Shell Museum, Fitzgerald rec area) | No check that mentioned places exist | Sweep listing text; check.js warns |
+| Dec 13 | Town parks mostly missing | Research went by attraction, not by town | Town-by-town parks and rec sweep in every region |
+| Dec 13 | Map pins in wrong spots | Rounded or rough coordinates, maybe a map code bug | Pins at entrance or parking, 4-5 decimals; check.js warns |
+| Dec 13 | No family discounts | Never researched | Official-source discounts; family deal filter |
+| Dec 13 | No birthday party info | Never researched | Hosts parties and Pavilion rental tags from each place's own site |
+| Dec 13 | Two sessions ran in one folder | Overlapping starts | One PC session per folder at a time |
