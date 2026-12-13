@@ -8,6 +8,8 @@ const fs = require("fs"), path = require("path"), { execFileSync } = require("ch
 const ROOT = path.join(__dirname, ".."); process.chdir(ROOT);
 let bad = 0; const fail = m => { bad++; console.log("✗ " + m); }, ok = m => console.log("✓ " + m);
 
+try { execFileSync(process.execPath, ["tools/build-legal.js"], { stdio: "inherit" }); ok("privacy and member rules pages built"); }
+catch (e) { fail("build-legal failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-reddeer.js"], { stdio: "inherit" }); ok("Alberta page built"); }
 catch (e) { fail("build-reddeer failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" }); ok("North Jersey page built"); }
@@ -36,6 +38,9 @@ const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("
   .filter(l => (/ \| /.test(l) || /missing ed\/tip/.test(l)) && !/CA spelling|US spelling/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));
 out.length ? console.log("! wording to look at:\n" + out.join("\n")) : ok("wording check");
 
+/* the member-rules version that members agree to must match the date on the rules page */
+{ const e = (fs.readFileSync("tools/build-legal.js", "utf8").match(/EFFECTIVE = "([0-9-]+)"/) || [])[1], t = (fs.readFileSync("index.html", "utf8").match(/const TERMS_V="([0-9-]+)"/) || [])[1];
+  if (e && e === t) ok("member rules version matches (" + e + ")"); else fail("TERMS_V in index.html (" + t + ") and EFFECTIVE in tools/build-legal.js (" + e + ") must be the same date"); }
 /* the privacy page names who runs the site; warn (without blocking) while that is still a placeholder */
 if (fs.existsSync("privacy.html") && fs.readFileSync("privacy.html", "utf8").includes("[Owner's name or business]")) console.log("! privacy.html still has the owner placeholder: fill it in before publishing that page.");
 

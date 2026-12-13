@@ -27,9 +27,7 @@ const { rep, repRe } = replacer(box);
 /* ---- head ---- */
 repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
 rep(`<a href="#" id="footAbout">About</a> · `, `<a href="#" id="footContact">Contact us</a> · `);
-/* the privacy page is Maine's for now; this region's footer opens its own pop-up instead */
-rep(`<a href="privacy.html">Privacy &amp; terms</a>`, `<a href="#" id="footPriv">Privacy &amp; terms</a>`);
-rep(`    <p class="note" id="privPage">The <a href="privacy.html">full privacy policy</a> has the date it was last updated and who runs the site.</p>\n`, ``);
+/* privacy.html and terms.html here are this region's own pages (tools/build-legal.js) */
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
   `content="${NP} places around North Jersey for family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);

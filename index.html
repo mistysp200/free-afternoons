@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8112Gy/oIuFaQ9SKExl1vqagBgC9lgl1vaoYiI12F1c=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K6VY9DHyIuqt5hMqyasREJTFq9MqZ7huhEKeHOeKyQc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="500+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -477,6 +477,8 @@ form[hidden]{display:none}
 .cm .meta{font-size:12px;color:var(--mute);margin-top:2px;display:flex;gap:8px;align-items:baseline}
 .cm.me .meta{justify-content:flex-end}
 .cm .meta .link{font-size:12px}
+.cmrep{margin:4px 0 0;font-size:12px;color:var(--warn);font-weight:600;overflow-wrap:anywhere}
+.blkl{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}.blkl li{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .chatnone{color:var(--mute);font-size:14px;margin:0 0 10px}
 .team .tmh{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .team .tmh h3{font-size:22px;margin:0}
@@ -831,7 +833,7 @@ body.giftopen{overflow:hidden}
     </div>
     <label>Email<input id="auAddr" type="email" required maxlength="200" autocomplete="email"></label>
     <p class="auerr" id="auEmailErr" role="alert" hidden></p>
-    <p class="note">We'll email you a one-time code, so there's no password. <a href="#" id="auPriv">Privacy &amp; terms</a></p>
+    <p class="note">We'll email you a one-time code, so there's no password. <a href="#" id="auPriv">Privacy &amp; terms</a> · <a href="terms.html" target="_blank" rel="noopener">Member rules</a></p>
     <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" type="button" id="auCancel">Cancel</button><button class="btn pri" type="submit" id="auSend">Email me a code</button></div>
   </form>
   <form id="auCode" hidden>
@@ -851,6 +853,7 @@ body.giftopen{overflow:hidden}
     <p class="auerr" id="auNameErr" role="alert" hidden></p>
     <label class="auchk" id="auFindL" hidden><input type="checkbox" id="auFind"><span>Let members find me by name in Find friends<br><span class="note">Anyone who knows your email address can still find you.</span></span></label>
     <div id="auPush" hidden></div>
+    <div id="auBlk" hidden></div>
     <p class="audel" id="auDelP"><button class="link" type="button" id="auDel">Delete my account</button></p>
     <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><button class="btn" type="button" id="auSignOut">Sign out</button><span style="display:flex;gap:8px"><button class="btn" type="button" id="auClose">Close</button><button class="btn pri" type="submit" id="auSave">Save name</button></span></div>
   </form>
@@ -860,7 +863,7 @@ body.giftopen{overflow:hidden}
     <h3 style="font-size:22px" id="aboutTitle">About Free Afternoons</h3>
     <p>Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through facebook and yelp to get there.</p>
     <p>It's free, and it always will be. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
-    <p class="note">Every listing is checked against the place's own website. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
+    <p class="note">We check listings against each place's own website and mark any we're still confirming. Hours and prices change, so check before you go. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
     <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">Get in touch</button><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>
@@ -869,24 +872,24 @@ body.giftopen{overflow:hidden}
     <h3 style="font-size:22px" id="privTitle">Privacy, terms &amp; credits</h3>
     <p class="note">Free Afternoons has no ads and no tracking. You can browse places without an account.</p>
     <ul class="note privl">
-      <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. Signing in with Google shares your email, name and photo with the site's database provider; the site never shows your Google name or photo.</li>
+      <li><b>Accounts are for adults.</b> To plan or join trips you sign in with Google or an email address. Your email address is only used to sign you in, and other members never see it. Other members see the name you choose. Signing in with Google shares your email, name and photo with the site's database provider; the site never shows your Google name or photo. Before your first post, you're asked to agree to the member rules.</li>
       <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time. Trips and their chat are deleted 90 days after the trip date.</li>
       <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites, families joining your trips, new chat messages and cancelled trips show up in your notifications. If you turn on phone notifications, your browser's own push service (from Google, Apple or Mozilla) delivers them. They show a family's name and the place, never what was written in a chat.</li>
-      <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message to keep things safe. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails go through an email delivery service.</li>
+      <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message to keep things safe. You can report a message, which tells the moderators, or block a family so you stop seeing their messages, requests and invites. They aren't told. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails are sent by an email service called Resend.</li>
       <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town. The site also keeps a copy of its own pages in this browser so it can open without a connection.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
-      <li><b>Weather, tides, the map, the sign-in code library and most fonts</b> load straight into your browser from Open-Meteo, NOAA, OpenStreetMap, jsDelivr and Google Fonts. Google's sign-in button loads from Google only when you open the sign-in box. These services see an ordinary web request, as with any website.</li>
+      <li><b>Weather, tides, the map, the sign-in code library and most fonts</b> load straight into your browser from Open-Meteo, NOAA, OpenStreetMap, jsDelivr, unpkg and Google Fonts. When you open the sign-in box, Google's sign-in button loads from Google, and a spam check called Turnstile loads from Cloudflare. These services see an ordinary web request, as with any website.</li>
       <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
     </ul>
-    <p class="note" id="privPage">The <a href="privacy.html">full privacy policy</a> has the date it was last updated and who runs the site.</p>
-    <p class="note">Questions? Use “Suggest a place” at the bottom of the list and leave your email.</p>
+    <p class="note" id="privPage">The full <a href="privacy.html">privacy policy</a> and <a href="terms.html">member rules</a> have all the details, including who runs the site and how long things are kept.</p>
+    <p class="note">Questions, or a copyright concern? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>
     <h3 style="font-size:18px">Using Free Afternoons</h3>
     <ul class="note privl">
       <li><b>Check before you go.</b> Listings come from official sources, but hours, prices, trails and conditions change. Confirm with the place, especially before a group trip.</li>
       <li><b>Outdoors, you're the judge.</b> Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather, and keep an eye on your own children.</li>
       <li><b>Trips are between families.</b> Free Afternoons helps families find each other but doesn't screen members. Use the same care you would at any public meetup, and each family looks after its own children.</li>
-      <li><b>Be kind.</b> No harassment, hateful content, spam or selling, and please don't share children's full names or personal details in chat. Moderators may remove messages, trips or accounts that break these rules.</li>
+      <li><b>Be kind.</b> No harassment, hateful content, spam or selling, and please don't share children's full names or personal details in chat. Moderators may remove messages, trips or accounts that break the <a href="terms.html">member rules</a>.</li>
       <li><b>No guarantees.</b> The site is free and offered as is. Free Afternoons is an independent guide, not affiliated with the places listed, and isn't responsible for what happens on trips or at the places you visit.</li>
     </ul>
     <p class="note">Drive times are by road from the center of your town, so allow extra for traffic, weather and stops.</p>
@@ -894,6 +897,22 @@ body.giftopen{overflow:hidden}
     <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> roads. Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>). Photo: Jordan Pond, <a href="https://commons.wikimedia.org/wiki/File:Acadia_National_Park,_Jordan_Pond_and_the_Bubbles.jpg" rel="noopener">National Park Service</a> (public domain).</p>
     <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
   </form>
+</dialog>
+<dialog id="rules" aria-labelledby="rulesTitle">
+  <div>
+    <h3 style="font-size:22px" id="rulesTitle">Before you post</h3>
+    <p class="note">A few ground rules keep trips friendly and safe for everyone.</p>
+    <ul class="note privl">
+      <li><b>Be kind.</b> No harassment, hateful content, spam or selling.</li>
+      <li><b>Keep kids' details private.</b> Skip children's full names and schools, and keep phone numbers and addresses out of chat.</li>
+      <li><b>Meet in public, and watch your own kids.</b> Members aren't screened, so take the care you would at any meetup.</li>
+      <li><b>What you post stays yours.</b> You let Free Afternoons show it to the people it's meant for. Moderators may remove anything that breaks the rules.</li>
+    </ul>
+    <p class="note">The full <a href="terms.html" target="_blank" rel="noopener">member rules</a> and <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a> have the details.</p>
+    <label class="auchk"><input id="rulesOk" type="checkbox"> I've read the member rules and agree to them.</label>
+    <p class="auerr" id="rulesErr" role="alert" hidden></p>
+    <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" type="button" id="rulesCancel">Not now</button><button class="btn pri" type="button" id="rulesGo">Agree and post</button></div>
+  </div>
 </dialog>
 <dialog id="sugg">
   <form id="suggForm">
@@ -1293,8 +1312,8 @@ function noteHTML(x){const un=x.read_at?"":" unread",who=esc(x.actor_name);
   if(x.kind==="friend_added")return`<div class="nitem nstatic${un}"><b>You and ${who} are now friends</b><span class="s">You'll each see the other's friends-only trips.</span></div>`;
   if(x.kind==="trip_invite"){const d=parseYmd(x.trip_date),when=esc(fmtDay(d))+", "+fmtT(x.trip_time.slice(0,5)),live=upTrips().some(t=>t.id===x.trip_id);
     return live?`<button type="button" class="nitem${un}" data-trip="${x.trip_id}"><b>${who} invited you to ${esc(x.place_name)}</b><span class="s">${when}</span></button>`:`<div class="nitem nstatic${un}"><b>${who} invited you to ${esc(x.place_name)}</b><span class="s">${when} · this trip has passed or was cancelled</span></div>`}
-  if(x.kind==="trip_joined"||x.kind==="trip_message"){const d=parseYmd(x.trip_date),when=esc(fmtDay(d))+", "+fmtT(x.trip_time.slice(0,5)),live=upTrips().some(t=>t.id===x.trip_id),
-      what=x.kind==="trip_joined"?`${who} is going to your trip at ${esc(x.place_name)}`:`${who} posted in the chat for ${esc(x.place_name)}`;
+  if(x.kind==="trip_joined"||x.kind==="trip_message"||x.kind==="chat_report"){const d=parseYmd(x.trip_date),when=esc(fmtDay(d))+", "+fmtT(x.trip_time.slice(0,5)),live=upTrips().some(t=>t.id===x.trip_id),
+      what=x.kind==="trip_joined"?`${who} is going to your trip at ${esc(x.place_name)}`:x.kind==="chat_report"?`A message was reported in the chat for ${esc(x.place_name)}`:`${who} posted in the chat for ${esc(x.place_name)}`;
     return live?`<button type="button" class="nitem${un}" data-trip="${x.trip_id}"><b>${what}</b><span class="s">${when}</span></button>`:`<div class="nitem nstatic${un}"><b>${what}</b><span class="s">${when} · this trip has passed or was cancelled</span></div>`}
   return cancelNote(x)}
 function openBell(){const list=notes(),panel=$("#npanel"),gone=NOTIFS.slice();
@@ -1351,7 +1370,7 @@ function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const
     <div class="tipf"><textarea maxlength="300" rows="2" aria-label="Your tip" placeholder="Trail conditions, parking, what the kids loved…"></textarea>${TIPX?`<select class="sel tipwhen" aria-label="When were you there?"><option value="">When were you there?</option>${opts}</select>`:""}<button type="button" class="btn sm sea" data-tippost="${pid}">Share tip</button></div>`}
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-tippost],[data-tipdel],[data-tiprep],[data-tiphide],[data-tipvote]");if(!b||!sb||!ME)return;e.preventDefault();
   const box=b.closest("[data-tips]"),pid=box&&box.dataset.tips;if(!pid)return;let r;
-  if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}b.disabled=true;
+  if(b.dataset.tippost){const ta=box.querySelector("textarea"),body=ta.value.trim(),w=box.querySelector(".tipwhen"),visited=w&&w.value;if(!body){ta.focus();return}if(!await agreeFirst())return;b.disabled=true;
     r=await sb.from("place_tips").insert(visited?{place_id:pid,body,visited}:{place_id:pid,body});b.disabled=false;if(r.error)return toast(/Too many/.test(r.error.message)?"Too many tips at once. Try again soon.":"Couldn't post that tip. Try again.");toast("Thanks for the tip.")}
   else if(b.dataset.tipvote){const id=+b.dataset.tipvote,v=b.dataset.v==="1";
     r=b.getAttribute("aria-pressed")==="true"?await sb.from("place_tip_votes").delete().eq("tip_id",id).eq("user_id",ME.id):await sb.from("place_tip_votes").upsert({tip_id:id,still_true:v},{onConflict:"tip_id,user_id"});
@@ -1706,11 +1725,11 @@ async function loadNotifs(){if(!sb||!ME)return;const me=ME.id,{data,error}=await
 async function markNotifsRead(){if(!sb||!ME||!NOTIFS.some(x=>!x.read_at))return;const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).eq("user_id",ME.id).is("read_at",null);
   if(!error){NOTIFS.forEach(x=>{if(!x.read_at)x.read_at=at});renderBell()}}
 /* opening a trip clears its "joined" and chat notices */
-async function markTripNotes(id){const un=NOTIFS.filter(x=>x.trip_id===id&&!x.read_at&&(x.kind==="trip_joined"||x.kind==="trip_message"));if(!un.length||!sb||!ME)return;
+async function markTripNotes(id){const un=NOTIFS.filter(x=>x.trip_id===id&&!x.read_at&&(x.kind==="trip_joined"||x.kind==="trip_message"||x.kind==="chat_report"));if(!un.length||!sb||!ME)return;
   const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).in("id",un.map(x=>x.id));if(!error){un.forEach(x=>{x.read_at=at});renderBell()}}
 function dropNotifSub(){if(NOTIFSUB&&sb)sb.removeChannel(NOTIFSUB);NOTIFSUB=null}
 function subNotifs(){dropNotifSub();pushResave();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id;
-    if(!(here&&n.kind==="trip_message"))toast({friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name,trip_joined:n.actor_name+" is going to your trip at "+n.place_name,trip_message:n.actor_name+" posted in the chat for "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
+    if(!(here&&n.kind==="trip_message"))toast({friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name,trip_joined:n.actor_name+" is going to your trip at "+n.place_name,trip_message:n.actor_name+" posted in the chat for "+n.place_name,chat_report:"A message was reported in the chat for "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
     await loadNotifs();if(here)markTripNotes(TRIP);if(n.kind!=="trip_cancelled")await loadFriends();loadTrips();if(!$("#npanel").hidden)openBell()}).subscribe()}
 async function joinTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr)return;if(!ME)return askSignIn();
   const joining=!tr.going.includes("You");
@@ -1728,12 +1747,24 @@ async function cancelTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr||!ME||t
 
 /* ---------- trip chat: only people going can read or post; the database enforces it ---------- */
 const CHATDRAFT={};let CHATSUB=null,CHATSUBID=null,SENDING=false;
+/* Report and block (the chat-safety SQL in supabase/). Until those tables exist, the buttons stay hidden. */
+let BLOCKS=new Set(),BLK_OK=false;const CHATREP=new Set();
+async function loadBlocks(){if(!sb||!ME)return;const me=ME.id,{data,error}=await sb.from("member_blocks").select("blocked_id");
+  if(!ME||ME.id!==me)return;BLK_OK=!error;BLOCKS=new Set(BLK_OK?data.map(b=>b.blocked_id):[])}
+async function loadReports(x){if(!ORG||!BLK_OK||!x||!x.chat||!x.chat.length)return;
+  const{data,error}=await sb.from("chat_reports").select("message_id,reason").in("message_id",x.chat.map(m=>m.id));if(error)return;
+  x.chat.forEach(m=>{m.reps=data.filter(r=>r.message_id===m.id).map(r=>r.reason||"")});renderChatLog(x)}
+async function blockMember(id,nm){if(!sb||!ME||!BLK_OK||!id||id===ME.id)return;
+  if(!confirm("Block "+nm+"?\n\nYou won't see their chat messages, and they can't send you friend requests or invites. If you're friends, that ends. They aren't told, and you can unblock them in Account."))return;
+  const{error}=await sb.from("member_blocks").insert({blocked_id:id});
+  if(error&&error.code!=="23505")return toast(sbError(error,"Couldn't block them. Try again."));
+  BLOCKS.add(id);toast(nm+" is blocked");await loadFriends();loadNotifs();const x=TRIP&&S.trips.find(t=>t.id===TRIP);if(x)renderChatLog(x)}
 const linkify=s=>esc(s).replace(/https?:\/\/[^\s<]*[^\s<.,!?;:)]/g,u=>`<a href="${u}" target="_blank" rel="noopener nofollow">${u}</a>`);
 function chatLogHTML(x){if(x.chatErr)return`<p class="chatnone">Messages couldn't load. <button type="button" class="link" data-chatretry="1">Try again</button></p>`;
   if(!x.chat)return`<p class="chatnone">Loading messages…</p>`;
   if(!x.chat.length)return"";
-  const host=ME&&x.hostId===ME.id||ORG;
-  return`<ul class="chatlog" tabindex="0" aria-label="Trip chat messages">${x.chat.map(m=>{const mine=ME&&m.uid===ME.id,name=mine?"You":m.who;return`<li class="cm${mine?" me":""}">${av(name)}<div><div class="bub">${linkify(m.text)}</div><div class="meta"><span>${mine?"You":nmBtn(m.uid,name)} · ${ago(m.at)}</span>${mine||host?`<button type="button" class="link" data-chatdel="${m.id}" aria-label="Delete this message">Delete</button>`:""}</div></div></li>`}).join("")}</ul>`}
+  const host=ME&&x.hostId===ME.id||ORG,list=x.chat.filter(m=>!BLOCKS.has(m.uid));if(!list.length)return"";
+  return`<ul class="chatlog" tabindex="0" aria-label="Trip chat messages">${list.map(m=>{const mine=ME&&m.uid===ME.id,name=mine?"You":m.who,rep=ORG&&m.reps&&m.reps.length;return`<li class="cm${mine?" me":""}">${av(name)}<div><div class="bub">${linkify(m.text)}</div>${rep?`<p class="cmrep">Reported${m.reps.length>1?" by "+m.reps.length+" families":""}${m.reps.filter(Boolean).map(r=>": "+esc(r)).join(";")} <button type="button" class="link" data-chatclear="${m.id}">Clear</button></p>`:""}<div class="meta"><span>${mine?"You":nmBtn(m.uid,name)} · ${ago(m.at)}</span>${mine||host?`<button type="button" class="link" data-chatdel="${m.id}" aria-label="Delete this message">Delete</button>`:""}${!mine&&ME&&BLK_OK?(CHATREP.has(m.id)?`<span>Reported</span>`:`<button type="button" class="link" data-chatrep="${m.id}" aria-label="Report this message">Report</button>`)+`<button type="button" class="link" data-chatblk="${m.uid}" data-nm="${esc(name)}" aria-label="Block ${esc(name)}">Block</button>`:""}</div></div></li>`}).join("")}</ul>`}
 function renderChatLog(x){const box=$("#chatLog");if(!box||TRIP!==x.id)return;box.innerHTML=chatLogHTML(x);const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight}
 function renderChat(x){const box=$("#tripChat");if(!box)return;
   if(!x.going.includes("You")&&ORG){box.innerHTML=`<div id="chatLog" role="log" aria-live="polite"></div><p class="sample" style="margin:8px 0 0">You're reading this as a moderator. Join the trip to post.</p>`;renderChatLog(x);return}
@@ -1745,7 +1776,7 @@ async function loadChat(id){const x=S.trips.find(t=>t.id===id);if(!x)return;x.ch
   const{data,error}=await sb.from("trip_messages").select("id,body,created_at,user_id,profiles(display_name)").eq("trip_id",id).order("created_at",{ascending:false}).limit(200);
   const y=S.trips.find(t=>t.id===id);if(!y)return;
   if(error){y.chatErr=true;renderChatLog(y);return}
-  y.chat=data.reverse().map(m=>({id:m.id,uid:m.user_id,who:m.profiles&&m.profiles.display_name||"A family",text:m.body,at:Date.parse(m.created_at)}));renderChatLog(y)}
+  y.chat=data.reverse().map(m=>({id:m.id,uid:m.user_id,who:m.profiles&&m.profiles.display_name||"A family",text:m.body,at:Date.parse(m.created_at)}));renderChatLog(y);loadReports(y)}
 async function addIncoming(id,m){const x=S.trips.find(t=>t.id===id);if(!x||!x.chat||x.chat.some(c=>c.id===m.id))return;
   let who=m.user_id===(ME&&ME.id)?"You":x.names[m.user_id];
   if(!who){const{data}=await sb.from("profiles").select("display_name").eq("id",m.user_id).maybeSingle();who=data&&data.display_name||"A family";if(x.chat.some(c=>c.id===m.id))return}
@@ -1760,7 +1791,7 @@ function syncChat(x){const going=x&&(x.going.includes("You")||ORG);
     .on("postgres_changes",{event:"DELETE",schema:"public",table:"trip_messages"},p=>{const t=S.trips.find(t=>t.id===id);if(t&&t.chat&&t.chat.some(c=>c.id===p.old.id)){t.chat=t.chat.filter(c=>c.id!==p.old.id);renderChatLog(t)}})
     .subscribe(st=>{if(st==="SUBSCRIBED")loadChat(id)});
   loadChat(id)}
-async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");if(SENDING||!x||!inp||!x.going.includes("You"))return;const v=inp.value.trim();if(!v)return;
+async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");if(SENDING||!x||!inp||!x.going.includes("You"))return;const v=inp.value.trim();if(!v)return;if(!await agreeFirst())return;
   SENDING=true;const{data,error}=await sb.from("trip_messages").insert({trip_id:x.id,body:v}).select("id,user_id,body,created_at").single();SENDING=false;
   if(error)return toast(sbError(error,"Your message didn't send. Try again."));
   delete CHATDRAFT[x.id];const now=$("#chatIn");if(now){now.value="";now.focus()}await addIncoming(x.id,data)}
@@ -1792,6 +1823,14 @@ tdlg.addEventListener("click",async e=>{
     const{error}=await sb.rpc("let_back_on_trip",{trip:id,person:lb.dataset.letback});
     if(error){lb.disabled=false;return toast(sbError(error,"Couldn't do that. Try again."))}
     toast("They can see and join this trip again");loadRemoved(id);return}
+  const rp=e.target.closest("[data-chatrep]");if(rp){const id=+rp.dataset.chatrep,why=prompt("Report this message to the moderators?\n\nYou can say what's wrong if you like. It's optional.","");if(why===null)return;
+    rp.disabled=true;const{error}=await sb.from("chat_reports").insert({message_id:id,reason:why.trim().slice(0,300)||null});
+    if(error&&error.code!=="23505"){rp.disabled=false;return toast(sbError(error,"Couldn't send that report. Try again."))}
+    CHATREP.add(id);const x=S.trips.find(t=>t.id===TRIP);if(x)renderChatLog(x);toast("Thanks. A moderator will take a look.");return}
+  const bk=e.target.closest("[data-chatblk]");if(bk){blockMember(bk.dataset.chatblk,bk.dataset.nm);return}
+  const cl=e.target.closest("[data-chatclear]");if(cl){const id=+cl.dataset.chatclear;cl.disabled=true;const{error}=await sb.from("chat_reports").delete().eq("message_id",id);
+    if(error){cl.disabled=false;return toast(sbError(error,"Couldn't clear that. Try again."))}
+    const x=S.trips.find(t=>t.id===TRIP),m=x&&x.chat&&x.chat.find(c=>c.id===id);if(m){m.reps=[];renderChatLog(x)}toast("Report cleared");return}
   const b=e.target.closest("[data-chatdel]");if(!b)return;
   if(!confirm("Delete this message for everyone?"))return;
   const id=+b.dataset.chatdel,x=S.trips.find(t=>t.id===TRIP),{error}=await sb.from("trip_messages").delete().eq("id",id);
@@ -1961,7 +2000,7 @@ function askSignIn(why,after){if(!sb){toast("Sign-in isn't available right now. 
   AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();loadTs();syncGoogleBtn();$("#auAddr").focus()}
 function openAccount(first){$("#auAcctH").textContent=first?"What name should others see?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
-  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;if(!first)loadFindable();renderPushBox(first);$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
+  $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;if(!first)loadFindable();renderPushBox(first);if(first)$("#auBlk").hidden=true;else renderBlocked();$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
 function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:"Sign in";$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
@@ -1997,13 +2036,32 @@ $("#auDel").addEventListener("click",async()=>{if(!ME)return;
   adlg.close();await sb.auth.signOut({scope:"local"});toast("Your account was deleted")});
 $("#auSignOut").addEventListener("click",async()=>{adlg.close();await pushOff(true);await sb.auth.signOut({scope:"local"});toast("You're signed out")});
 function runAfterSignIn(){const f=AFTER_SIGNIN;AFTER_SIGNIN=null;if(f)f()}
+/* the member rules: a member agrees once before their first post; a new TERMS_V asks again */
+const TERMS_V="2026-12-20";
+function agreeFirst(){if(!ME)return Promise.resolve(false);if(ME.terms===TERMS_V)return Promise.resolve(true);
+  const d=$("#rules");$("#rulesOk").checked=false;authMsg("#rulesErr","");
+  return new Promise(res=>{let done=false;const fin=v=>{if(!done){done=true;res(v)}};
+    d.onclose=()=>fin(false);
+    $("#rulesGo").onclick=async()=>{if(!$("#rulesOk").checked){authMsg("#rulesErr","Tick the box to agree first.");$("#rulesOk").focus();return}
+      const b=$("#rulesGo");b.disabled=true;const{error}=await sb.auth.updateUser({data:{terms:TERMS_V,terms_at:new Date().toISOString()}});b.disabled=false;
+      if(error){authMsg("#rulesErr",sbError(error,"Couldn't save that. Try again."));return}
+      ME.terms=TERMS_V;fin(true);d.close()};
+    if(d.showModal)d.showModal();else d.setAttribute("open","")})}
+$("#rulesCancel").addEventListener("click",()=>$("#rules").close());
+async function renderBlocked(){const box=$("#auBlk");box.hidden=true;if(!sb||!ME||!BLK_OK||!BLOCKS.size)return;
+  const{data,error}=await sb.rpc("my_blocks");if(error||!data||!data.length)return;
+  box.innerHTML=`<div class="privnote"><b>Families you blocked</b><ul class="blkl">${data.map(b=>`<li><span>${esc(b.display_name)}</span><button class="link" type="button" data-unblock="${b.blocked_id}" data-nm="${esc(b.display_name)}">Unblock</button></li>`).join("")}</ul></div>`;box.hidden=false}
+$("#auBlk").addEventListener("click",async e=>{const b=e.target.closest("[data-unblock]");if(!b||!ME)return;b.disabled=true;
+  const{error}=await sb.from("member_blocks").delete().eq("blocked_id",b.dataset.unblock);b.disabled=false;
+  if(error)return toast(sbError(error,"Couldn't unblock them. Try again."));
+  BLOCKS.delete(b.dataset.unblock);toast(b.dataset.nm+" is unblocked");renderBlocked();if(TRIP)loadChat(TRIP)});
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
   if(AUTH_READY&&uid===(ME&&ME.id))return;
-  if(!uid){ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
+  if(!uid){ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;CHATREP.clear();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
   const{data}=await sb.from("profiles").select("display_name").eq("id",uid).maybeSingle();
-  ME={id:uid,email:session.user.email,name:data&&data.display_name||"New family"};AUTH_READY=true;renderAuthBtn();
+  ME={id:uid,email:session.user.email,name:data&&data.display_name||"New family",terms:(session.user.user_metadata||{}).terms||""};AUTH_READY=true;renderAuthBtn();
   if(adlg.open)adlg.close();
-  await Promise.all([loadTrips(),loadFriends()]);loadNotifs();subNotifs();
+  await Promise.all([loadTrips(),loadFriends(),loadBlocks()]);loadNotifs();subNotifs();
   const fromG=takeGoogle();if(fromG){sb.auth.updateUser({data:{adult_confirmed:true}}).catch(()=>{});
     if(/^#(trip|friend)=/.test(fromG.hash)&&!location.hash)history.replaceState(null,"",fromG.hash);
     if(ME.name!=="New family")toast("You're signed in")}
@@ -2157,6 +2215,7 @@ $("#plEndBtn").addEventListener("click",()=>{$("#plEndAdd").hidden=true;$("#plEn
 $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,end=END_OK?$("#plEnd").value:"",p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
   if(end&&end<=time){toast("The end time needs to be after the start.");$("#plEnd").focus();return}
   if(FR_OK&&!planVis()){authMsg("#plVisErr","Choose who the trip is for.");document.querySelector('input[name="plvis"]').focus();return}
+  if(!await agreeFirst())return;
   btn.disabled=true;const rep=SERIES_OK?$("#plRep").value:"",base={place_name:p.n,trip_time:time,...(end?{end_time:end}:{}),note:$("#plNote").value.trim(),visibility:FR_OK?planVis():"all",ages:planAges()};
   let rows=[Object.assign({trip_date:date},base)];
   if(rep){const sid=crypto.randomUUID(),d0=parseYmd(date);rows=[d0].concat(nextDates(rep,d0,REP_AHEAD[rep]-1)).map(d=>Object.assign({trip_date:ymd(d),series_id:sid,repeat_rule:rep},base))}
@@ -2302,7 +2361,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();const btn=
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
 $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
-  `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="privacy.html">Privacy &amp; terms</a></p>`;
+  `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
 const mdlg=$("#mine");
@@ -2380,8 +2439,6 @@ document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))re
 /* the Alberta footer has a Contact us link in place of About */
 {const fc=$("#footContact");if(fc)fc.addEventListener("click",e=>{e.preventDefault();openSugg("idea")})}
 {const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutContact").addEventListener("click",()=>{ad.close();openSugg("idea")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
-/* the footer links to the privacy page where there is one, otherwise it opens the pop-up */
-{const fp=$("#footPriv");if(fp)fp.addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
 function privFromHash(){if(location.hash!=="#privacy")return;const d=$("#priv");if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute("open","")}
 $("#priv").addEventListener("close",()=>{if(location.hash==="#privacy")history.replaceState(null,"",location.pathname+location.search)});
@@ -2412,7 +2469,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-orgh
 loadDrive();render();renderSocial();loadWx();loadTides();renderAuthBtn();
 /* ---------- first-visit tour: a welcome and five key features, shown once, replayable from the footer ---------- */
 const TOUR=[
-  [null,"Welcome to Free Afternoons","Hundreds of places for family adventures, each with hours, costs and drive times checked against official sources. Here's how to find a good one in under a minute."],
+  [null,"Welcome to Free Afternoons","Hundreds of places for family adventures, each with hours and costs from official sources, and drive times from your town. Here's how to find a good one in under a minute."],
   ["#fromIn","Start from home","Choose your town, or use your current location, then set how far you'll drive. Every place shows its drive time by road."],
   ["#days","Pick a day","Choose a day and time to see what's open. Each day shows the forecast, so a wet one can steer you indoors."],
   ["#fbtn","Find the right fit","Filters narrow it down by cost, indoors or out, and learning topics, including Little ones. Homeschool programs finds places that run classes and days for homeschoolers."],
