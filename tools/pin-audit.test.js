@@ -62,7 +62,7 @@ console.log(`${n} offline checks passed`);
       ? (/"head"/.test(body) ? { elements: [{ type: "way", id: 1, tags: { name: "Head of Tide Park", leisure: "park" }, center: { lat: 43.9627, lon: -69.93 }, bounds: { minlat: 43.96, minlon: -69.933, maxlat: 43.965, maxlon: -69.927 } }] }
         : /parking/.test(body) ? { elements: [{ type: "way", id: 10, tags: { amenity: "parking" }, center: { lat: 43.9615, lon: -69.9295 } }] } : { elements: [] })
       : /street=6/.test(url) ? [{ lat: "44.0089", lon: "-69.8959", osm_type: "node", osm_id: 5, name: "" }] : [];
-    return { ok: true, status: 200, json: async () => j }; };
+    return { ok: true, status: 200, json: async () => j, text: async () => JSON.stringify(j) }; };
   const r = await A.locate(Object.assign({ ll: [43.958, -69.985] }, HOT), "me", topsham, {});
   assert.strictEqual(r.conf, "high"); assert.deepStrictEqual(r.new, [43.9615, -69.9295]); assert(r.moved_m > 4000);
   const s = await A.locate({ n: "Matthew Townsend Parker Memorial Skatepark", t: "Bowdoinham", ll: [44.00888, -69.89593], s: "out", ty: "play", pk: "6 Main Street, by Mailly Waterfront Park." }, "me", [44.0087, -69.8988], {});

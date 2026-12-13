@@ -9,7 +9,8 @@ Gaps in the listings or the way we work, why each happened, and the standing fix
 | Dec 13 | Mini golf barely listed | No kind-of-place checklist | 60-kind checklist per region; family businesses included, not shops |
 | Dec 13 | Places named inside a listing but not listed (Stoddard Shell Museum, Fitzgerald rec area) | No check that mentioned places exist | Sweep listing text; check.js warns |
 | Dec 13 | Town parks mostly missing | Research went by attraction, not by town | Town-by-town parks and rec sweep in every region |
-| Dec 13 | Map pins in wrong spots | Rounded or rough coordinates, maybe a map code bug | Pins at entrance or parking, 4-5 decimals; check.js warns |
+| Dec 13 | Map pins in wrong spots | Coordinates typed or estimated by hand, never looked up (the map code is fine) | Pins at entrance or parking, 4-5 decimals; check.js warns; OpenStreetMap audit (pin-tiles.js, pin-audit.js, apply-pins.js); held pins in tools/pin-review.md |
 | Dec 13 | No family discounts | Never researched | Official-source discounts; family deal filter |
 | Dec 13 | No birthday party info | Never researched | Hosts parties and Pavilion rental tags from each place's own site |
 | Dec 13 | Two sessions ran in one folder | Overlapping starts | One PC session per folder at a time |
+| Dec 13 | Big places pinned at the wrong way in: the middle of a park, a different car park, or the park instead of the spot in brackets ("Harriman State Park (Lake Welch Beach)") | One pin per listing, picked without the trail map | New listings: pin the lot the `pk` text names, from the place's own map; a spot in brackets gets that spot's own lot; never a park's centre |

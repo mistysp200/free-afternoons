@@ -27,8 +27,8 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const OUT = path.join(ROOT, "research", "pins");
-const UA = "FreeAfternoons-pin-audit/1.0 (+https://freeafternoons.org)";
-const OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+const UA = "pin-audit/1.0 (node.js script)";
+const OVERPASS = ["https://overpass-api.de/api/interpreter"]; // the mirrors were broken in Dec 2026
 const NOMINATIM = "https://nominatim.openstreetmap.org/search";
 const SITES = {
   me: { dir: ROOT, towns: "ME_TOWNS", state: "Maine", cc: "us" },
@@ -60,6 +60,33 @@ function nameScore(listing, osm) {
   if (b.includes(a) || a.includes(b)) s = Math.max(s, 0.85);
   return Math.round(s * 100) / 100;
 }
+/* Both ways, only little words ignored: the share of the listing's words in the OSM name, and of the OSM name's words
+   in the listing, whichever is lower. "Historic Speedwell" vs "Speedwell Park" is 0.5; "Hedden County Park" vs "Hedden Park" 0.67. */
+const QUAL = new Set("winter summer indoor outdoor north south east west upper lower".split(" "));
+const LITTLE = new Set("the a an of and at in on for to by".split(" "));
+function strictScore(listing, osm) {
+  if (!osm) return 0;
+  const a = words(String(listing).replace(/\(.*?\)/g, " ")).filter(w => !LITTLE.has(w)), b = words(osm).filter(w => !LITTLE.has(w));
+  if (!a.length || !b.length) return 0;
+  const sa = new Set(a), sb = new Set(b);
+  /* a qualifier in the listing that the OSM name lacks means a different spot ("Winter" market, "North" lot) */
+  if (a.some(w => QUAL.has(w) && !sb.has(w))) return 0.5;
+  return Math.round(Math.min(a.filter(w => sb.has(w)).length / a.length, b.filter(w => sa.has(w)).length / b.length) * 100) / 100;
+}
+/* Kind words: a listing called "... Museum" must not match "... Library" just because the town name matches.
+   When the listing names a kind, the OSM name must name the same kind, or the OSM tags must say it is that kind. */
+const KINDS = { museum: t => t.tourism === "museum" || t.tourism === "gallery", library: t => t.amenity === "library", school: t => t.amenity === "school",
+  park: t => /park|nature_reserve|garden|recreation_ground/.test(t.leisure || "") || t.boundary === "protected_area" || t.boundary === "national_park",
+  preserve: t => t.leisure === "nature_reserve" || t.boundary === "protected_area", farm: t => /farm|orchard/.test(t.landuse || "") || t.place === "farm",
+  zoo: t => t.tourism === "zoo", market: t => t.amenity === "marketplace", beach: t => t.natural === "beach", theatre: t => t.amenity === "theatre", theater: t => t.amenity === "theatre",
+  church: t => t.amenity === "place_of_worship", lighthouse: t => t.man_made === "lighthouse", arena: t => /ice_rink|sports_centre|stadium/.test(t.leisure || ""),
+  pool: t => t.leisure === "swimming_pool" || t.leisure === "water_park", golf: t => /golf|miniature_golf/.test(t.leisure || ""), garden: t => t.leisure === "garden",
+  center: () => false, centre: () => false, trail: t => t.highway === "trailhead" || t.route === "hiking", camp: t => /camp/.test(t.tourism || "") };
+function kindOk(listing, t) {
+  const lk = words(listing).filter(w => w in KINDS); if (!lk.length) return true;
+  const on = new Set([t.name, t.alt_name, t.official_name].filter(Boolean).flatMap(words));
+  return lk.some(k => on.has(k) || KINDS[k](t)) || (lk.every(k => k === "center" || k === "centre" || k === "trail"));
+}
 /* The regex sent to Overpass: the rarest-looking key words, all required, any order is not possible
    in one regex, so use the longest two key words as separate filters. */
 function nameFilters(listing) {
@@ -84,14 +111,17 @@ let CACHE = {};
 async function get(url, body) {
   const key = url + (body ? "\n" + body : "");
   if (CACHE[key]) return CACHE[key];
-  for (let tries = 0; tries < 6; tries++) {
+  for (let tries = 0; tries < 10; tries++) {
     try {
       const res = await fetch(url, body ? { method: "POST", headers: { "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded" }, body: "data=" + encodeURIComponent(body) } : { headers: { "User-Agent": UA, "Accept-Language": "en" } });
-      if (res.status === 429 || res.status === 504 || res.status >= 500) { await sleep(15000 * (tries + 1)); continue; }
+      if (res.status === 429 || res.status === 504 || res.status >= 500) { await sleep(Math.min(15000 * 2 ** tries, 240000)); continue; }
       if (!res.ok) throw new Error(res.status + " " + url);
-      const j = await res.json(); CACHE[key] = j; await sleep(1100); return j;
-    } catch (e) { if (tries === 5) throw e; await sleep(5000 * (tries + 1)); }
+      const txt = await res.text(); let j;
+      try { j = JSON.parse(txt); } catch (e) { await sleep(Math.min(15000 * 2 ** tries, 240000)); continue; } // a busy server sometimes answers 200 with an HTML page
+      CACHE[key] = j; await sleep(1100); return j;
+    } catch (e) { if (tries === 9) throw e; await sleep(5000 * (tries + 1)); }
   }
+  throw new Error("server busy, gave up: " + url);
 }
 let opIdx = 0;
 async function overpass(q) {
@@ -107,18 +137,61 @@ async function nominatim(params) {
   return (await get(u)) || [];
 }
 
+/* ---------- local tiles from tools/pin-tiles.js (used instead of per-place Overpass queries when present) ---------- */
+let LOCAL = null;
+function loadTiles(site) {
+  const dir = path.join(OUT, "tiles"); if (!fs.existsSync(dir)) return null;
+  const files = fs.readdirSync(dir).filter(f => f.startsWith(site + "_")); if (!files.length) return null;
+  const seen = new Map();
+  for (const f of files) for (const e of JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))) seen.set(e.type + e.id, e);
+  const named = [], acc = [];
+  for (const e of seen.values()) { const t = e.tags || {}; if (!at(e)) continue;
+    if (t.name || t.alt_name || t.official_name) named.push(e);
+    if (t.amenity === "parking" || t.highway === "trailhead" || t.entrance) acc.push(e); }
+  return { named, acc };
+}
+/* same as the Overpass name query: the two longest key words must both appear (name, alt_name or official_name) */
+/* The tiles hold centres only; fetch the outline box of every way or relation that could match a listing, in a few id queries. */
+async function addBounds(site, P) {
+  const file = path.join(OUT, "tiles", `bounds_${site}.json`);
+  let have = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+  const want = new Set();
+  for (const p of P) { const c = Array.isArray(p.ll) ? p.ll : null; if (!c) continue;
+    for (const e of localNamed(p.n, c, 25000)) if (e.type !== "node" && !have[e.type + e.id]) want.add(e.type + "/" + e.id); }
+  const ids = [...want];
+  for (let i = 0; i < ids.length; i += 400) {
+    const part = ids.slice(i, i + 400), w = part.filter(x => x[0] === "w").map(x => x.split("/")[1]), r = part.filter(x => x[0] === "r").map(x => x.split("/")[1]);
+    const q = `(${w.length ? "way(id:" + w.join(",") + ");" : ""}${r.length ? "relation(id:" + r.join(",") + ");" : ""});out ids bb;`;
+    for (const e of await overpass(q)) if (e.bounds) have[e.type + e.id] = e.bounds;
+    fs.writeFileSync(file, JSON.stringify(have));
+    console.log(`${site}: outlines ${Math.min(i + 400, ids.length)}/${ids.length}`);
+  }
+  for (const e of LOCAL.named) if (have[e.type + e.id]) e.bounds = have[e.type + e.id];
+}
+function localNamed(name, c, radius) {
+  const k = keyWords(name).filter(x => x.length > 2).sort((x, y) => y.length - x.length).slice(0, 2), ws = k.length ? k : words(name).slice(0, 1);
+  return LOCAL.named.filter(e => { const t = e.tags; return [t.name, t.alt_name, t.official_name].some(n => { const nn = norm(n); return n && ws.every(w => nn.includes(w)); }) && metres(c, at(e)) <= radius; });
+}
+function localAccess(box, ll, rad) {
+  return LOCAL.acc.filter(e => { const t = e.tags, p = at(e);
+    if (t.entrance && t.amenity !== "parking" && t.highway !== "trailhead") return metres(ll, p) <= 200;
+    return box ? inBox(p, box, 0) : metres(ll, p) <= rad; });
+}
+
 /* ---------- pieces that need no network (tested in tools/pin-audit.test.js) ---------- */
 /* Pick the OSM feature that is this place. cands: elements with tags and center/lat. */
+const listing_ = p => p.n.replace(/\(.*?\)/g, " ");
 function pickFeature(p, cands, townLL) {
   let best = null;
   for (const e of cands) {
     const t = e.tags || {}; if (BAD(t)) continue;
     const ll = at(e); if (!ll) continue;
     const ns = Math.max(nameScore(p.n, t.name), nameScore(p.n, t["official_name"]), nameScore(p.n, t["alt_name"]));
-    if (ns < 0.6) continue;
+    if (ns < 0.6 || !kindOk(listing_(p), t)) continue;
     const d = townLL ? metres(townLL, ll) : 0;
     const score = ns + featureBonus(t) - Math.min(d, 30000) / 300000 + (e.type !== "node" ? 0.03 : 0);
-    if (!best || score > best.score) best = { e, ll, ns, score, d };
+    const strict = Math.max(strictScore(p.n, t.name), strictScore(p.n, t.official_name), strictScore(p.n, t.alt_name));
+    if (!best || score > best.score) best = { e, ll, ns, score, d, strict };
   }
   return best;
 }
@@ -126,17 +199,24 @@ function pickFeature(p, cands, townLL) {
 function pickAccess(p, feat, acc) {
   const fll = feat.ll, box = bboxOf(feat.e), outdoor = isOutdoor(p);
   const roads = (String(p.pk || "").match(/\b([A-Z][a-z]+(?: [A-Z][a-z]+)?) (?:Rd|Road|St|Street|Ave|Avenue|Ln|Lane|Dr|Drive|Way)\b/g) || []).map(x => norm(x.split(" ").slice(0, -1).join(" ")));
+  /* "Harriman State Park (Lake Welch Beach)": the bit in brackets names the spot inside the bigger place */
+  const sub = (/\(([^)]+)\)/.exec(p.n) || [])[1] || "", old = Array.isArray(p.ll) ? p.ll : null;
   let best = null;
   for (const e of acc) {
-    const t = e.tags || {}, ll = at(e); if (!ll || !isAccess(t)) continue;
+    const t = e.tags || {}, ll = at(e); if (!ll || !isAccess(t) || /\b(start|finish)\b/i.test(t.name || "")) continue;
     if (t.amenity === "parking" && !publicParking(t)) continue;
-    const d = metres(fll, ll), named = nameScore(p.n, t.name) >= 0.6 || nameScore(p.n, t.operator) >= 0.6;
+    const d = metres(fll, ll), named = strictScore(p.n, t.name) >= 0.6 || strictScore(p.n, t.operator) >= 0.6;
     const inside = inBox(ll, box);
     if (!outdoor && !t.entrance && !named) continue;           // indoor places: only a named car park or an entrance
     if (!named && !inside && d > (outdoor ? 700 : 150)) continue;
     let s = (named ? 3 : 0) + (t.highway === "trailhead" ? 1.5 : 0) + (inside ? 1 : 0) + (t.entrance === "main" ? 1 : t.entrance ? 0.5 : 0) - d / 1000;
     if (roads.length && t["addr:street"] && roads.some(r => norm(t["addr:street"]).includes(r))) s += 1;
-    if (!best || s > best.s) best = { e, ll, d, named, inside, s };
+    const subHit = !!sub && [t.name, t.description].some(x => x && (nameScore(sub, x) >= 0.6 || strictScore(sub, x) >= 0.5));
+    if (subHit) s += 4;
+    /* the old pin already sits at one of this place's own car parks or trailheads: keep that one (it was chosen on purpose) */
+    const dOld = old ? metres(old, ll) : 1e9, snapped = dOld <= 300 && (named || inside || subHit || d <= (outdoor ? 700 : 150));
+    if (snapped) s += 5 - dOld / 100;
+    if (!best || s > best.s) best = { e, ll, d, named, inside, s, subHit, snapped };
   }
   return best;
 }
@@ -156,16 +236,18 @@ async function locate(p, site, townLL, manual) {
   const c = townLL || old; if (!c) { row.note = "no town and no pin to search from"; return row; }
 
   /* 1. OSM by name near the town */
-  const els = await overpass(`(nwr${nameFilters(p.n)}(around:25000,${c[0]},${c[1]}););out tags bb center 40;`);
+  const els = LOCAL ? localNamed(p.n, c, 25000) : await overpass(`(nwr${nameFilters(p.n)}(around:25000,${c[0]},${c[1]}););out tags bb center 40;`);
   const f = pickFeature(p, els, c);
   if (f) {
     const osm = `${f.e.type}/${f.e.id}`, rad = isOutdoor(p) ? 900 : 200, b = bboxOf(f.e);
     /* look along the whole area (padded about 400 m) when it has one of a sensible size, else around its centre */
     const zone = b && b[2] - b[0] < 0.15 && b[3] - b[1] < 0.2 ? `(${b[0] - 0.004},${b[1] - 0.005},${b[2] + 0.004},${b[3] + 0.005})` : `(around:${rad},${f.ll[0]},${f.ll[1]})`;
-    const acc = await overpass(`(nwr["amenity"="parking"]${zone};node["highway"="trailhead"]${zone};node["entrance"](around:200,${f.ll[0]},${f.ll[1]}););out tags center 80;`);
+    const acc = LOCAL ? localAccess(b && b[2] - b[0] < 0.15 && b[3] - b[1] < 0.2 ? [b[0] - 0.004, b[1] - 0.005, b[2] + 0.004, b[3] + 0.005] : null, f.ll, rad)
+      : await overpass(`(nwr["amenity"="parking"]${zone};node["highway"="trailhead"]${zone};node["entrance"](around:200,${f.ll[0]},${f.ll[1]}););out tags center 80;`);
     const a = pickAccess(p, f, acc);
     const fname = (f.e.tags || {}).name || "";
-    if (a) {
+    row.strict = f.strict; row.size_m = b ? metres([b[0], b[1]], [b[2], b[3]]) : 0;
+    if (a) { row.snapped = !!a.snapped; row.sub = /\(/.test(p.n) ? !!a.subHit : null;
       const t = a.e.tags || {}, what = t.highway === "trailhead" ? "trailhead" : t.entrance ? "entrance" : "parking";
       return done(a.ll, f.ns >= 0.8 && (a.named || a.inside || t.entrance) ? "high" : "medium", "osm", `${what}${t.name ? " '" + t.name + "'" : ""} for '${fname}'`, `${a.e.type}/${a.e.id}`, "https://www.openstreetmap.org/" + `${a.e.type}/${a.e.id}`, a.named || a.inside ? "" : `nearest public parking, ${a.d} m from the feature: check it serves this place`);
     }
@@ -196,7 +278,10 @@ async function main() {
   const manFile = path.join(OUT, "manual.json"), manual = {};
   if (fs.existsSync(manFile)) for (const m of JSON.parse(fs.readFileSync(manFile, "utf8"))) manual[m.site + "|" + m.n] = m;
   for (const site of run) {
-    const S = SITES[site], P = load(path.join(S.dir, "places.js"), "PLACES"), T = load(path.join(S.dir, "towns.js"), S.towns);
+    LOCAL = loadTiles(site); console.log(LOCAL ? `${site}: using ${LOCAL.named.length} named features and ${LOCAL.acc.length} car parks, trailheads and entrances from tiles` : `${site}: no tiles, querying Overpass per place`);
+    const S = SITES[site], P = load(path.join(S.dir, "places.js"), "PLACES");
+    if (LOCAL) await addBounds(site, P.filter(p => !p.gone && !p.same));
+    const T = load(path.join(S.dir, "towns.js"), S.towns);
     /* town centre for a listing; when two towns share a name (Union, NJ), take the one nearest the old pin */
     const town = (n, ll) => { const ts = T.filter(x => x[0] === n).sort((a, b) => metres([a[2], a[3]], ll) - metres([b[2], b[3]], ll)); return ts.length ? [ts[0][2], ts[0][3]] : null; };
     const rows = [], seen = new Map();
