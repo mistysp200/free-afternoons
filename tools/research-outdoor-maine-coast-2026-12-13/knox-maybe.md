@@ -1,0 +1,19 @@
+# Knox County maybe list
+- Eagles Way Preserve (Warren) | https://www.georgesriver.org/eagles-way | No trails; lot off Western Road, short walk to outlet stream; mostly paddling/hunting.
+- Hall Preserve (Appleton) | https://www.georgesriver.org/the-hall-preserve | Boat-only, no trails, no landing.
+- Riverbend Preserve (Union) | https://www.georgesriver.org/riverbend-preserve | River access only, no trails.
+- 100 Acre Island (Union, Crawford Pond) | https://www.georgesriver.org/100-acre-island | Paddle-in only; 2.3 mi trails and free campsites by reservation; launch at a private campground that may charge.
+- Tommy's Island (St. George) | https://www.georgesriver.org/tommys-island | One-acre paddle-in island, no trails.
+- Sennebec Hill Preserve (Union) | https://www.georgesriver.org/sennebec-hill | Open to walkers but no trails yet; new lot.
+- Stickney Preserve (Union) | https://www.georgesriver.org/stickney-preserve | No trails, no public parking.
+- Roaring Spout Trail (St. George) | https://www.georgesriver.org/roaring-spout | Short trail to a blowhole outlook, but no public parking; 3/4-mile walk along a private drive from Hartsneck Road.
+- Beauchamp Point Preserve (Rockport) | https://www.coastalmountains.org/preserves/beauchamp-point-preserve/ | Paddle-in beach only.
+- Crocketts Beach (Owls Head) | https://webgen1files1.revize.com/owlsheadme/Document/Community/Conservation%20Commission/parks-public-lands.pdf | Small rocky/sandy street-end beach, limited parking.
+- MCHT island preserves (Ash, Monroe, Sheep in Owls Head; High Island St. George; Black Island and Ned's Point Friendship; Calderwood Island North Haven; Head Harbor Isle au Haut) | https://www.mcht.org/explore-a-preserve/midcoast/ | Water access only.
+- Kevin's Landing (Cushing) | lead only (worldofplaygrounds) | Could not confirm on a town page.
+- Ayer Park (Union, Seven Tree Pond) | https://www.georgesriver.org/riverbend-preserve (mentions public boat launch at Ayer Park) | Town park/launch; could not confirm beach or play facilities on a town page.
+- Sunset Rock Town Park (Vinalhaven) | https://vinalhavenlandtrust.org/town-parks | Hilltop view reached only on foot/bike over a private right-of-way.
+- Isle au Haut Mountain Town Park (Vinalhaven) | https://vinalhavenlandtrust.org/town-parks | Walk-in granite outcrop from Lawson's Quarry; little detail.
+- Cabot Fields (North Haven) | https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf | Hayfield path to shore, working farm, no parking described.
+- Rockland city parks (Snow Marine Park, Harbor Park, Sandy Beach, Marie Reed Park, MacDougal Park, Ocean Street Playground) | https://www11.maine.gov/dacf/municipalplanning/comp_plans/Rockland_2022.pdf | Named in the comp plan only; no city page with facilities reached. Snow Marine Park and Harbor Park are covered inside the Rockland Harbor Trail record.
+- Sennebec Lake Campground beach (Appleton) | https://www1.maine.gov/DACF/municipalplanning/comp_plans/Appleton_2023.pdf | Commercial campground; residents' beach for a fee.
