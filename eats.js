@@ -87,5 +87,7 @@ window.EATS=[
 {n:"Metcalf's",t:"Damariscotta",ll:[44.03308,-69.53312],k:"sandwich shop",w:"Subs and sandwiches on Main Street, open for lunch",m:"all",web:"metcalfsub.com"},
 {n:"Lord's Clam Box",t:"Sanford",ll:[43.4095,-70.74022],k:"seafood shack",w:"Fried clams and seafood, open every day but Monday",m:"all",web:"lordsclambox.com"},
 {n:"Naples Homeslice",t:"Naples",ll:[43.96884,-70.60246],k:"pizza",w:"New York-style pizza on the Naples causeway, all summer",m:"6-8",web:"napleshomeslice.com"},
-{n:"Erica's Seafood",t:"Harpswell",ll:[43.74082,-70.04031],k:"seafood shack",w:"Lobster shop with a seasonal takeout window",m:"6-10",web:"ericasseafood.com"}
+{n:"Erica's Seafood",t:"Harpswell",ll:[43.74082,-70.04031],k:"seafood shack",w:"Lobster shop with a seasonal takeout window",m:"6-10",web:"ericasseafood.com"},
+{n:"Westbrook House of Pizza",t:"Westbrook",ll:[43.67656,-70.36666],k:"pizza",w:"Downtown pizza and subs with dine-in seating, open every day",m:"all",web:"westbrookhouseofpizza.biz"},
+{n:"Owlbear's Rest",t:"Westbrook",ll:[43.68063,-70.35157],k:"café",w:"Board-game café with savory meals, sweet treats and espresso, where everyone is welcome at the tables",m:"all",web:"owlbearsrest.com"}
 ];
