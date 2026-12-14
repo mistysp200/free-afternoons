@@ -81,7 +81,7 @@ rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting
 rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (North Jersey) suggestion: "`);
 
 /* ---- places across state lines, drive speeds, no tides ---- */
-rep(`+", Maine")`, `+", "+(p.st||"NJ"))`, 3);
+rep(`+", Maine")`, `+", "+(p.st||"NJ"))`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", "+(p.st||"NJ"),details:`);
 /* denser roads and traffic than Maine: about 32 mph average on a 1.3x detour */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.3/32*60));`);

@@ -14,7 +14,7 @@ fs.mkdirSync(path.join(ROOT, "supabase"), { recursive: true });
 for (const r of want) {
   if (!REGIONS[r]) { console.error("Unknown region " + r); process.exit(1); }
   const P = new Function(fs.readFileSync(path.join(ROOT, REGIONS[r]), "utf8") + ";return PLACES")();
-  const names = [...new Set(P.filter(p => !p.gone).map(p => p.n))].sort();
+  const names = [...new Set(P.filter(p => !p.gone).map(p => p.n))].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()) || (a < b ? -1 : a > b ? 1 : 0));
   if (names.length < 50) { console.error(r + ": only " + names.length + " places, refusing"); process.exit(1); }
   const q = s => "'" + s.replace(/'/g, "''") + "'";
   const rg = REGION[r];

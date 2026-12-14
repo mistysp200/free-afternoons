@@ -136,6 +136,20 @@ catch (e) { fail("search tests: " + e.message); }
 try { const out = execFileSync(process.execPath, ["tools/link-tests.js"], { encoding: "utf8" }).trim(); ok(out.replace(/^✓ /, "")); }
 catch (e) { fail("place links:\n" + String(e.stdout || e.message).trim()); }
 
+/* listed-places SQL: each file may delete only its own region's rows, never the whole table, never TRUNCATE (the database refuses cross-region deletes) */
+{ const want = { maine: "me", nnj: "nj", reddeer: "ab" };
+  for (const [f, rg] of Object.entries(want)) {
+    const file = `supabase/listed-places-${f}.sql`;
+    if (!fs.existsSync(file)) { console.log(`! ${file} missing: node tools/listed-places-sql.js`); continue; }
+    const q = fs.readFileSync(file, "utf8").replace(/--.*$/gm, "");
+    const dels = q.match(/\bdelete\s+from\b[^;]*;/gi) || [], good = new RegExp("^delete\\s+from\\s+private\\.listed_places\\s+where\\s+region\\s*=\\s*'" + rg + "'\\s*;$", "i");
+    const badDel = dels.filter(d => !good.test(d.trim()));
+    /\btruncate\b/i.test(q) || dels.length !== 1 || badDel.length
+      ? fail(`${file} must contain exactly one delete, "delete from private.listed_places where region = '${rg}'", and no TRUNCATE`)
+      : ok(`${file} deletes only region '${rg}'`);
+  }
+}
+
 /* wording: known, accepted hits are proper names (Theatre, Centre in Maine names; SING!, MAROONED!) */
 const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("\n")
   .filter(l => (/ \| /.test(l) || /missing ed\/tip/.test(l)) && !/CA spelling|US spelling/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));

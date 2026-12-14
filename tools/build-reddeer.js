@@ -5,7 +5,7 @@
    and reddeer/towns.js; images in reddeer/. Fonts are shared with the Maine site (../fonts/). */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const { setCsp, switcherHTML } = require("./build-lib");
+const { setCsp, switcherHTML, placeCount } = require("./build-lib");
 /* regions in the logo menu on the Maine and Alberta pages; add "nj" when North Jersey launches */
 const MENU = ["me", "ab"];
 
@@ -23,13 +23,13 @@ const RD = {
 };
 
 const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
-const nPlaces = (() => { const c = {}; new Function(placesSrc + ";this.n=PLACES.filter(p=>!p.same).length").call(c); return c.n })();
-const NP = Math.floor(nPlaces / 50) * 50 + "+"; /* rounded down to the fifty (Maine rounds to the hundred) */
+const { n: nPlaces, label: NP0 } = placeCount(placesSrc, 50);
+const NP = NP0; /* one counting rule for every site: tools/build-lib.js placeCount (live places, rounded down: Maine 100, others 50) */
 
 /* Maine's place count ("500+") in the page's five spots follows places.js, rounded down to the hundred */
 const meSrc = fs.readFileSync(path.join(ROOT, "places.js"), "utf8");
-const meN = (() => { const c = {}; new Function(meSrc + ";this.n=PLACES.filter(p=>!p.same&&!p.gone).length").call(c); return c.n })();
-const MENP = Math.floor(meN / 100) * 100 + "+";
+const { n: meN, label: MENP0 } = placeCount(meSrc, 100);
+const MENP = MENP0;
 const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\+((?:<\/span>)? places)/g, 5];
 {
   const f = path.join(ROOT, "index.html"), orig = fs.readFileSync(f, "utf8");
@@ -108,7 +108,7 @@ rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (Central
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`);
 rep('(about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})', '(about ${Math.round(roadMiles(p)*1.609)} km by road)');
 rep(`&temperature_unit=fahrenheit&timezone=America%2FNew_York`, `&temperature_unit=celsius&timezone=America%2FEdmonton`, 2);
-rep(`+", Maine")`, `+", Alberta")`, 3);
+rep(`+", Maine")`, `+", Alberta")`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", Alberta",details:`);
 rep(`const CAL_TZ="America/New_York";`, `const CAL_TZ="America/Edmonton";`);
 rep(`render();renderSocial();loadWx();loadTides();renderAuthBtn();`, `render();renderSocial();loadWx();renderAuthBtn();`);
