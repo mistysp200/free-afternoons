@@ -45,5 +45,6 @@ window.EATS=[
 {n:"Friends Cafe",t:"Calgary",ll:[51.1264,-114.13935],k:"café",w:"Neighbourhood café open for breakfast and lunch every day",m:"all",web:"friendscafeyyc.ca"},
 {n:"LOVEPIZZA",t:"Spruce Grove",ll:[53.56485,-113.88393],k:"pizza",w:"Family-owned fast-casual pizzeria, open every day",m:"all",web:"lovepizza.ca"},
 {n:"Cuddle Coffee and Ice Cream",t:"Calgary",ll:[50.969,-114.08398],k:"ice cream",w:"Mexican-inspired ice cream and treats, with pastries baked in house",m:"all",web:"cuddlecoffeeandicecream.ca"},
-{n:"Stacked Pancake & Breakfast House",t:"Airdrie",ll:[51.26437,-114.00679],k:"breakfast",w:"Pancakes and breakfast served seven days a week",m:"all",web:"stacked.ca/restaurant/airdrie-main"}
+{n:"Stacked Pancake & Breakfast House",t:"Airdrie",ll:[51.26437,-114.00679],k:"breakfast",w:"Pancakes and breakfast served seven days a week",m:"all",web:"stacked.ca/restaurant/airdrie-main"},
+{n:"The Hitchin Post Kitchen & Bar",t:"Ponoka",ll:[52.66973,-113.59872],k:"family restaurant",w:"Family-owned Ponoka favourite with all-day breakfast, Sunday brunch buffets and a big year-round patio",m:"all",web:"hitchinpost.ca/location/for-ponoka"}
 ];
