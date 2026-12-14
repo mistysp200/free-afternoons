@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-L6G9kSCYjmbDtQ4Yj7oUHHlnCV9u7MetZAW7PaO1V10=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-1COozBPL/mjP5cygB80VoZp8MbIrPmTek2qm4EoeFl8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="400+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -439,6 +439,14 @@ dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:min(4
 dialog::backdrop{background:rgba(5,20,30,.55)}
 .plink{display:inline;border:0;padding:0;margin:0;background:none;font:inherit;color:var(--sea2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;cursor:pointer;text-align:inherit}
 .plink:hover{text-decoration-thickness:2px}.plink:focus-visible{outline:2px solid var(--buoy);outline-offset:2px;border-radius:3px}
+.mprev{position:relative;height:130px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--soft);isolation:isolate}
+.mprev.sm{height:110px}
+.mprev .mpt{position:absolute;left:50%;top:50%}.mprev .mpt img{position:absolute;width:128px;height:128px;max-width:none}
+.mprev .mppin{position:absolute;left:50%;top:50%;width:26px;height:36px;transform:translate(-50%,-100%);filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));pointer-events:none}
+.mprev .mpgo{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;padding:8px;font:inherit}
+.mprev .mpgo span{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.mprev .mpgo:hover span,.mprev .mpgo:focus-visible span{background:#8fd3a8;color:#0f1a14;border-color:#8fd3a8}
+.mprev .mpcr{position:absolute;right:0;bottom:0;z-index:1;background:rgba(255,255,255,.8);color:#333;font-size:10px;padding:1px 5px;border-radius:6px 0 0 0;text-decoration:none}
 #pmini{max-width:min(400px,calc(100vw - 24px))}#pmini form{gap:8px}
 #pmini .pmh{display:flex;align-items:flex-start;gap:8px}#pmini h3{font-size:20px;line-height:1.25;margin:0;flex:1}
 #pmini .pmx{flex:none;width:36px;height:36px;margin:-6px -8px 0 0;border:0;border-radius:8px;background:transparent;color:var(--mute);font-size:22px;cursor:pointer}
@@ -671,6 +679,10 @@ form[hidden]{display:none}
 @media (min-width:1000px){.tour{bottom:clamp(16px,11vh,110px)}}
 .tour.welcome{bottom:50%;transform:translate(-50%,50%);padding:24px 22px 16px}
 @keyframes tourIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+.tour.placed{position:absolute;transform:none;bottom:auto;width:min(360px,calc(100% - 24px))}.tour.placed.fx{position:fixed}
+.tour .tarr{position:absolute;width:16px;height:16px;background:var(--card);border:1px solid var(--line);transform:rotate(45deg)}
+.tour .tarr.up{top:-9px;border-right:0;border-bottom:0}.tour .tarr.dn{bottom:-9px;border-left:0;border-top:0}
+.tour .tarr.lf{left:-9px;border-right:0;border-top:0}.tour .tarr.rt{right:-9px;border-left:0;border-bottom:0}
 @media (prefers-reduced-motion:reduce){.tour{animation:none}}
 .tour h3{margin:0 28px 6px 0;font:700 18px/1.25 Archivo,system-ui,sans-serif}
 .tour.welcome h3{font-size:22px}
@@ -1703,12 +1715,24 @@ function dirLink(p,cls){const la=p.ll[0],lo=p.ll[1],ua=navigator.userAgent||"",n
   if(/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1))return`<a class="${cls}" href="https://maps.apple.com/?daddr=${la},${lo}&q=${nm}" target="_blank" rel="noopener">Directions</a>`;
   if(/Android/.test(ua))return`<a class="${cls}" href="geo:${la},${lo}?q=${la},${lo}(${nm})">Directions</a>`;
   return`<a class="${cls}" href="https://www.google.com/maps/dir/?api=1&destination=${la},${lo}" target="_blank" rel="noopener">Directions</a>`}
+/* small map preview: OpenStreetMap tiles around the pin (zoom 15 drawn at half size, so it stays sharp on phones), filled in once the
+   box is on screen and its width is known; tapping it opens the full map zoomed to the place */
+const mprevHTML=(p,cls)=>`<div class="mprev${cls?" "+cls:""}" data-mprev="${p.id}"><div class="mpt"></div><button type="button" class="mpgo" data-mapat="${p.id}" aria-label="Show ${esc(p.n)} on the map"><span>View on map</span></button><svg class="mppin" viewBox="0 0 26 36" aria-hidden="true"><path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/></svg><a class="mpcr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></div>`;
+function fillPrev(root){root.querySelectorAll("[data-mprev]").forEach(el=>{const p=PLACES.find(x=>x.id===el.dataset.mprev),t=el.querySelector(".mpt");if(!p||t.firstChild||!el.clientWidth)return;
+  const z=15,S=128,n=2**z,la=p.ll[0]*Math.PI/180,px=(p.ll[1]+180)/360*n*S,py=(1-Math.log(Math.tan(la)+1/Math.cos(la))/Math.PI)/2*n*S,hw=el.clientWidth/2+24,hh=el.clientHeight/2;let h="";
+  for(let i=Math.floor((px-hw)/S);i<=Math.floor((px+hw)/S);i++)for(let j=Math.floor((py-hh)/S);j<=Math.floor((py+hh)/S);j++)
+    if(j>=0&&j<n)h+=`<img src="https://tile.openstreetmap.org/${z}/${(i%n+n)%n}/${j}.png" alt="" loading="lazy" style="left:${Math.round(i*S-px)}px;top:${Math.round(j*S-py)}px">`;
+  t.innerHTML=h})}
+let MFOCUS=null;const mfSig=()=>JSON.stringify(F)+VIEW;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-mapat]");if(!b)return;e.preventDefault();e.stopPropagation();const dl=$("#pmini");if(dl.open)dl.close();
+  setTab("places");if(VIEW!=="places")setView("places");F.map=true;MFOCUS={id:b.dataset.mapat,sig:mfSig()};render();
+  $("#mapwrap").scrollIntoView({behavior:"smooth",block:"center"})});
 function detHTML(p){
   const prac=p.fl.filter(k=>PRAC[k]&&k!=="tide").map(k=>PRAC[k]);
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   <div><b>Hours</b>${lk(p.hs,p.id)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
-  <div><b>Cost</b>${esc(p.ct)}</div>${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p)*1.609)} km by road)</div>`}
+  <div><b>Cost</b>${esc(p.ct)}</div>${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p)*1.609)} km by road)</div>`}<div class="w">${mprevHTML(p)}</div>
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
   <div class="w"><b>Parking & access</b>${lk(p.pk,p.id)}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
@@ -1880,7 +1904,7 @@ function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll)
   if(NEARROWS.has(i))return go(NEARROWS.get(i));
   getJSON("drive/"+i+".json").then(j=>{if(j&&Array.isArray(j.m)){NEARROWS.set(i,j);go(j)}}).catch(()=>{})}
 function openCard(id,scroll){const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
-  if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;b.setAttribute("aria-expanded","true");const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
+  if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;fillPrev(d);b.setAttribute("aria-expanded","true");const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
   if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
 /* Small place card, opened from a place named in listing, event or food text ([data-plink], see PLNK). "See full listing"
    goes to the place's own card in the list. Its text links too, so one place can lead to the next. */
@@ -1889,8 +1913,9 @@ function openMini(id){id=SAMEAS[id]||id;const p=PLACES.find(x=>x.id===id),dl=$("
   <div class="pmst">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</div>
   <p class="meta">${[esc(p.t),esc(TYPES[p.ty]||""),HOME.unset?"":`<b>${fmtMin(p.min)}</b>`,esc(costLbl(p))].filter(Boolean).join(" · ")}</p>
   ${p.ed?`<p class="pmed">${lk(p.ed,p.id)}</p>`:""}
+  ${mprevHTML(p,"sm")}
   <div class="acts"><button class="btn" value="x">Close</button><button class="btn pri" type="button" data-pmfull="${p.id}">See full listing</button></div>`;
-  if(!dl.open)dl.showModal();$("#pmini [data-pmfull]").focus()}
+  if(!dl.open)dl.showModal();fillPrev(dl);$("#pmini [data-pmfull]").focus()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-plink],[data-pmfull]");if(!b)return;e.preventDefault();e.stopPropagation();
   if(b.dataset.plink)openMini(b.dataset.plink);else{$("#pmini").close();showPlace(b.dataset.pmfull)}});
 function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
@@ -1931,16 +1956,19 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   const ONMAP=SHOWN.filter(r=>r.st.k!=="sched");
   const spruce=cssColor("--spruce"),TR={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
     const t=TR[x.pid]||(TR[x.pid]={me:null,fr:null});if(mine){if(!t.me||x.date<t.me)t.me=x.date}else if(!t.fr||x.date<t.fr)t.fr=x.date});
-  const tday=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
+  const MK={};const tday=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
   const dot=(r,top)=>{const op=r.st.k==="open"||r.st.k==="any",t=TR[r.p.id];if(!!t!==top)return;
     const o=!t?{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}:t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
     const tip=`<b>${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${t.me?"You're going "+tday(t.me):"Trip planned "+tday(t.fr)}</span>`:""}<span class="pt-go">${touchDevice()?"Tap":"Click"} for details ›</span>`;
-    L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
+    MK[r.p.id]=L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
   ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));
   const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
   if(lg)lg.innerHTML=(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
   if(!HOME.unset)L.marker(home,{keyboard:false,icon:L.divIcon({className:"homepin",iconSize:[14,14]})}).bindTooltip(esc(HOME.label)).addTo(LLAYER);
-  const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,20],maxZoom:12})}
+  const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,20],maxZoom:12});
+  const fo=MFOCUS&&MFOCUS.sig===mfSig()&&PLACES.find(x=>x.id===MFOCUS.id);if(!fo){MFOCUS=null;return}
+  const m=MK[fo.id]||L.circleMarker(fo.ll,{radius:8,color:"#0f1a14",weight:2,fillColor:buoy,fillOpacity:1}).bindTooltip(`<b>${esc(fo.n)}</b><span class="pt-m">${esc(fo.t)}</span>`,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(fo.id)).addTo(LLAYER);
+  LMAP.setView(fo.ll,14);m.bringToFront();m.openTooltip()}
 $("#mapmsg").addEventListener("click",e=>{if(!e.target.closest("[data-mapretry]"))return;
   if(LSTATE==="ok"){TOK=false;mapMsg("Loading the map…");LTILES.redraw()}else{LSTATE="";drawMap()}});
 const roMap=new ResizeObserver(()=>{if(F.map)drawMap()});roMap.observe($("#mapfig"));
@@ -3201,12 +3229,34 @@ function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!
 function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.remove("tourhi"));let box=$("#tour");
   if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;store.set("fa.tour.v1",1);return}
   const [sel,title,text]=TOUR[TI];if(sel==="[data-deal]"&&!FOPEN){FOPEN=true;renderPlanner()}
-  const el=tourTarget(sel);if(el){el.classList.add("tourhi");el.scrollIntoView({behavior:"smooth",block:"center"})}
+  const el=tourTarget(sel);if(el)el.classList.add("tourhi");
   if(!box){box=document.createElement("div");box.id="tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");box.setAttribute("aria-labelledby","tourH");document.body.appendChild(box)}
   box.className="tour"+(sel?"":" welcome");
   const last=TI===TOUR.length-1;
   box.innerHTML=`<button type="button" class="tx" data-tourend="1" aria-label="Close the tour">×</button><h3 id="tourH">${esc(title)}</h3><p>${esc(text)}</p><div class="tbtns">${TI?`<span class="tdots" aria-label="Step ${TI} of ${TOUR.length-1}">${TOUR.slice(1).map((_,i)=>`<i${i===TI-1?' class="on"':""}></i>`).join("")}</span>`:`<button type="button" class="link" data-tourend="1">Not now</button>`}<span>${TI>1?`<button type="button" class="btn sm" data-tourback="1">Back</button> `:""}<button type="button" class="btn sm pri" data-tournext="1">${TI?(last?"Get started":"Next"):"Show me"}</button></span></div>`;
-  box.querySelector("[data-tournext]").focus({preventScroll:true})}
+  tourPlace();box.querySelector("[data-tournext]").focus({preventScroll:true})}
+/* the step's card sits beside its target with a small arrow: to the right or left on wide screens, else below (above when a fixed
+   target sits low), then the page scrolls so both are in view. A step with no target on screen keeps the card at the bottom. */
+function tourPlace(noScroll){const box=$("#tour");if(!box||TI<1)return;const el=tourTarget(TOUR[TI][0]);
+  box.classList.remove("placed","fx");box.style.left=box.style.top="";const old=box.querySelector(".tarr");if(old)old.remove();
+  if(!el){if(!noScroll)window.scrollTo({top:0,behavior:"smooth"});return}
+  let fx=false;for(let e=el;e&&e!==document.body;e=e.parentElement)if(getComputedStyle(e).position==="fixed"){fx=true;break}
+  if(fx&&!noScroll)el.scrollIntoView({block:"nearest"});
+  box.classList.add("placed");if(fx)box.classList.add("fx");
+  const vw=document.documentElement.clientWidth,vh=innerHeight,G=14,M=12,ox=fx?0:scrollX,oy=fx?0:scrollY,r=el.getBoundingClientRect(),
+    t={l:r.left+ox,t:r.top+oy,r:r.right+ox,b:r.bottom+oy},cx=(t.l+t.r)/2,cy=(t.t+t.b)/2,bw=box.offsetWidth,bh=box.offsetHeight,
+    clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),topR=($(".top")||{offsetHeight:60}).offsetHeight+60;
+  let side,x,y;
+  if(vw>=760&&t.r+G+bw<=ox+vw-M)side="rt";else if(vw>=760&&t.l-G-bw>=ox+M)side="lf";else side=fx&&t.b+G+bh>vh-M?"dn":"up";
+  if(side==="rt"||side==="lf"){x=side==="rt"?t.r+G:t.l-G-bw;y=fx?clamp(cy-bh/2,topR,vh-bh-M):Math.max(M,cy-bh/2)}
+  else{x=clamp(cx-bw/2,ox+M,ox+vw-bw-M);y=side==="up"?t.b+G:t.t-G-bh}
+  box.style.left=x+"px";box.style.top=y+"px";
+  const a=document.createElement("i");a.className="tarr "+(side==="rt"?"lf":side==="lf"?"rt":side);a.setAttribute("aria-hidden","true");
+  if(side==="up"||side==="dn")a.style.left=clamp(cx-x-8,18,bw-34)+"px";else a.style.top=clamp(cy-y-8,18,bh-34)+"px";box.appendChild(a);
+  if(fx||noScroll)return;
+  const uT=Math.min(t.t,y),uB=Math.max(t.b,y+bh),avail=vh-topR-M;
+  window.scrollTo({top:Math.max(0,uB-uT<=avail?uT-topR-(avail-(uB-uT))/2:t.t-topR-8),behavior:"smooth"})}
+addEventListener("resize",()=>{if(TI>0)tourPlace(true)});
 document.addEventListener("click",e=>{const t=e.target.closest("[data-tour],[data-tournext],[data-tourback],[data-tourend]");if(!t)return;e.preventDefault();
   if(t.dataset.tour){TI=0;window.scrollTo({top:0})}else if(t.dataset.tournext)TI++;else if(t.dataset.tourback)TI=Math.max(0,TI-1);else TI=-1;tourShow()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&TI>=0){TI=-1;tourShow()}});
