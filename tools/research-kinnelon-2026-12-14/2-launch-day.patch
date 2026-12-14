@@ -1,0 +1,46 @@
+diff --git a/index.html b/index.html
+index 03ff892..b811052 100644
+--- a/index.html
++++ b/index.html
+@@ -770,7 +770,7 @@ body.giftopen{overflow:hidden}
+ </head>
+ <body data-tab="places">
+ <header class="top">
+-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Maine)"><img class="logo" src="logo.svg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="" aria-current="page"><img src="logo.svg" alt="" width="36" height="24">Maine</a><a href="reddeer/"><img src="reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">800+</span> places for Maine adventures.</span></span></div>
++  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Maine)"><img class="logo" src="logo.svg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="" aria-current="page"><img src="logo.svg" alt="" width="36" height="24">Maine</a><a href="reddeer/"><img src="reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a><a href="nnj/"><img src="nnj/logo.jpg" alt="" width="36" height="24">North Jersey</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">800+</span> places for Maine adventures.</span></span></div>
+   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
+   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
+   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
+diff --git a/tools/build-reddeer.js b/tools/build-reddeer.js
+index 8f398f0..f29c564 100644
+--- a/tools/build-reddeer.js
++++ b/tools/build-reddeer.js
+@@ -7,7 +7,7 @@ const fs = require("fs"), path = require("path");
+ const ROOT = path.join(__dirname, "..");
+ const { setCsp, switcherHTML, placeCount } = require("./build-lib");
+ /* regions in the logo menu on the Maine and Alberta pages; add "nj" when North Jersey launches */
+-const MENU = ["me", "ab"];
++const MENU = ["me", "ab", "nj"];
+ 
+ /* ---- Red Deer settings ---- */
+ const RD = {
+--- a/tools/build-nnj.js
++++ b/tools/build-nnj.js
+@@ -16,7 +16,7 @@
+   sbUrl: "https://villxtnwlhzvkhsgepbm.supabase.co",
+   sbKey: "sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf",
+   /* true once the site is announced: lets search engines list it, and puts it in the other sites' logo menus */
+-  launched: false,
++  launched: true,
+ };
+ 
+ const { n: nPlaces, label: NP } = placeCount(fs.readFileSync(path.join(ROOT, "nnj/places.js"), "utf8"), 50);
+@@ -112,7 +112,7 @@
+ rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of North Jersey,`);
+ 
+ /* ---- region switcher: tap the logo (this page lists every region; the others add North Jersey at launch) ---- */
+-rep(switcherHTML("me", ["me", "ab"]), switcherHTML("nj", ["nj", "me", "ab"]));
++rep(switcherHTML("me", ["me", "ab", "nj"]), switcherHTML("nj", ["me", "ab", "nj"]));
+ rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
+ 
+ /* ---- check: nothing Maine-specific or homeschool left ---- */
