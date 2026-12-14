@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-koO9TFw+1HSBGpmtpA1jMlxpd1wY96pbiTXjeutY1l8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PyCDudu9YCn0ZDNMWTquXI0gBzkdT0TZPpqXd3hteD4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -2980,16 +2980,16 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-orgh
   document.addEventListener("click",e=>{if(!m.hidden&&!e.target.closest("#siteMenu"))shut()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){shut();b.focus()}})}
 loadDrive();render();renderSocial();loadWx();renderAuthBtn();
-/* ---------- first-visit tour: a welcome and five key features, shown once, replayable from the footer ---------- */
+/* ---------- first-visit tour: a welcome and five key features (search, map, filters and deals, Want to go, trips), shown once, replayable from the footer ---------- */
 const TOUR=[
-  [null,"Welcome to Free Afternoons","Hundreds of places for family adventures, each with hours and costs from official sources, and drive times from your town. Here's how to find a good one in under a minute."],
-  ["#fromIn","Start from home","Choose your town, or use your current location, then set how far you'll drive. Every place shows its drive time by road."],
-  ["#days","Pick a day","Choose a day and time to see what's open. Each day shows the forecast, so a wet one can steer you indoors."],
-  ["#fbtn","Find the right fit","Filters narrow it down by cost, indoors or out, and learning topics, including Little ones. Homeschool programs finds places that run classes and days for home-ed families."],
-  ["#list .card","Look closer","Open any place for hours, parking and a local tip. Make a day of it suggests nearby stops and a timed plan."],
-  ["#plans","Go together","Post a trip for your friends or for any family to join, or join one someone else has posted. Signing in takes a moment and needs no password."]];
+  [null,"Welcome to Free Afternoons","Hundreds of family adventures, with hours and costs from official sources and drive times from your town. Here's a quick look around."],
+  ["#sform","Search for anything","A place, a town, or an idea like playground or horses."],
+  ["#mapBtn","See it on a map","Spot what's close to home, or close to where you're already headed."],
+  ["#fbtn","Narrow it down","Filter by cost, indoors or out, topics or homeschool programs. Cost details also note family deals, like free days and admission by donation."],
+  ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to your Want to go list. Signed in, you'll hear when someone plans a trip there."],
+  ["#plans","Plan a trip","Pick a place and a time, then keep it to your family or invite friends and other families along. Signing in takes a moment and needs no password."]];
 let TI=-1;
-function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el}
+function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el&&el.offsetParent?el:null}
 function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.remove("tourhi"));let box=$("#tour");
   if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;store.set("fa.tour.v1",1);return}
   const [sel,title,text]=TOUR[TI],el=tourTarget(sel);if(el){el.classList.add("tourhi");el.scrollIntoView({behavior:"smooth",block:"center"})}
