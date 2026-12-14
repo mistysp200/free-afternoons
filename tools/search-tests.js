@@ -29,12 +29,13 @@ function from(D, town) {
   D.L.forEach(p => p.min = D.driveMin(miles([t[2], t[3]], p.ll)));
 }
 /* the same order the page uses for a search: rank, then drive time (every place open), then the variety mix (mixKinds in index.html) */
-function search(D, q, town) {
+/* want: names on the Want to go list, me: signed in (as the page's sugCtx) */
+function search(D, q, town, want = new Set(), me = false) {
   from(D, town || D.home);
-  const r = D.SRCH.places(q, D.L, D.TOP), c = {};
-  let rows = [...r].map(([p, v]) => ({ p, v, s: v * 1000 + D.SRCH.score(p.min, 0, D.SRCH.bonus(p, c), false) }));
+  const r = D.SRCH.places(q, D.L, D.TOP), cx = p => ({ want: want.has(p.n), me });
+  let rows = [...r].map(([p, v]) => ({ p, v, s: D.SRCH.searchRank(v, p.min, 0, D.SRCH.bonus(p, cx(p)), false, cx(p)) }));
   rows.sort((a, b) => b.s - a.s || a.p.n.localeCompare(b.p.n));
-  rows = D.SRCH.mix(rows, { kind: r => r.p.ty, score: r => r.s, tier: () => 0, gap: 1025, skip: D.SRCH.asked(q, D.L, D.TOP) });
+  rows = D.SRCH.mix(rows, { kind: r => r.p.ty, score: r => r.s, tier: r => me && want.has(r.p.n) ? 1 : 0, gap: 1025, skip: D.SRCH.asked(q, D.L, D.TOP) });
   rows.sounds = r.sounds; return rows;
 }
 /* browsing as the page's Suggested sort does it: score, then the variety mix (no trips, every place open) */
@@ -53,6 +54,8 @@ function worstRun(rows, skip = new Set()) {
 const MIXED = ["free", "indoor", "history", "kids", "rainy day", "outdoor", "animals"];
 
 const CASES = require("./search-cases.js");
+/* searches for the Want to go tests: the two farthest matches get starred and must then lead */
+const WANTQ = { me: ["playground", "library", "beach"], ab: ["playground", "library"], nj: ["playground", "library"] };
 
 function run(only) {
   let bad = 0, n = 0; const out = [];
@@ -104,6 +107,34 @@ function run(only) {
       const off = rows.filter((r, i) => rows.slice(i + 1).some(o => o.p.min < r.p.min - 10));
       if (off.length) { bad++; out.push(`  ${k} browsing from ${town}: ${off.map(r => r.p.n + " (" + r.p.min + " min)").slice(0, 3).join("; ")} ahead of places over 10 min closer`); }
     }
+    /* Want to go, signed in. Search: starred matches come first (closest starred first), and nothing that doesn't match
+       is added. Signed out, a star moves a place only by the small bonus. */
+    for (const q of WANTQ[k] || []) {
+      const plain = search(D, q).map(r => r.p.n), far = plain.slice(-2).reverse(), want = new Set(far);
+      n++; const got = search(D, q, 0, want, true).map(r => r.p.n), errs = [];
+      if (!far.every(m => got.slice(0, 2).includes(m))) errs.push("starred matches not first: " + got.slice(0, 3).join("; "));
+      if (got.length !== plain.length) errs.push("star changed what matches");
+      n++; const out2 = search(D, q, 0, want, false).map(r => r.p.n);
+      if (far.some(m => out2.indexOf(m) < plain.length - 6)) errs.push("signed out, a star jumped the list");
+      if (errs.length) { bad++; out.push(`  ${k} want to go "${q}": ${errs.join(", ")}`); }
+    }
+    /* Want to go, browsing (Suggested): a starred place that fits the view (open, in range, not outdoors in the rain) is lifted
+       by up to WANT_UP minutes; one that doesn't fit, or a star while signed out, changes nothing beyond the small bonus.
+       Trips are not part of the score, so other people's trips can't pin a place to the top. */
+    { from(D, D.home); const near = D.L.filter(p => p.min > 25 && p.min < 50 && p.s === "out")[0], farP = D.L.filter(p => p.min > 100)[0];
+      const rk = (p, k, c) => D.SRCH.browseRank(p, k, c, false), base = p => rk(p, "open", {});
+      const lift = (p, k, c) => rk(p, k, Object.assign({ want: true, me: true, max: 60 }, c)) - base(p);
+      const chk = (ok, msg) => { n++; if (!ok) { bad++; out.push(`  ${k} want to go browsing: ${msg}`); } };
+      chk(near && lift(near, "open", {}) >= 15, "a starred place in range and open isn't lifted (" + (near && near.n) + ")");
+      chk(near && lift(near, "closed", {}) - (rk(near, "closed", {}) - base(near)) <= 6, "a starred place that's closed is lifted");
+      chk(near && lift(near, "open", { wet: 90, warm: 50 }) <= 6, "a starred outdoor place is lifted on a wet day");
+      chk(farP && lift(farP, "open", {}) <= 6, "a starred place out of range is lifted (" + (farP && farP.n) + ")");
+      chk(near && rk(near, "open", { want: true }) - base(near) <= 6, "signed out, a star lifts more than the small bonus");
+      chk(near && rk(near, "open", { trip: true }) - base(near) <= 6, "a planned trip lifts a place more than the small bonus");
+      /* still drive-led: a starred place never passes one more than WANT_UP + 10 minutes closer */
+      const c = { want: true, me: true, max: 60 }, rows = D.L.map(p => ({ p, s: rk(p, "open", p === near ? c : {}) })).sort((a, b) => b.s - a.s);
+      const at = rows.findIndex(r => r.p === near);
+      chk(near && !rows.slice(at + 1).some(r => r.p.min < near.min - 30), "a starred place passes one over 30 minutes closer"); }
   }
   return { bad, n, out };
 }
@@ -116,4 +147,4 @@ if (require.main === module) {
     rows.slice(0, +(process.env.N || 10)).forEach((r, i) => console.log(`${i + 1}. ${r.p.n}  [rank ${r.v}, ${r.p.min} min]`));
   } else { const r = run(a[0]); console.log(r.out.join("\n") + `\n${r.n - r.bad} of ${r.n} search tests pass`); process.exit(r.bad ? 1 : 0); }
 }
-module.exports = { run };
+module.exports = { run, load, search };

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-w3SAtzpMlFNEejbeimIrbuy/fk24fIshkYHksNHqcSg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PoXtkPkz4nkhH0BbakT5OBsfRwlSB/p1vezsikZ0t2o=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -1315,12 +1315,20 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
      place, an unconfirmed listing) + a bonus worth at most a fifth of the drive and never more than 10 minutes, so no bonus
      lifts a place over one that is clearly closer. With no home town set there is no drive, and the bonus decides. */
   const PEN={open:0,any:0,likely:10,check:20,closed:90,season:60,sched:0};
-  function bonus(p,c){let b=0;if(c.want)b+=6;if(c.trip)b+=6;if((p.fl||[]).includes("hsprog"))b+=4;if(p.kc===0&&p.ac===0)b+=3;else if(p.kc!=null&&p.kc<=5)b+=1;
+  function bonus(p,c){let b=0;if(c.want&&!c.me)b+=6;if(c.trip)b+=6;if((p.fl||[]).includes("hsprog"))b+=4;if(p.kc===0&&p.ac===0)b+=3;else if(p.kc!=null&&p.kc<=5)b+=1;
     if(c.wet!=null){if(c.wet>=60&&p.s==="in")b+=4;else if(c.wet<25&&c.warm>=45&&p.s!=="in")b+=3}
     if(c.topics&&c.topics.length)b+=2*(p.tp||[]).filter(t=>c.topics.includes(t)).length;if(p.hsp||p.tip)b+=1;return b}
   /* no rain penalty: families still go out in the rain, and the indoor filter is there for those who don't (rain only adds the small indoor bonus above) */
   function pen(p,k,c){let x=PEN[k]??0;if((p.fl||[]).includes("verify"))x+=5;return x}
   const score=(min,x,b,unset)=>unset?b-x:-(min+x)+Math.min(b,10,min/5);
+  /* Want to go, for a signed-in family (c.me): in a search, every starred match comes first (then match, then drive).
+     Browsing, a starred place gets WANT_UP minutes only when it fits the view: open then (k), not an outdoor-only place on a
+     wet day, and within range (c.max minutes). Anywhere else it ranks like any place, so distance still leads.
+     Signed out, a star is just the small bonus above. Nobody's trips pin anything to the top. */
+  const WANT_UP=20;
+  const wantFits=(p,k,c)=>!!(c.want&&c.me&&(k==="open"||k==="any")&&!(c.wet!=null&&c.wet>=60&&p.s==="out")&&(c.max==null||p.min<=c.max));
+  const searchRank=(v,min,x,b,unset,c)=>(c.want&&c.me?1e6:0)+v*1000+score(min,x,b,unset);
+  const browseRank=(p,k,c,unset)=>score(p.min,pen(p,k,c),bonus(p,c),unset)+(wantFits(p,k,c)?WANT_UP:0);
   /* kinds of place (p.ty) the search itself asks for ("library", "skate park"): a list of those may be all one kind */
   function asked(q,list,TOP){const V=vocab(list,x=>placeF(x,TOP)),Q=compile(q,V,false),out=new Set();
     for(const ty in KIND){const T=toks(KIND[ty],true);if(Q.C.some(c=>!c.opt&&[...c.m.keys()].some(t=>T.has(t))))out.add(ty)}
@@ -1334,7 +1342,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
       let pick=0;if(!ok(h))for(let i=1;i<rest.length;i++){const r=rest[i];if(o.tier(r)!==o.tier(h)||o.score(h)-o.score(r)>o.gap)break;if(ok(r)){pick=i;break}}
       out.push(rest.splice(pick,1)[0])}
     return out}
-  return{places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,mix,asked,fold,stem,sound}})();
+  return{places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,asked,fold,stem,sound}})();
 function passes(p,st){
   if(F.hs&&!p.fl.includes("hsprog"))return false;
   if(F.want&&!WANT.has(p.n))return false;
@@ -1430,9 +1438,8 @@ function render(){
   /* Suggested weighs openness, weather and more; the other sorts run straight through the whole list by their own key
      (open-ness only breaks ties), so Closest really is closest first all the way down */
   const cost=p=>(p.kc??99)+(p.ac??99)/10,tie=(a,b)=>(rank[a.st.k]-rank[b.st.k])||a.p.n.localeCompare(b.p.n);
-  /* Suggested leads with every place that has an upcoming planned trip (soonest trip first), then the rest by score */
-  if(F.sort==="suggested"){const nt={};upTrips().filter(inView).forEach(x=>{if(!(x.pid in nt))nt[x.pid]=x.date+x.time});
-    const tk=r=>nt[r.p.id];rows.sort((a,b)=>{const x=tk(a),y=tk(b);if(x&&y&&x!==y)return x<y?-1:1;if(!x!==!y)return x?-1:1;return b.score-a.score||a.p.min-b.p.min})}
+  /* Suggested: by score (drive time leads; SRCH.browseRank has the Want to go boost). Planned trips are never pinned to the top. */
+  if(F.sort==="suggested")rows.sort((a,b)=>b.score-a.score||a.p.min-b.p.min);
   else if(F.sort==="name")rows.sort((a,b)=>a.p.n.localeCompare(b.p.n));
   else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
@@ -1495,18 +1502,18 @@ document.addEventListener("click",e=>{if(!e.target.closest("#pager [data-more]")
    then town, then its description, then its labels), then by drive time. Not being open counts as extra driving rather
    than a wall: out of season = an hour more, closed that day = half an hour. */
 const SRCH_PEN={open:0,any:0,likely:15,check:20,closed:30,season:60,sched:0};
-const sugCtx=(p,wet,warm)=>({want:WANT.has(p.n),trip:typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
+const sugCtx=(p,wet,warm)=>({want:WANT.has(p.n),me:!!(typeof ME!=="undefined"&&ME),max:HOME.unset?null:F.maxMin<ANYMIN?F.maxMin:90,trip:typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
 function searchScore(p,st){const c=sugCtx(p,null,null);
-  return SRCH.places(F.q,PLACES,TOP).get(p)*1000+SRCH.score(HOME.unset?0:p.min,SRCH_PEN[st.k]??0,SRCH.bonus(p,c),HOME.unset)}
+  return SRCH.searchRank(SRCH.places(F.q,PLACES,TOP).get(p),HOME.unset?0:p.min,SRCH_PEN[st.k]??0,SRCH.bonus(p,c),HOME.unset,c)}
 /* Browsing: drive time leads, and no bonus outranks a clearly closer place (SRCH.score) */
 /* Suggested (and search) spread the kinds out: no 3rd of one kind within 6 in a row unless the search asked for that kind, and
-   only swapping in places nearly as good (rows with a planned trip stay put; scheduled-only places stay at the end) */
-function mixKinds(rows){const n=rows.findIndex(r=>r.st.k==="sched"),m=n<0?rows.length:n,tr=new Set(upTrips().filter(inView).map(x=>x.pid)),
+   only swapping in places nearly as good (starred matches in a search stay ahead; scheduled-only places stay at the end) */
+function mixKinds(rows){const n=rows.findIndex(r=>r.st.k==="sched"),m=n<0?rows.length:n,tr=new Set(F.q&&ME?PLACES.filter(p=>WANT.has(p.n)).map(p=>p.id):[]),
     skip=F.q?SRCH.asked(F.q,PLACES,TOP):new Set(),rk=F.q?SRCH.places(F.q,PLACES,TOP):null;
-  const out=SRCH.mix(rows.slice(0,m),{kind:r=>r.p.ty,score:r=>r.score,tier:r=>tr.has(r.p.id)?r.p.id:0,gap:rk?1025:25,skip});
+  const out=SRCH.mix(rows.slice(0,m),{kind:r=>r.p.ty,score:r=>r.score,tier:r=>tr.has(r.p.id)?1:0,gap:rk?1025:25,skip});
   out.forEach((r,i)=>{rows[i]=r})}
 function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p,wet,warm);
-  return SRCH.score(p.min,SRCH.pen(p,st.k,c),SRCH.bonus(p,c),HOME.unset)}
+  return SRCH.browseRank(p,st.k,c,HOME.unset)}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
   return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
