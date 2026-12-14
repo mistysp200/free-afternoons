@@ -89,5 +89,9 @@ window.EATS=[
 {n:"Naples Homeslice",t:"Naples",ll:[43.96884,-70.60246],k:"pizza",w:"New York-style pizza on the Naples causeway, all summer",m:"6-8",web:"napleshomeslice.com"},
 {n:"Erica's Seafood",t:"Harpswell",ll:[43.74082,-70.04031],k:"seafood shack",w:"Lobster shop with a seasonal takeout window",m:"6-10",web:"ericasseafood.com"},
 {n:"Westbrook House of Pizza",t:"Westbrook",ll:[43.67656,-70.36666],k:"pizza",w:"Downtown pizza and subs with dine-in seating, open every day",m:"all",web:"westbrookhouseofpizza.biz"},
-{n:"Owlbear's Rest",t:"Westbrook",ll:[43.68063,-70.35157],k:"café",w:"Board-game café with savory meals, sweet treats and espresso, where everyone is welcome at the tables",m:"all",web:"owlbearsrest.com"}
+{n:"Owlbear's Rest",t:"Westbrook",ll:[43.68063,-70.35157],k:"café",w:"Board-game café with savory meals, sweet treats and espresso, where everyone is welcome at the tables",m:"all",web:"owlbearsrest.com"},
+{n:"Auntie M's",t:"Greenville",ll:[45.45979,-69.59094],k:"breakfast",w:"Greenville's breakfast diner, serving from 6:30 to 11:30 am, dine in or take out",m:"all",web:"facebook.com/AuntieMsRestaurant"},
+{n:"Yanni's Pizza",t:"Blue Hill",ll:[44.42411,-68.5792],k:"pizza",w:"Greek-style pizza from fresh dough, made in Blue Hill since 2007",m:"all",web:"facebook.com/profile.php?id=61590379780962"},
+{n:"Early Bird Cafe",t:"South Berwick",ll:[43.23421,-70.80919],k:"breakfast",w:"Made-to-order breakfast and lunch on Main Street, open mornings into early afternoon",m:"all",web:"earlybird03908.square.site"},
+{n:"Fogarty's Restaurant & Bakery",t:"South Berwick",ll:[43.23676,-70.81615],k:"family restaurant",w:"Longtime Main Street restaurant known for generous portions and house-made desserts",m:"all",web:"fogartysrestaurant.net"}
 ];
