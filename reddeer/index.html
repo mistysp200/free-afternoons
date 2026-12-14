@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rNVtnMoO9Sx3qGpZicYJTLoZ1TslB2XF+zLT2B86aKA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-88CHthG4yeaNfVxq4nR1feORfw6r4smWnb195bS8xYc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -313,6 +313,12 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .addend{margin:-2px 0 10px;font-size:14px}.addend[hidden]{display:none}
 .shrbtns{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 2px}
 .shrbtns .btn{text-decoration:none}
+dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
+#tcImg{display:block;width:100%;height:auto;aspect-ratio:1200/675;border-radius:12px;background:var(--soft);box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.tcthumb{float:right;margin:0 0 8px 12px;padding:0;border:0;background:none;cursor:pointer;width:min(220px,40%);border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:transform .15s}
+.tcthumb:hover{transform:translateY(-2px) rotate(-.6deg)}
+.tcthumb img{display:block;width:100%;height:auto;border-radius:10px}
+.tshare::after{content:"";display:block;clear:both}
 .tshare{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:12px 0 0;background:var(--soft)}
 .pdone{padding:18px}
 .pdone h3{font-size:22px;margin:0 0 4px}
@@ -987,6 +993,15 @@ body.giftopen{overflow:hidden}
       <a class="btn" id="shrSms">Text message</a>
       <button type="button" class="btn" id="shrCopy">Copy link</button>
     </div>
+    <div style="display:flex;justify-content:flex-end"><button class="btn" value="ok">Close</button></div>
+  </form>
+</dialog>
+<dialog id="tcard" class="tcdlg" aria-labelledby="tcTitle">
+  <form method="dialog">
+    <h3 style="font-size:22px" id="tcTitle">Your trip card</h3>
+    <img id="tcImg" alt="" width="1200" height="675">
+    <p class="note" id="tcNote" style="margin:0"></p>
+    <div class="shrbtns" id="tcBtns"></div>
     <div style="display:flex;justify-content:flex-end"><button class="btn" value="ok">Close</button></div>
   </form>
 </dialog>
@@ -2472,7 +2487,150 @@ function copyInvite(id){const x=S.trips.find(t=>t.id===id);if(!x)return;const m=
 function shareTrip(x){const m=tripMsg(x);shareLink(m.subject,m.text,m.url,"Invite link copied. Paste it into a text or email.")}
 /* the share box on a trip you're in or hosting: text and email are one tap */
 function shareBox(x,mini){const m=tripMsg(x),fr=invitable(x).length,tc=touchDevice();
-  return`<div class="tshare${mini?" mini":""}"><b>Bring friends along</b><p>Send this trip by ${tc?"text or ":""}email. They'll see the details and can join.</p><div class="row2">${tc?`<a class="btn sm sea" href="sms:?&body=${encodeURIComponent(m.text+" "+m.url)}">Text it</a>`:""}<a class="btn sm${tc?"":" sea"}" href="https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}" target="_blank" rel="noopener">Gmail</a><a class="btn sm" href="mailto:?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}">Other email</a><button type="button" class="btn sm" data-invcopy="${x.id}">Copy link</button>${fr&&!mini?`<button type="button" class="btn sm" data-invite="${x.id}">Invite friends here</button>`:""}</div></div>`}
+  return`<div class="tshare${mini?" mini":""}">${mini?"":`<button type="button" class="tcthumb" data-tcard="${x.id}" aria-label="Open the trip card to share" hidden><img alt=""></button>`}<b>Bring friends along</b><p>Send this trip by ${tc?"text or ":""}email, or share its card in a post. Friends can see the details and join.</p><div class="row2">${tc?`<a class="btn sm sea" href="sms:?&body=${encodeURIComponent(m.text+" "+m.url)}">Text it</a>`:""}<a class="btn sm${tc?"":" sea"}" href="https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}" target="_blank" rel="noopener">Gmail</a><a class="btn sm" href="mailto:?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}">Other email</a><button type="button" class="btn sm" data-invcopy="${x.id}">Copy link</button><button type="button" class="btn sm pri" data-tcard="${x.id}">Trip card</button>${fr&&!mini?`<button type="button" class="btn sm" data-invite="${x.id}">Invite friends here</button>`:""}</div></div>`}
+/* QR: a small QR code maker for the trip card (byte mode, error correction M, versions 1-10). Returns rows of booleans (true = dark). */
+const qrCode=(()=>{
+  const ECC=[0,10,16,26,18,24,16,18,22,22,26],BLK=[0,1,1,1,2,2,4,4,4,5,5];
+  const raw=v=>{let r=(16*v+128)*v+64;if(v>=2){const n=Math.floor(v/7)+2;r-=(25*n-10)*n-55;if(v>=7)r-=36}return r>>3};
+  const mul=(x,y)=>{let z=0;for(let i=7;i>=0;i--){z=(z<<1)^((z>>>7)*0x11d);z^=((y>>>i)&1)*x}return z};
+  const divisor=d=>{const r=new Array(d).fill(0);r[d-1]=1;let root=1;for(let i=0;i<d;i++){for(let j=0;j<d;j++){r[j]=mul(r[j],root);if(j+1<d)r[j]^=r[j+1]}root=mul(root,2)}return r};
+  const rem=(data,dv)=>{const r=dv.map(()=>0);for(const b of data){const f=b^r.shift();r.push(0);dv.forEach((c,i)=>r[i]^=mul(c,f))}return r};
+  const bit=(x,i)=>((x>>>i)&1)!==0;
+  return text=>{
+    const bytes=[...new TextEncoder().encode(text)];
+    let v=1;while(v<=10&&(raw(v)-ECC[v]*BLK[v])*8<4+(v<10?8:16)+bytes.length*8)v++;
+    if(v>10)return null;
+    const cap=(raw(v)-ECC[v]*BLK[v])*8,bits=[];
+    const put=(val,n)=>{for(let i=n-1;i>=0;i--)bits.push((val>>>i)&1)};
+    put(4,4);put(bytes.length,v<10?8:16);bytes.forEach(b=>put(b,8));
+    put(0,Math.min(4,cap-bits.length));put(0,(8-bits.length%8)%8);
+    for(let p=0xec;bits.length<cap;p^=0xec^0x11)put(p,8);
+    const data=[];for(let i=0;i<bits.length;i+=8)data.push(bits.slice(i,i+8).reduce((a,b)=>a<<1|b,0));
+    /* split into blocks, add error correction, interleave */
+    const nb=BLK[v],el=ECC[v],tot=raw(v),ns=nb-tot%nb,sl=Math.floor(tot/nb),dv=divisor(el),blocks=[];
+    for(let i=0,k=0;i<nb;i++){const d=data.slice(k,k+sl-el+(i<ns?0:1));k+=d.length;const e=rem(d,dv);if(i<ns)d.push(0);blocks.push(d.concat(e))}
+    const cw=[];for(let i=0;i<blocks[0].length;i++)blocks.forEach((b,j)=>{if(i!==sl-el||j>=ns)cw.push(b[i])});
+    /* lay out the grid */
+    const size=v*4+17,M=[...Array(size)].map(()=>Array(size).fill(false)),F=M.map(r=>r.slice());
+    const set=(x,y,d)=>{M[y][x]=d;F[y][x]=true};
+    for(let i=0;i<size;i++){set(6,i,i%2===0);set(i,6,i%2===0)}
+    const finder=(cx,cy)=>{for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){const d=Math.max(Math.abs(dx),Math.abs(dy)),x=cx+dx,y=cy+dy;if(x>=0&&x<size&&y>=0&&y<size)set(x,y,d!==2&&d!==4)}};
+    finder(3,3);finder(size-4,3);finder(3,size-4);
+    if(v>1){const n=Math.floor(v/7)+2,step=Math.ceil((v*4+4)/(n*2-2))*2,pos=[6];for(let p=size-7;pos.length<n;p-=step)pos.splice(1,0,p);
+      pos.forEach((a,i)=>pos.forEach((b,j)=>{if(!(i===0&&j===0||i===0&&j===n-1||i===n-1&&j===0))for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)set(a+dx,b+dy,Math.max(Math.abs(dx),Math.abs(dy))!==1)}))}
+    const format=mask=>{const d=mask;let r=d;for(let i=0;i<10;i++)r=(r<<1)^((r>>>9)*0x537);const b=(d<<10|r)^0x5412;
+      for(let i=0;i<=5;i++)set(8,i,bit(b,i));set(8,7,bit(b,6));set(8,8,bit(b,7));set(7,8,bit(b,8));for(let i=9;i<15;i++)set(14-i,8,bit(b,i));
+      for(let i=0;i<8;i++)set(size-1-i,8,bit(b,i));for(let i=8;i<15;i++)set(8,size-15+i,bit(b,i));set(8,size-8,true)};
+    format(0);
+    if(v>=7){let r=v;for(let i=0;i<12;i++)r=(r<<1)^((r>>>11)*0x1f25);const b=v<<12|r;for(let i=0;i<18;i++){const a=size-11+i%3,c=Math.floor(i/3);set(a,c,bit(b,i));set(c,a,bit(b,i))}}
+    let i=0;for(let right=size-1;right>=1;right-=2){if(right===6)right=5;
+      for(let vert=0;vert<size;vert++)for(let j=0;j<2;j++){const x=right-j,y=((right+1)&2)===0?size-1-vert:vert;
+        if(!F[y][x]&&i<cw.length*8){M[y][x]=bit(cw[i>>>3],7-(i&7));i++}}}
+    const MASKS=[(x,y)=>(x+y)%2===0,(x,y)=>y%2===0,x=>x%3===0,(x,y)=>(x+y)%3===0,(x,y)=>(Math.floor(x/3)+Math.floor(y/2))%2===0,(x,y)=>x*y%2+x*y%3===0,(x,y)=>(x*y%2+x*y%3)%2===0,(x,y)=>((x+y)%2+x*y%3)%2===0];
+    const flip=m=>{for(let y=0;y<size;y++)for(let x=0;x<size;x++)if(!F[y][x]&&MASKS[m](x,y))M[y][x]=!M[y][x]};
+    /* penalty: runs, 2x2 blocks, finder-like patterns, dark balance */
+    const score=()=>{let s=0,dark=0;const lines=[];for(let y=0;y<size;y++){lines.push(M[y]);lines.push(M.map(r=>r[y]))}
+      lines.forEach(l=>{let run=1;for(let k=1;k<=size;k++){if(k<size&&l[k]===l[k-1])run++;else{if(run>=5)s+=run-2;run=1}}
+        const t=l.map(b=>b?1:0).join("");for(const p of["10111010000","00001011101"]){let q=t.indexOf(p);while(q>=0){s+=40;q=t.indexOf(p,q+1)}}});
+      for(let y=0;y<size;y++)for(let x=0;x<size;x++){if(M[y][x])dark++;if(x<size-1&&y<size-1&&M[y][x]===M[y][x+1]&&M[y][x]===M[y+1][x]&&M[y][x]===M[y+1][x+1])s+=3}
+      return s+Math.ceil(Math.abs(dark*20-size*size*10)/(size*size))*10};
+    let best=0,bs=Infinity;for(let m=0;m<8;m++){flip(m);format(m);const s=score();if(s<bs){bs=s;best=m}flip(m)}
+    flip(best);format(best);return M}})();
+/* QR-END */
+/* ---------- trip card: a picture of the trip to text, email or post ---------- */
+/* a little scene that fits the place (water, indoors or out), the season and the time of day, then place, day, time, ages, cost and a code to join */
+const CARD_AREA=(()=>{const a=document.querySelector("#siteMenu a[aria-current]");return a?a.textContent.trim():""})();
+const cardCost=p=>p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+(p.kc%1?p.kc.toFixed(2):p.kc):"";
+const loadImg=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
+async function tripCard(x){
+  const p=placeOf(x.pid),d=parseYmd(x.date),m=tripMsg(x),W=1200,H=675;
+  await Promise.all(["800 60px Archivo","700 30px Archivo","500 24px Inter","600 18px Inter","800 40px 'FA Wordmark'"].map(f=>document.fonts.load(f).catch(()=>{})));
+  const logo=await loadImg(($(".logo")||{}).src||"logo.svg");
+  const c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d");
+  const rr=(x0,y0,w,h,r)=>{g.beginPath();if(g.roundRect)g.roundRect(x0,y0,w,h,r);else g.rect(x0,y0,w,h)};
+  rr(0,0,W,H,34);g.clip();
+  /* sky by time of day */
+  const hr=+x.time.slice(0,2),mo=d.getMonth()+1,winter=mo===12||mo<=2||REGION==="ab"&&(mo===11||mo===3);
+  const sky=hr<11?["#8fbfe6","#fde6bf"]:hr<15?["#5aa4d6","#d4ecf7"]:hr<18?["#6f80c6","#f6c27c"]:["#2d2a6e","#c07390"];
+  let gr=g.createLinearGradient(0,0,0,320);gr.addColorStop(0,sky[0]);gr.addColorStop(1,sky[1]);g.fillStyle=gr;g.fillRect(0,0,W,340);
+  const sx=900,sy=hr<11?150:hr<15?96:hr<18?170:120,sun=hr>=18?"#fff6dd":hr>=15?"#ffd98a":"#fff3c4";
+  gr=g.createRadialGradient(sx,sy,10,sx,sy,150);gr.addColorStop(0,sun);gr.addColorStop(.3,sun+"88");gr.addColorStop(1,sun+"00");g.fillStyle=gr;g.fillRect(sx-150,sy-150,300,300);
+  g.fillStyle=sun;g.beginPath();g.arc(sx,sy,42,0,7);g.fill();
+  /* hills, back to front; a sea for beaches and swimming spots */
+  const water=p.ty==="swim"||(p.fl||[]).includes("tide")||/\b(beach|lake|pond|river|harbou?r|cove|shore|bay|island|falls|marina)\b/i.test(p.n);
+  const pal=winter?["#dfe8ef","#c6d5e0","#a9bccb"]:REGION==="ab"?["#cdbb73","#a3b062","#5f8c4a"]:["#7fa58a","#4f8463","#2f6247"];
+  const hill=(y0,amp,ph,col)=>{g.fillStyle=col;g.beginPath();g.moveTo(0,H);g.lineTo(0,y0);for(let i=0;i<=W;i+=20)g.lineTo(i,y0-amp*Math.sin(i/W*Math.PI*1.6+ph)-amp*.4*Math.sin(i/W*Math.PI*4.3+ph*2));g.lineTo(W,H);g.fill()};
+  hill(205,30,.4,pal[0]);
+  if(water){gr=g.createLinearGradient(0,215,0,330);gr.addColorStop(0,"#4f93c2");gr.addColorStop(1,"#2d6f9e");g.fillStyle=gr;g.fillRect(0,222,W,120);
+    g.strokeStyle="rgba(255,255,255,.45)";g.lineWidth=3;for(let k=0;k<9;k++){const wx=(k*173)%1100+30,wy=240+(k*37)%70;g.beginPath();g.moveTo(wx,wy);g.quadraticCurveTo(wx+18,wy-8,wx+36,wy);g.quadraticCurveTo(wx+54,wy+8,wx+72,wy);g.stroke()}}
+  else hill(250,24,2.1,pal[1]);
+  const pine=(px,py,s,col)=>{const T=[[.38,14],[.7,20],[1,26]],Y=f=>py-60*s+60*s*f;g.fillStyle=col;g.fillRect(px-3*s,py-4,6*s,12*s);g.beginPath();g.moveTo(px,py-60*s);
+    T.forEach(([f,w],i)=>{if(i)g.lineTo(px+T[i-1][1]*s*.45,Y(T[i-1][0]));g.lineTo(px+w*s,Y(f))});
+    for(let i=2;i>=0;i--){g.lineTo(px-T[i][1]*s,Y(T[i][0]));if(i)g.lineTo(px-T[i-1][1]*s*.45,Y(T[i-1][0]))}g.closePath();g.fill()};
+  const tree=winter?"#3b5d4c":REGION==="ab"?"#4b6e3a":"#24503a",trees=REGION==="ab"?[[90,292,1],[140,300,.8],[1110,290,.9]]:[[70,300,1.2],[118,296,.9],[160,306,1],[1050,296,1],[1100,288,1.3],[1150,302,.9]];
+  if(p.s==="in"){/* a little gabled building on the hill */
+    const bx=1010,by=300;g.fillStyle="#b4532a";g.fillRect(bx,by-58,96,58);g.fillStyle="#7a3417";g.beginPath();g.moveTo(bx-10,by-56);g.lineTo(bx+48,by-96);g.lineTo(bx+106,by-56);g.fill();
+    g.fillStyle="#ffe7a8";g.fillRect(bx+14,by-44,18,16);g.fillRect(bx+64,by-44,18,16);g.fillStyle="#5a250f";g.fillRect(bx+40,by-34,16,34)}
+  trees.forEach(([tx,ty,s])=>p.s==="in"&&tx>900&&tx<1120?0:pine(tx,ty,s,tree));
+  /* the card's face, with a soft wave along its top */
+  g.fillStyle="#fffdf5";g.beginPath();g.moveTo(0,H);g.lineTo(0,318);g.bezierCurveTo(300,292,620,330,W,300);g.lineTo(W,H);g.fill();
+  g.strokeStyle="#f2b33d";g.lineWidth=4;g.beginPath();g.moveTo(0,318);g.bezierCurveTo(300,292,620,330,W,300);g.stroke();
+  /* gloss */
+  gr=g.createLinearGradient(0,0,W*.55,H*.7);gr.addColorStop(0,"rgba(255,255,255,.32)");gr.addColorStop(.45,"rgba(255,255,255,.06)");gr.addColorStop(.46,"rgba(255,255,255,0)");g.fillStyle=gr;g.fillRect(0,0,W,H);
+  /* brand */
+  g.save();g.shadowColor="rgba(0,0,0,.35)";g.shadowBlur=10;g.shadowOffsetY=2;
+  if(logo){rr(48,40,72,48,9);g.save();g.clip();g.drawImage(logo,48,40,72,48);g.restore();g.strokeStyle="#fff";g.lineWidth=3;rr(48,40,72,48,9);g.stroke()}
+  g.fillStyle="#fff";g.font="800 40px 'FA Wordmark',Georgia,serif";g.textBaseline="alphabetic";g.fillText("Free Afternoons",136,74);
+  g.font="600 17px Inter,sans-serif";g.letterSpacing="3px";g.fillText(CARD_AREA.toUpperCase(),138,99);g.restore();g.letterSpacing="0px";
+  g.font="700 24px Archivo,sans-serif";const pill="Join us",pw=g.measureText(pill).width+44;
+  g.save();g.shadowColor="rgba(0,0,0,.25)";g.shadowBlur=8;g.fillStyle="#f2b33d";rr(W-48-pw,44,pw,46,23);g.fill();g.restore();g.fillStyle="#2e1f02";g.fillText(pill,W-48-pw+22,75);
+  /* the place */
+  const L=60,RW=820,ink="#18291f",mute="#566a5c",gold="#8a5a00";
+  g.fillStyle=gold;g.font="700 18px Archivo,sans-serif";g.letterSpacing="2.5px";g.fillText((TYPES[p.ty]||"").toUpperCase(),L,368);g.letterSpacing="0px";
+  const pm=p.n.match(/^(.+?)\s*\((.+)\)$/),big=pm?pm[1]:p.n;let fs=64,lines;const wrap=t=>{const w=t.split(" "),out=[""];w.forEach(s=>{const tr=(out[out.length-1]+" "+s).trim();if(g.measureText(tr).width<=RW||!out[out.length-1])out[out.length-1]=tr;else out.push(s)});return out};
+  for(;;fs-=2){g.font=`800 ${fs}px Archivo,sans-serif`;lines=wrap(big);if(lines.length===1||lines.length===2&&fs<=50&&lines.every(l=>g.measureText(l).width<=RW)||fs<=38)break}
+  if(lines.length>2){lines=lines.slice(0,2);lines[1]=lines[1].replace(/\s*\S*$/,"")+"…"}
+  g.fillStyle=ink;g.letterSpacing="-1px";lines.forEach((l,i)=>g.fillText(l,L,372+fs*1.02*(i+1)));g.letterSpacing="0px";
+  let y=372+fs*1.02*lines.length+36;
+  g.fillStyle=mute;g.font="500 25px Inter,sans-serif";g.fillText((pm?pm[2]+" · ":"")+p.t+(p.st?", "+p.st:""),L,y);
+  /* the details */
+  const det=[["When",DN[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()],["Time",fmtTT(x)],["Ages",agesText(x.ages).replace(/^Ages /,"")],["Cost",cardCost(p)]].filter(r=>r[1]);
+  const rep=x.rule?{weekly:"Every week",biweekly:"Every 2 weeks",monthly:"Monthly"}[x.rule]:"";
+  let vs=32;const gap=34;for(;vs>20;vs--){g.font=`700 ${vs}px Archivo,sans-serif`;if(det.reduce((s,r)=>s+g.measureText(r[1]).width,0)+gap*2*(det.length-1)<=RW)break}
+  y=598;let cx=L;
+  det.forEach(([k,v],i)=>{g.fillStyle=gold;g.font="600 15px Inter,sans-serif";g.letterSpacing="2px";g.fillText(k.toUpperCase(),cx,y-vs-8);g.letterSpacing="0px";
+    g.fillStyle=ink;g.font=`700 ${vs}px Archivo,sans-serif`;g.fillText(v,cx,y);const w=g.measureText(v).width;
+    if(i===0&&rep){g.fillStyle=mute;g.font="500 17px Inter,sans-serif";g.fillText(rep,cx,y+24)}
+    cx+=Math.max(w,i===0&&rep?g.measureText(rep).width:0)+gap;if(i<det.length-1){g.fillStyle="#e2dcc2";g.fillRect(cx,y-vs-26,2,vs+34);cx+=gap}});
+  g.fillStyle=mute;g.font="500 19px Inter,sans-serif";g.fillText("See who's going and join at "+(location.host+location.pathname).replace(/\/$/,""),L,H-26);
+  /* the code to join */
+  const qr=qrCode(m.url);if(qr){const n=qr.length,box=212,bx=W-60-box,by=346,ms=Math.floor((box-28)/n),off=(box-ms*n)/2;
+    g.save();g.shadowColor="rgba(24,41,31,.18)";g.shadowBlur=18;g.shadowOffsetY=4;g.fillStyle="#fff";rr(bx,by,box,box,18);g.fill();g.restore();
+    g.fillStyle=ink;qr.forEach((row,yy)=>row.forEach((on,xx)=>{if(on)g.fillRect(bx+off+xx*ms,by+off+yy*ms,ms,ms)}));
+    g.fillStyle=gold;g.font="600 15px Inter,sans-serif";g.letterSpacing="2px";const sc="SCAN TO JOIN";g.fillText(sc,bx+(box-g.measureText(sc).width)/2,by+box+30);g.letterSpacing="0px"}
+  g.strokeStyle="rgba(0,0,0,.08)";g.lineWidth=2;rr(1,1,W-2,H-2,33);g.stroke();
+  return c}
+const TCARD={};
+/* a small preview of the card in the big share box, shown once it is drawn */
+async function cardThumbs(root){for(const b of root.querySelectorAll(".tcthumb[data-tcard]")){const x=S.trips.find(t=>t.id==b.dataset.tcard);if(!x)continue;try{const c=await tripCard(x);b.querySelector("img").src=c.toDataURL("image/jpeg",.85);b.hidden=false}catch(e){}}}
+async function openTripCard(id){const x=S.trips.find(t=>t.id==id);if(!x)return;const dlg=$("#tcard"),m=tripMsg(x),tc=touchDevice();
+  $("#tcImg").removeAttribute("src");$("#tcBtns").innerHTML="";$("#tcNote").textContent="Making your card…";if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
+  const c=await tripCard(x),blob=await new Promise(r=>c.toBlob(r,"image/png"));if(!blob){$("#tcNote").textContent="The card couldn't be made in this browser. Copy the link instead.";return}
+  const p=placeOf(x.pid),fname="trip-"+p.n.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,40)+".png",file=new File([blob],fname,{type:"image/png"});
+  if(TCARD.url)URL.revokeObjectURL(TCARD.url);Object.assign(TCARD,{x,blob,file,url:URL.createObjectURL(blob)});
+  const img=$("#tcImg");img.src=TCARD.url;img.alt="Trip card: "+p.n+", "+DFULL[parseYmd(x.date).getDay()]+" at "+fmtTT(x)+", "+agesText(x.ages);
+  const share=tc&&navigator.canShare&&navigator.canShare({files:[file]}),copy=!!(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write),key=/Mac|iPhone|iPad/.test(navigator.platform)?"⌘V":"Ctrl+V";
+  $("#tcNote").textContent=share?"Send it in a text, an email or a post. The link goes with it, so friends can see the trip and join.":copy?"Copy the card and paste it into an email or a post"+(tc?"":" ("+key+")")+". Friends can scan the code on it to see the trip and join.":"Save the card, then add it to an email or a post with the link.";
+  $("#tcBtns").innerHTML=(share?`<button type="button" class="btn sea" data-tc="share">Share card</button>`:"")+(copy?`<button type="button" class="btn${share?"":" sea"}" data-tc="copy">Copy card</button>`:"")+
+    (!tc&&copy?`<a class="btn" data-tc="gmail" href="https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}" target="_blank" rel="noopener">Gmail</a>`:"")+
+    `<a class="btn" href="${TCARD.url}" download="${fname}">Save image</a><button type="button" class="btn" data-tc="link">Copy link</button>`}
+const copyCard=()=>navigator.clipboard.write([new ClipboardItem({"image/png":TCARD.blob})]);
+$("#tcard").addEventListener("click",async e=>{const b=e.target.closest("[data-tc]");if(!b||!TCARD.x)return;const t=b.dataset.tc,x=TCARD.x,m=tripMsg(x);
+  if(t==="share"){try{await navigator.share({files:[TCARD.file],title:m.subject,text:m.text+" "+m.url})}catch(err){if(!(err&&err.name==="AbortError"))toast("Sharing didn't work. Try Save image.")}}
+  else if(t==="copy")copyCard().then(()=>toast("Card copied. Paste it into an email or a post."),()=>toast("This browser can't copy pictures. Use Save image instead."));
+  else if(t==="gmail")copyCard().then(()=>toast("Card copied. Press "+(/Mac/.test(navigator.platform)?"⌘V":"Ctrl+V")+" in the email to add it."),()=>{});
+  else if(t==="link")copyInvite(x.id)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-tcard]");if(!b)return;e.preventDefault();openTripCard(b.dataset.tcard)});
 /* friends who could be invited on the site: not already going; on a friends trip only the host invites */
 function invitable(x){if(!canPick(x))return[];const was=PK.trip;PK.trip=x.id;const l=myFriends().filter(id=>!pkStat(id));PK.trip=was;return l}
 /* One picker for a trip and for Plan. Group chips pick everyone in them (half-filled when some are picked);
@@ -2757,7 +2915,7 @@ $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)ret
   /* step 2 of the plan window: the trip is posted, now bring friends along (not for just-my-family trips) */
   if(nt&&canInvite(nt)){const pl=placeOf(nt.pid);
     $("#plDone").innerHTML=`<h3>Your trip is posted</h3><p class="when">${esc(pl.n)} · ${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} at ${fmtTT(nt)}${nt.rule?" · "+esc(repLabel(nt.rule,d))+" ("+rows.length+" dates planned)":""}</p>${shareBox(nt)}<p class="note inst">Tip: <a href="#" data-install="1">add Free Afternoons to your home screen</a> to get back to your trip and its chat in one tap.</p><div class="acts"><button type="button" class="btn" data-pltrip="${nt.id}">See the trip</button><button type="button" class="btn pri" data-pldone="1">Done</button></div>`;
-    $("#planForm").hidden=true;$("#plDone").hidden=false;$("#plDone").querySelector(".tshare .btn").focus();return}
+    $("#planForm").hidden=true;$("#plDone").hidden=false;cardThumbs($("#plDone"));$("#plDone").querySelector(".tshare .btn").focus();return}
   dlg.close();openTrip(data.id);const inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Posted, with "+rows.length+" dates":inv?"Posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see it":FR_OK&&planVis()==="invited"?"Posted. Tap Invite people to ask friends along":FR_OK&&planVis()==="friends"?"Posted for your friends. Tap Invite":"Posted for members nearby")});
 
 /* ---------- starting point: any central Alberta town (list in towns.js) ---------- */
