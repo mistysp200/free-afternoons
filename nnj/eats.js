@@ -12,5 +12,13 @@ window.EATS=[
 {n:"State Line Diner",t:"Mahwah",ll:[41.08428,-74.15082],k:"diner",w:"Family-owned since 1976 and open 24 hours, every day",m:"all",web:"statelinediner.com"},
 {n:"Scoops The Chatham Creamery",t:"Chatham",ll:[40.74052,-74.38154],k:"ice cream",w:"Gifford's ice cream from Maine, plus ice cream cakes and pies",m:"all",web:"chathamscoops.com"},
 {n:"McCools Ice Cream & Frozen Yogurt",t:"Madison",ll:[40.75956,-74.41601],k:"ice cream",w:"Over 50 flavors, build-your-own frozen yogurt blends, milkshakes and ice cream cakes",m:"all",web:"mccoolsicecream.net"},
-{n:"Skyline Luncheonette",t:"Ringwood",ll:[41.0856,-74.26259],k:"diner",w:"Neighborhood luncheonette open from 7 am every day",m:"all",web:"skylineluncheonette.com"}
+{n:"Skyline Luncheonette",t:"Ringwood",ll:[41.0856,-74.26259],k:"diner",w:"Neighborhood luncheonette open from 7 am every day",m:"all",web:"skylineluncheonette.com"},
+{n:"Benny Tudino's",t:"Hoboken",ll:[40.74424,-74.02916],k:"pizza",w:"Hoboken pizzeria on Washington Street",m:"all",web:"bennytudinos.com"},
+{n:"Tenafly Classic Diner",t:"Tenafly",ll:[40.9256,-73.96483],k:"diner",w:"Breakfast, lunch and dinner seven days a week",m:"all",web:"tenaflyclassicdiner.com"},
+{n:"The After Char-Broil Grill & Ice Cream",t:"Flanders",ll:[40.84717,-74.70152],k:"diner",w:"Family-run hometown diner and ice cream parlor, open every day",m:"all",web:"theaftergrill.com"},
+{n:"Smokin' Mo's Southern BBQ",t:"Sandyston",ll:[41.17724,-74.79184],k:"barbecue",w:"Southern barbecue and weekend breakfast sandwiches near Stokes State Forest",m:"all",web:"smokinmosnj.com"},
+{n:"Pizza Station",t:"Vernon",ll:[41.19863,-74.4885],k:"pizza",w:"Pizza and Italian dishes for pickup or delivery",m:"all",web:"pizzastationvernon.com"},
+{n:"The Oldwick General Store",t:"Oldwick",ll:[40.67284,-74.74955],k:"café",w:"Village general store with breakfast and lunch every day",m:"all",web:"theoldwickgeneralstore.com"},
+{n:"Joey's Pizza",t:"Milford",ll:[41.32371,-74.80507],k:"pizza",w:"Pizzeria open seven days a week, with later hours in summer",m:"all",web:"joeyspizzamilford.com"},
+{n:"Town Hall Deli",t:"South Orange",ll:[40.74449,-74.25839],k:"deli",w:"Classic deli with stacked sandwiches, open Monday through Saturday",m:"all",web:"townhalldeli.com"}
 ];
