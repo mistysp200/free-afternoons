@@ -84,7 +84,7 @@ rep(`<p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrip
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`, `Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures.`, `<span class="nplaces">${NP}</span> places in central Alberta for home-ed adventures.`, 2);
 rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other home-ed families</b>`);
-rep(`like free days, library passes and EBT discounts.`, `like free days and admission by donation.`);
+rep(`for places with free days, library passes or EBT discounts.`, `for places with free days, admission by donation or kids-free entry.`);
 rep(`<h1>Plan a Maine adventure</h1>`, `<h1>Plan an Alberta adventure</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest Alberta town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);

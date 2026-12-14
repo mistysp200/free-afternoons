@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TWjW4OfHX7oXNgDzDAFF9GJ0l1qaDA1huZQpXewVyVQ=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3qflgHtAbAaHNNjyNMNPSG2Oi7f39TCvU9JTg7AVVVk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="600+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -356,6 +356,7 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .det .w{grid-column:1/-1}
 .hsp{background:var(--buoyBg);border-radius:10px;padding:8px 10px}
 .res{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.res ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.res a{font-weight:600}.res a::after{content:" ↗";font-weight:400;opacity:.6}
+.deals ul{display:block}.deals li{margin:3px 0}.deals .dsrc{font-weight:400;font-size:.85em;color:var(--mute)}
 .acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
 .empty{padding:20px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px;font-size:15px}
 .phead{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
@@ -1090,7 +1091,7 @@ let PLX=null;const lk=(t,self,ll)=>(PLX||(PLX=PLNK.make(PLACES.map(p=>[p.n,p.id,
 /* ---------- filter state ---------- */
 /* drive time: the slider and the map buttons share F.maxMin; ANYMIN (past 2 hr) means any distance */
 const ANYMIN=150,DMINS=[[30,"30 min"],[60,"1 hr"],[90,"1½ hr"],[120,"2 hr"],[ANYMIN,"Any"]];
-const DEF={q:"",day:"",tod:"pm",s:12,e:17,maxMin:60,cost:"any",setting:"any",topics:[],types:[],hs:false,want:false,prac:[],incCheck:true,showSeason:false,sort:"suggested",map:false};
+const DEF={q:"",day:"",tod:"pm",s:12,e:17,maxMin:60,cost:"any",setting:"any",topics:[],types:[],hs:false,deal:false,want:false,prac:[],incCheck:true,showSeason:false,sort:"suggested",map:false};
 /* filters reset every visit; only the sort order and map toggle are remembered */
 const SAVED=store.get("fa.filters.v2",{});
 let F=Object.assign({},DEF,{sort:typeof SAVED.sort==="string"?SAVED.sort:DEF.sort,map:!!SAVED.map});
@@ -1322,7 +1323,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
     ...(p.fl||[]).map(k=>AMEN[k]||""),].join(" ");
   const facts=p=>[p.kc===0&&p.ac===0?"#free":"",p.s==="in"||p.s==="both"?"#in":"",p.s==="out"||p.s==="both"?"#out":""].filter(Boolean);
   /* name, town, description, kind of place, other labels (and facts, kept with the description) */
-  const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,p.ct,...(p.hu||[])].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
+  const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0])].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
   const eventF=(e,TOP)=>[e.n+" "+e.at,e.p?e.p.t:"",[e.ed,e.ct].filter(Boolean).join(" "),e.p?KIND[e.p.ty]||"":"",e.p?labels(e.p,TOP):"",e.p?facts(e.p):[]];
   const W=[4,3,2,2,1],IX=new WeakMap(),VX=new WeakMap();
   const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));v.nm=fold(a[0]);IX.set(x,v)}return v};
@@ -1411,6 +1412,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   return{places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,asked,fold,stem,sound}})();
 function passes(p,st){
   if(F.hs&&!p.fl.includes("hsprog"))return false;
+  if(F.deal&&!(p.dl&&p.dl.length))return false;
   if(F.want&&!WANT.has(p.n))return false;
   if(F.q&&!SRCH.places(F.q,PLACES,TOP).has(p))return false;
   if(!HOME.unset&&F.maxMin<ANYMIN&&p.min>F.maxMin&&!(F.q&&F.maxMin===DEF.maxMin))return false;
@@ -1426,7 +1428,7 @@ function passes(p,st){
   return true}
 
 /* ---------- planner: days, time, one Filters sheet ---------- */
-const COST=[["any","Any price"],["free","Free"],["kids10","Kids under $10"]];
+const COST=[["any","Any price"],["free","Free"],["kids10","Kids $10 or less"]];
 const SET=[["any","Either"],["in","Indoors"],["out","Outdoors"]];
 const chips=(arr,isOn,attr)=>arr.map(([v,l])=>`<button type="button" class="chip" data-${attr}="${v}" aria-pressed="${isOn(v)}">${esc(l)}</button>`).join("");
 function wxIcon(c){const sun='<circle cx="16" cy="14" r="6" fill="#ffc94a"/>',cloud='<path d="M9 23h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="#dfe8ee" stroke="#8aa3b3" stroke-width=".8"/>';
@@ -1444,20 +1446,22 @@ function renderDays(){const t=today();let h="";
   h+=`<button type="button" class="dc other" data-day="any" aria-pressed="${anyDay()}"><b>Any day</b></button>`;
   $("#days").innerHTML=h;fadeDays();
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1;$("#wxLine").textContent=wi>=0?wxText(wi):""}
-const HSN=PLACES.filter(p=>p.fl.includes("hsprog")).length,GMN=PLACES.filter(p=>p.ty==="game").length,MKN=PLACES.filter(p=>p.ty==="market").length;
+const HSN=PLACES.filter(p=>p.fl.includes("hsprog")).length,DLN=PLACES.filter(p=>p.dl&&p.dl.length).length,GMN=PLACES.filter(p=>p.ty==="game").length,MKN=PLACES.filter(p=>p.ty==="market").length;
 /* the basket on the "Markets" chip in Show only (the same filter as that chip under Kind of place) */
 const BASKET=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10h17l-2.2 9.5H5.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10l4-5.5 4 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 13v3.5M14.5 13v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`;
 /* the ball on the "Games & sports" chip in Show only (the same filter as that chip under Kind of place) */
 const BALL=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3v18M5.7 5.7c3.4 3.4 3.4 9.2 0 12.6M18.3 5.7c-3.4 3.4-3.4 9.2 0 12.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>`;
+/* the price tag on the "Family deals" chip in Show only */
+const TAG=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.4 1.4 0 0 1 0 2l-6.7 6.7a1.4 1.4 0 0 1-2 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8.2" cy="8.2" r="1.6" fill="currentColor"/></svg>`;
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
-  if(F.hs)a.push(["hs","Homeschool programs"]);if(F.want)a.push(["want","★ Want to go"]);
+  if(F.hs)a.push(["hs","Homeschool programs"]);if(F.deal)a.push(["deal","Family deals"]);if(F.want)a.push(["want","★ Want to go"]);
   if(F.setting!=="any")a.push(["setting",SET.find(c=>c[0]===F.setting)[1]]);
   F.topics.forEach(t=>a.push(["top:"+t,TOP[t]]));F.types.forEach(t=>a.push(["type:"+t,TYPES[t]]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
   if(!F.incCheck)a.push(["inc","Listed hours only"]);if(F.showSeason)a.push(["season","Incl. out of season"]);
   if(F.q)a.push(["q","“"+F.q+"”"]);return a}
 function removeChip(k){const[a,b]=k.split(":");
-  if(a==="hs")F.hs=false;else if(a==="want")F.want=false;else if(a==="setting")F.setting="any";
+  if(a==="hs")F.hs=false;else if(a==="deal")F.deal=false;else if(a==="want")F.want=false;else if(a==="setting")F.setting="any";
   else if(a==="top")F.topics=F.topics.filter(x=>x!==b);else if(a==="type")F.types=F.types.filter(x=>x!==b);else if(a==="prac")F.prac=F.prac.filter(x=>x!==b);
   else if(a==="inc")F.incCheck=true;else if(a==="season")F.showSeason=false;else if(a==="q"){F.q="";$("#q").value=""}}
 function renderPlanner(){
@@ -1483,7 +1487,7 @@ function renderSheet(){const s=$("#sheet");
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row"><button type="button" class="chip hsm" data-hs="1" aria-pressed="${F.hs}"><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/><path d="M19.5 2.5l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z" fill="currentColor" opacity=".7"/></svg><span class="mag">Homeschool programs</span><span class="n">${HSN}</span></button><button type="button" class="chip gm" data-type="game" aria-pressed="${F.types.includes("game")}">${BALL}Games &amp; sports<span class="n">${GMN}</span></button><button type="button" class="chip gm" data-type="market" aria-pressed="${F.types.includes("market")}">${BASKET}Markets<span class="n">${MKN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.want+F.types.includes("game")+F.types.includes("market")))}
+    ${sec("show","Show only",`<div class="row"><button type="button" class="chip hsm" data-hs="1" aria-pressed="${F.hs}"><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/><path d="M19.5 2.5l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z" fill="currentColor" opacity=".7"/></svg><span class="mag">Homeschool programs</span><span class="n">${HSN}</span></button><button type="button" class="chip gm" data-deal="1" aria-pressed="${F.deal}">${TAG}Family deals<span class="n">${DLN}</span></button><button type="button" class="chip gm" data-type="game" aria-pressed="${F.types.includes("game")}">${BALL}Games &amp; sports<span class="n">${GMN}</span></button><button type="button" class="chip gm" data-type="market" aria-pressed="${F.types.includes("market")}">${BASKET}Markets<span class="n">${MKN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.deal+F.want+F.types.includes("game")+F.types.includes("market")))}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set")}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
     ${sec("topics","Topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
     ${sec("kind","Kind of place",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
@@ -1520,7 +1524,7 @@ function render(){
     const nChk=rows.filter(r=>r.st.k==="check"||r.st.k==="likely").length;$("#count").textContent=nOpen+" open"+(nChk?" · "+nChk+" to call ahead":"")}
   renderHints();
   /* 20 results, then Show more; any change to the search starts over, while a background refresh stays put. The map still shows every match. */
-  const psig=JSON.stringify([F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.want,F.prac,F.incCheck,F.showSeason,F.sort,HOME.ll]);
+  const psig=JSON.stringify([F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.deal,F.want,F.prac,F.incCheck,F.showSeason,F.sort,HOME.ll]);
   if(psig!==PAGESIG){PAGESIG=psig;LIMIT=PAGE_SIZE}
   renderPager(rows.length);
   $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):F.want&&!WANT.size?`<div class="empty">Your Want to go list is empty. Tap <b>☆</b> on any place to save it.</div>`:`<div class="empty">${F.q?"Nothing in Maine matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
@@ -1680,7 +1684,7 @@ function detHTML(p){
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}<a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   <div><b>Hours</b>${lk(p.hs,p.id)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
-  <div><b>Cost</b>${esc(p.ct)}</div>${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}
+  <div><b>Cost</b>${esc(p.ct)}</div>${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
   <div class="w"><b>Parking & access</b>${lk(p.pk,p.id)}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
@@ -2818,11 +2822,12 @@ $("#fromIn").addEventListener("blur",()=>setTimeout(closeFrom,120));
 
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-hs],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-want],[data-wantf],[data-rm],[data-clearall],[data-cleartopics]");
+  const el=e.target.closest("[data-hs],[data-deal],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-want],[data-wantf],[data-rm],[data-clearall],[data-cleartopics]");
   if(!el){const cd=e.target.closest("article.card");if(cd&&!e.target.closest(".det,a,button,input,select,textarea,label")){openCard(cd.id);return}
     if(FOPEN&&!e.target.closest("#sheet,#fbtn,#fbar,.hero")){FOPEN=false;renderPlanner()}return}
   const d=el.dataset;
   if(d.hs){F.hs=!F.hs;render()}
+  else if(d.deal){F.deal=!F.deal;render()}
   else if(d.wantf){F.want=!F.want;render()}
   else if(d.want)toggleWant(d.want);
   else if(d.rm){removeChip(d.rm);render()}
@@ -3001,19 +3006,20 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-orgh
   document.addEventListener("click",e=>{if(!m.hidden&&!e.target.closest("#siteMenu"))shut()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){shut();b.focus()}})}
 loadDrive();render();renderSocial();loadWx();loadTides();renderAuthBtn();
-/* ---------- first-visit tour: a welcome and five key features (search, map, filters and deals, Want to go, trips), shown once, replayable from the footer ---------- */
+/* ---------- first-visit tour: a welcome and five key features (search, map, filters and family deals, Want to go, trips), shown once, replayable from the footer ---------- */
 const TOUR=[
   [null,"Welcome to Free Afternoons","Hundreds of family adventures, with hours and costs from official sources and drive times from your town. Here's a quick look around."],
   ["#sform","Search for anything","A place, a town, or an idea like playground or horses."],
   ["#mapBtn","See it on a map","Spot what's close to home, or close to where you're already headed."],
-  ["#costSel","Set your budget","Pick a price (free, or kids under $10) right here, then Filters for indoors or out, topics or homeschool programs. Cost details also note family deals, like free days, library passes and EBT discounts."],
+  ["[data-deal]","Find family deals","Pick a price (free, or kids $10 or less) up top, then Filters for indoors or out, topics or homeschool programs. Tap Family deals for places with free days, library passes or EBT discounts."],
   ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to your Want to go list. Signed in, you'll hear when someone plans a trip there."],
   ["#plans","Plan a trip","Pick a place and a time, then keep it to your family or invite friends and other families along. Signing in takes a moment and needs no password."]];
 let TI=-1;
 function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el&&el.offsetParent?el:null}
 function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.remove("tourhi"));let box=$("#tour");
   if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;store.set("fa.tour.v1",1);return}
-  const [sel,title,text]=TOUR[TI],el=tourTarget(sel);if(el){el.classList.add("tourhi");el.scrollIntoView({behavior:"smooth",block:"center"})}
+  const [sel,title,text]=TOUR[TI];if(sel==="[data-deal]"&&!FOPEN){FOPEN=true;renderPlanner()}
+  const el=tourTarget(sel);if(el){el.classList.add("tourhi");el.scrollIntoView({behavior:"smooth",block:"center"})}
   if(!box){box=document.createElement("div");box.id="tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");box.setAttribute("aria-labelledby","tourH");document.body.appendChild(box)}
   box.className="tour"+(sel?"":" welcome");
   const last=TI===TOUR.length-1;
