@@ -37,7 +37,7 @@ rep(`<meta name="theme-color" content="#143525"`, `<meta name="theme-color" cont
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
-rep(`content="Jordan Pond and the Bubbles in Acadia National Park, Maine"`, `content="Free Afternoons · North Jersey"`); /* TODO with the hero photo */
+rep(`content="Jordan Pond and the Bubbles in Acadia National Park, Maine"`, `content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey"`);
 rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
   `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties. Pick a day, time and drive time to see ${NP} places that are open, with cost and learning topics.`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
@@ -45,8 +45,8 @@ rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
 repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
-/* no hero photo yet: a plain Jersey-blue band */
-rep(`,url(hero-maine.jpg) center 70%/cover var(--sea);`, `,var(--sea);`);
+/* hero: Ramapo Lake (hero.jpg, 1800x600) */
+rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 40%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#0e131b);--ink:light-dark(#1c2836,#e9edf3);--mute:light-dark(#5a6677,#a9b4c2);--line:light-dark(#e4e0d4,#2a3444);--soft:light-dark(#f5f0e3,#18202c);--card:light-dark(#ffffff,#141b26);--sea:light-dark(#23446f,#1a2b44);--sea2:light-dark(#2f5f9e,#9cc0ee);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a5a1c,#e8c88f);--buoyBg:light-dark(#f6ecd8,#2c2416);--gold:#e3c48a;--onGold:#2a2112}`);
 
@@ -69,7 +69,8 @@ rep(`Homeschool programs`, `Classes and programs`, 4);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
-repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/, `</p>`); /* TODO logo and photo credits */
+repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
+  ` Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of North Jersey.`);
 rep(`HOME.unset?"in Maine":`, `HOME.unset?"in North Jersey":`);
@@ -112,6 +113,7 @@ rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of North J
 
 /* ---- region switcher: tap the logo (this page lists every region; the others add North Jersey at launch) ---- */
 rep(switcherHTML("me", ["me", "ab"]), switcherHTML("nj", ["nj", "me", "ab"]));
+rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
 
 /* ---- check: nothing Maine-specific or homeschool left ---- */
 {

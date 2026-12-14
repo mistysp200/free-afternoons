@@ -42,8 +42,8 @@ const spell = (s, r) => r.ca ? CA.reduce((t, [us, ca]) => t.split(us).join(ca), 
 function page(r, kind, title, description, body) {
   const home = "./", other = kind === "privacy" ? "terms.html" : "privacy.html";
   const canon = `https://freeafternoons.org/${r.dir}${kind}.html`;
-  const icon = r.dir === "reddeer/" ? `<link rel="icon" href="icon.png" type="image/png">` : `<link rel="icon" href="logo.svg" type="image/svg+xml">`;
-  const logo = r.dir === "reddeer/" ? `<img src="logo.jpg" alt="" width="42" height="28">` : `<img src="logo.svg" alt="" width="42" height="28">`;
+  const icon = r.dir ? `<link rel="icon" href="icon.png" type="image/png">` : `<link rel="icon" href="logo.svg" type="image/svg+xml">`;
+  const logo = r.dir ? `<img src="logo.jpg" alt="" width="42" height="28">` : `<img src="logo.svg" alt="" width="42" height="28">`;
   return `<!DOCTYPE html>
 <html lang="${r.ca ? "en-CA" : "en"}">
 <head>
