@@ -6,6 +6,8 @@
 const NOPARK = /^(?!.*\bpark\b)/i;
 module.exports = {
   me: [
+    ["dogs", 0, [], 10, { flag: "dogs", not: /Morse/ }],
+    ["pet friendly", 0, [], 10, { flag: "dogs" }],
     ["skate park", 0, ["Bath Skatepark (indoor)", "Matthew Townsend Parker Memorial Skatepark"], 2, { first: 1 }],
     ["skatepark", 0, ["Bath Skatepark (indoor)", "Matthew Townsend Parker Memorial Skatepark"], 2, { first: 1 }],
     ["skate park", "Portland", ["Portland Skatepark (Dougherty Field)", "South Portland Skatepark"], 2, { first: 1 }],
@@ -85,6 +87,7 @@ module.exports = {
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
   ab: [
+    ["dogs", 0, [], 10, { flag: "dogs" }],
     ["skate park", 0, ["Red Deer Skatepark", "Glendale Skatepark"], 2, { first: 1 }],
     ["skatepark", 0, ["Red Deer Skatepark", "Glendale Skatepark"], 2, { first: 1 }],
     ["disc golf", 0, ["Victoria Park Disc Golf", "Sylvan Lake Disc Golf Course"], 2, { first: 1 }],
@@ -152,6 +155,7 @@ module.exports = {
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
   nj: [
+    ["dogs", 0, [], 10, { flag: "dogs" }],
     ["zoo", 0, ["Essex County Turtle Back Zoo", "Bergen County Zoo"], 2, { first: 1 }],
     ["turtleback zoo", 0, ["Essex County Turtle Back Zoo"], 1],
     ["turtle", 0, ["Essex County Turtle Back Zoo"], 1],
