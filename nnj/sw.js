@@ -1,7 +1,7 @@
 /* Free Afternoons service worker: phone notifications, plus an offline copy of the site.
    Everything is fetched fresh from the network first, so online visitors always get current
    events and places. The saved copy is used only when the network can't be reached. */
-const SCOPE = self.registration.scope, PATH = new URL(SCOPE).pathname, CACHE = "fa-v1:" + PATH;
+const SCOPE = self.registration.scope, PATH = new URL(SCOPE).pathname, CACHE = "fa-v2:" + PATH;
 const SHELL = ["./", "places.js", "eats.js", "events.js", "towns.js", "manifest.webmanifest", "logo.svg", "icon-192.png"];
 /* libraries and fonts from other sites that the page needs to draw itself */
 const LIBS = ["https://cdn.jsdelivr.net/", "https://unpkg.com/", "https://fonts.googleapis.com/", "https://fonts.gstatic.com/"];

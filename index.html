@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CBUEPfgfaRdh0fz/DWr3CZvCqJuoSYYwMQiWjXVjTbo=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DmZNTQhPHrHF9y4M/hQu+xHmSH9TTDJHnBZ3a6CdItc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="fa-data" content="43ccb5cdd8">
 <title>Free Afternoons</title>
 <meta name="description" content="800+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:type" content="website">
@@ -1050,10 +1051,10 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js"></script>
-<script src="eats.js"></script>
-<script src="events.js"></script>
-<script src="towns.js"></script>
+<script src="places.js?v=ede5b74a39"></script>
+<script src="eats.js?v=f257eedeba"></script>
+<script src="events.js?v=05cb69d019"></script>
+<script src="towns.js?v=af155c8ba3"></script>
 <script>
 {
 /* ---------- helpers ---------- */
@@ -1599,7 +1600,7 @@ $("#fbarBtn").addEventListener("click",()=>{
   const h=FOPEN?$("#sheet").offsetHeight:0;FOPEN=true;FFLOAT=true;FLOATSIG=PAGESIG;renderPlanner();if(h)window.scrollBy(0,-h)});
 $("#fbar").addEventListener("click",e=>{if(e.target.closest("[data-clearall]"))setTimeout(()=>toResults(false))});
 /* while the floating panel is open, a click elsewhere just closes it */
-document.addEventListener("click",e=>{if(FOPEN&&FFLOAT&&!e.target.closest("#sheet,#fbar")){e.stopPropagation();e.preventDefault();FOPEN=false;renderPlanner()}},true);
+document.addEventListener("click",e=>{if(FOPEN&&FFLOAT&&!e.target.closest("#sheet,#fbar,#tour")){e.stopPropagation();e.preventDefault();FOPEN=false;renderPlanner()}},true);
 
 /* Suggested: a common-sense score */
 function renderPager(total){const nav=$("#pager");if(total<=PAGE_SIZE){nav.hidden=true;nav.innerHTML="";return}nav.hidden=false;const n=Math.min(LIMIT,total),left=total-n;
@@ -1673,7 +1674,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-inst
 const VAPID="BFpGPio5EVQm_hcYQVmyEjUrYZGWgbmGaqrqErRojC1jkuWwOR62IFkJGTl-DDLJacreb83obYf3UEkmm3zREQo";
 const PUSHOK="serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
 let PUSHST="unsupported";   /* on, off, blocked, ios (needs the home-screen app first), unsupported */
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});/* sw.js also keeps an offline copy */
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{});/* sw.js also keeps an offline copy */
 if("serviceWorker" in navigator)navigator.serviceWorker.addEventListener("message",e=>{const h=e.data&&e.data.hash;if(!h)return;if(location.hash===h)window.dispatchEvent(new HashChangeEvent("hashchange"));else location.hash=h});
 const pushSub=async()=>{const reg=await navigator.serviceWorker.getRegistration();return reg?reg.pushManager.getSubscription():null};
 async function refreshPush(){
@@ -1688,7 +1689,7 @@ async function savePush(sub){const j=sub.toJSON();const{error}=await sb.rpc("sav
 async function pushOn(){
   if(!sb||!ME||!PUSHOK)return;
   if(await Notification.requestPermission()!=="granted"){await refreshPush();renderPushBox();toast("Notifications are blocked. Allow them in your browser's settings.");return}
-  try{const reg=await navigator.serviceWorker.register("sw.js");await navigator.serviceWorker.ready;
+  try{const reg=await navigator.serviceWorker.register("sw.js",{updateViaCache:"none"});await navigator.serviceWorker.ready;
     const sub=await reg.pushManager.getSubscription()||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID)});
     if(!await savePush(sub))toast("Couldn't turn on notifications. Try again.");
     else toast("Notifications are on for this device")}catch(e){toast("Couldn't turn on notifications on this device")}
@@ -1924,7 +1925,7 @@ function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
 function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);if(i<0)return;
   const go=row=>{if(el.isConnected&&row){el.innerHTML=nearHTML(p,row);const d=el.parentElement.querySelector("[data-dayof]");if(d)d.innerHTML=dayOfHTML(p,row)}};
   if(NEARROWS.has(i))return go(NEARROWS.get(i));
-  getJSON("drive/"+i+".json").then(j=>{if(j&&Array.isArray(j.m)){NEARROWS.set(i,j);go(j)}}).catch(()=>{})}
+  getJSON(drvURL(i)).then(j=>{if(j&&Array.isArray(j.m)){NEARROWS.set(i,j);go(j)}}).catch(()=>{})}
 function openCard(id,scroll){const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
   if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;fillPrev(d);b.setAttribute("aria-expanded","true");const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
   if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
@@ -1996,6 +1997,8 @@ $("#mapmsg").addEventListener("click",e=>{if(!e.target.closest("[data-mapretry]"
 const roMap=new ResizeObserver(()=>{if(F.map)drawMap()});roMap.observe($("#mapfig"));
 
 /* ---------- weather & tides ---------- */
+/* road drive times carry the drive folder's fingerprint (tools/stamp-assets.js), so a publish never pairs new places with old times */
+const drvURL=i=>"drive/"+i+".json?v="+(($('meta[name="fa-data"]')||{}).content||"");
 async function getJSON(url){const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw new Error(r.status);return await r.json()}finally{clearTimeout(t)}}
 async function loadWx(){const[a,b]=HOME.ll;
   try{const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${a}&longitude=${b}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=10`);WX=j.daily;WX.weather_code=WX.weather_code.map((c,i)=>c>=51&&(WX.precipitation_probability_max[i]??0)<20?3:c);render()}catch(e){WX=null}}
@@ -3025,7 +3028,7 @@ function closeFrom(){$("#fromList").hidden=true;$("#fromIn").setAttribute("aria-
 function loadDrive(){if(HOME.unset){DROW=null;DTOWN=-1;return}let bi=-1,bd=1e9;
   MT.forEach((t,i)=>{const d=(t[2]-HOME.ll[0])**2+((t[3]-HOME.ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}});
   if(bi<0||bi===DTOWN)return;DTOWN=bi;DROW=null;
-  getJSON("drive/"+bi+".json").then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render()}}).catch(()=>{})}
+  getJSON(drvURL(bi)).then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render()}}).catch(()=>{})}
 function pickFrom(o){HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();toast("Drive times now from "+HOME.label)}
 $("#fromIn").value=HOME.label;
 $("#geoBtn").hidden=!navigator.geolocation;
@@ -3054,7 +3057,7 @@ $("#fromIn").addEventListener("blur",()=>setTimeout(closeFrom,120));
 document.addEventListener("click",e=>{
   const el=e.target.closest("[data-hs],[data-deal],[data-dogf],[data-pgf],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-want],[data-wantf],[data-rm],[data-clearall],[data-cleartopics]");
   if(!el){const cd=e.target.closest("article.card");if(cd&&!e.target.closest(".det,a,button,input,select,textarea,label")){openCard(cd.id);return}
-    if(FOPEN&&!e.target.closest("#sheet,#fbtn,#fbar,.hero")){FOPEN=false;renderPlanner()}return}
+    if(FOPEN&&!e.target.closest("#sheet,#fbtn,#fbar,.hero,#tour")){FOPEN=false;renderPlanner()}return}
   const d=el.dataset;
   if(d.hs){F.hs=!F.hs;render()}
   else if(d.deal){F.deal=!F.deal;render()}
@@ -3248,18 +3251,19 @@ const TOUR=[
   ["#plans","Plan a trip","Pick a place and a time, then keep it to your family or invite friends and other families along. Signing in takes a moment and needs no password."]];
 let TI=-1;
 function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el&&el.offsetParent?el:null}
+let TOURF=false;
 function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.remove("tourhi"));let box=$("#tour");
-  if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;store.set("fa.tour.v1",1);return}
-  const [sel,title,text]=TOUR[TI];if(sel==="[data-deal]"&&!FOPEN){FOPEN=true;renderPlanner()}
+  if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;if(TOURF){TOURF=false;FOPEN=false;renderPlanner()}store.set("fa.tour.v1",1);return}
+  const [sel,title,text]=TOUR[TI];if(sel==="[data-deal]"){if(!FOPEN){FOPEN=true;TOURF=true;renderPlanner()}}else if(TOURF){TOURF=false;if(FOPEN){FOPEN=false;renderPlanner()}}
   const el=tourTarget(sel);if(el)el.classList.add("tourhi");
   if(!box){box=document.createElement("div");box.id="tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");box.setAttribute("aria-labelledby","tourH");document.body.appendChild(box)}
   box.className="tour"+(sel?"":" welcome");
   const last=TI===TOUR.length-1;
   box.innerHTML=`<button type="button" class="tx" data-tourend="1" aria-label="Close the tour">×</button><h3 id="tourH">${esc(title)}</h3><p>${esc(text)}</p><div class="tbtns">${TI?`<span class="tdots" aria-label="Step ${TI} of ${TOUR.length-1}">${TOUR.slice(1).map((_,i)=>`<i${i===TI-1?' class="on"':""}></i>`).join("")}</span>`:`<button type="button" class="link" data-tourend="1">Not now</button>`}<span>${TI>1?`<button type="button" class="btn sm" data-tourback="1">Back</button> `:""}<button type="button" class="btn sm pri" data-tournext="1">${TI?(last?"Get started":"Next"):"Show me"}</button></span></div>`;
-  tourPlace();box.querySelector("[data-tournext]").focus({preventScroll:true})}
+  tourPlace();box.querySelector("[data-tournext]").focus({preventScroll:true});const at=TI;setTimeout(()=>{if(TI===at)tourPlace(false,true)},500)}
 /* the step's card sits beside its target with a small arrow: to the right or left on wide screens, else below (above when a fixed
    target sits low), then the page scrolls so both are in view. A step with no target on screen keeps the card at the bottom. */
-function tourPlace(noScroll){const box=$("#tour");if(!box||TI<1)return;const el=tourTarget(TOUR[TI][0]);
+function tourPlace(noScroll,again){const box=$("#tour");if(!box||TI<1)return;const el=tourTarget(TOUR[TI][0]);
   box.classList.remove("placed","fx");box.style.left=box.style.top="";const old=box.querySelector(".tarr");if(old)old.remove();
   if(!el){if(!noScroll)window.scrollTo({top:0,behavior:"smooth"});return}
   let fx=false;for(let e=el;e&&e!==document.body;e=e.parentElement)if(getComputedStyle(e).position==="fixed"){fx=true;break}
@@ -3276,6 +3280,7 @@ function tourPlace(noScroll){const box=$("#tour");if(!box||TI<1)return;const el=
   const a=document.createElement("i");a.className="tarr "+(side==="rt"?"lf":side==="lf"?"rt":side);a.setAttribute("aria-hidden","true");
   if(side==="up"||side==="dn")a.style.left=clamp(cx-x-8,18,bw-34)+"px";else a.style.top=clamp(cy-y-8,18,bh-34)+"px";box.appendChild(a);
   if(fx||noScroll)return;
+  if(again){const br=box.getBoundingClientRect(),er=el.getBoundingClientRect();if(br.top>=0&&br.bottom<=vh&&er.top>=0&&er.bottom<=vh)return}
   const uT=Math.min(t.t,y),uB=Math.max(t.b,y+bh),avail=vh-topR-M;
   window.scrollTo({top:Math.max(0,uB-uT<=avail?uT-topR-(avail-(uB-uT))/2:t.t-topR-8),behavior:"smooth"})}
 addEventListener("resize",()=>{if(TI>0)tourPlace(true)});

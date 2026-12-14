@@ -1,0 +1,26 @@
+/* Cache-busting for all three sites. Each page loads places.js, eats.js, events.js and towns.js as
+   "places.js?v=<fingerprint of the file>", and fetches road drive times as "drive/N.json?v=<fingerprint of
+   the drive folder>" (from <meta name="fa-data">). A publish that changes a file changes its address, so no
+   browser or cache can pair a new page with an old data file. check.js runs this after the builds. */
+const fs = require("fs"), path = require("path"), crypto = require("crypto");
+const ROOT = path.join(__dirname, "..");
+const fp = bufs => { const h = crypto.createHash("sha256"); bufs.forEach(b => h.update(b.toString("utf8").replace(/\r\n?/g, "\n"))); return h.digest("hex").slice(0, 10); };
+const DATA = ["places.js", "eats.js", "events.js", "towns.js"];
+let changed = 0;
+for (const dir of ["", "reddeer", "nnj"]) {
+  const f = path.join(ROOT, dir, "index.html"), label = path.join(dir, "index.html");
+  let s = fs.readFileSync(f, "utf8"); const before = s;
+  for (const d of DATA) {
+    const re = new RegExp(`<script src="${d.replace(".", "\\.")}(\\?v=[0-9a-f]*)?"></script>`, "g");
+    if ((s.match(re) || []).length !== 1) throw new Error(`${label}: expected one <script src="${d}"> tag`);
+    s = s.replace(re, `<script src="${d}?v=${fp([fs.readFileSync(path.join(ROOT, dir, d))])}"></script>`);
+  }
+  const dd = path.join(ROOT, dir, "drive");
+  const files = fs.existsSync(dd) ? fs.readdirSync(dd).filter(n => n.endsWith(".json")).sort() : [];
+  const dv = fp(files.flatMap(n => [Buffer.from(n), fs.readFileSync(path.join(dd, n))]));
+  const mre = /<meta name="fa-data" content="[0-9a-f]*">/g;
+  if ((s.match(mre) || []).length !== 1) throw new Error(`${label}: expected one <meta name="fa-data">`);
+  s = s.replace(mre, `<meta name="fa-data" content="${dv}">`);
+  if (s !== before) { fs.writeFileSync(f, s); changed++; }
+}
+console.log(`Asset fingerprints ${changed ? "updated on " + changed + " page(s)" : "already current"}.`);

@@ -14,6 +14,8 @@ try { execFileSync(process.execPath, ["tools/build-reddeer.js"], { stdio: "inher
 catch (e) { fail("build-reddeer failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" }); ok("North Jersey page built"); }
 catch (e) { fail("build-nnj failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
+catch (e) { fail("stamp-assets failed (see above)"); }
 
 for (const f of ["index.html", "reddeer/index.html", "nnj/index.html"]) {
   const s = fs.readFileSync(f, "utf8"), m = s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
