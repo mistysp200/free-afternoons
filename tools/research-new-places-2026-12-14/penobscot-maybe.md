@@ -1,0 +1,22 @@
+# Penobscot County: maybe list (2026-12-14)
+
+- Mt. Jefferson Ski Area (Lee) | http://www.skimtjefferson.com/ (via https://visitmaine.com/organization/mt-jefferson-ski-area/3808/) | family ski hill, 2801 Lee Rd; own site would not load, and Jan 2026 ski news headlines suggest it may have closed after last winter. Confirm it is operating before adding.
+- Carmen Brigalli Memorial Playground (Millinocket) | https://millinocket.org/community/town-parks-and-trails/ | town playground; town gives only "Little Italy" as location, no street address or pin.
+- Hillcrest Park (Millinocket) | https://millinocket.org/community/town-parks-and-trails/ | basketball court and picnic area on Cottage Rd; little for young kids.
+- Witham Park / Newport Riverwalk (Newport) | https://newportme.org/riverwalk | 800-ft lit riverside path at Main and Water streets; very short, no kids' features stated.
+- Prince Thomas Park (Lincoln) | https://www.lincolnmaine.org/departments/parks-recreation/ | town lends kayaks and paddleboards free there; no description, address or hours on the town site.
+- Dorothea Dix Park (Hampden) | lead only (mainebyfoot.com blog) | no town page found.
+- Skehan Recreation Center (Hampden) | https://www.hampdenmaine.gov/rec | 1 Main Rd N; no public open hours or programs listed.
+- Farm leads from pickyourown.org (https://www.pickyourown.org/MEnc.htm), none with an own website found, call first:
+  - Ireland Farms (Lincoln): PYO strawberries, peas, beans, flowers
+  - North Chester Orchard (Chester): apples, pumpkins, Christmas trees, maple syrup
+  - Adams Strawberry Acres (East Corinth): PYO berries and vegetables
+  - RJ Hall's Family Farm (East Corinth): PYO strawberries, pumpkins
+  - Langley's Strawberries (Hermon): PYO strawberries, pumpkins
+  - Mullis Orchards (Corinna): apples
+  - Rowe Orchards (Newport): apples (listing marked outdated)
+  - Maine-ly Apples (Dixmont): apples, pumpkins, cider
+  - BrightBerry Farm (Dixmont): PYO berries
+  - Nutkin Knoll Farm (Newburgh): PYO flowers
+  - Maine Sweet Corn LLC (Bradley): sweet corn, sunflowers
+- Libraries found in the state directory but not reached (own sites not fetched): John B. Curtis Free Public Library (Bradford), Veterans Memorial Library (Patten), Case Memorial Library (Kenduskeag), Orrington Public Library, Newburgh Community Library.

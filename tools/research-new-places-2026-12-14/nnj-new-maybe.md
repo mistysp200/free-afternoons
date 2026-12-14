@@ -1,0 +1,32 @@
+# nnj-new maybe list (Dec 14) - not added; one line each: name | town | URL | why
+
+- Hacklebarney Farm Cider Mill | Chester (Morris) | https://www.hacklebarneyfarm.com | Weekends 10-4, open to Dec 23; site keywords mention apples/pumpkins but no pick-your-own details or kids' activities stated. Pin on site: 40.75729,-74.72784.
+- Wightman's Farms | Morristown/Harding (Morris) | https://www.wightmanfarms.com | Hayrides and pick-your-own per site keywords, but no address or picking season on homepage.
+- Sun High Orchards | Randolph (Morris) | https://www.sunhigh.com | "No public apple picking this season"; store with alpaca and mini donkey, 19 Canfield Ave. Could be a farmstand listing.
+- Pochuck Valley Farms | Glenwood (Sussex) | https://www.pochuckvalleyfarms.com/ | Site blocks automated reading; pick-your-own per pickyourown.org lead only.
+- Mackey's Orchard | Belvidere (Warren) | https://www.mackeysorchard.com | Site loaded with no text.
+- Kimball's U-Pick | Belvidere (Warren) | http://www.kimballsupick.com | Not checked (budget).
+- Longmeadow Farm | Hope (Warren) | http://www.longmeadowfarmnj.com/ | Not checked (budget).
+- Valley Crest Farm | Lebanon (Hunterdon) | https://www.valleycrestfarmnj.org/ | Not checked (budget).
+- Tranquillity Farms | Andover (Sussex) | http://www.tranquillityfarmsnj.com | Not checked (budget).
+- Green Valley Farms | Wantage (Sussex) | https://www.greenvalleyfarms.us/ | Not checked (budget).
+- Lakota Wolf Preserve | Columbia (Warren) | https://www.lakotawolf.com/ | 89 Mount Pleasant Road; daily guided tours booked online, but homepage gives no tour times or prices. Near the 40-mile edge.
+- TagAlongs Play Space | Lake Hopatcong (Morris) | https://www.tagalongsplayplace.com | Indoor play; no address, ages or prices on site; cash/Zelle/Venmo only.
+- Small Town Play Cafe | Westfield (Union) and Riverdale (Morris) | https://smalltownplaycafe.com/ | Play cafe for 6 and under; no addresses or prices on homepage.
+- Neverland Fun | Berkeley Heights (Union) | https://neverlandfunnj.com/ | Indoor mini-town play space, 450 Springfield Ave; two conflicting hour blocks and no open-play prices. Pin on site 40.68429,-74.43947.
+- Florham Park Roller Skating Rink | Florham Park (Morris) | http://www.florhamparkrollerrink.com/ | Site returned no content.
+- Discovery Den | Ledgewood (Morris) | https://discoveryden-nj.com/open-play/ | Site unreachable.
+- Aspen Ice Arena | Randolph (Morris) | http://aspenicearena.com/ | Old public-skate URL failed; current schedule/prices not checked.
+- Ice House of New Jersey | Hackensack (Bergen) | http://icehousenj.com/ | Old public-skate URL failed.
+- Floyd Hall Arena | Little Falls (Passaic) | http://www.floydhallarena.com/ | Site unreachable.
+- Bridgewater Sports Arena | Bridgewater (Somerset) | http://www.bsaarena.com/ | Site unreachable.
+- Clary Anderson Arena | Montclair (Essex) | http://www.claryandersonarena.com/ | DOMAIN NOW A GAMBLING SITE - do not link; find the arena's current official site.
+- Randolph Park Skate Park | Randolph (Morris) | https://randolphnj.org/361/Skate-Park | Closed until further notice, equipment removed.
+- Melick's Oldwick Farm Market | Oldwick (Hunterdon) | https://www.melickstownfarm.com | 170 Oldwick Road, open daily 9-6 all year; a farm market (store), so left out per no-shops rule.
+- Riverside Kids gym, Kid & Caboodle, Bounce Safari, Kids Empire, Sunshine Village, Urban Air South Hackensack | various | (leads from a mommypoppins list) | Not checked (budget).
+- Warwick Drive-In | Warwick NY | https://www.warwickdrivein.com/ | Open April-October; closed for season until 4/2/2027; no address or prices on homepage.
+- Gravity Vault (Chatham, Upper Saddle River, Hoboken) | various | https://www.gravityvault.com/ | Climbing gym chain with kids' classes, camps, clinics; no addresses or prices on homepage. Montclair already waiting.
+- Rutherfurd Hall | Allamuchy (Warren) | https://www.rutherfurdhall.org/ | 1686 County Road 517; only two museum tours listed (Dec 16, 19); no general schedule or prices.
+- Bowlero Belleville / Bowlero Fair Lawn | Belleville, Fair Lawn | https://www.bowlero.com/location/bowlero-belleville | Chain bowling with bar; not checked; left out per tight commercial rule.
+- Explore Warren History Trail sites (Vass Farmstead, Johnsonburg, Moravian Village of Hope, Ramsaysburg Homestead, White Township Museum, Heritage Museum at Meadow Breeze, VanNest-Hoff-Vannatta Farmstead, Historic Asbury) | Warren | https://www.explorewarren.org/node/12317 | Open on the history-trail weekend only; no regular hours found.
+- Hudson County parks (Lincoln Park Jersey City, Braddock Park North Bergen, West Hudson Park Kearny, Stephen R. Gregg Park Bayonne) | Hudson | https://www.visithudson.org/things-to-do/countyparkmaps/ | County page gives no addresses or playground details.

@@ -1,0 +1,23 @@
+# maine-kinds-indoor maybe list (2026-12-14) - leads not confirmed on an own site
+
+- Sparetime Recreation, 729 Main St, Lewiston (bowling) - https://www.candlepin.org/maine-state-candlepin-bowling-association ; sparetimerec.com redirects to Interstate Bowling, so the Lewiston center's status is in doubt.
+- Bangor-Brewer Bowling Lanes, 534 Wilson St, Brewer (candlepin) - https://www.candlepin.org/maine-state-candlepin-bowling-association ; bowlbrewer.com would not load.
+- Saco Valley Sports Center, Route 302, Fryeburg (candlepin) - https://www.candlepin.org/maine-state-candlepin-bowling-association ; sacovalleysportscenter.com would not load.
+- Sammi's Family Entertainment Center (formerly ALLPLaY), Waldoboro (candlepin, arcade) - https://lcnme.com/business/waldoboros-allplay-now-sammis-family-entertainment-center/ ; no own site.
+- Stars & Strikes Bowling Center, South Paris (candlepin) - candlepin.org list; no own site.
+- West-Port Bowling Lanes, Westbrook (candlepin) - candlepin.org list; no own site.
+- Family Fun Bowling Center, 15 Hildreth St, Bangor - https://directory.yext.com/en/family-fun-bowling-center-1557927037 ; no own site.
+- Oakland Park Bowling Lanes, 714 Commercial St, Rockport - https://penbaypilot.com/node/46873 (news: new ownership); no own site.
+- Ellsworth candlepin alley (reopened 2023 per BDN) - https://www.bangordailynews.com/2023/01/10/hancock/bar-reopens-in-ellsworth-candlepin-bowling-alley-joam40zk0w/ ; bar on site, no own site; check whether family-friendly.
+- Northern Lanes Bowling, 510 Main St, Presque Isle - https://umaine.edu/undiscoveredmaine/map-point/northern-lanes-bowling/embed ; no own site.
+- Old directory names, status unknown (https://www.bowlingball.com/findbowlingcenter.aspx?State=ME): Rocket Lanes (Dover-Foxcroft), Eastward Lanes (Ellsworth), Central Maine Family Fun Bowling (Skowhegan), Old Town Bowling Center, Hill-Top Lanes (Houlton), Oxford Lanes (Rumford), Meadow Lanes (East Wilton), Lucky Strike Lanes (Gardiner), Goodtime Lanes (Lisbon Falls), Beacon Lanes (Raymond), Vacationland Bowling (Saco), Riverside/Waterville lanes (Waterville), Yankee Lanes (Brunswick), Carter's Bowling (Madawaska), Pittsfield Bowling Center, Strike and Spare (Parsonsfield), Eagle Lanes (Machias).
+- Rift Arcade, 311 Main St, Biddeford (1990s-themed arcade) - https://www.replaymag.com/tag/rift-arcade/ ; no own site; unclear if all-ages or bar-style.
+- Trampoline City, Aroostook Centre Mall, Presque Isle - https://www.bangordailynews.com/2023/07/14/news/aroostook-mall-trampoline-park-joam40zk0w/ ; no own site.
+- Tiny Imaginations, 117 Main St, Winthrop (indoor play space) - https://www.centralmaine.com/?p=3156344 ; no own site.
+- Mainely Escapes, 90 Main St, Waterville (escape room) - https://wanderlog.com/place/details/340766/mainely-escapes ; no own site, kids policy unknown.
+- Bangor Escape Rooms - https://bangorescaperooms.com/ ; Bangor location closed Dec 13, 2026; a Brewer location is planned for early 2027 - recheck then.
+- Chalmers Ice Arena at Bridgton Academy, Bridgton (public skate) - https://www.pressherald.com/?p=7765377 ; Facebook only.
+- Rollerama, 494 North St, Houlton (roller rink) - https://www.bangordailynews.com/2023/11/13/aroostook/aroostook-county-roller-rink-rollerama-back-n6hjn1me0n/ ; Facebook only.
+- Melody Roller Rink, Caribou - https://thecounty.me/2019/02/26/arts/over-100-come-out-to-melody-roller-rink/ ; 2019 news only, status unknown.
+- Brunswick YMCA bouldering wall (opened 2025) - https://www.pressherald.com/2025/07/17/new-bouldering-wall-opens-at-brunswick-ymca/ ; article blocked, kids access unknown.
+- Note for the owner: a Press Herald headline (May 2026) says EVO bought another Greater Portland climbing gym (likely Salt Pump, Scarborough); recheck the Salt Pump listing's name and site.

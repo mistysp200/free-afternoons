@@ -1,0 +1,22 @@
+# Washington County + eastern Hancock: maybe list (2026-12-14)
+
+- Wild Blueberry Land / Wild Blueberry Heritage Center, Columbia Falls (ALREADY "waiting" as Wild Blueberry Heritage Center). This is the owner's blueberry-shaped building. Its own site (https://wildblueberryheritagecenter.org) still shows "Opens June 27 - Closes Oct 13, 10am-5pm, closed Wednesdays" with no year and a (c)2025 footer, and no mini golf mentioned. A Bangor Daily News story of Sept 2026 (lead only) says the property is for sale and the Heritage Center nonprofit voted to dissolve. Recommend holding the waiting record until a 2027 season is announced.
+- Milbridge Historical Society Museum, 83 Main Street (Route 1), Milbridge: summer-only museum per Visit Maine (https://visitmaine.com/organization/milbridge-historical-society-museum/7ade3b81-fc59-452f-b350-36cd8c3b2cc2); no days/hours posted. Its old domain milbridgehistoricalsociety.org now shows an unrelated spam blog (skip that domain); Facebook is its only current site.
+- Cherryfield-Narraguagus Historical Society, Cherryfield (https://www.cherryfieldhistorical.com): has a museum per the county list, but its site gives no open hours; it offers an online historic walking tour (ArcGIS StoryMap).
+- Milbridge Theatre and Community Arts Center, Milbridge (https://milbridgetheatre.org): movies and live theater, dance classes; no address, prices or showtimes on the site when read (movies page empty). Recheck for family films and prices.
+- Gates House (Machiasport Historical Society), Machiasport: site moved to https://www.gateshouse.org, which says only "Coming Soon". Summer museum; no hours.
+- Border Historical Society (Barracks Museum), Eastport: http://www.borderhistoricalsociety.com would not load.
+- St. Croix Historical Society (Holmes Cottage), Calais; Lubec Historical Society; Pembroke, Robbinston, Charlotte, Dennys River (Dennysville), East Machias, Grand Lake Stream historical societies: listed as having museums on https://washingtoncountymaine.com/images/washington-county-historical-societies but no sites with hours were found or read.
+- State Cinemas, 239 Main St, Calais: locally owned movie theater (lead from UMaine Undiscovered Maine). Commercial; own site not read; no kids' series known.
+- Dickens Farms, 663 Eastbrook Road, Eastbrook (https://dickensfarms.com): pick-your-own per UMaine Extension wild blueberry list; own site returned no text.
+- Beddington Ridge Farm, Route 193, Beddington (beddingtonridgefarm.com): PYO wild blueberries Aug-Sept, rakes provided, restroom (per pickyourown.org, a lead); own site would not load.
+- Intervale Farm, Cherryfield (https://intervaleblueberryfarm.com): small organic blueberry farm; no visitor info.
+- Harmon Mountain Farm, Northfield (https://harmonmountainfarm.com): blueberries and heritage apples; hours only on Instagram.
+- Passamaquoddy Wild Blueberry Co., 1292 US Hwy 1, Columbia Falls (pquoddyberries.com): blueberry company; no visitor info read.
+- Hatch Knoll Farm Store (Garden Side Dairy), Jonesboro: farm store, Facebook only.
+- Shalom Orchard, Eastbrook Road, Franklin: per pickyourown.org, chickens, sheep, farm store, school tours, "call for hours" (also a winery: check before listing).
+- Smithereen Farm (Pembroke) is already waiting; cranberry PYO is at a Dennysville site.
+- Coop's Blueberries (Alexander), Lamb Cove Farm (Robbinston), Orcutt Farm (Steuben), Wild Wescogus Berries (Addison), Rockdale Farm (Jonesport), Fox Hill Farm (Wesley), Hog Bay Berries (Franklin), Burke Hill Farm (Cherryfield): on UMaine Extension's wild blueberry seller list (https://extension.umaine.edu/blueberries/marketplace/end-user/); no own sites, no visitor details.
+- Crossroad Farm, Indian River Crossroad, Jonesport: cut-your-own flowers July-Sept, Sun-Thu 9-5 (pickyourown.org lead only).
+- Eastport Arts Center (eastportartscenter.org), Common Thread Studio and Library of Things at the Lubec Community Outreach Center (lcocmaine.org), Unique Mosaics and Photography (Lubec, lessons): possible arts/class listings; not read.
+- Princeton Public Library, Danforth Public Library, Pembroke Library Association, Louise Clements Memorial Library (Cutler): libraries in the state directory; addresses and sites not reached.

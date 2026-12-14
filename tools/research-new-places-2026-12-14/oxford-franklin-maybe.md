@@ -1,0 +1,29 @@
+# Oxford & Franklin: maybe list (not added; needs a check on the place's own site)
+
+- Coos Canyon (Byron, Route 17 on the Swift River): swimming, picnic area, gold panning. Leads only: https://www.nrcm.org/explore-maine-map/coos-canyon-swift-river/ . No town or state page found in budget to confirm facts or a pin. Strong candidate for Byron.
+- Upton Public Library (Upton): shows on travel sites only; not in the Maine State Library directory (https://www.maine.gov/msl/mainelibs/pubtown.shtml), so it may be closed.
+- Lake Umbagog National Wildlife Refuge (Upton / Magalloway side): https://www.fws.gov/refuge/umbagog/ not opened; RLHT page (https://rlht.org/umbagog-national-wildlife-refuge/) gives only a lake-centre pin, no Maine access point.
+- Apple Acres Farm (363 Durgintown Rd, South Hiram): PYO apples plus a playground per https://www.pickyourown.org/MEwest.htm (lead only); own site not found. Also a wine and event venue, so check it suits families.
+- Wilton Blueberry Farm (83 McLaughlin Rd, Wilton): PYO blueberries, school tours (pickyourown.org lead). Own site not found.
+- Masterman Farm Blueberries (16 Masterman Dr, Avon): organic PYO blueberries (lead only).
+- Firth's Fruit Farm (26 Intervale Rd, New Sharon): PYO blueberries (lead only).
+- Irish's Berries & Honey (20 Davenport Hill Rd, Jay): PYO blueberries, farm stand (lead only).
+- Smith Ridge (628 Taylor Hill Rd, Strong): PYO blueberries, lavender (lead only).
+- Varney Family Farm (8 Sanborn Hill Rd, Chesterville): wild blueberry PYO, "details still being posted" (lead only).
+- Morrison Hill Orchard (Morrison Hill Rd, Farmington): apples (lead only).
+- Plummer Hill Orchards (Plummer Hill Rd, Waterford): PYO apples (lead only).
+- Grover Hill Orchard (684 Grover Hill Rd, Bethel): PYO apples, cider pressing; lead says its site looks outdated and status unclear.
+- Weston's Farm Stand (48 River St, Fryeburg): cut-your-own flowers; plain farm stand otherwise (lead only).
+- Silver Fox Farm (Cornshop Rd, Fryeburg): PYO flowers, June-Sept (lead only).
+- Carter's Farm Market (Route 26, Oxford): PYO beans and flowers (lead only).
+- Maple Crest Farm (349 Paris Hill Rd, Buckfield): raspberries (lead only).
+- Birch Bog Farm (41 Dundee Rd, Albany Twp): PYO organic cranberries, October-November (lead only).
+- Pietree Orchard (Sweden): listed as permanently closed for 2023 on pickyourown.org; skip unless it reopened.
+- Sandy River Farms corn maze (Farmington): lead only from a haunt directory, nothing official found.
+- Bald Mountain (Oquossoc): added, but trail details need the Bureau of Parks and Lands page.
+- Mahoosuc Land Trust properties not opened: Stewart Family Preserve at Puzzle Mountain, McCoy Chapman Forest, Crooked River Headwaters, Flint Mountain Wildlands (https://www.mahoosuc.org/interactive-map).
+- Western Foothills Land Trust preserves not added (pages give no town, trailhead or details; only map PDFs): Noyes Mountain, Twin Bridges, Smith Bridge, Hawk Mountain, Virgil Parris Forest (https://www.wfltmaine.org/trails).
+- Greater Lovell Land Trust: Chip Stockford Reserve, John A. Segur Wildlife Refuge, Kezar River Reserve, Kezar Corridor Lands (Waterford), Kezar River Forest, Sabattus Mountain, Kushel Forest, Rowe Homestead, Kezar Outlet Fen (https://www.gllt.org/hikingtrails) not opened.
+- RLHT areas not opened: Hunter Cove Wildlife Sanctuary, Rangeley River, Mingo Springs Birding Trail, Quill Hill, Hatchery Brook, Galpin Woods, Lewin Woods (https://rlht.org/conservation-area/).
+- Candlepin bowling in the area: no official site found for a bowling alley in these counties.
+- Spruce Mountain Ski Slope (Jay): already in maine-kinds-outdoor-places.json from another agent.
