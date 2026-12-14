@@ -28,7 +28,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const OUT = path.join(ROOT, "research", "pins");
 const UA = "pin-audit/1.0 (node.js script)";
-const OVERPASS = ["https://overpass-api.de/api/interpreter"]; // the mirrors were broken in Dec 2026
+const OVERPASS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter"]; // overpass-api.de banned this machine (Dec 14 2026); the other mirrors were broken
 const NOMINATIM = "https://nominatim.openstreetmap.org/search";
 const SITES = {
   me: { dir: ROOT, towns: "ME_TOWNS", state: "Maine", cc: "us" },
@@ -310,4 +310,7 @@ async function main() {
   }
 }
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
-module.exports = { locate, nameScore, nameFilters, pickFeature, pickAccess, addressIn, metres, isOutdoor };
+/* for other scripts (e.g. pinning researched places before they are added): load the tiles and lookup cache for a site */
+async function useTiles(site, P) { LOCAL = loadTiles(site); if (LOCAL && P) await addBounds(site, P); return !!LOCAL; }
+function useCache(load) { const f = path.join(OUT, "cache.json"); if (load) { if (fs.existsSync(f)) CACHE = JSON.parse(fs.readFileSync(f, "utf8")); } else fs.writeFileSync(f, JSON.stringify(CACHE)); }
+module.exports = { useTiles, useCache, nominatim, locate, nameScore, nameFilters, pickFeature, pickAccess, addressIn, metres, isOutdoor };

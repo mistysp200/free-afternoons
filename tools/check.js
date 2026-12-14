@@ -34,7 +34,7 @@ for (const dir of [".", "reddeer", "nnj"]) {
 }
 
 /* gap warnings (tools/gaps-log.md); they never block All clear. `node tools/check.js --gaps` lists them.
-   (a) pins with under 4 decimals (read from the source text, so 44.1230 counts as 4)
+   (a) pins with under 4 decimals (read from the source text, so 44.1230 counts as 4); (a2) pins far from their town
    (b) places named in listing, event or food text (3+ word names ending in a kind of place, or ALLOW) with no listing of
        their own. Every listed place named there links to its small card (PLNK in index.html); these are the names that can't. */
 {
@@ -50,6 +50,10 @@ for (const dir of [".", "reddeer", "nnj"]) {
     const { P, T } = new Function(src + ";return{P:PLACES,T:typeof TOWNS==='object'?TOWNS:{}}")();
     const live = P.filter(p => !p.same && !p.gone);
     const rough = live.filter(p => Array.isArray(p.ll) && p.ll.some(v => (String(v).split(".")[1] || "").length < 4));
+    /* (a2) out-of-town pins: more than FAR km from the nearest centre of the listing's town (towns.js); towns not in the table are skipped */
+    const TW = new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + { ".": "ME_TOWNS", reddeer: "AB_TOWNS", nnj: "NJ_TOWNS" }[dir])();
+    const FAR = dir === "nnj" ? 10 : 15, kmTo = (a, b) => { const R = Math.PI / 180, x = Math.sin((b[0] - a[0]) * R / 2) ** 2 + Math.cos(a[0] * R) * Math.cos(b[0] * R) * Math.sin((b[1] - a[1]) * R / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
+    const far = live.filter(p => Array.isArray(p.ll) && !p.st).map(p => { const ll = p.ll.map(Number), ts = TW.filter(t => t[0] === p.t); return ts.length ? [p, Math.min(...ts.map(t => kmTo(ll, [t[t.length - 2], t[t.length - 1]])))] : null; }).filter(x => x && x[1] > FAR);
     const known = [...P.map(p => p.n), ...Object.keys(T), ...live.map(p => p.t || "")].map(norm).filter(Boolean);
     const listed = nm => { const n = norm(nm); return known.some(k => k === n || k.includes(n) || (n.includes(k) && k.includes(" "))); };
     const miss = new Map();
@@ -64,8 +68,8 @@ for (const dir of [".", "reddeer", "nnj"]) {
       for (const a of ALLOW) if (txt.includes(a)) found.add(a);
       for (const nm of found) if (!listed(nm)) miss.set(nm, (miss.get(nm) || []).concat(who));
     }
-    if (rough.length || miss.size) console.log(`! ${dir}: ${rough.length} pins under 4 decimals, ${miss.size} places named on the site but not listed` + (list ? "" : " (--gaps to list)"));
-    if (list) { rough.forEach(p => console.log(`    pin  ${p.n}: ${p.ll.join(", ")}`)); for (const [k, v] of miss) console.log(`    name ${k}  (in ${v.join("; ")})`); }
+    if (rough.length || far.length || miss.size) console.log(`! ${dir}: ${rough.length} pins under 4 decimals, ${far.length} pins over ${FAR} km from their town, ${miss.size} places named on the site but not listed` + (list ? "" : " (--gaps to list)"));
+    if (list) { rough.forEach(p => console.log(`    pin  ${p.n}: ${p.ll.join(", ")}`)); far.forEach(([p, d]) => console.log(`    far  ${p.n} (${p.t}): ${d.toFixed(1)} km from town`)); for (const [k, v] of miss) console.log(`    name ${k}  (in ${v.join("; ")})`); }
   }
   /* (c) food coverage: places with no eats.js pick within 6 miles in a straight line (about 10 minutes by road),
      and within 8 miles (beyond that the card says "No picks close by yet"). Counted per county (Maine, North Jersey;

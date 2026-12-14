@@ -6,7 +6,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), DIR = path.join(ROOT, "research", "pins", "tiles");
-const UA = "pin-audit/1.0 (node.js script)", URL = "https://overpass-api.de/api/interpreter";
+const UA = "pin-audit/1.0 (node.js script)", URL = "https://maps.mail.ru/osm/tools/overpass/api/interpreter" /* overpass-api.de banned this machine Dec 14 2026 */;
 const SITES = { me: [ROOT, 0.5], rd: [path.join(ROOT, "reddeer"), 0.5], nj: [path.join(ROOT, "nnj"), 0.25] };
 const PAD = 0.05;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
