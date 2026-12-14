@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8DC8WD6XdC3VE/C9rV9j8xAeh3Q8Xaa9LmCruT8XpuI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+AJi3TnVQA6X+E3xH4gtDt+RnmP+3+gTyxZs3p6HYUY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -1525,7 +1525,7 @@ async function refreshPush(){
   return PUSHST}
 refreshPush();
 const b64u=k=>{const t=atob(k.replace(/-/g,"+").replace(/_/g,"/"));return Uint8Array.from(t,c=>c.charCodeAt(0))};
-async function savePush(sub){const j=sub.toJSON();const{error}=await sb.rpc("save_push_sub",{endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth});return!error}
+async function savePush(sub){const j=sub.toJSON();const{error}=await sb.rpc("save_push_sub",regArgs({endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth}));return!error}
 async function pushOn(){
   if(!sb||!ME||!PUSHOK)return;
   if(await Notification.requestPermission()!=="granted"){await refreshPush();renderPushBox();toast("Notifications are blocked. Allow them in your browser's settings.");return}
@@ -1801,10 +1801,10 @@ function lowTides(ds){if(!TIDES||!TIDES.length)return null;const d=parseYmd(ds),
 
 /* ---------- social (sample data, this browser only) ---------- */
 /* trips, who's going and chat live in Supabase. The publishable key is meant to be public: the database's own rules decide who sees what. */
-const SB_URL="https://bktquiidgteefvvlroek.supabase.co",SB_KEY="sb_publishable_ieZ6ldHK6m1dhqj6uU1zSw_pv6VVi_D";
-/* North Jersey shares this database (supabase/025): trips, tips and trip notices carry a region, and each site reads and writes only its own.
-   Alberta has its own database without regions: its build sets this to "". */
-const REGION="";
+const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";
+/* All three sites share this database (supabase/025, 026): trips, tips, trip notices and phone-notification devices carry a region
+   ("me", "nj", "ab"), and each site reads and writes only its own. Accounts, friends and groups are shared. Each build sets its own. */
+const REGION="ab";
 const inRegion=q=>REGION?q.eq("region",REGION):q,withRegion=o=>REGION?Object.assign({},o,{region:REGION}):o,myNotices=q=>REGION?q.or("region.is.null,region.eq."+REGION):q,regArgs=o=>REGION?Object.assign({},o,{reg:REGION}):o;
 const sb=SB_URL&&window.supabase?window.supabase.createClient(SB_URL,SB_KEY):null;
 let ME=null,AUTH_READY=false,TRIPS_ERR=false,AFTER_SIGNIN=null;

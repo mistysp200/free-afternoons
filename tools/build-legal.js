@@ -1,6 +1,6 @@
 /* Builds the privacy page and the member rules page for each region from one template:
      privacy.html, terms.html                 (Maine, at the site root)
-     reddeer/privacy.html, reddeer/terms.html (Central Alberta, Canadian spelling, data in Canada)
+     reddeer/privacy.html, reddeer/terms.html (Central Alberta, Canadian spelling; data in the US since update 26)
      nnj/privacy.html, nnj/terms.html         (North Jersey, hidden from search until it launches)
    Run from the project folder:  node tools/build-legal.js   (check.js runs it).
    Edit the words here, never in the built pages, or the next build puts them back.
@@ -22,7 +22,7 @@ const REGIONS = {
   },
   ab: {
     dir: "reddeer/", place: "Central Alberta", where: "around Red Deer and central Alberta", ca: true, accounts: true, noindex: false,
-    db: "Supabase, on servers in Montreal, in Canada",
+    db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-13",
     tides: false, emergency: "911",
   },
   nj: {
@@ -79,7 +79,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
 <header><a href="${home}">${logo}<span><i>Free</i> Afternoons</span></a></header>
 <main>
 <h1>${title}</h1>
-<p class="date">Effective ${longDate(EFFECTIVE)}</p>
+<p class="date">Effective ${longDate(kind === "privacy" && r.effective || EFFECTIVE)}</p>
 ${spell(body, r).trim()}
 </main>
 <footer><a href="${home}">Back to Free Afternoons</a> · <a href="${other}">${kind === "privacy" ? "Member rules" : "Privacy"}</a></footer>
@@ -97,7 +97,7 @@ const intro = r => `<div class="box">
 function privacy(r) {
   const acct = r.accounts;
   const stored = r.ca
-    ? `<p>Your account, trips, chat and tips are stored with ${r.db}. Some of the services below are based in the United States: signing in (Google, Cloudflare and the sign-in email service), hosting (GitHub), the contact form and phone notifications. Using those features means some of your information, such as your email address or your browser's ordinary web requests, is handled in the United States and may leave Canada.</p>`
+    ? `<p>Your account, trips, chat and tips are stored with ${r.db}, together with the other Free Afternoons sites, so one account works on all of them. Free Afternoons and the services it uses are based in the United States, so your information is stored and handled there, outside Canada, and the laws of the United States apply to it.</p>`
     : `<p>Your account, trips, chat and tips are stored with ${r.db}. Free Afternoons and the services it uses are based in the United States, so your information is stored and handled there.</p>`;
   return `
 ${intro(r)}

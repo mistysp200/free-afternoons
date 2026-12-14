@@ -11,9 +11,11 @@ const MENU = ["me", "ab"];
 
 /* ---- Red Deer settings ---- */
 const RD = {
-  /* the Red Deer Supabase project (Canada Central). Empty until it exists: the page then runs without trips. */
-  sbUrl: "https://bktquiidgteefvvlroek.supabase.co",
-  sbKey: "sb_publishable_ieZ6ldHK6m1dhqj6uU1zSw_pv6VVi_D",
+  /* Maine's Supabase project, shared by all three sites since update 26 (supabase/026_alberta.sql): one sign-in everywhere,
+     Alberta's trips, tips and trip notices are region "ab". (The old Red Deer project, bktquiidgteefvvlroek, is retired.)
+     Empty: the page runs without accounts and trips. */
+  sbUrl: "https://villxtnwlhzvkhsgepbm.supabase.co",
+  sbKey: "sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf",
   /* the local point person's first name, shown in the banner. Leave empty until launch. */
   contact: "",
   /* true once the site is announced: lets search engines list it */
@@ -119,8 +121,8 @@ rep(`set(k,v){try{localStorage.setItem(k,JSON.stringify(v))`, `set(k,v){try{loca
 /* ---- database ---- */
 rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";`, `const SB_URL=${JSON.stringify(RD.sbUrl)},SB_KEY=${JSON.stringify(RD.sbKey)};`);
 rep(`const sb=window.supabase?`, `const sb=SB_URL&&window.supabase?`);
-/* Alberta has its own database, without the region column that Maine and North Jersey share */
-rep(`const REGION="me";`, `const REGION="";`);
+/* Maine's database, shared (supabase/026_alberta.sql): Alberta's trips, tips and trip notices are region "ab" */
+rep(`const REGION="me";`, `const REGION="ab";`);
 
 /* ---- starting point: Alberta towns, no ZIP codes ---- */
 rep(`/* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */`, `/* ---------- starting point: any central Alberta town (list in towns.js) ---------- */`);
@@ -145,7 +147,7 @@ rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" 
 /* ---- check: nothing Maine-specific left ---- */
 {
   const t = s.replace(/>Maine<\/a>|aria-label="[^"]*Maine[^"]*"/g, "");
-  const hits = [/Maine/g, /New_York/g, /fahrenheit/g, /ME_TOWNS|ME_ZIPS/g, /villxtnwlhzvkhsgepbm/g, /hero-maine/g]
+  const hits = [/Maine/g, /New_York/g, /fahrenheit/g, /ME_TOWNS|ME_ZIPS/g, /REGION="me"/g, /hero-maine/g] /* Maine's database is shared (region "ab"), so its address may stay */
     .flatMap(re => [...t.matchAll(re)].map(m => "  ..." + t.slice(Math.max(0, m.index - 70), m.index + 40).replace(/\n/g, " ") + "..."));
   if (hits.length) throw new Error("Still Maine-specific:\n" + hits.join("\n"));
 }
