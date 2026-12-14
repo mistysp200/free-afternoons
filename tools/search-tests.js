@@ -66,6 +66,10 @@ const LABELS = [ // [opens, closes, window start, window end, extra, kind, label
   [13, 15, 12, 17, {}, "open", "Open 1pm–3pm"], [10, 16, 15.5, 18.5, {}, "closed", "Closes at 4pm"], [16.5, 20, 12, 17, {}, "closed", "Opens at 4:30pm"],
   [18, 21, 12, 17, {}, "closed", "Opens at 6pm"], [9, 11, 12, 17, {}, "closed", "Closed then · open 9am–11am"], [6, 16.1, 12, 17, { dawn: 1, dusk: 1 }, "open", "Open until dusk"],
   [6, 19, 12, 17, { dawn: 1, dusk: 1 }, "open", "Open dawn–dusk"], [10, 16, 9, 12, {}, "open", "Opens at 10am"], [9, 12, 9, 17, {}, "open", "Closes at 12pm"]];
+const SEASON = [ // [place, month, SRCH.season]
+  [{ m: "8-11", cr: [["Apples", "9-10"]] }, 9, 2], [{ m: "8-11", cr: [["Apples", "9-10"]] }, 8, 1], [{ m: "8-11", cr: [["Apples", "9-10"]] }, 12, 0],
+  [{ m: "6-9" }, 7, 1], [{ m: "6-9" }, 10, 0], [{ m: "4-11" }, 7, 0], [{ m: "all" }, 7, 0], [{ m: "11-3" }, 1, 1], [{ m: "11-3" }, 6, 0],
+  [{ m: "all", cr: [["Pumpkins", "10"]] }, 10, 2], [{ m: "6-9" }, 0, 0]];
 const TIPQ = [[[0, 3, 1, 2, 0, 5], [5, 1, 3, 0, 2, 4]], [[1, 0, 1], [0, 1, 2]], [[2, 2, 4], [2, 0, 1]]]; // yes votes per tip → expected order (indexes)
 function units(k, D, out) {
   let bad = 0, n = 0;
@@ -73,6 +77,16 @@ function units(k, D, out) {
     if (r.k !== kind || r.label !== label) { bad++; out.push(`  ${k} label ${o}–${c} for ${s}–${e}: got ${r.k} "${r.label}", want ${kind} "${label}"`); } }
   for (const [ys, want] of TIPQ) { n++; const got = D.SRCH.tipSort(ys.map((y, i) => ({ i, y })), x => x.y).map(x => x.i);
     if (got.join() !== want.join()) { bad++; out.push(`  ${k} tip order for votes ${ys}: got ${got}, want ${want}`); } }
+  /* seasonal boost: SRCH.season (2 crop ready, 1 short-season place in season, 0 neither) and the bonus it adds */
+  for (const [p, mon, want] of SEASON) { n++; const got = D.SRCH.season(p, mon);
+    if (got !== want) { bad++; out.push(`  ${k} season ${JSON.stringify(p)} in month ${mon}: got ${got}, want ${want}`); } }
+  { const b = c => D.SRCH.bonus({}, c), pyo = { m: "6-10", cr: [["Strawberries", "6-7"], ["Apples", "9-10"]] };
+    const chk = (ok, msg) => { n++; if (!ok) { bad++; out.push(`  ${k} seasonal boost: ${msg}`); } };
+    chk(b({ ev: true }) - b({}) === 4, "a dated event in the next two weeks isn't +4");
+    chk(D.SRCH.bonus(pyo, { mon: 7 }) - D.SRCH.bonus(pyo, { mon: 12 }) === 6, "a ready crop isn't +6");
+    chk(D.SRCH.bonus({ m: "6-9" }, { mon: 7 }) - D.SRCH.bonus({ m: "6-9" }, { mon: 12 }) === 4, "a short-season place in season isn't +4");
+    chk(D.SRCH.bonus({ m: "all" }, { mon: 7 }) === D.SRCH.bonus({ m: "all" }, {}), "a year-round place gets a season boost");
+    chk(D.SRCH.ripe(pyo, 9).join() === "Apples" && !D.SRCH.ripe(pyo, 12).length, "ripe crops wrong"); }
   for (const [q, want] of CASES.events[k] || []) { n++; const names = [...D.SRCH.events(q, D.E, D.TOP).keys()].map(e => e.n);
     const miss = want.filter(w => !names.includes(w)); if (want.length ? miss.length : names.length) { bad++; out.push(`  ${k} events "${q}": ${want.length ? "missing " + miss.join("; ") : "expected none"} (got ${names.slice(0, 4).join("; ") || "nothing"})`); } }
   return { bad, n };
@@ -124,10 +138,23 @@ function run(only) {
       if (in1.length) { bad++; out.push(`  ${k}: rain lifts indoor places by more than 4: ${in1.slice(0, 3).map(p => p.n).join("; ")}`); } }
     /* browsing: drive time leads, so no place sits ahead of one that is more than 10 minutes closer */
     for (const town of [D.home]) {
-      from(D, town); n++; const c = {};
+      for (const c of [{}, { mon: 7 }, { mon: 10 }]) {
+      from(D, town); n++;
       const rows = D.L.map(p => ({ p, s: D.SRCH.score(p.min, D.SRCH.pen(p, "open", c), D.SRCH.bonus(p, c), false) })).sort((a, b) => b.s - a.s).slice(0, 60);
       const off = rows.filter((r, i) => rows.slice(i + 1).some(o => o.p.min < r.p.min - 10));
-      if (off.length) { bad++; out.push(`  ${k} browsing from ${town}: ${off.map(r => r.p.n + " (" + r.p.min + " min)").slice(0, 3).join("; ")} ahead of places over 10 min closer`); }
+      if (off.length) { bad++; out.push(`  ${k} browsing from ${town}${c.mon ? " in month " + c.mon : ""}: ${off.map(r => r.p.n + " (" + r.p.min + " min)").slice(0, 3).join("; ")} ahead of places over 10 min closer`); }
+      }
+      /* pick-your-own data: cr only on pyo places, each crop's months a valid range inside the months open (m) */
+      for (const p of D.L.filter(p => p.cr)) { n++; const errs = [];
+        if (!p.fl.includes("pyo")) errs.push("cr without the pyo flag");
+        for (const [crop, mo] of p.cr) { if (!/^(1[0-2]|[1-9])(-(1[0-2]|[1-9]))?$/.test(mo)) errs.push(crop + " months " + mo);
+          else for (let m = 1; m <= 12; m++) if (D.SRCH.season({ cr: [[crop, mo]] }, m) === 2 && p.m !== "all" && D.SRCH.season({ m: p.m, cr: [["x", p.m]] }, m) !== 2) { errs.push(crop + " in month " + m + " but open " + p.m); break; } }
+        if (errs.length) { bad++; out.push(`  ${k} ${p.n}: ${errs.join(", ")}`); } }
+      /* pick-your-own farms rise when a crop is ready, and only then */
+      const pyo = D.L.filter(p => p.fl.includes("pyo") && p.cr && p.cr.length);
+      for (const p of pyo) { n++; const sc = mon => D.SRCH.score(p.min, 0, D.SRCH.bonus(p, { mon }), false), on = +p.cr[0][1].split("-")[0];
+        const off = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].find(m => D.SRCH.season(p, m) === 0);
+        if (off && !(D.SRCH.bonus(p, { mon: on }) > D.SRCH.bonus(p, { mon: off }) && sc(on) >= sc(off))) { bad++; out.push(`  ${k} ${p.n}: not lifted in month ${on}`); } }
     }
     /* Want to go, signed in. Search: starred matches come first (closest starred first), and nothing that doesn't match
        is added. Signed out, a star moves a place only by the small bonus. */
