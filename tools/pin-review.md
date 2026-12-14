@@ -2,40 +2,46 @@
 
 From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/apply-pins.js). These pins were left as they were: no clear match in the same town, only a loose match, a move of more than 2 km, or a nearby car park that may not serve the place. For each, find the entrance or parking from the place's own site or trail map, add a row to research/pins/manual.json with its source, then rerun pin-audit.js and apply-pins.js.
 
-## Maine: 85 to check
+## Maine: 146 to check
 
 | Place | Town | Pin now | Suggested | Off by | Why not moved | Found as |
 |---|---|---|---|---|---|---|
+| Shaw Public Library (Mercer) | Mercer | 44.67536, -69.92862 | 44.50201, -69.98758 | 19.8 km | would move 19.8 km | feature 'Dr. Shaw Memorial Library' (centre) (openstreetmap.org/way/547852173) |
 | Katahdin Woods and Waters National Monument | Patten | 45.9704, -68.6193 | 45.97653, -68.69149 | 5.6 km | would move 5.6 km | feature 'Katahdin Woods and Waters National Monument' (centre) (openstreetmap.org/relation/6535934) |
+| Narrow Gauge Pathway | Carrabassett Valley | 45.07918, -70.21228 | 45.09011, -70.27944 | 5.4 km | only a loose match (search) | search 'Narrow Gauge Pathway, Carrabassett Valley, Franklin County, Maine, United States' (openstreetmap.org/way/1228714019) |
+| Intervale Gateway Trail | Bethel | 44.4124, -70.73155 | 44.41409, -70.7867 | 4.4 km | would move 4.4 km | parking for 'Intervale Gateway' (openstreetmap.org/way/209798855) |
 | Merritt Island (Bowdoin) | West Bath | 43.889, -69.879 | 43.85751, -69.87196 | 3.5 km | only a loose match (search) | search 'Merritt Island, West Bath, Sagadahoc County, Maine, United States' (openstreetmap.org/relation/18646978) |
+| Green Street Playground | Waterville | 44.54585, -69.6337 | 44.56168, -69.63275 | 1.8 km | only a loose match (osm) | feature 'Kelsey Street Playground' (centre) (openstreetmap.org/way/1362434621) |
 | THRIVE Homeschool Program (Study With ME KV) | Manchester | 44.3205, -69.853 | 44.32335, -69.87244 | 1.6 km | only a loose match (address) | address '964 Western Avenue, Manchester' (openstreetmap.org/way/990830721) |
+| Buck's Ledge Community Forest | Woodstock | 44.39358, -70.66206 | 44.40344, -70.65703 | 1.2 km | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Buck's Ledge Community Forest' (centre) (openstreetmap.org/way/1315238653) |
+| North Street Playground | Waterville | 44.56439, -69.64652 | 44.56168, -69.63275 | 1.1 km | only a loose match (osm) | feature 'Kelsey Street Playground' (centre) (openstreetmap.org/way/1362434621) |
 | Mount Kineo State Park | Rockwood | 45.6997, -69.7339 | 45.70268, -69.7418 | 698 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Mount Kineo State Park' (centre) (openstreetmap.org/way/1374460241) |
+| Big Moose Mountain | Greenville | 45.50403, -69.70727 | 45.49813, -69.70565 | 668 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Big Moose Mountain Ski Area' (centre) (openstreetmap.org/way/379478843) |
 | Bates-Morse Mountain | Phippsburg | 43.7406, -69.8286 | 43.73865, -69.82173 | 593 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Bates-Morse Mountain Conservation Area' (centre) (openstreetmap.org/relation/12172050) |
 | Trout Brook Preserve | Alna | 44.1051333, -69.616871 | 44.10388, -69.62386 | 575 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Trout Brook Preserve' (centre) (openstreetmap.org/relation/18615969) |
 | Fort Popham & Fort Baldwin | Phippsburg | 43.756, -69.783 | 43.75298, -69.78868 | 567 m | only a loose match (search) | search 'Fort Baldwin Road, Fort Baldwin, Phippsburg, Sagadahoc County, Maine, 04562, Uni' (openstreetmap.org/way/11475307) |
-| Fairfield Family Homeschool Co-op | Fairfield | 44.588, -69.599 | 44.58345, -69.6004 | 517 m | only a loose match (address) | address '81 Main Street, Fairfield' (openstreetmap.org/node/7289268419) |
+| Skylite Drive-In | Madawaska | 47.3434, -68.33412 | 47.33998, -68.33963 | 563 m | nearest car park is 545 m from the place: may not serve it | parking for 'Skylite Drive-In' (openstreetmap.org/way/251936415) |
+| Spruce Mountain Ski Slope | Jay | 44.47832, -70.20223 | 44.47905, -70.19525 | 560 m | nearest car park is 629 m from the place: may not serve it | parking for 'Spruce Mountain Ski Slope' (openstreetmap.org/way/1512300848) |
 | Purinton Homestead Conservation Area | Bowdoin | 44.0495, -70.021 | 44.04773, -70.01514 | 508 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Purinton Homestead Conservation Area' (centre) (openstreetmap.org/way/609947798) |
-| Poland Spring Preservation Park | Poland Spring | 44.0267, -70.3618 | 44.03106, -70.35994 | 507 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Poland Spring Preservation Park' (centre) (openstreetmap.org/way/1350588530) |
+| Bonney Park | Auburn | 44.09224, -70.22494 | 44.0934, -70.21981 | 429 m | nearest car park is 429 m from the place: may not serve it | parking for 'Bonney Park' (openstreetmap.org/way/1383386511) |
+| Chapin Park | Bangor | 44.80764, -68.76249 | 44.80418, -68.76046 | 417 m | nearest car park is 417 m from the place: may not serve it | parking for 'Chapin Park' (openstreetmap.org/way/941195409) |
 | Head of Tide Preserve | Belfast | 44.4463, -69.0482 | 44.44733, -69.04342 | 396 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Head of Tide Preserve' (centre) (openstreetmap.org/relation/18611834) |
-| Kennedy Park skate park & splash pad | Lewiston | 44.09478, -70.21401 | 44.09143, -70.21297 | 381 m | only a loose match (address) | address '120 Park Street, Lewiston' (openstreetmap.org/way/401320641) |
-| Fryeburg Fairgrounds | Fryeburg | 44.0327, -70.9679 | 44.0343, -70.97209 | 379 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Fryeburg Fairgrounds' (centre) (openstreetmap.org/way/291410528) |
+| Chestnut Street Park | Auburn | 44.10316, -70.2316 | 44.10113, -70.2276 | 391 m | nearest car park is 391 m from the place: may not serve it | parking for 'Chestnut Street Park' (openstreetmap.org/way/1541089405) |
+| Town Hall Park & Playground | Windham | 43.79098, -70.41056 | 43.79366, -70.40762 | 380 m | nearest car park is 380 m from the place: may not serve it | trailhead 'Black Brook' for 'Town Hall Park & Playground' (openstreetmap.org/node/8042695098) |
+| Streaked Mountain Trail | Buckfield | 44.2477, -70.42683 | 44.25005, -70.42336 | 380 m | no car park or trailhead mapped: the centre of the area is not the way in | feature 'Streaked Mountain' (centre) (openstreetmap.org/node/358224802) |
+| Williamsburg Forest | Brownville | 45.37236, -69.08638 | 45.37275, -69.08261 | 298 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Williamsburg Forest' (centre) (openstreetmap.org/way/1376976264) |
+| Little City Park | Bangor | 44.81531, -68.77592 | 44.81514, -68.77239 | 279 m | nearest car park is 278 m from the place: may not serve it | parking for 'Little City Park' (openstreetmap.org/way/105958827) |
 | Blue Hill Fairgrounds | Blue Hill | 44.4304, -68.5752 | 44.42923, -68.57288 | 225 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Blue Hill Fairgrounds' (centre) (openstreetmap.org/way/373712838) |
 | Union Fairgrounds | Union | 44.2143, -69.2844 | 44.21381, -69.28703 | 217 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Union Fairgrounds' (centre) (openstreetmap.org/way/372657743) |
-| Treworgy Family Orchards | Levant | 44.88, -68.9656 | 44.87853, -68.96539 | 164 m | only a loose match (osm) | feature 'Treworgy Orchards' (centre) (openstreetmap.org/way/240891506) |
 | Wiscasset Old Jail | Wiscasset | 44.0114, -69.6617 |  |  | not found in OpenStreetMap |  |
-| Sabattus Disc Golf (Owl course) | Sabattus | 44.0555, -70.0334 |  |  | not found in OpenStreetMap |  |
 | Deering Oaks Park Playground | Portland | 43.661, -70.268 |  |  | not found in OpenStreetMap |  |
 | Brunswick Mall Ice Rink | Brunswick | 43.911, -69.966 |  |  | not found in OpenStreetMap |  |
 | Harpswell Heritage Land Trust work days | Harpswell | 43.8453, -69.9536 |  |  | not found in OpenStreetMap |  |
-| Firehouse Tumbling & Cheer | Topsham | 43.9509, -69.993 |  |  | not found in OpenStreetMap |  |
 | Swan Island Wildlife Management Area | Richmond | 44.0862, -69.8048 |  |  | not found in OpenStreetMap |  |
-| Smiling Hill Farm Barnyard | Westbrook | 43.6475, -70.3772 |  |  | not found in OpenStreetMap |  |
 | SailMaine | Portland | 43.6591, -70.2568 |  |  | not found in OpenStreetMap |  |
 | Abbot Fletcher Sailing School | Harpswell | 43.766, -69.97 |  |  | not found in OpenStreetMap |  |
 | Sailing Ships Maine | Freeport | 43.857, -70.1031 |  |  | not found in OpenStreetMap |  |
 | International Cryptozoology Museum | Bangor | 44.8183, -68.7744 |  |  | not found in OpenStreetMap |  |
-| Children's Discovery Museum | Waterville | 44.5624, -69.6361 |  |  | not found in OpenStreetMap |  |
-| Hardy Boat Puffin & Seal Cruises | New Harbor | 43.8755, -69.4917 |  |  | not found in OpenStreetMap |  |
 | Opera Maine | Portland | 43.6538, -70.2639 |  |  | not found in OpenStreetMap |  |
 | Midcoast Youth Theater | Brunswick | 43.9109, -69.9653 |  |  | not found in OpenStreetMap |  |
 | Maine MILL (Museum of Innovation, Learning and Labor) | Lewiston | 44.0933, -70.2212 |  |  | not found in OpenStreetMap |  |
@@ -46,7 +52,6 @@ From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/
 | Maine Mineralogical & Geological Society | Portland | 43.6618, -70.2788 |  |  | not found in OpenStreetMap |  |
 | Portland Odyssey Club (Odyssey of the Mind) | Portland | 43.6591, -70.2568 |  |  | not found in OpenStreetMap |  |
 | Pond Cove Chess Tournament | Cape Elizabeth | 43.5673, -70.2035 |  |  | not found in OpenStreetMap |  |
-| USM Ice Arena | Gorham | 43.7014, -70.463 |  |  | not found in OpenStreetMap |  |
 | Fort Kent Blockhouse | Fort Kent | 47.2511, -68.5961 |  |  | not found in OpenStreetMap |  |
 | Petit Manan Point: Hollingsworth Trail (Maine Coastal Islands refuge) | Steuben | 44.4306, -67.8922 |  |  | not found in OpenStreetMap |  |
 | Schoodic Peninsula (Acadia National Park) and Schoodic Institute | Winter Harbor | 44.4261, -68.0534 |  |  | not found in OpenStreetMap |  |
@@ -70,9 +75,6 @@ From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/
 | Fabbri Picnic Area (Acadia) | Bar Harbor | 44.3144, -68.19521 |  |  | not found in OpenStreetMap |  |
 | Bear Brook Picnic Area (Acadia) | Bar Harbor | 44.36079, -68.19885 |  |  | not found in OpenStreetMap |  |
 | Seawall Picnic Area (Acadia) | Southwest Harbor | 44.23801, -68.302 |  |  | not found in OpenStreetMap |  |
-| USM Ice Arena (Huskies hockey) | Gorham | 43.7014, -70.463 |  |  | not found in OpenStreetMap |  |
-| William P. Newman Gymnasium | Bangor | 44.82533, -68.79543 |  |  | not found in OpenStreetMap |  |
-| Richards Community Pool | Cape Elizabeth | 43.59136, -70.23033 |  |  | not found in OpenStreetMap |  |
 | Y Health Club & Spa (YMCA of Auburn-Lewiston) | Lewiston | 44.06419, -70.15578 |  |  | not found in OpenStreetMap |  |
 | Orono Winter Farmers' Market | Orono | 44.8826, -68.6759 |  |  | not found in OpenStreetMap |  |
 | Freeport Farmers Market | Freeport | 43.8563, -70.1008 |  |  | not found in OpenStreetMap |  |
@@ -80,17 +82,76 @@ From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/
 | Orono Farmers' Market | Orono | 44.9051, -68.6748 |  |  | not found in OpenStreetMap |  |
 | Bangor Farmers' Market | Bangor | 44.8045, -68.7717 |  |  | not found in OpenStreetMap |  |
 | Blue Hill Farmers' Market | Blue Hill | 44.4292, -68.5729 |  |  | not found in OpenStreetMap |  |
-| Kittery Community Market | Kittery | 43.0904, -70.7355 |  |  | not found in OpenStreetMap |  |
 | Eden Farmers' Market | Bar Harbor | 44.3831, -68.2042 |  |  | not found in OpenStreetMap |  |
 | Northeast Harbor Farmers' Market | Mount Desert | 44.2949, -68.2864 |  |  | not found in OpenStreetMap |  |
 | Norway Farmers' Market at the Alan Day Community Garden | Norway | 44.2164, -70.5441 |  |  | not found in OpenStreetMap |  |
 | Windham Farmers' Market | Windham | 43.8283, -70.4338 |  |  | not found in OpenStreetMap |  |
-| Houlton Community Market | Houlton | 46.1258, -67.8405 |  |  | not found in OpenStreetMap |  |
 | Kennebunk Farmers' Market | Kennebunk | 43.3875, -70.5415 |  |  | not found in OpenStreetMap |  |
 | Falmouth Farmers' Market | Falmouth | 43.7205, -70.2368 |  |  | not found in OpenStreetMap |  |
 | Sanford Farmers' Market | Sanford | 43.4381, -70.775 |  |  | not found in OpenStreetMap |  |
 | Guild Fine Craft Show: Mount Desert Island | Bar Harbor | 44.3941, -68.22 |  |  | not found in OpenStreetMap |  |
 | Waterford World's Fairgrounds | Waterford | 44.2296, -70.7709 |  |  | not found in OpenStreetMap |  |
+| McIntyre Park & Playground | Portland | 43.64695, -70.26769 |  |  | not found in OpenStreetMap |  |
+| East End School Playground | Portland | 43.6705, -70.25291 |  |  | not found in OpenStreetMap |  |
+| Lyseth School Playground | Portland | 43.70799, -70.28577 |  |  | not found in OpenStreetMap |  |
+| Wilkinson Community Park | South Portland | 43.61792, -70.31868 |  |  | not found in OpenStreetMap |  |
+| DiPietro Memorial Park | South Portland | 43.63596, -70.23421 |  |  | not found in OpenStreetMap |  |
+| Legion Field | Falmouth | 43.7244, -70.23482 |  |  | not found in OpenStreetMap |  |
+| Harriet Beecher Stowe Elementary School Playground | Brunswick | 43.90848, -69.97274 |  |  | not found in OpenStreetMap |  |
+| Jordan Acres School Playground | Brunswick | 43.91589, -69.95475 |  |  | not found in OpenStreetMap |  |
+| Coffin School Playground | Brunswick | 43.90194, -69.97473 |  |  | not found in OpenStreetMap |  |
+| Foreside Recreation Fields (Topsham) | Topsham | 43.92322, -69.93954 |  |  | not found in OpenStreetMap |  |
+| Nan Jones Kimball "Shipyard" Playground | Yarmouth | 43.80951, -70.17669 |  |  | not found in OpenStreetMap |  |
+| Yarmouth Elementary School Playground | Yarmouth | 43.79601, -70.19926 |  |  | not found in OpenStreetMap |  |
+| Lowell Preserve Playground | Windham | 43.81947, -70.38562 |  |  | not found in OpenStreetMap |  |
+| Pettengill Park | Auburn | 44.10728, -70.23528 |  |  | not found in OpenStreetMap |  |
+| MacDougal Inclusive Playground | Rockland | 44.11249, -69.116 |  |  | not found in OpenStreetMap |  |
+| Salmon Brook Historical Society: Wilder Farmstead & Aroostook Agricultural Museum | Washburn | 46.78886, -68.15581 |  |  | not found in OpenStreetMap |  |
+| Gladys J. Craig Memorial Library (Ashland Community Library) | Ashland | 46.63068, -68.40073 |  |  | not found in OpenStreetMap |  |
+| The Maple Moose | Easton | 46.64828, -67.82402 |  |  | not found in OpenStreetMap |  |
+| Goughan's Berry Farm | Caribou | 46.83132, -67.93762 |  |  | not found in OpenStreetMap |  |
+| John A. Millar Civic Center (ice rink) | Houlton | 46.1337, -67.82972 |  |  | not found in OpenStreetMap |  |
+| Portage Lake Public Beach | Portage Lake | 46.75726, -68.48642 |  |  | not found in OpenStreetMap |  |
+| Portage Lake Recreational Area | Portage Lake | 46.75932, -68.47371 |  |  | not found in OpenStreetMap |  |
+| Faye O'Leary Hafford Library | Allagash | 47.08344, -69.0433 |  |  | not found in OpenStreetMap |  |
+| Long Lake Public Library | St. Agatha | 47.24307, -68.31269 |  |  | not found in OpenStreetMap |  |
+| Sherman Public Library | Sherman | 45.87266, -68.38492 |  |  | not found in OpenStreetMap |  |
+| Oakfield Railroad Museum | Oakfield | 46.09758, -68.15566 |  |  | not found in OpenStreetMap |  |
+| New Vineyard Public Library | New Vineyard | 44.80522, -70.12299 |  |  | not found in OpenStreetMap |  |
+| Weld Public Library | Weld | 44.69982, -70.42221 |  |  | not found in OpenStreetMap |  |
+| Cathedral Pines Pathways | Eustis | 45.18625, -70.46548 |  |  | not found in OpenStreetMap |  |
+| Webster Free Library | Kingfield | 44.9578, -70.15697 |  |  | not found in OpenStreetMap |  |
+| Jay-Niles Memorial Library | Jay | 44.54804, -70.23738 |  |  | not found in OpenStreetMap |  |
+| Zadoc Long Free Library | Buckfield | 44.28935, -70.36496 |  |  | not found in OpenStreetMap |  |
+| Bethel Library Association | Bethel | 44.40337, -70.78995 |  |  | not found in OpenStreetMap |  |
+| Jackman Public Library | Jackman | 45.63789, -70.26264 |  |  | not found in OpenStreetMap |  |
+| Coolidge Public Library | Solon | 44.94887, -69.85858 |  |  | not found in OpenStreetMap |  |
+| Brownville Free Public Library | Brownville | 45.30667, -69.03317 |  |  | not found in OpenStreetMap |  |
+| Milo Free Public Library | Milo | 45.25363, -68.98604 |  |  | not found in OpenStreetMap |  |
+| Harvey Memorial Library | Parkman | 45.12841, -69.4384 |  |  | not found in OpenStreetMap |  |
+| Stewart Public Library | Anson | 44.85539, -69.9004 |  |  | not found in OpenStreetMap |  |
+| New Portland Community Library | New Portland | 44.90056, -70.03004 |  |  | not found in OpenStreetMap |  |
+| Robbins Hill - Wes Baker Trails | Solon | 44.89451, -69.81071 |  |  | not found in OpenStreetMap |  |
+| Guilford Memorial River Walk | Guilford | 45.16861, -69.37473 |  |  | not found in OpenStreetMap |  |
+| Cole Memorial Library | Enfield | 45.24868, -68.5672 |  |  | not found in OpenStreetMap |  |
+| Atkins Memorial Library | Corinth | 45.00031, -69.02143 |  |  | not found in OpenStreetMap |  |
+| Millinocket Town Pool, Playground and Sliding Hill (Katahdin Pride Park) | Millinocket | 45.66106, -68.70587 |  |  | not found in OpenStreetMap |  |
+| Newport Cultural Center (Newport Public Library and Historical Preservation Museum) | Newport | 44.83549, -69.27419 |  |  | not found in OpenStreetMap |  |
+| Hampden Library (Edythe L. Dyer Community Library) | Hampden | 44.75087, -68.81944 |  |  | not found in OpenStreetMap |  |
+| Simpson Memorial Library | Carmel | 44.79684, -69.05169 |  |  | not found in OpenStreetMap |  |
+| Stetson Library | Stetson | 44.89312, -69.13703 |  |  | not found in OpenStreetMap |  |
+| Milbridge Public Library | Milbridge | 44.53924, -67.88113 |  |  | not found in OpenStreetMap |  |
+| Henry D. Moore Library | Steuben | 44.51086, -67.96137 |  |  | not found in OpenStreetMap |  |
+| Mayhew Library | Addison | 44.61892, -67.74441 |  |  | not found in OpenStreetMap |  |
+| Frenchman's Bay Library | Sullivan | 44.5305, -68.22461 |  |  | not found in OpenStreetMap |  |
+| Woodland Public Library | Baileyville | 45.15804, -67.40796 |  |  | not found in OpenStreetMap |  |
+| Lincoln Memorial Library (Dennysville) | Dennysville | 44.90419, -67.23016 |  |  | not found in OpenStreetMap |  |
+| Escape Room at the Franco Center | Lewiston | 44.09156, -70.21917 |  |  | not found in OpenStreetMap |  |
+| Wood Island Lighthouse tours | Biddeford | 43.44711, -70.35537 |  |  | not found in OpenStreetMap |  |
+| Paul J. Schupf Art Center | Waterville | 44.54987, -69.62965 |  |  | not found in OpenStreetMap |  |
+| Rollerama | Houlton | 46.15857, -67.84271 |  |  | not found in OpenStreetMap |  |
+| Sammi's Family Entertainment Center | Waldoboro | 44.08505, -69.37423 |  |  | not found in OpenStreetMap |  |
+| Merrymeeting Arts Center | Bowdoinham | 44.0088, -69.89532 |  |  | not found in OpenStreetMap |  |
 
 ## Central Alberta: 109 to check
 

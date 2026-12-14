@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-jZcdFeUhHXSIOPBp50yL8xcJERC8l42yyB/iez8LkiU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tH6xs2n54JKPV2fXPm18mju9o1vviPDO1OAqneqnRP0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="cf460cacd1">
 <title>Free Afternoons · Central Alberta</title>
@@ -1029,9 +1029,9 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=bcc2ebc7f2"></script>
+<script src="places.js?v=651da97f75"></script>
 <script src="eats.js?v=9ad5ce2bf9"></script>
-<script src="events.js?v=deefa3c7a0"></script>
+<script src="events.js?v=d29037e37f"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
 <script>
 {
@@ -1806,6 +1806,9 @@ function evOn(e,d){const y=ymd(d);if(e.from&&y<e.from)return false;if(e.until&&y
   if(e.m&&e.m!=="all"&&!inRange(e.m,d.getMonth()+1))return false;if(e.d)return e.d.includes(y);if(!e.r)return false;
   return e.r.split(",").some(t=>{const m=t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/);if(!m)return false;const w=DOWS.indexOf(m[2]);if(d.getDay()!==w)return false;if(!m[1])return true;
     const n=+m[1];if(n>0)return Math.ceil(d.getDate()/7)===n;return d.getDate()+7>new Date(d.getFullYear(),d.getMonth()+1,0).getDate()})}
+/* an event is over today once its end time has passed on the visitor's own clock (no end time: an hour after it starts; no times at all: it lasts to the end of the day) */
+function evDoneToday(e,hm){if(!e.s&&!e.e)return false;const end=e.e||(()=>{const[a,b]=e.s.split(":").map(Number);return String(Math.min(a+1,23)).padStart(2,"0")+":"+String(a>=23?59:b||0).padStart(2,"0")})();return end<hm}
+const nowHM=()=>{const n=new Date();return String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")};
 function evNext(e,from,days){for(let k=0;k<days;k++){const d=addDays(from,k);if(evOn(e,d))return d}return null}
 function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)return"";
   const parts=e.r.split(",").map(t=>t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/)).filter(Boolean);
@@ -1825,7 +1828,7 @@ function evCard(e,d){const p=e.p;
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
   const isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
   /* an event that has already finished today drops out of the list (its next date shows under Coming up) */
-  const on=anyDay()?[]:L.filter(e=>evOn(e,from)&&!(isToday&&(e.e||e.s)&&(e.e||e.s)<hm)).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
+  const on=anyDay()?[]:L.filter(e=>evOn(e,from)&&!(isToday&&evDoneToday(e,hm))).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
   const later=L.filter(e=>!on.includes(e)).map(e=>({e,d:evNext(e,addDays(from,anyDay()?0:1),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
   const rd=relDay(from);$("#rh").textContent=F.q?"Events matching your search":anyDay()?"Events coming up":rd==="today"?"Coming up":"Events "+rd;
   const n=on.length+later.length;$("#count").textContent=n?n+" event"+(n===1?"":"s"):"";
@@ -1838,13 +1841,13 @@ const EVROW_MAX=3;
 function renderEvRow(){const box=$("#evrow");
   if(VIEW!=="places"||!F.q||SRCH.events(F.q,EVENTS,TOP).sounds){box.hidden=true;box.innerHTML="";return}
   const from=anyDay()?today():parseYmd(F.day),isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
-  const l=EVENTS.filter(evMatch).map(e=>{let d=evNext(e,from,60);if(d&&isToday&&ymd(d)===ymd(from)&&(e.e||e.s)&&(e.e||e.s)<hm)d=evNext(e,addDays(from,1),59);return{e,d}})
+  const l=EVENTS.filter(evMatch).map(e=>{let d=evNext(e,from,60);if(d&&isToday&&ymd(d)===ymd(from)&&evDoneToday(e,hm))d=evNext(e,addDays(from,1),59);return{e,d}})
     .filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
   if(!l.length){box.hidden=true;box.innerHTML="";return}
   box.innerHTML=`<div class="evrh"><b>Events</b>${l.length>EVROW_MAX?`<button type="button" class="link" data-view="events">See all ${l.length} events</button>`:""}</div>`
     +l.slice(0,EVROW_MAX).map(({e,d})=>`<button type="button" class="evri" data-view="events"><span class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),esc(e.at),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></button>`).join("");
   box.hidden=false}
-function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>({e,d:evNext(e,today(),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
+function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===ymd(today())&&evDoneToday(e,nowHM()))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
 function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
 function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));

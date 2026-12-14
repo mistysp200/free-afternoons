@@ -28,7 +28,9 @@ function why(r) {
   if (/centre of a large area/.test(r.note || "")) return "no car park or trailhead mapped: the centre of the area is not the way in";
   return "";
 }
-const ok = r => !why(r) && (r.moved_m == null || r.moved_m > 40);
+/* a small move still applies when the old pin was rough (under 4 decimals) and the new one is looked up */
+const rough = r => r.old && r.old.some(x => (String(x).split(".")[1] || "").length < 4);
+const ok = r => !why(r) && (r.moved_m == null || r.moved_m > 40 || (r.method === "manual" && rough(r)));
 
 function applyRows(src, rows) {
   let changed = 0; const missed = [];
