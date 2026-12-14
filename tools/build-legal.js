@@ -110,8 +110,9 @@ ${acct ? `
   <li><b>Your account.</b> Your email address, used only to sign you in and never shown to other members. The name you choose for your family, which others see. Whether members can find you by name. When you joined, and that you agreed to the <a href="terms.html">member rules</a> and said you're an adult. If you sign in with Google, Google shares your email address, name and photo with the site's database; the site never shows your Google name or photo.</li>
   <li><b>Trips.</b> The place, date, time, your note, who the trip is for, and who's going. A host can add the age ranges of the children coming (like 5 to 8), never their names.</li>
   <li><b>Trip chat.</b> The messages people going on a trip send each other.</li>
+  <li><b>Messages between friends.</b> The notes you and a friend send each other.</li>
   <li><b>Tips.</b> Tips you share about a place, when you were there if you say, and "still true?" votes on other families' tips.</li>
-  <li><b>Friends.</b> Friend requests and your friends list, the private friend link you can share (you can reset it any time), friend groups (labels on your own friends list that only you see), and repeating trips you follow.</li>
+  <li><b>Friends.</b> Friend requests and your friends list, the private friend link you can share (you can reset it any time), friend groups (labels on your own friends list that only you see), trip invites and whether you said you can't make it, families you've hidden from your suggestions, and repeating trips you follow.</li>
   <li><b>Reports and blocks.</b> Reports you send about a tip or a chat message, families you've blocked, and short-lived records that stop people from sending too many requests at once.</li>
   <li><b>Notifications.</b> Your notices about friends and trips. If you turn on phone notifications, the address your browser gives the site for sending them.</li>
 </ul>
@@ -121,10 +122,12 @@ ${acct ? `
   <li><b>Open trips.</b> Anyone signed in can see open trips and how many are going. Visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names.</li>
   <li><b>Names on trips.</b> Names, including the host's, show only to people going and to their friends. Friends-only trips are seen only by the host's friends and the people going. A host can switch a trip to friends-only, or remove someone, at any time.</li>
   <li><b>Chat.</b> Only people going on a trip can read its chat, along with the site's moderators, who can read any chat to look into a report.</li>
+  <li><b>Messages between friends.</b> Only the two of you can read them. Moderators can read a message only if one of you reports it, and then only that message.</li>
+  <li><b>Invites.</b> Invite-only trips are seen only by the host, the people going and the families invited. The host and the people going see who was invited and whether they said they can't make it. Nobody is sent a notice when you say no.</li>
   <li><b>Tips.</b> Anyone signed in can read tips, with the family name that posted them.</li>
-  <li><b>Friends.</b> Your friends list and friend groups are visible only to you. Find friends searches by name (you can turn that off in Account) or exact email address, and shows only names.</li>
+  <li><b>Friends.</b> Your friends list and friend groups are visible only to you. Find friends searches by name (you can turn that off in Account) or exact email address, and shows only names. Families you've met on trips are suggested only to you, from trips you both went on; they aren't told, and you can hide any of them.</li>
   <li><b>Blocks and reports.</b> The family you block or report isn't told. Moderators see reports, including who sent them.</li>
-  <li><b>Phone notifications</b> show a family's name and the place, never what was written in a chat.</li>
+  <li><b>Phone notifications</b> show a family's name and the place, never what was written in a chat or a message.</li>
 </ul>
 
 <h2>Children</h2>
@@ -155,7 +158,7 @@ ${acct ? `
 <ul>
   <li><b>Trips and their chat</b> are deleted automatically 90 days after the trip date, along with who was going and the notices about them. A cleanup runs every night.</li>
   <li><b>Other notices</b>, like friend requests, stay until you clear them.</li>
-  <li><b>Tips, votes, friends, friend groups and blocks</b> stay until you delete them or your account.</li>
+  <li><b>Tips, votes, friends, messages between friends, friend groups and blocks</b> stay until you delete them or your account.</li>
   <li><b>Reports</b> stay until a moderator deals with them, and go when the tip or message does.</li>
   <li><b>Records that stop too many requests at once</b> hold only account IDs and are cleared within about a week.</li>
   <li><b>Backups.</b> The database doesn't keep backup copies today. If that changes, backups will be kept for no more than 7 days, so anything you delete is gone from them within a week.</li>
@@ -164,7 +167,7 @@ ${acct ? `
 <h2>Your choices</h2>
 <ul>
   <li>Change your family name, or turn off Find friends by name, in Account.</li>
-  <li>Delete your own chat messages and tips, leave a trip, or reset your friend link at any time.</li>
+  <li>Delete your own chat messages, messages to friends and tips, leave a trip, or reset your friend link at any time.</li>
   <li>Block a family, or report a message or tip, from where you see it.</li>
   <li>Turn phone notifications on or off in Account.</li>
   <li><b>Delete your account</b> in Account with Delete my account. It takes effect straight away: your account, the trips you host (the people going are told it was cancelled, without your name), your messages, tips, votes, friends and notices are all removed.</li>

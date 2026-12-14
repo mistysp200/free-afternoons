@@ -24,6 +24,8 @@ const FIELDS = [
   ["friend_groups", "name", "links", "refuse", "both"],
   ["talk_posts", "body", "links", "refuse", "both"],               // posting is off since update 17; this covers it if it ever comes back
   ["chat_reports", "reason", "links", "blank", "both"],            // the report still goes through, without the note
+  ["friend_messages", "body", "links", "refuse", "both"],          // friend chat (update 28 adds these two triggers too)
+  ["friend_message_reports", "reason", "links", "blank", "both"],
   ["team_notes", "body", "words", "refuse", "both"],               // organizers only: links are allowed there (the board makes them clickable)
 ];
 

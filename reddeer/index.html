@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-INrN/ChdISvzDo9Y0ZTL22s/rVg8EY211nSGj/hwS0I=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-w3SAtzpMlFNEejbeimIrbuy/fk24fIshkYHksNHqcSg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons · Central Alberta</title>
 <meta name="description" content="300+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -133,7 +133,6 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 @media(prefers-reduced-motion:reduce){.hsm .mag,.hsm .spk{animation:none}}
 .invbox{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0 0;background:var(--soft)}
 .invbox .checks{display:grid;gap:4px;margin:4px 0 8px;max-height:180px;overflow:auto}
-.invbox .invall{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;margin:6px 0 2px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .invbox .checks label{display:flex;gap:8px;align-items:center;font-size:14px}
 .invbox .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .nempty{padding:4px 10px 10px;font-size:14px;color:var(--mute);margin:0}
@@ -523,6 +522,35 @@ form[hidden]{display:none}
 .chatf textarea{flex:1;min-width:0;min-height:88px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
 .toast{position:fixed;left:50%;top:calc(var(--toph,60px) + 56px);transform:translateX(-50%);background:var(--sea);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100vw - 32px)}
 .toast.on{opacity:1}
+.toast.on.u{pointer-events:auto;display:flex;gap:12px;align-items:center}
+.toast .tundo{background:none;border:0;color:inherit;font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:2px 4px}
+.pkhead{display:flex;flex-direction:column;gap:6px;margin-bottom:6px}
+.pkhead input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);font:inherit}
+.pkchips,.frchips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 8px}
+.pkchips .chip,.frchips .chip{min-height:32px;padding:4px 12px;font-size:13px;font-weight:600}
+.chip.on{background:var(--sea);border-color:var(--sea);color:#fff}
+.chip.half{background:color-mix(in srgb,var(--sea2) 22%,var(--card));border-color:var(--sea2)}
+.chip.add{border-style:dashed;color:var(--sea2)}
+.chip:disabled{opacity:.5;cursor:default}
+.pklist{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:2px;max-height:230px;overflow:auto}
+.pklist label{display:flex;gap:10px;align-items:center;min-height:36px;cursor:pointer}
+.pklist input{width:18px;height:18px;accent-color:var(--sea2)}
+.pklist li.dis{opacity:.6;min-height:36px;display:flex;align-items:center;padding-left:28px}
+.pklist .mt span{display:block;font-size:12px;color:var(--mute)}
+.whol .frs.no{color:var(--warn,#b3431b)}
+.tinvb{width:100%;margin-top:10px}
+.tinvh{font-size:13px;color:var(--mute);margin:8px 0 0}
+.hguest{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:8px 0 0;font-weight:400}
+.frnote{font-size:13px;color:var(--mute);margin:-2px 0 6px}
+.frcard{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:14px;background:var(--soft)}
+.frcard p{margin:2px 0 8px;font-size:14px;color:var(--mute)}
+.mlist .x{flex:none;background:none;border:0;color:var(--mute);font-size:18px;line-height:1;padding:4px 6px;cursor:pointer}
+.mlist .new{color:var(--sea2);font-weight:700}
+.frhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 4px}
+.dmf{display:flex;gap:8px;align-items:flex-end;margin:4px 0 6px}
+.dmf textarea{flex:1;min-width:0;min-height:72px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);font:inherit}
+.rpitem{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
+.rpitem p{margin:4px 0;white-space:pre-wrap}
 .foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;padding:20px max(3vw,16px) 32px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 .foot .legal{margin:10px 0 0;font-size:13px}
 .privl{margin:0;padding-left:1.2em;display:grid;gap:8px}
@@ -604,7 +632,7 @@ form[hidden]{display:none}
 .dayof{margin:0 0 10px;font-size:15px;line-height:1.5}.dayof .link{font:inherit}
 .tips details summary{cursor:pointer;font-size:14px;color:var(--mute);margin:4px 0}.tipf{display:flex;gap:8px;align-items:flex-end;margin-top:6px}.tipf textarea{flex:1;min-height:44px;font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
 .grnm{display:grid;gap:4px;font-size:14px;color:var(--mute);margin-bottom:8px}.grnm input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
-.grchecks{max-height:46vh;overflow:auto}.invgr{display:flex;flex-wrap:wrap;gap:2px 14px}
+.grchecks{max-height:46vh;overflow:auto}
 .mcal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center;max-width:340px}
 .mcal .dow{font-size:11px;color:var(--mute)}
 .mcd{position:relative;height:34px;border:0;background:transparent;border-radius:8px;font:inherit;font-size:13px;color:var(--ink);cursor:default;font-variant-numeric:tabular-nums}
@@ -796,8 +824,9 @@ body.giftopen{overflow:hidden}
     <fieldset class="pf"><legend>Recommended kids' ages</legend><div class="agec" id="plAges"><button type="button" class="chip" data-age="" aria-pressed="true">All ages</button><button type="button" class="chip" data-age="0-4" aria-pressed="false">0–4</button><button type="button" class="chip" data-age="5-8" aria-pressed="false">5–8</button><button type="button" class="chip" data-age="9-12" aria-pressed="false">9–12</button><button type="button" class="chip" data-age="13+" aria-pressed="false">13+</button></div></fieldset>
     <p class="note" id="plAllNote">Anyone signed in can see this trip and join it.</p>
     <p class="note">Trips meet at the place you picked, never at a home.</p>
-    <fieldset class="pf" id="plVisL" hidden><legend>Who's it for?</legend><div class="visc">
-      <label><input type="radio" name="plvis" value="friends"><b>Just my friends</b><span>Only your friends see it.</span></label>
+    <fieldset class="pf" id="plVisL" hidden><legend>Who can see it?</legend><div class="visc">
+      <label id="plInvL"><input type="radio" name="plvis" value="invited"><b>Only people I invite</b><span>Nobody else sees it, not even other friends.</span></label>
+      <label><input type="radio" name="plvis" value="friends"><b>My friends</b><span>All your friends can see it and join.</span></label>
       <label><input type="radio" name="plvis" value="all"><b>Open: meet other home-ed families</b><span>Members see the place and time. Names stay private.</span></label>
       <label id="plPrivL"><input type="radio" name="plvis" value="private"><b>Just my family</b><span>Only you see it. Open it up to others any time.</span></label>
     </div><div class="plwho" id="plWho" hidden></div><p class="auerr" id="plVisErr" role="alert" hidden>Choose who the trip is for.</p></fieldset>
@@ -1562,6 +1591,8 @@ function noteHTML(x){const un=x.read_at?"":" unread",who=esc(x.actor_name);
   if(x.kind==="trip_joined"||x.kind==="trip_message"||x.kind==="chat_report"){const d=parseYmd(x.trip_date),when=esc(fmtDay(d))+", "+fmtT(x.trip_time.slice(0,5)),live=upTrips().some(t=>t.id===x.trip_id),
       what=x.kind==="trip_joined"?`${who} is going to your trip at ${esc(x.place_name)}`:x.kind==="chat_report"?`A message was reported in the chat for ${esc(x.place_name)}`:`${who} posted in the chat for ${esc(x.place_name)}`;
     return live?`<button type="button" class="nitem${un}" data-trip="${x.trip_id}"><b>${what}</b><span class="s">${when}</span></button>`:`<div class="nitem nstatic${un}"><b>${what}</b><span class="s">${when} · this trip has passed or was cancelled</span></div>`}
+  if(x.kind==="friend_message")return`<button type="button" class="nitem${un}" data-dmopen="${x.actor_id}"><b>${who} sent you a message</b><span class="s">Tap to read and reply</span></button>`;
+  if(x.kind==="friend_report")return`<button type="button" class="nitem${un}" data-rpopen="1"><b>A private message was reported</b><span class="s">Tap to take a look</span></button>`;
   return cancelNote(x)}
 function openBell(){const list=notes(),panel=$("#npanel"),gone=NOTIFS.slice();
   panel.innerHTML=`<h3>Notifications</h3>`+gone.map(noteHTML).join("")+(list.length?list.map(x=>{const p=placeOf(x.pid),d=parseYmd(x.date);
@@ -1892,21 +1923,23 @@ async function fillTripWx(x){const box=$("#tripWx");if(!box)return;const p=place
     box.innerHTML=`${wxIcon(w.weather_code[i])}<span><b>${Math.round(w.temperature_2m_max[i])}° / ${Math.round(w.temperature_2m_min[i])}°</b> · ${esc(wxWord(w.weather_code[i]))}${pp>=20?" · "+pp+"% chance of "+((c=>c>=71&&c<=77||c===85||c===86)(w.weather_code[i])?"snow":"rain"):""}${ss?" · sunset "+fmtH(ss.getHours()+ss.getMinutes()/60):""}${n>7?` <span class="mu">(early forecast)</span>`:""}</span>`}
   catch(e){}}
 const REMOVED={};
-const VISOPT=[["all","Open to all members"],["friends","My friends and people I invite"],["private","Just my family"]];
-const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label class="hvis"><b>Who can see it${x.series?" (all upcoming dates)":""}</b><select data-tvis="${x.id}">${VISOPT.filter(o=>o[0]!=="private"||SERIES_OK).map(o=>`<option value="${o[0]}"${x.vis===o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label><span class="note">${x.vis==="friends"?"Only your friends can see this trip. Anyone already going stays on it.":x.vis==="private"?"Only you can see this trip.":"Anyone signed in can see this trip and join it."}</span>${r.length?`<p class="note">Removed: ${r.map(p=>`${esc(p.display_name||"A family")} <button type="button" class="link" data-letback="${p.user_id}">Let back</button>`).join(" · ")}</p>`:""}</div>`};
+const VISOPT=[["all","Open to all members"],["friends","My friends and people I invite"],["invited","Only people I invite"],["private","Just my family"]];
+const VISNOTE={friends:"Your friends and the people you invite can see this trip. Anyone already going stays on it.",invited:"Only the people you invite can see this trip, not even your other friends. Anyone already going stays on it.",private:"Only you can see this trip.",all:"Anyone signed in can see this trip and join it."};
+const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label class="hvis"><b>Who can see it${x.series?" (all upcoming dates)":""}</b><select data-tvis="${x.id}">${VISOPT.filter(o=>(o[0]!=="private"||SERIES_OK)&&(o[0]!=="invited"||INV_OK||x.vis==="invited")).map(o=>`<option value="${o[0]}"${x.vis===o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label><span class="note">${VISNOTE[x.vis]||VISNOTE.all}</span>${INV_OK&&GUEST_OK&&(x.vis==="friends"||x.vis==="invited")?`<label class="hguest"><input type="checkbox" data-tguest="${x.id}"${x.guests?" checked":""}> Let the families going invite their friends too</label>`:""}${r.length?`<p class="note">Removed: ${r.map(p=>`${esc(p.display_name||"A family")} <button type="button" class="link" data-letback="${p.user_id}">Let back</button>`).join(" · ")}</p>`:""}</div>`};
 async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("trip_removed_people",{trip:id});if(error)return;REMOVED[id]=data||[];if(TRIP===id)refreshTrip()}
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
   const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const dest=encodeURIComponent(p.n+", "+p.t+", Alberta"),lt=p.fl.includes("tide")?lowTides(x.date):null;
   const sub=[esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())+" · "+fmtTT(x)].concat(x.rule?[esc(repLabel(x.rule,d))]:[]).join(" · ");
-  const join=host?"":x.series&&FOLLOW.has(x.series)?`<span class="tin">You go every time ✓</span><button type="button" class="link" data-unfollow="${x.series}">Stop</button>`:me?`<span class="tin">You're in ✓</span><button type="button" class="link" data-join="${x.id}">Drop out</button>`:`<button type="button" class="btn pri" data-join="${x.id}">I'm in</button>${x.series&&x.vis!=="private"?`<button type="button" class="btn" data-follow="${x.series}">Every time</button>`:""}`;
+  const join=host?"":x.series&&FOLLOW.has(x.series)?`<span class="tin">You go every time ✓</span><button type="button" class="link" data-unfollow="${x.series}">Stop</button>`:me?`<span class="tin">You're in ✓</span><button type="button" class="link" data-join="${x.id}">Drop out</button>`:x.myInv==="declined"?`<span class="tinvh" style="margin:0">You said you can't make it.</span><button type="button" class="btn sm" data-join="${x.id}">Actually, I'm in</button>`:`<button type="button" class="btn pri" data-join="${x.id}">I'm in</button>${x.myInv==="invited"?`<button type="button" class="btn" data-decline="${x.id}">Can't make it</button>`:""}${x.series&&x.vis!=="private"?`<button type="button" class="btn" data-follow="${x.series}">Every time</button>`:""}`;
+  const gids=new Set(x.members.map(m=>m.id)),invd=(x.inv||[]).filter(i=>!gids.has(i.id)).sort((a,b)=>(a.st==="declined")-(b.st==="declined")||a.name.localeCompare(b.name));
   const icon=(d2)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d2}</svg>`;
-  return`<div class="thd"><div class="k">${x.hidden?"Hidden · ":""}${x.vis==="all"?"Open trip":x.vis==="private"?"Just your family":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
+  return`<div class="thd"><div class="k">${x.hidden?"Hidden · ":""}${x.vis==="all"?"Open trip":x.vis==="private"?"Just your family":x.vis==="invited"?"Invite-only trip":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
     <div class="when2">${sub}</div><div class="host">${x.host?"Hosted by "+esc(x.host)+" · ":""}${esc(p.t)}</div>
     <button class="x" type="button" data-tripclose="1" aria-label="Close">×</button></div>
   <div class="tacts top"><button class="btn sm" type="button" data-place="${p.id}">Place details</button><button class="btn sm" type="button" data-ics="${x.id}" aria-haspopup="menu" aria-expanded="false">Add to calendar</button><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn sm" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   <div class="tbd">
-    ${join?`<div class="tjoin">${join}</div>`:""}
+    ${join?`<div class="tjoin">${join}</div>`:""}${!host&&!me&&x.myInv==="invited"?`<p class="tinvh">You're invited! If it doesn't work out, “Can't make it” takes it off your list. The families going just see a quiet “can't make it”.</p>`:""}
     ${x.note?`<p class="tnote">${esc(x.note)}</p>`:""}
     <p class="sample tsafe">Meet at the listed place, tell someone where you're going, and report anything that feels off.</p>
     <ul class="tinfo">
@@ -1915,7 +1948,9 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
       ${p.fl.includes("tide")?`<li>${icon(`<path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${lt?"Low tide "+esc(lt):"Low tide matters here. Check a tide table."}</span></li>`:""}
     </ul>
     <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${(host||ORG)&&m.id!==ME.id&&m.id!==x.hostId?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see everyone and chat.</p>`:""}
-      ${canInvite(x)?shareBox(x,true):""}<div id="invBox" class="invbox" hidden></div></div>
+      ${(host||me)&&invd.length?`<h3 style="margin-top:12px">Invited · ${invd.length}</h3><ul class="whol">${invd.map(i=>`<li>${av(i.name)}${nmBtn(i.id,i.name)}<span class="frs${i.st==="declined"?" no":""}">· ${i.st==="declined"?"can't make it":"no answer yet"}</span></li>`).join("")}</ul>`:""}
+      ${canPick(x)?`<button type="button" class="btn sea tinvb" data-invite="${x.id}">Invite people</button>`:me&&!host&&INV_OK&&x.vis!=="all"&&x.vis!=="private"?`<p class="note" style="margin:10px 0 0">Only ${esc(x.host||"the host")} can invite people to this trip.</p>`:""}
+      <div id="invBox" class="invbox" hidden></div>${canInvite(x)?shareBox(x,true):""}</div>
     <div class="tsec"${me||ORG?"":" hidden"}><h3>Chat</h3><div id="tripChat"></div></div>
     ${host?`<details class="thost"><summary>Host tools</summary>${hostCtl(x)}<div class="row2"><button type="button" class="btn sm" data-canceltrip="${x.id}">Cancel ${x.series?"this date":"this trip"}</button>${x.series?`<button type="button" class="btn sm" data-cancelseries="${x.series}">Cancel all dates</button>`:""}</div></details>`:""}${ORG?`<details class="thost"><summary>Organizer tools</summary>${orgCtl(x)}</details>`:""}
   </div>`}
@@ -1970,11 +2005,18 @@ let LOADSEQ=0,TRIPSIG="";
 /* the site's organizer (checked by the database; this only decides which buttons to show) */
 let ORG=false,ORGFOR=null,TEAM_OK=false;
 let SERIES_OK=true,END_OK=true,FOLLOW=new Set();
-const TRIPCOLS="id,place_name,trip_date,trip_time,note,visibility,ages,host_id,created_at,hidden_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles(display_name))";
-const tripQuery=since=>inRegion(sb.from("trips").select(TRIPCOLS+(SERIES_OK?",series_id,repeat_rule":"")+(END_OK?",end_time":""))).gte("trip_date",since).order("trip_date").limit(1000);
+const TRIPCOLS="id,place_name,trip_date,trip_time,note,visibility,ages,host_id,created_at,hidden_at,host:profiles!trips_host_id_fkey(display_name),trip_members(user_id,joined_at,profiles!trip_members_user_id_fkey(display_name))";
+/* Invites (update 27): the invites you can see (your own, and those on trips you're going on), and whether hosts can let guests invite */
+let INV_OK=false,GUEST_OK=true,TINV={},MYINV=new Map();
+async function loadInvites(){const{data,error}=await sb.from("trip_invites").select("trip_id,user_id,status,p:profiles!trip_invites_user_id_fkey(display_name)").limit(3000);
+  INV_OK=!error;TINV={};MYINV=new Map();if(error||!ME)return;
+  data.forEach(r=>{if(r.user_id===ME.id)MYINV.set(r.trip_id,r.status);(TINV[r.trip_id]=TINV[r.trip_id]||[]).push({id:r.user_id,name:r.p&&r.p.display_name||"A family",st:r.status})})}
+const tripQuery=since=>inRegion(sb.from("trips").select(TRIPCOLS+(SERIES_OK?",series_id,repeat_rule":"")+(END_OK?",end_time":"")+(GUEST_OK?",guests_invite":""))).gte("trip_date",since).order("trip_date").limit(1000);
 async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;if(ORGFOR!==me){ORGFOR=me;const o=await sb.rpc("am_i_organizer");ORG=!o.error&&o.data===true;TEAM_OK=false;if(ORG){const t=await sb.from("team_notes").select("id",{head:true,count:"exact"});TEAM_OK=!t.error}}
   const since=ymd(addDays(today(),-30));
-  let[{data,error},cr]=await Promise.all([tripQuery(since),sb.rpc("trip_going_counts",{since})]);
+  let[{data,error},cr]=await Promise.all([tripQuery(since),sb.rpc("trip_going_counts",{since}),loadInvites()]);
+  /* before update 27, load trips without the guests switch */
+  if(error&&GUEST_OK&&/guests_invite/.test(error.message||"")){GUEST_OK=false;({data,error}=await tripQuery(since))}
   /* before the database has update 11, load trips without the repeating-trip columns */
   if(error&&SERIES_OK&&/series_id|repeat_rule/.test(error.message||"")){SERIES_OK=false;({data,error}=await tripQuery(since))}
   /* before update 15, load trips without the end time */
@@ -1987,7 +2029,7 @@ async function loadTrips(){if(!sb||!ME)return;const seq=++LOADSEQ,me=ME.id;if(OR
   TRIPS_ERR=false;
   const old=Object.fromEntries(S.trips.map(x=>[x.id,x])),who=(id,n)=>id===me?"You":n||"A family";
   S.trips=data.filter(r=>PID_BY_NAME[r.place_name]).map(r=>{const ms=(r.trip_members||[]).slice().sort((a,b)=>a.joined_at.localeCompare(b.joined_at));
-    return{id:r.id,pid:PID_BY_NAME[r.place_name],date:r.trip_date,time:r.trip_time.slice(0,5),end:r.end_time?r.end_time.slice(0,5):null,host:r.host_id===me?"You":r.host&&r.host.display_name||null,hostId:r.host_id,n:Math.max(NGO[r.id]||0,ms.length),note:r.note,vis:r.visibility,series:r.series_id||null,rule:r.repeat_rule||null,hidden:!!r.hidden_at,ages:r.ages||[],at:Date.parse(r.created_at),
+    return{id:r.id,pid:PID_BY_NAME[r.place_name],date:r.trip_date,time:r.trip_time.slice(0,5),end:r.end_time?r.end_time.slice(0,5):null,host:r.host_id===me?"You":r.host&&r.host.display_name||null,hostId:r.host_id,n:Math.max(NGO[r.id]||0,ms.length),note:r.note,vis:r.visibility,series:r.series_id||null,rule:r.repeat_rule||null,guests:!!r.guests_invite,inv:TINV[r.id]||[],myInv:MYINV.get(r.id)||null,hidden:!!r.hidden_at,ages:r.ages||[],at:Date.parse(r.created_at),
       going:ms.map(m=>who(m.user_id,m.profiles&&m.profiles.display_name)),members:ms.map(m=>({id:m.user_id,name:who(m.user_id,m.profiles&&m.profiles.display_name)})),names:Object.fromEntries(ms.map(m=>[m.user_id,m.profiles&&m.profiles.display_name])),chat:old[r.id]&&old[r.id].chat}});
   /* redraw only when something changed, so a refresh doesn't fold up an open place card */
   const sig=JSON.stringify(S.trips.map(({chat,...x})=>x));
@@ -2005,9 +2047,9 @@ async function markNotifsRead(){if(!sb||!ME||!NOTIFS.some(x=>!x.read_at))return;
 async function markTripNotes(id){const un=NOTIFS.filter(x=>x.trip_id===id&&!x.read_at&&(x.kind==="trip_joined"||x.kind==="trip_message"||x.kind==="chat_report"));if(!un.length||!sb||!ME)return;
   const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).in("id",un.map(x=>x.id));if(!error){un.forEach(x=>{x.read_at=at});renderBell()}}
 function dropNotifSub(){if(NOTIFSUB&&sb)sb.removeChannel(NOTIFSUB);NOTIFSUB=null}
-function subNotifs(){dropNotifSub();pushResave();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id;if(REGION&&n.region&&n.region!==REGION)return;
-    if(!(here&&n.kind==="trip_message"))toast({friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name,trip_joined:n.actor_name+" is going to your trip at "+n.place_name,trip_message:n.actor_name+" posted in the chat for "+n.place_name,chat_report:"A message was reported in the chat for "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
-    await loadNotifs();if(here)markTripNotes(TRIP);if(n.kind!=="trip_cancelled")await loadFriends();loadTrips();if(!$("#npanel").hidden)openBell()}).subscribe()}
+function subNotifs(){dropNotifSub();pushResave();NOTIFSUB=sb.channel("notifs-"+ME.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"notifications",filter:"user_id=eq."+ME.id},async p=>{const n=p.new,here=$("#tripd").open&&TRIP===n.trip_id,inDM=n.kind==="friend_message"&&$("#frd").open&&DMVIEW===n.actor_id;if(REGION&&n.region&&n.region!==REGION)return;
+    if(!(here&&n.kind==="trip_message")&&!inDM)toast({friend_message:n.actor_name+" sent you a message",friend_report:"A private message was reported",friend_request:n.actor_name+" sent you a friend request",friend_added:"You and "+n.actor_name+" are now friends",trip_invite:n.actor_name+" invited you to "+n.place_name,trip_joined:n.actor_name+" is going to your trip at "+n.place_name,trip_message:n.actor_name+" posted in the chat for "+n.place_name,chat_report:"A message was reported in the chat for "+n.place_name}[n.kind]||"Trip cancelled: "+n.place_name);
+    await loadNotifs();if(here)markTripNotes(TRIP);if(inDM)markDMRead(n.actor_id);else if(n.kind==="friend_message"&&$("#frd").open)renderFriends();if(n.kind==="friend_message"||n.kind==="friend_report"){if(!$("#npanel").hidden)openBell();return}if(n.kind!=="trip_cancelled")await loadFriends();loadTrips();if(!$("#npanel").hidden)openBell()}).subscribe()}
 async function joinTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr)return;if(!ME)return askSignIn();
   const joining=!tr.going.includes("You");
   const{error}=joining?await sb.from("trip_members").insert({trip_id:id}):await sb.from("trip_members").delete().eq("trip_id",id).eq("user_id",ME.id);
@@ -2077,15 +2119,23 @@ async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");
 function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid)){toast("That trip isn't available");return}TRIP=id;markTripNotes(id);$("#tripBody").innerHTML=tripHTML(x);renderChat(x);if(ME&&x.hostId===ME.id)loadRemoved(id);
   if(!tdlg.open){if(tdlg.showModal)tdlg.showModal();else tdlg.setAttribute("open","")}
   try{history.replaceState(null,"","#trip="+id)}catch(e){}fillTripWx(x);syncChat(x)}
-function refreshTrip(){if(!tdlg.open||!TRIP)return;const x=S.trips.find(t=>t.id===TRIP);if(!x)return;const keep=$("#tripWx")?$("#tripWx").innerHTML:"",inp=$("#chatIn"),typing=inp&&document.activeElement===inp,pos=inp&&inp.selectionStart;
-  $("#tripBody").innerHTML=tripHTML(x);$("#tripWx").innerHTML=keep;$("#tripWx").hidden=!keep;renderChat(x);syncChat(x);
+function refreshTrip(){if(!tdlg.open||!TRIP)return;const x=S.trips.find(t=>t.id===TRIP);if(!x)return;const keep=$("#tripWx")?$("#tripWx").innerHTML:"",inp=$("#chatIn"),typing=inp&&document.activeElement===inp,pos=inp&&inp.selectionStart,ib=$("#invBox"),pk=ib&&!ib.hidden&&PK.trip===TRIP;
+  $("#tripBody").innerHTML=tripHTML(x);$("#tripWx").innerHTML=keep;$("#tripWx").hidden=!keep;renderChat(x);syncChat(x);if(pk&&canPick(x))pkMount($("#invBox"));
   const n=$("#chatIn");if(typing&&n){n.focus();n.setSelectionRange(pos,pos)}}
 tdlg.addEventListener("close",()=>{TRIP=null;dropChatSub();try{history.replaceState(null,"",location.href.split("#")[0])}catch(e){}});
 tdlg.addEventListener("submit",e=>{if(e.target.id==="chatForm"){e.preventDefault();sendChat()}});
 tdlg.addEventListener("change",async e=>{const cb=e.target.closest("[data-tvis]");if(!cb)return;const id=cb.dataset.tvis,vis=cb.value,x=S.trips.find(t=>t.id===id);cb.disabled=true;
   const q=sb.from("trips").update({visibility:vis}),{error}=await(x&&x.series?q.eq("series_id",x.series).gte("trip_date",ymd(today())):q.eq("id",id));cb.disabled=false;
   if(error){await loadTrips();return toast(sbError(error,"Couldn't change that. Try again."))}
-  toast(vis==="friends"?"Only friends can see this trip":vis==="private"?"Only you can see this trip":"Anyone signed in can see this trip");await loadTrips()});
+  toast(vis==="friends"?"Your friends can see this trip":vis==="invited"?"Only people you invite can see this trip":vis==="private"?"Only you can see this trip":"Anyone signed in can see this trip");await loadTrips()});
+tdlg.addEventListener("change",async e=>{const cb=e.target.closest("[data-tguest]");if(!cb)return;const id=cb.dataset.tguest,on=cb.checked,x=S.trips.find(t=>t.id===id);cb.disabled=true;
+  const q=sb.from("trips").update({guests_invite:on}),{error}=await(x&&x.series?q.eq("series_id",x.series).gte("trip_date",ymd(today())):q.eq("id",id));cb.disabled=false;
+  if(error){cb.checked=!on;return toast(sbError(error,"Couldn't change that. Try again."))}
+  toast(on?"The families going can invite their friends":"Only you can invite people now");await loadTrips()});
+/* "Can't make it": quiet, and Undo puts the invite back */
+tdlg.addEventListener("click",async e=>{const b=e.target.closest("[data-decline]");if(!b)return;const id=b.dataset.decline;b.disabled=true;
+  const{error}=await sb.rpc("decline_invite",{trip:id});b.disabled=false;if(error)return toast(sbError(error,"That didn't work. Try again."));
+  await loadTrips();loadNotifs();toast("Got it. It's off your list",async()=>{await sb.rpc("decline_invite",{trip:id,undo:true});await loadTrips()})});
 tdlg.addEventListener("click",e=>{const b=e.target.closest("[data-follow],[data-unfollow],[data-cancelseries]");if(!b)return;const d=b.dataset;
   if(d.follow)followSeries(d.follow);else if(d.unfollow)unfollowSeries(d.unfollow);else cancelSeries(d.cancelseries)});
 tdlg.addEventListener("input",e=>{if(e.target.id==="chatIn"&&TRIP)CHATDRAFT[TRIP]=e.target.value});
@@ -2118,10 +2168,10 @@ tdlg.addEventListener("click",async e=>{
 
 /* ---------- friends ---------- */
 async function loadFriends(){if(!sb||!ME)return;const me=ME.id;
-  const[r,c]=await Promise.all([sb.from("friendships").select("requester_id,addressee_id,status,rq:profiles!friendships_requester_id_fkey(display_name),ad:profiles!friendships_addressee_id_fkey(display_name)"),sb.rpc("my_friend_code")]);
+  const[r,c,m,d]=await Promise.all([sb.from("friendships").select("requester_id,addressee_id,status,created_at,rq:profiles!friendships_requester_id_fkey(display_name),ad:profiles!friendships_addressee_id_fkey(display_name)"),sb.rpc("my_friend_code"),sb.rpc("trip_mates"),sb.from("friend_messages").select("id").limit(1)]);
   if(!ME||ME.id!==me)return;
-  FR_OK=!r.error&&!c.error;MYCODE=FR_OK?c.data:"";FR=new Map();
-  if(FR_OK)r.data.forEach(f=>{const out=f.requester_id===me,id=out?f.addressee_id:f.requester_id,p=out?f.ad:f.rq;FR.set(id,{name:p&&p.display_name||"A family",st:f.status==="accepted"?"friend":out?"out":"in"})});
+  FR_OK=!r.error&&!c.error;MYCODE=FR_OK?c.data:"";FR=new Map();MATES=!m.error&&m.data||[];DM_OK=!d.error;
+  if(FR_OK)r.data.forEach(f=>{const out=f.requester_id===me,id=out?f.addressee_id:f.requester_id,p=out?f.ad:f.rq;FR.set(id,{name:p&&p.display_name||"A family",st:f.status==="accepted"?"friend":out?"out":"in",since:f.created_at})});
   renderAuthBtn();renderFriends();refreshTrip();render();loadGroups()}
 /* Friend groups (supabase/013_friend_groups.sql): private labels on your own friends list. If the table is missing, groups stay hidden. */
 async function loadGroups(){if(!sb||!ME)return;const me=ME.id,{data,error}=await sb.from("friend_groups").select("id,name,members").order("name");
@@ -2137,77 +2187,174 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-frname]");
 function frTag(id){if(!FR_OK||!ME||id===ME.id)return"";const st=(FR.get(id)||{}).st;
   return st==="friend"?`<span class="frs">· friend</span>`:st==="out"?`<span class="frs">· request sent</span>`:st==="in"?`<button type="button" class="link frb" data-fraccept="${id}">Accept friend</button>`:`<button type="button" class="link frb" data-fradd="${id}">Add friend</button>`}
 async function frAct(kind,id){if(!ME||!FR_OK)return;const f=FR.get(id),nm=f?f.name:"them";let r;
-  if(kind==="rm"&&!confirm(f&&f.st==="out"?"Cancel your friend request to "+nm+"?":"Remove "+nm+" from your friends? You'll stop seeing each other's friends-only trips."))return;
+  if(kind==="rm"||kind==="decline"){const before=new Map(FR),wf=FRVIEW,wd=DMVIEW;FR.delete(id);if(FRVIEW===id){FRVIEW=null;DMVIEW=null}renderFriends();refreshTrip();if(!$("#npanel").hidden)openBell();
+    undoable(kind==="decline"?"Okay. They aren't told":f&&f.st==="out"?"Request cancelled":nm+" removed. They aren't told",
+      async()=>{const r=await sb.from("friendships").delete().or(`and(requester_id.eq.${id},addressee_id.eq.${ME.id}),and(requester_id.eq.${ME.id},addressee_id.eq.${id})`);if(r.error)toast(sbError(r.error,"That didn't work. Try again."));await loadFriends();loadTrips();loadNotifs()},
+      ()=>{FR=before;FRVIEW=wf;DMVIEW=wd;renderFriends();refreshTrip()});return}
   if(kind==="add")r=await sb.from("friendships").insert({addressee_id:id});
-  else if(kind==="accept")r=await sb.from("friendships").update({status:"accepted"}).eq("requester_id",id).eq("addressee_id",ME.id);
-  else r=await sb.from("friendships").delete().or(`and(requester_id.eq.${id},addressee_id.eq.${ME.id}),and(requester_id.eq.${ME.id},addressee_id.eq.${id})`);
+  else r=await sb.from("friendships").update({status:"accepted"}).eq("requester_id",id).eq("addressee_id",ME.id);
   if(r.error)return toast(sbError(r.error,"That didn't work. Try again."));
-  if(kind==="rm"&&FRVIEW===id)FRVIEW=null;
-  toast(kind==="add"?"Friend request sent":kind==="accept"?"You and "+nm+" are now friends":kind==="decline"?"Request declined":f&&f.st==="out"?"Request cancelled":nm+" removed from your friends");
-  await loadFriends();if(kind!=="add")loadTrips();if(kind==="accept"||kind==="decline")await loadNotifs();if(!$("#npanel").hidden)openBell()}
+  toast(kind==="add"?"Friend request sent":"You and "+nm+" are now friends");
+  await loadFriends();if(kind!=="add")loadTrips();if(kind==="accept")await loadNotifs();if(!$("#npanel").hidden)openBell()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-fradd],[data-fraccept],[data-frdecline],[data-frrm],[data-frlink]");if(!b)return;e.preventDefault();const d=b.dataset;
   if(d.frlink!==undefined)shareFriendLink();else if(d.fradd)frAct("add",d.fradd);else if(d.fraccept)frAct("accept",d.fraccept);else if(d.frdecline)frAct("decline",d.frdecline);else frAct("rm",d.frrm)});
-/* in Account: requests waiting for you, your friends, requests you've sent, and your friend link */
-/* Friends (header button): requests waiting for you, your friends, requests you've sent, and your friend link.
-   Tapping a friend shows their upcoming trips: the ones they host or are going on that you can see. */
-const frdlg=$("#frd");let FRVIEW=null,FRQ="",FRRES=null,FRSEQ=0,FRT=0;
-/* Find friends: name (3+ letters, members who allow it) or an exact email address; the database returns at most 8 names */
+/* Friends (header button). One screen: search (your friends first, then members), requests, groups, your friends with their
+   next trip, families you've met on trips, and requests you've sent. A friend's page has their trips, one-tap invites, groups
+   and Message. No feed, no profiles, no friend counts for others to see. */
+const frdlg=$("#frd");let FRVIEW=null,DMVIEW=null,RPVIEW=false,FRQ="",FRRES=null,FRSEQ=0,FRT=0,MATES=[],DM_OK=false;
 const isEmail=q=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(q);
-function frResHTML(){const q=FRQ.trim();if(!q)return"";
-  if(q.includes("@")&&!isEmail(q))return`<p class="note">Keep typing their full email address. For privacy, email addresses are never suggested or shown.</p>`;
-  if(!q.includes("@")&&q.length<3)return`<p class="note">Type at least 3 letters of a name, or their full email address.</p>`;
-  if(FRRES===null)return`<p class="note">Searching…</p>`;
-  if(FRRES==="err")return`<p class="note">Search isn't available right now. Try again later, or share your friend link.</p>`;
-  if(!FRRES.length)return`<p class="note">${q.includes("@")?"No member signs in with that email address. Check the spelling, or ask which email they use for Free Afternoons.":"No members found by that name. Some members choose not to show up in searches; try their email address, or share your friend link."}</p>`;
-  return`<ul class="mlist">${FRRES.map(m=>{const st=(FR.get(m.id)||{}).st;return`<li><span class="mt"><b>${esc(m.display_name)}</b></span>${st==="friend"?`<span class="frs">Friends</span>`:st==="out"?`<span class="frs">Request sent</span>`:st==="in"?`<button type="button" class="btn sm sea" data-fraccept="${m.id}">Accept</button>`:`<button type="button" class="btn sm" data-fradd="${m.id}">Add friend</button>`}</li>`}).join("")}</ul>`}
+const dmUnread=()=>new Set(NOTIFS.filter(n=>n.kind==="friend_message"&&!n.read_at).map(n=>n.actor_id));
+const tripsWith=id=>upTrips().filter(x=>placeOf(x.pid)&&x.members&&x.members.some(m=>m.id===id));
+const shortDay=d=>DN[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate();
+function nextTripLine(id){const t=tripsWith(id)[0];if(!t)return"No trips coming up";return shortDay(parseYmd(t.date))+" · "+placeOf(t.pid).n}
+const frRow=(x,un)=>`<li><button type="button" class="mt" data-frview="${x.id}"><b>${esc(x.name)}</b><span${un&&un.has(x.id)?' class="new"':""}>${un&&un.has(x.id)?"New message":esc(nextTripLine(x.id))}</span></button><span aria-hidden="true" style="color:var(--mute)">›</span></li>`;
+function frResHTML(){const q=FRQ.trim();if(!q)return"";const ql=q.toLowerCase(),un=dmUnread();
+  const mine=[...FR].filter(([,x])=>x.st==="friend"&&x.name.toLowerCase().includes(ql)).map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name));
+  const fl=mine.length?`<h4>Your friends</h4><ul class="mlist">${mine.map(x=>frRow(x,un)).join("")}</ul>`:"";
+  let mem;
+  if(q.includes("@")&&!isEmail(q))mem=`<p class="note">Keep typing their full email address. For privacy, email addresses are never suggested or shown.</p>`;
+  else if(!q.includes("@")&&q.length<3)mem=mine.length?"":`<p class="note">Type at least 3 letters of a name, or their full email address.</p>`;
+  else if(FRRES===null)mem=`<p class="note">Searching…</p>`;
+  else if(FRRES==="err")mem=`<p class="note">Search isn't available right now. Try again later, or share your friend link.</p>`;
+  else{const res=FRRES.filter(m=>(FR.get(m.id)||{}).st!=="friend");
+    mem=res.length?`<h4>Members</h4><ul class="mlist">${res.map(m=>{const st=(FR.get(m.id)||{}).st;return`<li><span class="mt"><b>${esc(m.display_name)}</b></span>${st==="out"?`<span class="frs">Request sent</span>`:st==="in"?`<button type="button" class="btn sm sea" data-fraccept="${m.id}">Accept</button>`:`<button type="button" class="btn sm" data-fradd="${m.id}">Add friend</button>`}</li>`}).join("")}</ul>`
+      :mine.length?"":`<p class="note">${q.includes("@")?"No member signs in with that email address. Check the spelling, or ask which email they use for Free Afternoons.":"No members found by that name. Some members choose not to show up in searches; try their email address, or send your friend link."}</p>`}
+  return fl+mem}
 function frSearch(){const q=FRQ.trim(),seq=++FRSEQ;FRRES=null;
-  const done=()=>{const r=$("#frRes");if(r)r.innerHTML=frResHTML()};
+  const done=()=>{const r=$("#frRes"),rest=$("#frRest");if(r)r.innerHTML=frResHTML();if(rest)rest.hidden=!!q};
   if(!q||(q.includes("@")?!isEmail(q):q.length<3))return done();
   done();clearTimeout(FRT);FRT=setTimeout(async()=>{const{data,error}=await sb.rpc("find_members",{q});if(seq!==FRSEQ)return;FRRES=error?"err":data||[];done()},300)}
-frdlg.addEventListener("input",e=>{if(e.target.id==="frQ"){FRQ=e.target.value;frSearch()}});
-frdlg.addEventListener("keydown",e=>{if(e.target.id==="frQ"&&e.key==="Enter")e.preventDefault()});
-frdlg.addEventListener("close",()=>{FRQ="";FRRES=null});
-const tripsWith=id=>upTrips().filter(x=>placeOf(x.pid)&&x.members&&x.members.some(m=>m.id===id));
-function openFriends(id){if(!ME)return askSignIn("Sign in to see your friends.");FRVIEW=id||null;if(!frdlg.open){if(frdlg.showModal)frdlg.showModal();else frdlg.setAttribute("open","")}renderFriends();loadFriends()}
+frdlg.addEventListener("input",e=>{if(e.target.id==="frQ"){FRQ=e.target.value;frSearch()}else if(e.target.id==="dmIn"&&DMVIEW)DMDRAFT[DMVIEW]=e.target.value});
+frdlg.addEventListener("keydown",e=>{if(e.target.id==="frQ"&&e.key==="Enter")e.preventDefault();if(e.target.id==="dmIn"&&e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();sendDM()}});
+function openFriends(id,dm){if(!ME)return askSignIn("Sign in to see your friends.");FRVIEW=id||null;DMVIEW=null;RPVIEW=false;GRVIEW=null;if(!frdlg.open){if(frdlg.showModal)frdlg.showModal();else frdlg.setAttribute("open","")}
+  if(dm&&id)openDM(id);else renderFriends();loadFriends()}
 function renderFriends(){if(!frdlg.open)return;const box=$("#frBody"),qf=document.activeElement&&document.activeElement.id==="frQ";
   if(!FR_OK||!ME){box.innerHTML=`<p class="note">Friends couldn't load. Try again later.</p><div class="frfoot"><span></span><button class="btn" value="ok">Close</button></div>`;return}
-  const head=(title,back)=>`${back?`<button type="button" class="link frback" data-frlist="1">‹ All friends</button>`:""}<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="frTitle">${title}</h3><button class="btn" value="ok">Close</button></div>`;
+  const head=(title,back,attr)=>`${back?`<button type="button" class="link frback" ${attr||'data-frlist="1"'}>‹ ${back}</button>`:""}<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="frTitle">${title}</h3><button class="btn" value="ok">Close</button></div>`;
+  const fl=()=>[...FR].filter(([,x])=>x.st==="friend").map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name));
+  /* a moderator's list of reported private messages */
+  if(RPVIEW&&ORG){box.innerHTML=head("Reported messages","Friends")+(RPL===null?`<p class="note">Loading…</p>`:RPL==="err"?`<p class="note">These couldn't load. Try again later.</p>`:!RPL.length?`<p class="note">Nothing waiting. Thanks for keeping an eye out.</p>`:
+      `<p class="frnote">Only reported messages show here. Nothing else in a private chat is visible to moderators.</p><div style="display:grid;gap:8px">${RPL.map(m=>`<div class="rpitem"><span class="note">From ${esc(m.from)} to ${esc(m.to)} · ${ago(m.at)}</span><p>${esc(m.text)}</p><span class="note">Reported${m.why.length>1?" by "+m.why.length+" families":""}${m.why.filter(Boolean).map(r=>": "+esc(r)).join(";")}</span><div class="row2" style="margin-top:6px"><button type="button" class="btn sm" data-rpdel="${m.id}">Delete message</button><button type="button" class="link" data-rpclear="${m.id}">Clear report</button></div></div>`).join("")}</div>`);return}
+  RPVIEW=false;
+  /* chat with one friend */
+  if(DMVIEW&&isFriend(DMVIEW)){const nm=FR.get(DMVIEW).name;
+    box.innerHTML=head(esc(nm),esc(nm),`data-frview="${DMVIEW}"`)+`<div id="dmLog" role="log" aria-live="polite" style="margin-top:10px">${dmLogHTML(DMVIEW)}</div>
+      <div class="dmf"><textarea id="dmIn" rows="2" maxlength="1000" aria-label="Message ${esc(nm)}" placeholder="Message ${esc(nm)}…">${esc(DMDRAFT[DMVIEW]||"")}</textarea><button type="button" class="btn sea" data-dmsend="1">Send</button></div>
+      <p class="sample" style="margin:0 0 8px">Only the two of you can read this. Keep phone numbers and addresses private, and report anything that feels off.</p>
+      ${BLK_OK?`<div class="frfoot"><span></span><button type="button" class="link" data-dmblk="${DMVIEW}">Block ${esc(nm)}</button></div>`:""}`;
+    const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight;return}
+  DMVIEW=null;
   const f=FRVIEW&&FR.get(FRVIEW);
-  if(f&&f.st==="friend"){const list=tripsWith(FRVIEW);
-    box.innerHTML=head(esc(f.name),true)+`<h4>Upcoming trips (${list.length})</h4>
-      ${list.length?`<ul class="mlist">${list.map(x=>{const p=placeOf(x.pid),me=x.going.includes("You");return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${esc(p.t)}</span><span class="who">${x.hostId===FRVIEW?"They're hosting":x.host?"Hosted by "+esc(x.host):"They're going"} · ${x.n} going${me?" · you're in":""}${x.vis==="friends"?" · friends trip":""}</span></button></li>`}).join("")}</ul>`
-        :`<p class="note" style="margin:0">No upcoming trips right now. Find a place, choose <b>Plan a trip here</b>, then tap <b>Invite</b> on your trip to ask them along.</p>`}
-      <div class="frfoot"><span></span><button type="button" class="link" data-frrm="${FRVIEW}">Remove friend</button></div>`;return}
-  if(GRVIEW&&GR_OK){const g=GRVIEW==="new"?null:GR.find(x=>x.id===+GRVIEW),fl=[...FR].filter(([,x])=>x.st==="friend").map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name)),on=new Set(g?g.members:[]);
-    if(GRVIEW==="new"||g){box.innerHTML=head(g?"Edit group":"New group",true)+`<p class="note" style="margin:0 0 8px">Only you can see your groups. Use them to invite everyone in one tap when you plan a trip.</p>
-      <label class="grnm">Group name <input id="grName" maxlength="40" value="${esc(g?g.name:"")}" placeholder="Tuesday hikers" autocomplete="off"></label>
-      ${fl.length?`<div class="checks grchecks">${fl.map(x=>`<label><input type="checkbox" value="${x.id}"${on.has(x.id)?" checked":""}> ${esc(x.name)}</label>`).join("")}</div>`:`<p class="note">Add some friends first, then group them here.</p>`}
-      <div class="frfoot">${g?`<button type="button" class="link" data-grdel="${g.id}">Delete group</button>`:"<span></span>"}<button type="button" class="btn sm sea" data-grsave="${g?g.id:"new"}">Save group</button></div>`;return}
+  /* one friend */
+  if(f&&f.st==="friend"){const id=FRVIEW,list=tripsWith(id),un=dmUnread().has(id),sd=f.since?new Date(f.since):null;
+    const mine=upTrips().filter(x=>placeOf(x.pid)&&canPick(x)),stat=x=>x.members.some(m=>m.id===id)?"going":((x.inv||[]).find(i=>i.id===id)||{}).st==="declined"?"can't make it":(x.inv||[]).some(i=>i.id===id)?"invited":"";
+    box.innerHTML=head(esc(f.name),"Friends")+(sd?`<p class="frnote" style="margin-top:2px">Friends since ${MN[sd.getMonth()]} ${sd.getFullYear()}</p>`:"")+
+      (DM_OK?`<div class="frhead"><button type="button" class="btn sea" data-dmview="${id}">${un?"New message · Read":"Message"}</button></div>`:"")+
+      `<h4>Their upcoming trips you can see</h4>`+(list.length?`<ul class="mlist">${list.map(x=>{const p=placeOf(x.pid),me=x.going.includes("You");return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${esc(p.t)}</span><span class="who">${x.hostId===id?"They're hosting":x.host?"Hosted by "+esc(x.host):"They're going"} · ${x.n} going${me?" · you're in":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">Nothing coming up. Plan something and invite them.</p>`)+
+      `<h4>Invite them</h4><div class="frchips">${mine.map(x=>{const st=stat(x),p=placeOf(x.pid);return`<button type="button" class="chip" data-invone="${x.id}"${st?" disabled":""}>${esc(p.n.split(" ").slice(0,3).join(" "))} · ${esc(shortDay(parseYmd(x.date)))}${st?" · "+st:""}</button>`}).join("")}<button type="button" class="chip add" data-planwith="${id}">+ Plan a new trip</button></div>`+
+      (GR_OK?`<h4>Groups</h4>${GR.length?`<div class="frchips">${GR.map(g=>{const on=g.members.includes(id);return`<button type="button" class="chip${on?" on":""}" data-grtog="${g.id}" aria-pressed="${on}">${on?"✓ ":""}${esc(g.name)}</button>`}).join("")}</div><p class="frnote">Tap a group to add them or take them out. Only you see your groups.</p>`:`<p class="frnote">No groups yet. <button type="button" class="link" data-grview="new">Start one</button></p>`}`:"")+
+      `<div class="frfoot" style="margin-top:16px"><span class="note" style="margin:0">They aren't told if you remove them.</span><button type="button" class="link" data-frrm="${id}">Remove friend</button></div>`;return}
+  /* a group */
+  if(GRVIEW&&GR_OK){const g=GRVIEW==="new"?null:GR.find(x=>x.id===+GRVIEW),all=fl(),on=new Set(g?g.members:[]);
+    if(GRVIEW==="new"||g){const gt=g?upTrips().filter(x=>placeOf(x.pid)&&x.members.some(m=>on.has(m.id))):[],n=all.filter(x=>on.has(x.id)).length;
+      box.innerHTML=head(g?esc(g.name):"New group","Friends")+`<p class="frnote" style="margin-top:4px">Only you see this group. Nobody is told they're in it, and there's no group chat. It's a quick way to invite everyone at once.</p>
+      <label class="grnm">${g?"Name":"Name it"} <input id="grName" maxlength="40" value="${esc(g?g.name:"")}" placeholder="Tuesday hikers, cousins…" autocomplete="off"></label>
+      <h4 id="grN">Who's in${g?" · "+n:""}</h4>${all.length?`<div class="checks grchecks">${all.map(x=>`<label><input type="checkbox" value="${x.id}"${on.has(x.id)?" checked":""}> ${esc(x.name)}</label>`).join("")}</div>`:`<p class="note">Add some friends first, then group them here.</p>`}
+      <p class="frnote" style="margin-top:6px">Someone missing? <button type="button" class="link" data-frlink="1">Invite someone new</button> with your friend link. Once you're friends, add them here.</p>`+
+      (g?`<h4>Trips they're going on</h4>${gt.length?`<ul class="mlist">${gt.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None right now.</p>`}
+        <p style="margin:12px 0 0"><button type="button" class="btn pri" data-planwith="g${g.id}">Plan a trip with ${esc(g.name)}</button></p>
+        <div class="frfoot" style="margin-top:14px"><span></span><button type="button" class="link" data-grdel="${g.id}">Delete group</button></div>`
+       :`<div class="frfoot"><span></span><button type="button" class="btn sm sea" data-grsave="new">Save group</button></div>`);return}
     GRVIEW=null}
   FRVIEW=null;
-  const all=[...FR].map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name)),by=st=>all.filter(x=>x.st===st),inn=by("in"),fr=by("friend"),out=by("out");
-  const nTrips=id=>{const n=tripsWith(id).length;return n?n+" upcoming trip"+(n===1?"":"s"):"No upcoming trips"};
-  box.innerHTML=head("Friends"+(fr.length?" ("+fr.length+")":""))+
-    `<div class="frfind" role="search"><input type="search" id="frQ" aria-label="Find friends by name or email" placeholder="Find friends by name or email" autocomplete="off" enterkeyhint="search" value="${esc(FRQ)}"><div id="frRes" aria-live="polite">${frResHTML()}</div></div>`+
-    (inn.length?`<h4>Friend requests</h4><ul class="mlist">${inn.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>wants to be friends</span></span><span class="acts2"><button type="button" class="btn sm sea" data-fraccept="${x.id}">Accept</button><button type="button" class="link" data-frdecline="${x.id}">Decline</button></span></li>`).join("")}</ul>`:"")+
-    (fr.length?`${inn.length?"<h4>Your friends</h4>":""}<ul class="mlist">${fr.map(x=>`<li><button type="button" class="mt" data-frview="${x.id}"><b>${esc(x.name)}</b><span>${nTrips(x.id)}</span></button><span aria-hidden="true" style="color:var(--mute)">›</span></li>`).join("")}</ul>`
-      :`<p class="note" style="margin:0">Friends see each other's friends-only trips. Search above, send someone your friend link, or tap a name on a trip.</p>`)+
-    (GR_OK&&(fr.length>1||GR.length)?`<h4>Groups</h4>${GR.length?`<ul class="mlist">${GR.map(g=>{const n=grFriends(g).length;return`<li><button type="button" class="mt" data-grview="${g.id}"><b>${esc(g.name)}</b><span>${n} friend${n===1?"":"s"}</span></button><span aria-hidden="true" style="color:var(--mute)">›</span></li>`}).join("")}</ul>`:`<p class="note" style="margin:0 0 6px">Group friends you often go with, then invite them all at once.</p>`}<button type="button" class="btn sm" data-grview="new">New group</button>`:"")+
-    (out.length?`<h4>Requests you've sent</h4><ul class="mlist">${out.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>waiting for them to accept</span></span><button type="button" class="link rm" data-frrm="${x.id}">Cancel</button></li>`).join("")}</ul>`:"")+
-    `<div class="frfoot"><button type="button" class="btn sm" data-frlink="1">Share my friend link</button></div>`;
+  const all=[...FR].map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name)),by=st=>all.filter(x=>x.st===st),inn=by("in"),fr=by("friend"),out=by("out"),un=dmUnread();
+  box.innerHTML=head("Friends")+
+    `<div class="frfind" role="search"><input type="search" id="frQ" aria-label="Search your friends, or find a family" placeholder="Search your friends, or find a family" autocomplete="off" enterkeyhint="search" value="${esc(FRQ)}"><div id="frRes" aria-live="polite">${frResHTML()}</div></div><div id="frRest"${FRQ.trim()?" hidden":""}>`+
+    (inn.length?`<h4>Wants to be friends</h4><ul class="mlist">${inn.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>wants to be friends</span></span><span class="acts2"><button type="button" class="btn sm sea" data-fraccept="${x.id}">Accept</button><button type="button" class="link" data-frdecline="${x.id}">Not now</button></span></li>`).join("")}</ul>`:"")+
+    (GR_OK&&fr.length?`<h4>Groups</h4><p class="frnote">Private to you. Nobody is told they're in one.</p><div class="frchips">${GR.map(g=>`<button type="button" class="chip" data-grview="${g.id}">${esc(g.name)} · ${grFriends(g).length}</button>`).join("")}<button type="button" class="chip add" data-grview="new">+ New group</button></div>`:"")+
+    (fr.length?`<h4>Your friends · ${fr.length}</h4><ul class="mlist">${fr.map(x=>frRow(x,un)).join("")}</ul>`
+      :`<p class="note" style="margin:10px 0 0">Friends see each other's friends-only trips and can send each other a note. Search above, send your friend link, or tap a name on a trip.</p>`)+
+    (MATES.length?`<h4>Families you've met on trips</h4><p class="frnote">Only you see this. They won't know unless you add them.</p><ul class="mlist">${MATES.map(m=>`<li><span class="mt"><b>${esc(m.display_name)}</b><span>${esc(m.place_name)} · ${esc(shortDay(parseYmd(m.trip_date)))}</span></span><button type="button" class="btn sm" data-mateadd="${m.id}">Add</button><button type="button" class="x" data-matehide="${m.id}" aria-label="Hide ${esc(m.display_name)}" title="Hide">×</button></li>`).join("")}</ul>`:"")+
+    (out.length?`<h4>Waiting for them</h4><ul class="mlist">${out.map(x=>`<li><span class="mt"><b>${esc(x.name)}</b><span>request sent</span></span><button type="button" class="link rm" data-frrm="${x.id}">Cancel</button></li>`).join("")}</ul>`:"")+
+    `<div class="frcard"><b>Meeting a family at the park?</b><p>Send them your friend link. When they open it and sign in, you'll get a friend request to accept.</p><button type="button" class="btn sm sea" data-frlink="1">Send my friend link</button></div>`+
+    (ORG&&DM_OK?`<p class="frnote" style="margin-top:12px"><button type="button" class="link" data-rpview="1">Reported private messages</button> (moderators)</p>`:"")+`</div>`;
   if(qf){const i=$("#frQ");if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}}}
 $("#frBtn").addEventListener("click",()=>openFriends());
-frdlg.addEventListener("click",e=>{const v=e.target.closest("[data-frview],[data-frlist]");if(v){e.preventDefault();FRVIEW=v.dataset.frview||null;GRVIEW=null;renderFriends();frdlg.querySelector("button")?.focus();return}
+frdlg.addEventListener("click",e=>{const v=e.target.closest("[data-frview],[data-frlist]");if(v){e.preventDefault();FRVIEW=v.dataset.frview||null;GRVIEW=null;DMVIEW=null;RPVIEW=false;renderFriends();frdlg.querySelector("button")?.focus();return}
   if(e.target.closest("[data-trip]"))frdlg.close()},true);
-frdlg.addEventListener("close",()=>{FRVIEW=null;GRVIEW=null});
-frdlg.addEventListener("click",async e=>{const b=e.target.closest("[data-grview],[data-grsave],[data-grdel]");if(!b||!sb||!ME)return;e.preventDefault();const d=b.dataset;
+frdlg.addEventListener("close",()=>{FRVIEW=null;GRVIEW=null;DMVIEW=null;RPVIEW=false;FRQ="";FRRES=null;dropDMSub()});
+frdlg.addEventListener("click",async e=>{const b=e.target.closest("[data-grview],[data-grsave],[data-grdel],[data-grtog],[data-mateadd],[data-matehide],[data-invone],[data-planwith],[data-dmview],[data-dmsend],[data-dmdel],[data-dmrep],[data-dmblk],[data-dmretry],[data-rpview],[data-rpdel],[data-rpclear]");if(!b||!sb||!ME)return;e.preventDefault();const d=b.dataset;
   if(d.grview){GRVIEW=d.grview;renderFriends();const i=$("#grName");if(i&&d.grview==="new")i.focus();return}
-  if(d.grdel){const g=GR.find(x=>x.id===+d.grdel);if(!g||!confirm("Delete the group "+g.name+"? Your friends stay your friends."))return;
-    const r=await sb.from("friend_groups").delete().eq("id",g.id);if(r.error)return toast("Couldn't delete the group. Try again.");GRVIEW=null;toast("Group deleted");return loadGroups()}
+  if(d.dmview){openDM(d.dmview);return}
+  if(d.dmsend){sendDM();return}
+  if(d.dmretry){if(DMVIEW)loadDM(DMVIEW);return}
+  if(d.dmdel){const id=+d.dmdel,who=DMVIEW;if(!confirm("Delete this message? It's removed for both of you."))return;const{error}=await sb.from("friend_messages").delete().eq("id",id);
+    if(error)return toast(sbError(error,"Couldn't delete that message. Try again."));if(Array.isArray(DM[who]))DM[who]=DM[who].filter(m=>m.id!==id);renderDMLog();toast("Message deleted");return}
+  if(d.dmrep){const id=+d.dmrep,why=prompt("Report this message to the moderators?\n\nThey'll see this one message, nothing else from your chat. You can say what's wrong if you like.","");if(why===null)return;
+    b.disabled=true;const{error}=await sb.from("friend_message_reports").insert({message_id:id,reason:TXT.problem(why)?null:why.trim().slice(0,300)||null});
+    if(error&&error.code!=="23505"){b.disabled=false;return toast(sbError(error,"Couldn't send that report. Try again."))}
+    DMREP.add(id);renderDMLog();toast("Thanks. A moderator will take a look.");return}
+  if(d.dmblk){blockMember(d.dmblk,(FR.get(d.dmblk)||{}).name||"them");return}
+  if(d.rpview){RPVIEW=true;loadDMReports();renderFriends();return}
+  if(d.rpdel||d.rpclear){const id=+(d.rpdel||d.rpclear);if(d.rpdel&&!confirm("Delete this message for both families?"))return;b.disabled=true;
+    const{error}=d.rpdel?await sb.from("friend_messages").delete().eq("id",id):await sb.from("friend_message_reports").delete().eq("message_id",id);
+    if(error){b.disabled=false;return toast(sbError(error,"That didn't work. Try again."))}toast(d.rpdel?"Message deleted":"Report cleared");loadDMReports();return}
+  if(d.planwith){const ids=d.planwith[0]==="g"?(GR.find(g=>"g"+g.id===d.planwith)||{members:[]}).members.filter(isFriend):[d.planwith];frdlg.close();openPlan("",ids);return}
+  if(d.invone){const x=S.trips.find(t=>t.id===d.invone),id=FRVIEW;if(!x||!id)return;b.disabled=true;const{data:n,error}=await sb.rpc("invite_friends",{trip:x.id,friends:[id]});
+    if(error){b.disabled=false;return toast(sbError(error,"That invite didn't send. Try again."))}
+    toast(n?"Invited "+FR.get(id).name+" to "+placeOf(x.pid).n:"They've already been invited");await loadTrips();renderFriends();return}
+  if(d.grtog){const g=GR.find(x=>x.id===+d.grtog),id=FRVIEW;if(!g||!id)return;const old=g.members.slice(),has=old.includes(id),members=has?old.filter(m=>m!==id):[...old,id];
+    const r=await sb.from("friend_groups").update({members}).eq("id",g.id);if(r.error)return toast("Couldn't change the group. Try again.");g.members=members;renderFriends();
+    toast((has?"Taken out of ":"Added to ")+g.name,async()=>{await sb.from("friend_groups").update({members:old}).eq("id",g.id);g.members=old;renderFriends();loadGroups()});return}
+  if(d.mateadd){const m=MATES.find(x=>x.id===d.mateadd);if(!m)return;MATES=MATES.filter(x=>x!==m);renderFriends();
+    undoable("Request sent to "+m.display_name,async()=>{const r=await sb.from("friendships").insert({addressee_id:m.id});if(r.error)toast(sbError(r.error,"That request didn't send. Try again."));await loadFriends()},()=>{MATES.push(m);renderFriends()});return}
+  if(d.matehide){const m=MATES.find(x=>x.id===d.matehide);if(!m)return;const{error}=await sb.rpc("hide_suggestion",{other:m.id});if(error)return toast(sbError(error,"That didn't work. Try again."));
+    MATES=MATES.filter(x=>x!==m);renderFriends();toast("Hidden. They won't show here again",async()=>{await sb.rpc("hide_suggestion",{other:m.id,hide:false});loadFriends()});return}
+  if(d.grdel){const g=GR.find(x=>x.id===+d.grdel);if(!g)return;const i=GR.indexOf(g);GR.splice(i,1);GRVIEW=null;renderFriends();
+    undoable("Group deleted. Your friends stay friends",async()=>{const r=await sb.from("friend_groups").delete().eq("id",g.id);if(r.error)toast("Couldn't delete the group. Try again.");loadGroups()},()=>{GR.splice(i,0,g);renderFriends()});return}
   const name=($("#grName").value||"").trim(),members=[...frdlg.querySelectorAll(".grchecks input:checked")].map(i=>i.value);
   if(!name){$("#grName").focus();return toast("Give the group a name")}if(!members.length)return toast("Tick at least one friend");if(!TXT.ok($("#grName")))return;
-  b.disabled=true;const r=d.grsave==="new"?await sb.from("friend_groups").insert({name,members}):await sb.from("friend_groups").update({name,members}).eq("id",+d.grsave);b.disabled=false;
-  if(TXT.refused($("#grName"),r.error))return;if(r.error)return toast(/30 groups/.test(r.error.message)?"You can have up to 30 groups.":"Couldn't save the group. Try again.");GRVIEW=null;toast("Group saved");loadGroups()});
+  b.disabled=true;const r=await sb.from("friend_groups").insert({name,members}).select("id").single();b.disabled=false;
+  if(TXT.refused($("#grName"),r.error))return;if(r.error)return toast(/30 groups/.test(r.error.message)?"You can have up to 30 groups.":"Couldn't save the group. Try again.");GRVIEW=String(r.data.id);toast("Group saved");loadGroups()});
+/* an existing group saves as you tick, and its name when you leave the box */
+frdlg.addEventListener("change",async e=>{const t=e.target;if(!GRVIEW||GRVIEW==="new"||!sb)return;const g=GR.find(x=>x.id===+GRVIEW);if(!g)return;
+  if(t.closest(".grchecks")){const members=[...frdlg.querySelectorAll(".grchecks input:checked")].map(i=>i.value);if(!members.length){t.checked=true;return toast("A group needs at least one friend. Delete it instead")}
+    const r=await sb.from("friend_groups").update({members}).eq("id",g.id);if(r.error){t.checked=!t.checked;return toast("Couldn't change the group. Try again.")}g.members=members;const h=$("#grN");if(h)h.textContent="Who's in · "+members.length;return}
+  if(t.id==="grName"){const name=t.value.trim();if(!name||name===g.name){t.value=g.name;return}if(!TXT.ok(t))return;const r=await sb.from("friend_groups").update({name}).eq("id",g.id);
+    if(TXT.refused(t,r.error))return;if(r.error)return toast("Couldn't rename the group. Try again.");g.name=name;$("#frTitle").textContent=name;toast("Renamed")}});
+
+/* ---------- friend chat (update 28): two friends, text only. Same word and link filter, report and block as trip chat ---------- */
+let DMSUB=null,DMSENDING=false,RPL=null;const DM={},DMDRAFT={},DMREP=new Set();
+function openDM(id){if(!DM_OK||!isFriend(id))return renderFriends();FRVIEW=id;DMVIEW=id;GRVIEW=null;RPVIEW=false;DM[id]=undefined;renderFriends();dmSub();loadDM(id);const i=$("#dmIn");if(i&&!touchDevice())i.focus()}
+function dmLogHTML(id){const l=DM[id];if(l==="err")return`<p class="chatnone">Messages couldn't load. <button type="button" class="link" data-dmretry="1">Try again</button></p>`;
+  if(!l)return`<p class="chatnone">Loading messages…</p>`;
+  if(!l.length)return`<p class="chatnone">No messages yet. Say hello, or float an idea for an adventure.</p>`;
+  const nm=(FR.get(id)||{}).name||"A family";
+  return`<ul class="chatlog" tabindex="0" aria-label="Messages with ${esc(nm)}">${l.map(m=>{const mine=m.uid===ME.id,name=mine?"You":nm;return`<li class="cm${mine?" me":""}">${av(name)}<div><div class="bub">${esc(m.text)}</div><div class="meta"><span>${esc(name)} · ${ago(m.at)}</span>${mine?`<button type="button" class="link" data-dmdel="${m.id}" aria-label="Delete this message">Delete</button>`:DMREP.has(m.id)?`<span>Reported</span>`:`<button type="button" class="link" data-dmrep="${m.id}" aria-label="Report this message">Report</button>`}</div></div></li>`}).join("")}</ul>`}
+function renderDMLog(){const box=$("#dmLog");if(!box||!DMVIEW)return;box.innerHTML=dmLogHTML(DMVIEW);const l=box.querySelector(".chatlog");if(l)l.scrollTop=l.scrollHeight}
+async function loadDM(id){const me=ME.id,{data,error}=await sb.from("friend_messages").select("id,sender_id,body,created_at").or(`and(sender_id.eq.${me},recipient_id.eq.${id}),and(sender_id.eq.${id},recipient_id.eq.${me})`).order("created_at",{ascending:false}).limit(200);
+  if(!ME||ME.id!==me)return;DM[id]=error?"err":data.reverse().map(m=>({id:m.id,uid:m.sender_id,text:m.body,at:Date.parse(m.created_at)}));if(DMVIEW===id){renderDMLog();markDMRead(id)}}
+function addDM(id,m){const l=DM[id];if(!Array.isArray(l)||l.some(c=>c.id===m.id))return;l.push({id:m.id,uid:m.sender_id,text:m.body,at:Date.parse(m.created_at)});if(DMVIEW===id){renderDMLog();if(m.sender_id===id)markDMRead(id)}}
+function dmSub(){if(DMSUB||!sb||!ME)return;const me=ME.id;
+  DMSUB=sb.channel("dm-"+me)
+    .on("postgres_changes",{event:"INSERT",schema:"public",table:"friend_messages",filter:"recipient_id=eq."+me},p=>addDM(p.new.sender_id,p.new))
+    .on("postgres_changes",{event:"DELETE",schema:"public",table:"friend_messages"},p=>{for(const k in DM){const l=DM[k];if(Array.isArray(l)&&l.some(c=>c.id===p.old.id)){DM[k]=l.filter(c=>c.id!==p.old.id);if(DMVIEW===k)renderDMLog()}}})
+    .subscribe()}
+function dropDMSub(){if(DMSUB&&sb)sb.removeChannel(DMSUB);DMSUB=null}
+async function markDMRead(id){const un=NOTIFS.filter(n=>n.kind==="friend_message"&&n.actor_id===id&&!n.read_at);if(!un.length||!sb)return;
+  const at=new Date().toISOString(),{error}=await sb.from("notifications").update({read_at:at}).in("id",un.map(n=>n.id));if(!error){un.forEach(n=>{n.read_at=at});renderBell()}}
+async function sendDM(){const id=DMVIEW,inp=$("#dmIn");if(DMSENDING||!id||!inp)return;const v=inp.value.trim();if(!v)return;if(!TXT.ok(inp))return;if(!await agreeFirst())return;
+  DMSENDING=true;const{data,error}=await sb.from("friend_messages").insert({recipient_id:id,body:v}).select("id,sender_id,body,created_at").single();DMSENDING=false;
+  if(TXT.refused($("#dmIn"),error))return;if(error)return toast(sbError(error,"Your message didn't send. Try again."));
+  delete DMDRAFT[id];const n=$("#dmIn");if(n){n.value="";n.focus()}addDM(id,data)}
+async function loadDMReports(){RPL=null;const{data,error}=await sb.from("friend_messages").select("id,body,created_at,s:profiles!friend_messages_sender_id_fkey(display_name),r:profiles!friend_messages_recipient_id_fkey(display_name),friend_message_reports!inner(reason)").order("created_at",{ascending:false}).limit(50);
+  RPL=error?"err":data.map(m=>({id:m.id,text:m.body,at:Date.parse(m.created_at),from:m.s&&m.s.display_name||"A family",to:m.r&&m.r.display_name||"A family",why:(m.friend_message_reports||[]).map(x=>x.reason||"")}));if(RPVIEW)renderFriends()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dmopen],[data-rpopen]");if(!b)return;e.preventDefault();closeBell();
+  if(b.dataset.dmopen)openFriends(b.dataset.dmopen,true);else if(ORG){openFriends();RPVIEW=true;loadDMReports();renderFriends()}});
+/* a phone notification for a message opens #chat=<friend> */
+function chatFromHash(){const m=location.hash.match(/^#chat=([\w-]+)$/);if(!m||!AUTH_READY)return;if(!ME)return askSignIn("Sign in to read your messages.",chatFromHash);
+  try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}openFriends(m[1],true)}
+window.addEventListener("hashchange",chatFromHash);
 const siteURL=()=>location.origin+location.pathname;
 const touchDevice=()=>matchMedia("(pointer:coarse)").matches;
 async function shareLink(subject,text,url,copied){
@@ -2239,7 +2386,9 @@ window.addEventListener("hashchange",friendFromHash);
 
 /* ---------- invite people to a trip ---------- */
 /* open trips: anyone can share them. Friends trips: only the host, because the link also makes the guest the host's friend */
-const canInvite=x=>!!ME&&x.vis!=="private"&&(x.vis==="all"||(x.hostId===ME.id&&!!MYCODE));
+const canInvite=x=>!!ME&&(x.vis==="all"||(x.vis==="friends"&&x.hostId===ME.id&&!!MYCODE));
+/* inviting friends on the site: anyone going on an open trip, the host, or the families going when the host allows it */
+const canPick=x=>!!ME&&FR_OK&&x.going.includes("You")&&x.vis!=="private"&&x.date>=ymd(today())&&(x.hostId===ME.id||x.vis==="all"||(INV_OK&&x.guests)||(!INV_OK&&x.vis!=="friends"));
 function tripMsg(x){const p=placeOf(x.pid),d=parseYmd(x.date);
   return{subject:"Join us at "+p.n+" on "+DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate(),text:"Join us at "+p.n+" ("+p.t+") on "+DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()+(x.end?" from "+fmtT(x.time)+" to "+fmtT(x.end):" at "+fmtT(x.time))+". Details and who's going:",
     url:siteURL()+"#trip="+x.id+(x.vis==="friends"?"&fr="+MYCODE:"")}}
@@ -2247,28 +2396,43 @@ function copyInvite(id){const x=S.trips.find(t=>t.id===id);if(!x)return;const m=
 function shareTrip(x){const m=tripMsg(x);shareLink(m.subject,m.text,m.url,"Invite link copied. Paste it into a text or email.")}
 /* the share box on a trip you're in or hosting: text and email are one tap */
 function shareBox(x,mini){const m=tripMsg(x),fr=invitable(x).length,tc=touchDevice();
-  return`<div class="tshare${mini?" mini":""}"><b>Bring friends along</b><p>Send this trip by ${tc?"text or ":""}email. They'll see the details and can join.</p><div class="row2">${tc?`<a class="btn sm sea" href="sms:?&body=${encodeURIComponent(m.text+" "+m.url)}">Text it</a>`:""}<a class="btn sm${tc?"":" sea"}" href="https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}" target="_blank" rel="noopener">Gmail</a><a class="btn sm" href="mailto:?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}">Other email</a><button type="button" class="btn sm" data-invcopy="${x.id}">Copy link</button>${fr?`<button type="button" class="btn sm" data-invite="${x.id}">Invite friends here</button>`:""}</div></div>`}
+  return`<div class="tshare${mini?" mini":""}"><b>Bring friends along</b><p>Send this trip by ${tc?"text or ":""}email. They'll see the details and can join.</p><div class="row2">${tc?`<a class="btn sm sea" href="sms:?&body=${encodeURIComponent(m.text+" "+m.url)}">Text it</a>`:""}<a class="btn sm${tc?"":" sea"}" href="https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}" target="_blank" rel="noopener">Gmail</a><a class="btn sm" href="mailto:?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}">Other email</a><button type="button" class="btn sm" data-invcopy="${x.id}">Copy link</button>${fr&&!mini?`<button type="button" class="btn sm" data-invite="${x.id}">Invite friends here</button>`:""}</div></div>`}
 /* friends who could be invited on the site: not already going; on a friends trip only the host invites */
-function invitable(x){if(!FR_OK||!x.going.includes("You")||x.vis==="private")return[];if(x.vis==="friends"&&x.hostId!==ME.id)return[];
-  const going=new Set(x.members.map(m=>m.id));return[...FR].filter(([id,f])=>f.st==="friend"&&!going.has(id)).map(([id,f])=>({id,name:f.name})).sort((a,b)=>a.name.localeCompare(b.name))}
+function invitable(x){if(!canPick(x))return[];const was=PK.trip;PK.trip=x.id;const l=myFriends().filter(id=>!pkStat(id));PK.trip=was;return l}
+/* One picker for a trip and for Plan. Group chips pick everyone in them (half-filled when some are picked);
+   friends already going, invited, or who can't make it are greyed out with their status, so nobody is asked twice. */
+const PK={on:new Set(),q:"",trip:null,box:null};
+function pkStat(id){const x=PK.trip&&S.trips.find(t=>t.id===PK.trip);if(!x)return"";if(x.members.some(m=>m.id===id))return"going";const i=(x.inv||[]).find(v=>v.id===id);return i?(i.st==="declined"?"can't make it":"invited"):""}
+function pkState(ids){const f=ids.filter(id=>isFriend(id)&&!pkStat(id));if(!f.length)return"dis";const n=f.filter(i=>PK.on.has(i)).length;return n===f.length?"on":n?"half":""}
+function pkListHTML(){const q=PK.q.trim().toLowerCase(),all=myFriends(),fr=all.map(id=>({id,name:FR.get(id).name,st:pkStat(id)})).filter(f=>!q||f.name.toLowerCase().includes(q)).sort((a,b)=>!!a.st-!!b.st||a.name.localeCompare(b.name));
+  const gs=GR_OK?GR.filter(g=>grFriends(g).length):[],al=pkState(all),chip=(st,attr,label)=>`<button type="button" class="chip ${st}" ${attr}${st==="dis"?" disabled":""} aria-pressed="${st==="on"}">${st==="on"?"✓ ":""}${label}</button>`;
+  return(q?"":`<div class="pkchips">${gs.map(g=>chip(pkState(g.members),`data-pkg="${g.id}"`,esc(g.name))).join("")}${all.length>1?chip(al,'data-pkall="1"',"All friends"):""}</div>`)+
+    `<ul class="pklist">${fr.map(f=>f.st?`<li class="dis"><span class="mt"><b>${esc(f.name)}</b><span>${f.st}</span></span></li>`:`<li><label><input type="checkbox" value="${f.id}"${PK.on.has(f.id)?" checked":""}><span class="mt"><b>${esc(f.name)}</b></span></label></li>`).join("")||`<li class="dis">No friend by that name.</li>`}</ul>`}
+function pkMount(box){PK.box=box;const t=PK.trip,many=myFriends().length>6,x=t&&S.trips.find(y=>y.id===t);
+  box.innerHTML=`<div class="pkhead"><b style="font-size:14px">${t?"Invite friends":"Invite now"}</b>${many?`<input type="search" class="pkq" placeholder="Search your friends" aria-label="Search your friends" autocomplete="off" value="${esc(PK.q)}">`:""}</div><div class="pkbody">${pkListHTML()}</div>`+
+    (t?`<div class="row2"><button type="button" class="btn sm sea" data-pksend="${t}">Pick who to invite</button><button type="button" class="link" data-pkclose="1">Cancel</button></div>
+      <p class="note" style="margin:6px 0 0">${x&&canInvite(x)?"Not a member yet? Text or email them the trip below.":`Not a member yet? <button type="button" class="link" data-frlink="1">Send them your friend link</button>. Once you're friends, invite them here.`}</p>`
+      :`<p class="note" style="margin:4px 0 0" id="pkSum"></p>`);
+  box.hidden=false;pkSync()}
+function pkSync(){const b=PK.box;if(!b)return;const n=PK.on.size,s=b.querySelector("[data-pksend]");if(s){s.disabled=!n;s.textContent=n?"Invite "+n+(n===1?" family":" families"):"Pick who to invite"}
+  const sum=b.querySelector("#pkSum");if(sum)sum.textContent=n?n+" picked. They'll get an invite when you post.":"Nobody picked yet. You can invite people later too."}
+function pkRedraw(){if(!PK.box)return;PK.box.querySelector(".pkbody").innerHTML=pkListHTML();pkSync();if(PK.box.id==="plWho"&&PK.on.size&&!planVis()&&INV_OK){const r=document.querySelector('input[name="plvis"][value="invited"]');if(r){r.checked=true;authMsg("#plVisErr","")}}}
+document.addEventListener("input",e=>{if(e.target.classList.contains("pkq")&&PK.box&&PK.box.contains(e.target)){PK.q=e.target.value;pkRedraw()}});
+document.addEventListener("change",e=>{const c=e.target;if(!PK.box||!PK.box.contains(c)||c.type!=="checkbox")return;c.checked?PK.on.add(c.value):PK.on.delete(c.value);pkRedraw()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-pkg],[data-pkall],[data-pksend],[data-pkclose]");if(!b||!PK.box||!PK.box.contains(b))return;e.preventDefault();const d=b.dataset;
+  if(d.pkclose){PK.box.hidden=true;PK.on.clear();return}
+  if(d.pksend){sendInvites(d.pksend);return}
+  const ids=(d.pkall?myFriends():(GR.find(g=>String(g.id)===d.pkg)||{members:[]}).members).filter(id=>isFriend(id)&&!pkStat(id)),all=ids.every(i=>PK.on.has(i));ids.forEach(i=>all?PK.on.delete(i):PK.on.add(i));pkRedraw()});
 function openInvite(id){const x=S.trips.find(t=>t.id===id),box=$("#invBox");if(!x||!box)return;
-  const fr=invitable(x);if(!fr.length){shareTrip(x);return}
-  if(!box.hidden){box.hidden=true;return}
-  const ok=new Set(fr.map(f=>f.id)),gs=GR_OK?GR.map(g=>({g,ids:g.members.filter(i=>ok.has(i))})).filter(x=>x.ids.length):[];
-  box.innerHTML=`<b style="font-size:14px">Invite friends</b>${gs.length?`<div class="invgr">${gs.map(x=>`<label class="invall"><input type="checkbox" data-invgrp="${x.ids.join(",")}"> ${esc(x.g.name)} (${x.ids.length})</label>`).join("")}</div>`:""}${fr.length>1?`<label class="invall"><input type="checkbox" data-invall="1"> All my friends (${fr.length})</label>`:""}<div class="checks">${fr.map(f=>`<label><input type="checkbox" value="${f.id}"> ${esc(f.name)}</label>`).join("")}</div>
-    <div class="row2"><button type="button" class="btn sm sea" data-invsend="${x.id}">Send invites</button><button type="button" class="link" data-invlink="${x.id}">Or share a link</button></div>
-    <p class="note" style="margin:6px 0 0">They'll see your invite in their notifications here.</p>`;box.hidden=false}
-async function sendInvites(id){const box=$("#invBox"),ids=[...box.querySelectorAll("input:checked")].map(i=>i.value);if(!ids.length)return toast("Tick the friends to invite");
+  if(!canPick(x)||!myFriends().length){if(canInvite(x))shareTrip(x);else toast("Add some friends first, then invite them here");return}
+  if(!box.hidden&&PK.trip===id){box.hidden=true;return}
+  PK.on=new Set();PK.q="";PK.trip=id;pkMount(box);box.scrollIntoView({block:"nearest",behavior:"smooth"})}
+async function sendInvites(id){const ids=[...PK.on];if(!ids.length)return toast("Pick who to invite");
   const{data:n,error}=await sb.rpc("invite_friends",{trip:id,friends:ids});
   if(error)return toast(sbError(error,"Invites didn't send. Try again."));
-  box.hidden=true;toast(n?"Invited "+n+(n===1?" friend":" friends"):"They've already been invited")}
-tdlg.addEventListener("change",e=>{const box=$("#invBox");if(!box||!box.contains(e.target))return;const all=box.querySelector("[data-invall]"),cs=[...box.querySelectorAll(".checks input")],t=e.target;
-  if(t.dataset.invgrp){const ids=new Set(t.dataset.invgrp.split(","));cs.forEach(c=>{if(ids.has(c.value))c.checked=t.checked})}
-  else if(all&&t===all)cs.forEach(c=>c.checked=all.checked);
-  if(all){all.checked=cs.every(c=>c.checked);all.indeterminate=!all.checked&&cs.some(c=>c.checked)}
-  box.querySelectorAll("[data-invgrp]").forEach(g=>{const ids=g.dataset.invgrp.split(","),on=cs.filter(c=>ids.includes(c.value)&&c.checked).length;g.checked=on===ids.length;g.indeterminate=on>0&&on<ids.length})});
-tdlg.addEventListener("click",e=>{const b=e.target.closest("[data-invite],[data-invsend],[data-invlink],[data-invcopy]");if(!b)return;const d=b.dataset;if(d.invcopy){copyInvite(d.invcopy);return}
-  if(d.invite)openInvite(d.invite);else if(d.invsend)sendInvites(d.invsend);else{const x=S.trips.find(t=>t.id===d.invlink);if(x)shareTrip(x)}});
+  PK.on.clear();if(PK.box)PK.box.hidden=true;toast(n?"Invited "+n+(n===1?" family":" families"):"They've already been invited");await loadTrips()}
+tdlg.addEventListener("click",e=>{const b=e.target.closest("[data-invite],[data-invlink],[data-invcopy]");if(!b)return;const d=b.dataset;if(d.invcopy){copyInvite(d.invcopy);return}
+  if(d.invite)openInvite(d.invite);else{const x=S.trips.find(t=>t.id===d.invlink);if(x)shareTrip(x)}});
 
 /* ---------- sign in with an emailed code ---------- */
 const adlg=$("#auth");let AUTHEMAIL="";
@@ -2337,16 +2501,16 @@ $("#auBlk").addEventListener("click",async e=>{const b=e.target.closest("[data-u
   BLOCKS.delete(b.dataset.unblock);toast(b.dataset.nm+" is unblocked");renderBlocked();if(TRIP)loadChat(TRIP)});
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
   if(AUTH_READY&&uid===(ME&&ME.id))return;
-  if(!uid){ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
+  if(!uid){ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();DMREP.clear();MATES=[];TINV={};MYINV=new Map();if(frdlg.open)frdlg.close();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
   const{data}=await sb.from("profiles").select("display_name").eq("id",uid).maybeSingle();
   ME={id:uid,email:session.user.email,name:data&&data.display_name||"New family",terms:(session.user.user_metadata||{}).terms||""};AUTH_READY=true;renderAuthBtn();
   if(adlg.open)adlg.close();
   await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait()]);loadNotifs();subNotifs();
   const fromG=takeGoogle();if(fromG){sb.auth.updateUser({data:{adult_confirmed:true}}).catch(()=>{});
-    if(/^#(trip|friend)=/.test(fromG.hash)&&!location.hash)history.replaceState(null,"",fromG.hash);
+    if(/^#(trip|friend|chat)=/.test(fromG.hash)&&!location.hash)history.replaceState(null,"",fromG.hash);
     if(ME.name!=="New family")toast("You're signed in")}
   if(ME.name==="New family")openAccount(true);else runAfterSignIn();
-  tripFromHash();friendFromHash()}
+  tripFromHash();friendFromHash();chatFromHash()}
 
 /* ---------- sign in with Google ---------- */
 /* The button only appears once Google is switched on in Supabase, so it can never lead to an error page. */
@@ -2423,14 +2587,22 @@ function renderCal(){
 
 function renderSocial(){renderSoon();renderCal()}
 
-let toastT;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("on"),2600)}
+/* toast(m), or toast(m,undo) with an Undo button for 5 seconds. undoable() shows a change at once but tells the database
+   only when the toast ends (or the page closes), so Undo can still take it back. */
+let toastT,toastU=null,LATER=null;
+function flushUndo(){const f=LATER;LATER=null;if(f)f()}
+function toast(m,undo){const t=$("#toast");flushUndo();t.textContent=m;toastU=typeof undo==="function"?undo:null;t.classList.toggle("u",!!toastU);
+  if(toastU){const b=document.createElement("button");b.type="button";b.className="tundo";b.textContent="Undo";b.onclick=()=>{const u=toastU;toastU=null;LATER=null;t.classList.remove("on","u");if(u)u()};t.append(b)}
+  t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove("on","u");toastU=null;flushUndo()},toastU?5000:2600)}
+function undoable(m,commit,restore){toast(m,restore);LATER=commit}
+addEventListener("pagehide",flushUndo);
 /* the phone tabs: Places and Events are both the list column, Trips is the trips column */
 function syncTabs(){const t=document.body.dataset.tab||"places";document.querySelectorAll("[data-tabbtn]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tabbtn===t&&(!b.dataset.tview||b.dataset.tview===VIEW))))}
 function setTab(t){document.body.dataset.tab=t;syncTabs();if(t==="places"&&F.map)drawMap();syncFbar()}
 
 /* ---------- plan dialog ---------- */
 const dlg=$("#plan");
-$("#plPlace").innerHTML=PLACES.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<option value="${p.id}">${esc(p.n)} (${esc(p.t)})</option>`).join("");
+$("#plPlace").innerHTML='<option value="">Choose a place…</option>'+PLACES.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<option value="${p.id}">${esc(p.n)} (${esc(p.t)})</option>`).join("");
 /* ---------- repeating trips: each date is its own trip, tied by series_id; the host's visits add dates as old ones pass ---------- */
 const ORD=["1st","2nd","3rd","4th","last"],REP_AHEAD={weekly:8,biweekly:6,monthly:6};
 const nthOf=d=>Math.min(5,Math.ceil(d.getDate()/7));
@@ -2465,15 +2637,14 @@ async function cancelSeries(sid){if(!ME)return;const t0=ymd(today()),l=S.trips.f
   if(!confirm("Cancel all "+l.length+" upcoming dates? Families going will be notified, and the chats will be deleted. This can't be undone."))return;
   const{error}=await sb.from("trips").delete().in("id",l.map(x=>x.id));if(error)return toast(sbError(error,"Couldn't cancel them. Try again."));
   tdlg.close();await loadTrips();toast("All upcoming dates cancelled")}
-/* "Just my friends": invite everyone, or one or more groups, as the trip posts */
+/* Invite now: the shared picker, for any trip that isn't just your family. Picking someone first chooses "Only people I invite". */
 const myFriends=()=>[...FR].filter(([id,f])=>f.st==="friend").map(([id])=>id);
-function renderPlanWho(){const w=$("#plWho"),fr=myFriends();if(!w)return;if(!FR_OK||planVis()!=="friends"||!fr.length){w.hidden=true;w.innerHTML="";return}
-  const ok=new Set(fr),gs=GR_OK?GR.map(g=>({g,n:g.members.filter(i=>ok.has(i)).length})).filter(x=>x.n):[];
-  w.innerHTML=`<b>Invite them now?</b><div class="checks"><label><input type="checkbox" data-whoall checked> All my friends (${fr.length})</label>${gs.map(x=>`<label><input type="checkbox" value="${x.g.id}" disabled> ${esc(x.g.name)} (${x.n})</label>`).join("")}</div><p class="note">${gs.length?"Untick “All my friends” to pick groups. ":""}Leave it all unticked to invite people later.</p>`;w.hidden=false}
-function planWhoIds(){const w=$("#plWho");if(!w||w.hidden)return[];const fr=myFriends();if(w.querySelector("[data-whoall]").checked)return fr;
-  const ok=new Set(fr),pick=new Set();w.querySelectorAll(".checks input[value]:checked").forEach(c=>{const g=GR.find(x=>x.id===c.value);if(g)g.members.forEach(i=>{if(ok.has(i))pick.add(i)})});return[...pick]}
-$("#planForm").addEventListener("change",e=>{if(e.target.name==="plvis"){renderPlanWho();return}
-  if(e.target.matches("[data-whoall]")){$("#plWho").querySelectorAll(".checks input[value]").forEach(c=>{c.disabled=e.target.checked;if(e.target.checked)c.checked=false})}});
+function renderPlanWho(){const w=$("#plWho"),v=planVis();if(!w)return;
+  if(!FR_OK||!myFriends().length||v==="private"||(!INV_OK&&v!=="friends")){w.hidden=true;w.innerHTML="";if(PK.box===w){PK.box=null;PK.on.clear()}return}
+  if(PK.box===w&&w.querySelector(".pkbody")){w.hidden=false;return}
+  w.innerHTML=`<button type="button" class="btn sm" data-plpick="1">Pick friends or a group to invite</button>`;w.hidden=false}
+$("#plWho").addEventListener("click",e=>{if(!e.target.closest("[data-plpick]"))return;e.preventDefault();PK.trip=null;PK.q="";pkMount($("#plWho"))});
+$("#planForm").addEventListener("change",e=>{if(e.target.name==="plvis")renderPlanWho()});
 const planVis=()=>{const r=document.querySelector('input[name="plvis"]:checked');return r?r.value:""};
 const planAges=()=>[...document.querySelectorAll("#plAges [data-age]")].filter(b=>b.dataset.age&&b.getAttribute("aria-pressed")==="true").map(b=>b.dataset.age);
 $("#plAges").addEventListener("click",e=>{const b=e.target.closest("[data-age]");if(!b)return;const bs=[...document.querySelectorAll("#plAges [data-age]")];
@@ -2485,14 +2656,14 @@ function renderSame(){const box=$("#plSame"),p=placeOf($("#plPlace").value),date
   box.innerHTML=`<p><b>${fam} ${fam===1?"family is":"families are"} already going here that day.</b> Join them, or post your own below.</p>`+l.map(t=>`<div class="row"><span>${fmtTT(t)} · ${t.n} going${t.host?" · "+esc(t.host):""}</span><button class="btn sm" type="button" data-trip="${t.id}">See trip</button></div>`).join("");box.hidden=false}
 $("#plDate").addEventListener("change",renderSame);$("#plDate").addEventListener("change",repOpts);$("#plPlace").addEventListener("change",renderSame);
 $("#plSame").addEventListener("click",e=>{if(e.target.closest("[data-trip]"))dlg.close()});
-function openPlan(pid){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid));if(HOSTWAIT&&HOSTWAIT>new Date())return toast("New accounts can host trips from "+HOSTWAIT.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+". You can join open trips now.");$("#plPlace").value=pid;$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plEnd").value="";$("#plEndL").hidden=true;$("#plEndAdd").hidden=!END_OK;$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");renderPlanWho();document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#planForm").hidden=false;$("#plDone").hidden=true;$("#plDone").innerHTML="";$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+function openPlan(pid,pick){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid,pick));if(HOSTWAIT&&HOSTWAIT>new Date())return toast("New accounts can host trips from "+HOSTWAIT.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+". You can join open trips now.");$("#plPlace").value=pid||"";$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plEnd").value="";$("#plEndL").hidden=true;$("#plEndAdd").hidden=!END_OK;$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");PK.on=new Set(pick||[]);PK.box=null;PK.trip=null;PK.q="";$("#plInvL").hidden=!INV_OK;if(PK.on.size&&INV_OK)document.querySelector('input[name="plvis"][value="invited"]').checked=true;renderPlanWho();if(PK.on.size)pkMount($("#plWho"));document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#planForm").hidden=false;$("#plDone").hidden=true;$("#plDone").innerHTML="";$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
 $("#plDone").addEventListener("click",e=>{const b=e.target.closest("[data-pldone],[data-pltrip],[data-invite],[data-invlink],[data-invcopy]");if(!b)return;const d=b.dataset;if(d.invcopy){copyInvite(d.invcopy);return}const id=d.pltrip||d.invite||d.invlink;
   if(d.pldone){dlg.close();return}
   if(d.invlink){const x=S.trips.find(t=>t.id===id);if(x)shareTrip(x);return}
   dlg.close();openTrip(id);if(d.invite)openInvite(id)});
 $("#plEndBtn").addEventListener("click",()=>{$("#plEndAdd").hidden=true;$("#plEndL").hidden=false;const t=$("#plTime").value,[h,mi]=(t||"10:00").split(":").map(Number);$("#plEnd").value=pad(Math.min(h+2,23))+":"+pad(mi);$("#plEnd").focus()});
-$("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,end=END_OK?$("#plEnd").value:"",p=placeOf($("#plPlace").value),btn=$("#plPost");if(!date||!time||!p)return;
+$("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)return;const date=$("#plDate").value,time=$("#plTime").value,end=END_OK?$("#plEnd").value:"",p=placeOf($("#plPlace").value),btn=$("#plPost");if(!p){toast("Choose a place for the trip");$("#plPlace").focus();return}if(!date||!time)return;
   if(end&&end<=time){toast("The end time needs to be after the start.");$("#plEnd").focus();return}
   if(FR_OK&&!planVis()){authMsg("#plVisErr","Choose who the trip is for.");document.querySelector('input[name="plvis"]').focus();return}
   if(!TXT.ok($("#plNote")))return;
@@ -2503,15 +2674,15 @@ $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)ret
   const res=await sb.from("trips").insert(rows.map(withRegion)).select("id,trip_date");btn.disabled=false;
   const error=res.error,data=res.data&&res.data.slice().sort((a,b)=>a.trip_date.localeCompare(b.trip_date))[0];
   if(TXT.refused($("#plNote"),error))return;if(error)return toast(sbError(error,"Trip didn't post. Try again."));
-  const who=base.visibility==="friends"?planWhoIds():[];let invited=0;
+  const who=base.visibility!=="private"?[...PK.on].filter(isFriend):[];let invited=0;PK.on.clear();
   if(who.length){const ir=await sb.rpc("invite_friends",{trip:data.id,friends:who});if(ir.error)toast(sbError(ir.error,"Your trip posted, but the invites didn't send. Use Invite on the trip."));else invited=ir.data||0}
   const d=parseYmd(date);CM=new Date(d.getFullYear(),d.getMonth(),1);CSEL=date;await loadTrips();const nt=S.trips.find(t=>t.id===data.id);
-  if(invited){dlg.close();openTrip(data.id);toast("Posted. Invited "+invited+(invited===1?" friend":" friends"));return}
+  if(invited){dlg.close();openTrip(data.id);toast("Posted. Invited "+invited+(invited===1?" family":" families"));return}
   /* step 2 of the plan window: the trip is posted, now bring friends along (not for just-my-family trips) */
   if(nt&&canInvite(nt)){const pl=placeOf(nt.pid);
     $("#plDone").innerHTML=`<h3>Your trip is posted</h3><p class="when">${esc(pl.n)} · ${esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())} at ${fmtTT(nt)}${nt.rule?" · "+esc(repLabel(nt.rule,d))+" ("+rows.length+" dates planned)":""}</p>${shareBox(nt)}<p class="note inst">Tip: <a href="#" data-install="1">add Free Afternoons to your home screen</a> to get back to your trip and its chat in one tap.</p><div class="acts"><button type="button" class="btn" data-pltrip="${nt.id}">See the trip</button><button type="button" class="btn pri" data-pldone="1">Done</button></div>`;
     $("#planForm").hidden=true;$("#plDone").hidden=false;$("#plDone").querySelector(".tshare .btn").focus();return}
-  dlg.close();openTrip(data.id);const inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Posted, with "+rows.length+" dates":inv?"Posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see it":FR_OK&&planVis()==="friends"?"Posted for your friends. Tap Invite":"Posted for members nearby")});
+  dlg.close();openTrip(data.id);const inv=!!(nt&&invitable(nt).length);if(inv)openInvite(data.id);toast(rep&&!inv?"Posted, with "+rows.length+" dates":inv?"Posted. Choose who to invite":planVis()==="private"?"Saved. Only you can see it":FR_OK&&planVis()==="invited"?"Posted. Tap Invite people to ask friends along":FR_OK&&planVis()==="friends"?"Posted for your friends. Tap Invite":"Posted for members nearby")});
 
 /* ---------- starting point: any central Alberta town (list in towns.js) ---------- */
 const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${fmtH(h)}</option>`;return o};
@@ -2683,7 +2854,7 @@ function teamHTML(){const l=TEAM.list||[],open=l.filter(n=>!n.done),done=l.filte
   ${TEAM.err?`<p class="chatnone">Notes couldn't load. <button type="button" class="link" data-tmretry="1">Try again</button></p>`:!TEAM.list?`<p class="chatnone">Loading notes…</p>`:!show.length?`<p class="chatnone">${TEAM.view==="open"?"Nothing open. Add the first note above.":"Nothing marked done yet."}</p>`:
   `<ul class="tmlist">${show.map(n=>{const mine=ME&&n.uid===ME.id;return`<li class="tmi${n.done?" done":""}"><span class="tmc ${n.kind}">${TMK[n.kind]||"Note"}</span><div class="tmt">${linkify(n.text)}</div><div class="tmm"><span>${mine?"You":esc(n.who)} · ${ago(n.at)}</span><button type="button" class="link" data-tmdone="${n.id}" data-d="${n.done?0:1}">${n.done?"Reopen":"Mark done"}</button>${mine?`<button type="button" class="link" data-tmdel="${n.id}">Delete</button>`:""}</div></li>`}).join("")}</ul>`}`}
 function renderTeam(){const inp=$("#teamIn"),typing=inp&&document.activeElement===inp;$("#teamBody").innerHTML=teamHTML();if(typing){const n=$("#teamIn");n.focus();n.setSelectionRange(n.value.length,n.value.length)}}
-async function loadTeam(){TEAM.err=false;const{data,error}=await sb.from("team_notes").select("id,kind,body,done_at,created_at,user_id,profiles(display_name)").order("created_at",{ascending:false}).limit(300);
+async function loadTeam(){TEAM.err=false;const{data,error}=await sb.from("team_notes").select("id,kind,body,done_at,created_at,user_id,profiles!team_notes_user_id_fkey(display_name)").order("created_at",{ascending:false}).limit(300);
   if(error){TEAM.err=true;renderTeam();return}
   TEAM.list=data.map(n=>({id:n.id,uid:n.user_id,kind:n.kind,text:n.body,done:!!n.done_at,at:Date.parse(n.created_at),who:n.profiles&&n.profiles.display_name||"An organizer"}));renderTeam()}
 function openTeam(){if(!ORG||!TEAM_OK)return;if(mdlg.open)mdlg.close();renderTeam();if(teamDlg.showModal)teamDlg.showModal();else teamDlg.setAttribute("open","");
