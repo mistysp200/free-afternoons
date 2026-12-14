@@ -1,0 +1,840 @@
+[
+  {
+    "n": "Farms View",
+    "t": "Wayne",
+    "ll": null,
+    "_addr": "945 Black Oak Ridge Rd, Wayne, NJ 07470",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "animals"
+    ],
+    "cr": [
+      [
+        "Strawberries",
+        "5-6"
+      ],
+      [
+        "Pumpkins",
+        "9-10"
+      ]
+    ],
+    "ct": "Strawberry picking: $5 entry per person plus $5.50/lb (2026). Pumpkin picking and hayride package: $13 per person weekdays, $15 weekends and holidays, one pumpkin per person.",
+    "hs": "Strawberries roughly mid/late May to mid/late June: Mon-Sat entry 9-5, Sun 9-4. Pumpkin picking and hayrides Sept 25-Oct 31.",
+    "h": null,
+    "m": "5-10",
+    "s": "out",
+    "f": "pyo nodogs verify",
+    "ag": "all ages",
+    "ed": "A long-running Wayne farm stand with strawberry fields in late spring and a hayride out to the pumpkin patch each fall, where every rider picks a pumpkin.",
+    "tip": "Picking status and hours are set each day by weather and field conditions, so check the farm's site, text alerts or call before going. Pay at check-in before tasting any berries.",
+    "bring": null,
+    "kids": "Children must stay close: no running in the fields, and tractors work in nearby fields.",
+    "dogs": "Pets are not permitted.",
+    "web": "farmsview.com",
+    "src": [
+      "https://www.farmsview.com",
+      "https://www.farmsview.com/copy-of-u-pick-pumpkins-hayrides",
+      "https://www.farmsview.com/copy-of-seasons-special-events"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Site says closed for the season, see you spring 2027. Strawberry months are my reading of 'mid/late May-mid/late June'. Pumpkin package page shows a 2025 ticket link; prices may change. Hours vary daily (h null). Has a Groups & Parties page not read.",
+    "_party": null
+  },
+  {
+    "n": "Stoneyfield Orchard",
+    "t": "Belvidere",
+    "ll": null,
+    "_addr": "5 Orchard St, Belvidere, NJ 07823",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "bot"
+    ],
+    "cr": [
+      [
+        "Cherries",
+        "6"
+      ],
+      [
+        "Peaches",
+        "7-8"
+      ],
+      [
+        "Apples",
+        "9-10"
+      ]
+    ],
+    "hs": "Picking June through October: sour cherries mid-June, peaches July-August, apples and pears September-October.",
+    "h": null,
+    "m": "6-10",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A family orchard in Belvidere where you pick sour cherries in June, white and yellow peaches in midsummer, and apples and pears in the fall.",
+    "tip": "Call ahead to check what is ready, since weather shifts the harvest. Picking is cash only.",
+    "bring": "Cash (cash only).",
+    "kids": "The site calls picking an activity the whole family can enjoy.",
+    "dogs": null,
+    "web": "stoneyfieldorchard.com",
+    "src": [
+      "https://stoneyfieldorchard.com/pick-your-own/"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Hours and prices not read (separate Hours page not fetched). No season year stated on the PYO page; footer copyright 2026. Pears also picked (no crop code for pears). Lead list said call for appointments; own page says call ahead for availability."
+  },
+  {
+    "n": "Longmeadow Farm",
+    "t": "Hope",
+    "ll": null,
+    "_addr": null,
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "bot"
+    ],
+    "cr": [
+      [
+        "Apples",
+        "9-10"
+      ],
+      [
+        "Pumpkins",
+        "10"
+      ]
+    ],
+    "hs": "Weekends from the first weekend in September through the last weekend in October, Sat-Sun 9-5.",
+    "h": "0,6 9-17",
+    "m": "9-10",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A small Hope orchard with 15 kinds of apples to pick on fall weekends, plus pick-your-own pumpkins for Halloween and a harvest festival in early October.",
+    "tip": "Open weekends only; the season can run longer if the weather holds. School groups call ahead for an appointment.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "longmeadowfarmnj.com",
+    "src": [
+      "http://www.longmeadowfarmnj.com/"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Site shows the 2026 apple season and Harvest Festival Oct 3, 2026. Street address not confirmed: the Directions & Contact page would not load, so _addr is missing and needs a look. Pumpkin month is my reading of 'for Halloween'. Raspberries/blackberries grown but site doesn't say they are u-pick. No prices posted."
+  },
+  {
+    "n": "Von Thun Farms (Washington)",
+    "t": "Washington",
+    "ll": null,
+    "_addr": "438 Route 57 West, Washington, NJ 07882",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "animals"
+    ],
+    "cr": [
+      [
+        "Strawberries",
+        "6"
+      ],
+      [
+        "Raspberries",
+        "7-9"
+      ],
+      [
+        "Blackberries",
+        "7-8"
+      ],
+      [
+        "Blueberries",
+        "7"
+      ],
+      [
+        "Peaches",
+        "7-8"
+      ],
+      [
+        "Apples",
+        "9-10"
+      ],
+      [
+        "Pumpkins",
+        "9-10"
+      ]
+    ],
+    "hs": "Open spring, summer and fall; fall apple and pumpkin picking daily from Sept 19 (2026).",
+    "h": null,
+    "m": "5-10",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A large Warren County farm where families pick strawberries, berries and peaches through the summer and apples and pumpkins in the fall, with Highland cows to visit.",
+    "tip": "Check the farm's U-Pick pages for what is open before you drive out, since crops change through the season.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "vonthunfarms.com",
+    "src": [
+      "https://vonthunfarms.com/washington/"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Only the Washington location page was read; per-crop months are my reading of normal NJ seasons for the crops its U-Pick menu lists, not stated on the page; verify on the individual U-Pick pages. Hours and prices not read. Site says closed for the season and is selling 2027 passes."
+  },
+  {
+    "n": "Tree-ee-Licious Orchards",
+    "t": "Port Murray",
+    "ll": null,
+    "_addr": "135 Karrville Rd, Port Murray, NJ",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "bot"
+    ],
+    "cr": [
+      [
+        "Peaches",
+        "8"
+      ],
+      [
+        "Apples",
+        "9-10"
+      ],
+      [
+        "Pumpkins",
+        "10"
+      ]
+    ],
+    "h": null,
+    "m": "8-10",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A Port Murray orchard where families pick apples and pumpkins in the fall, with peach and berry picking earlier in the season.",
+    "tip": "Call the orchard before going for picking days and hours, which change with the harvest.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "treeliciousorchards.com",
+    "src": [
+      "https://www.treeliciousorchards.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Own site (2026 posts) names pumpkin, berry, apple and peach picking but gives no months, hours, prices or ZIP; all crop months are my reading. Berries left out of cr since the kind isn't named. Lead list (older) said apples and pumpkins only; verify which crops are u-pick."
+  },
+  {
+    "n": "Bear Swamp Farm",
+    "t": "West Milford",
+    "ll": null,
+    "_addr": "83 Otterhole Rd, West Milford, NJ 07480",
+    "_park": "The farm is the fifth driveway on the left after the Welcome to West Milford sign: a dirt road between two stone walls; follow the signs and bear right at the first fork.",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11"
+      ]
+    ],
+    "ct": "Choose-and-cut trees $70 each, tax included; pre-cut firs $80-$200 (2026).",
+    "hs": "Open only the three days after Thanksgiving, 9-3.",
+    "h": null,
+    "m": "11",
+    "s": "out",
+    "f": "pyo dogs",
+    "ag": "all ages",
+    "ed": "A small organic choose-and-cut Christmas tree farm on a mountaintop in southern West Milford, open just three days a year.",
+    "tip": "It opens only the Friday through Sunday after Thanksgiving, 9 to 3, so plan ahead. Only hand saws are allowed and the farm has a few to lend; credit cards aren't accepted, but there is an ATM on site.",
+    "bring": "A hand saw if you have one (no power saws); cash or use the on-site ATM.",
+    "kids": null,
+    "dogs": "Dogs are welcome on a leash.",
+    "web": "bearswampfarmnj.com",
+    "src": [
+      "https://www.bearswampfarmnj.com",
+      "https://bearswampfarmnj.com/find-us.html"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Hours apply to the three post-Thanksgiving days only (h null since it's 3 specific days). No tagging or dug trees."
+  },
+  {
+    "n": "Rockywood Farm",
+    "t": "Newton",
+    "ll": null,
+    "_addr": "77 Madison St, Newton, NJ 07860",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Blueberries",
+        "6-8"
+      ],
+      [
+        "Raspberries",
+        "6-9"
+      ]
+    ],
+    "h": null,
+    "m": "6-9",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A certified organic berry farm in Newton where families pick blueberries and raspberries in summer.",
+    "tip": "The farm posts its picking season on its website; it reopens for picking in June 2027.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "rockywoodfarm.com",
+    "src": [
+      "https://www.RockywoodFarm.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Site: 'CLOSED FOR THE 2026 PICK YOUR OWN SEASON SEE YOU ALL IN JUNE 2027'. Crops named only in page keywords (blueberry, raspberry, elderberry, garlic) plus 'Organic Berries For The Picking'; months are my reading (season starts June). No hours or prices posted. Owner mailing address is out of state; farm is in Newton."
+  },
+  {
+    "n": "Hilltop Greens",
+    "t": "Lafayette",
+    "ll": null,
+    "_addr": "25 Statesville Quarry Rd, Lafayette, NJ 07848",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "2026: Sundays only, Nov 22 through Dec 20, 11-5 (Dec 20 until 1).",
+    "h": "0 11-17",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo picnic",
+    "ag": "all ages",
+    "ed": "A small family-run u-cut Douglas fir farm in Lafayette, open on Sundays from late November to just before Christmas, with free hot chocolate.",
+    "tip": "Hand saws are provided and power tools are not allowed. Trees over 8 feet can't be baled and the farm doesn't tie trees down, so bring rope, help and a truck or trailer for a big one.",
+    "bring": "Rope or straps to tie the tree down; your lunch if you like.",
+    "kids": "The farm describes itself as family friendly.",
+    "dogs": null,
+    "web": "lafayettenjchristmastrees.com",
+    "src": [
+      "https://www.lafayettenjchristmastrees.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Prices not posted. Open Sundays only (Nov 22, 29, Dec 6, 13, 20 in 2026)."
+  },
+  {
+    "n": "Shale Hills Farm",
+    "t": "Sussex",
+    "ll": null,
+    "_addr": "98 Pond School Rd, Sussex, NJ 07461",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "animals"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "Weekends after Thanksgiving, plus Black Friday, 10-4.",
+    "h": "0,6 10-16",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A cut-your-own Christmas tree farm in Sussex with hand-sheared trees, free Santa visits, a small movie theater and barn animals on weekends.",
+    "tip": "The farm can't take credit cards, so bring another way to pay. It is open weekends after Thanksgiving, plus Black Friday.",
+    "bring": "Cash or another non-card payment.",
+    "kids": null,
+    "dogs": null,
+    "web": "shalehillsfarm.com",
+    "src": [
+      "https://www.shalehillsfarm.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Home page gives no 2026-specific dates or year; Prices and Important Info pages (rules, pets) not read. Verify it is open this season."
+  },
+  {
+    "n": "Stonerow Tree Farm",
+    "t": "Branchville",
+    "ll": null,
+    "_addr": "242 Wykertown Rd (Route 629), Branchville, NJ 07826",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "ct": "Trees $85 (2026).",
+    "hs": "2026: weekends only, Nov 28-29 and Dec 5-6, 9-4.",
+    "h": "0,6 9-16",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo dogs",
+    "ag": "all ages",
+    "ed": "A choose-and-cut Christmas tree farm in Branchville with Douglas fir, blue spruce and Fraser fir, open for a few weekends after Thanksgiving.",
+    "tip": "It is open only two weekends, so check the dates before driving out. Saws and twine are provided, and Mastercard and Visa are accepted.",
+    "bring": null,
+    "kids": "The farm invites families to come cut a tree.",
+    "dogs": "Pets are welcome on a leash.",
+    "web": "stonerowfarm.net",
+    "src": [
+      "https://www.stonerowfarm.net"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Price shown as $85 next to 'Trees'; not stated whether per tree flat price."
+  },
+  {
+    "n": "Glenview Farm",
+    "t": "Blairstown",
+    "ll": null,
+    "_addr": "2 Glenview Ln, Blairstown, NJ 07825",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "Christmas season Fridays through Sundays, 8-4:30.",
+    "h": "5-6 8-16.5;0 8-16.5",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo dogs verify",
+    "ag": "all ages",
+    "ed": "A choose-and-cut Christmas tree plantation on top of the Kittatinny ridge above Blairstown, with custom wreaths and roping for sale.",
+    "tip": "The farm provides saws; chainsaws aren't allowed. Open Fridays through Sundays in the Christmas season.",
+    "bring": null,
+    "kids": null,
+    "dogs": "Dogs welcome.",
+    "web": "glenviewfarm.com",
+    "src": [
+      "https://www.glenviewfarm.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Home page gives Fri-Sun 8-4:30 hours with no year or season dates; months are my reading of Christmas-tree season; prices and tree types not read. Verify open this year."
+  },
+  {
+    "n": "Koski's Farm",
+    "t": "Hope",
+    "ll": null,
+    "_addr": "84 Locust Lake Rd, Hope, NJ",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "2026: opening day Friday Nov 27, 10-4, then Saturdays and Sundays 10-4 through mid-December.",
+    "h": "0,6 10-16",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo",
+    "ag": "all ages",
+    "ed": "A family-owned cut-your-own Christmas tree farm in Hope, open weekends from Thanksgiving Friday into mid-December, with wreaths for sale.",
+    "tip": "Seasonal hours can change, and the farm posts updates on its Facebook and Instagram, so check there before heading out.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "koskisfarm.com",
+    "src": [
+      "https://www.koskisfarm.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "No ZIP on site. Prices on a separate Pricing page not read. Site also lists pumpkins but doesn't say they are pick-your-own."
+  },
+  {
+    "n": "Woodsedge Tree Farm",
+    "t": "Belvidere",
+    "ll": null,
+    "_addr": "118 Beechwood Rd, Belvidere, NJ 07823",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "During Christmas tree season, Thursday through Sunday 10-4:30.",
+    "h": "4-6 10-16.5;0 10-16.5",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A choose-and-cut Christmas tree farm in Belvidere with a Christmas barn, local raw honey and beeswax goods.",
+    "tip": "The cut-your-own fields can close early once the trees run low, as they did on December 7 in 2026, so go early in the season. Cash, checks and cards are accepted.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "woodsedgetreefarm.com",
+    "src": [
+      "https://www.woodsedgetreefarm.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Dec 7, 2026 update: cut-your-own fields and barn closed for the season (normal end-of-season close). Opening dates and prices not posted; months my reading."
+  },
+  {
+    "n": "Wyckoff's Christmas Tree Farm",
+    "t": "Belvidere",
+    "ll": null,
+    "_addr": "246 County Road 519, Belvidere, NJ 07823",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "Soft opening the weekend before Thanksgiving, then weekends from Black Friday 8-4:30 and weekdays 10-4:30.",
+    "h": "1-5 10-16.5;0,6 8-16.5",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A large Belvidere tree farm with more than 7,500 trees, where families cut their own Fraser, Canaan and Douglas fir or blue spruce, plus a Christmas barn with wreaths and greens.",
+    "tip": "The farm has its own dog and tailgating policies, so read them on its site before bringing a dog. Weekends get busy from Black Friday on.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "wyckoffs.com",
+    "src": [
+      "https://www.wyckoffs.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Soft opening dates Nov 21-22 shown without a year (match 2026 calendar). Dog policy not read. Christmas Barn also sells wine from a vineyard; tree farm is the main business. Prices not posted."
+  },
+  {
+    "n": "Kingfisher Farm",
+    "t": "Hardwick",
+    "ll": null,
+    "_addr": "55A Primrose Rd, Hardwick, NJ 07825",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "2026: Thanksgiving weekend Nov 27-29, then Sat-Sun Dec 5-6 and Dec 12-13, 9-5.",
+    "h": "0,6 9-17",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo",
+    "ag": "all ages",
+    "ed": "A choose-and-cut Christmas tree farm in rural Hardwick with Douglas and Fraser fir and several spruces, open Thanksgiving weekend and the first two December weekends.",
+    "tip": "Payment is cash or check only. Refreshments are available at the farm.",
+    "bring": "Cash or a checkbook (cash or checks only).",
+    "kids": null,
+    "dogs": null,
+    "web": "kingfisherfarm.yourwebsitespace.com",
+    "src": [
+      "https://kingfisherfarm.yourwebsitespace.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Prices and saw/pet rules not posted. Hours show weekends; also open Fri Nov 27."
+  },
+  {
+    "n": "St. Paul's Abbey Christmas Tree Farm",
+    "t": "Newton",
+    "ll": null,
+    "_addr": "289 US Highway 206, Newton, NJ 07860",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "From the day after Thanksgiving through December 6.",
+    "h": null,
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A Benedictine abbey near Newton that opens its fields each Advent for families to choose and cut their own tree, from spruces and white pine to Korean and Nikko fir.",
+    "tip": "The season is short, from Black Friday to early December, and hours and prices change each year, so contact the farm before going. Volunteers help out on weekends.",
+    "bring": null,
+    "kids": null,
+    "dogs": null,
+    "web": "newtonosb.org",
+    "src": [
+      "https://www.newtonosb.org",
+      "https://www.newtonosb.org/christmas-tree-farm"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Hours and prices not posted (site says to email for this year's hours and prices). Site links a 2026 Christmas Tree Map, so it ran in 2026. Address is the abbey's; field location not stated."
+  },
+  {
+    "n": "Demarest Farms",
+    "t": "Hillsdale",
+    "ll": null,
+    "_addr": "244 Werimus Rd, Hillsdale, NJ 07642",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "bot"
+    ],
+    "cr": [
+      [
+        "Apples",
+        "9-10"
+      ],
+      [
+        "Pumpkins",
+        "9-10"
+      ]
+    ],
+    "hs": "Open daily 8-5 in season; pick-your-own pumpkins start in late September",
+    "h": "* 8-17",
+    "m": "all",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A Bergen County orchard where families pick apples from early September through late October, with a long list of varieties ripening in turn, plus peaches in summer and pumpkins in the fall.",
+    "tip": "Varieties ripen in stages, so check the farm's picking pages before you go and print the orchard map to find the rows you want. Call ahead to confirm what is open, since picking depends on the crop.",
+    "kids": null,
+    "dogs": null,
+    "web": "demarestfarms.com",
+    "src": [
+      "https://www.demarestfarms.com",
+      "https://demarestfarms.com/pick-your-own-apples-2023/",
+      "https://demarestfarms.com/pick-your-own-pumpkins-2023/",
+      "https://demarestfarms.com/pick-your-own-peaches-2023/"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Site offers PYO peaches but gives no months, so peaches are left out of cr. Pumpkin months: site says PYO pumpkins begin Sept 26, 2026; end month (10) is my reading. 'Open daily 8-5' is the farm's general header hours; m 'all' is from the home page saying open for the 2026 season daily, not confirmed year-round. Admission/prices not on site (lead page says admission is charged; tickets via Book Now link). Christmas trees mentioned by county page, not confirmed as cut-your-own on own site."
+  },
+  {
+    "n": "Snyder's Farm",
+    "t": "Somerset",
+    "ll": null,
+    "_addr": "586 South Middlebush Road, Somerset, NJ 08873",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "bot"
+    ],
+    "cr": [
+      [
+        "Strawberries",
+        "5-6"
+      ],
+      [
+        "Blueberries",
+        "6-7"
+      ],
+      [
+        "Raspberries",
+        "6-7"
+      ],
+      [
+        "Blackberries",
+        "7-8"
+      ],
+      [
+        "Sunflowers",
+        "10"
+      ],
+      [
+        "Pumpkins",
+        "10"
+      ]
+    ],
+    "ct": "Berry picking: a field fee plus the cost of the berries; sunflowers $2 per flower (shears $10 deposit); pumpkins and sunflowers need Fall Festival admission plus the cost of what you pick",
+    "hs": "Berry u-pick weekends 9-4 in season (last car in at 3); Fall Festival weekends in October 11-6 (last car in at 4:30)",
+    "h": null,
+    "m": "5-10",
+    "s": "out",
+    "f": "pyo nodogs stroller",
+    "ag": "all ages",
+    "ed": "A Franklin Township farm with weekend berry picking from late spring through summer, then a fall festival with a pumpkin field and sunflowers to cut. Wagon rides carry families out to the strawberry field.",
+    "tip": "Picking depends on weather and the crop, so check the farm's phone message, social media or website before you go. Do the other fall activities first and pick your pumpkin or flowers near the end of the visit.",
+    "bring": "Cash (no credit cards; ATM on site), closed-toe shoes, light-colored clothing, sunscreen and a hat. Containers are provided. No outside food or drinks.",
+    "kids": "Under 2 free for the strawberry field fee. Strollers are allowed in the strawberry field but not the blueberry field (leave them outside the fence). Watch footing: rocks, sticks, holes and uneven ground.",
+    "dogs": "Only service dogs; no pets or emotional support animals.",
+    "web": "snyders-farm.com",
+    "src": [
+      "https://snyders-farm.com",
+      "https://www.snyders-farm.com/u-picks"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Site says all u-picks 'Closed Now Till 2027 Season'; field fee prices say 'coming soon'. Pumpkin months: site says pumpkin picking is part of the Fall Festival (weekends in October); 10 is my reading. Strawberry start 'May/June' depending on weather. Day-of-week hours vary by crop, so h is null. 'stroller' flag applies to strawberry field only."
+  },
+  {
+    "n": "Giamarese Farm & Orchards",
+    "t": "East Brunswick",
+    "ll": null,
+    "_addr": "155 Fresh Ponds Road, East Brunswick, NJ 08816",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "bot"
+    ],
+    "cr": [
+      [
+        "Strawberries",
+        "5-6"
+      ],
+      [
+        "Apples",
+        "8-10"
+      ],
+      [
+        "Pumpkins",
+        "9-10"
+      ],
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "ct": "Choose-and-cut Christmas trees $99 for 6-16 ft, under 6 ft $17 per foot; other picking priced by what you pick",
+    "hs": "Tue-Sun 9-6 spring through fall, 9-5 in winter; closed January to mid-May. Arrive at least 90 minutes before closing to pick.",
+    "h": "2-6 9-18",
+    "m": "5-12",
+    "s": "out",
+    "f": "pyo nodogs verify",
+    "ag": "all ages",
+    "ed": "An East Brunswick family farm where you can pick strawberries and peas in late spring, apples from late August into October, pumpkins in the fall, and cut your own Christmas tree from Thanksgiving week to Christmas Eve.",
+    "tip": "Seasons depend on weather and the crop, so check the availability board at the farm market or call before you go, and stop at the market first for bags and containers. Arrive at least 90 minutes before closing to pick.",
+    "bring": "Warm clothes for tree season. Bags, containers and carts come from the farm market (no carts in the apple field). No picnicking.",
+    "kids": "Children welcome with one adult supervising each child; no running in the fields, no climbing trees, no children in carts.",
+    "dogs": "No pets; service animals welcome.",
+    "web": "giamaresefarm.com",
+    "src": [
+      "https://www.giamaresefarm.com/",
+      "https://www.giamaresefarm.com/pick-your-own.html",
+      "https://www.giamaresefarm.com/christmas-trees.html"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Site footer reads 2014-2024 and pages carry no year; but tree season start 'Saturday, November 21st' and Santa 'Saturday, December 5th / Sunday, December 6th' match the 2026 calendar, so treated as current. Verify before publishing. Winter hours 9-5 not in h. Tree page lists 6-16 ft in price but 6-20 ft in heading. Picking prices for fruit not posted."
+  },
+  {
+    "n": "Alger Tree Farm",
+    "t": "Califon",
+    "ll": null,
+    "_addr": "7 Beacon Light Road, Califon, NJ 07830",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "ct": "Trees $120; cash, personal check or Venmo",
+    "hs": "From Black Friday through the season, weekends 8:30-4:30; weekday visits by arrangement",
+    "h": "6 8.5-16.5;0 8.5-16.5",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo",
+    "ag": "all ages",
+    "ed": "A select-and-cut Christmas tree farm in the hills above Califon with hundreds of Concolor and Douglas firs, Colorado blue spruce and Norway spruce. Families walk the rows with a measuring stick, saw down their tree and have it netted for the ride home.",
+    "tip": "Saws and measuring sticks are on hand, and staff can cut the tree for you or help tie it to the car. Wear gloves and long sleeves if you are eyeing a spruce, since the needles are sharp.",
+    "bring": "Gloves and long sleeves for handling spruces; cash, check or Venmo.",
+    "kids": null,
+    "dogs": null,
+    "web": "algertreefarm.com",
+    "src": [
+      "https://algertreefarm.com"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Opening 'Black Friday (November 27, 2026)' stated; end month 12 is my reading (season through December). Site says over 900 trees 6-12 ft; meta description says 700 trees 6-10 ft. Weekday visits by appointment only (call)."
+  },
+  {
+    "n": "The Evergreen Farm",
+    "t": "Lebanon",
+    "ll": null,
+    "_addr": "4 Bass Lane, Lebanon, NJ 08833",
+    "ty": "farm",
+    "_kind": "pyo",
+    "tp": [
+      "ag",
+      "eco"
+    ],
+    "cr": [
+      [
+        "Christmas trees",
+        "11-12"
+      ]
+    ],
+    "hs": "2026: Nov 21, 22, 27, 28, 29 and Dec 5, 6, 12, 13, 19, 20, 10-4",
+    "h": "5-6 10-16;0 10-16",
+    "m": "11-12",
+    "s": "out",
+    "f": "pyo verify",
+    "ag": "all ages",
+    "ed": "A Hunterdon Christmas tree farm where families pick out a field-grown tree, never treated with pesticides, and the crew cuts, bales and ties it onto the car. Hot cider and cookies are on the house.",
+    "tip": "The choose-and-cut supply is limited this year, with extra fresh pre-cut trees brought in, so come early in the season for the widest choice in the field. Open only on the listed weekend dates.",
+    "kids": null,
+    "dogs": null,
+    "web": "theevergreenfarm.com",
+    "src": [
+      "https://theevergreenfarm.com",
+      "https://theevergreenfarm.com/hours"
+    ],
+    "checked": "2026-12-14",
+    "_note": "Staff do the cutting; families choose in the field. Site says choose-and-cut supply is limited in 2026. h uses Fri-Sun but Fridays only Nov 27; dates list is authoritative. Meta description says opens Nov 18 vs Nov 21 on page. Prices, payment, parking, dog policy not on pages read."
+  }
+]
