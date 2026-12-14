@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-JsVgczC7TRtHzOiGOyQ6Sd+YIHnBV7C6FcvU9m5X/xA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ds8GwjwIkl1nW4ckmv/EctAWoLEMdm878RAv0F9QdDU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="600+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -243,11 +243,15 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .rtitle h2{font-size:clamp(24px,2.6vw,30px)}
 .rtitle p{margin:3px 0 0;color:var(--mute);font-weight:500}
 .rtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.qbox{position:relative}
-.qbox svg{position:absolute;left:13px;top:50%;width:18px;height:18px;margin-top:-9px;color:var(--mute);pointer-events:none}
-.qbox input{width:380px;border:1px solid var(--line);border-radius:12px;padding:10px 12px 10px 40px;background:var(--card);font-size:17px;min-height:48px}
+.qbox{position:relative;flex:1 1 100%;order:3;display:flex}
+.qbox svg{position:absolute;left:17px;top:50%;width:21px;height:21px;margin-top:-10.5px;color:var(--sea2);pointer-events:none}
+.qbox input{flex:1;min-width:0;width:auto;border:2px solid var(--sea2);border-radius:999px;padding:10px 104px 10px 48px;background:var(--card);color:var(--ink);font-size:17px;min-height:54px;box-shadow:0 3px 12px rgba(0,0,0,.1)}
+.qbox input::placeholder{color:var(--mute);opacity:1}
+.qbox .qgo{position:absolute;right:6px;top:6px;bottom:6px;border:0;border-radius:999px;padding:0 20px;background:var(--sea2);color:light-dark(#fff,#0f1a14);font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.qbox .qgo:hover{filter:brightness(1.08)}
+.qbox .qgo:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
 .rtools .sel,.rtools #mapBtn{min-height:48px}
-.qbox input:focus{outline:2px solid var(--sea2);border-color:var(--sea2)}
+.qbox input:focus{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 30%,transparent)}
 .sel{border:1px solid var(--line);border-radius:10px;padding:7px 8px;background:var(--card);font-size:15px;min-height:40px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;color:var(--ink);font-size:15px}
 .btn.pri{background:var(--gold);border-color:var(--gold);color:var(--onGold)}
@@ -380,7 +384,7 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .nearh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.nearh a{font-size:14px;font-weight:600}.nearh a::after{content:" ↗";font-weight:400;opacity:.6}
 .nrow{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .ncard{flex:0 0 168px;scroll-snap-align:start;text-align:left;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px}
-.fcard{text-decoration:none;flex-basis:190px}.fcard .fw{font-size:12.5px;line-height:1.35;color:var(--ink);opacity:.85}.dayof:empty{display:none}
+.fcard{position:relative;flex-basis:190px}.fcard .fgo{color:inherit;text-decoration:none}.fcard .fgo::after{content:"";position:absolute;inset:0;border-radius:10px}.fcard .plink{position:relative;z-index:1}.fcard .fw{font-size:12.5px;line-height:1.35;color:var(--ink);opacity:.85}.dayof:empty{display:none}
 .ncard:hover{border-color:var(--sea2)}.ncard b{font-size:14px;line-height:1.25}.ncard span{font-size:13px;color:var(--mute)}.ptrips .link{font-weight:600}
 .go{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px}
 .go .av{width:26px;height:26px;font-size:11px;margin-right:-10px;border:2px solid var(--soft)}
@@ -421,6 +425,15 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .sample{font-size:13px;color:var(--mute);margin:0}
 dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:min(480px,calc(100vw - 32px));width:100%;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(5,20,30,.55)}
+.plink{display:inline;border:0;padding:0;margin:0;background:none;font:inherit;color:var(--sea2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;cursor:pointer;text-align:inherit}
+.plink:hover{text-decoration-thickness:2px}.plink:focus-visible{outline:2px solid var(--buoy);outline-offset:2px;border-radius:3px}
+#pmini{max-width:min(400px,calc(100vw - 24px))}#pmini form{gap:8px}
+#pmini .pmh{display:flex;align-items:flex-start;gap:8px}#pmini h3{font-size:20px;line-height:1.25;margin:0;flex:1}
+#pmini .pmx{flex:none;width:36px;height:36px;margin:-6px -8px 0 0;border:0;border-radius:8px;background:transparent;color:var(--mute);font-size:22px;cursor:pointer}
+#pmini .pmst{display:flex;flex-wrap:wrap;gap:6px}#pmini .pmst:empty{display:none}#pmini .st{grid-row:auto;grid-column:auto}
+#pmini .meta{margin:0;color:var(--mute)}#pmini .pmed{margin:0}
+#pmini .acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:4px}
+@media(max-width:600px){#pmini{margin:auto auto 12px;border-radius:16px}}
 dialog form{display:grid;gap:12px;padding:18px}
 dialog label{display:grid;gap:4px;font-size:14px;font-weight:600}
 dialog input,dialog select,dialog textarea{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:16px;background:var(--card);font-weight:400}
@@ -601,8 +614,7 @@ form[hidden]{display:none}
  .st{grid-row:auto;grid-column:1;justify-self:start}
  .sts{grid-row:auto;grid-column:1;flex-direction:row;flex-wrap:wrap;align-items:center}
  .rtools,.qbox{width:100%}
- .qbox{flex:1 1 100%}
- .qbox input{width:100%}
+ .qbox{order:0}
  .rtools .sel{flex:1}
  .sheet{padding:14px}
  .sfoot{margin:-14px -14px 14px;padding:10px 14px;gap:10px}
@@ -778,8 +790,8 @@ body.giftopen{overflow:hidden}
   <main id="results">
     <div class="vsw" role="group" aria-label="Show places or events"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button></div>
     <div class="rhead"><div class="rtitle"><h2 id="rh">Places</h2><p id="count"></p></div>
+      <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Places, towns, topics" aria-label="Search places by name, town or topic"><button class="qgo" type="submit">Search</button></form>
       <div class="rtools">
-        <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Search places, towns, topics" aria-label="Search places by name, town or topic"></form>
         <select class="sel" id="sort" aria-label="Sort"><option value="suggested">Suggested</option><option value="dist">Closest</option><option value="cost">Cheapest</option><option value="name">A to Z</option></select>
         <button class="btn" id="mapBtn" type="button" aria-pressed="false">Map</button>
       </div>
@@ -891,11 +903,12 @@ body.giftopen{overflow:hidden}
     <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><button class="btn" type="button" id="auSignOut">Sign out</button><span style="display:flex;gap:8px"><button class="btn" type="button" id="auClose">Close</button><button class="btn pri" type="submit" id="auSave">Save name</button></span></div>
   </form>
 </dialog>
+<dialog id="pmini" aria-labelledby="pmT"><form method="dialog" id="pmBody"></form></dialog>
 <dialog id="about" aria-labelledby="aboutTitle">
   <form method="dialog">
     <h3 style="font-size:22px" id="aboutTitle">About Free Afternoons</h3>
     <p>Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through facebook and yelp to get there.</p>
-    <p>It's free, and it always will be. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
+    <p>Free Afternoons doesn't cost anything to use. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
     <p class="note">We check listings against each place's own website and mark any we're still confirming. Hours and prices change, so check before you go. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
     <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">Get in touch</button><button class="btn pri" value="ok">Close</button></div>
   </form>
@@ -1036,6 +1049,37 @@ const fmtTT=x=>fmtT(x.time)+(x.end?"–"+fmtT(x.end):"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
 const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(p.gone){PLACES.splice(i,1);continue}if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
+/* Place links: a listed place named in listing, event or food text becomes a button that opens its small card (openMini).
+   Pure, so tools/link-tests.js can test it: PLNK.make([[name,id,ll],…],towns) gives {html(text,self,ll),find(text,self,ll)};
+   self is the place the text belongs to (never linked), ll where the text is (self's pin if left out).
+   Full names always count. Short forms (the name without its "(…)" note, the name inside the brackets unless that's a venue
+   like a school, library or park, or without a leading "The") count only when they're two words or more, belong to one place,
+   start with a capital, aren't a town, and the place is within 15 miles of the text (so "Waterfront Park" in Bath isn't Bangor's).
+   Each place links once per text. */
+const PLNK=(()=>{
+  const E=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const key=s=>s.replace(/’/g,"'").replace(/ (?:&|and) /g," & ");
+  const pat=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/['’]/g,"['’]").replace(/ (?:&|and) /g," (?:&|and) ");
+  const VENUE=/\b(School|Academy|Library|Church|Hall|Grange|Gym|YMCA|Arena|Fairgrounds|Mall|Hotel|Inn|Park)\b/,R=Math.PI/180;
+  const mi=(a,b)=>{const d=Math.sin((b[0]-a[0])*R/2)**2+Math.cos(a[0]*R)*Math.cos(b[0]*R)*Math.sin((b[1]-a[1])*R/2)**2;return 7917.6*Math.asin(Math.sqrt(d))};
+  function make(list,towns){const tw=new Set(towns),own=new Map(),short=new Map(),pin=new Map(),add=(m,k,id)=>{k=key(k);if(!m.has(k))m.set(k,new Set());m.get(k).add(id)};
+    for(const[n,id,ll]of list){if(ll&&!pin.has(id))pin.set(id,ll);if(!tw.has(n)&&(/\s/.test(n)||n.length>=6))add(own,n,id);
+      const al=[],b=n.match(/^(.*?)\s*\(([^)]+)\)\s*(.*)$/);if(b){al.push((b[1]+(b[3]?" "+b[3]:"")).trim());if(!VENUE.test(b[2]))al.push(b[2].trim())}
+      al.slice().concat(n).forEach(a=>{if(/^The /.test(a))al.push(a.slice(4))});
+      for(const a of al)if(/^[A-Z0-9]/.test(a)&&a.split(/\s+/).length>=2&&!tw.has(a))add(short,a,id)}
+    const map=new Map(),isShort=new Set();for(const[k,s]of own)if(s.size===1)map.set(k,[...s][0]);
+    for(const[k,s]of short)if(s.size===1&&!own.has(k)){map.set(k,[...s][0]);isShort.add(k)}
+    const names=[...map.keys()].sort((a,b)=>b.length-a.length);
+    const re=names.length?new RegExp("(?<![\\p{L}\\p{N}])(?:"+names.map(pat).join("|")+")(?![\\p{L}\\p{N}])","gu"):null;
+    function find(t,self,ll){const out=[],seen=new Set(self?[self]:[]);if(!re||!t)return out;ll=ll||pin.get(self);
+      for(const m of String(t).matchAll(re)){const k=key(m[0]),id=map.get(k);if(!id||seen.has(id))continue;
+        if(isShort.has(k)&&!(ll&&pin.has(id)&&mi(ll,pin.get(id))<=15))continue;seen.add(id);out.push({id,at:m.index,s:m[0]})}return out}
+    function html(t,self,ll){t=String(t??"");let o="",i=0;
+      for(const m of find(t,self,ll)){o+=E(t.slice(i,m.at))+`<button type="button" class="plink" data-plink="${m.id}">${E(m.s)}</button>`;i=m.at+m.s.length}
+      return o+E(t.slice(i))}
+    return{find,html,size:map.size}}
+  return{make}})();
+let PLX=null;const lk=(t,self,ll)=>(PLX||(PLX=PLNK.make(PLACES.map(p=>[p.n,p.id,p.ll]).concat(Object.entries(SAMENAME)),PLACES.map(p=>p.t)))).html(t,self,ll);
 /* Trails, preserves and beaches with no posted hours are open dawn to dusk, so they count as open, not "check ahead".
    Classes, clubs, shows, games, markets and volunteer groups with no open hours run on their own dates: they get "By schedule" and
    a section of their own at the end of the list, instead of padding the "to check" count. */
@@ -1539,8 +1583,9 @@ function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
   return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
+const costLbl=p=>p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc.toFixed(2):"Fee varies";
 function cardHTML({p,st}){
-  const cost=p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc.toFixed(2):"Fee varies";
+  const cost=costLbl(p);
   const hs=p.fl.includes("hsprog"),wantT=p.tp.filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>!F.topics.includes(t)));
   const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+wantT.slice(0,hs?1:2).map(t=>`<span class="tag tp">${esc(TOP[t])}</span>`).join("");
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
@@ -1635,12 +1680,12 @@ function detHTML(p){
   const dest=encodeURIComponent(p.n+", "+p.t+", Maine"),prac=p.fl.filter(k=>PRAC[k]&&k!=="tide").map(k=>PRAC[k]).concat(p.fl.includes("nodogs")?["No dogs"]:[]);
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}<a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">Directions</a>${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
-  <div><b>Hours</b>${esc(p.hs)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
+  <div><b>Hours</b>${lk(p.hs,p.id)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
   <div><b>Cost</b>${esc(p.ct)}</div>${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
-  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${esc(p.hsp)}</div>`:""}${evHere(p)}
-  <div class="w"><b>Parking & access</b>${esc(p.pk)}</div><div class="w"><b>Why go</b>${esc(p.ed)}</div><div class="w"><b>Local tip</b>${esc(p.tip)}</div>
-  ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${esc(p.hu.join(" · "))}</div>`:""}
+  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
+  <div class="w"><b>Parking & access</b>${lk(p.pk,p.id)}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
+  ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
   ${prac.length||p.ag||p.vt?`<div class="w"><b>Good to know</b>${esc(prac.concat(p.ag?["Best for ages "+p.ag.replace("-","–")]:[],p.vt?["Plan on about "+fmtMin(Math.round(p.vt*60))]:[]).join(" · "))}</div>`:""}
   ${p.fl.includes("tide")?`<div class="w"><b>Tides</b>Low tide matters here. Check a tide table before you go.</div>`:""}
   <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
@@ -1721,8 +1766,8 @@ function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
   if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length?!F.types.includes(e.p.ty):e.p.ty==="game"&&!F.q)return false;return true}
 function evCard(e,d){const p=e.p;
   return`<article class="card ev"><div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
-  <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),esc(e.at)+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
-  ${e.ed?`<p>${esc(e.ed)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
+  <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),`<button type="button" class="plink" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
+  ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button></div></div></article>`}
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
   const isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
@@ -1736,7 +1781,7 @@ function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.fil
     +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>({e,d:evNext(e,today(),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
-function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Search events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
+function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
 function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));
   openPlan(e.p.id);$("#plDate").value=date;if(e.s)$("#plTime").value=e.s;if(e.e&&END_OK){$("#plEndAdd").hidden=true;$("#plEndL").hidden=false;$("#plEnd").value=e.e}$("#plNote").value="For the "+e.n+".";renderSame()}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-evplan],[data-qclear]");if(!b)return;
@@ -1756,7 +1801,7 @@ const eatUrl=e=>e.web?"https://"+e.web:`https://www.google.com/maps/search/?api=
 function foodHTML(p){const l=foodNear(p,4);
   const head=`<div class="nearh"><b>Food nearby</b><a href="${foodMap(p)}" target="_blank" rel="noopener">${l.length?"More on the map":"Search the map"}</a></div>`;
   if(!l.length)return head+`<p class="note" style="margin:2px 0 4px">No picks close by yet.</p>`;
-  return head+`<div class="nrow">${l.map(({e,d})=>`<a class="ncard fcard" href="${eatUrl(e)}" target="_blank" rel="noopener"><b>${esc(e.n)}</b><span>${esc(e.k[0].toUpperCase()+e.k.slice(1))}${e.t!==p.t?" · "+esc(e.t):""} · ${fdist(d)}</span><span class="fw">${esc(e.w)}</span></a>`).join("")}</div>`}
+  return head+`<div class="nrow">${l.map(({e,d})=>`<div class="ncard fcard"><a class="fgo" href="${eatUrl(e)}" target="_blank" rel="noopener"><b>${esc(e.n)}</b></a><span>${esc(e.k[0].toUpperCase()+e.k.slice(1))}${e.t!==p.t?" · "+esc(e.t):""} · ${fdist(d)}</span><span class="fw">${lk(e.w,p.id,e.ll)}</span></div>`).join("")}</div>`}
 /* "Make a day of it": one or two other places open the same day, within about 20 minutes by road, preferring a different kind of place. */
 function dayOfHTML(p,row){
   if(!row)return"";
@@ -1797,6 +1842,17 @@ function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll)
 function openCard(id,scroll){const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
   if(d.hidden){d.innerHTML=detHTML(p);d.hidden=false;b.setAttribute("aria-expanded","true");const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
   if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
+/* Small place card, opened from a place named in listing, event or food text ([data-plink], see PLNK). "See full listing"
+   goes to the place's own card in the list. Its text links too, so one place can lead to the next. */
+function openMini(id){id=SAMEAS[id]||id;const p=PLACES.find(x=>x.id===id),dl=$("#pmini");if(!p)return;const st=status(p);
+  $("#pmBody").innerHTML=`<div class="pmh"><h3 id="pmT">${esc(p.n)}</h3><button class="pmx" value="x" aria-label="Close">×</button></div>
+  <div class="pmst">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</div>
+  <p class="meta">${[esc(p.t),esc(TYPES[p.ty]||""),HOME.unset?"":`<b>${fmtMin(p.min)}</b>`,esc(costLbl(p))].filter(Boolean).join(" · ")}</p>
+  ${p.ed?`<p class="pmed">${lk(p.ed,p.id)}</p>`:""}
+  <div class="acts"><button class="btn" value="x">Close</button><button class="btn pri" type="button" data-pmfull="${p.id}">See full listing</button></div>`;
+  if(!dl.open)dl.showModal();$("#pmini [data-pmfull]").focus()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-plink],[data-pmfull]");if(!b)return;e.preventDefault();e.stopPropagation();
+  if(b.dataset.plink)openMini(b.dataset.plink);else{$("#pmini").close();showPlace(b.dataset.pmfull)}});
 function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint">Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}. <button type="button" data-hint="in">Show indoor places</button></div>`}

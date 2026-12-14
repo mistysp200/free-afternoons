@@ -2,7 +2,7 @@
    1. builds reddeer/index.html and nnj/index.html (and refreshes Maine's place count and script fingerprint)
    2. parse-checks the script in both pages
    3. checks both data sets: every event's host place exists, places parse, food parses
-   4. runs the search tests (tools/search-tests.js) and the wording check (tools/lint.js), printing only new kinds of wording problems
+   4. runs the search tests (tools/search-tests.js), the place-link tests (tools/link-tests.js) and the wording check (tools/lint.js), printing only new kinds of wording problems
    Exits non-zero if anything is broken, so nothing broken gets published. */
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, ".."); process.chdir(ROOT);
@@ -35,12 +35,13 @@ for (const dir of [".", "reddeer", "nnj"]) {
 
 /* gap warnings (tools/gaps-log.md); they never block All clear. `node tools/check.js --gaps` lists them.
    (a) pins with under 4 decimals (read from the source text, so 44.1230 counts as 4)
-   (b) places named in another listing's text (3+ word names ending in a kind of place, or ALLOW) with no listing of their own */
+   (b) places named in listing, event or food text (3+ word names ending in a kind of place, or ALLOW) with no listing of
+       their own. Every listed place named there links to its small card (PLNK in index.html); these are the names that can't. */
 {
   const KIND = "Museum|Park|Center|Centre|Library|Preserve|Sanctuary|Gardens?|Zoo|Aquarium|Farm|Beach|Lighthouse|Recreation Area|Nature Area|Conservation Area|Wildlife Area|Historic Site|Arboretum|Planetarium|Observatory|Skatepark|Fairgrounds|Orchard|Forest|Refuge|Campground";
   const SKIP = /\b(Medical|Health|Shopping|Transit|Hotel|Government|Commerce|Visitor|Welcome|Orientation|Information|Headquarters|Wellness|Education|Learning|Lending|Car Park|National Park|Regional Library|Dark Sky)\b/;
   const LEAD = /^(?:[a-z]\S*|[A-Z]|The|At|Visit|Near|From|In|Try|Next|Inside|Across|Behind|Beside|Pair|Combine|Also|Nearby|Like|Then|Or|And|Both|Before|After|On|Up|Down|Past|By|Via|Use|Stop|See|Head|Walk|Drive|Just|Free|Its|This|Our|Your|With|Within|Beyond|For|To|Over|Under|Around|Unlike|Plus|Check|Formerly|Once|Each|Every|Some|Most|Many|Find|Ask|Bring|Park|Call|Book|Join|Meet|Explore|Hike|Swim|Skate|An?|Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday)\s+/;
-  const ALLOW = ["Fitzgerald Recreation Area"];
+  const ALLOW = ["Fitzgerald Recreation Area", "Fitzgerald Conservation Area", "Hermit Island", "Giant's Stairs"];
   const norm = s => s.toLowerCase().replace(/’/g, "'").replace(/'s\b/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
   const re = new RegExp("((?:[A-Z][\\w'’-]*\\s+(?:of\\s+)?){2,6}(?:" + KIND + "))\\b", "g");
   const list = process.argv.includes("--gaps");
@@ -52,14 +53,42 @@ for (const dir of [".", "reddeer", "nnj"]) {
     const known = [...P.map(p => p.n), ...Object.keys(T), ...live.map(p => p.t || "")].map(norm).filter(Boolean);
     const listed = nm => { const n = norm(nm); return known.some(k => k === n || k.includes(n) || (n.includes(k) && k.includes(" "))); };
     const miss = new Map();
-    for (const p of live) {
-      const txt = [p.ed, p.tip, ...(p.hu || []), p.hsp, p.pk].filter(x => typeof x === "string").join(" "), found = new Set();
+    const W = {}, FD = {};
+    new Function("window", fs.readFileSync(path.join(dir, "events.js"), "utf8"))(W);
+    new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(FD);
+    const sources = live.map(p => [p.n, [p.ed, p.hs, p.tip, ...(p.hu || []), p.hsp, p.pk]])
+      .concat(W.EVENTS.map(e => [e.n + " (event)", [e.ed]]), FD.EATS.map(e => [e.n + " (food)", [e.w]]));
+    for (const [who, parts] of sources) {
+      const txt = parts.filter(x => typeof x === "string").join(" "), found = new Set();
       for (const m of txt.matchAll(re)) { let nm = m[1].trim(); while (LEAD.test(nm)) nm = nm.replace(LEAD, ""); if (nm.split(/\s+/).length >= 3 && !SKIP.test(nm)) found.add(nm); }
       for (const a of ALLOW) if (txt.includes(a)) found.add(a);
-      for (const nm of found) if (!listed(nm)) miss.set(nm, (miss.get(nm) || []).concat(p.n));
+      for (const nm of found) if (!listed(nm)) miss.set(nm, (miss.get(nm) || []).concat(who));
     }
-    if (rough.length || miss.size) console.log(`! ${dir}: ${rough.length} pins under 4 decimals, ${miss.size} places named in listings but not listed` + (list ? "" : " (--gaps to list)"));
+    if (rough.length || miss.size) console.log(`! ${dir}: ${rough.length} pins under 4 decimals, ${miss.size} places named on the site but not listed` + (list ? "" : " (--gaps to list)"));
     if (list) { rough.forEach(p => console.log(`    pin  ${p.n}: ${p.ll.join(", ")}`)); for (const [k, v] of miss) console.log(`    name ${k}  (in ${v.join("; ")})`); }
+  }
+  /* (c) food coverage: places with no eats.js pick within 6 miles in a straight line (about 10 minutes by road),
+     and within 8 miles (beyond that the card says "No picks close by yet"). Counted per county (Maine, North Jersey;
+     NY/PA places by state) or per town (Alberta, whose town list has no counties). --gaps lists the worst areas. */
+  const mi = (a, b) => { const r = Math.PI / 180, dl = (b[0] - a[0]) * r, dg = (b[1] - a[1]) * r, x = Math.sin(dl / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dg / 2) ** 2; return 7917.6 * Math.asin(Math.sqrt(x)); };
+  for (const [dir, tv] of [[".", "ME_TOWNS"], ["nnj", "NJ_TOWNS"], ["reddeer", null]]) {
+    const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")().filter(p => !p.same && !p.gone && Array.isArray(p.ll));
+    const F = {}; new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F);
+    const E = F.EATS.filter(e => e.ll);
+    const TW = tv ? new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + tv)() : [];
+    const area = p => {
+      if (!tv) return p.t || "?";
+      if (p.st && p.st !== (tv === "NJ_TOWNS" ? "NJ" : "ME")) return p.st;
+      const byName = TW.find(t => t[0] === p.t); if (byName) return byName[1];
+      let best = null, bd = 1e9; for (const t of TW) { const d = mi(p.ll, [t[2], t[3]]); if (d < bd) { bd = d; best = t[1]; } } return best || "?";
+    };
+    const near = p => E.reduce((m, e) => Math.min(m, mi(p.ll, e.ll)), 1e9);
+    const by = new Map(); let g6 = 0, g8 = 0;
+    for (const p of P) { const d = near(p), a = area(p), r = by.get(a) || { n: 0, g6: 0, g8: 0 };
+      r.n++; if (d > 6) { r.g6++; g6++; } if (d > 8) { r.g8++; g8++; } by.set(a, r); }
+    console.log(`! ${dir}: ${g6} of ${P.length} places have no food pick within ~10 min (6 mi), ${g8} none within 8 mi` + (list ? "" : " (--gaps to list by area)"));
+    if (list) [...by].filter(([, r]) => r.g6).sort((a, b) => b[1].g6 - a[1].g6 || b[1].n - a[1].n)
+      .forEach(([a, r]) => console.log(`    food ${a}: ${r.g6} of ${r.n} without (${r.g8} beyond 8 mi)`));
   }
 }
 
@@ -99,6 +128,9 @@ for (const dir of [".", "reddeer", "nnj"]) {
 /* search: real searches on each built page must still put the right places on top (tools/search-tests.js, cases in search-cases.js) */
 try { const r = require("./search-tests.js").run(); r.bad ? fail(`search: ${r.bad} of ${r.n} tests fail:\n` + r.out.join("\n")) : ok(`search (${r.n} tests on the three sites)`); }
 catch (e) { fail("search tests: " + e.message); }
+/* place links: names of listed places in listing, event and food text link to their small card (tools/link-tests.js) */
+try { const out = execFileSync(process.execPath, ["tools/link-tests.js"], { encoding: "utf8" }).trim(); ok(out.replace(/^✓ /, "")); }
+catch (e) { fail("place links:\n" + String(e.stdout || e.message).trim()); }
 
 /* wording: known, accepted hits are proper names (Theatre, Centre in Maine names; SING!, MAROONED!) */
 const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("\n")
