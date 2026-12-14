@@ -4,7 +4,7 @@
 # me-sw maybe list (York, Cumberland, Sagadahoc, Androscoggin, Oxford)
 
 ## Own site seen, but held back
-- Ricker Hill Orchards | Turner | Apples, Blueberries (u-pick) | https://rickerhill.com/u-pick/ , https://rickerhill.com/u-pick-blueberries/ | Real family u-pick (295 Buckfield Rd, Turner, ME 04282; corn maze, bounce houses, petting zoo, birthday parties) but also runs a hard cider tasting room, so maybe list per rules. No picking months or prices on site.
+- (ADDED Dec 14 on the owner's word, see maine-pyo-places.json) Ricker Hill Orchards | Turner | Apples, Blueberries (u-pick) | https://rickerhill.com/u-pick/ , https://rickerhill.com/u-pick-blueberries/ | Real family u-pick (295 Buckfield Rd, Turner, ME 04282; corn maze, bounce houses, petting zoo, birthday parties) but also runs a hard cider tasting room, so maybe list per rules. No picking months or prices on site.
 - Kelly Orchards | Acton | Apples, Peaches | https://kellyorchards.com/ | Own site says "open seasonally for Pick Your Own peaches and apples" (82 Sanborn Road, Acton, ME 04001) but gives no dates, hours or year; says call or follow Facebook/Instagram. Can't confirm current season.
 - Snell Family Farm | Buxton | Apples | https://www.snellfamilyfarm.com/pick-your-own | Own PYO page: apple season mid-Sept to mid-Oct, prepaid bags at farm stand, no pets in orchard (1000 River Road, Buxton, ME 04093). No year anywhere on site (footer 2020), so currency not confirmed.
 - Brackett's Orchard | Limington | Apples | https://brackettorchard.com/ | PYO at 32 Staples Rd, Limington (stand 224 Sokokis Ave); PYO 9-4 Sat-Sun. Only dated notice is "open 9/12/20", so nothing newer than 2024 confirmed.
@@ -53,7 +53,7 @@
 
 | Name | Town | Crops | URL | Why not added |
 |---|---|---|---|---|
-| Morrison Hill Orchard | Farmington | Apples (Sept-Oct) | https://www.morrisonhillorchard.net | Real u-pick (own site: pick your own Sept-Oct, 272 Morrison Hill Rd), but runs Ayuh Cidery & Outlaw Pizza on site (hard cider) - rule puts bar/cidery + u-pick on maybe. Own site also hosts birthday parties. Squarespace page says "See you in 2026" after 2025 season. |
+| (ADDED Dec 14 on the owner's word) Morrison Hill Orchard | Farmington | Apples (Sept-Oct) | https://www.morrisonhillorchard.net | Real u-pick (own site: pick your own Sept-Oct, 272 Morrison Hill Rd), but runs Ayuh Cidery & Outlaw Pizza on site (hard cider) - rule puts bar/cidery + u-pick on maybe. Own site also hosts birthday parties. Squarespace page says "See you in 2026" after 2025 season. |
 | Mueller's Fruit Farm | Thorndike | Strawberries, raspberries, apples? | https://muellersfruitfarm.com/ | Active 2026 (store closed Nov 25, 2026), photo captions "Ready to Pick", but no page read states public picking. Harvest-updates page has no u-pick text. |
 | Sheepscot General at Uncas Farm | Whitefield | Strawberries | https://www.sheepscotgeneral.com | Own site mentions organic U-pick strawberries (newsletter announces opening) but it is mainly a country store/cafe with pizza and a wine club; no months/years for u-pick. |
 | Stevenson's Strawberries | Wayne | Strawberries (late June-mid July), pumpkins | https://stevensonstrawberryfarm.com/ | Real PYO farm (271 Tucker Rd, daily 7-7 in season) but site shows nothing newer than (c) 2023. Needs a current-season check (Facebook / phone). |

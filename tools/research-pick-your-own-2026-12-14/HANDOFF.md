@@ -8,11 +8,11 @@ No site code changes are needed except the one-line tool fix in step 1.
 
 | Region | New farms | Existing listings to mark | Held | PYO farms after (was) |
 |---|---|---|---|---|
-| Maine | 22 | 1 (Pineland Farms) | 0 | 27 (4) |
+| Maine | 24 | 1 (Pineland Farms) | 0 | 29 (4) |
 | North Jersey | 21 | 2 (Alstede Farms, Abma's Farm) | 2 | 34 (11) |
 | Central Alberta | 6 | 0 | 0 | 8 (2) |
 
-Kinds: Maine 11 apple or berry farms, 1 flower and berry farm, 8 cut-your-own Christmas tree farms, plus wild blueberry
+Kinds: Maine 13 apple or berry farms, 1 flower and berry farm, 8 cut-your-own Christmas tree farms, plus wild blueberry
 raking (Kingsbury Plantation) and organic blueberries and cranberries (Pembroke). North Jersey 9 orchards and berry
 farms, 12 cut-your-own Christmas tree farms. Alberta 3 berry or saskatoon u-picks, 1 flower and fruit u-pick, 1 tree
 farm and 1 agritourism farm with u-pick fields.
@@ -22,7 +22,7 @@ crops with the months picking usually runs, and a street address in `_addr` (pin
 `add-places.js` was dry-run on copies of today's main: no errors, no duplicate names, no exclamation marks.
 
 Files in this folder:
-- maine-pyo-places.json (22), nnj-pyo-places.json (21), reddeer-pyo-places.json (6): new records.
+- maine-pyo-places.json (24), nnj-pyo-places.json (21), reddeer-pyo-places.json (6): new records.
 - mark-existing.json: existing listings to mark, with crops, months and sources.
 - nnj-held.json (2): Race Farm (Blairstown) and Hillview Farms (Gillette). Do NOT add them now: Race Farm's site still
   says "closed for the 2025 season, see you next year" with nothing for 2026, and Hillview's site shows no year at all.
@@ -64,12 +64,12 @@ Files in this folder:
    supabase/listed-places-*.sql files (or the cloud session runs them).
 8. **Publish on All clear,** then report counts per region and any farms held for pins.
 
-## The owner's call (ask, don't decide)
+## The owner's decisions (Dec 14)
 
-- **Prairie Gardens (Bon Accord, AB):** real u-pick fields, but you pay farm admission to pick, and it also has mazes,
-  a petting farm and a garden centre. It's included; drop it if he thinks it's too commercial.
-- **Morrison Hill Orchard (Farmington, ME) and Ricker Hill Orchards (Turner, ME):** real pick-your-own apples, but each
-  runs a hard-cider tasting room. Left on the maybe list under the "no wineries or cideries" rule.
+- "Keep all three": Prairie Gardens (Bon Accord, AB) stays in, and Morrison Hill Orchard (Farmington, ME) and Ricker
+  Hill Orchards (Turner, ME) are added, though each also sells hard cider. Both are in maine-pyo-places.json.
+- Morrison Hill: its pages show no year; add it only if its own site shows a 2026 or 2027 season (an earlier pass saw
+  "See you in 2026"). Its picking days and hours aren't posted, so `h` stays empty.
 
 ## What's still thin, and why
 
