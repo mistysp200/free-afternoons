@@ -20,7 +20,9 @@ function load(k) {
   const { P, TOP } = new Function(fs.readFileSync(path.join(ROOT, R.dir, "places.js"), "utf8") + ";return{P:PLACES,TOP}")();
   const T = new Function(fs.readFileSync(path.join(ROOT, R.dir, "towns.js"), "utf8") + ";return " + R.towns)();
   const L = P.filter(p => !p.same && !p.gone).map(p => Object.assign({}, p, { fl: p.f ? p.f.split(" ") : [] }));
-  return { SRCH, driveMin, L, TOP, T, home: R.home };
+  const E = new Function(fs.readFileSync(path.join(ROOT, R.dir, "events.js"), "utf8").replace("window.EVENTS", "var EVENTS") + ";return EVENTS")()
+    .map(e => Object.assign({}, e, { p: L.find(p => p.n === e.at) || null })).filter(e => e.p);
+  return { SRCH, driveMin, L, TOP, T, E, home: R.home };
 }
 const RAD = Math.PI / 180;
 const miles = (a, b) => { const d = Math.sin((b[0] - a[0]) * RAD / 2) ** 2 + Math.cos(a[0] * RAD) * Math.cos(b[0] * RAD) * Math.sin((b[1] - a[1]) * RAD / 2) ** 2; return 3958.8 * 2 * Math.asin(Math.sqrt(d)); };
@@ -57,11 +59,31 @@ const CASES = require("./search-cases.js");
 /* searches for the Want to go tests: the two farthest matches get starred and must then lead */
 const WANTQ = { me: ["playground", "library", "beach"], ab: ["playground", "library"], nj: ["playground", "library"] };
 
+/* card labels (SRCH.hoursLabel) and tip order (SRCH.tipSort): the same on every page */
+const fmt = h => { let H = Math.floor(h), M = Math.round((h - H) * 60); return (H % 12 || 12) + (M ? ":" + String(M).padStart(2, "0") : "") + (H >= 12 ? "pm" : "am"); };
+const LABELS = [ // [opens, closes, window start, window end, extra, kind, label]
+  [10, 16, 12, 17, {}, "open", "Closes at 4pm"], [14, 20, 12, 17, {}, "open", "Opens at 2pm"], [9, 17, 12, 17, {}, "open", "Open 9am–5pm"],
+  [13, 15, 12, 17, {}, "open", "Open 1pm–3pm"], [10, 16, 15.5, 18.5, {}, "closed", "Closes at 4pm"], [16.5, 20, 12, 17, {}, "closed", "Opens at 4:30pm"],
+  [18, 21, 12, 17, {}, "closed", "Opens at 6pm"], [9, 11, 12, 17, {}, "closed", "Closed then · open 9am–11am"], [6, 16.1, 12, 17, { dawn: 1, dusk: 1 }, "open", "Open until dusk"],
+  [6, 19, 12, 17, { dawn: 1, dusk: 1 }, "open", "Open dawn–dusk"], [10, 16, 9, 12, {}, "open", "Opens at 10am"], [9, 12, 9, 17, {}, "open", "Closes at 12pm"]];
+const TIPQ = [[[0, 3, 1, 2, 0, 5], [5, 1, 3, 0, 2, 4]], [[1, 0, 1], [0, 1, 2]], [[2, 2, 4], [2, 0, 1]]]; // yes votes per tip → expected order (indexes)
+function units(k, D, out) {
+  let bad = 0, n = 0;
+  for (const [o, c, s, e, h, kind, label] of LABELS) { n++; const r = D.SRCH.hoursLabel(o, c, s, e, h, fmt);
+    if (r.k !== kind || r.label !== label) { bad++; out.push(`  ${k} label ${o}–${c} for ${s}–${e}: got ${r.k} "${r.label}", want ${kind} "${label}"`); } }
+  for (const [ys, want] of TIPQ) { n++; const got = D.SRCH.tipSort(ys.map((y, i) => ({ i, y })), x => x.y).map(x => x.i);
+    if (got.join() !== want.join()) { bad++; out.push(`  ${k} tip order for votes ${ys}: got ${got}, want ${want}`); } }
+  for (const [q, want] of CASES.events[k] || []) { n++; const names = [...D.SRCH.events(q, D.E, D.TOP).keys()].map(e => e.n);
+    const miss = want.filter(w => !names.includes(w)); if (want.length ? miss.length : names.length) { bad++; out.push(`  ${k} events "${q}": ${want.length ? "missing " + miss.join("; ") : "expected none"} (got ${names.slice(0, 4).join("; ") || "nothing"})`); } }
+  return { bad, n };
+}
+
 function run(only) {
   let bad = 0, n = 0; const out = [];
-  for (const k of Object.keys(CASES)) {
+  for (const k of Object.keys(REG)) {
     if (only && k !== only) continue;
     const D = load(k);
+    { const u = units(k, D, out); bad += u.bad; n += u.n; }
     for (const [q, town, want, top = 3, x = {}] of CASES[k]) {
       if (!want.length && !x.none && !x.free && !x.indoor && !x.flag && !x.not) throw new Error(k + ' "' + q + '": a test needs names or a check');
       n++; const rows = search(D, q, town), names = rows.map(r => r.p.n), head = names.slice(0, top), errs = [];

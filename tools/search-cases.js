@@ -221,4 +221,10 @@ module.exports = {
     ["pyramid mountain", 0, ["Pyramid Mountain Natural Historic Area"], 1],
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
+  /* event searches (Places search shows the soonest few in a box above the places): [search, event names that must match ([] = none)] */
+  events: {
+    me: [["homeschool social", ["Homeschool Social"]], ["reptile", ["Live Reptile Show"]], ["lego", ["Drop-In Legos"]], ["xqzv", []]],
+    ab: [["chess", ["After School Chess Club"]], ["lego", ["Lego Club"]], ["story time", ["All Age Story Time"]], ["xqzv", []]],
+    nj: [["read to cory", ["Read to Cory (therapy dog)"]], ["farmers market", ["Sussex County Farmers Market"]], ["xqzv", []]],
+  },
 };

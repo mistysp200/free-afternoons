@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6q7cYCjUrTgYvfBRb9uvevCthQfKmQSetj7v3W3IMoU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bSY2PJkMO9HBZte4e+a5VflXI6w3N3Sjypkf55UT8VY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Free Afternoons</title>
 <meta name="description" content="700+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -290,6 +290,11 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .ev h3{margin:0 0 2px;font-size:17px}.ev p{margin:6px 0 0;font-size:14.5px;line-height:1.45}
 .evx{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--mute)}
 .ev .acts{margin-top:10px}.evx a{color:var(--sea2);font-weight:600}
+.evrow{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 12px;margin:0 0 12px}.evrow[hidden]{display:none}
+.evrh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 6px}.evrh b{font:700 13px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.evri{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);padding:7px 0;font:inherit;cursor:pointer}.evri:first-of-type{border-top:0}
+.evri .evd{flex:none;min-width:52px;padding:4px 2px}.evri span{min-width:0}.evri strong{display:block;font-size:15px}.evri small{display:block;color:var(--mute);font-size:13px}
+.evri:hover strong{text-decoration:underline}.evri:focus-visible{outline:3px solid var(--buoy);outline-offset:2px;border-radius:8px}
 .w.evhere ul{margin:4px 0 0;padding-left:18px}.w.evhere li{margin:2px 0}
 .card:not(:has(.chead[aria-expanded=true])){cursor:pointer;transition:border-color .15s}.card:not(:has(.chead[aria-expanded=true])):hover{border-color:color-mix(in srgb,var(--sea2) 55%,var(--line))}
 .cmore{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--sea2);white-space:nowrap}
@@ -806,6 +811,7 @@ body.giftopen{overflow:hidden}
     <div id="hints"></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
       <p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p></div>
+    <section class="evrow" id="evrow" aria-label="Matching events" hidden></section>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
     <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
@@ -1145,8 +1151,7 @@ function status(p){
   if(!h.open)return{k:"closed",label:"Closed "+DN[d.getDay()]};
   if(!h.times)return{k:"likely",label:"Open "+DN[d.getDay()]+", hours unconfirmed"};
   const[o,c]=h.times;if(o===0&&c===24)return{k:"open",label:"Open 24 hrs"};
-  const lbl=(h.dawn?"dawn":fmtH(o))+"–"+(h.dusk?"dusk":fmtH(c)),ov=Math.min(F.e,c)-Math.max(F.s,o);
-  return ov>=Math.min(1,F.e-F.s)-1e-9?{k:"open",label:"Open "+lbl}:{k:"closed",label:"Closed then"}}
+  return SRCH.hoursLabel(o,c,F.s,F.e,h,fmtH)}
 /* ---------- search: one matcher for places and events. It touches nothing on the page, so tools/check.js can test it ----------
    Words are compared whole, with plurals folded (museums = museum) and accents dropped. Any two words that a listing
    also writes as one match each other both ways (skate park = skatepark, disc golf = discgolf). SYN groups mean the
@@ -1425,7 +1430,16 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
       let pick=0;if(!ok(h))for(let i=1;i<rest.length;i++){const r=rest[i];if(o.tier(r)!==o.tier(h)||o.score(h)-o.score(r)>o.gap)break;if(ok(r)){pick=i;break}}
       out.push(rest.splice(pick,1)[0])}
     return out}
-  return{places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,asked,fold,stem,sound}})();
+  /* Card label for a place open o–c (hours) when the chosen window is s–e. Open for (most of) the window: "Open 10am–4pm",
+     or "Closes at 3pm" / "Opens at 2pm" when it shuts or opens partway through. Open less than an hour of it (or none): it
+     counts as closed, and the label says when it opens, that it closes soon, or what its hours are. h.dawn / h.dusk: sun times, named as such. */
+  function hoursLabel(o,c,s,e,h,fmt){h=h||{};const O=h.dawn?"dawn":fmt(o),C=h.dusk?"dusk":fmt(c),ov=Math.min(e,c)-Math.max(s,o),eps=1e-9;
+    if(ov>=Math.min(1,e-s)-eps){if(o>s+eps&&c<e-eps)return{k:"open",label:"Open "+O+"–"+C};if(o>s+eps)return{k:"open",label:"Opens at "+O};
+      if(c<e-eps)return{k:"open",label:h.dusk?"Open until dusk":"Closes at "+C};return{k:"open",label:"Open "+O+"–"+C}}
+    if(o>s+eps)return{k:"closed",label:"Opens at "+O};if(c>s+eps)return{k:"closed",label:"Closes at "+C};return{k:"closed",label:"Closed then · open "+O+"–"+C}}
+  /* tips: Solid ones (2+ helpful votes) first, most votes leading; the rest keep their order */
+  const tipSort=(list,yes)=>list.map((x,i)=>({x,i,y:yes(x)})).sort((a,b)=>((b.y>=2)-(a.y>=2))||(a.y>=2&&b.y>=2?b.y-a.y:0)||a.i-b.i).map(r=>r.x);
+  return{hoursLabel,tipSort,places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,asked,fold,stem,sound}})();
 /* dogs: p.dg = [yes|leash|no, note, source] from an official page; welcome or leashed counts as dog-friendly */
 const dogOK=p=>!!(p.dg&&(p.dg[0]==="yes"||p.dg[0]==="leash")),DOGT={yes:"Dogs welcome",leash:"Leashed dogs welcome",no:"No dogs"};
 function passes(p,st){
@@ -1539,6 +1553,7 @@ function render(){
   {const sch=rows.filter(r=>r.st.k==="sched");if(sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
   if(F.sort==="suggested")mixKinds(rows);
   SHOWN=rows;renderPlanner();
+  renderEvRow();
   if(VIEW==="events"){renderEvents();$("#mapwrap").hidden=true;renderCal();renderSoon();renderBell();updateFbar();return}
   const nOpen=rows.filter(r=>r.st.k==="open").length;
   if(F.q){$("#rh").textContent=SRCH.places(F.q,PLACES,TOP).sounds?"Closest matches":"Search results";$("#count").textContent=rows.length+" place"+(rows.length===1?"":"s")}
@@ -1744,7 +1759,7 @@ function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const
       ask=TIPX&&!x.hidden_at&&!old?(own&&!ORG?(i.yes?" · "+i.yes+" found this helpful":""):" · "+yesB("Helpful")):TIPX&&old&&!x.hidden_at?(own&&!ORG?[i.yes?i.yes+(i.yes===1?" says":" say")+" still true":"",i.no?i.no+(i.no===1?" says":" say")+" not anymore":""].filter(Boolean).map(t=>" · "+t).join(""):
       ` · <span class="tipv">Still true? <button type="button" class="link" data-tipvote="${x.id}" data-v="1" aria-pressed="${!!(i.mine&&i.mine.still_true)}">Yes${i.yes?" ("+i.yes+")":""}</button> <button type="button" class="link" data-tipvote="${x.id}" data-v="0" aria-pressed="${!!(i.mine&&!i.mine.still_true)}">Not anymore${i.no?" ("+i.no+")":""}</button></span>`):"";
     return`<li class="tip${x.hidden_at?" hid":""}${i.stale?" stale":""}"><p>${esc(x.body)}</p><span class="s">${i.yes>=2?`<span class="solid" title="Two or more families found this helpful">Solid tip</span> `:""}${esc(x.name||"A family")}${n>1?` <span class="tc">(${n} tips)</span>`:""} · <span title="Posted ${tipDate(x.created_at)}">${x.visited?"Visited "+tipMonth(x.visited):tipDate(x.created_at)}</span>${i.stale?" · may be out of date":""}${x.hidden_at?" · hidden":""}${ask}${own?` · <button type="button" class="link" data-tipdel="${x.id}">Delete</button>`:` · <button type="button" class="link" data-tiprep="${x.id}">Report</button>`}${ORG?` · <button type="button" class="link" data-tiphide="${x.id}" data-h="${x.hidden_at?0:1}">${x.hidden_at?"Restore":"Hide"}</button>`:""}</span></li>`};
-  const cur=x=>{const i=info(x);return!i.stale&&i.fresh>=now-60*DAY},recent=list.filter(cur),older=list.filter(x=>!cur(x));
+  list=SRCH.tipSort(list,x=>info(x).yes);const cur=x=>{const i=info(x);return!i.stale&&i.fresh>=now-60*DAY},recent=list.filter(cur),older=list.filter(x=>!cur(x));
   const d=new Date(),today=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
   return`<b>Tips from families</b>${list.length?"":`<p class="note" style="margin:4px 0">No tips yet. Been lately? Share what other families should know.</p>`}
     ${recent.length?`<ul>${recent.map(li).join("")}</ul>`:""}${older.length?`<details><summary>Earlier (${older.length})</summary><ul>${older.map(li).join("")}</ul></details>`:""}
@@ -1807,6 +1822,18 @@ function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.fil
   $("#list").innerHTML=(on.length?(anyDay()?"":`<h3 class="evh">${esc(rd==="today"||rd==="tomorrow"?rd[0].toUpperCase()+rd.slice(1):fmtDay(from))}</h3>`)+on.map(e=>evCard(e,from)).join(""):"")
     +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Later on":"Next 60 days"}</h3>`+later.map(x=>evCard(x.e,x.d)).join(""):"")
     +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
+/* Places search: the next few matching events (soonest first, 3 at most) in a box above the places; each opens the Events tab.
+   Not shown for sound-alike matches, which are too loose for a box of their own. */
+const EVROW_MAX=3;
+function renderEvRow(){const box=$("#evrow");
+  if(VIEW!=="places"||!F.q||SRCH.events(F.q,EVENTS,TOP).sounds){box.hidden=true;box.innerHTML="";return}
+  const from=anyDay()?today():parseYmd(F.day),isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
+  const l=EVENTS.filter(evMatch).map(e=>{let d=evNext(e,from,60);if(d&&isToday&&ymd(d)===ymd(from)&&(e.e||e.s)&&(e.e||e.s)<hm)d=evNext(e,addDays(from,1),59);return{e,d}})
+    .filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
+  if(!l.length){box.hidden=true;box.innerHTML="";return}
+  box.innerHTML=`<div class="evrh"><b>Events</b>${l.length>EVROW_MAX?`<button type="button" class="link" data-view="events">See all ${l.length} events</button>`:""}</div>`
+    +l.slice(0,EVROW_MAX).map(({e,d})=>`<button type="button" class="evri" data-view="events"><span class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),esc(e.at),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></button>`).join("");
+  box.hidden=false}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>({e,d:evNext(e,today(),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
 function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
