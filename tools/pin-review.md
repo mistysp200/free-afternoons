@@ -153,66 +153,54 @@ From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/
 | Sammi's Family Entertainment Center | Waldoboro | 44.08505, -69.37423 |  |  | not found in OpenStreetMap |  |
 | Merrymeeting Arts Center | Bowdoinham | 44.0088, -69.89532 |  |  | not found in OpenStreetMap |  |
 
-## Central Alberta: 109 to check
+## Central Alberta: 148 to check
 
 | Place | Town | Pin now | Suggested | Off by | Why not moved | Found as |
 |---|---|---|---|---|---|---|
+| Centennial Park (Sylvan Lake) | Sylvan Lake | 52.31387, -114.08767 | 52.3821, -113.77597 | 22.5 km | would move 22.5 km | parking for 'Centennial Park' (openstreetmap.org/way/1265398400) |
 | Ellis Nature Centre (Ellis Bird Farm) | Lacombe County | 52.3586, -113.574 | 52.39039, -113.78237 | 14.6 km | only a loose match (address) | address '39502 Range Rd, Lacombe County' (openstreetmap.org/node/1557965311) |
 | Ellis Nature Centre Volunteers | Lacombe County | 52.3586, -113.574 | 52.39039, -113.78237 | 14.6 km | only a loose match (address) | address '39502 Range Rd, Lacombe County' (openstreetmap.org/node/1557965311) |
+| Bower Community Playground | Red Deer | 52.23822, -113.80816 | 52.17349, -113.86949 | 8.3 km | would move 8.3 km | parking for 'Community Playground' (openstreetmap.org/way/1271067496) |
+| Bowden SunMaze | Red Deer County | 51.95913, -114.09846 | 51.95961, -114.00988 | 6.1 km | only a loose match (address) | address '34530 Range Road, Red Deer County' (openstreetmap.org/node/8807836934) |
+| Gateway Christian School Playgrounds | Red Deer | 52.27952, -113.798 | 52.27834, -113.81297 | 1.0 km | only a loose match (address) | address '4210 59 Street, Red Deer' (openstreetmap.org/way/31944327) |
 | Okotoks Recreation Centre | Okotoks | 50.73111, -113.96484 | 50.72526, -113.97531 | 983 m | name only partly matches | entrance for 'Town of Okotoks' (openstreetmap.org/node/6790609353) |
 | Innisfail Outdoor Rinks | Innisfail | 52.02915, -113.96881 | 52.02034, -113.96914 | 980 m | only a loose match (address) | address '5804 42 St, Innisfail' (openstreetmap.org/way/24297380) |
 | Napoleon Lake Trail and Centennial Park | Innisfail | 52.02915, -113.96881 | 52.02034, -113.96914 | 980 m | only a loose match (address) | address '5804 42 St, Innisfail' (openstreetmap.org/way/24297380) |
 | Mirror Lake Park & Bill Fowler Centre | Camrose | 53.0212, -112.8325 | 53.01799, -112.81915 | 962 m | only a loose match (address) | address '5402 48 Ave, Camrose' (openstreetmap.org/way/1104862159) |
 | Mirror Lake Outdoor Skating | Camrose | 53.0215, -112.8318 | 53.01799, -112.81915 | 932 m | only a loose match (address) | address '5402 48 Ave, Camrose' (openstreetmap.org/way/1104862159) |
-| Banff Park Museum National Historic Site | Banff | 51.1747, -115.5703 | 51.18218, -115.5657 | 891 m | only a loose match (address) | address '91 Banff Ave, Banff' (openstreetmap.org/way/236653677) |
-| Manluk Centre | Wetaskiwin | 52.96655, -113.3729 | 52.96886, -113.36197 | 776 m | name only partly matches | parking for 'Manluk Center' (openstreetmap.org/way/439231076) |
-| Ponoka Aquaplex | Ponoka | 52.6781, -113.5742 | 52.67358, -113.58221 | 737 m | only a loose match (address) | address '5315 46 Ave, Ponoka' (openstreetmap.org/node/1173237679) |
-| Bleriot Ferry | Starland County | 51.56667, -112.88748 | 51.57306, -112.88584 | 720 m | no car park or trailhead mapped: the centre of the area is not the way in | feature 'Bleriot Ferry' (centre) (openstreetmap.org/node/360531994) |
+| Kiwanis Jean Statham Park | Olds | 51.78546, -114.11733 | 51.78613, -114.10497 | 853 m | only a loose match (address) | address '5511 56 Street, Olds' (openstreetmap.org/way/32103577) |
 | Battle River Lake & River Observation Program | Camrose | 53.02124, -112.83526 | 53.02063, -112.82466 | 712 m | only a loose match (address) | address '5415 49 Ave, Camrose' (openstreetmap.org/way/360055264) |
 | Ponoka Jubilee Library | Ponoka | 52.6815, -113.5813 | 52.67601, -113.57614 | 702 m | only a loose match (address) | address '5604 50 St, Ponoka' (openstreetmap.org/way/31941246) |
-| Mayer Aquatic Centre | Camrose | 53.0076, -112.8472 | 53.01104, -112.83842 | 701 m | only a loose match (address) | address '5600 44 Ave, Camrose' (openstreetmap.org/way/254884777) |
 | Pioneer Acres of Alberta Museum | Irricana | 51.333, -113.617 | 51.33078, -113.60858 | 635 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Pioneer Acres of Alberta' (centre) (openstreetmap.org/way/1188510224) |
 | Setters Place Ice Oval (Great Chief Park) | Red Deer | 52.26854, -113.83329 | 52.26358, -113.83776 | 630 m | only a loose match (address) | address '4707 Fountain Drive, Red Deer' (openstreetmap.org/way/31932211) |
 | Canyon Ski Resort | Red Deer County | 52.30446, -113.68294 | 52.30526, -113.69181 | 610 m | nearest car park is 610 m from the place: may not serve it | parking for 'Canyon Ski Resort' (openstreetmap.org/way/1547560526) |
-| River Bend Golf & Recreation Area (Nordic trails) | Red Deer | 52.31544, -113.77555 | 52.31605, -113.78438 | 604 m | the listing names a spot inside a bigger place; the lot found may be a different one | parking for 'River Bend Golf & Recreaction Area' (openstreetmap.org/way/503293174) |
-| Flatiron Building Museum | Lacombe | 52.4679, -113.7346 | 52.46296, -113.73088 | 604 m | only a loose match (address) | address '5005 50 Ave, Lacombe' (openstreetmap.org/node/1556752594) |
+| The Jungle Farm | Red Deer County | 52.0891, -113.89082 | 52.08517, -113.88554 | 566 m | no car park or trailhead mapped: the centre of the area is not the way in | feature 'The Jungle Farm' (centre) (openstreetmap.org/node/9790538293) |
 | Fort Ostell Museum | Ponoka | 52.67985, -113.5859 | 52.68025, -113.57755 | 565 m | only a loose match (address) | address '5320 54 Ave, Ponoka' (openstreetmap.org/way/31950244) |
-| Rocky Mountain House outdoor oval & rink | Rocky Mountain House | 52.377, -114.915 | 52.3803, -114.92069 | 533 m | only a loose match (address) | address '5332 50 Street, Rocky Mountain House' (openstreetmap.org/way/425436573) |
 | Trochu Arboretum & Gardens | Trochu | 51.83094, -113.22646 | 51.83095, -113.23418 | 531 m | only a loose match (address) | address '622 North Rd, Trochu' (openstreetmap.org/way/32190819) |
-| Lacombe Public Skating (Gary Moe Auto Group Sportsplex) | Lacombe | 52.47135, -113.7412 | 52.46992, -113.73393 | 518 m | only a loose match (address) | address '5429 53 St, Lacombe' (openstreetmap.org/way/819985601) |
-| TELUS World of Science – Edmonton | Edmonton | 53.5592, -113.5576 | 53.56122, -113.56442 | 503 m | only a loose match (address) | address '11211 142 St, Edmonton' (openstreetmap.org/way/27697119) |
 | Didsbury Aquatic Centre | Didsbury | 51.66195, -114.13427 | 51.66186, -114.14129 | 484 m | only a loose match (address) | address '1702 21 Ave, Didsbury' (openstreetmap.org/way/32095003) |
-| Blacksmith Shop Museum | Lacombe | 52.4675, -113.7323 | 52.46374, -113.72936 | 463 m | only a loose match (address) | address '5020 49 St, Lacombe' (openstreetmap.org/way/142239293) |
 | Harbour Pool | Fort Saskatchewan | 53.70251, -113.20916 | 53.69865, -113.20826 | 433 m | nearest car park is 431 m from the place: may not serve it | parking for 'Harbour Pool' (openstreetmap.org/way/264002881) |
+| Alliance and District Museum | Alliance | 52.43272, -111.7795 | 52.43605, -111.78261 | 426 m | only a loose match (address) | address '306 2 Avenue, Alliance' (openstreetmap.org/way/32385896) |
 | Optimist All Wheels Park & Bike Skills Park | Blackfalds | 52.38262, -113.80994 | 52.38333, -113.804 | 411 m | only a loose match (address) | address '4505 Womacks Road, Blackfalds' (openstreetmap.org/way/142439468) |
+| Centennial Park (Blackfalds) | Blackfalds | 52.3798, -113.78027 | 52.3821, -113.77597 | 388 m | the listing names a spot inside a bigger place; the lot found may be a different one | parking for 'Centennial Park' (openstreetmap.org/way/1265398400) |
 | Ponoka Multi-Use Skate Park | Ponoka | 52.67291, -113.57783 | 52.67601, -113.57614 | 363 m | only a loose match (address) | address '4515 50 Street, Ponoka' (openstreetmap.org/way/31941246) |
 | Alberta Legislature & Visitor Centre | Edmonton | 53.5367, -113.507 | 53.5337, -113.50584 | 342 m | name only partly matches | entrance for 'Alberta Legislature Building' (openstreetmap.org/node/12580318044) |
 | Maskepetoon Park | Red Deer | 52.27531, -113.86299 | 52.27728, -113.85934 | 331 m | no car park or trailhead mapped: the centre of the area is not the way in | feature 'Maskepetoon Park Lookout' (centre) (openstreetmap.org/way/119604671) |
 | Strachan Provincial Recreation Area | Rocky Mountain House | 52.26217, -115.16935 | 52.26264, -115.17414 | 330 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Strachan Provincial Recreation Area' (centre) (openstreetmap.org/way/430130370) |
+| Cosmic Skatepark | Bruderheim | 53.80383, -112.94346 | 53.80347, -112.93857 | 323 m | only a loose match (address) | address '5340 52 Avenue, Bruderheim' (openstreetmap.org/way/161797472) |
 | Father Lacombe Chapel Provincial Historic Site | St. Albert | 53.63859, -113.63091 | 53.63939, -113.62721 | 260 m | only a loose match (address) | address '2 St. Vital Avenue, St. Albert' (openstreetmap.org/way/1054244083) |
-| Sundre Aquaplex | Sundre | 51.7983, -114.6425 | 51.80057, -114.64276 | 253 m | only a loose match (address) | address '105 2 Avenue, Sundre' (openstreetmap.org/way/514369021) |
-| Centennial Park Outdoor Rink | Olds | 51.78837, -114.10812 | 51.79049, -114.10822 | 235 m | only a loose match (address) | address '5037 52 St, Olds' (openstreetmap.org/way/539909909) |
 | Government House | Edmonton | 53.5416, -113.54399 | 53.53959, -113.54416 | 224 m | no car park, trailhead or entrance mapped, and the place is too big to pin at its centre | feature 'Government House Park' (centre) (openstreetmap.org/way/540267937) |
-| Gaetz Lakes Sanctuary | Red Deer | 52.2846, -113.7938 | 52.28479, -113.79635 | 175 m | only a loose match (address) | address '6300 45 Ave, Red Deer' (openstreetmap.org/node/1559042397) |
-| Blackfalds Public Library | Blackfalds | 52.38395, -113.79655 | 52.38238, -113.79641 | 175 m | name only partly matches | feature 'Servus Credit Union Public Library - Blackfalds Library' (centre) (openstreetmap.org/node/11108990187) |
-| Homeschool Co-op at Blackfalds Public Library | Blackfalds | 52.38395, -113.79655 | 52.38238, -113.79641 | 175 m | name only partly matches | feature 'Servus Credit Union Public Library - Blackfalds Library' (centre) (openstreetmap.org/node/11108990187) |
-| Action Sports Park (Four Seasons Park) | Sylvan Lake | 52.30582, -114.08353 | 52.30479, -114.08522 | 163 m | only a loose match (address) | address '4725 43 Street, Sylvan Lake' (openstreetmap.org/node/1562167972) |
 | Historic Fort Normandeau | Red Deer | 52.2486, -113.8881 |  |  | not found in OpenStreetMap |  |
 | Waskasoo Park trail system | Red Deer | 52.269, -113.815 |  |  | not found in OpenStreetMap |  |
 | McKenzie Trails Recreation Area | Red Deer | 52.279, -113.7975 |  |  | not found in OpenStreetMap |  |
 | Sunnybrook Farm Museum | Red Deer | 52.24614, -113.80822 |  |  | not found in OpenStreetMap |  |
 | Michener Aquatic Centre | Red Deer | 52.26939, -113.78626 |  |  | not found in OpenStreetMap |  |
-| Rotary Picnic Park | Red Deer | 52.262, -113.8085 |  |  | not found in OpenStreetMap |  |
 | Red Deer Symphony Orchestra | Red Deer | 52.24416, -113.82851 |  |  | not found in OpenStreetMap |  |
 | Mary C. Moore Public Library | Lacombe | 52.46905, -113.7386 |  |  | not found in OpenStreetMap |  |
 | Big Valley Station, Roundhouse & Historical Society | Big Valley | 52.0323, -112.7651 |  |  | not found in OpenStreetMap |  |
 | Sylvan Lake Beachfront & Pier | Sylvan Lake | 52.3108, -114.0954 |  |  | not found in OpenStreetMap |  |
 | Skating on Sylvan Lake | Sylvan Lake | 52.312, -114.094 |  |  | not found in OpenStreetMap |  |
-| Fensala Hall Concert Series | Markerville | 52.1233, -114.1718 |  |  | not found in OpenStreetMap |  |
 | Medicine River Wildlife Centre | Spruce View | 52.043, -114.45 |  |  | not found in OpenStreetMap |  |
-| Rocky Mountain House multi-use trail & Helen Hunley Park | Rocky Mountain House | 52.3798, -114.9138 |  |  | not found in OpenStreetMap |  |
 | Caroline Municipal Library | Caroline | 52.0918, -114.7389 |  |  | not found in OpenStreetMap |  |
-| Sundre & District Museum and Pioneer Village | Sundre | 51.796, -114.646 |  |  | not found in OpenStreetMap |  |
 | Royal Tyrrell Museum of Palaeontology | Drumheller | 51.47935, -112.79006 |  |  | not found in OpenStreetMap |  |
 | Innisfail Aquatic Centre | Innisfail | 52.01841, -113.95349 |  |  | not found in OpenStreetMap |  |
 | Innisfail Public Library | Innisfail | 52.03134, -113.95853 |  |  | not found in OpenStreetMap |  |
@@ -221,7 +209,6 @@ From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/
 | Homeschool Programs at Innisfail Public Library | Innisfail | 52.0275, -113.9502 |  |  | not found in OpenStreetMap |  |
 | Homeschool Facebook groups around central Alberta | Central Alberta | 52.2686, -113.8103 |  |  | not found in OpenStreetMap |  |
 | 4-H Alberta clubs (central Alberta) | Red Deer | 52.2686, -113.8103 |  |  | not found in OpenStreetMap |  |
-| Nordegg Discovery Centre & Brazeau Collieries Mine Tours | Nordegg | 52.4722, -116.0714 |  |  | not found in OpenStreetMap |  |
 | Crescent Falls & Bighorn Canyon | Nordegg | 52.38737, -116.35599 |  |  | not found in OpenStreetMap |  |
 | Abraham Lake ice bubbles | Clearwater County | 52.2, -116.42 |  |  | not found in OpenStreetMap |  |
 | Sylvan Lake Pitch-in Week | Sylvan Lake | 52.30694, -114.0984 |  |  | not found in OpenStreetMap |  |
@@ -266,6 +253,58 @@ From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/
 | Hillhurst Sunnyside Farmers' Market | Calgary | 51.0575, -114.0925 |  |  | not found in OpenStreetMap |  |
 | Bridgeland Riverside Farmers' Market | Calgary | 51.052, -114.0407 |  |  | not found in OpenStreetMap |  |
 | Little White School | St. Albert | 53.63739, -113.62935 |  |  | not found in OpenStreetMap |  |
+| Kraay Family Farm (Lacombe Corn Maze) | Lacombe County | 52.45478, -113.81952 |  |  | not found in OpenStreetMap |  |
+| Mattie McCullough School Playground (Access for All) | Red Deer | 52.25002, -113.75142 |  |  | not found in OpenStreetMap |  |
+| Central Middle School Playground | Red Deer | 52.27028, -113.8076 |  |  | not found in OpenStreetMap |  |
+| West Park Middle School Playground | Red Deer | 52.25254, -113.8273 |  |  | not found in OpenStreetMap |  |
+| Evergreen Community Playground | Red Deer | 52.29878, -113.76116 |  |  | not found in OpenStreetMap |  |
+| Parkland C.L.A.S.S. Playground | Red Deer | 52.28143, -113.79819 |  |  | not found in OpenStreetMap |  |
+| Tricon Inclusive Playground | Lacombe | 52.49061, -113.71867 |  |  | not found in OpenStreetMap |  |
+| Popow's Kinsmen Park | Lacombe | 52.46859, -113.72897 |  |  | not found in OpenStreetMap |  |
+| Rotary Ann Park | Innisfail | 52.01829, -113.95543 |  |  | not found in OpenStreetMap |  |
+| Volunteer Firefighters Riverside Park | Ponoka | 52.67031, -113.56987 |  |  | not found in OpenStreetMap |  |
+| Kinsmen/Kinette Park | Ponoka | 52.68427, -113.57331 |  |  | not found in OpenStreetMap |  |
+| Tri-Services Park (Lucas Heights) | Ponoka | 52.6864, -113.59002 |  |  | not found in OpenStreetMap |  |
+| Valley Ridge Inclusive Playground | Blackfalds | 52.38535, -113.81295 |  |  | not found in OpenStreetMap |  |
+| Dinosaur Playground | Blackfalds | 52.38444, -113.80929 |  |  | not found in OpenStreetMap |  |
+| LaunchPad Trampoline Park (Southside) | Edmonton | 53.49831, -113.42032 |  |  | not found in OpenStreetMap |  |
+| LaunchPad Trampoline Park (Westside) | Edmonton | 53.54787, -113.64086 |  |  | not found in OpenStreetMap |  |
+| Flying Squirrel Trampoline Park South Calgary | Calgary | 50.98987, -113.95628 |  |  | not found in OpenStreetMap |  |
+| Discovery Park Outdoor Rink | Drayton Valley | 53.21821, -114.96791 |  |  | not found in OpenStreetMap |  |
+| Vegreville Lions Community Spray Park | Vegreville | 53.49222, -112.05422 |  |  | not found in OpenStreetMap |  |
+| Viking Municipal Library | Viking | 53.09192, -111.77041 |  |  | not found in OpenStreetMap |  |
+| Hardisty & District Public Library | Hardisty | 52.67547, -111.3045 |  |  | not found in OpenStreetMap |  |
+| Killam Public Library | Killam | 52.78844, -111.8568 |  |  | not found in OpenStreetMap |  |
+| Castor Municipal Library | Castor | 52.21958, -111.90608 |  |  | not found in OpenStreetMap |  |
+| Coronation Memorial Library | Coronation | 52.0935, -111.44855 |  |  | not found in OpenStreetMap |  |
+| Sedgewick Public Library | Sedgewick | 52.77413, -111.69186 |  |  | not found in OpenStreetMap |  |
+| Tofield Municipal Library | Tofield | 53.37129, -112.66555 |  |  | not found in OpenStreetMap |  |
+| Redwater Public Library | Redwater | 53.95225, -113.10692 |  |  | not found in OpenStreetMap |  |
+| Morinville Community Library | Morinville | 53.80166, -113.64781 |  |  | not found in OpenStreetMap |  |
+| Onoway Public Library | Onoway | 53.70575, -114.19006 |  |  | not found in OpenStreetMap |  |
+| Thorsby Municipal Library | Thorsby | 53.22511, -114.04211 |  |  | not found in OpenStreetMap |  |
+| Daysland Public Library | Daysland | 52.86618, -112.25989 |  |  | not found in OpenStreetMap |  |
+| Bon Accord Public Library | Bon Accord | 53.83626, -113.41253 |  |  | not found in OpenStreetMap |  |
+| Kinsmen Park and Kinsmen Lake | Strathmore | 51.04253, -113.39093 |  |  | not found in OpenStreetMap |  |
+| Dinosaur Hill and Wildflower Hill sledding | Strathmore | 51.05622, -113.38362 |  |  | not found in OpenStreetMap |  |
+| Sedgewick Archives Gallery & Museum | Sedgewick | 52.77426, -111.69254 |  |  | not found in OpenStreetMap |  |
+| Forestburg Historical Society Museum | Forestburg | 52.58241, -112.06433 |  |  | not found in OpenStreetMap |  |
+| Lougheed Iron Creek Museum | Lougheed | 52.74328, -111.54229 |  |  | not found in OpenStreetMap |  |
+| Sodbusters Archives Museum | Strome | 52.81205, -112.06568 |  |  | not found in OpenStreetMap |  |
+| Diplomat Mine Interpretive Site | Forestburg | 52.50579, -112.19071 |  |  | not found in OpenStreetMap |  |
+| Coronation Outdoor Swimming Pool | Coronation | 52.09466, -111.44728 |  |  | not found in OpenStreetMap |  |
+| Tofield Spray Park | Tofield | 53.3693, -112.65948 |  |  | not found in OpenStreetMap |  |
+| Killam Agriplex Pool | Killam | 52.7917, -111.85782 |  |  | not found in OpenStreetMap |  |
+| Alliance Community Multiplex Outdoor Rink | Alliance | 52.43772, -111.78353 |  |  | not found in OpenStreetMap |  |
+| Bassano Outdoor Pool | Bassano | 50.78989, -112.47147 |  |  | not found in OpenStreetMap |  |
+| Bassano & District Centennial Arena public skating | Bassano | 50.78991, -112.47198 |  |  | not found in OpenStreetMap |  |
+| Redwater Museum | Redwater | 53.95207, -113.10679 |  |  | not found in OpenStreetMap |  |
+| Carbon Centennial Swimming Pool | Carbon | 51.48476, -113.15198 |  |  | not found in OpenStreetMap |  |
+| Rob Naylor Splash Park | Three Hills | 51.70681, -113.26845 |  |  | not found in OpenStreetMap |  |
+| Nose Creek Regional Park | Airdrie | 51.27844, -114.01273 |  |  | not found in OpenStreetMap |  |
+| Leisure Lanes Bowling Centre | Ponoka | 52.67503, -113.57694 |  |  | not found in OpenStreetMap |  |
+| Tabb Lanes | Camrose | 53.02521, -112.82723 |  |  | not found in OpenStreetMap |  |
+| Krazy Lanes | Rocky Mountain House | 52.37304, -114.91978 |  |  | not found in OpenStreetMap |  |
 
 ## North Jersey: 46 to check
 
