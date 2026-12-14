@@ -62,7 +62,7 @@ rep(`A swimming hole, a homeschool class, a correction, or an idea for the site.
 rep(`<label><input type="radio" name="kind" value="homeschool"> Homeschool program</label>\n`, ``);
 rep(`homeschool:"Homeschool program",`, ``);
 rep(`Know a homeschool program, class or family event that should be here?`, `Know a class or family event that should be here?`);
-rep(`Filter by cost, indoors or out, topics or homeschool programs.`, `Filter by cost, indoors or out, or topics.`);
+rep(`then Filters for indoors or out, topics or homeschool programs.`, `then Filters for indoors or out, or topics.`);
 /* the Homeschool programs filter button goes; its other labels (unused without hsprog places) turn neutral */
 repRe(/<button type="button" class="chip hsm" data-hs="1"[\s\S]*?<\/button>/, "");
 rep(`Homeschool programs`, `Classes and programs`, 4);
