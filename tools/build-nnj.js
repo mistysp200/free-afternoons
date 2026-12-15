@@ -36,7 +36,7 @@ rep(`<meta name="theme-color" content="#143525"`, `<meta name="theme-color" cont
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
-rep(`content="Jordan Pond and the Bubbles in Acadia National Park, Maine"`, `content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey"`);
+rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey"`);
 rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
   `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties. Pick a day, time and drive time to see ${NP} places that are open, with cost and learning topics.`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
@@ -44,6 +44,10 @@ rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
 repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
+/* North Jersey keeps its 80% wash, plain text and no About photo */
+rep(`linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent))`, `linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent))`);
+rep(`.hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgb(0 0 0/.35)}\n`, ``);
+repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 /* hero: Ramapo Lake (hero.jpg, 1800x600) */
 rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 40%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
