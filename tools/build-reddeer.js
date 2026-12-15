@@ -77,7 +77,7 @@ rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
 repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
-rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 45%/cover`);
+rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) 21% 0%/cover`);
 /* a lighter wash over the photo, so the Rockies show through */
 rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent))`, `.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 72%,transparent),color-mix(in srgb,var(--sea) 52%,transparent))`);
 /* Maine-only extras: the hero text shadow and the About photo */
