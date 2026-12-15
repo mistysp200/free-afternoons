@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tN8X1cXcFYaPFDjbPNspmTc+WitqMi0Bg+H7H8appok=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bUAOOTbHRjVG79mNT1dYgM9Xh+ty8fmT0HNgiowFsk8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="d505e17eb5">
 <title>Free Afternoons · Central Alberta</title>
@@ -121,11 +121,6 @@ a{color:var(--sea2)}
 .agec .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold);font-weight:600}
 fieldset.pf{border:0;margin:0;padding:0;display:grid;gap:6px}
 fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
-.banner{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;background:var(--buoyBg);color:var(--ink);font-size:14px;padding:8px 44px 8px 14px;position:relative;text-align:center;border-bottom:1px solid color-mix(in srgb,var(--buoy) 30%,transparent)}
-.banner[hidden]{display:none}.banner a{color:inherit;font-weight:600}
-.banner .btn{min-height:32px;padding:4px 12px;font-size:13px}
-.banner .bx{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;background:transparent;color:var(--mute);font-size:20px;border-radius:8px;cursor:pointer}
-.banner .bx:focus-visible{outline:3px solid var(--buoy)}
 .howto{font-size:14px;color:var(--mute);margin:0 0 10px}
 .privnote{margin:0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:13px;color:var(--mute)}
 .privnote ul{margin:4px 0 0;padding-left:18px}
@@ -803,7 +798,6 @@ body.giftopen{overflow:hidden}
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
-<div class="banner" id="betaBanner" hidden><span>Hello! If you have stumbled onto this website, I hope you enjoy it! It's brand new, so please do share it with friends, and <a href="#contact">send me suggestions or corrections</a> anytime. Your patience is appreciated&nbsp;:)</span><button type="button" class="bx" id="betaX" aria-label="Hide this message">×</button></div>
 
 <section class="hero">
   <div class="hin">
@@ -3319,8 +3313,6 @@ async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr
   if(m[2]&&m[2]!==MYCODE&&!S.trips.some(x=>x.id===m[1])){if(!await addByLink(m[2]," to see this trip","This invite has expired. Ask the family who sent it for a new one."))return;await loadTrips()}
   openTrip(m[1])}
 window.addEventListener("hashchange",tripFromHash);
-{const beta=!store.get("fa.beta.v1",false);$("#betaBanner").hidden=!beta}
-$("#betaX").addEventListener("click",()=>{$("#betaBanner").hidden=true;store.set("fa.beta.v1",true)});
 /* ---------- organizer tools (shown only to the organizer; the database checks too) ---------- */
 const orgCtl=x=>`<div class="tsec orgc"><h3>Organizer</h3><p class="note" style="margin:0 0 10px">${x.hidden?"This trip is hidden from everyone except organizers.":"Hide this trip from everyone, remove someone with the × beside their name, or delete a chat message."}</p><button type="button" class="btn" data-orghide="${x.id}" data-h="${x.hidden?0:1}">${x.hidden?"Show this trip again":"Hide this trip"}</button></div>`;
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-orghide]");if(!b||!ORG)return;const hide=b.dataset.h==="1";
