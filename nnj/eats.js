@@ -40,5 +40,11 @@ window.EATS=[
 {n:"Bellvale Farms Creamery",t:"Warwick",ll:[41.24469,-74.28927],k:"ice cream",w:"Homemade ice cream on a dairy farm, with waffle cones, cakes and pies; open spring through fall",m:"4-11",web:"bellvalefarms.com"},
 {n:"Metuchen Diner",t:"Metuchen",ll:[40.54113,-74.36519],k:"diner",w:"Family-owned diner with a kids menu, open daily 7 am to 9 pm",m:"all",web:"metuchendiner.net"},
 {n:"City Limits Diner",t:"White Plains",ll:[41.03639,-73.77999],k:"diner",w:"Diner and bakery since 1994, serving breakfast, lunch and dinner seven days a week",m:"all",web:"citylimitsdiner.com"},
-{n:"Hamilton Family Restaurant",t:"Allentown",ll:[40.59476,-75.50012],k:"diner",w:"Classic family diner with a kids menu, open daily",m:"all",web:"hamfamallentown.com"}
+{n:"Hamilton Family Restaurant",t:"Allentown",ll:[40.59476,-75.50012],k:"diner",w:"Classic family diner with a kids menu, open daily",m:"all",web:"hamfamallentown.com"},
+{n:"PJ's Café at The Newark Museum of Art",t:"Newark",ll:[40.74316,-74.17176],k:"museum café",w:"Museum café with coffee, sandwiches, soups, salads and pastries baked in house; Thu-Sun noon-5 pm.",m:"all",web:"newarkmuseumart.org/visit/museum-guide"},
+{n:"Cosmic Café at Liberty Science Center",t:"Jersey City",ll:[40.70818,-74.05469],k:"museum café",w:"Science-center café with sandwiches, pizza and salads; inside the science center (ticket needed)",m:"all",web:"lsc.org/visit/food-and-drink"},
+{n:"Savanna Café at Turtle Back Zoo",t:"West Orange",ll:[40.76735,-74.2801],k:"zoo café",w:"Two-floor zoo café with hot dogs, burgers and fries; open during zoo hours, daily 10 am-3 pm; inside the zoo (ticket needed)",m:"all",web:"turtlebackzoo.com/dining"},
+{n:"Farm Barn Café at Duke Farms",t:"Hillsborough",ll:[40.5443,-74.62399],k:"museum café",w:"Nature-preserve café with soups around $6 and sandwiches about $10, from local food; Thu-Sat 10 am-3 pm.",m:"all",web:"dukefarms.org/cafe"},
+{n:"Dining Hall and Brew Ha-Ha Café at Raritan Valley Community College",t:"Branchburg",ll:[40.61028,-74.68761],k:"campus café",w:"Community-college dining hall with grill, hot entrées and pizza, mostly $5-$9; weekdays except Friday.",m:"all",web:"raritanval.edu/student-life/student-services/campus-dining"},
+{n:"Wayne Dining Hall at William Paterson University",t:"Wayne",ll:[40.94619,-74.19966],k:"college dining hall",w:"Renovated all-you-care-to-eat campus dining hall; visitors pay at the door, breakfast $9.50, lunch $12.25.",m:"9-5",web:"wpunj.edu/hospitality/dining-services"}
 ];
