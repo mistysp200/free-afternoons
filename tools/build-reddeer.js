@@ -55,6 +55,8 @@ function repRe(re, b, n = 1) {
 }
 
 /* ---- head ---- */
+/* example searches in the search box: only ones this region's data supports (no tide pools) */
+rep(`const QEX=["sledding","tide pools","splash pads","pick your own","disc golf","fossils"];`, `const QEX=["sledding","skating","splash pads","pick your own","disc golf","fossils"];`);
 // Food nearby distances in km
 rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";`, `const fdist=mi=>mi<0.25?"steps away":(mi*1.609<9.95?(mi*1.609).toFixed(1):Math.round(mi*1.609))+" km";`);
 // About dialog stays, with its own opening paragraph per region

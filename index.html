@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wuG5XGa8K8THXMnhcwMGgFwbnWzQnt1oVnJ7G3HD1iw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-H1tQjv63A3j7yaUPMYK5YQ3XQ7zi5DE7nCgW+1PCzX4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="7f1f900a82">
 <title>Free Afternoons</title>
@@ -839,7 +839,7 @@ body.giftopen{overflow:hidden}
   <main id="results">
     <div class="vsw" role="group" aria-label="Show places or events"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button></div>
     <div class="rhead"><div class="rtitle"><h2 id="rh">Places</h2><p id="count"></p></div>
-      <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Places, towns, topics" aria-label="Search places by name, town or topic"><button class="qgo" type="submit">Search</button></form>
+      <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Places, topics, activities" aria-label="Search places by name, topic or activity"><button class="qgo" type="submit">Search</button></form>
       <div class="rtools">
         <select class="sel" id="sort" aria-label="Sort"><option value="suggested">Suggested</option><option value="dist">Closest</option><option value="cost">Cheapest</option><option value="name">A to Z</option></select>
         <button class="btn" id="mapBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span id="mapBtnT">Map</span></button>
@@ -1076,7 +1076,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=f0dae372fa"></script>
+<script src="places.js?v=38ab190413"></script>
 <script src="eats.js?v=590ef74a8e"></script>
 <script src="events.js?v=95af27d92d"></script>
 <script src="towns.js?v=af155c8ba3"></script>
@@ -1581,8 +1581,8 @@ function renderSheet(){const s=$("#sheet");
   <div class="sgrid">
     ${sec("show","Show only",`<div class="row"><button type="button" class="chip hsm" data-hs="1" aria-pressed="${F.hs}"><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/><path d="M19.5 2.5l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z" fill="currentColor" opacity=".7"/></svg><span class="mag">Homeschool programs</span><span class="n">${HSN}</span></button><button type="button" class="chip gm" data-deal="1" aria-pressed="${F.deal}">${TAG}Family deals<span class="n">${DLN}</span></button><button type="button" class="chip gm" data-dogf="1" aria-pressed="${F.dog}">${PAW}Dog-friendly<span class="n">${DGN}</span></button><button type="button" class="chip gm" data-pgf="1" aria-pressed="${F.pg}">${SWING}Playgrounds<span class="n">${PGN}</span></button>${PYN?`<button type="button" class="chip gm" data-pyof="1" aria-pressed="${F.pyo}">${APPLE}Pick your own<span class="n">${PYN}</span></button>`:""}<button type="button" class="chip gm" data-type="game" aria-pressed="${F.types.includes("game")}">${BALL}Games &amp; sports<span class="n">${GMN}</span></button><button type="button" class="chip gm" data-type="market" aria-pressed="${F.types.includes("market")}">${BASKET}Markets<span class="n">${MKN}</span></button><button type="button" class="chip" data-wantf="1" aria-pressed="${F.want}">★ My Want to go list<span class="n">${nW}</span></button></div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.types.includes("game")+F.types.includes("market")))}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set")}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
-    ${sec("topics","Topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
-    ${sec("kind","Kind of place",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
+    ${sec("topics","Educational Topics",`<div class="row">${chips(Object.entries(TOP),v=>F.topics.includes(v),"top")}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
+    ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type")}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
     ${sec("prac","Amenities",`<div class="checks">${Object.entries(PRAC).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
     ${sec("also","Also show",`<div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div>`,[F.incCheck?"":"hiding places with no listed hours",F.showSeason?"showing out-of-season places":""].filter(Boolean).join(", "))}
   </div>`}
@@ -1900,6 +1900,9 @@ function nearHTML(p,row){const at=q=>+q.id.slice(1);
 /* ---------- Events: things someone runs at a set time (a library homeschool social, a family concert, a kids-free day),
    each hosted at a listed place, from events.js. A trip to an event is an ordinary trip at the host place, prefilled. ---------- */
 let VIEW="places";const QPH=$("#q").placeholder;
+/* the search box rests on its plain wording, then every few seconds shows a real example search (QEX, each checked against that site's data); it stops once the box is focused or has text, and for reduced motion */
+const QEX=["sledding","tide pools","splash pads","pick your own","disc golf","fossils"];
+{let qi=0;const qb=$("#q");if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{if(VIEW!=="places"||document.hidden||qb.value||document.activeElement===qb)return;qi=(qi+1)%(QEX.length+1);qb.placeholder=qi?"Try \u201C"+QEX[qi-1]+"\u201D":QPH},3500)}
 const DOWS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],NTH=["","1st","2nd","3rd","4th"];
 const EVENTS=(window.EVENTS||[]).map((e,i)=>Object.assign({},e,{id:"e"+i,p:PLACES.find(q=>q.n===e.at)||null})).filter(e=>e.p&&e.p.ll);
 /* does event e happen on date d? r: "Thu" weekly, "Tue,Thu", "2Thu" nth weekday of the month, "-1Sat" last; d: explicit dates */
@@ -1950,7 +1953,7 @@ function renderEvRow(){const box=$("#evrow");
   box.hidden=false}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===ymd(today())&&evDoneToday(e,nowHM()))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
-function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, towns":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
+function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, activities":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
 function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));
   openPlan(e.p.id);$("#plDate").value=date;if(e.s)$("#plTime").value=e.s;if(e.e&&END_OK)$("#plEnd").value=e.e;$("#plNote").value="For the "+e.n+".";renderSame();planMoreHint()}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-evplan],[data-qclear]");if(!b)return;

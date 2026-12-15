@@ -867,7 +867,7 @@ const PLACES=[
 ];
 const TOP={hist:"History",ind:"Wabanaki & Indigenous",art:"Art",eng:"Engineering & physics",geo:"Geology",space:"Space",marine:"Marine science",eco:"Ecology",animals:"Birds & animals",bot:"Botany",ag:"Farms & food",geog:"Geography",civ:"Community & helping",pe:"Sports & active play",lit:"Books & stories",perf:"Music, dance & theater",early:"Little ones"};
 const TYPES={museum:"Museum",historic:"Historic site",trail:"Trail & preserve",beach:"State park & beach",farm:"Farm & garden",market:"Markets",play:"Parks & play",swim:"Swimming",skate:"Skating",game:"Games & sports",rec:"Attraction",library:"Library",arts:"Music, dance & theater",lesson:"Classes & lessons",group:"Groups & co-ops",volunteer:"Volunteer"};
-const PRAC={acc:"Wheelchair accessible",stroller:"Stroller friendly",bath:"Restrooms",picnic:"Picnic spot",freepark:"Free parking",libpass:"Library pass available",tide:"Tide-dependent"};
+const PRAC={acc:"Wheelchair accessible",stroller:"Stroller friendly",bath:"Restrooms",picnic:"Picnic spot",freepark:"Free parking",libpass:"Library pass available"};
 const TOWNS={Brunswick:[43.9145,-69.9653],Topsham:[43.9276,-69.9759],Bath:[43.9109,-69.8206],Harpswell:[43.8000,-69.9800],Freeport:[43.8570,-70.1031],Wiscasset:[44.0029,-69.6656],Damariscotta:[44.0329,-69.5189],Augusta:[44.3106,-69.7795],Rockland:[44.1037,-69.1089],Portland:[43.6591,-70.2568]};
 const DUSK=[16.6,17.3,18.9,19.5,20.1,20.4,20.3,19.7,18.8,17.9,16.3,16.0],DAWN=[7.1,6.6,6.6,6.0,5.2,4.9,5.0,5.5,6.1,6.7,6.4,7.0];
 const DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DFULL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
