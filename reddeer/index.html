@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-k+hi6hvLtku9mlf5m5ukUUV7UP920aBdDZQNvvcUs3s=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cj/0l2HFbwdtHDnw+dEugnEjgUjA4b/vpk4mD4n/1rw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="d505e17eb5">
 <title>Free Afternoons · Central Alberta</title>
@@ -1057,7 +1057,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=dac2ed98d9"></script>
+<script src="places.js?v=7a34c154cb"></script>
 <script src="eats.js?v=9ad5ce2bf9"></script>
 <script src="events.js?v=10f02bdaef"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
@@ -1817,7 +1817,7 @@ function detHTML(p){
   <div><b>Cost</b>${esc(p.ct)}</div>${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p)*1.609)} km by road)</div>`}<div class="w">${mprevHTML(p)}</div>
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
-  <div class="w"><b>Parking & access</b>${lk(p.pk,p.id)}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
+  <div class="w"><b>Parking & access</b>${p.pk?lk(p.pk,p.id):esc("We\u2019ve checked, but nowhere official lists parking for this place.")}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
   ${p.dg&&DOGT[p.dg[0]]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+(p.dg[1]?". "+p.dg[1]:""))}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}
   ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
