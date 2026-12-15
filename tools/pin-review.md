@@ -217,13 +217,10 @@ From the OpenStreetMap pin audit (tools/pin-tiles.js, tools/pin-audit.js, tools/
 | Krazy Lanes | Rocky Mountain House | 52.37304, -114.91978 |  |  | not found in OpenStreetMap |  |
 | Deep Freeze: A Byzantine Winter Festival | Edmonton | 53.5704, -113.48088 |  |  | not found in OpenStreetMap |  |
 
-## North Jersey: 37 to check
+## North Jersey: 34 to check
 
 | Place | Town | Pin now | Suggested | Off by | Why not moved | Found as |
 |---|---|---|---|---|---|---|
-| Wawayanda State Park | Hewitt | 41.19035, -74.42862 |  |  | not found in OpenStreetMap |  |
-| Millbrook Village (Delaware Water Gap National Recreation Area) | Hardwick | 41.07391, -74.96321 |  |  | not found in OpenStreetMap |  |
-| Trailside Museums and Zoo at Bear Mountain | Bear Mountain | 41.31075, -73.98878 |  |  | not found in OpenStreetMap |  |
 | Lyman Avenue Park | Pequannock | 40.94954, -74.28337 |  |  | not found in OpenStreetMap |  |
 | Lynne Park | Lincoln Park | 40.92963, -74.30539 |  |  | not found in OpenStreetMap |  |
 | Willow Avenue Playground | Lincoln Park | 40.90872, -74.27598 |  |  | not found in OpenStreetMap |  |
