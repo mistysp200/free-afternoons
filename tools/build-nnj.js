@@ -88,6 +88,9 @@ rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (North J
 
 /* example searches in the search box: only ones this region's data supports (no tide pools) */
 rep(`const QEX=["sledding","tide pools","splash pads","pick your own","disc golf","fossils"];`, `const QEX=["sledding","skating","kayaking","pick your own","fossils","story time"];`);
+/* Maine-only banner treatment and photo credit */
+repRe(/\/\*MAINE-BANNER\*\/[\s\S]*?\/\*END-MAINE-BANNER\*\/\n/, "");
+rep(`  <span class="phcred">Photo: Ryan Knaus</span>\n`, "");
 /* ---- places across state lines, drive speeds, no tides ---- */
 rep(`+", Maine")`, `+", "+(p.st||"NJ"))`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", "+(p.st||"NJ"),details:`);
