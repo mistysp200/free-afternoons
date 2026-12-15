@@ -55,7 +55,7 @@ rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks
   `Trails, ledges, fire towers, lakes and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures.`, `<span class="nplaces">${NP}</span> places for North Jersey adventures.`, 2);
 rep(`<h1>Plan a Maine adventure</h1>`, `<h1>Plan a North Jersey adventure</h1>`);
-rep(`<b>Open: meet other homeschool families</b>`, `<b>Open: meet other families</b>`);
+rep(`all:"Meet other homeschool families.`, `all:"Meet other families.`);
 rep(`<span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span>`,
   `<span class="vp">A swimming hole, a class or a fix to a listing.</span><span class="ve">A family festival, a class series or a fix to a listing.</span>`);
 rep(`A swimming hole, a homeschool class, a correction, or an idea for the site.`, `A swimming hole, a class, a correction, or an idea for the site.`);
