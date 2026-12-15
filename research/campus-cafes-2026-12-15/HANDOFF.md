@@ -14,8 +14,8 @@ These are **food picks** (EATS in eats.js, nnj/eats.js, reddeer/eats.js), not pl
 | North Jersey | nj-ready.json | 6 | 1 | 3 museum cafés, 1 zoo café, 1 campus café, 1 college dining hall |
 | Central Alberta | ab-ready.json | 12 | 3 | 4 college dining halls, 3 student restaurants, 5 museum cafés |
 
-Not added yet, waiting on the owner:
-- **Hospital cafés** (me-hospital.json 8, nj-hospital.json 4). Most pages say "visitors" rather than "the public". Add only if the owner says yes.
+Not to add:
+- **Hospital cafés** (me-hospital.json 8, nj-hospital.json 4): the owner said Dec 15 "Leave them off". Do not add them.
 - **Held** (me-held.json, ab-held.json): EMCC Rangeley Café ($25 reservation lunch), Osprey Nest Café (April only, 2027 dates not posted), Lister Dining Hall at the U of A ($15.50-$21.99). Leave off unless the owner asks.
 
 ## Steps (one PC session, Sonnet is fine)

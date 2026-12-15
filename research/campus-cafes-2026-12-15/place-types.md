@@ -101,7 +101,7 @@ Key = the `_kind` code research files use. "Type" = the `ty` value on the site t
 
 | Key | Kind | Type | Notes |
 |---|---|---|---|
-| campuscafe | Hidden cheap eats open to the public: college cafés and student-union grills, dining halls with a walk-in door price, culinary-school student restaurants, museum, zoo and library cafés (added Dec 15 after the owner's Bowdoin Smith Union tip) | eats `k`: campus café, college dining hall, student restaurant, museum café, zoo café, library café | Own site must show the public may buy (a door price, "visitors welcome", cards taken at a spot not limited to students) and posted hours; note term-only hours and break closures. No chains, no students-only or card-only spots. Hospital cafés only if the owner says yes |
+| campuscafe | Hidden cheap eats open to the public: college cafés and student-union grills, dining halls with a walk-in door price, culinary-school student restaurants, museum, zoo and library cafés (added Dec 15 after the owner's Bowdoin Smith Union tip) | eats `k`: campus café, college dining hall, student restaurant, museum café, zoo café, library café | Own site must show the public may buy (a door price, "visitors welcome", cards taken at a spot not limited to students) and posted hours; note term-only hours and break closures. No chains, no students-only or card-only spots. No hospital cafés (owner, Dec 15: "Leave them off") |
 
 ## Commercial listings stay tight
 Private businesses go in only when they are plainly built for families and kids and worth a trip (indoor play, mini golf, escape rooms with
