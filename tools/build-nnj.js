@@ -48,8 +48,8 @@ repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 /* Alberta and North Jersey: a quiet email line at the bottom of About (no Contact-us footer link) */
 rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
-/* hero: the dry dock at Fayson Lakes, Kinnelon (hero.jpg, 2400x1200, the owner's own photo; anchored at the bottom so wide screens keep the deck and its whole reflection) */
-rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 100%/cover`);
+/* hero: the dry dock at Fayson Lakes, Kinnelon (hero.jpg, 2400x1200, the owner's own photo; anchored near the top of the deck so wide screens show the deck top, treeline and sky) */
+rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 34%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#24304a);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#13294f,#101e3a);--sea2:light-dark(#1d4384,#a9c3f0);--spruce:light-dark(#1d5596,#93c2f2);--buoy:light-dark(#8a6400,#f5cd4a);--buoyBg:light-dark(#fcf2cf,#2c240b);--gold:#f3c12e;--onGold:#1c1500;--mapb:#a9c3f0}`);
 
