@@ -93,5 +93,6 @@ window.EATS=[
 {n:"Auntie M's",t:"Greenville",ll:[45.45979,-69.59094],k:"breakfast",w:"Greenville's breakfast diner, serving from 6:30 to 11:30 am, dine in or take out",m:"all",web:"facebook.com/AuntieMsRestaurant"},
 {n:"Yanni's Pizza",t:"Blue Hill",ll:[44.42411,-68.5792],k:"pizza",w:"Greek-style pizza from fresh dough, made in Blue Hill since 2007",m:"all",web:"facebook.com/profile.php?id=61590379780962"},
 {n:"Early Bird Cafe",t:"South Berwick",ll:[43.23421,-70.80919],k:"breakfast",w:"Made-to-order breakfast and lunch on Main Street, open mornings into early afternoon",m:"all",web:"earlybird03908.square.site"},
-{n:"Fogarty's Restaurant & Bakery",t:"South Berwick",ll:[43.23676,-70.81615],k:"family restaurant",w:"Longtime Main Street restaurant known for generous portions and house-made desserts",m:"all",web:"fogartysrestaurant.net"}
+{n:"Fogarty's Restaurant & Bakery",t:"South Berwick",ll:[43.23676,-70.81615],k:"family restaurant",w:"Longtime Main Street restaurant known for generous portions and house-made desserts",m:"all",web:"fogartysrestaurant.net"},
+{n:"Elevenses Cafe & Bakery",t:"Brunswick",ll:[43.91767,-69.96674],k:"café",w:"Fantasy-themed café and bakery on Maine Street with pastries and brunch; open Wednesday to Sunday, 8 to 4",bo:0.5,web:"elevensesme.com"}
 ];

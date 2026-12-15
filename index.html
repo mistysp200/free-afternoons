@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BM6dxXYEdtJUh/HSklSThsM9uqLd0I3zyQrZjmSHtZE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wuG5XGa8K8THXMnhcwMGgFwbnWzQnt1oVnJ7G3HD1iw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="7f1f900a82">
 <title>Free Afternoons</title>
@@ -1077,7 +1077,7 @@ body.giftopen{overflow:hidden}
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
 <script src="places.js?v=f0dae372fa"></script>
-<script src="eats.js?v=f257eedeba"></script>
+<script src="eats.js?v=590ef74a8e"></script>
 <script src="events.js?v=95af27d92d"></script>
 <script src="towns.js?v=af155c8ba3"></script>
 <script>
@@ -1958,12 +1958,12 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[d
   if(b.dataset.view){if(b.dataset.view!==VIEW)setView(b.dataset.view);return}
   ev.preventDefault();ev.stopPropagation();openPlanEv(b.dataset.evplan,b.dataset.evd)},true);
 /* Food nearby: hand-picked family-friendly spots from eats.js (checked on their own sites), the nearest few that are
-   open in the chosen month, with a variety of kinds. Falls back to a map search for family restaurants. */
+   open in the chosen month, with a variety of kinds. An optional bo on a pick nudges it up by that many miles (capped at half a mile), so it shows often but never beats a clearly closer spot. Falls back to a map search for family restaurants. */
 const EATS=(window.EATS||[]).filter(e=>e.ll);
 const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";
 const foodMap=p=>`https://www.google.com/maps/search/family+restaurants/@${p.ll[0]},${p.ll[1]},13z`;
 function foodNear(p,n){const mon=(anyDay()?today():parseYmd(F.day)||today()).getMonth()+1,kc={},out=[];
-  for(const x of EATS.filter(e=>inSeason(e,mon)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>a.d-b.d)){
+  for(const x of EATS.filter(e=>inSeason(e,mon)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>(a.d-Math.min(a.e.bo||0,.5))-(b.d-Math.min(b.e.bo||0,.5)))){
     if(out.length===n)break;if((kc[x.e.k]||0)>=2)continue;kc[x.e.k]=(kc[x.e.k]||0)+1;out.push(x)}
   return out}
 const eatUrl=e=>e.web?"https://"+e.web:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.n+", "+e.t)}`;
