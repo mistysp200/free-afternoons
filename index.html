@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yebD2BJvzU6X3DTdnA9Xp2zZoRWR/vDWocQ+oUAcDOk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BM6dxXYEdtJUh/HSklSThsM9uqLd0I3zyQrZjmSHtZE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="7f1f900a82">
 <title>Free Afternoons</title>
@@ -3246,7 +3246,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */

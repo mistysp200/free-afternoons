@@ -2,7 +2,7 @@
    build-reddeer.js builds Alberta. Run from the project folder:  node tools/build-nnj.js  (check.js runs it).
    Every replacement must match exactly as many times as expected, or the build stops with an error.
    Data lives in nnj/places.js, nnj/towns.js, nnj/events.js and nnj/eats.js; images in nnj/.
-   North Jersey is for all families: no homeschool wording or homeschool filter, and no About note.
+   North Jersey is for all families: no homeschool wording or homeschool filter.
    Units, time zone and weather match Maine (US, Eastern). Places may sit in New York or Pennsylvania:
    give those a state, st:"NY" or st:"PA" (default NJ), so maps and calendars find the right town. */
 const fs = require("fs"), path = require("path");
@@ -26,8 +26,7 @@ const box = { s: fs.readFileSync(path.join(ROOT, "index.html"), "utf8").replace(
 const { rep, repRe } = replacer(box);
 
 /* ---- head ---- */
-repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
-rep(`<a href="#" id="footAbout">About</a> · `, `<a href="#" id="footContact">Contact us</a> · `);
+rep(`Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through facebook and yelp to get there.`, `Free Afternoons was made as a gift, a simple way for families to find new places and explore North Jersey with friends, without digging through facebook and yelp to get there.`);
 /* privacy.html and terms.html here are this region's own pages (tools/build-legal.js) */
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,

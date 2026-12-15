@@ -57,9 +57,8 @@ function repRe(re, b, n = 1) {
 /* ---- head ---- */
 // Food nearby distances in km
 rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";`, `const fdist=mi=>mi<0.25?"steps away":(mi*1.609<9.95?(mi*1.609).toFixed(1):Math.round(mi*1.609))+" km";`);
-// The About note is Maine only
-repRe(/<dialog id="about"[\s\S]*?<\/dialog>\n/, "");
-rep(`<a href="#" id="footAbout">About</a> · `, `<a href="#" id="footContact">Contact us</a> · `);
+// About dialog stays, with its own opening paragraph per region
+rep(`Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through facebook and yelp to get there.`, `Free Afternoons was made as a gift, a simple way for families to find new places and explore central Alberta with friends, without digging through facebook and yelp to get there.`);
 /* privacy.html and terms.html here are this region's own pages (tools/build-legal.js) */
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · Central Alberta</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
