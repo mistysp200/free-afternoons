@@ -1,0 +1,30 @@
+# North Jersey: looked at, not added
+
+- Montclair State University dining (Montclair) | https://www.montclair.edu/campus-life/dining-services-meal-plans | many chain outlets (Panera, Starbucks, Jersey Mike's); no hours or visitor/public wording on official pages; hours live on dineoncampus.com
+- Drew University, The Commons (Madison) | https://drew.edu/campus-life/dining/ | hours on CampusDish redirect, no visitor/door price found on drew.edu
+- Bergen Bistro student-run café, Bergen Community College (Paramus) | https://bergen.edu/?p=2122 | closed for Fall 2026; serves 'all Bergen Community College stakeholders', reservation form; $12 lunch Thursdays noon in spring - recheck in spring 2027
+- Arbor Restaurant, Sussex County Community College Culinary Institute (Newton) | https://sussex.edu/arbor | open to community but prix fixe $40 lunch / $50 dinner by reservation only - not cheap; Bake Shop Friday mornings mentioned only in an undated news item
+- Morris Museum (Morristown) | https://morrismuseum.org/faqs | no café or food mentioned
+- Bergen County Zoo (Paramus) | https://bergencountynj.gov/bergen-county-departments-of-parks/bergen-county-zoo | no snack bar or café mentioned on county page
+- Valley Hospital, Café Maitri (Paramus) | https://www.valleyhealth.com/patients-visitors/visitor-information-services | 'reserved for use only by our patients and those who are on site to visit a patient' - not for the public
+- Saint Clare's Denville / Dover hospital cafeterias | https://saintclares.com/patients-visitors/visitors-information/ | section marked 'Limited during COVID restrictions'; visitor meals by guest tray voucher; page looks out of date
+- Palisades Medical Center (North Bergen) | https://hackensackmeridianhealth.org/en/locations/palisades-medical-center/hospital-amenities | amenities page repeats Hackensack University Medical Center's cafés word for word - can't trust it for this building
+- Morristown Medical Center (Morristown) | https://atlantichealth.org/patients-visitors/hospital-stays-visits/meals-dining.html | Atlantic Health meals page and location page give no cafeteria hours
+- Hudson County CC, Libby's Home Kitchen (Jersey City) | https://hccc.edu/community/eat-on-campus.html | page sits in the 'Community' menu with hours (weekdays 8 am-5 pm) and a $2-$10.50 menu, but never says non-students may buy; also North Hudson Café, Union City
+- Passaic County CC, Panther Cafe (Paterson/Wanaque) | https://pccc.edu/food-service-department/ | no hours, prices or public wording
+- Centenary University, Cyclone Dining Hall (Hackettstown) | https://www.centenaryuniversity.edu/student-life/about-student-life/dining-on-campus/ | 'Student ID is required at all times for access to the cafeteria' - students only
+- Ramapo College dining (Mahwah) | https://www.ramapo.edu/orientation/wp-content/uploads/sites/214/2026/06/4.-Dining-101-2026.pdf | hours only on Sodexo site (move-in week), no door price or visitor wording; outlets include Dunkin' and Starbucks
+- Stevens Institute, Pierce Dining Hall (Hoboken) | https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens/dining-at-stevens | no hours, door price or visitor wording
+- Seton Hall, Pirate Dining Room (South Orange) | https://www.shu.edu/administration/dining-locations-and-hours.html | hours only in vendor app; no visitor wording; University Center is mostly chains
+- Fairleigh Dickinson dining (Madison, Teaneck) | https://www.fdu.edu/student-life/dining | no hours, no visitor wording
+- County College of Morris, Cohen Café and SCC Café (Randolph) | https://bookstore.ccm.edu/pomptonian | hours posted (Cohen Café Mon-Thu 7:30 am-6 pm) but nothing says visitors may buy; new culinary center has no public outlet in its announcement
+- Seton Hall weekend guest dining (South Orange) | https://www.shu.edu/weekend/on-campus-dining.html | family-weekend page lists guest prices ($10 age 12+, $5 ages 3-12) for one Saturday only - event page, not everyday access
+- NJIT, Highlander Commons (Newark) | https://www.njit.edu/life/on-campus-dining | no hours or visitor wording on njit.edu; many chains
+- Rutgers New Brunswick dining halls | https://food.rutgers.edu/places-eat | hours posted but no visitor/door price wording on official pages
+- Rutgers-Newark, Stonsby Commons | https://studentaffairs.newark.rutgers.edu/campus-life-events/dining/meal-plans | no visitor or cash wording
+- Kean University, Keanu's Kitchen (Union) | https://kean.edu/news/keanus-kitchen-revamped-and-open-dining-keans-main-campus | 2023 article: 'inviting to everyone, including commuter students', 7 am-midnight daily, but no public wording or door price
+- Felician University dining halls (Lodi, Rutherford) | https://felician.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/student-affairs/food-services | hours posted, nothing on visitors or payment
+- Montclair Art Museum, Cornerstone Café (Montclair) | https://montclairartmuseum.org/press/press-room/montclair-art-museum-announces-new-cornerstone-cafe-opening-november | coffee, pastries and snacks only, opened Nov 2022 for 'Fridays at MAM' 10 am-4 pm; current event page gives 10 am-3 pm with no days - can't confirm current schedule
+- Morris County School of Technology culinary academy (Denville) | https://www.mcvts.org/mcvsd-programs/full-time-academies/culinary-arts | no public restaurant or café mentioned
+- Caldwell University, Café 39 (Caldwell) | https://www.caldwell.edu/campus-life/housing-dining/ | serves Starbucks; hours and visitor terms only on dineoncampus.com
+- Passaic County Technical Institute, School of Culinary Arts (Wayne) | https://pcti.pctvs.org/o/pcti/page/school-of-culinary-arts | no public restaurant hours or prices posted

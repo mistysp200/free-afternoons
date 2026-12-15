@@ -1,0 +1,33 @@
+# ab maybe / left out (Central Alberta)
+- Highwood Kitchen + Bar (SAIT, Calgary) | https://sait.ca/the-highwood/plan-your-visit | student-run fine dining; lunch mains around $28, not cheap; no public wording beyond reservations
+- Ernest's Dining Room (NAIT, Edmonton) | https://nait.ca/ernests/location | student restaurant, open Mon-Fri term-time, but lunch 3-course $33, entrées $20-28: not cheap; Friday Student Showcase Buffet price not checked
+- NAIT Artisanal Food Market (Edmonton) | https://www.nait.ca/nait/schools-programs/jr-shaw-school-of-business/department-of-culinary-arts-and-professional-food/artisanal-food-market | student-made retail market (meats, baking); takeaway shop, not a place to eat; no prices
+- Red Deer Polytechnic food court | https://rdpolytech.ca/about-us/our-campuses-facilities/food-services | chains (Tim Hortons, Starbucks, Subway) plus unnamed vendors; no public wording
+- Museum Restaurant, Reynolds-Alberta Museum (Wetaskiwin) | https://reynoldsmuseum.ca/museum-restaurant | run by an outside caterer; days posted but no clock hours (only "opens 11 am Thu-Sat"), no prices, no address on page
+- Calgary Central Library café | https://calgarylibrary.ca/library-news/new-cafe-partner | Second Cup franchise (chain)
+- Stanley Milner Library café (Edmonton) | https://calgarylibrary.ca/library-news/new-cafe-partner | same Second Cup franchise per the Calgary library's own news (chain)
+- Alberta Legislature cafeteria | https://www.assembly.ab.ca/visit/plan-your-visit | visitor pages list no cafeteria or food service for the public
+- Red Deer Regional Hospital cafés (Café VA, Jolt N Bolt, Garden Court Café) | https://www.albertahealthservices.ca/rdrhc/Page16820.aspx | days only (Mon-Fri / 7 days), no clock hours, no visitor wording
+- University of Alberta Hospital, Café Fantini | https://www.albertahealthservices.ca/uah/Page15548.aspx | Mon-Fri 6:30 am-2 pm posted but no visitor wording; main cafeteria has no hours
+- Alberta Children's Hospital, Mountainview Cafeteria (Calgary) | https://www.albertahealthservices.ca/ach/Page16886.aspx | no hours posted (cards accepted)
+- Fort Edmonton Park | https://fortedmontonpark.ca/plan-your-visit/fallandwinterhours | only Indigenous Peoples Experience open in winter; no food outlets listed
+- Grazers Restaurant, Calgary Zoo | https://www.calgaryzoo.com/plan-your-visit/eat-shop-play/grazers-restaurant/ | closed for the season, no hours or prices; no other zoo eateries named
+- University of Calgary, The Landing (Dining Centre) | https://ucalgary.ca/ancillary/food-services | no hours, no door price or guest wording on official page
+- Mount Royal University, The Table Food Hall | https://www.mtroyal.ca/CampusServices/CampusResources/FoodServices/index.htm | Mon-Thu 7-3, Fri 8-1 but no public or door-price wording; Barrow Coffee Roasters in the library also lacks public wording
+- Vistas Dining Room, Banff Centre | https://www.banffcentre.ca/vistas-dining-room | buffet $31 breakfast / $37 lunch / $47 dinner: not cheap
+- Campus Saint-Jean Cafeteria (U of A, Edmonton) | https://www.ualberta.ca/campus-saint-jean/services/cafeteria/index.html | hours posted (Mon-Fri 8:30-3 term) but no public wording or prices
+- Olds College Retail Meat Store | https://www.oldscollege.ca/campus/shop-our-campus/retail-meat-store.html | student-made meat sold retail to cook at home, not a place to eat
+- Olds College Bloom Café / RKC Cafe | https://www.oldscollege.ca/student-life/dining/index.html | student-association café and RKC Cafe, hours posted but no public wording or prices
+- Ernest's Friday Student Showcase Buffet (NAIT) | https://www.nait.ca/ernests/event-calendar/student-showcase-buffet | $45 per person, fall 2026 fully booked, lottery for 2027: not cheap
+- Cafe Bloom at the Muttart Conservatory (Edmonton) | https://www.edmonton.ca/attractions_events/muttart-conservatory | city page names the café but posts no café hours or prices
+- Edmonton Valley Zoo Entry Plaza café | https://edmonton.ca/attractions_events/edmonton-valley-zoo | Thu-Sun 10-4 posted, but page's hours are dated 2024; no prices; not current
+- St. Mary's Hospital cafeteria (Camrose, Covenant Health) | https://covenanthealth.ca/locations/st-marys-hospital | daily 8:30 am-4:15 pm (lunch 11:15-1) at 4607 53 St, but no visitor/public wording
+- Royal Alexandra Hospital food court (Edmonton) | https://www.albertahealthservices.ca/rah/Page15962.aspx | no hours posted
+- Foothills Medical Centre (Calgary) | https://www.albertahealthservices.ca/fmc/Page16382.aspx | no food outlets or hours on patient page
+- Prairie College dining hall (Three Hills) | https://prairie.edu/life-at-prairie-housing-and-food | only off-campus students named as cash customers; Chartwells-run
+- Lougheed House (Calgary) | https://lougheedhouse.com/?p=1545 | official page lists gift shop and event space, no café
+- Studio Bell (Calgary) | https://www.studiobell.ca/visitor-information | café is a Rosso Coffee outlet (small coffee chain); not checked further
+- King's Cafeteria (The King's University, Edmonton) | https://www.kingsu.ca/services/cafeteria | Mon-Fri 7:30-6, Sat-Sun 11-6 posted, but only meal-plan pricing and no guest/public wording
+- The Bistro (Concordia University of Edmonton) | https://concordia.ab.ca/newsroom/newsroom_news/the-bistro-a-new-food-option-on-campus/ | Mon-Fri 8-6:30 per a Jan 2024 post; no public wording, no prices
+- Stanley A. Milner Library, The Kitchen (Edmonton) | https://www.epl.ca/faq/the-kitchen/ | teaching kitchen, not a café; library café is Second Cup (chain)
+- Glenbow (Calgary) | https://glenbow.org/visit/what-to-expect/ | closed until fall 2027

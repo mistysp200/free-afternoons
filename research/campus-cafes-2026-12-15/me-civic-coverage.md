@@ -1,0 +1,47 @@
+# me-civic coverage (Maine museums, civic buildings, hospitals) - 2026-12-15
+- Portland Museum of Art | added
+- Maine State Museum (Augusta) | none ("The museum does not have a café"; Cross Building has vending only)
+- Maine State House (Augusta) | none (no café on official visitor pages; Cross Building café exists only as a state RFP, no public hours)
+- Owls Head Transportation Museum | none (no food service on info page)
+- Children's Museum & Theatre of Maine | maybe (snacks only)
+- Maine Wildlife Park | maybe (snack shack, no hours)
+- Northern Light Eastern Maine Medical Center (Bangor) | added
+- MaineHealth Pen Bay (Rockport) | added
+- MaineHealth Mid Coast Hospital (Brunswick) | added
+- Northern Light AR Gould (Presque Isle) | added
+- MaineHealth Waldo Hospital (Belfast) | maybe
+- Maine Medical Center (Portland) | maybe
+- Northern Light Maine Coast Hospital (Ellsworth) | added (visitor purchase confirmed on Accommodations page)
+- Central Maine Medical Center (Lewiston) | none found (page has no dining info)
+- MaineHealth LincolnHealth (Damariscotta) | none (no dining info on visitors page)
+- Northern Light Mayo (Dover-Foxcroft) | none (no dining info)
+- Northern Light Acadia Hospital (Bangor, psychiatric) | none (cafeteria only mentioned as visit spot)
+- Northern Maine Medical Center (Fort Kent) | added
+- MaineHealth Franklin Hospital (Farmington) | maybe
+- MaineHealth Stephens Hospital (Norway) | none (cafeteria closed to visitors; coffee bar/vending only)
+- York Hospital | added
+- St. Mary's Regional Medical Center (Lewiston) | maybe
+- Southern Maine Health Care / MaineHealth Biddeford | none found (patients-visitors URL returned the MMC Portland text; no SMHC dining info read)
+- Northern Light Mercy Hospital (Portland) | none (no dining info on visitors page)
+- Maine Maritime Museum (Bath) | none (no café on site pages)
+- Maine Discovery Museum (Bangor) | maybe/none (no café)
+- Portland Public Library | none (no café on downtown page)
+- Auburn Public Library | none (no café on hours page)
+- Wolfe's Neck Center (Freeport) | maybe (closed for winter)
+- Northern Light Blue Hill Hospital | added
+- Coastal Maine Botanical Gardens (Boothbay) | added (with admission/price doubt)
+- Northern Light Inland (Waterville), Sebasticook Valley (Pittsfield), CA Dean (Greenville) | none (no dining info on visitor pages)
+- Central Maine Medical Center / Bridgton / Rumford (CMHC) | none (no dining info on cmhc.org visitors page)
+- MDI Hospital (Bar Harbor) | none (no dining info on location page)
+- MaineGeneral (Augusta/Waterville) | not reached (no official dining page found in search)
+- Cary Medical Center (Caribou) | not reached (no official dining page found)
+- Houlton Regional, Penobscot Valley (Lincoln), Millinocket Regional, Down East Community, Calais | not reached (no official dining page found)
+- Redington-Fairview General Hospital (Skowhegan) | maybe
+- Paul J. Schupf Art Center / Waterville Creates | maybe (Borderlands Coffee)
+- Cross State Office Building (Augusta) | maybe
+- Ogunquit Museum of American Art, Center for Maine Contemporary Art, Maine Historical Society | none found (no café in search results)
+- Maine Audubon (Gilsland Farm, Fields Pond, Scarborough Marsh) | none (no café found)
+- Gulf of Maine Research Institute | none (no public café; "Science Café" is an event series)
+- Bangor Public Library, Lewiston, Scarborough libraries | none found
+- Seashore Trolley Museum, Penobscot Marine Museum, Abbe Museum, Farnsworth | none found (no café in official results)
+- York's Wild Kingdom | not reached (no official food page found)

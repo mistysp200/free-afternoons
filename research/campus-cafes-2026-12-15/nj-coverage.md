@@ -1,0 +1,60 @@
+# North Jersey coverage (2026-12-15)
+
+- Montclair State University: maybe
+- William Paterson University: added
+- Bergen Community College (Bergen Bistro): maybe
+- Sussex County Community College (Arbor Restaurant): maybe
+- The Newark Museum of Art: added
+- Liberty Science Center: added
+- Turtle Back Zoo: added
+- Morris Museum: none
+- Bergen County Zoo: none
+- Hackensack University Medical Center: added
+- Englewood Hospital: added
+- St. Joseph's University Medical Center, Paterson: added
+- Valley Hospital: maybe
+- Saint Clare's Denville/Dover: maybe
+- Palisades Medical Center: maybe
+- Morristown Medical Center (Atlantic Health): maybe
+- Duke Farms (Farm Barn Café): added
+- Hudson County Community College: maybe
+- Passaic County Community College: maybe
+- Passaic County Technical Institute: none
+- Ramapo College: none
+- Stevens Institute of Technology: none
+- Seton Hall University: none
+- Centenary University: none
+- Fairleigh Dickinson (Florham and Metro): none
+- Montclair Public Library: none
+- Morristown & Morris Township Library: none
+- Mountainside Medical Center: none
+- Overlook, Chilton, Newton (Atlantic Health): none
+- Raritan Valley Community College: added
+- County College of Morris: maybe
+- St. Joseph's Wayne Medical Center: added
+- Drew University: maybe (rechecked news article - only 'Drew community')
+- NJIT: none
+- Rutgers-Newark: none
+- Rutgers New Brunswick dining halls (edge of area): none
+- Kean University: none
+- Felician University: none
+- JFK University Medical Center: none (café is Au Bon Pain, a chain)
+- Pascack Valley Medical Center: none
+- Montclair Art Museum: maybe
+- Morris County School of Technology: none
+- Caldwell University: none
+- Sussex County Community College campus café: none (only the culinary Arbor Restaurant, maybe)
+- Saint Elizabeth University: not reached
+- Bergen Community College cafeteria (beyond Bergen Bistro): not reached
+- Warren County Community College: not reached
+- Union College of Union County: not reached
+- Sussex County Technical School: not reached
+- Union County Vocational-Technical Schools: not reached
+- Hunterdon County Polytech: not reached
+- Somerset County Vocational & Technical Schools: not reached
+- Paterson Museum: not reached
+- Newark Public Library: not reached
+- Space Farms Zoo & Museum: none (no official page found in search)
+- Newton Medical Center: none (Atlantic Health posts no café hours)
+- County and government building cafeterias: none (one search, no official page found)
+- Storm King Art Center (closed until April; out of budget): not reached

@@ -1,0 +1,47 @@
+# ab coverage (Central Alberta)
+- SAIT (Calgary): added (Tastemarket, International Market/4Nines, Begin Tower Dining Centre); Highwood maybe
+- NAIT (Edmonton): maybe (Ernest's not cheap; Artisanal Food Market is retail)
+- Red Deer Polytechnic: added (Cornerstone Dining Room); food court chains = none
+- Royal Alberta Museum (Edmonton): added
+- Royal Tyrrell Museum (Drumheller): added
+- University of Alberta, Augustana (Camrose): added
+- University of Alberta, North Campus (Edmonton): added (Lister Dining Hall); Campus Saint-Jean cafeteria maybe
+- Olds College: added (Elements Dining Hall); Bloom Café, RKC Cafe, meat store maybe
+- TELUS Spark (Calgary): added (Spark Eatery)
+- Heritage Park (Calgary): added (Railway Café)
+- Ellis Bird Farm / Ellis Nature Centre (Lacombe): added (Ellis Teahouse, summer)
+- Reynolds-Alberta Museum (Wetaskiwin): maybe
+- TELUS World of Science Edmonton: none (no food outlets named on official visit page)
+- Calgary Central Library: none (Second Cup chain)
+- Stanley Milner Library (Edmonton): none (Second Cup chain)
+- Alberta Legislature: none (no public cafeteria listed)
+- Red Deer Regional Hospital: maybe
+- University of Alberta Hospital: maybe
+- Alberta Children's Hospital: maybe
+- Fort Edmonton Park: none (winter: no food listed)
+- Calgary Zoo: maybe (Grazers closed for season)
+- University of Calgary: maybe
+- Mount Royal University: maybe
+- Banff Centre: maybe (Vistas not cheap)
+- Burman University (Lacombe): none (no dining info on public pages found)
+- Kerry Wood Nature Centre (Red Deer): none (no official café page found)
+- NAIT Ernest's buffet: maybe (not cheap)
+- Muttart Conservatory (Edmonton): maybe
+- Edmonton Valley Zoo: maybe
+- Covenant Health St. Mary's Hospital (Camrose): maybe
+- Royal Alexandra Hospital (Edmonton): maybe
+- Foothills Medical Centre (Calgary): none
+- Ambrose University (Calgary): added (The Calf)
+- Prairie College (Three Hills): maybe
+- Lougheed House (Calgary): none
+- Studio Bell / National Music Centre (Calgary): none (coffee chain)
+- University of Alberta Botanic Garden (Devon): not reached (summer patio café; page redirected)
+- The King's University (Edmonton): maybe
+- Concordia University of Edmonton: maybe
+- Edmonton City Hall: none (no café on official page)
+- Glenbow (Calgary): none (closed until fall 2027)
+- Red Deer Museum + Art Gallery (MAG): none (no café found on official pages)
+- Alberta Sports Hall of Fame (Red Deer): none (no café found)
+- MacEwan University (Edmonton): not reached (search showed food-court chains only)
+- Calgary Zoo, Fort Edmonton, Valley Zoo, Muttart: see above
+- Other AHS hospitals (Lacombe, Olds, Innisfail, Ponoka, Wetaskiwin, Rocky Mountain House, Drumheller, Stettler): not reached (AHS cafeteria listing says hours vary by site; big-hospital pages checked had no hours or visitor wording)

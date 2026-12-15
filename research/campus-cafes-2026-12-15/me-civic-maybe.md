@@ -1,0 +1,14 @@
+# me-civic maybe / left out (Maine museums, civic, hospitals)
+- Best Café, MaineHealth Waldo Hospital (Belfast) | https://mainehealth.org/waldo-county-general-hospital/patients-visitors | hours posted (daily 6 am-6:30 pm, hot meals at set times) but page never says visitors/public may eat there
+- Impressions Café + Pavilion Grill, Maine Medical Center (Portland) | https://www.mainehealth.org/maine-medical-center/patients-visitors | hours posted (Impressions daily 6:30 am-2 am; Pavilion Grill M-F 6:30 am-4 pm) on the Patients & Visitors page, but no sentence says visitors/public may buy
+- Maine Wildlife Park snack shack (Gray) | https://www.maine.gov/IFW/wildlife-park/see-do/snack-shack.html | snacks, drinks, ice cream inside park; no hours or prices on the page; mostly snacks
+- Children's Museum & Theatre of Maine Snack Shack (Portland) | https://www.kitetails.org/news-blog/snackshack | $2 snacks sold at the front desk (Jan 2024 post); snacks only, no current confirmation
+- Healthy Heart Café, MaineHealth Franklin Hospital (Farmington) | https://www.mainehealth.org/Franklin-Community-Health-Network/Patients-Visitors | M-F continental breakfast 8-10 am, hot lunch 11:30-1:30; page does not say visitors/public may use it
+- The Café, MaineHealth Stephens Hospital (Norway) | https://mainehealth.org/Western-Maine-Health/Patients-Visitors | self-serve coffee bar + vending only, and page says "The hospital cafeteria is closed to visitors"
+- Market Street Café / Campus Cuisine, St. Mary's Regional Medical Center (Lewiston) | https://stmarysmaine.com/patients-visitors/visitor-guidelines/ | lobby grab-and-go "Open Daily 6:00 am to 7:00 pm" but page doesn't tie hours clearly to the café or say visitors/public may buy
+- Wolfe's Neck Center Farm Café (Freeport) | https://wolfesneck.org/visit/food/ | "CLOSED FOR THE WINTER", no season hours or prices posted; recheck in spring
+- Maine Discovery Museum (Bangor) | https://www.mainediscoverymuseum.org/faq | no café; snacks at front desk, bring-your-own Snack Room
+- RFGH Cafeteria, Redington-Fairview General Hospital (Skowhegan) | https://rfgh.net/patientinformation/dining-services.xhtml | daily 6 am-6:30 pm, hot meals at set times, two entrées + salad/soup/sandwich bar; page doesn't say visitors/public may buy (strong candidate if hospital confirms)
+- Borderlands Coffee in the Paul J. Schupf Art Center (Waterville) | https://www.watervillecreates.org/?p=28720 | coffee shop sharing the arts center (93 Main St); no hours or prices on the arts center's pages
+- Cross Café, Cross State Office Building (Augusta) | https://www.maine.gov/dafs/bbm/procurementservices/node/26679 | state RFP for café services exists (page wouldn't load); no official page with public access or hours; Maine State Museum FAQ points visitors to Cross Building vending only
+
