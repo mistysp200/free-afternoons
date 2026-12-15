@@ -87,7 +87,7 @@ rep(`url="https://freeafternoons.org/",text="Free Afternoons: adventures waiting
 rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (North Jersey) suggestion: "`);
 
 /* example searches in the search box: only ones this region's data supports (no tide pools) */
-rep(`const QEX=["sledding","tide pools","splash pads","pick your own","disc golf","fossils"];`, `const QEX=["sledding","skating","kayaking","pick your own","fossils","story time"];`);
+rep(`const QEX=["sledding:12-3","ice skating:12-3","cross country skiing:12-3","snowshoeing:12-3","Christmas trees:11-12","maple sugaring:3-4","waterfalls:4-11","bird watching:4-10","hiking:4-11","disc golf:4-11","sea kayaking:5-9","boat tours:5-10","tide pools:6-9","splash pads:6-8","beaches:6-9","pick your own:6-10","blueberries:7-8","apple picking:9-10","pumpkins:9-10","corn maze:9-10","lighthouses","planetarium","farm animals","trains","museums","story time"];`, `const QEX=["sledding:12-3","ice skating:11-3","tubing:12-2","ski:12-3","maple sugaring:2-3","Christmas trees:11-12","waterfalls:3-11","hiking:3-11","bird watching:4-10","strawberries:5-6","kayaking:5-9","boat tours:5-10","splash pads:6-8","beaches:6-9","pick your own:5-10","apple picking:9-10","pumpkins:9-10","corn maze:9-10","zoo","farm animals","fossils","museums","story time"];`);
 /* Maine-only banner treatment and photo credit */
 repRe(/\/\*MAINE-BANNER\*\/[\s\S]*?\/\*END-MAINE-BANNER\*\/\n/, "");
 rep(`  <span class="phcred">Photo: Ryan Knaus</span>\n`, "");

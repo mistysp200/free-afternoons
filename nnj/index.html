@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zHFIJSH3/rJU97AupWW0DemDd45Hkf3ra6xBmfB5+XY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-FE+w7qqcE0GQ425gCMoCBTF7zF7kRFR30os8cb128io=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2f65dbb9e1">
 <title>Free Afternoons · North Jersey</title>
@@ -1921,8 +1921,11 @@ function nearHTML(p,row){const at=q=>+q.id.slice(1);
 let VIEW="places";const QPH=$("#q").placeholder;
 $("#scBtn").addEventListener("click",()=>{F.showClosed=!F.showClosed;render()});
 /* the search box rests on its plain wording, then every few seconds shows a real example search (QEX, each checked against that site's data); it stops once the box is focused or has text, and for reduced motion */
-const QEX=["sledding","skating","kayaking","pick your own","fossils","story time"];
-{let qi=0;const qb=$("#q");if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{if(VIEW!=="places"||document.hidden||qb.value||document.activeElement===qb)return;qi=(qi+1)%(QEX.length+1);qb.placeholder=qi?"Try \u201C"+QEX[qi-1]+"\u201D":QPH},3500)}
+const QEX=["sledding:12-3","ice skating:11-3","tubing:12-2","ski:12-3","maple sugaring:2-3","Christmas trees:11-12","waterfalls:3-11","hiking:3-11","bird watching:4-10","strawberries:5-6","kayaking:5-9","boat tours:5-10","splash pads:6-8","beaches:6-9","pick your own:5-10","apple picking:9-10","pumpkins:9-10","corn maze:9-10","zoo","farm animals","fossils","museums","story time"];
+/* only examples in season for this month show ("name:first-last" months, wrapping over New Year; no months means all year), shuffled each visit, at most eight */
+const QEXM=(m=>QEX.map(x=>x.split(":")).filter(([,r])=>{if(!r)return true;const[a,b]=r.split("-").map(Number);return a<=b?m>=a&&m<=b:m>=a||m<=b}).map(([t])=>t))(new Date().getMonth()+1);
+{for(let i=QEXM.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[QEXM[i],QEXM[j]]=[QEXM[j],QEXM[i]]}QEXM.length=Math.min(QEXM.length,8)}
+{let qi=0;const qb=$("#q");if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{if(VIEW!=="places"||document.hidden||qb.value||document.activeElement===qb)return;qi=(qi+1)%(QEXM.length+1);qb.placeholder=qi?"Try \u201C"+QEXM[qi-1]+"\u201D":QPH},3500)}
 const DOWS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],NTH=["","1st","2nd","3rd","4th"];
 const EVENTS=(window.EVENTS||[]).map((e,i)=>Object.assign({},e,{id:"e"+i,p:PLACES.find(q=>q.n===e.at)||null})).filter(e=>e.p&&e.p.ll);
 /* does event e happen on date d? r: "Thu" weekly, "Tue,Thu", "2Thu" nth weekday of the month, "-1Sat" last; d: explicit dates */
