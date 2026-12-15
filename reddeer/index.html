@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Vr8GEcxvRZOeeuOprSa1epa3tLGTVHotAfYuWRrWMM0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0djFFnCoNOOhyqZr8F8gGT6GAYKUALD8BG2+/qOp6Pk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="d505e17eb5">
 <title>Free Afternoons · Central Alberta</title>
@@ -166,7 +166,19 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .faiths .fl{fill:currentColor}
 .faiths .hub{fill:var(--bg);stroke:currentColor;stroke-width:1.6}
 .faiths .om{fill:currentColor;font:500 18px "Noto Sans Devanagari","Nirmala UI","Devanagari Sangam MN",sans-serif}
-.days{display:flex;gap:6px;overflow-x:auto;padding:14px 2px 4px;scroll-snap-type:x proximity}
+.days{position:relative;display:flex;gap:6px;overflow-x:auto;padding:14px 2px 4px;scroll-snap-type:x proximity}
+.dayswrap{position:relative}
+.dayswrap.paged{padding:0 34px}
+.dnav{position:absolute;top:calc(50% + 5px);transform:translateY(-50%);width:30px;height:30px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.16);color:#fff;display:none;place-items:center;cursor:pointer}
+.dnav:hover{background:rgba(255,255,255,.28)}
+.dnav:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.dnav svg{width:16px;height:16px}
+.dnav.l{left:0}.dnav.r{right:0}
+.dayswrap.paged .dnav{display:grid}
+.dnav.off{visibility:hidden}
+.days.paged{scroll-snap-type:x mandatory;clip-path:inset(0 2px 0 0)}
+.days.paged>.dc{flex:0 0 calc((100% - 4px - (var(--dn) - 1)*6px)/var(--dn));min-width:0;scroll-snap-align:start}
+.days.paged.more{-webkit-mask-image:none;mask-image:none}
 .days.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
 @media(hover:none){.days{scrollbar-width:none}.days::-webkit-scrollbar{display:none}}
 .dc{flex:0 0 auto;scroll-snap-align:start;min-width:76px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);color:#fff;border-radius:12px;padding:7px 8px;text-align:center;cursor:pointer;line-height:1.25}
@@ -648,6 +660,7 @@ form[hidden]{display:none}
  .mtag{margin:0 0 8px;font-size:14px;opacity:.8}
  .hero{padding-top:14px;padding-bottom:14px}
  .days{padding-top:10px}
+ .dnav{top:calc(50% + 3px)}
  .prow{gap:8px;margin-top:8px}
  .foot a{display:inline-block;padding:6px 0}
  .todsel{flex:none}
@@ -814,7 +827,7 @@ body.giftopen{overflow:hidden}
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your location">
       <button class="geo" id="geoBtn" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3L13.5 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
       <ul id="fromList" role="listbox" hidden></ul></div>
-    <div class="days" id="days" aria-label="Day"></div>
+    <div class="dayswrap" id="dayswrap"><button type="button" class="dnav l off" id="dPrev" aria-label="Earlier dates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="days" id="days" aria-label="Day"></div><button type="button" class="dnav r" id="dNext" aria-label="Later dates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
     <p class="wxline" id="wxLine"></p>
     <div class="prow">
       <select class="todsel" id="todSel" aria-label="Time of day"></select>
@@ -1518,7 +1531,12 @@ function wxIcon(c){const sun='<circle cx="16" cy="14" r="6" fill="#ffc94a"/>',cl
   const b=c<=1?sun:c===2?'<g transform="translate(5 -3)">'+sun+'</g>'+cloud:c<=48?cloud:(c>=71&&c<=77)||c===85||c===86?cloud+snow:cloud+rain;return`<svg viewBox="0 0 32 32" aria-hidden="true">${b}</svg>`}
 const wxWord=c=>c<=1?"Sunny":c===2?"Partly cloudy":c===3?"Cloudy":c<=48?"Fog":c<=67?"Rain":c<=77?"Snow":c<=82?"Showers":c<=86?"Snow showers":"Storms";
 const wxText=i=>`${wxWord(WX.weather_code[i])}, ${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°, ${WX.precipitation_probability_max[i]??0}% chance of ${(c=>c>=71&&c<=77||c===85||c===86)(WX.weather_code[i])?"snow":"rain"}`;
-function fadeDays(){const d=$("#days");d.classList.toggle("more",d.scrollWidth-d.clientWidth-d.scrollLeft>4)}
+function fadeDays(){const d=$("#days"),more=d.scrollWidth-d.clientWidth-d.scrollLeft>4;d.classList.toggle("more",more);$("#dPrev").classList.toggle("off",d.scrollLeft<=4);$("#dNext").classList.toggle("off",!more)}
+/* when the day cards do not all fit, they show as whole cards (same width, even margins) with arrows to page through them */
+function layoutDays(){const d=$("#days"),w=$("#dayswrap");w.classList.remove("paged");d.classList.remove("paged");d.style.removeProperty("--dn");
+  if(d.scrollWidth>d.clientWidth+1){w.classList.add("paged");d.style.setProperty("--dn",Math.max(2,Math.min(6,Math.floor((d.clientWidth+6)/84))));d.classList.add("paged");
+    const on=d.querySelector(".dc[aria-pressed=true]");if(on&&(on.offsetLeft<d.scrollLeft||on.offsetLeft+on.offsetWidth>d.scrollLeft+d.clientWidth))d.scrollLeft=on.offsetLeft-2}
+  fadeDays()}
 function renderDays(){const t=today();let h="";
   for(let i=0;i<10;i++){const d=addDays(t,i),k=ymd(d),wi=WX?WX.time.indexOf(k):-1;
     const w=wi>=0?wxIcon(WX.weather_code[wi]):"";
@@ -1526,7 +1544,7 @@ function renderDays(){const t=today();let h="";
   const later=!anyDay()&&parseYmd(F.day)>addDays(t,9);
   h+=`<label class="dc other" aria-pressed="${later}"><b>${later?esc(fmtDay(parseYmd(F.day))):"Other date"}</b><input type="date" id="pickDate" min="${ymd(t)}" aria-label="Pick another date"></label>`;
   h+=`<button type="button" class="dc other" data-day="any" aria-pressed="${anyDay()}"><b>Any day</b></button>`;
-  $("#days").innerHTML=h;fadeDays();
+  $("#days").innerHTML=h;layoutDays();
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1;$("#wxLine").textContent=wi>=0?wxText(wi):""}
 const HSN=PLACES.filter(p=>p.fl.includes("hsprog")).length,DLN=PLACES.filter(p=>p.dl&&p.dl.length).length,DGN=PLACES.filter(dogOK).length,PGN=PLACES.filter(p=>p.fl.includes("playground")).length,GMN=PLACES.filter(p=>p.ty==="game").length,MKN=PLACES.filter(p=>p.ty==="market").length,PYN=PLACES.filter(p=>p.fl.includes("pyo")).length;
 /* the apple on the "Pick your own" chip in Show only */
@@ -3151,7 +3169,7 @@ $("#geoBtn").addEventListener("click",()=>{const b=$("#geoBtn");b.disabled=true;
     if(!best||bd>50){toast("That looks outside central Alberta. Type a town near you instead.");return}
     pickFrom({label:best[0],ll:[best[2],best[3]]})},
   ()=>{b.disabled=false;toast("Couldn't get your location. Type your town instead.")},{timeout:10000,maximumAge:600000})});
-{const dy=$("#days");dy.addEventListener("scroll",fadeDays,{passive:true});window.addEventListener("resize",fadeDays);
+{const dy=$("#days");dy.addEventListener("scroll",fadeDays,{passive:true});window.addEventListener("resize",layoutDays);const dstep=k=>{const c=dy.querySelector(".dc");if(c)dy.scrollBy({left:k*(c.offsetWidth+6)*(+dy.style.getPropertyValue("--dn")||1),behavior:"smooth"})};$("#dPrev").addEventListener("click",()=>dstep(-1));$("#dNext").addEventListener("click",()=>dstep(1));
   if(window.IntersectionObserver)new IntersectionObserver(e=>document.body.classList.toggle("fromvis",e[0].isIntersecting),{threshold:.6}).observe($(".from"))}
 $("#hints").addEventListener("click",e=>{if(e.target.closest("[data-fromfocus]")){window.scrollTo({top:0});$("#fromIn").focus()}});
 $("#fromIn").addEventListener("focus",e=>{e.target.select();FOPTS=fromMatches("");FACT=FOPTS.findIndex(o=>o.label===HOME.label);renderFrom();
