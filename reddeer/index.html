@@ -54,9 +54,11 @@ a{color:var(--sea2)}
 .bn .w1{font-style:italic;font-weight:700;color:#f5c04a}
 .bn .w2{font-weight:800}
 .bt{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap}
+.tagline{font:400 14px/1.3 Inter,sans-serif;letter-spacing:0;opacity:.75;white-space:nowrap;align-self:center}
 .from label{font-size:15px;opacity:.85}.floc{display:flex;color:var(--gold)}.floc svg{width:22px;height:22px}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .notif{position:relative}
+.mtop{display:none}
 .hsub{margin:6px auto 0;font-size:clamp(15px,1.5vw,17px);opacity:.88;max-width:40em;text-wrap:balance}
 .nplaces{color:var(--gold)}
 .bell{position:relative;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
@@ -185,7 +187,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .prow{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:10px;max-width:560px;margin:12px auto 0}
 .prow .custom,.prow .achips{flex-basis:100%;order:3;justify-content:center}
 .achips:empty{display:none}
-.hin>h1,.hsub{text-align:center}
+.hin>h1,.hsub,.mtag{text-align:center}
 .from,.achips{justify-content:center}
 #fromList{left:50%;transform:translateX(-50%)}
 .days>:first-child{margin-left:auto}
@@ -624,11 +626,14 @@ form[hidden]{display:none}
  #plans{max-width:640px}
 }
 @media(max-width:1000px){.faiths{gap:6px}.faiths svg{width:17px;height:17px}}
+/* the tagline only fits beside the name on wide screens; narrower ones show it at the top of the hero */
+@media(max-width:1139px){.top .tagline{display:none}.mtop{display:block;margin:-6px 0 18px}.mtag{margin:0;font-size:14px;opacity:.8}}
 #authBtn{margin-left:auto}
 @media(max-width:600px){
  #fromIn{width:auto;flex:1;max-width:240px}
  .brand{font-size:17px;margin-right:auto;flex:1;min-width:0;white-space:normal}
  .logo{width:45px;height:30px}
+ .top .tagline{display:none}
  .bn{font-size:23px}
  .top{gap:8px}
  .mybtn{display:grid;place-items:center;align-content:center;width:52px;padding:0;font-size:10.5px;line-height:1.1}
@@ -637,6 +642,8 @@ form[hidden]{display:none}
  .logo{width:39px;height:26px}
  .bn{font-size:20px;white-space:nowrap}
  .top{padding-top:8px;padding-bottom:8px}
+ .mtop{display:none}
+ .mtag{margin:0 0 8px;font-size:14px;opacity:.8}
  .hero{padding-top:14px;padding-bottom:14px}
  .days{padding-top:10px}
  .prow{gap:8px;margin-top:8px}
@@ -788,7 +795,7 @@ body.giftopen{overflow:hidden}
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span></span></div>
+  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">400+</span> places for central Alberta adventures.</span></span></div>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
@@ -799,8 +806,9 @@ body.giftopen{overflow:hidden}
 
 <section class="hero">
   <div class="hin">
-    <h1><span class="nplaces">400+</span> places for home-ed adventures in central Alberta</h1>
-    <p class="hsub">What's open, how far the drive, what's on, and which families are going.</p>
+    <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">400+</span> places for central Alberta adventures.</p></div>
+    <h1>Plan your Alberta adventures</h1>
+    <p class="hsub">Find something great to do nearby. We've checked the hours, the prices and the parking situation.</p>
     <div class="from"><label for="fromIn" class="floc" title="My location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="sr">My location</span></label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your location">
       <button class="geo" id="geoBtn" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3L13.5 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
