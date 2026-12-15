@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-w+UHdHMRb54R1zAinkJ/Y5IfWzhzgRsB72Xrr9lhR4M=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CbIuopZrEbBU1cQnWsdmzdV2zs8S0G5joxk1H3w7c/w=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="d505e17eb5">
 <title>Free Afternoons · Central Alberta</title>
@@ -54,10 +54,11 @@ a{color:var(--sea2)}
 .bn .w1{font-style:italic;font-weight:700;color:#f5c04a}
 .bn .w2{font-weight:800}
 .bt{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap}
-.tagline{font:400 14px/1.3 Inter,sans-serif;letter-spacing:0;opacity:.75;white-space:nowrap;align-self:center}
-.from label{font-size:15px;opacity:.85}
+.from label{font-size:15px;opacity:.85}.floc{display:flex;color:var(--gold)}.floc svg{width:22px;height:22px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .notif{position:relative}
-.mtop{display:none}
+.hsub{margin:6px auto 0;font-size:clamp(15px,1.5vw,17px);opacity:.88;max-width:40em;text-wrap:balance}
+.nplaces{color:var(--gold)}
 .bell{position:relative;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
 .bell:hover{background:rgba(255,255,255,.16)}
 .mybtn{flex:none;height:40px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
@@ -184,7 +185,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .prow{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:10px;max-width:560px;margin:12px auto 0}
 .prow .custom,.prow .achips{flex-basis:100%;order:3;justify-content:center}
 .achips:empty{display:none}
-.hin>h1,.mtag{text-align:center}
+.hin>h1,.hsub{text-align:center}
 .from,.achips{justify-content:center}
 #fromList{left:50%;transform:translateX(-50%)}
 .days>:first-child{margin-left:auto}
@@ -372,6 +373,19 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .det{border-top:1px solid var(--line);padding:12px 14px 14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-size:15px}
 .det div b{display:block;font-size:13px;color:var(--mute);font-weight:600}
 .det .w{grid-column:1/-1}
+.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.ic .f{fill:currentColor;stroke:none}
+.glance{display:flex;flex-wrap:wrap;gap:6px}
+.gl{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:500;padding:3px 10px 3px 7px;border-radius:999px;background:color-mix(in srgb,var(--sea2) 9%,transparent);color:var(--ink);border:1px solid color-mix(in srgb,var(--sea2) 22%,transparent)}
+.gl .ic{color:var(--sea2)}.gl.no{background:color-mix(in srgb,var(--warn) 9%,transparent);border-color:color-mix(in srgb,var(--warn) 25%,transparent)}.gl.no .ic{color:var(--warn)}
+.wk,.mo{display:flex;gap:3px;margin:5px 0 4px}
+.wk span,.mo span{flex:1;max-width:26px;text-align:center;font-size:11px;font-weight:700;line-height:20px;border-radius:5px;background:var(--soft);color:var(--mute);opacity:.6}
+.mo span{max-width:20px}
+.wk .on,.mo .on{background:color-mix(in srgb,var(--sea2) 30%,transparent);color:var(--sea2);opacity:1}
+.wk .now,.mo .now{box-shadow:inset 0 0 0 1.5px currentColor}
+.crop{display:flex;align-items:center;gap:10px;margin:2px 0}.crop>span{min-width:92px;font-size:14px}.crop .mo{margin:2px 0;flex:1;max-width:260px}.crop small{color:var(--mute);font-size:12px;white-space:nowrap}
+.crop:last-of-type{margin-bottom:6px}
+.cic{display:inline-flex;gap:5px;vertical-align:-3px;margin-left:8px;color:var(--mute)}.cic .ic{width:15px;height:15px}
+.meta .free{color:var(--sea2)}
 .hsp{background:var(--buoyBg);border-radius:10px;padding:8px 10px}
 .res{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.res ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.res a{font-weight:600}.res a::after{content:" ↗";font-weight:400;opacity:.6}
 .dogs .dsrc{font-size:.85em;color:var(--mute)}.deals ul{display:block}.deals li{margin:3px 0}.deals .dsrc{font-weight:400;font-size:.85em;color:var(--mute)}
@@ -610,15 +624,12 @@ form[hidden]{display:none}
  #plans{max-width:640px}
 }
 @media(max-width:1000px){.faiths{gap:6px}.faiths svg{width:17px;height:17px}}
-/* the tagline only fits beside the name on wide screens; narrower ones show it at the top of the hero */
-@media(max-width:1139px){.top .tagline{display:none}.mtop{display:block;margin:-6px 0 18px}.mtag{margin:0;font-size:14px;opacity:.8}}
 #authBtn{margin-left:auto}
 @media(max-width:600px){
  #fromIn{width:auto;flex:1;max-width:240px}
  .brand{font-size:17px;margin-right:auto;flex:1;min-width:0;white-space:normal}
  .logo{width:45px;height:30px}
  .bn{font-size:23px}
- .top .tagline{display:none}
  .top{gap:8px}
  .mybtn{display:grid;place-items:center;align-content:center;width:52px;padding:0;font-size:10.5px;line-height:1.1}
  .mybtn span{font-size:15px}
@@ -626,8 +637,6 @@ form[hidden]{display:none}
  .logo{width:39px;height:26px}
  .bn{font-size:20px;white-space:nowrap}
  .top{padding-top:8px;padding-bottom:8px}
- .mtop{display:none}
- .mtag{margin:0 0 8px;font-size:14px;opacity:.8}
  .hero{padding-top:14px;padding-bottom:14px}
  .days{padding-top:10px}
  .prow{gap:8px;margin-top:8px}
@@ -775,7 +784,7 @@ body.giftopen{overflow:hidden}
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">400+</span> places in central Alberta for home-ed adventures.</span></span></div>
+  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span></span></div>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
@@ -786,9 +795,9 @@ body.giftopen{overflow:hidden}
 
 <section class="hero">
   <div class="hin">
-    <div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">400+</span> places in central Alberta for home-ed adventures.</p></div>
-    <h1>Plan an Alberta adventure</h1>
-    <div class="from"><label for="fromIn">My location</label>
+    <h1><span class="nplaces">400+</span> places for home-ed adventures in central Alberta</h1>
+    <p class="hsub">What's open, how far the drive, what's on, and which families are going.</p>
+    <div class="from"><label for="fromIn" class="floc" title="My location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="sr">My location</span></label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your location">
       <button class="geo" id="geoBtn" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3L13.5 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
       <ul id="fromList" role="listbox" hidden></ul></div>
@@ -1657,7 +1666,7 @@ function cardHTML({p,st}){
   const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=WANT.has(p.n);
-  return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${esc(cost)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${cost==="Free"||cost==="Kids free"?`<b class="free">${cost}</b>`:esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
 function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=!WANT.has(p.n);if(on)WANT.add(p.n);else WANT.delete(p.n);saveWant();
   if(F.want&&!on){render();return}
@@ -1758,19 +1767,47 @@ let MFOCUS=null;const mfSig=()=>JSON.stringify(F)+VIEW;
 document.addEventListener("click",e=>{const b=e.target.closest("[data-mapat]");if(!b)return;e.preventDefault();e.stopPropagation();const dl=$("#pmini");if(dl.open)dl.close();
   setTab("places");if(VIEW!=="places")setView("places");F.map=true;MFOCUS={id:b.dataset.mapat,sig:mfSig()};render();
   $("#mapwrap").scrollIntoView({behavior:"smooth",block:"center"})});
+/* At-a-glance: small line icons for setting, amenities, dogs, ages and visit length; a week strip for hours and a month strip for seasons and crops */
+const ICP={in:'<path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
+  out:'<path d="M12 3l5 7h-3l4 6H6l4-6H7z"/><path d="M12 16v5"/>',
+  bath:'<circle cx="7" cy="4.8" r="1.6"/><path d="M5 9h4v5H8v6H6v-6H5z"/><circle cx="17" cy="4.8" r="1.6"/><path d="M17 8.5l3 6.5h-2v5h-2v-5h-2z"/><path d="M12 3v18"/>',
+  stroller:'<path d="M12 4a7 7 0 0 1 7 7h-7z"/><path d="M5 11h14a5 5 0 0 1-5 5H9a4 4 0 0 1-4-4z"/><path d="M5 11L3.4 6H2"/><circle cx="8" cy="19.5" r="1.7"/><circle cx="16" cy="19.5" r="1.7"/>',
+  acc:'<circle cx="11" cy="4" r="1.6"/><path d="M11 7v6h5l2.5 5.5"/><path d="M8 10.5a5.5 5.5 0 1 0 7.6 6.8"/>',
+  picnic:'<path d="M3 9h18"/><path d="M8 9l-3 11"/><path d="M16 9l3 11"/><path d="M4.5 15h15"/>',
+  freepark:'<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M10 17V7h3.2a3 3 0 0 1 0 6H10"/>',
+  libpass:'<path d="M5 19.5V4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5A1.5 1.5 0 0 0 6.5 21H19"/>',
+  dog:'<ellipse class="f" cx="12" cy="16" rx="4.2" ry="3.4"/><circle class="f" cx="6.3" cy="10.8" r="1.8"/><circle class="f" cx="9.8" cy="7" r="1.8"/><circle class="f" cx="14.2" cy="7" r="1.8"/><circle class="f" cx="17.7" cy="10.8" r="1.8"/>',
+  kid:'<circle cx="12" cy="5" r="2.2"/><path d="M7.5 21v-5.5a4.5 4.5 0 0 1 9 0V21"/>',
+  clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'};
+ICP.nodog=ICP.dog+'<path d="M4 4l16 16"/>';
+const ic=(k,lbl)=>`<svg class="ic" viewBox="0 0 24 24"${lbl?` role="img" aria-label="${esc(lbl)}"><title>${esc(lbl)}</title>`:' aria-hidden="true">'}${ICP[k]}</svg>`;
+const SETT={in:["in","Indoors"],out:["out","Outdoors"],both:["in","Indoors & out"]};
+function glanceHTML(p){const g=[],add=(k,t,c)=>g.push(`<span class="gl${c?" "+c:""}">${ic(k)}${esc(t)}</span>`);
+  if(SETT[p.s])add(SETT[p.s][0],SETT[p.s][1]);
+  ["bath","stroller","acc","picnic","freepark","libpass"].forEach(k=>{if(p.fl.includes(k)&&PRAC[k])add(k,PRAC[k].replace(" available",""))});
+  if(p.dg&&DOGT[p.dg[0]])add(p.dg[0]==="no"?"nodog":"dog",p.dg[0]==="leash"?"Leashed dogs":DOGT[p.dg[0]],p.dg[0]==="no"?"no":"");
+  if(p.ag)add("kid","Ages "+p.ag.replace("-","–"));
+  if(p.vt)add("clock","About "+fmtMin(Math.round(p.vt*60)));
+  return g.length?`<div class="w glance">${g.join("")}</div>`:""}
+function cardIcons(p){const o=[];if(p.fl.includes("bath")&&PRAC.bath)o.push(ic("bath",PRAC.bath));if(p.fl.includes("stroller"))o.push(ic("stroller","Stroller friendly"));if(dogOK(p))o.push(ic("dog",DOGT[p.dg[0]]));
+  return o.length?`<span class="cic">${o.join("")}</span>`:""}
+/* the chosen day's week, Sunday first: filled on open days, ringed on the chosen day */
+function weekHTML(p){const base=anyDay()?today():parseYmd(F.day),sun=addDays(base,-base.getDay()),c=[];
+  for(let i=0;i<7;i++){const d=addDays(sun,i),h=inSeason(p,d.getMonth()+1)?hoursOn(p,d):{open:false};if(h.unknown)return"";
+    c.push(`<span class="${h.open?"on":""}${i===base.getDay()?" now":""}" title="${DN[i]}: ${h.open?(h.times?fmtH(h.times[0])+"–"+fmtH(h.times[1]):"open"):"closed"}">${"SMTWTFS"[i]}</span>`)}
+  return c.some(x=>x.includes('"on'))?`<div class="wk" aria-hidden="true">${c.join("")}</div>`:""}
+const monHTML=spec=>{spec=String(spec);if(!spec.includes("-"))spec+="-"+spec;const now=chosenMon();return`<div class="mo" aria-hidden="true">${"JFMAMJJASOND".split("").map((l,i)=>`<span class="${inRange(spec,i+1)?"on":""}${i+1===now?" now":""}" title="${MN[i]}">${l}</span>`).join("")}</div>`};
 function detHTML(p){
-  const prac=p.fl.filter(k=>PRAC[k]&&k!=="tide").map(k=>PRAC[k]);
-  return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
+  return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
-  <div><b>Hours</b>${lk(p.hs,p.id)}</div><div><b>Season</b>${esc(seasonText(p))}</div>
+  <div><b>Hours</b>${weekHTML(p)}${lk(p.hs,p.id)}</div><div><b>Season</b>${p.m&&p.m!=="all"?monHTML(p.m):""}${esc(seasonText(p))}</div>
   <div><b>Cost</b>${esc(p.ct)}</div>${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p)*1.609)} km by road)</div>`}<div class="w">${mprevHTML(p)}</div>
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
   <div class="w"><b>Parking & access</b>${lk(p.pk,p.id)}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
   ${p.dg&&DOGT[p.dg[0]]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+(p.dg[1]?". "+p.dg[1]:""))}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}
-  ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?esc(p.cr.map(x=>x[0]+" "+monSpan(x[1])).join(" · "))+". Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
+  ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
-  ${prac.length||p.ag||p.vt?`<div class="w"><b>Good to know</b>${esc(prac.concat(p.ag?["Best for ages "+p.ag.replace("-","–")]:[],p.vt?["Plan on about "+fmtMin(Math.round(p.vt*60))]:[]).join(" · "))}</div>`:""}
   ${p.fl.includes("tide")?`<div class="w"><b>Tides</b>Low tide matters here. Check a tide table before you go.</div>`:""}
   <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
   ${p.fl.includes("verify")?`<p class="w vnote">Details not fully confirmed yet.</p>`:""}
@@ -1797,7 +1834,7 @@ function tipsHTML(pid,list,votes,counts){votes=votes||[];counts=counts||{};const
     return{yes:yes.length,no:no.length,mine,fresh,stale:no.length>=2&&no.length>yes.length}};
   const li=x=>{const own=ME&&x.user_id===ME.id,i=info(x),n=counts[x.user_id]||0,old=now-new Date(x.created_at)>=30*DAY;
     const yesB=t=>`<button type="button" class="link" data-tipvote="${x.id}" data-v="1" aria-pressed="${!!(i.mine&&i.mine.still_true)}">${t}${i.yes?" ("+i.yes+")":""}</button>`,
-      ask=TIPX&&!x.hidden_at&&!old?(own&&!ORG?(i.yes?" · "+i.yes+" found this helpful":""):" · "+yesB("Helpful")):TIPX&&old&&!x.hidden_at?(own&&!ORG?[i.yes?i.yes+(i.yes===1?" says":" say")+" still true":"",i.no?i.no+(i.no===1?" says":" say")+" not anymore":""].filter(Boolean).map(t=>" · "+t).join(""):
+      ask=TIPX&&!x.hidden_at&&!old?(own&&!ORG?(i.yes?" · "+i.yes+" called it a solid tip":""):" · "+yesB("Solid tip")):TIPX&&old&&!x.hidden_at?(own&&!ORG?[i.yes?i.yes+(i.yes===1?" says":" say")+" still true":"",i.no?i.no+(i.no===1?" says":" say")+" not anymore":""].filter(Boolean).map(t=>" · "+t).join(""):
       ` · <span class="tipv">Still true? <button type="button" class="link" data-tipvote="${x.id}" data-v="1" aria-pressed="${!!(i.mine&&i.mine.still_true)}">Yes${i.yes?" ("+i.yes+")":""}</button> <button type="button" class="link" data-tipvote="${x.id}" data-v="0" aria-pressed="${!!(i.mine&&!i.mine.still_true)}">Not anymore${i.no?" ("+i.no+")":""}</button></span>`):"";
     const g=x.hidden_at||i.stale?0:Math.min(i.yes,6);
     return`<li class="tip${x.hidden_at?" hid":""}${i.stale?" stale":""}${g?" tg tg"+g:""}"${g?` style="--tg:${g}"`:""}><p>${esc(x.body)}</p><span class="s">${i.yes>=2?`<span class="solid" title="Two or more families found this helpful">Solid tip</span> `:""}${esc(x.name||"A family")}${n>1?` <span class="tc">(${n} tips)</span>`:""} · <span title="Posted ${tipDate(x.created_at)}">${x.visited?"Visited "+tipMonth(x.visited):tipDate(x.created_at)}</span>${i.stale?" · may be out of date":""}${x.hidden_at?" · hidden":""}${ask}${own?` · <button type="button" class="link" data-tipdel="${x.id}">Delete</button>`:` · <button type="button" class="link" data-tiprep="${x.id}">Report</button>`}${ORG?` · <button type="button" class="link" data-tiphide="${x.id}" data-h="${x.hidden_at?0:1}">${x.hidden_at?"Restore":"Hide"}</button>`:""}</span></li>`};
