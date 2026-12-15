@@ -77,7 +77,7 @@ rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 45%/cover`);
 /* a lighter wash over the photo, so the Rockies show through */
 rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent))`, `.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 72%,transparent),color-mix(in srgb,var(--sea) 52%,transparent))`);
 /* pink-lilac palette, light and dark */
-repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#160f1a);--ink:light-dark(#2b1830,#f3e7f2);--mute:light-dark(#6f5876,#c0a9c3);--line:light-dark(#eedaec,#3a2840);--soft:light-dark(#fbf0f7,#221829);--card:light-dark(#ffffff,#1b1320);--sea:light-dark(#5e3a6e,#2e1c38);--sea2:light-dark(#a8448c,#f2a2d4);--spruce:light-dark(#2b5c4a,#86c6ac);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230}`);
+repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#111826);--ink:light-dark(#22263a,#eef0f8);--mute:light-dark(#5f6680,#aab3c9);--line:light-dark(#ecdcea,#2a3550);--soft:light-dark(#fbf0f7,#19223a);--card:light-dark(#ffffff,#151d30);--sea:light-dark(#3d6894,#1a2c48);--sea2:light-dark(#b0407f,#f5a6d2);--spruce:light-dark(#2a68a3,#9dcdf5);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230;--mapb:#9dcdf5}`);
 
 /* ---- words on the page ---- */
 rep(`<p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Outline: call ahead<span id="mltrips"></span></p>`);
