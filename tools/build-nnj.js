@@ -44,14 +44,12 @@ rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
 repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
-/* North Jersey keeps its 80% wash, plain text and no About photo */
-rep(`linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent))`, `linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent))`);
-rep(`.hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgb(0 0 0/.35)}\n`, ``);
+/* North Jersey keeps Maine's light wash and text shadow; no About photo */
 repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 /* Alberta and North Jersey: a quiet email line at the bottom of About (no Contact-us footer link) */
 rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
-/* hero: Ramapo Lake (hero.jpg, 1800x600) */
-rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 40%/cover`);
+/* hero: the dry dock at Fayson Lakes, Kinnelon (hero.jpg, 2400x1200, the owner's own photo; anchored at the bottom so wide screens keep the deck and its whole reflection) */
+rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 100%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#24304a);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#13294f,#101e3a);--sea2:light-dark(#1d4384,#a9c3f0);--spruce:light-dark(#1d5596,#93c2f2);--buoy:light-dark(#8a6400,#f5cd4a);--buoyBg:light-dark(#fcf2cf,#2c240b);--gold:#f3c12e;--onGold:#1c1500;--mapb:#a9c3f0}`);
 
@@ -75,7 +73,7 @@ rep(`the site keeps only your nearest Maine town.`, `the site keeps only your ne
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
-  ` Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);
+  ` Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Link preview photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of North Jersey.`);
 rep(`HOME.unset?"in Maine":`, `HOME.unset?"in North Jersey":`);
@@ -88,9 +86,10 @@ rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (North J
 
 /* example searches in the search box: only ones this region's data supports (no tide pools) */
 rep(`const QEX=["sledding:12-3","ice skating:12-3","cross country skiing:12-3","snowshoeing:12-3","Christmas trees:11-12","maple sugaring:3-4","waterfalls:4-11","bird watching:4-10","hiking:4-11","disc golf:4-11","sea kayaking:5-9","boat tours:5-10","tide pools:6-9","splash pads:6-8","beaches:6-9","pick your own:6-10","blueberries:7-8","apple picking:9-10","pumpkins:9-10","corn maze:9-10","lighthouses","planetarium","farm animals","trains","museums","story time"];`, `const QEX=["sledding:12-3","ice skating:11-3","tubing:12-2","ski:12-3","maple sugaring:2-3","Christmas trees:11-12","waterfalls:3-11","hiking:3-11","bird watching:4-10","strawberries:5-6","kayaking:5-9","boat tours:5-10","splash pads:6-8","beaches:6-9","pick your own:5-10","apple picking:9-10","pumpkins:9-10","corn maze:9-10","zoo","farm animals","fossils","museums","story time"];`);
-/* Maine-only banner treatment and photo credit */
-repRe(/\/\*MAINE-BANNER\*\/[\s\S]*?\/\*END-MAINE-BANNER\*\/\n/, "");
-rep(`  <span class="phcred">Photo: Ryan Knaus</span>\n`, "");
+/* banner treatment and photo credit: kept, with the band behind the headline in navy instead of Maine's green */
+rep(`rgba(10,26,20,`, `rgba(10,20,44,`, 8);
+rep(`Maine's banner photo (Cathedral Trail) has bright clouds behind the headline`, `The banner photo (Fayson Lakes) has bright clouds behind the headline`);
+rep(`The Alberta and North Jersey builds drop this block.`, `The Alberta build drops this block.`);
 /* ---- places across state lines, drive speeds, no tides ---- */
 rep(`+", Maine")`, `+", "+(p.st||"NJ"))`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", "+(p.st||"NJ"),details:`);
