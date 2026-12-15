@@ -78,6 +78,8 @@ rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 40%,transpare
 /* Maine-only extras: the hero text shadow and the About photo */
 rep(`.hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgb(0 0 0/.35)}\n`, ``);
 repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
+/* Alberta and North Jersey: a quiet email line at the bottom of About (no Contact-us footer link) */
+rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
 /* pink-lilac palette, light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#111826);--ink:light-dark(#22263a,#eef0f8);--mute:light-dark(#5f6680,#aab3c9);--line:light-dark(#ecdcea,#2a3550);--soft:light-dark(#fbf0f7,#19223a);--card:light-dark(#ffffff,#151d30);--sea:light-dark(#3d6894,#1a2c48);--sea2:light-dark(#b0407f,#f5a6d2);--spruce:light-dark(#2a68a3,#9dcdf5);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230;--mapb:#9dcdf5}`);
 

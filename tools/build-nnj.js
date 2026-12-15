@@ -48,6 +48,8 @@ repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 rep(`linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent))`, `linear-gradient(color-mix(in srgb,var(--sea) 80%,transparent),color-mix(in srgb,var(--sea) 80%,transparent))`);
 rep(`.hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgb(0 0 0/.35)}\n`, ``);
 repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
+/* Alberta and North Jersey: a quiet email line at the bottom of About (no Contact-us footer link) */
+rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
 /* hero: Ramapo Lake (hero.jpg, 1800x600) */
 rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 40%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
