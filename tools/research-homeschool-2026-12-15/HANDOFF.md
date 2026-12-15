@@ -57,11 +57,20 @@ Research is done. This folder holds it:
     places.js entry's facts to match coops.json where they differ (meets, ages, cost, faith, joining), and strip
     any opinion words from its ed/tip (Ryan asked for zero editorializing in this list), e.g. "supportive", "one of
     the biggest". Keep the facts.
-  - New groups not yet on the site: Scarborough Homeschool Co-op (Scarborough) and Wild Ones Collective (Augusta
-    area). Add them as ty:"group" places with town-level pins like the other groups whose meeting places are shared
+  - New groups not yet on the site: Scarborough Homeschool Co-op (Scarborough), Wild Ones Collective (Augusta
+    area), Mercy Chapel Homeschool Cooperative (Sanford), Giving Tree Learning Center (Camden) and the
+    Homeschooling Coop at Gardiner Public Library (Gardiner; this one can be an hsp line on Gardiner Public
+    Library's place instead if that library is already on the site). Add them as ty:"group" places with town-level pins like the other groups whose meeting places are shared
     only with members, and the same fields. Penobscot Valley Homeschool Adventurers can sit under Penobscot County
     4-H as a line in that place's hsp, or as its own group entry; pick whichever matches the code better.
-  - `on_site_pending` (12): already on the site, couldn't be re-confirmed this pass. Leave them on the map, but
+  - Winding Path Co-op: a directory lists it in Cumberland; the site has it under Brunswick. Use a town-level
+    pin and say "Cumberland County" unless its own page says otherwise.
+  - Sweet Tomatoes: its program page and a June 2026 headline disagree on format and ages; show the program-page
+    facts with the note in coops.json, don't guess.
+  - `library_museum_programs_to_add` (6): library and museum homeschool programs. Add each as an hsp line on its
+    place (or an event where it has dates ahead); Woodlawn, Auburn PL and Penobscot Marine Museum are already places.
+    These go on the Resources tab, not the Groups tab.
+  - `on_site_pending` (9, down from 12 after the second pass): already on the site, couldn't be re-confirmed this pass. Leave them on the map, but
     keep them OFF the Groups tab until Ryan decides (see open question in the report). Add a flag in the data
     (e.g. f:"... hsrecheck") rather than deleting anything.
   - `unverified`: leads only. Don't add them.

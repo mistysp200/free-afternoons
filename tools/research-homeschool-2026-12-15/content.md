@@ -215,6 +215,7 @@ Lead line:
 - **Places with homeschool programs** (69 today): button that opens the places list with the Homeschool programs filter on.
 - **Homeschool events** (19 today): the next few homeschool events near the visitor, from events.js (hs:1), with a link to the Events tab.
 - **Library homeschool meetups:** pulled from events.js and places.js, e.g. Curtis Memorial Library (Brunswick, 1st Tuesday), Patten Free Library (Bath, 2nd Thursday), Skidompha Library (Damariscotta), Waterville Public Library's Homeschool Hub, Auburn Public Library, Thompson Free Library (Dover-Foxcroft). Each name opens its place card.
+- **More library and museum homeschool programs (second pass, Dec 15):** Gardiner Public Library's volunteer-led Homeschooling Coop (Mondays 11–1, Jan 5–Apr 20, 2026; donations welcome), Treat Memorial Library in Livermore Falls (homeschool meetups and resource area, per Sun Journal), Woodlawn in Ellsworth (Homeschool Junior Explorers, fall 2026), Libby Memorial Library in Old Orchard Beach (Seasonal STEAM for Homeschoolers, winter 2026), and Penobscot Marine Museum in Searsport (Homeschool Days each June). Details and sources: coops.json, `library_museum_programs_to_add`. Show them here only once each is a place or event on the site, so every name opens its card.
 
 ### Your library card
 - **MaineCat and interlibrary loan:** request books from about 100 Maine libraries through your own. [https://www.maineinfonet.org/mainecat/about/; https://maine.gov/msl/libs/resource_sharing]
@@ -256,3 +257,4 @@ Lead line:
 - Whether homeschool groups count as "State of Maine school or education programs" for state park fee waivers. The parks' pages don't say, so the page leaves the fee waiver out.
 - Wild + Free groups in Maine: its group directory needs a member account, and no Maine group's own page turned up.
 - "Take It Outside" and other parks winter programs: the page didn't load.
+- Second pass (Dec 15): Facebook pages still unreadable from here, so groups that live only on Facebook stay unconfirmed. Through the Trees (Freeport, with a cohort at a Turner farm) closed June 1, 2026 per its own site; it isn't on Free Afternoons, so nothing to remove.
