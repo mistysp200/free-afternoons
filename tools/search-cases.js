@@ -27,7 +27,7 @@ module.exports = {
     ["playgrownd", "Portland", ["Deering Oaks Park Playground", "Fox Field & Playground"], 5],
     ["splash pad", "Portland", ["Payson Park Playground & Splash Pad"], 1, { first: 1 }],
     ["spray park", "Portland", ["Payson Park Playground & Splash Pad"], 1, { first: 1 }],
-    ["pool", 0, ["Reiche Community Pool (Hap Frank Pool)", "Richards Community Pool", "South Portland Community Center Pool"], 3],
+    ["pool", 0, ["Reiche Community Pool (Hap Frank Pool)", "Richards Community Pool", "South Portland Community Center Pool"], 5],
     ["swimming hole", 0, ["The Swimming Hole at Bristol Mills"], 1],
     ["swimming", 0, ["The Swimming Hole at Bristol Mills"], 1],
     ["swiming", 0, ["The Swimming Hole at Bristol Mills"], 1],
