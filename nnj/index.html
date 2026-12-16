@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TOMbNRsR1H3pWzowu4CN1an23ppbIRNvqjvB4W9DkW4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lq6gKCMJQgqnibb9vAeM+c6uN25edx9T0uSiwJ7a7As=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="124a710215">
 <title>Free Afternoons · North Jersey</title>
@@ -297,8 +297,10 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .link{background:none;border:0;padding:0;color:var(--sea2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;text-align:left}
 .link:disabled{color:inherit;text-decoration:none;cursor:default}
 body.fromvis .hint .hloc{display:none}
-.hint{background:var(--buoyBg);border:1px solid color-mix(in srgb,var(--buoy) 40%,transparent);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.hint button{border:0;background:var(--gold);color:var(--onGold);border-radius:8px;padding:6px 10px;cursor:pointer;font-weight:600}
+.hint{background:var(--buoyBg);border:1px solid color-mix(in srgb,var(--buoy) 40%,transparent);border-radius:8px;padding:4px 4px 4px 10px;font-size:13px;line-height:1.3;margin:0 0 6px;display:flex;gap:8px;align-items:center}
+.hint>span{flex:1;min-width:0}
+#mapwrap+#hints:not(:empty){margin-top:10px}
+.hint button{flex:none;border:0;background:var(--gold);color:var(--onGold);border-radius:6px;padding:3px 8px;font-size:12.5px;cursor:pointer;font-weight:600;white-space:nowrap}
 .fig{position:relative}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .map{height:340px;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden;isolation:isolate}
@@ -906,9 +908,9 @@ body.giftopen{overflow:hidden}
         <button class="btn" id="mapBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span id="mapBtnT">Map</span></button>
       </div>
     </div>
-    <div id="hints"></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
       <p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p></div>
+    <div id="hints"></div>
     <section class="evrow" id="evrow" aria-label="Matching events" hidden></section>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
@@ -2120,9 +2122,9 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-plink],[da
   if(b.dataset.plink)openMini(b.dataset.plink);else{$("#pmini").close();showPlace(b.dataset.pmfull)}});
 function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
-  if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint">Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}. <button type="button" data-hint="in">Show indoor places</button></div>`}
-  if(LATE&&F.tod==="pm"&&F.day===ymd(addDays(today(),1)))h+=`<div class="hint">It's late in the day, so we're showing tomorrow afternoon. <button type="button" data-hint="today">Show today</button></div>`;
-  if(HOME.unset)h+=`<div class="hint">Showing all of North Jersey. <button type="button" class="hloc" data-fromfocus="1">Choose your location</button></div>`;
+  if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint"><span>Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}.</span><button type="button" data-hint="in">Show indoor places</button></div>`}
+  if(LATE&&F.tod==="pm"&&F.day===ymd(addDays(today(),1)))h+=`<div class="hint"><span>It's late in the day, so we're showing tomorrow afternoon.</span><button type="button" data-hint="today">Show today</button></div>`;
+  if(HOME.unset)h+=`<div class="hint"><span>Showing all of North Jersey.</span><button type="button" class="hloc" data-fromfocus="1">Choose your location</button></div>`;
   $("#hints").innerHTML=h}
 
 /* ---------- map ----------
