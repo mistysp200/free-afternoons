@@ -124,7 +124,8 @@ rep('(about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?
 rep(`&temperature_unit=fahrenheit&timezone=America%2FNew_York`, `&temperature_unit=celsius&timezone=America%2FEdmonton`, 2);
 rep(`+", Maine")`, `+", Alberta")`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", Alberta",details:`);
-rep(`const CAL_TZ="America/New_York";`, `const CAL_TZ="America/Edmonton";`);
+/* sunset: Alberta Time is UTC-6 all year since Nov 2026; Regina is the same offset with no clock changes, so phones with older time-zone data still get it right */
+rep(`const CAL_TZ="America/New_York",SUN_TZ=CAL_TZ;`, `const CAL_TZ="America/Edmonton",SUN_TZ="America/Regina";`);
 rep(`render();renderSocial();loadWx();loadTides();renderAuthBtn();`, `render();renderSocial();loadWx();renderAuthBtn();`);
 rep(`ll:[44.7,-69.4],unset:true}`, `ll:[52.27,-113.81],unset:true}`);
 

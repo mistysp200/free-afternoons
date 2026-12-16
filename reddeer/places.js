@@ -625,6 +625,7 @@ const TOP={hist:"History",ind:"First Nations & Métis",art:"Art",eng:"Engineerin
 const TYPES={museum:"Museum",historic:"Historic site",trail:"Trail & preserve",beach:"Provincial park & beach",farm:"Farm & garden",market:"Markets",play:"Parks & play",swim:"Swimming",skate:"Skating",game:"Games & sports",rec:"Attraction",library:"Library",arts:"Music, dance & theatre",lesson:"Classes & lessons",group:"Groups & co-ops",volunteer:"Volunteer"};
 const PRAC={acc:"Wheelchair accessible",stroller:"Stroller friendly",bath:"Washrooms",picnic:"Picnic spot",freepark:"Free parking",libpass:"Library pass available"};
 const TOWNS={"Red Deer":[52.2686,-113.8103],Lacombe:[52.4644,-113.7342],"Sylvan Lake":[52.3089,-114.0978],Innisfail:[52.0281,-113.9506],Olds:[51.7919,-114.1075],Ponoka:[52.675,-113.58]};
-const DUSK=[16.8,17.8,19.6,20.5,21.4,22.0,21.9,21.1,19.9,18.7,16.8,16.4],DAWN=[8.6,7.9,7.9,6.7,5.7,5.2,5.5,6.3,7.1,8.0,7.9,8.6];
+/* Alberta Time (UTC-6) all year since Nov 1, 2026 (alberta.ca/albertas-new-time-system-abt): no fall-back, so winter is an hour later than standard time */
+const DUSK=[17.8,18.8,19.6,20.5,21.4,22.0,21.9,21.1,19.9,18.7,17.8,17.4],DAWN=[9.6,8.9,7.9,6.7,5.7,5.2,5.5,6.3,7.1,8.0,8.9,9.6];
 const DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DFULL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const FRIENDS={You:"#d9530a","Hale family":"#2b5c4a","The Ouellettes":"#2a7aa6",Nora:"#7a4fa3","The Coopers":"#9a6a1c",Sam:"#3d6b7a","Pine Hill co-op":"#59722e"};
