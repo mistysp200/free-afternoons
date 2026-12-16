@@ -17,6 +17,17 @@ catch (e) { fail("build-nnj failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
 catch (e) { fail("stamp-assets failed (see above)"); }
 
+/* Place order: a place's id is its position in the list ("p"+index), and saved trips, tips, stars and drive times hang on it.
+   tools/place-order.json holds every place's name by position. Appending is fine (the file grows); anything that moves,
+   removes or renames an existing position fails. A deliberate rename: node tools/check.js --accept-order. */
+{ const f = "tools/place-order.json", old = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}, next = {}, accept = process.argv.includes("--accept-order"); let moved = 0;
+  for (const dir of [".", "reddeer", "nnj"]) {
+    const names = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")().map(p => p.n), was = old[dir] || [];
+    next[dir] = names;
+    if (!accept) for (let i = 0; i < was.length; i++) if (names[i] !== was[i]) { moved++; fail(`${dir}/places.js: position ${i} (id p${i}) was "${was[i]}", now "${names[i] === undefined ? "(missing)" : names[i]}". Places must only be added at the end; to merge use {n,same}, to drop use {n,gone:1}`); if (moved > 5) break; }
+  }
+  if (!moved) { fs.writeFileSync(f, JSON.stringify(next)); ok("place order intact (" + Object.values(next).map(a => a.length).join(" / ") + " places)"); } }
+
 for (const f of ["index.html", "reddeer/index.html", "nnj/index.html"]) {
   const s = fs.readFileSync(f, "utf8"), m = s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
   try { new Function(m[1]); ok(f + " script parses"); } catch (e) { fail(f + ": " + e.message); }
