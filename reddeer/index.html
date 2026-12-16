@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8aCSG5anMk4704pOn+1ED2i0dfeANE8KL9cFwnI/s48=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-jqypJn0mBlXZEX924XmIOvRYSJUA5YczRiGWZ1RPIRs=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="bd20eb7afa">
 <title>Free Afternoons · Central Alberta</title>
@@ -301,6 +301,7 @@ body.fromvis .hint .hloc{display:none}
 .maplegend{margin:6px 2px 12px;font-size:13px;color:var(--mute)}.mlk{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mlk.me{background:var(--spruce)}.mlk.fr{box-shadow:inset 0 0 0 2.5px var(--spruce)}
 .homepin{background:none;border:0;filter:drop-shadow(0 2px 2px rgba(0,0,0,.45))}.homepin svg{display:block;width:30px;height:40px}
 .mlk.you{background:#d6452b;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:9px;height:9px;margin-left:2px}
+.mlk.you.pr{width:10px;height:10px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 32%,rgba(255,255,255,.3) 55%,rgba(255,255,255,0) 75%),linear-gradient(225deg,#e40303 0 18%,#ff8c00 0 34%,#ffed00 0 50%,#008026 0 66%,#004dff 0 82%,#750787 0);box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .chkd{margin:0;font-size:13px;color:var(--mute)}
 .pctl{display:contents}.daybtn{display:none}
 .mapmsg{position:absolute;inset:0;z-index:1001;display:grid;place-content:center;justify-items:center;gap:8px;padding:20px;text-align:center;background:var(--soft);color:var(--ink);font-size:14px}
@@ -2215,7 +2216,7 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
     MK[r.p.id]=L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
   ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll}));
   const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
-  if(lg)lg.innerHTML=(HOME.unset?"":` · <i class="mlk you"></i>Your town`)+(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
+  if(lg)lg.innerHTML=(HOME.unset?"":` · <i class="mlk you${REGION==="me"?" pr":""}"></i>Your town`)+(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
   if(!HOME.unset)L.marker(home,{keyboard:false,pane:"homepane",icon:L.divIcon({className:"homepin",html:REGION==="me"?HOMEPIN_PRIDE:HOMEPIN_PLAIN,iconSize:[30,40],iconAnchor:[15,38],tooltipAnchor:[0,-36]})}).bindTooltip(esc(HOME.label),{direction:"top",className:"ptip"}).addTo(LLAYER);
   const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,40],maxZoom:12,animate:false});spreadPins();
   const fo=MFOCUS&&MFOCUS.sig===mfSig()&&PLACES.find(x=>x.id===MFOCUS.id);if(!fo){MFOCUS=null;return}
