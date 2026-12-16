@@ -1,0 +1,105 @@
+[
+ {
+  "attraction": "TELUS World of Science Edmonton",
+  "region": "ab",
+  "match": "TELUS World of Science – Edmonton",
+  "label": "Free with a library pass",
+  "libraries": [
+   {
+    "lib": "Edmonton Public Library",
+    "town": "Edmonton",
+    "lib_match": null,
+    "terms": "Family passes for free general admission, lent from five library branches",
+    "free": true,
+    "who": "EPL cardholders",
+    "how": "Borrow a family pass at one of the five lending branches",
+    "season": "",
+    "src": [
+     "https://telusworldofscienceedmonton.ca/documents/799/Annual_Report_2024.pdf",
+     "https://www.ctvnews.ca/edmonton/article/library-pass-to-twose-receives-award/"
+    ],
+    "checked": "2026-12-16",
+    "verify": true,
+    "_note": "No EPL page found describing the pass. Science centre's 2024 annual report confirms family passes at five EPL branches; CTV (Sept 24, 2026) confirms the pass is still running. A family blog (not a source) says branches are Abbottsfield, Clareview, Highlands, Sprucewood, Woodcroft; 21-day loan; 2 adults + 4 kids; no holds. Confirm with EPL before showing branch names or terms."
+   }
+  ],
+  "src_program": ""
+ },
+ {
+  "attraction": "NexSource Centre (pool & arenas)",
+  "region": "ab",
+  "match": "NexSource Centre (pool & arenas)",
+  "label": "Free with a library pass",
+  "libraries": [
+   {
+    "lib": "Sylvan Lake Municipal Library",
+    "town": "Sylvan Lake",
+    "lib_match": "Sylvan Lake Municipal Library",
+    "terms": "A free week of wellness at the NexSource Centre, with passes for all age groups",
+    "free": true,
+    "who": "Library members in good standing",
+    "how": "Borrow a NexSource pass from the library's Library of Things",
+    "season": "",
+    "src": [
+     "https://www.sylvanlakelibrary.ca/library-of-things"
+    ],
+    "checked": "2026-12-16",
+    "verify": false,
+    "_note": "Page does not say how many people one pass covers or the loan period."
+   }
+  ],
+  "src_program": "https://www.sylvanlakelibrary.ca/library-of-things"
+ },
+ {
+  "attraction": "Contemporary Calgary",
+  "region": "ab",
+  "match": null,
+  "label": "Free with a library pass",
+  "libraries": [
+   {
+    "lib": "Calgary Public Library",
+    "town": "Calgary",
+    "lib_match": "Calgary Central Library",
+    "terms": "Free visit to Contemporary Calgary with the Art Pass, a book you check out and bring to the gallery",
+    "free": true,
+    "who": "Calgary Public Library cardholders",
+    "how": "Check out the Contemporary Calgary Art Pass at any library location",
+    "season": "",
+    "src": [
+     "https://www.calgarylibrary.ca/events-and-programs/arts-and-culture",
+     "https://www.contemporarycalgary.com/cc-x-cpl-art-pass-program"
+    ],
+    "checked": "2026-12-16",
+    "verify": true,
+    "_note": "Library's Arts & Culture page still describes the pass (no end date). Gallery page says 5 physical passes per location plus 5 digital passes on Libby, but looks older (2019-21 images). Does not say how many people one pass admits. Contemporary Calgary is not in existing-reddeer.txt. Gallery says admission for 24 and under is by donation, so the pass mainly helps adults. lib_match points to Calgary Central Library, the one CPL branch listed; any branch lends it."
+   }
+  ],
+  "src_program": "https://www.calgarylibrary.ca/events-and-programs/arts-and-culture"
+ },
+ {
+  "attraction": "Stettler Aquatic Centre (Stettler Recreation Centre)",
+  "region": "ab",
+  "match": "Stettler Aquatic Centre (Stettler Recreation Centre)",
+  "label": "Free with a library pass",
+  "libraries": [
+   {
+    "lib": "Stettler Public Library",
+    "town": "Stettler",
+    "lib_match": "Stettler Public Library",
+    "terms": "A family swim and fitness pass with free access for seven days in a row",
+    "free": true,
+    "who": "Stettler Public Library cardholders",
+    "how": "Place a hold on the pass in the library catalogue; the library calls when it is ready",
+    "season": "",
+    "src": [
+     "https://www.stettlerpubliclibrary.ca/services",
+     "https://prl.ab.ca/-/media/creator-libraries/stettler/event-documents/program-brochures/winterweb.pdf"
+    ],
+    "checked": "2026-12-16",
+    "verify": true,
+    "_note": "Current Services page says 'Family Fitness' / 'Weekly Family Swim Pass', free access for seven consecutive days, but does not name the facility. Older Dec 2024-Feb 2025 brochure says the passes give the whole family free access to the pool and gym. Facility assumed to be the town pool; confirm."
+   }
+  ],
+  "src_program": "https://www.stettlerpubliclibrary.ca/services"
+ }
+]
