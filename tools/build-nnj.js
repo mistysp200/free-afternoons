@@ -66,9 +66,8 @@ rep(`<label><input type="radio" name="kind" value="homeschool"> Homeschool progr
 rep(`homeschool:"Homeschool program",`, ``);
 rep(`Know a homeschool program, class or family event that should be here?`, `Know a class or family event that should be here?`);
 rep(`then Filters for indoors or out, topics or homeschool programs.`, `then Filters for indoors or out, or topics.`);
-/* the Homeschool programs filter button goes; its other labels (unused without hsprog places) turn neutral */
-repRe(/<button type="button" class="chip hsm" data-hs="1"[\s\S]*?<\/button>/, "");
-rep(`Homeschool programs`, `Classes and programs`, 4);
+/* no hsprog places, so the Homeschool programs chip hides itself (a choice with no places is left out); its labels turn neutral */
+rep(`Homeschool programs`, `Classes and programs`, 5);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
 rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
 rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
