@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-16fMGgSbP7ldSj0ydbLNEBF5qG7ebDLguB4w5hTAQK4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rau+PXXattTrdiJsbJb/Y6PQhWnFkuu3JGaX75ir4s0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="1574f06139">
 <title>Free Afternoons</title>
@@ -1143,7 +1143,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=18bb576e39"></script>
+<script src="places.js?v=76eb6694b1"></script>
 <script src="eats.js?v=0a2f157ad7"></script>
 <script src="events.js?v=95af27d92d"></script>
 <script src="towns.js?v=af155c8ba3"></script>
@@ -1944,7 +1944,7 @@ function detHTML(p){
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lk(p.hs,p.id)}</div><div><b>Season</b>${p.m&&p.m!=="all"?monHTML(p.m):""}${esc(seasonText(p))}</div>
-  <div><b>Cost</b>${esc(p.ct)}</div>${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}<div class="w">${mprevHTML(p)}</div>
+  <div><b>Cost</b>${esc(p.ct)}</div>${allowHTML(p)}${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}<div class="w">${mprevHTML(p)}</div>
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
   <div class="w"><b>Parking & access</b>${p.pk?lk(p.pk,p.id):esc("We\u2019ve checked, but nowhere official lists parking for this place.")}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
@@ -2110,6 +2110,11 @@ function dayOfHTML(p,row){
 /* "Sketch the day" (the rules-based "Recommend a trip"): a timed outline for the chosen day. It fits real hours,
    allows a typical visit length for the kind of place, slots in lunch, adds the best second stop that's still open
    (indoors if rain is likely), and uses road drive times. No AI and no cost. */
+/* "Allow about 1½ hours": the place's own stated length (vt) when it has one, otherwise the usual for its kind, labeled as such.
+   Nothing for kinds that run on a schedule (classes, groups, volunteering, shows) or have no usual length. */
+const VNOUN={museum:"a museum",historic:"a historic site",trail:"a trail",beach:"a park and beach",swim:"a swimming spot",farm:"a farm",market:"a market",play:"a park or playground",skate:"a rink",game:"games and sports",rec:"an attraction",library:"a library"};
+function fmtAllow(h){if(h<1)return Math.round(h*60/5)*5+" minutes";const q=Math.round(h*4)/4,w=Math.floor(q),f=["","¼","½","¾"][Math.round((q-w)*4)];return w+f+(q===1?" hour":" hours")}
+function allowHTML(p){const v=p.vt||VISIT[p.ty];if(!v||!(p.vt||VNOUN[p.ty]))return"";return`<div><b>Time to allow</b>${esc("About "+fmtAllow(v)+(p.vt?"":", typical for "+VNOUN[p.ty]))}</div>`}
 const VISIT={museum:2,historic:1.5,trail:2,beach:2.5,swim:2.5,farm:1.5,market:1,play:1.25,skate:1.5,game:2.5,rec:1.5,library:1};
 function rowFor(p){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);return NEARROWS.get(i)||null}
 function hoursFit(q,d){if(!inSeason(q,d.getMonth()+1))return null;const h=hoursOn(q,d);if(h.unknown||(h.open&&!h.times))return{o:10,c:16,guess:true};if(!h.open)return null;return{o:h.times[0],c:h.times[1]}}
