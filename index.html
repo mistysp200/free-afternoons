@@ -166,6 +166,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .htext::before{content:"";position:absolute;z-index:-1;left:calc(50% - 50vw);width:100vw;top:-12px;bottom:-24px;pointer-events:none;background:linear-gradient(to bottom,rgba(10,26,20,0) 0,rgba(10,26,20,.12) 14%,rgba(10,26,20,.3) 30%,rgba(10,26,20,.42) 46%,rgba(10,26,20,.42) 58%,rgba(10,26,20,.3) 74%,rgba(10,26,20,.12) 88%,rgba(10,26,20,0) 100%)}
 .hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgba(0,0,0,.5)}
 .phcred{position:absolute;right:max(3vw,12px);bottom:3px;font-size:11px;line-height:1.2;color:rgba(255,255,255,.72);text-shadow:0 1px 2px rgba(0,0,0,.6);pointer-events:none}
+.phcred.by{font-size:12px;color:rgba(255,255,255,.82)}
 /*END-MAINE-BANNER*/
 .hin{max-width:1400px;margin:0 auto}
 .hin h1{font-size:clamp(28px,3.4vw,40px)}
@@ -722,6 +723,7 @@ form[hidden]{display:none}
  .pctl .fbtn{position:sticky;right:0;margin-left:auto;min-height:40px;padding:4px 11px;gap:6px;border-radius:999px;box-shadow:-10px 0 10px -4px rgba(0,0,0,.4)}
  .pctl .fbtn b{font-size:15px}.pctl .fbtn svg{width:19px;height:19px}.pctl .fbtn small{display:none}
  .phcred{font-size:9.5px;bottom:2px}
+ .phcred.by{font-size:11px}
 }
 @media(max-width:560px){.npanel{position:fixed;left:12px;right:12px;top:62px;width:auto}}
 @media(max-width:400px){.top{gap:4px}.brand{gap:5px}.logo{width:33px;height:22px}.bn{font-size:17px}.mybtn{width:44px;font-size:10px}.bell{width:38px;height:38px}}
@@ -884,7 +886,7 @@ body.giftopen{overflow:hidden}
     </div>
     <div class="sheet" id="sheet" hidden></div>
   </div>
-  <span class="phcred">Photo: Ryan Knaus</span>
+  <span class="phcred by">by Ryan Knaus</span>
 </section>
 <div class="fbar" id="fbar" hidden>
   <button class="fbarb" id="fbarBtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><b>Filters</b><span class="cnt" id="fbarN" hidden></span></button>
