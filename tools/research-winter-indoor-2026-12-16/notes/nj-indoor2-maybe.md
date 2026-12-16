@@ -1,0 +1,18 @@
+# nj-indoor2 maybe
+- Sky Zone Mt. Olive (Budd Lake) | https://www.skyzone.com/mt-olive-budd-lake-nj/ways-to-play/ | 120-min ticket $29.99, SkySocks required, all ages, under 13 need an adult. No street address, hours or pin on ANY Sky Zone page (park, tickets, events, careers, locations list). Held: no official address.
+- Sky Zone Allendale (Saddle River) | https://www.skyzone.com/allendale-saddle-river-nj/tickets/ | 120-min ticket from $30.99 (+$1 Fri-Sun), SkySocks required. No address/hours on site. Held: no official address.
+- Sky Zone Springfield NJ | https://www.skyzone.com/springfield-nj/ | cashless; no address, hours or prices on page. Held.
+- Florham Park Roller Skating Rink | http://www.florhamparkrollerrink.com/ | strong family lead (public skate Fri-Sun per Mommy Poppins), but site returns an empty page to the fetcher. Held: nothing official read.
+- The Rink at American Dream | https://www.americandream.com/venue/the-rink/ticket-info | site is JavaScript-only; no hours/prices readable; help center shows questions without answers. Held.
+- Newark indoor rink (Sharpe James/Kenneth A. Gibson "Ironbound" Recreation Center) | https://www.newarknj.gov/events/newarks-indoor-ice-skating-rink | city page (June 2024) says all ages, under 7 with adult, but no address/times/prices. Held.
+- Clary Anderson Arena, Montclair | https://claryandersonarena.squarespace.com/public-sessions | still shows only Feb 2025 sessions ($10, rental $5, pre-register, no walk-ins). Held: current season not posted.
+- Summit YMCA | https://www.thesay.org/membership/guest/ | non-members can buy a $20 day pass (call or visit to buy), but no youth/family price and family swim access for guests not stated; ~25 mi. Held.
+- Bounce Safari, Waldwick | https://bouncesafari.com/ | 3 North St, Waldwick NJ 07463; open play tickets online; no hours, prices or ages on home page. Held.
+- Lily & Liam Kids' Indoor Playground and Cafe, Englewood | https://www.lilyandliamkids.com/ | Tue-Sat 10-6, Sun 12-6, Mondays Dec 28-Feb 22; socks for all; no street address or prices on home page. Held (also ~28 mi).
+- Tag Alongs Playplace, Lake Hopatcong | https://www.tagalongsplayplace.com | hours Mon-Thu 9-2:30, Sun 9-6; no address, prices or ages; cash/Zelle/Venmo only. Held.
+- Sunshine Village, Rockaway Townsquare | https://www.sunshinevillagerockaway.com/ | ages 0-7; page content not readable (no address/hours/prices). Held.
+- Discovery Den, Ledgewood | https://discoveryden-nj.com/open-play/ | fetch refused (robots unreachable). Not reached.
+- Riverside Kids gym, Hackettstown | http://www.riversidekidsgym.com/ | fetch refused (robots unreachable). Not reached.
+- Kids Empire Paramus | https://www.kidsempire.com/ | listed in guides; first agent found Fairfield closed; Paramus not checked.
+- Hanover Lanes, East Hanover | 119 Route 10 per a third-party blog; no official site found. Held.
+- Rack 'N Roll, Passaic | https://www.racknroll.biz/ | arcade plus billiards hall, not a rink; not plainly a family place. Skip.

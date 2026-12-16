@@ -1,0 +1,4 @@
+# named-nj maybe
+- The Rink at American Dream (ice rink, East Rutherford) | https://www.americandream.com/venue/the-rink/ticket-info | Plainly family (public skate, skate rental, "Seal-buddies" skate aids in help center), but pages are script-rendered: no prices, session times or minimum age readable; corp page mentions summer events and a roller-skating page exists, so can't confirm ice public skate is running now.
+- Angry Birds Mini Golf at American Dream | https://www.americandream.com/venue/angry-birds-mini-golf | Help center confirms tickets sold online; no prices, hours or holes readable.
+- Blacklight Mini Golf at American Dream | https://www.americandream.com/venue/blacklight-mini-golf | Page meta: 18-hole space-themed glow course; no prices or hours readable; glow venues sometimes skew teen/adult, check.

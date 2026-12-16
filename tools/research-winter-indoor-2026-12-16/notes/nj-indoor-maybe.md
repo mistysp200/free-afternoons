@@ -1,0 +1,18 @@
+# nj-indoor maybe
+- Sky Zone Pine Brook (Montville) | https://www.skyzone.com/pinebrook/ | page says TEMPORARILY CLOSED, "We're Moving" (Dec 2026). Skip until reopened.
+- Sky Zone Mt. Olive (Budd Lake) | https://www.skyzone.com/mt-olive-budd-lake-nj/ways-to-play/ | 120-min ticket $29.99, SkySocks required; no address, hours or map pin on any Sky Zone page I could read. Held: no pin source.
+- Sky Zone Springfield NJ | https://www.skyzone.com/springfield-nj/ | open, cashless; no address/prices/pin on page. Held: no pin source.
+- Sky Zone Allendale (Saddle River) | https://www.skyzone.com/allendale-saddle-river-nj/ | not fetched; same Sky Zone page format lacks pins. Held.
+- Rockin' Jump Wayne | https://rockinjump.com/wayne/ | now redirects to Sky Zone Wayne (already listed). Skip.
+- Kids Empire Fairfield | https://fairfield.kidsempire.com/ | subdomain redirects to kidsempire.com home, which lists no Fairfield location (only North Bergen). Probably closed. Skip.
+- FunTime Junction (Fairfield) | https://www.funtimejunction.com/ | 400 Fairfield Rd; fall/winter hours Thu-Fri 12-5:30, Sat 10-8:30, Sun 10-7:30, Mon-Wed closed; socks required; open-play prices not on home page; no map pin on site (directions page would not load). Held: no pin, no price.
+- Mamas Play (Succasunna) | https://www.mamasplay.com/ | 15 Route 10 East; ages 0-6; daily 9-5 fall/winter; prices not on home page; no map pin. Held: no pin, no price.
+- Gravity Vault Chatham | https://gravityvault.com/locations/chatham-nj/pricing | 40 Watchung Ave; Sun 9-8, Mon-Fri 9-10, Sat 9-8; day pass adult $28, youth (20 and under) $25, full rental $11; staff belay / bouldering on demand ages 5+; kids classes; parties. Directions link is address-only (no coordinates). Held: no pin.
+- Gravity Vault Upper Saddle River | https://gravityvault.com/locations/upper-saddle-river-nj | 107 Pleasant Ave; same hours; Friday $14 day passes 5pm-close; staff belay ages 5+; parties 5+. Directions link address-only. Held: no pin.
+- Montvale Lanes | no official site found (only directory listings). Held.
+- SportsCare Arena (formerly Aspen Ice Arena), Randolph | https://sportscarearena.com/public-skating | 16 Aspen Drive; two rinks, public skate on BondSports calendar (not readable); prices not posted; site's map embed points to a Pennsylvania arena, so no usable pin. Held: no pin.
+- Clary Anderson Arena, Montclair | https://claryandersonarena.squarespace.com/public-sessions | public sessions page is from Feb 2025 ($10 admission, $5 rental, online pre-registration required, all ages); old domain claryandersonarena.com now shows a gambling site. Held: current season not confirmed, no pin.
+- Fritz Dietl Ice Rink, Westwood | http://www.fritzdietlicerink.com | site is a blank placeholder page; can't confirm it operates. Held.
+- Ice House, Hackensack | http://icehousenj.com/ | lead said public skating unavailable as of 2023; not checked further.
+- Yogi Berra Museum & Learning Center, Little Falls | https://yogiberramuseum.org/visit/ | Strong family/homeschool fit: 8 Yogi Berra Dr on Montclair State campus; Wed-Sun 12-5; adults $15, under 18 $10; free visitor parking pass from front desk for lot across from museum; wheelchair accessible; school programs. Held ONLY for want of a pin (no map link on museum or county page). Worth adding if a pin can be found.
+- Union Sports Arena, Union | https://www.unionsportsarena.com/sports/ice-skating | public sessions "offered daily" but no times/prices/address/pin on page. Held.

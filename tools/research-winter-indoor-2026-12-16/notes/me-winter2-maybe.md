@@ -1,0 +1,10 @@
+# me-winter2 maybe list
+
+- Belfast Common, 6 Union Street, Belfast | https://www.cityofbelfast.org/DocumentCenter/View/4402/07-RECREATION | city comprehensive plan chapter (draft 2021) says people "go sledding" there in winter; city parks page (https://cityofbelfast.org/173/Parks-Facilities) has a Google Maps pin about 44.425742, -69.0030138 but no sledding mention. Held: plan only, same standard as Kennebunk. Not on the live site.
+- Heritage Park ("Chicken Hill"), 25 Front St, Belfast | https://cityofbelfast.org/173/Parks-Facilities | city pin 44.4287078, -69.0040305; no official sledding mention (plan chapter doesn't name it either).
+- Powderhouse Hill Ski Area, 4 Agamenticus Road, South Berwick 03908 | https://visitmaine.com/organization/powderhouse-hill-ski-area/4607/ | state tourism page: rope tow, 3 trails, 175 ft, small lodge, $5 lift tickets, snack bar; Down East says free sledding hill beside it. Own site powderhousehill.com unreachable (robots), so no current hours/prices.
+- Union Street Park, Auburn | https://www.auburnmaine.gov/Postings/Blogs/Detail/Outdoor-Skating- | city blog Jan 2022: free neighborhood rink on the futsal courts ("the gully") and at Anniversary Park, New Auburn. No current-season page; sledding not mentioned by city.
+- Mike McGraw Park note: in nopin with a verify flag because the only city page is the 2022 opening news item.
+- Snow Marine Park (Rockland), Harbor Park (Camden), Davenport Park (Bangor), Clark's Hill (Saco), Albert's Hill (Lisbon), Gilmore Hill (Kingfield), Bradley Park (Fryeburg), Double Eagle II site (Presque Isle), East Machias Sliding Hill | https://downeast.com/travel-outdoors/the-best-sledding-hills-in-every-maine-county | leads only; no official page found.
+- Baker Mountain, Bingham | https://www.newenglandskihistory.com/Maine/bakermtn.php | volunteer rope-tow hill; no own site found.
+- Kennebunk former landfill sledding hill, 36 Sea Road | https://kennebunkmaine.us/DocumentCenter/View/12700/14-Public-Facilities-and-Services | comp plan only.
