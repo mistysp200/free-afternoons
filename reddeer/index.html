@@ -2,22 +2,22 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-k7n5o4hPPX95brirmlAj5lG5g7BJbGJ0Ue3NXXuGff0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nlBnCN/3UgPtUd+jOnOV1cgtfYfxUnQjpBrYO7EQI2A=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="30771c18c7">
+<meta name="fa-data" content="031f792327">
 <title>Free Afternoons · Central Alberta</title>
-<meta name="description" content="450+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta name="description" content="550+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">
 <meta property="og:title" content="Free Afternoons · Central Alberta">
-<meta property="og:description" content="450+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta property="og:description" content="550+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:url" content="https://freeafternoons.org/reddeer/">
 <meta property="og:image" content="https://freeafternoons.org/reddeer/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Snow-capped Rockies above Abraham Lake, Alberta">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Free Afternoons: a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day, time and drive time to see 450+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
+<meta name="claude:search" content="Free Afternoons: a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day, time and drive time to see 550+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -486,6 +486,7 @@ dialog::backdrop{background:rgba(5,20,30,.55)}
 .mprev .mpgo{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;padding:8px;font:inherit}
 .mprev .mpgo span{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;box-shadow:0 2px 6px rgba(0,0,0,.2)}
 .mprev .mpgo:focus-visible span{background:var(--mapb,#8fd3a8);color:#0f1a14;border-color:var(--mapb,#8fd3a8)}@media(hover:hover){.mprev .mpgo:hover span{background:var(--mapb,#8fd3a8);color:#0f1a14;border-color:var(--mapb,#8fd3a8)}}
+.mprev .mpap{position:absolute;left:0;top:0;z-index:1;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:2px 7px;border-radius:0 0 8px 0;pointer-events:none}
 .mprev .mpcr{position:absolute;right:0;bottom:0;z-index:1;background:rgba(255,255,255,.8);color:#333;font-size:10px;padding:1px 5px;border-radius:6px 0 0 0;text-decoration:none}
 #pmini{max-width:min(400px,calc(100vw - 24px))}#pmini form{gap:8px}
 #pmini .pmh{display:flex;align-items:flex-start;gap:8px}#pmini h3{font-size:20px;line-height:1.25;margin:0;flex:1}
@@ -813,7 +814,7 @@ body.giftopen{overflow:hidden}
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">450+</span> places for central Alberta adventures.</span></span></div>
+  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">550+</span> places for central Alberta adventures.</span></span></div>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
@@ -823,7 +824,7 @@ body.giftopen{overflow:hidden}
 
 <section class="hero">
   <div class="hin">
-    <div class="htext"><div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">450+</span> places for central Alberta adventures.</p></div>
+    <div class="htext"><div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">550+</span> places for central Alberta adventures.</p></div>
     <h1>Plan your Alberta adventures</h1>
     <p class="hsub">We've checked the hours, the prices and the parking situation.</p></div>
     <div class="from"><label for="fromIn" class="floc" title="My location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="sr">My location</span></label>
@@ -1085,7 +1086,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=166ecb0d4b"></script>
+<script src="places.js?v=708be34157"></script>
 <script src="eats.js?v=47fa3e6a7d"></script>
 <script src="events.js?v=10f02bdaef"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
@@ -1808,7 +1809,7 @@ function dirLink(p,cls){const la=p.ll[0],lo=p.ll[1],ua=navigator.userAgent||"",n
   return`<a class="${cls}" href="https://www.google.com/maps/dir/?api=1&destination=${la},${lo}" target="_blank" rel="noopener">Directions</a>`}
 /* small map preview: OpenStreetMap tiles around the pin (zoom 15 drawn at half size, so it stays sharp on phones), filled in once the
    box is on screen and its width is known; tapping it opens the full map zoomed to the place */
-const mprevHTML=(p,cls)=>`<div class="mprev${cls?" "+cls:""}" data-mprev="${p.id}"><div class="mpt"></div><button type="button" class="mpgo" data-mapat="${p.id}" aria-label="Show ${esc(p.n)} on the map"><span>View on map</span></button><svg class="mppin" viewBox="0 0 26 36" aria-hidden="true"><path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/></svg><a class="mpcr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></div>`;
+const mprevHTML=(p,cls)=>`<div class="mprev${cls?" "+cls:""}" data-mprev="${p.id}"><div class="mpt"></div><button type="button" class="mpgo" data-mapat="${p.id}" aria-label="Show ${esc(p.n)} on the map"><span>View on map</span></button><svg class="mppin" viewBox="0 0 26 36" aria-hidden="true"><path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/></svg>${p.pa?`<span class="mpap" title="This pin marks roughly where to park or enter. Check the place’s own directions before you go.">Approximate pin</span>`:""}<a class="mpcr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></div>`;
 function fillPrev(root){root.querySelectorAll("[data-mprev]").forEach(el=>{const p=PLACES.find(x=>x.id===el.dataset.mprev),t=el.querySelector(".mpt");if(!p||t.firstChild||!el.clientWidth)return;
   const z=15,S=128,n=2**z,la=p.ll[0]*Math.PI/180,px=(p.ll[1]+180)/360*n*S,py=(1-Math.log(Math.tan(la)+1/Math.cos(la))/Math.PI)/2*n*S,hw=el.clientWidth/2+24,hh=el.clientHeight/2;let h="";
   for(let i=Math.floor((px-hw)/S);i<=Math.floor((px+hw)/S);i++)for(let j=Math.floor((py-hh)/S);j<=Math.floor((py+hh)/S);j++)
