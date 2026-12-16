@@ -190,6 +190,8 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .days.paged{scroll-snap-type:x mandatory;clip-path:inset(0 2px 0 0)}
 .days.paged>.dc{flex:0 0 calc((100% - 4px - (var(--dn) - 1)*6px)/var(--dn));min-width:0;scroll-snap-align:start}
 .days.paged.more{-webkit-mask-image:none;mask-image:none}
+/* touch screens swipe the day cards, so no arrows there (a mouse can't swipe); the right-edge fade says there are more days */
+@media(hover:none) and (pointer:coarse){.dayswrap.paged{padding:0}.dayswrap.paged .dnav{display:none}.days.paged.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}}
 .days.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
 @media(hover:none){.days{scrollbar-width:none}.days::-webkit-scrollbar{display:none}}
 .dc{flex:0 0 auto;scroll-snap-align:start;min-width:76px;border:1px solid rgba(255,255,255,.22);background:color-mix(in srgb,color-mix(in srgb,var(--sea) 60%,#000) 32%,transparent);color:#fff;border-radius:12px;padding:7px 8px;text-align:center;cursor:pointer;line-height:1.25}
