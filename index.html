@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZFe4HHkKqxM4JBLJE5PGTseCe9Ka1PNKKrNzK4wEH2Y=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZeGMhnrf/vJ2ooK5VgjNFpc0SvpQ0ptUaChOa6O+LAA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="3961a66d18">
 <title>Free Afternoons</title>
@@ -1024,7 +1024,7 @@ body.giftopen{overflow:hidden}
     <p><img src="about-maine.jpg" width="480" height="600" alt="A hiker on the Knife Edge of Katahdin, Baxter State Park" loading="lazy" style="float:right;width:min(34%,140px);height:auto;border-radius:10px;margin:2px 0 8px 14px">Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through facebook and yelp to get there.</p>
     <p>Free Afternoons doesn't cost anything to use. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
     <p class="note"><a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></p>
-    <p class="note">We check listings against each place's own website and mark any we're still confirming. Hours and prices change, so check before you go. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
+    <p class="note">We check listings against each place's own website and mark any we're still confirming. Hours and prices change, so check before you go. Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
     <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">Get in touch</button><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>
@@ -1055,7 +1055,7 @@ body.giftopen{overflow:hidden}
     </ul>
     <p class="note">Drive times are by road from the center of your town, so allow extra for traffic, weather and stops.</p>
     <h3 style="font-size:18px">Credits</h3>
-    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> roads. Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>).</p>
+    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL</a>), which also help place the pins; the map is drawn with <a href="https://leafletjs.com/" rel="noopener">Leaflet</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using OpenStreetMap roads. Some addresses were located with the U.S. Census Bureau geocoder. Fonts: Archivo, Inter, Noto Sans Devanagari and Fraunces (<a href="https://openfontlicense.org/" rel="noopener">SIL Open Font License</a>). Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: Maine's 1901 flag (public domain, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(1901%E2%80%931909).svg" rel="noopener">Wikimedia Commons</a>).</p>
     <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>
@@ -1880,7 +1880,7 @@ function dirLink(p,cls){const la=p.ll[0],lo=p.ll[1],ua=navigator.userAgent||"",n
   return`<a class="${cls}" href="https://www.google.com/maps/dir/?api=1&destination=${la},${lo}" target="_blank" rel="noopener">Directions</a>`}
 /* small map preview: OpenStreetMap tiles around the pin (zoom 15 drawn at half size, so it stays sharp on phones), filled in once the
    box is on screen and its width is known; tapping it opens the full map zoomed to the place */
-const mprevHTML=(p,cls)=>`<div class="mprev${cls?" "+cls:""}" data-mprev="${p.id}"><div class="mpt"></div><button type="button" class="mpgo" data-mapat="${p.id}" aria-label="Show ${esc(p.n)} on the map"><span>View on map</span></button><svg class="mppin" viewBox="0 0 26 36" aria-hidden="true"><path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/></svg>${p.pa?`<span class="mpap" title="This pin marks roughly where to park or enter. Check the place’s own directions before you go.">Approximate pin</span>`:""}<a class="mpcr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></div>`;
+const mprevHTML=(p,cls)=>`<div class="mprev${cls?" "+cls:""}" data-mprev="${p.id}"><div class="mpt"></div><button type="button" class="mpgo" data-mapat="${p.id}" aria-label="Show ${esc(p.n)} on the map"><span>View on map</span></button><svg class="mppin" viewBox="0 0 26 36" aria-hidden="true"><path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/></svg>${p.pa?`<span class="mpap" title="This pin marks roughly where to park or enter. Check the place’s own directions before you go.">Approximate pin</span>`:""}<a class="mpcr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map data © OpenStreetMap contributors</a></div>`;
 function fillPrev(root){root.querySelectorAll("[data-mprev]").forEach(el=>{const p=PLACES.find(x=>x.id===el.dataset.mprev),t=el.querySelector(".mpt");if(!p||t.firstChild||!el.clientWidth)return;
   const z=15,S=128,n=2**z,la=p.ll[0]*Math.PI/180,px=(p.ll[1]+180)/360*n*S,py=(1-Math.log(Math.tan(la)+1/Math.cos(la))/Math.PI)/2*n*S,hw=el.clientWidth/2+24,hh=el.clientHeight/2;let h="";
   for(let i=Math.floor((px-hw)/S);i<=Math.floor((px+hw)/S);i++)for(let j=Math.floor((py-hh)/S);j<=Math.floor((py+hh)/S);j++)
@@ -2183,7 +2183,7 @@ function spreadPins(){if(!LMAP||!SPR.length)return;const z=LMAP.getZoom(),G=16,p
 function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   if(!LMAP){LMAP=L.map(box,{scrollWheelZoom:false,preferCanvas:true,zoomSnap:.5,zoomControl:false});
     new(L.Control.Zoom.extend({_zoomIn(e){mapZoom(1,e)},_zoomOut(e){mapZoom(-1,e)}}))().addTo(LMAP);LMAP.on("zoomend",spreadPins);
-    LTILES=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'})
+    LTILES=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'})
       .on("tileload",()=>{if(!TOK){TOK=true;mapMsg("")}})
       .on("tileerror",()=>{if(!TOK)mapMsg(MAPFAIL("The street map couldn't load right now."))}).addTo(LMAP);
     LMAP.createPane("homepane").style.zIndex=640;LLAYER=L.layerGroup().addTo(LMAP)}
@@ -3388,7 +3388,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
 $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
-  `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
+  `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
 const mdlg=$("#mine");
