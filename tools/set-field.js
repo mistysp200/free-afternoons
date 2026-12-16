@@ -2,7 +2,7 @@
    values.json: [{"n":"Place name","t":"Town","v":value}, ...]; v null removes the field. The field goes in its place in the key order
    (the same order as add-places.js). Refuses names it can't find, and checks that nothing else on any line changed. Then run check.js. */
 const fs=require('fs'),path=require('path');const[dir,field,vf]=process.argv.slice(2);
-const K=['n','t','st','ll','pa','ty','tp','kc','ac','ct','hs','h','m','s','f','cr','pk','ed','tip','hu','ag','vt','ts','surf','hsp','res','dl','dg','web','src','checked'];
+const K=['n','t','st','ll','pa','ty','tp','cs','kc','ac','ct','hs','h','m','s','f','cr','pk','ed','tip','hu','ag','vt','ts','surf','hsp','sp','res','dl','dg','web','src','checked'];
 if(!K.includes(field))throw 'unknown field '+field;
 const file=path.join(dir,'places.js'),load=s=>new Function(s+';return PLACES')();let s=fs.readFileSync(file,'utf8');const before=load(s);
 const vals=JSON.parse(fs.readFileSync(vf,'utf8'));let lines=s.split('\n'),done=0,miss=[];

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4YImsppZgWz5ceWWjoa9PD0y4pjWZec+RAAg7r2wuos=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IC/Yu2bVyTs5EDO/0JFENu+VwS0Jtj+L1EStluAnaKM=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="a50c886db8">
 <title>Free Afternoons · North Jersey</title>
@@ -425,7 +425,7 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .meta .free{color:var(--sea2)}
 .hsp{background:var(--buoyBg);border-radius:10px;padding:8px 10px}
 .res{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.res ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.res a{font-weight:600}.res a::after{content:" ↗";font-weight:400;opacity:.6}
-.dogs .dsrc{font-size:.85em;color:var(--mute)}.deals ul{display:block}.deals li{margin:3px 0}.deals .dsrc{font-weight:400;font-size:.85em;color:var(--mute)}
+.dogs .dsrc{font-size:.85em;color:var(--mute)}.deals ul{display:block}.lpass>summary{cursor:pointer;color:var(--sea2);font-weight:600}.lpass[open]>summary{margin-bottom:4px}.lpass ul{margin:2px 0 6px;padding-left:18px}.lpass small{display:block;color:var(--mute)}.deals li{margin:3px 0}.deals .dsrc{font-weight:400;font-size:.85em;color:var(--mute)}
 .acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
 .empty{padding:20px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px;font-size:15px}
 .phead{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
@@ -1131,7 +1131,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=3f6320d555"></script>
+<script src="places.js?v=511bda90d5"></script>
 <script src="eats.js?v=7e537de14f"></script>
 <script src="events.js?v=48e749b7a9"></script>
 <script src="towns.js?v=b47b8f18de"></script>
@@ -1166,6 +1166,9 @@ const fmtTT=x=>fmtT(x.time)+(x.end?"–"+fmtT(x.end):"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
 const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(p.gone){PLACES.splice(i,1);continue}if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
+/* library passes (LPASS in places.js, from each library's own pass page): p.lp is the pass for a place; p.lends, on a listed library, the passes it lends */
+{const T=typeof LPASS!=="undefined"?LPASS:[],N=new Map(PLACES.map(p=>[p.n,p]));T.forEach(a=>{a.at.forEach(n=>{const p=N.get(n);if(p)p.lp=a});a.libs.forEach(l=>{const q=l[2]&&N.get(l[2]);if(q)(q.lends=q.lends||[]).push([a,l])})})}
+const hasDeal=p=>!!(p.dl&&p.dl.length||p.lp);
 /* Place links: a listed place named in listing, event or food text becomes a button that opens its small card (openMini).
    Pure, so tools/link-tests.js can test it: PLNK.make([[name,id,ll],…],towns) gives {html(text,self,ll),find(text,self,ll)};
    self is the place the text belongs to (never linked), ll where the text is (self's pin if left out).
@@ -1443,7 +1446,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const cropWords=n=>[n,/apple/i.test(n)?"apple picking":"",/pumpkin/i.test(n)?"pumpkin patch":"",/berr/i.test(n)?"berries berry picking":""].join(" ");
   const facts=p=>[p.kc===0&&p.ac===0?"#free":"",p.s==="in"||p.s==="both"?"#in":"",p.s==="out"||p.s==="both"?"#out":"",(p.fl||[]).includes("dogs")?"#dog":"",(p.fl||[]).includes("playground")?"#pg":""].filter(Boolean);
   /* name, town, description, kind of place, other labels (and facts, kept with the description) */
-  const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0]),...(p.cr||[]).map(c=>cropWords(c[0]))].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
+  const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,...(p.sp||[]).map(x=>x[1]),p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0]),...(p.cr||[]).map(c=>cropWords(c[0]))].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
   const eventF=(e,TOP)=>[e.n+" "+e.at,e.p?e.p.t:"",[e.ed,e.ct].filter(Boolean).join(" "),e.p?KIND[e.p.ty]||"":"",e.p?labels(e.p,TOP):"",e.p?facts(e.p):[]];
   const W=[4,3,2,2,1],IX=new WeakMap(),VX=new WeakMap();
   const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&v[0].has("~"+PGG))v[0].add("#pg");v.nm=fold(a[0]);IX.set(x,v)}return v};
@@ -1552,7 +1555,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
 const dogOK=p=>!!(p.dg&&(p.dg[0]==="yes"||p.dg[0]==="leash")),DOGT={yes:"Dogs welcome",leash:"Leashed dogs welcome",no:"No dogs"};
 function passes(p,st,wide){
   if(F.hs&&!p.fl.includes("hsprog"))return false;
-  if(F.deal&&!(p.dl&&p.dl.length))return false;
+  if(F.deal&&!hasDeal(p))return false;
   if(F.dog&&!dogOK(p))return false;
   /* Playgrounds: only ones open on the chosen day and time, even in a search (a school playground is closed on a school-day morning) */
   if(F.pyo&&!p.fl.includes("pyo"))return false;
@@ -1660,7 +1663,7 @@ function renderSheet(){const s=$("#sheet");
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,TAG,"Family deals",FC.and(p=>p.dl&&p.dl.length))}${sb('data-dogf="1"',F.dog,PAW,"Dog-friendly",FC.and(dogOK))}${sb('data-pgf="1"',F.pg,SWING,"Playgrounds",FC.and((p,st)=>p.fl.includes("playground")&&st.k!=="closed"&&st.k!=="season"))}${PYN?sb('data-pyof="1"',F.pyo,APPLE,"Pick your own",FC.and(p=>p.fl.includes("pyo"))):""}${sb('data-type="game"',F.types.includes("game"),BALL,"Games &amp; sports",FC.ty("game"))}${sb('data-type="market"',F.types.includes("market"),BASKET,"Markets",FC.ty("market"))}${sb('data-wantf="1"',F.want,"","★ My Want to go list",FC.and(p=>WANT.has(p.n)),"chip")}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.types.includes("game")+F.types.includes("market")))}
+    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,TAG,"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PAW,"Dog-friendly",FC.and(dogOK))}${sb('data-pgf="1"',F.pg,SWING,"Playgrounds",FC.and((p,st)=>p.fl.includes("playground")&&st.k!=="closed"&&st.k!=="season"))}${PYN?sb('data-pyof="1"',F.pyo,APPLE,"Pick your own",FC.and(p=>p.fl.includes("pyo"))):""}${sb('data-type="game"',F.types.includes("game"),BALL,"Games &amp; sports",FC.ty("game"))}${sb('data-type="market"',F.types.includes("market"),BASKET,"Markets",FC.ty("market"))}${sb('data-wantf="1"',F.want,"","★ My Want to go list",FC.and(p=>WANT.has(p.n)),"chip")}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.types.includes("game")+F.types.includes("market")))}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set",FC.set)}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
     ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type",FC.ty)}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
     ${sec("topics","Educational Topics",`<div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${Object.keys(CORE_T).length?'<span class="chipbr"></span>':""}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
@@ -1932,13 +1935,20 @@ function sunsetUTC(lat,lon,y,m,d){const rad=Math.PI/180,N=Math.floor((Date.UTC(y
 function lightUntil(p,d){if((p.s!=="out"&&p.s!=="both")||!p.ll)return"";const t=sunsetUTC(p.ll[0],p.ll[1],d.getFullYear(),d.getMonth()+1,d.getDate()),td=today();
   if(!t||d<td||(+d===+td&&t<new Date()))return"";return"Light until "+t.toLocaleTimeString("en-US",{timeZone:SUN_TZ,hour:"numeric",minute:"2-digit"})}
 const fmtChk=s=>{const[y,m,d]=s.split("-").map(Number);return MN[m-1]+" "+d+", "+y};
+/* the library pass on a place: a tidy summary that opens to the lending libraries */
+const LPLAB={free:"Free with a library pass",reduced:"Reduced with a library pass",mixed:"Free or reduced with a library pass"};
+const lpName=(n,t)=>{const q=PLACES.find(x=>x.n===n);return(q?`<button type="button" class="plink" data-plink="${q.id}">${esc(n)}</button>`:esc(n))+(t&&!n.includes(t)?" ("+esc(t)+")":"")};
+function lpHTML(p){const a=p.lp;if(!a)return"";const n=a.libs.length;
+  return`<li><details class="lpass"><summary>${LPLAB[a.l]||"Passes to borrow from local libraries"}: ${n} ${n===1?"library lends one":"libraries lend them"}</summary><ul>${a.libs.map(l=>`<li>${lpName(l[0],l[1])}${l[3]?": "+esc(l[3]):""} <a class="dsrc" href="${esc(l[4])}" target="_blank" rel="noopener">pass page</a></li>`).join("")}</ul><small>Each library sets who can borrow and how to reserve, so check its pass page first.</small></details></li>`}
+function lendsHTML(p){const L=(p.lends||[]).slice().sort((x,y)=>(x[0].nm||x[0].at[0]).localeCompare(y[0].nm||y[0].at[0]));if(!L.length)return"";
+  return`<div class="w res deals"><b>Passes to borrow</b><details class="lpass"><summary>This library lends ${L.length} museum and park pass${L.length===1?"":"es"}</summary><ul>${L.map(([a,l])=>`<li>${a.nm?esc(a.nm):lpName(a.at[0])}${l[3]?": "+esc(l[3]):""}</li>`).join("")}</ul><a class="dsrc" href="${esc(L[0][1][4])}" target="_blank" rel="noopener">the library's pass page</a></details></div>`}
 function detHTML(p){
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lk(p.hs,p.id)}</div><div><b>Season</b>${p.m&&p.m!=="all"?monHTML(p.m):""}${esc(seasonText(p))}</div>
-  <div><b>Cost</b>${esc(p.ct)}</div>${allowHTML(p)}${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}<div class="w">${mprevHTML(p)}</div>
+  <div><b>Cost</b>${esc(p.ct)}</div>${allowHTML(p)}${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${lendsHTML(p)}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}<div class="w">${mprevHTML(p)}</div>
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
-  ${p.hsp?`<div class="w hsp"><b>Classes and programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
+  ${p.hsp?`<div class="w hsp"><b>Classes and programs</b>${lk(p.hsp,p.id)}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}
   <div class="w"><b>Parking & access</b>${p.pk?lk(p.pk,p.id):esc("We\u2019ve checked, but nowhere official lists parking for this place.")}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div><div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>
   ${p.dg&&DOGT[p.dg[0]]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+(p.dg[1]?". "+p.dg[1]:""))}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}
   ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
