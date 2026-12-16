@@ -33,6 +33,10 @@ Check these fields against what the official source says today:
 - `ct` (cost text), `kc` (kid price in $), `ac` (adult price in $)
 - `hsp` (homeschool programs: dates, ages, prices, how to register)
 - `web` (if the site has moved)
+- `vt` (visit length in hours): when the official page states how long a visit, tour, show or loop takes at the place, record it in `vt`. Don't estimate.
+- `surf` (path surface: `paved`, `gravel`, `boardwalk`, `rough` or `mixed`, outdoor places only): set or correct it only when the official page describes the walking route itself. Never change the `stroller` flag because of it.
+
+Leave `ts` (the NOAA tide station a listing reads) alone; it is set from the pin, not from the official page.
 
 Leave `ed`, `tip`, `pk`, `tp`, `ll` and the other descriptive fields alone unless the official source shows they are now plainly wrong (for example, the place has moved).
 

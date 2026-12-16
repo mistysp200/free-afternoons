@@ -69,10 +69,8 @@ rep(`then Filters for indoors or out, topics or homeschool programs.`, `then Fil
 /* no hsprog places, so the Homeschool programs chip hides itself (a choice with no places is left out); its labels turn neutral */
 rep(`Homeschool programs`, `Classes and programs`, 5);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
-rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
-rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
-  ` Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Link preview photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);
+  ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Link preview photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of North Jersey.`);
 rep(`HOME.unset?"in Maine":`, `HOME.unset?"in North Jersey":`);
@@ -94,7 +92,6 @@ rep(`+", Maine")`, `+", "+(p.st||"NJ"))`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", "+(p.st||"NJ"),details:`);
 /* denser roads and traffic than Maine: about 32 mph average on a 1.3x detour */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.3/32*60));`);
-rep(`render();renderSocial();loadWx();loadTides();renderAuthBtn();`, `render();renderSocial();loadWx();renderAuthBtn();`);
 rep(`ll:[44.7,-69.4],unset:true}`, `ll:[40.98,-74.37],unset:true}`); /* Kinnelon */
 rep(`(Mainers drive)`, `(a North Jersey hour)`);
 rep(`const TRIP_RADIUS=100;`, `const TRIP_RADIUS=50;`);

@@ -3,7 +3,7 @@
    Afterwards run node tools/build-drive.js, then node tools/check.js. */
 // node picadd.js <places.js> <research.json> [fixes.json] : append researched places (notes stripped) before the closing "];"
 const fs=require('fs');const [file,res,fx]=process.argv.slice(2);let a=require(require('path').resolve(res));const fix=fx?JSON.parse(fs.readFileSync(fx,'utf8')):{};
-const K=['n','t','st','ll','pa','ty','tp','kc','ac','ct','hs','h','m','s','f','cr','pk','ed','tip','hu','ag','vt','hsp','res','dl','dg','web','src','checked'];
+const K=['n','t','st','ll','pa','ty','tp','kc','ac','ct','hs','h','m','s','f','cr','pk','ed','tip','hu','ag','vt','ts','surf','hsp','res','dl','dg','web','src','checked'];
 const P=new Function(fs.readFileSync(file,'utf8')+';return PLACES')();
 const lines=a.filter(e=>!(fix[e.n]&&fix[e.n].drop)).map(e=>{Object.assign(e,fix[e.n]||{});if(P.some(p=>p.n===e.n))throw 'dupe '+e.n;
  for(const k of ['ed','tip','ct','hs','pk'])if(e[k]&&/!|isn't posted|sources disagree|unclear|unconfirmed/i.test(e[k]))throw e.n+' '+k+': '+e[k];

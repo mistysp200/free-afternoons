@@ -126,7 +126,6 @@ rep(`+", Maine")`, `+", Alberta")`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", Alberta",details:`);
 /* sunset: Alberta Time is UTC-6 all year since Nov 2026; Regina is the same offset with no clock changes, so phones with older time-zone data still get it right */
 rep(`const CAL_TZ="America/New_York",SUN_TZ=CAL_TZ;`, `const CAL_TZ="America/Edmonton",SUN_TZ="America/Regina";`);
-rep(`render();renderSocial();loadWx();loadTides();renderAuthBtn();`, `render();renderSocial();loadWx();renderAuthBtn();`);
 rep(`ll:[44.7,-69.4],unset:true}`, `ll:[52.27,-113.81],unset:true}`);
 
 /* ---- this browser: keep Red Deer's saved settings apart from Maine's (same web address) ---- */

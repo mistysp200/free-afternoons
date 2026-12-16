@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-AXbh1y1SLcFBx0zmTj7jAlLbYJE0kDpGSouPORh/0Hk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-xKxQpDggW3tLUz1zrV84eXZfB+xHZ+Q62qIYH3xsTNs=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="bd20eb7afa">
 <title>Free Afternoons · Central Alberta</title>
@@ -1205,7 +1205,7 @@ let HOME=store.get("fa.home.v2",null);
 if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store.get("fa.home.v1",null);HOME=old&&TOWNS[old]?{label:old,ll:TOWNS[old]}:{label:"",ll:[52.27,-113.81],unset:true}}
 /* on a desktop every filter section shows unfolded when Filters opens; phones keep the long ones folded */
 const FDESK=matchMedia("(min-width:1000px) and (pointer:fine)").matches;
-let DROW=null,DTOWN=-1,WX=null,TIDES=null,FOPEN=false,SHOWN=[],STALL=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
+let DROW=null,DTOWN=-1,WX=null,FOPEN=false,SHOWN=[],STALL=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
 /* which filter sections are folded (true = collapsed); like the filters themselves, this resets each visit */
 /* a region's required subjects (CORE, in its places.js) lead the topic chips; regions without CORE show none */
 const CORE_T=typeof CORE!=="undefined"?CORE:{},TOPN={...CORE_T,...TOP};
@@ -1920,7 +1920,7 @@ const fmtChk=s=>{const[y,m,d]=s.split("-").map(Number);return MN[m-1]+" "+d+", "
 function detHTML(p){
   return`<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}
   ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
-  <div><b>Hours</b>${weekHTML(p)}${lk(p.hs,p.id)}</div><div><b>Season</b>${p.m&&p.m!=="all"?monHTML(p.m):""}${esc(seasonText(p))}</div>
+  ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lk(p.hs,p.id)}</div><div><b>Season</b>${p.m&&p.m!=="all"?monHTML(p.m):""}${esc(seasonText(p))}</div>
   <div><b>Cost</b>${esc(p.ct)}</div>${p.dl&&p.dl.length?`<div class="w res deals"><b>Family deals</b><ul>${p.dl.map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}</ul></div>`:""}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p)*1.609)} km by road)</div>`}<div class="w">${mprevHTML(p)}</div>
   ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${evHere(p)}
@@ -1928,7 +1928,6 @@ function detHTML(p){
   ${p.dg&&DOGT[p.dg[0]]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+(p.dg[1]?". "+p.dg[1]:""))}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}
   ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
-  ${p.fl.includes("tide")?`<div class="w"><b>Tides</b>Low tide matters here. Check a tide table before you go.</div>`:""}
   <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
   ${p.fl.includes("verify")?`<p class="w vnote">Details not fully confirmed yet.</p>`:""}${/^\d{4}-\d\d-\d\d$/.test(p.checked||"")?`<p class="w chkd">Details last checked ${esc(fmtChk(p.checked))}</p>`:""}
   ${ME?`<div class="w tips" data-tips="${p.id}" hidden></div>`:""}
@@ -2214,10 +2213,22 @@ async function getJSON(url){const c=new AbortController(),t=setTimeout(()=>c.abo
 async function loadWx(){const[a,b]=HOME.ll;
   try{const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${a}&longitude=${b}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=celsius&timezone=America%2FEdmonton&forecast_days=10`);WX=j.daily;WX.weather_code=WX.weather_code.map((c,i)=>c>=51&&(WX.precipitation_probability_max[i]??0)<20?3:c);render()}catch(e){WX=null}}
 const parseT=s=>{const[d,t]=s.split(" "),[y,m,dd]=d.split("-").map(Number),[H,M]=t.split(":").map(Number);return new Date(y,m-1,dd,H,M)};
-async function loadTides(){const b=today(),bd=b.getFullYear()+pad(b.getMonth()+1)+pad(b.getDate());
-  try{const j=await getJSON(`https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=open_afternoon_prototype&begin_date=${bd}&range=384&datum=MLLW&station=8418150&time_zone=lst_ldt&units=english&interval=hilo&format=json`);TIDES=(j.predictions||[]).map(p=>({t:parseT(p.t),v:+p.v,hi:p.type==="H"}))}catch(e){TIDES=[]}}
-/* low tides on a given day, for trip pages at tide-dependent places */
-function lowTides(ds){if(!TIDES||!TIDES.length)return null;const d=parseYmd(ds),e=addDays(d,1),l=TIDES.filter(t=>!t.hi&&t.t>=d&&t.t<e);return l.length?l.map(t=>fmtH(t.t.getHours()+t.t.getMinutes()/60)).join(" and "):null}
+/* Tides from NOAA, per place: ts = the nearest prediction station (high and low only, which is all subordinate stations offer).
+   A tide-flag place with no ts reads Portland. Loaded only when a listing or trip page needs it, kept in memory by station and day.
+   Times come in the station's local clock. If NOAA doesn't answer, nothing shows (tide-flag places keep their "check a tide table" note). */
+const TIDEC={},TIDEP={},tideSt=p=>p.ts||(p.fl.includes("tide")?"8418150":"");
+const tideName=id=>(typeof TSTN!=="undefined"&&TSTN[id])||(id==="8418150"?"Portland":"");
+function tideLoad(st,ds){const k=st+"|"+ds,bd=ds.replace(/-/g,"");return TIDEP[k]||(TIDEP[k]=getJSON(`https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=open_afternoon_prototype&begin_date=${bd}&end_date=${bd}&datum=MLLW&station=${st}&time_zone=lst_ldt&units=english&interval=hilo&format=json`)
+  .then(j=>{TIDEC[k]=(j.predictions||[]).map(x=>({t:parseT(x.t),hi:x.type==="H"}))},()=>{TIDEC[k]=[]}))}
+const tideTm=d=>d.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"});
+function tideText(st,ds,lowOnly){const l=TIDEC[st+"|"+ds];if(!l||!l.length)return"";const nm=tideName(st),src=" (NOAA"+(nm?", "+nm:"")+")";
+  if(lowOnly){const lo=l.filter(t=>!t.hi);return lo.length?"Low tide "+lo.map(t=>tideTm(t.t)).join(" and ")+src:""}
+  const s=l.map(t=>(t.hi?"high ":"low ")+tideTm(t.t)).join(", ");return s.charAt(0).toUpperCase()+s.slice(1)+src}
+/* the listing's Tides line, for the picked day; fills in when NOAA answers */
+function tideBox(p){const st=tideSt(p);if(!st)return"";const ds=ymd(anyDay()?today():parseYmd(F.day)),fl=p.fl.includes("tide");
+  const body=()=>{const t=tideText(st,ds);return(fl?"Low tide matters here. ":"")+(t||(fl?"Check a tide table before you go.":""))};
+  if(!TIDEC[st+"|"+ds])tideLoad(st,ds).then(()=>document.querySelectorAll(`[data-tides="${p.id}"][data-td="${ds}"]`).forEach(e=>{const b=body();e.hidden=!b;e.lastChild.textContent=b}));
+  const b=body();return`<div class="w" data-tides="${p.id}" data-td="${ds}"${b?"":" hidden"}><b>Tides</b><span>${esc(b)}</span></div>`}
 
 /* ---------- social (sample data, this browser only) ---------- */
 /* trips, who's going and chat live in Supabase. The publishable key is meant to be public: the database's own rules decide who sees what. */
@@ -2317,7 +2328,8 @@ const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label cla
 async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("trip_removed_people",{trip:id});if(error)return;REMOVED[id]=data||[];if(TRIP===id)refreshTrip()}
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
   const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
-  const lt=p.fl.includes("tide")?lowTides(x.date):null,lu=lightUntil(p,d);
+  const st=tideSt(p),tfl=p.fl.includes("tide"),lt=st?tideText(st,x.date,tfl):"",lu=lightUntil(p,d);
+  if(st&&!TIDEC[st+"|"+x.date])tideLoad(st,x.date).then(()=>{if(TRIP===x.id&&TIDEC[st+"|"+x.date])refreshTrip()});
   const sub=[esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())+" · "+fmtTT(x)].concat(x.rule?[esc(repLabel(x.rule,d))]:[]).join(" · ");
   const join=host?"":x.series&&FOLLOW.has(x.series)?`<span class="tin">You go every time ✓</span><button type="button" class="link" data-unfollow="${x.series}">Stop</button>`:me?`<span class="tin">You're in ✓</span><button type="button" class="link" data-join="${x.id}">Drop out</button>`:x.myInv==="declined"?`<span class="tinvh" style="margin:0">You said you can't make it.</span><button type="button" class="btn sm" data-join="${x.id}">Actually, I'm in</button>`:`<button type="button" class="btn pri" data-join="${x.id}">I'm in</button>${x.myInv==="invited"?`<button type="button" class="btn" data-decline="${x.id}">Can't make it</button>`:""}${x.series&&x.vis!=="private"?`<button type="button" class="btn" data-follow="${x.series}">Every time</button>`:""}`;
   const gids=new Set(x.members.map(m=>m.id)),invd=(x.inv||[]).filter(i=>!gids.has(i.id)).sort((a,b)=>(a.st==="declined")-(b.st==="declined")||a.name.localeCompare(b.name));
@@ -2334,7 +2346,7 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
       <li id="tripWx" class="twx2" hidden></li>
       <li>${icon(`<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${esc(hrs)} · ${esc(p.ct)}${HOME.unset?"":" · "+fmtMin(p.min)+" away"}</span></li>
       ${lu?`<li>${icon('<circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>')}<span>${esc(lu)}</span></li>`:""}
-      ${p.fl.includes("tide")?`<li>${icon(`<path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${lt?"Low tide "+esc(lt):"Low tide matters here. Check a tide table."}</span></li>`:""}
+      ${tfl||lt?`<li>${icon(`<path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${lt?esc(tfl?lt:"Tides: "+lt.charAt(0).toLowerCase()+lt.slice(1)):"Low tide matters here. Check a tide table."}</span></li>`:""}
     </ul>
     <div class="tsec"><h3>Who's going · ${x.n}</h3>${x.members.length?`<ul class="whol">${x.members.map(m=>`<li>${av(m.name)}${nmBtn(m.id,m.name)}${frTag(m.id)}${(host||ORG)&&m.id!==ME.id&&m.id!==x.hostId?`<button type="button" class="rmv" data-rmv="${m.id}" data-rmvn="${esc(m.name)}" aria-label="Remove ${esc(m.name)} from this trip" title="Remove from trip">×</button>`:""}</li>`).join("")}</ul>`:""}${!me&&!host?`<p class="note" style="margin:0">${x.members.length&&x.n>x.members.length?(x.n-x.members.length)+" more going. ":""}Join to see everyone and chat.</p>`:""}
       ${(host||me)&&invd.length?`<h3 style="margin-top:12px">Invited · ${invd.length}</h3><ul class="whol">${invd.map(i=>`<li>${av(i.name)}${nmBtn(i.id,i.name)}<span class="frs${i.st==="declined"?" no":""}">· ${i.st==="declined"?"can't make it":"no answer yet"}</span></li>`).join("")}</ul>`:""}
