@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-FPykNdRdvYXksoxOaPIJsGIqGsnDYpT7sn+ZNGPrDpg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4YImsppZgWz5ceWWjoa9PD0y4pjWZec+RAAg7r2wuos=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="a50c886db8">
 <title>Free Afternoons · North Jersey</title>
@@ -1131,7 +1131,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=fd5da11314"></script>
+<script src="places.js?v=3f6320d555"></script>
 <script src="eats.js?v=7e537de14f"></script>
 <script src="events.js?v=48e749b7a9"></script>
 <script src="towns.js?v=b47b8f18de"></script>
@@ -1898,14 +1898,18 @@ const ICP={in:'<path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path
   dog:'<ellipse class="f" cx="12" cy="16" rx="4.2" ry="3.4"/><circle class="f" cx="6.3" cy="10.8" r="1.8"/><circle class="f" cx="9.8" cy="7" r="1.8"/><circle class="f" cx="14.2" cy="7" r="1.8"/><circle class="f" cx="17.7" cy="10.8" r="1.8"/>',
   kid:'<circle cx="12" cy="5" r="2.2"/><path d="M7.5 21v-5.5a4.5 4.5 0 0 1 9 0V21"/>',
   clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  path:'<path d="M7 21c1-4 9-4 9-8s-6-4-6-7c0-1.2.8-2 2-3"/>',
   sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>'};
 ICP.nodog=ICP.dog+'<path d="M4 4l16 16"/>';
 const ic=(k,lbl)=>`<svg class="ic" viewBox="0 0 24 24"${lbl?` role="img" aria-label="${esc(lbl)}"><title>${esc(lbl)}</title>`:' aria-hidden="true">'}${ICP[k]}</svg>`;
+const SURF={paved:"Paved path",gravel:"Packed gravel path",boardwalk:"Boardwalk",rough:"Rough trail",mixed:"Mixed surfaces"};
 const SETT={in:["in","Indoors"],out:["out","Outdoors"],both:["in","Indoors & out"]};
 function glanceHTML(p){const g=[],add=(k,t,c)=>g.push(`<span class="gl${c?" "+c:""}">${ic(k)}${esc(t)}</span>`);
   if(SETT[p.s])add(SETT[p.s][0],SETT[p.s][1]);
   ["bath","stroller","acc","picnic","freepark","libpass"].forEach(k=>{if(p.fl.includes(k)&&PRAC[k])add(k,PRAC[k].replace(" available",""))});
   if(p.dg&&DOGT[p.dg[0]])add(p.dg[0]==="no"?"nodog":"dog",p.dg[0]==="leash"?"Leashed dogs":DOGT[p.dg[0]],p.dg[0]==="no"?"no":"");
+  /* path surface from the official page (surf); says nothing about strollers on its own */
+  if(p.surf&&SURF[p.surf]&&(p.s==="out"||p.s==="both"))add("path",SURF[p.surf]);
   if(p.ag)add("kid","Ages "+p.ag.replace("-","–"));
   if(p.vt)add("clock","About "+fmtMin(Math.round(p.vt*60)));
   {const lu=lightUntil(p,anyDay()?today():parseYmd(F.day));if(lu)add("sun",lu)}
