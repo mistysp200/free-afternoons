@@ -1,0 +1,86 @@
+[
+ {
+  "n": "Liberty State Park",
+  "t": "Jersey City",
+  "ty": "beach",
+  "tier": "shore",
+  "why": "shoreline place on tidal water (Hudson River, New York Harbor or Hackensack River)",
+  "station": "8518750",
+  "station_name": "The Battery",
+  "km": 2.1,
+  "kind": "harmonic",
+  "next": "8530645 Union City, Hudson River 6.5 km"
+ },
+ {
+  "n": "Bear Mountain State Park",
+  "t": "Bear Mountain",
+  "ty": "beach",
+  "tier": "check",
+  "why": "beside the tidal Hudson, but the visit does not depend on the tide",
+  "station": "8518949",
+  "station_name": "Peekskill, Hudson River",
+  "km": 5.5,
+  "kind": "subordinate",
+  "next": "8518924 Haverstraw Bay 10.5 km"
+ },
+ {
+  "n": "Nyack Beach State Park",
+  "t": "Upper Nyack",
+  "ty": "beach",
+  "tier": "shore",
+  "why": "shoreline place on tidal water (Hudson River, New York Harbor or Hackensack River)",
+  "station": "8518919",
+  "station_name": "Tarrytown, Hudson River",
+  "km": 6,
+  "kind": "subordinate",
+  "next": "8518924 Haverstraw Bay 11.5 km"
+ },
+ {
+  "n": "Tallman Mountain State Park",
+  "t": "Sparkill",
+  "ty": "beach",
+  "tier": "check",
+  "why": "beside the tidal Hudson, but the visit does not depend on the tide",
+  "station": "8518919",
+  "station_name": "Tarrytown, Hudson River",
+  "km": 6.8,
+  "kind": "subordinate",
+  "next": "8530095 Alpine, Hudson River 9.3 km"
+ },
+ {
+  "n": "Stony Point Battlefield State Historic Site",
+  "t": "Stony Point",
+  "ty": "historic",
+  "tier": "check",
+  "why": "beside the tidal Hudson, but the visit does not depend on the tide",
+  "station": "8518924",
+  "station_name": "Haverstraw Bay",
+  "km": 2.8,
+  "kind": "harmonic",
+  "next": "8518949 Peekskill, Hudson River 6.4 km"
+ },
+ {
+  "n": "Mill Creek Marsh Trail",
+  "t": "Secaucus",
+  "ty": "trail",
+  "tier": "shore",
+  "why": "shoreline place on tidal water (Hudson River, New York Harbor or Hackensack River)",
+  "station": "8530531",
+  "station_name": "North Secaucus, Hackensack River",
+  "km": 1.3,
+  "kind": "subordinate",
+  "next": "8530528 Carlstadt, Hackensack River 1.8 km"
+ },
+ {
+  "n": "Haverstraw Bay County Park",
+  "t": "Haverstraw",
+  "ty": "trail",
+  "tier": "shore",
+  "why": "shoreline place on tidal water (Hudson River, New York Harbor or Hackensack River)",
+  "station": "8518924",
+  "station_name": "Haverstraw Bay",
+  "km": 0.7,
+  "kind": "harmonic",
+  "next": "8518949 Peekskill, Hudson River 8.9 km"
+ }
+]
