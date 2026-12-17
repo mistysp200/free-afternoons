@@ -18,17 +18,17 @@ const REGIONS = {
   me: {
     dir: "", place: "Maine", where: "across Maine", ca: false, accounts: true, noindex: false,
     db: "Supabase, on servers in Oregon, in the United States",
-    tides: true, emergency: "911", effective: "2026-12-16",
+    tides: true, emergency: "911", effective: "2026-12-17",
   },
   ab: {
     dir: "reddeer/", place: "Central Alberta", where: "around Red Deer and central Alberta", ca: true, accounts: true, noindex: false,
-    db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-16",
+    db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-17",
     tides: false, emergency: "911",
   },
   nj: {
-    dir: "nnj/", place: "North Jersey", where: "across North Jersey", ca: false, accounts: false, noindex: true,
-    db: "Supabase, on servers in the United States",
-    tides: false, emergency: "911",
+    dir: "nnj/", place: "North Jersey", where: "across North Jersey", ca: false, accounts: true, noindex: true,
+    db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-17",
+    tides: true, shared: true, emergency: "911",
   },
 };
 
@@ -98,7 +98,7 @@ function privacy(r) {
   const acct = r.accounts;
   const stored = r.ca
     ? `<p>Your account, trips, chat and tips are stored with ${r.db}, together with the other Free Afternoons sites, so one account works on all of them. Free Afternoons and the services it uses are based in the United States, so your information is stored and handled there, outside Canada, and the laws of the United States apply to it.</p>`
-    : `<p>Your account, trips, chat and tips are stored with ${r.db}. Free Afternoons and the services it uses are based in the United States, so your information is stored and handled there.</p>`;
+    : `<p>Your account, trips, chat and tips are stored with ${r.db}${r.shared ? ", together with the other Free Afternoons sites, so one account works on all of them" : ""}. Free Afternoons and the services it uses are based in the United States, so your information is stored and handled there.</p>`;
   return `
 ${intro(r)}
 
@@ -126,7 +126,7 @@ ${acct ? `
   <li><b>Messages between friends.</b> Only the two of you can read them. Moderators can read a message only if one of you reports it, and then only that message.</li>
   <li><b>Invites.</b> Invite-only trips are seen only by the host, the people going and the families invited. The host and the people going see who was invited and whether they said they can't make it. Nobody is sent a notice when you say no.</li>
   <li><b>Tips.</b> Anyone signed in can read tips, with the family name that posted them.</li>
-  <li><b>Friends.</b> Your friends list and friend groups are visible only to you. Find friends searches by exact email address, or by name only for members who turn that on in Account (it's off unless you do), and shows only names. Families you've met on trips are suggested only to you, from trips you both went on; they aren't told, and you can hide any of them.</li>
+  <li><b>Friends.</b> Your friends list and friend groups are visible only to you. Find friends searches by exact email address, or by name only for members who have that setting on (check or change yours any time in Account), and shows only names. Families you've met on trips are suggested only to you, from trips you both went on; they aren't told, and you can hide any of them.</li>
   <li><b>Saved lists.</b> Only you can see your Want to go list and favorites.</li>
   <li><b>Blocks and reports.</b> The family you block or report isn't told. Moderators see reports, including who sent them.</li>
   <li><b>Phone notifications</b> show a family's name and the place, never what was written in a chat or a message.</li>
