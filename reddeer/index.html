@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o3VU4oFs12acMXs5zuXITbzXB9pLnNycJ5Y1kKesP9M=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pHdcLOgbna7FlydLl0kCKDMoYMh/yK1B7rb4L/RywFI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="bd20eb7afa">
 <title>Free Afternoons · Central Alberta</title>
@@ -526,6 +526,8 @@ dialog::backdrop{background:rgba(5,20,30,.55)}
 .mprev .mpgo span{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;box-shadow:0 2px 6px rgba(0,0,0,.2)}
 .mprev .mpgo:focus-visible span{background:var(--mapb,#8fd3a8);color:#0f1a14;border-color:var(--mapb,#8fd3a8)}@media(hover:hover){.mprev .mpgo:hover span{background:var(--mapb,#8fd3a8);color:#0f1a14;border-color:var(--mapb,#8fd3a8)}}
 .mprev .mpap{position:absolute;left:0;top:0;z-index:1;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:2px 7px;border-radius:0 0 8px 0;pointer-events:none}
+.mprev .mplive{position:absolute;inset:0;z-index:0}.mprev.live .mpt,.mprev.live .mppin,.mprev.live .mpcr{display:none}
+.mprev.live .mpgo{inset:auto;left:0;bottom:0;width:auto;z-index:1000}.mprev.live .mpap{z-index:1000}.mplpin{background:none;border:0}.mplpin svg{display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
 .mprev .mpcr{position:absolute;right:0;bottom:0;z-index:1;background:rgba(255,255,255,.8);color:#333;font-size:10px;padding:1px 5px;border-radius:6px 0 0 0;text-decoration:none}
 #pmini{max-width:min(400px,calc(100vw - 24px))}#pmini form{gap:8px}
 #pmini .pmh{display:flex;align-items:flex-start;gap:8px}#pmini h3{font-size:20px;line-height:1.25;margin:0;flex:1}
@@ -1951,7 +1953,8 @@ function dirLink(p,cls){const la=p.ll[0],lo=p.ll[1],ua=navigator.userAgent||"",n
   return`<a class="${cls}" href="https://www.google.com/maps/dir/?api=1&destination=${la},${lo}" target="_blank" rel="noopener">Directions</a>`}
 /* small map preview: OpenStreetMap tiles around the pin (zoom 15 drawn at half size, so it stays sharp on phones), filled in once the
    box is on screen and its width is known; tapping it opens the full map zoomed to the place */
-const mprevHTML=(p,cls)=>`<div class="mprev${cls?" "+cls:""}" data-mprev="${p.id}"><div class="mpt"></div><button type="button" class="mpgo" data-mapexp="1" aria-expanded="false" aria-label="Expand the map for ${esc(p.n)}"><span>Expand map</span></button><svg class="mppin" viewBox="0 0 26 36" aria-hidden="true"><path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/></svg>${p.pa?`<span class="mpap" title="This pin marks roughly where to park or enter. Check the place’s own directions before you go.">Approximate pin</span>`:""}<a class="mpcr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map data © OpenStreetMap contributors</a></div>`;
+const MPINP='<path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/>';
+const mprevHTML=(p,cls)=>`<div class="mprev${cls?" "+cls:""}" data-mprev="${p.id}"><div class="mpt"></div><button type="button" class="mpgo" data-mapexp="1" aria-expanded="false" aria-label="Expand the map for ${esc(p.n)}"><span>Expand map</span></button><svg class="mppin" viewBox="0 0 26 36" aria-hidden="true">${MPINP}</svg>${p.pa?`<span class="mpap" title="This pin marks roughly where to park or enter. Check the place’s own directions before you go.">Approximate pin</span>`:""}<a class="mpcr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map data © OpenStreetMap contributors</a></div>`;
 function fillPrev(root){root.querySelectorAll("[data-mprev]").forEach(el=>{const p=PLACES.find(x=>x.id===el.dataset.mprev),t=el.querySelector(".mpt");if(!p||t.firstChild||!el.clientWidth)return;
   const z=15,S=128,n=2**z,la=p.ll[0]*Math.PI/180,px=(p.ll[1]+180)/360*n*S,py=(1-Math.log(Math.tan(la)+1/Math.cos(la))/Math.PI)/2*n*S,hw=el.clientWidth/2+24,hh=el.clientHeight/2;let h="";
   for(let i=Math.floor((px-hw)/S);i<=Math.floor((px+hw)/S);i++)for(let j=Math.floor((py-hh)/S);j<=Math.floor((py+hh)/S);j++)
@@ -1960,7 +1963,16 @@ function fillPrev(root){root.querySelectorAll("[data-mprev]").forEach(el=>{const
 document.addEventListener("click",e=>{const b=e.target.closest("[data-mapexp]");if(!b)return;e.preventDefault();e.stopPropagation();
   const el=b.closest(".mprev"),big=el.classList.toggle("big"),p=PLACES.find(x=>x.id===el.dataset.mprev);
   b.setAttribute("aria-expanded",String(big));b.setAttribute("aria-label",(big?"Collapse the map for ":"Expand the map for ")+(p?p.n:"this place"));b.firstElementChild.textContent=big?"Collapse map":"Expand map";
-  el.querySelector(".mpt").innerHTML="";fillPrev(el.parentNode)});
+  if(el._lm){el._lm.remove();el._ld.remove();el._lm=el._ld=null;el.classList.remove("live")}
+  el.querySelector(".mpt").innerHTML="";fillPrev(el.parentNode);if(big&&p)liveMap(el,p)});
+/* an expanded card map becomes a real map (drag, pinch, zoom); collapsing it goes back to the light static picture */
+function liveMap(el,p){if(LSTATE==="fail")return;if(LSTATE!=="ok"){LWAIT.push(()=>liveMap(el,p));if(LSTATE!=="loading")loadLeaflet(0);return}
+  if(!el.classList.contains("big")||el._lm||!el.isConnected)return;
+  const d=document.createElement("div");d.className="mplive";el.prepend(d);
+  const m=L.map(d,{center:p.ll,zoom:15,zoomControl:false});L.control.zoom({position:"topright"}).addTo(m);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(m);
+  L.marker(p.ll,{interactive:false,keyboard:false,icon:L.divIcon({className:"mplpin",html:'<svg viewBox="0 0 26 36" width="26" height="36" aria-hidden="true">'+MPINP+'</svg>',iconSize:[26,36],iconAnchor:[13,36]})}).addTo(m);
+  el._lm=m;el._ld=d;el.classList.add("live")}
 let MFOCUS=null;const mfSig=()=>JSON.stringify(F)+VIEW;
 document.addEventListener("click",e=>{const b=e.target.closest("[data-mapat]");if(!b)return;e.preventDefault();e.stopPropagation();const dl=$("#pmini");if(dl.open)dl.close();
   setTab("places");if(VIEW!=="places")setView("places");F.map=true;MFOCUS={id:b.dataset.mapat,sig:mfSig()};render();
@@ -2246,14 +2258,14 @@ function renderHints(){let h="";
    A street map (Leaflet + OpenStreetMap tiles), loaded only when someone opens the map.
    Leaflet comes from unpkg, or jsDelivr if unpkg is down; both are checked against the same integrity hashes.
    If the map can't load, a plain message with a "Try again" button shows instead of a blank box. */
-let LMAP=null,LLAYER=null,LTILES=null,LSTATE="",TOK=false;
+let LMAP=null,LLAYER=null,LTILES=null,LSTATE="",TOK=false,LWAIT=[];
 const LEAF=["https://unpkg.com/leaflet@1.9.4/dist/","https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/"];
 const MAPFAIL=what=>`<b>${what}</b><span>Check your internet connection, then try again. The list below still has every place.</span><button type="button" class="btn sm" data-mapretry="1">Try again</button>`;
 function mapMsg(html){const m=$("#mapmsg");if(!html){m.hidden=true;m.innerHTML="";return}m.innerHTML=html;m.hidden=false}
 function loadLeaflet(i){LSTATE="loading";mapMsg("Loading the map…");const base=LEAF[i];
   const css=document.createElement("link");css.rel="stylesheet";css.href=base+"leaflet.css";css.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";css.crossOrigin="";document.head.appendChild(css);
   const s=document.createElement("script");s.src=base+"leaflet.js";s.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";s.crossOrigin="";
-  s.onload=()=>{if(window.L){LSTATE="ok";if(F.map)drawMap()}else s.onerror()};
+  s.onload=()=>{if(window.L){LSTATE="ok";if(F.map)drawMap();LWAIT.splice(0).forEach(f=>f())}else s.onerror()};
   s.onerror=()=>{css.remove();s.remove();if(i+1<LEAF.length)loadLeaflet(i+1);else{LSTATE="fail";if(F.map)drawMap()}};
   document.head.appendChild(s)}
 function cssColor(v){const e=document.createElement("span");e.style.color=`var(${v})`;document.body.appendChild(e);const c=getComputedStyle(e).color;e.remove();return c}
