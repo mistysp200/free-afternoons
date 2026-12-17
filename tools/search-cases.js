@@ -7,6 +7,9 @@ const NOPARK = /^(?!.*\bpark\b)/i;
 module.exports = {
   me: [
     /* other languages (the language help): same meaning as the English word */
+    ["campground", "Portland", ["Wolfe's Neck Oceanfront Camping"], 1],
+    ["moose tour", "Greenville", ["Northwoods Outfitters Moose and Wildlife Tours"], 3],
+    ["rafting", "The Forks plantation", ["Crab Apple Whitewater: Lower Kennebec Family Raft Trip"], 3],
     ["biblioteca", "Portland", ["Portland Public Library"], 2],
     ["praia", "Portland", ["Willard Beach"], 3],
     ["museu", "Portland", ["Portland Museum of Art"], 3],
@@ -138,7 +141,8 @@ module.exports = {
     ["metis", 0, ["Historic Fort Normandeau"], 3],
     ["first nations", 0, ["Historic Fort Normandeau"], 2],
     ["indigenous", 0, ["Historic Fort Normandeau"], 1],
-    ["dinosaur", 0, ["World's Largest Dinosaur", "Royal Tyrrell Museum of Palaeontology"], 5],
+    ["dinosaur", 0, ["World's Largest Dinosaur", "Dinosaur Provincial Park"], 5],
+    ["dinosaur", 0, ["Royal Tyrrell Museum of Palaeontology"], 8],
     ["fossil", 0, ["Royal Tyrrell Museum of Palaeontology"], 1],
     ["royal tyrrell", 0, ["Royal Tyrrell Museum of Palaeontology"], 1],
     ["royal tyrell", 0, ["Royal Tyrrell Museum of Palaeontology"], 1],
@@ -168,7 +172,8 @@ module.exports = {
     ["rock climbing", 0, ["Collicutt Centre climbing walls"], 1],
     ["water park", 0, ["World Waterpark"], 1],
     ["waterpark", 0, ["World Waterpark"], 1],
-    ["camping", 0, ["Jarvis Bay Provincial Park"], 3, { not: /Culture Services/ }],
+    ["camping", 0, ["Red Deer Lions Campground"], 3, { not: /Culture Services/ }],
+    ["camping", 0, ["Jarvis Bay Provincial Park"], 15],
     ["bird", 0, ["Central Alberta Christmas Bird Count", "Ellis Nature Centre (Ellis Bird Farm)"], 2],
     ["skiing", 0, ["Canyon Ski Resort"], 1],
     ["horse", 0, ["Heritage Ranch sleigh, wagon & pony rides"], 1],

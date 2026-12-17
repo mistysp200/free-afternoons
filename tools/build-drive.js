@@ -49,13 +49,21 @@ async function table(srcs, dsts) {
       if (ALL || !fs.existsSync(file(i))) return { m: [], k: [] };
       return JSON.parse(fs.readFileSync(file(i), "utf8"));
     });
-    const from = Math.min(...rows.map(r => r.m.length));
-    if (from >= places.length) { console.log(`${R.key}: up to date (${towns.length} towns × ${places.length} places)`); continue; }
+    /* towns added since the last run (no file yet) get every place; the rest only the new places */
+    const fresh = rows.map((r, i) => r.m.length ? -1 : i).filter(i => i >= 0);
+    const old = rows.filter(r => r.m.length);
+    const groups = [];
+    if (fresh.length && old.length) groups.push({ from: 0, idx: fresh });
+    const from0 = old.length ? Math.min(...old.map(r => r.m.length)) : 0;
+    if (from0 < places.length) groups.push({ from: from0, idx: rows.map((_, i) => i).filter(i => !(old.length && fresh.length && !rows[i].m.length)) });
+    if (!groups.length) { console.log(`${R.key}: up to date (${towns.length} towns × ${places.length} places)`); continue; }
+    for (const G of groups) {
+    const from = G.from, idx = G.idx;
     const want = [];
     for (let p = from; p < places.length; p++) if (places[p].ll) want.push(p);
-    console.log(`${R.key}: routing places ${from}–${places.length - 1} (${want.length} with a location) from ${towns.length} towns`);
-    for (let t = 0; t < towns.length; t += PER) {
-      const batch = towns.slice(t, t + PER);
+    console.log(`${R.key}: routing places ${from}–${places.length - 1} (${want.length} with a location) from ${idx.length} towns`);
+    for (let t = 0; t < idx.length; t += PER) {
+      const bi = idx.slice(t, t + PER), batch = bi.map(i => towns[i]);
       const dur = batch.map(() => []), dist = batch.map(() => []);
       for (let c = 0; c < want.length; c += CHUNK) {
         const part = want.slice(c, c + CHUNK), j = await table(batch.map(x => [x[2], x[3]]), part.map(p => places[p].ll));
@@ -63,17 +71,18 @@ async function table(srcs, dsts) {
         await sleep(1100);
       }
       batch.forEach((_, b) => {
-        const row = rows[t + b];
+        const row = rows[bi[b]];
         row.m.length = row.k.length = from;
         for (let p = from; p < places.length; p++) { row.m.push(null); row.k.push(null) }
         want.forEach((p, d) => {
           const s = dur[b][d], m = dist[b][d];
           if (s != null && m != null) { row.m[p] = Math.max(1, Math.round(s / 60)); row.k[p] = Math.round(m / 1000) }
         });
-        fs.writeFileSync(file(t + b), JSON.stringify(row));
+        fs.writeFileSync(file(bi[b]), JSON.stringify(row));
       });
-      process.stdout.write(`  ${Math.min(t + PER, towns.length)}/${towns.length}\r`);
+      process.stdout.write(`  ${Math.min(t + PER, idx.length)}/${idx.length}\r`);
       await sleep(1100);
+    }
     }
     console.log(`\n${R.key}: done`);
   }
