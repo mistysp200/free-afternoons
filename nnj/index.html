@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TcSQ1maWaKCNsX5XeIgFBX9CescockzzXfz0QWuUO54=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Hd184N6CQn6JmNa+UsIGuZnbb5PmhY0qycnM3Qxquk8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="5055a06db1">
 <title>Free Afternoons · North Jersey</title>
@@ -140,7 +140,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .hsm .spk,.hsm .n{flex:none}
 .chip.gm{display:inline-flex;align-items:center}.gm .cpic{flex:none;width:22px;height:22px;margin:-4px 6px -4px -5px}.ach .cpic{width:20px;height:20px;margin:-3px 0 -3px -6px}
 .chip.hsm{border-color:color-mix(in srgb,var(--buoy) 60%,var(--line));box-shadow:0 0 16px -5px color-mix(in srgb,var(--buoy) 75%,transparent)}
-.hsm .mag{background:linear-gradient(100deg,var(--buoy) 0%,var(--sea2) 25%,var(--buoy) 50%,#d96bbd 75%,var(--buoy) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;animation:magic 6s linear infinite}
+.hsm .mag{background:linear-gradient(100deg,var(--buoy) 0%,var(--sea2) 25%,var(--buoy) 50%,#d96bbd 75%,var(--buoy) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;animation:magic 12s linear infinite}
 @keyframes magic{from{background-position:0 0}to{background-position:-200% 0}}
 .hsm .spk{display:inline-block;width:15px;height:15px;margin-right:6px;vertical-align:-2px;color:var(--buoy);animation:twinkle 2.6s ease-in-out infinite}
 @keyframes twinkle{0%,100%{transform:scale(.85) rotate(0);opacity:.75}50%{transform:scale(1.12) rotate(18deg);opacity:1}}
@@ -242,8 +242,8 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbtn[aria-expanded=true]{outline:3px solid #fff;outline-offset:2px}
 /* the hero Filters button: brushed silver with a faint sheen that drifts across now and then */
 .prow .fbtn{position:relative;overflow:hidden;isolation:isolate;color:#ffd57a;background:linear-gradient(160deg,#0c1f17 0%,#143526 60%,#0e2419 100%);box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
-.prow .fbtn::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;pointer-events:none;background:linear-gradient(100deg,#e6b84f 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#e6b84f 100%);background-size:200% 100%;animation:magic 6s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
-.prow .fbtn b{background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 6s linear infinite}
+.prow .fbtn::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;pointer-events:none;background:linear-gradient(100deg,#e6b84f 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#e6b84f 100%);background-size:200% 100%;animation:magic 12s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.prow .fbtn b{background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
 
 @media(prefers-reduced-motion:reduce){.prow .fbtn b,.prow .fbtn::before{animation:none}}
 .prow .fbtn .cnt{background:#ffd57a;color:#0c1f17;-webkit-text-fill-color:#0c1f17}
@@ -807,16 +807,19 @@ form[hidden]{display:none}
 .mcd[aria-pressed=true]{outline:2px solid var(--sea2)}
 .mcalh{display:flex;align-items:center;gap:8px;margin:6px 0}.mcalh b{min-width:130px;text-align:center}
 .mcleg{font-size:13px;color:var(--mute);display:flex;gap:14px;margin:4px 0 6px}.mcleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.tourhi{outline:3px solid var(--gold);outline-offset:4px;border-radius:10px;transition:outline-color .2s}
-.tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(400px,calc(100% - 24px));z-index:60;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.28);padding:18px 18px 14px;animation:tourIn .25s ease-out}
+.tourhi{outline:3px solid var(--gold);outline-offset:4px;border-radius:10px;box-shadow:0 0 0 9px rgba(242,179,61,.22);transition:outline-color .2s}
+.tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(400px,calc(100% - 24px));z-index:60;color:var(--ink);border:2px solid transparent;border-radius:18px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#e6b84f 0%,#ffc2ea 40%,#9cc7ff 70%,#e6b84f 100%) border-box;box-shadow:0 22px 50px -14px rgba(0,0,0,.4),0 0 24px -10px rgba(217,107,189,.5);padding:18px 20px 14px;animation:tourIn .25s ease-out}
 @media (min-width:1000px){.tour{bottom:clamp(16px,11vh,110px)}}
 .tour.welcome{bottom:50%;transform:translate(-50%,50%);padding:24px 22px 16px}
 @keyframes tourIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
 .tour.placed{position:absolute;transform:none;bottom:auto;width:min(360px,calc(100% - 24px))}.tour.placed.fx{position:fixed}
-.tour .tarr{position:absolute;width:16px;height:16px;background:var(--card);border:1px solid var(--line);transform:rotate(45deg)}
-.tour .tarr.up{top:-9px;border-right:0;border-bottom:0}.tour .tarr.dn{bottom:-9px;border-left:0;border-top:0}
-.tour .tarr.lf{left:-9px;border-right:0;border-top:0}.tour .tarr.rt{right:-9px;border-left:0;border-bottom:0}
-@media (prefers-reduced-motion:reduce){.tour{animation:none}}
+.tour .tarw{position:absolute;width:52px;height:44px;color:#e0a52e;pointer-events:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25));animation:tbob 1.3s ease-in-out infinite}
+.tour .tarw svg{display:block;width:100%;height:100%}
+.tour .tarw.lf{left:-54px;--dx:-5px}.tour .tarw.rt{right:-54px;--dx:5px}.tour .tarw.rt svg{transform:scaleX(-1)}
+.tour .tarw.up{top:-50px;--dy:-5px}.tour .tarw.up svg{transform:rotate(90deg)}.tour .tarw.dn{bottom:-50px;--dy:5px}.tour .tarw.dn svg{transform:rotate(-90deg)}
+@keyframes tbob{50%{translate:var(--dx,0) var(--dy,0)}}
+.tour .teye{display:block;margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#b9861f}
+@media (prefers-reduced-motion:reduce){.tour,.tour .tarw{animation:none}}
 .tour h3{margin:0 28px 6px 0;font:700 18px/1.25 Archivo,system-ui,sans-serif}
 .tour.welcome h3{font-size:22px}
 .tour p{margin:0 0 14px;font-size:15px;line-height:1.5;color:var(--ink)}
@@ -3797,36 +3800,37 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-orgh
   document.addEventListener("click",e=>{if(!m.hidden&&!e.target.closest("#siteMenu"))shut()});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){shut();b.focus()}})}
 loadDrive();render();renderSocial();loadWx();renderAuthBtn();
-/* ---------- first-visit tour: a welcome and five key features (search, map, filters and family deals, Want to go, trips), shown once, replayable from the footer ---------- */
+/* ---------- first-visit tour: a welcome and the key features (town, search, map, filters and deals, events, Want to go, trips), shown once, replayable from the footer ---------- */
 const TOUR=[
-  [null,"Welcome to Free Afternoons","Hundreds of family adventures, with hours and costs from official sources and drive times from your town. Here's a quick look around."],
-  ["#fromIn","Pick your town","Start here. Every drive time and forecast is worked out from your town."],
-  ["#sform","Search for anything","A place, a town, or an idea like playground or horses."],
-  ["#mapBtn","See it on a map","Spot what's close to home, or close to where you're already headed."],
-  ["[data-deal]","Find family deals","Pick a price (free, or kids $10 or less) up top, then Filters for indoors or out, or topics. Tap Family deals for places with free days, library passes or EBT discounts. Playgrounds shows the ones open when you're going, and Dog-friendly is there if the dog comes too."],
-  ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to your Want to go list, and tap it again to make it a favorite. Signed in, your lists follow you to every device, and you'll hear when someone plans a trip at a place you've saved."],
-  ["#plans","Plan a trip","Pick a place and a time, then keep it to your family or invite friends and other families along. Signing in takes a moment and needs no password."]];
+  [null,"Welcome to Free Afternoons","Find somewhere wonderful to go this afternoon. We check hours and prices with each place, and time every drive from your town. Here's the one-minute tour."],
+  ["#fromIn","Start with your town","Tell us where you're starting from, and every drive time and forecast falls into place."],
+  ["#sform","Search for anything","A place, a town, or just a whim: playground, horses, rainy day."],
+  ["#mapBtn","See it on a map","Find what's close to home, or near wherever you're already headed. Tap a cluster to zoom in, then a dot to meet the place."],
+  ["#fbtn","Narrow it down","Set a price up top, then Filters for indoors or out, kinds of places or topics. Anything that costs nothing wears a FREE tag. Tap Family deals for places with free days, library passes or EBT discounts."],
+  ['[data-view="events"][aria-pressed]',"See what's on","Storytimes, festivals, nature walks and more, each one confirmed on the host's own calendar."],
+  ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to Want to go, and tap again to make it a favorite. Sign in and your lists follow you to every device, with a heads-up when someone plans a trip to a place you've saved."],
+  ["#plans","Plan a trip","Pick a place and a time, then keep it in the family or invite friends along. Signing in takes a moment, and there's no password to remember."]];
 let TI=-1;
+const TARW='<svg viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M45 31C35 31 31 14 9 14"/><path d="M17 6.5 8 14l9.5 6.5"/></svg>';
 function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el&&el.offsetParent?el:null}
 let TOURF=false;
 function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.remove("tourhi"));let box=$("#tour");
   if(TI<0||TI>=TOUR.length){if(box)box.remove();TI=-1;if(TOURF){TOURF=false;FOPEN=false;renderPlanner()}store.set("fa.tour.v1",1);return}
-  const [sel,title,text]=TOUR[TI];if(sel==="[data-deal]"){if(!FOPEN){FOPEN=true;TOURF=true;renderPlanner()}}else if(TOURF){TOURF=false;if(FOPEN){FOPEN=false;renderPlanner()}}
+  const [sel,title,text]=TOUR[TI];if(TOURF){TOURF=false;if(FOPEN){FOPEN=false;renderPlanner()}}
   const el=tourTarget(sel);if(el)el.classList.add("tourhi");
   if(!box){box=document.createElement("div");box.id="tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");box.setAttribute("aria-labelledby","tourH");document.body.appendChild(box)}
   box.className="tour"+(sel?"":" welcome");
   const last=TI===TOUR.length-1;
-  box.innerHTML=`<button type="button" class="tx" data-tourend="1" aria-label="Close the tour">×</button><h3 id="tourH">${esc(title)}</h3><p>${esc(text)}</p><div class="tbtns">${TI?`<span class="tdots" aria-label="Step ${TI} of ${TOUR.length-1}">${TOUR.slice(1).map((_,i)=>`<i${i===TI-1?' class="on"':""}></i>`).join("")}</span>`:`<button type="button" class="link" data-tourend="1">Not now</button>`}<span>${TI>1?`<button type="button" class="btn sm" data-tourback="1">Back</button> `:""}<button type="button" class="btn sm pri" data-tournext="1">${TI?(last?"Get started":"Next"):"Show me"}</button></span></div>`;
+  box.innerHTML=`<button type="button" class="tx" data-tourend="1" aria-label="Close the tour">×</button>${TI?`<span class="teye">Quick tour · ${TI} of ${TOUR.length-1}</span>`:""}<h3 id="tourH">${esc(title)}</h3><p>${esc(text)}</p><div class="tbtns">${TI?`<span class="tdots" aria-label="Step ${TI} of ${TOUR.length-1}">${TOUR.slice(1).map((_,i)=>`<i${i===TI-1?' class="on"':""}></i>`).join("")}</span>`:`<button type="button" class="link" data-tourend="1">Not now</button>`}<span>${TI>1?`<button type="button" class="btn sm" data-tourback="1">Back</button> `:""}<button type="button" class="btn sm pri" data-tournext="1">${TI?(last?"Let's go!":"Next"):"Show me"}</button></span></div>`;
   tourPlace();box.querySelector("[data-tournext]").focus({preventScroll:true});const at=TI;setTimeout(()=>{if(TI===at)tourPlace(false,true)},500)}
 /* the step's card sits beside its target with a small arrow: to the right or left on wide screens, else below (above when a fixed
    target sits low), then the page scrolls so both are in view. A step with no target on screen keeps the card at the bottom. */
 function tourPlace(noScroll,again){const box=$("#tour");if(!box||TI<1)return;const el=tourTarget(TOUR[TI][0]);
-  box.classList.remove("placed","fx");box.style.left=box.style.top="";const old=box.querySelector(".tarr");if(old)old.remove();
+  box.classList.remove("placed","fx");box.style.left=box.style.top="";const old=box.querySelector(".tarw");if(old)old.remove();
   if(!el){if(!noScroll)window.scrollTo({top:0,behavior:"smooth"});return}
-  let fx=false;for(let e=el;e&&e!==document.body;e=e.parentElement)if(getComputedStyle(e).position==="fixed"){fx=true;break}
-  if(fx&&!noScroll)el.scrollIntoView({block:"nearest"});
+  const fx=true;if(!noScroll&&!again){const q=el.getBoundingClientRect();if(q.top<110||q.bottom>innerHeight*.55)el.scrollIntoView({block:"center"})}
   box.classList.add("placed");if(fx)box.classList.add("fx");
-  const vw=document.documentElement.clientWidth,vh=innerHeight,G=14,M=12,ox=fx?0:scrollX,oy=fx?0:scrollY,r=el.getBoundingClientRect(),
+  const vw=document.documentElement.clientWidth,vh=innerHeight,G=58,M=12,ox=fx?0:scrollX,oy=fx?0:scrollY,r=el.getBoundingClientRect(),
     t={l:r.left+ox,t:r.top+oy,r:r.right+ox,b:r.bottom+oy},cx=(t.l+t.r)/2,cy=(t.t+t.b)/2,bw=box.offsetWidth,bh=box.offsetHeight,
     clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),topR=($(".top")||{offsetHeight:60}).offsetHeight+60;
   let side,x,y;
@@ -3834,13 +3838,11 @@ function tourPlace(noScroll,again){const box=$("#tour");if(!box||TI<1)return;con
   if(side==="rt"||side==="lf"){x=side==="rt"?t.r+G:t.l-G-bw;y=fx?clamp(cy-bh/2,topR,vh-bh-M):Math.max(M,cy-bh/2)}
   else{x=clamp(cx-bw/2,ox+M,ox+vw-bw-M);y=side==="up"?t.b+G:t.t-G-bh}
   box.style.left=x+"px";box.style.top=y+"px";
-  const a=document.createElement("i");a.className="tarr "+(side==="rt"?"lf":side==="lf"?"rt":side);a.setAttribute("aria-hidden","true");
-  if(side==="up"||side==="dn")a.style.left=clamp(cx-x-8,18,bw-34)+"px";else a.style.top=clamp(cy-y-8,18,bh-34)+"px";box.appendChild(a);
-  if(fx||noScroll)return;
-  if(again){const br=box.getBoundingClientRect(),er=el.getBoundingClientRect();if(br.top>=0&&br.bottom<=vh&&er.top>=0&&er.bottom<=vh)return}
-  const uT=Math.min(t.t,y),uB=Math.max(t.b,y+bh),avail=vh-topR-M;
-  window.scrollTo({top:Math.max(0,uB-uT<=avail?uT-topR-(avail-(uB-uT))/2:t.t-topR-8),behavior:"smooth"})}
+  const a=document.createElement("i");a.className="tarw "+(side==="rt"?"lf":side==="lf"?"rt":side);a.setAttribute("aria-hidden","true");a.innerHTML=TARW;
+  if(side==="up"||side==="dn")a.style.left=clamp(cx-x-26,10,bw-62)+"px";else a.style.top=clamp(cy-y-22,8,bh-52)+"px";box.appendChild(a);
+}
 addEventListener("resize",()=>{if(TI>0)tourPlace(true)});
+{let q=0;addEventListener("scroll",()=>{if(TI>0&&!q)q=requestAnimationFrame(()=>{q=0;tourPlace(true)})},{passive:true})}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-tour],[data-tournext],[data-tourback],[data-tourend]");if(!t)return;e.preventDefault();
   if(t.dataset.tour){TI=0;window.scrollTo({top:0})}else if(t.dataset.tournext)TI++;else if(t.dataset.tourback)TI=Math.max(0,TI-1);else TI=-1;tourShow()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&TI>=0){TI=-1;tourShow()}});
