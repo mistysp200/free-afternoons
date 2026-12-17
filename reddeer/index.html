@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yJcOrkscEUebUZMqR8JTwgOEeCAZchUOABXmC0q1xLA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GZp//aBku912baRo7EqcJcNvNiQtCcGYS6BHW1hzroA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="bd20eb7afa">
 <title>Free Afternoons · Central Alberta</title>
@@ -1981,8 +1981,8 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-mapat]");i
 const ICP={in:'<path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
   out:'<path d="M12 3l5 7h-3l4 6H6l4-6H7z"/><path d="M12 16v5"/>',
   bath:'<path class="f" d="M5 2.5h5.5v7H5z"/><path class="f" d="M3 10.5h18a8 8 0 0 1-6 7.4l1 3.6H8l1-3.6a8 8 0 0 1-6-7.4z"/>',
-  stroller:'<path d="M12 4a7 7 0 0 1 7 7h-7z"/><path d="M5 11h14a5 5 0 0 1-5 5H9a4 4 0 0 1-4-4z"/><path d="M5 11L3.4 6H2"/><circle cx="8" cy="19.5" r="1.7"/><circle cx="16" cy="19.5" r="1.7"/>',
-  acc:'<circle cx="11" cy="4" r="1.6"/><path d="M11 7v6h5l2.5 5.5"/><path d="M8 10.5a5.5 5.5 0 1 0 7.6 6.8"/>',
+  stroller:'<path class="f" d="M11.5 2.5a8.5 8.5 0 0 1 8.5 8.5h-8.5z"/><path class="f" d="M4 12h16a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M4.6 12L3.2 6.8H1.6" stroke-width="2"/><circle class="f" cx="8" cy="20.2" r="2.1"/><circle class="f" cx="16" cy="20.2" r="2.1"/>',
+  acc:'<circle class="f" cx="14.5" cy="3.4" r="2.3"/><path d="M13 7.3l-1.6 5.9h5.4l2 5.8" stroke-width="2.6"/><path d="M12.4 9.6l3.6-.9" stroke-width="2.2"/><path d="M7.6 10.8A5.5 5.5 0 1 0 14.7 17.9" stroke-width="2.3"/>',
   picnic:'<path d="M3 9h18"/><path d="M8 9l-3 11"/><path d="M16 9l3 11"/><path d="M4.5 15h15"/>',
   freepark:'<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M10 17V7h3.2a3 3 0 0 1 0 6H10"/>',
   libpass:'<path d="M5 19.5V4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5A1.5 1.5 0 0 0 6.5 21H19"/>',
@@ -2005,7 +2005,7 @@ function glanceHTML(p){const g=[],add=(k,t,c)=>g.push(`<span class="gl${c?" "+c:
   if(p.vt)add("clock","About "+fmtMin(Math.round(p.vt*60)));
   {const lu=lightUntil(p,anyDay()?today():parseYmd(F.day));if(lu)add("sun",lu)}
   return g.length?`<div class="w glance">${g.join("")}</div>`:""}
-function cardIcons(p){const o=[];if(p.fl.includes("bath")&&PRAC.bath)o.push(ic("bath",PRAC.bath));if(p.fl.includes("stroller"))o.push(ic("stroller","Stroller friendly"));if(dogOK(p))o.push(ic("dog",DOGT[p.dg[0]]));
+function cardIcons(p){const o=[];if(p.fl.includes("bath")&&PRAC.bath)o.push(ic("bath",PRAC.bath));if(p.fl.includes("acc"))o.push(ic("acc",PRAC.acc));if(p.fl.includes("stroller"))o.push(ic("stroller","Stroller friendly"));if(dogOK(p))o.push(ic("dog",DOGT[p.dg[0]]));
   return o.length?`<span class="cic">${o.join("")}</span>`:""}
 /* the chosen day's week, Sunday first: filled on open days, ringed on the chosen day */
 function weekHTML(p){const base=anyDay()?today():parseYmd(F.day),sun=addDays(base,-base.getDay()),c=[];
