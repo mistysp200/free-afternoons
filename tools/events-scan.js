@@ -151,10 +151,10 @@ async function readAddevent(f, tz) {
 // (extra filters like &locations=EPLMNA may be added). Reads the next "days" in one window, paging as needed.
 async function readBiblio(f, days) {
   const out = [], s = new Date().toISOString().slice(0, 10), e = new Date(Date.now() + days * 864e5).toISOString().slice(0, 10);
-  for (let page = 1, pages = 1; page <= pages && page <= 10; page++) {
-    const u = new URL(f.url); u.searchParams.set('startDate', s); u.searchParams.set('endDate', e); u.searchParams.set('limit', '200'); u.searchParams.set('page', String(page));
+  for (let page = 1, pages = 1; page <= pages && page <= 20; page++) {
+    const u = new URL(f.url); u.searchParams.set('startDate', s); u.searchParams.set('endDate', e); u.searchParams.set('limit', '50'); u.searchParams.set('page', String(page));
     const j = await (await get(u.href, 'application/json')).json(), en = j.entities || {};
-    pages = (j.events && j.events.pagination && j.events.pagination.pages) || 1;
+    const pg = (j.events && j.events.pagination) || {}; pages = Math.ceil((pg.count || 0) / 50) || 1; // the gateway returns at most 50 a page, whatever limit says
     const lib = (u.pathname.match(/libraries\/([^/]+)/) || [])[1];
     for (const ev of Object.values(en.events || {})) { const d = ev.definition || {}; if (d.isCancelled) continue;
       const aud = (d.audienceIds || []).map(a => (en.eventAudiences[a] || {}).name).filter(Boolean).join(', ');

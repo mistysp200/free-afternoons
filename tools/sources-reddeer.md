@@ -28,7 +28,8 @@ meetings, bars and ticketed adult shows stay out.
 - Tourism Red Deer's city-wide calendar (The Events Calendar REST), filed by venue (Westerner Park and the Centrium, MAG,
   Memorial Centre, Canada Games Centre, Sports Hall of Fame, Gasoline Alley market, Alberta Prairie Railway and more).
   Leads only: confirm on the venue's own page. Bars and adult shows skipped.
-- First scan (45 days): 202 upcoming, 109 leads.
+- First scan (45 days): 202 upcoming, 109 leads. Reviewed the same day: 27 events added (Red Deer storytimes, Camrose, Blackfalds, Ponoka, Sundre, Milner, plus three Red Deer venue events).
+- PRL lists a weekly program only once per month (its first date); the event's isRepeatingEvent, daysOfWeekRepeat and repeatEndDate fields give the real pattern. The BiblioCommons gateway returns at most 50 events a page whatever `limit` says; the scanner pages through.
 - Town calendars probed Dec 17: Lacombe's CivicPlus feed exists but is empty; Red Deer (reddeerevents.ca), Blackfalds,
   Olds, Innisfail, Ponoka, Penhold, Camrose, Rocky, Didsbury, Carstairs, Sundre offer no feed; Sylvan Lake, Stettler,
   Drumheller and Rimbey block scripted fetches. Waskasoo (Kerry Wood, Fort Normandeau) and Ellis have program pages, no feed.
