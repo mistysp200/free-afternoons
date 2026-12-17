@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-65vaj+DpgbhDaWq6JG3XVVZuFc9w1tuBQg3fvaAgQ/c=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WpevfoqinL0jXvuySitYqRpkSYZPwa3Tun8PrnrGFpI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="bd20eb7afa">
 <title>Free Afternoons · Central Alberta</title>
@@ -305,7 +305,7 @@ body.fromvis .hint .hloc{display:none}
 #mapbox{position:absolute;inset:0;background:var(--soft);font:inherit}
 .dchips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 2px 8px}.dchips[hidden]{display:none}.dchips .chip{min-height:32px;padding:4px 12px;font-size:13px}.dchips .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold);font-weight:600}.dchips .dl{font-size:13px;color:var(--mute);margin-right:2px}
 .maplegend{margin:6px 2px 12px;font-size:13px;color:var(--mute)}.mlk{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mlk.me{background:var(--spruce)}.mlk.fr{box-shadow:inset 0 0 0 2.5px var(--spruce)}
-.homepin{background:none;border:0;filter:drop-shadow(0 2px 2px rgba(0,0,0,.45))}.homepin svg{display:block;width:30px;height:40px}
+.homepin{background:none;border:0;filter:drop-shadow(0 2px 2px rgba(0,0,0,.45))}.homepin svg{display:block;width:30px;height:40px}.homepin{cursor:pointer}.homepin:focus-visible{outline:3px solid var(--buoy);outline-offset:2px;border-radius:50%}#pmenu{min-width:140px}#pmenu .mlk{margin:0}
 .mlk.you{background:#d6452b;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:9px;height:9px;margin-left:2px}
 .mlk.you.pr{width:10px;height:10px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 32%,rgba(255,255,255,.3) 55%,rgba(255,255,255,0) 75%),linear-gradient(225deg,#e40303 0 18%,#ff8c00 0 34%,#ffed00 0 50%,#008026 0 66%,#004dff 0 82%,#750787 0);box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .chkd{margin:0;font-size:13px;color:var(--mute)}
@@ -2249,7 +2249,24 @@ $("#dchips").addEventListener("click",e=>{const c=e.target.closest("[data-dmin]"
 function drawMap(){if(LSTATE==="ok")return drawStreetMap();if(LSTATE==="fail")return mapMsg(MAPFAIL("The map couldn't load right now."));if(!LSTATE)loadLeaflet(0)}
 /* "you are here": a full-size pin, drawn above the place dots */
 const HOMEPIN_PRIDE=`<svg viewBox="0 0 30 40" aria-hidden="true"><defs><clipPath id="hpc"><path d="M15 38.5S2.5 24.6 2.5 15a12.5 12.5 0 0 1 25 0c0 9.6-12.5 23.5-12.5 23.5z"/></clipPath><linearGradient id="hps" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity=".28"/><stop offset=".75" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#hpc)"><rect x="0" y="2.5" width="30" height="6.1" fill="#e40303"/><rect x="0" y="8.5" width="30" height="6.1" fill="#ff8c00"/><rect x="0" y="14.5" width="30" height="6.1" fill="#ffed00"/><rect x="0" y="20.5" width="30" height="6.1" fill="#008026"/><rect x="0" y="26.5" width="30" height="6.1" fill="#004dff"/><rect x="0" y="32.5" width="30" height="6.1" fill="#750787"/><rect x="0" y="0" width="30" height="40" fill="url(#hps)"/></g><path d="M15 38.5S2.5 24.6 2.5 15a12.5 12.5 0 0 1 25 0c0 9.6-12.5 23.5-12.5 23.5z" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M8.6 16.6L15 11l6.4 5.6v6.2h-4.3v-3.9h-4.2v3.9H8.6z" fill="#fff" stroke="rgba(0,0,0,.45)" stroke-width=".8" stroke-linejoin="round"/></svg>`;
-const HOMEPIN_PLAIN=`<svg viewBox="0 0 30 40" aria-hidden="true"><path d="M15 38.5S2.5 24.6 2.5 15a12.5 12.5 0 0 1 25 0c0 9.6-12.5 23.5-12.5 23.5z" fill="#d6452b" stroke="#fff" stroke-width="2.2"/><path d="M8.6 16.6L15 11l6.4 5.6v6.2h-4.3v-3.9h-4.2v3.9H8.6z" fill="#fff"/></svg>`;
+const homePinSVG=c=>`<svg viewBox="0 0 30 40" aria-hidden="true"><path d="M15 38.5S2.5 24.6 2.5 15a12.5 12.5 0 0 1 25 0c0 9.6-12.5 23.5-12.5 23.5z" fill="${c}" stroke="#fff" stroke-width="2.2"/><path d="M8.6 16.6L15 11l6.4 5.6v6.2h-4.3v-3.9h-4.2v3.9H8.6z" fill="#fff"/></svg>`;
+/* the home pin's look, picked by tapping the pin (saved on this device); colours from the site's palette, gold left to the place pins */
+const HPIN=[["pr","Pride"],["coral","Coral","#d6452b"],["green","Green","#2f7d52"],["blue","Blue","#245c9a"]];
+let HPK=store.get("fa.pin",null);const curPin=()=>HPIN.some(h=>h[0]===HPK)?HPK:(HPK=REGION==="me"?"pr":"coral");
+const hpinHTML=k=>k==="pr"?HOMEPIN_PRIDE:homePinSVG(HPIN.find(h=>h[0]===k)[2]);
+const hpinDot=k=>k==="pr"?`<i class="mlk you pr"></i>`:`<i class="mlk you" style="background:${HPIN.find(h=>h[0]===k)[2]}"></i>`;
+let HMK=null;
+function openPinMenu(){let m=$("#pmenu");if(!m){m=document.createElement("div");m.id="pmenu";m.className="smenu";m.setAttribute("role","menu");m.setAttribute("aria-label","Your pin");document.body.append(m)}
+  m.innerHTML=HPIN.map(([k,t])=>`<button type="button" role="menuitemradio" aria-checked="${k===curPin()}" data-hpin="${k}"><span class="si" aria-hidden="true">${hpinDot(k)}</span>${t}</button>`).join("");
+  m.hidden=false;const a=HMK.getElement().getBoundingClientRect(),w=m.offsetWidth,h=m.offsetHeight;let x=Math.min(Math.max(8,a.left+a.width/2-w/2),innerWidth-w-8),y=a.bottom+6;if(y+h>innerHeight-8)y=Math.max(8,a.top-h-6);
+  m.style.left=x+"px";m.style.top=y+"px";(m.querySelector("[aria-checked=true]")||m.querySelector("button")).focus()}
+function closePinMenu(back){const m=$("#pmenu");if(!m||m.hidden)return;m.hidden=true;if(back&&HMK&&HMK.getElement())HMK.getElement().focus()}
+document.addEventListener("click",e=>{const m=$("#pmenu");if(!m||m.hidden)return;const b=e.target.closest("[data-hpin]");
+  if(b){e.preventDefault();HPK=b.dataset.hpin;store.set("fa.pin",HPK);if(HMK)HMK.setIcon(homeIcon());const d=$("#mlyou");if(d)d.outerHTML=hpinDot(HPK).replace("<i ",'<i id="mlyou" ');closePinMenu(1)}
+  else if(!e.target.closest("#pmenu,.homepin"))closePinMenu()},true);
+document.addEventListener("keydown",e=>{const m=$("#pmenu");if(!m||m.hidden||!m.contains(document.activeElement))return;const bs=[...m.querySelectorAll("button")],i=bs.indexOf(document.activeElement);
+  if(e.key==="Escape"){e.preventDefault();closePinMenu(1)}else if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();bs[(i+(e.key==="ArrowDown"?1:bs.length-1))%bs.length].focus()}else if(e.key==="Tab")closePinMenu()});
+const homeIcon=()=>L.divIcon({className:"homepin",html:hpinHTML(curPin()),iconSize:[30,40],iconAnchor:[15,38],tooltipAnchor:[0,-36]});
 /* the + and − buttons zoom toward your town (when it's on the map), easing it toward the middle, instead of toward the middle of the map */
 function mapZoom(d,e){const z0=LMAP.getZoom(),z=Math.max(LMAP.getMinZoom(),Math.min(LMAP.getMaxZoom(),z0+d*(e&&e.shiftKey?3:1)));if(z===z0)return;
   if(HOME.unset||!LMAP.getBounds().contains(HOME.ll))return LMAP.setZoom(z);
@@ -2290,8 +2307,8 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
     MK[r.p.id]=L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
   ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll}));
   const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
-  if(lg)lg.innerHTML=(HOME.unset?"":` · <i class="mlk you${REGION==="me"?" pr":""}"></i>Your town`)+(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
-  if(!HOME.unset)L.marker(home,{keyboard:false,pane:"homepane",icon:L.divIcon({className:"homepin",html:REGION==="me"?HOMEPIN_PRIDE:HOMEPIN_PLAIN,iconSize:[30,40],iconAnchor:[15,38],tooltipAnchor:[0,-36]})}).bindTooltip(esc(HOME.label),{direction:"top",className:"ptip"}).addTo(LLAYER);
+  if(lg)lg.innerHTML=(HOME.unset?"":` · ${hpinDot(curPin()).replace("<i ",'<i id="mlyou" ')}Your town`)+(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
+  HMK=null;if(!HOME.unset){HMK=L.marker(home,{pane:"homepane",title:"Your pin: tap to change it",alt:"Your pin",icon:homeIcon()}).bindTooltip(esc(HOME.label),{direction:"top",className:"ptip"}).on("click",e=>{L.DomEvent.stop(e);const m=$("#pmenu");if(m&&!m.hidden)closePinMenu();else openPinMenu()}).addTo(LLAYER)}
   const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,40],maxZoom:12,animate:false});spreadPins();
   const fo=MFOCUS&&MFOCUS.sig===mfSig()&&PLACES.find(x=>x.id===MFOCUS.id);if(!fo){MFOCUS=null;return}
   const m=MK[fo.id]||L.circleMarker(fo.ll,{radius:8,color:"#0f1a14",weight:2,fillColor:buoy,fillOpacity:1}).bindTooltip(`<b translate="no">${esc(fo.n)}</b><span class="pt-m">${esc(fo.t)}</span>`,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(fo.id)).addTo(LLAYER);
