@@ -67,7 +67,9 @@ for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"], ["No
 
   if (PRUNE && over.length) {
     const lines = esrc.split("\n"); let removed = 0;
-    for (const e of over) { const key = `{n:${JSON.stringify(e.n)},at:${JSON.stringify(e.at)},`; const k = lines.findIndex(l => l.startsWith(key)); if (k >= 0) { lines.splice(k, 1); removed++; } }
+    /* two events can share a name and host (a team's home games), so take the same one of them, counted in file order; last first, so earlier counts hold */
+    for (const e of over.slice().reverse()) { const key = `{n:${JSON.stringify(e.n)},at:${JSON.stringify(e.at)},`, nth = E.filter(x => x.n === e.n && x.at === e.at).indexOf(e);
+      const at = lines.flatMap((l, i) => l.startsWith(key) ? [i] : []); if (at[nth] >= 0) { lines.splice(at[nth], 1); removed++; } }
     esrc = lines.join("\n").replace(/,\n\];/, "\n];");
     new Function("window", esrc)({}); // still parses
     fs.writeFileSync(ef, esrc); console.log(`\nRemoved ${removed} finished events from ${dir}/events.js`);
