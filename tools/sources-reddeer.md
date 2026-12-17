@@ -1,20 +1,41 @@
 # Central Alberta event sources
 
 Where Central Alberta family events come from: each organization's own calendar, never an aggregator.
-Feeds live in `tools/event-feeds.json` (the `reddeer` block, 5 feeds, Dec 2026). Researched Dec 13, 2026; feeds re-tested from the PC Dec 12.
+Feeds live in `tools/event-feeds.json` (the `reddeer` block, 10 feeds, Dec 17 2026). Researched Dec 13, 2026; feeds re-tested from the PC Dec 12.
 
 ## How to keep events current (the routine)
 
-**Every 2 weeks:** `node tools/upkeep.js`, then `node tools/events-scan.js reddeer` (5 feeds). Confirm each lead on its own page,
+**Every 2 weeks:** `node tools/upkeep.js`, then `node tools/events-scan.js reddeer` (10 feeds). Confirm each lead on its own page,
 add with `tools/add-events.js`, run `node tools/check.js`. A host the scanner calls "not a listed place yet" needs a place first.
 
 **Once a month:** walk the "manual" rows and the "Gaps / manual checks" lists below.
 
 **Each season:** re-probe the likely-but-untested feeds (`node tools/events-scan.js --probe site.org`); sites change platforms.
 
+**Picking events (the bar).** The feeds cast a wide net; the site does not. An event makes it only when it is genuinely good
+for families, its date is confirmed on the host's own page, and a weekly series goes in once (not once per date). Library
+storytimes, LEGO, crafts and family nights are free unless the page shows a fee. Adult programs, support groups, club
+meetings, bars and ticketed adult shows stay out.
+
+**Added Dec 17, 2026 (5 new feeds, scanner types `bibliocommons` and `prl`):**
+- Red Deer Public Library (BiblioCommons gateway), filed by branch: Downtown, Dawe, Timberlands. Collicutt Branch and
+  online events show under "other venues" (Collicutt Branch is not a listed place).
+- Parkland Regional Library System (one JSON calendar for its members), filed by library: Blackfalds, Camrose, Ponoka,
+  Rocky Mountain House, Innisfail, Sundre and others. Small members that aren't listed places (Cremona, Nordegg, Spruce View,
+  Water Valley, Clive, Forestburg) show under "other venues". Lacombe (Mary C. Moore), Sylvan Lake, Penhold and Stettler
+  post little or nothing there; they stay manual. PRL posts about a month ahead.
+- Edmonton Public Library, Stanley A. Milner branch only (family-looking events only).
+- Tourism Red Deer's city-wide calendar (The Events Calendar REST), filed by venue (Westerner Park and the Centrium, MAG,
+  Memorial Centre, Canada Games Centre, Sports Hall of Fame, Gasoline Alley market, Alberta Prairie Railway and more).
+  Leads only: confirm on the venue's own page. Bars and adult shows skipped.
+- First scan (45 days): 202 upcoming, 109 leads.
+- Town calendars probed Dec 17: Lacombe's CivicPlus feed exists but is empty; Red Deer (reddeerevents.ca), Blackfalds,
+  Olds, Innisfail, Ponoka, Penhold, Camrose, Rocky, Didsbury, Carstairs, Sundre offer no feed; Sylvan Lake, Stettler,
+  Drumheller and Rimbey block scripted fetches. Waskasoo (Kerry Wood, Fort Normandeau) and Ellis have program pages, no feed.
+  All stay on the manual list. Calgary Public Library is not on BiblioCommons events.
+
 ## Worth building next
-Scanner types for **BiblioCommons** (Red Deer and Edmonton public libraries) and **Parkland Regional Library's JSON API**
-(every PRL member library, filterable by audience).
+Built Dec 17, 2026 (BiblioCommons and PRL). Next: a reader for the MAG WooCommerce products (dates in the text), and the Stettler and Art Gallery of Alberta .ics files once they parse.
 
 ## Red Deer area
 

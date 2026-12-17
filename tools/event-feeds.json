@@ -618,6 +618,79 @@
         "only": "market|rodeo|fair|family|kids|circus|show|festival|classic",
         "skip": "sale|bull|heifer|charolais|angus|happy hour|beer",
         "note": "Mostly livestock sales and horse shows; keep markets, rodeos and family events only. Also offers .ics export (post_type=tribe_events)."
+      },
+      {
+        "at": "Red Deer Public Library – Downtown Branch",
+        "type": "bibliocommons",
+        "url": "https://gateway.bibliocommons.com/v2/libraries/rdpl/events/search",
+        "venues": {
+          "^Downtown": "Red Deer Public Library – Downtown Branch",
+          "^Dawe": "Red Deer Public Library – Dawe Branch",
+          "^Timberlands": "Red Deer Public Library – Timberlands Branch"
+        },
+        "skip": "\\b(adults?|seniors?|ESL|English (conversation|language)|book club|knitting|genealogy|resume|tax|computer help|tech help|job|career|meeting|board)\\b",
+        "note": "Red Deer Public Library (BiblioCommons). Collicutt Branch and online events stay under \"other venues\"; Collicutt Branch is not a listed place."
+      },
+      {
+        "at": "Blackfalds Public Library",
+        "type": "prl",
+        "url": "https://prl.ab.ca/api/prl/eventcalendarapi/get",
+        "venues": {
+          "Blackfalds": "Blackfalds Public Library",
+          "Camrose": "Camrose Public Library",
+          "Ponoka": "Ponoka Jubilee Library",
+          "Rocky Mountain House": "Rocky Mountain House Public Library",
+          "Innisfail": "Innisfail Public Library",
+          "Sundre": "Sundre Municipal Library",
+          "Eckville": "Eckville Municipal Library",
+          "Penhold": "Penhold & District Public Library",
+          "Sylvan Lake": "Sylvan Lake Municipal Library",
+          "Stettler": "Stettler Public Library",
+          "Caroline": "Caroline Municipal Library",
+          "Delburne": "Delburne Municipal Library",
+          "Elnora": "Elnora Public Library",
+          "Castor": "Castor Municipal Library",
+          "Coronation": "Coronation Memorial Library",
+          "Lacombe|Mary C": "Mary C. Moore Public Library",
+          "Olds": "Olds Municipal Library",
+          "Didsbury": "Didsbury Municipal Library",
+          "Carstairs": "Carstairs Public Library"
+        },
+        "skip": "\\b(adults?|seniors?|ESL|book club|knitting|genealogy|resume|tax|computer help|tech help|board meeting)\\b",
+        "note": "Parkland Regional Library System: one calendar for its member libraries (Blackfalds, Camrose, Ponoka, Rocky, Innisfail, Sundre and more). Small libraries (Cremona, Nordegg, Spruce View, Water Valley, Clive, Forestburg) are not listed places and stay under \"other venues\"."
+      },
+      {
+        "at": "Stanley A. Milner Library",
+        "type": "bibliocommons",
+        "url": "https://gateway.bibliocommons.com/v2/libraries/epl/events/search?locations=EPLMNA",
+        "only": "famil|kid|child|teen|tween|youth|baby|toddler|preschool|story|lego|stem|science|craft|all ages",
+        "skip": "\\b(adults? only|seniors?|ESL|English (conversation|language)|book club|resume|tax|job|career|newcomer)\\b",
+        "note": "Edmonton Public Library, Stanley A. Milner (downtown) branch only. Big calendar: family-looking events only."
+      },
+      {
+        "at": "Westerner Park",
+        "type": "tribe",
+        "url": "https://visitreddeer.com",
+        "venues": {
+          "Marchant Crane": "Marchant Crane Centrium at Westerner Park",
+          "Westerner Park": "Westerner Park",
+          "Red Deer Museum": "Red Deer Museum + Art Gallery (MAG)",
+          "Memorial Centre": "Red Deer Memorial Centre",
+          "Collicutt": "Collicutt Centre",
+          "Kerry Wood": "Kerry Wood Nature Centre",
+          "Fort Normandeau": "Historic Fort Normandeau",
+          "Bower Ponds": "Bower Ponds",
+          "Heritage Ranch": "Heritage Ranch",
+          "Sunnybrook": "Sunnybrook Farm Museum",
+          "Discovery Canyon": "Discovery Canyon",
+          "Servus Place": "Servus Place (Bright Dental Aquatic Centre)",
+          "Alberta Prairie Railway": "Alberta Prairie Railway Excursions",
+          "Canada Games Centre": "Gary W. Harris Canada Games Centre",
+          "Sports Hall of Fame": "Alberta Sports Hall of Fame & Museum",
+          "Gasoline Alley": "Gasoline Alley Farmers' Market"
+        },
+        "skip": "\\b(bar|beer|wine|whisky|whiskey|comedy|cabaret|trade show|gala|bingo|poker|casino|19\\+|18\\+)\\b",
+        "note": "Tourism Red Deer: a city-wide what's-on calendar (The Events Calendar). Leads only; confirm every event on the host's own page. Bars and adult shows skipped."
       }
     ]
   },

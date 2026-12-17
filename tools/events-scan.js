@@ -23,6 +23,10 @@
                     Times read as written (they end in Z for UTC); "floating": true reads them as local. ev:type joins the description.
      addevent     a calendar page whose cards carry AddEvent "Add to Calendar" blocks (span.start/.end/.title/.location);
                     follows its /page/N/ links (Morris County Parks, which has no feed)
+     bibliocommons  https://gateway.bibliocommons.com/v2/libraries/SLUG/events/search (BiblioCommons library calendars;
+                    add &locations=CODE for one branch). Pair with "venues" to file branches under their listings.
+     prl          https://prl.ab.ca/api/prl/eventcalendarapi/get (Parkland Regional Library, all member libraries; add
+                    &audience=GUID to narrow). Each event's location is its library name, so pair with "venues".
    "venues": {"regex": "Place name", ...} files each event under the listed place its location (or title) matches, for one
    calendar that covers several places; events matching none stay under the feed's own "at", with their location shown.
    --probe also finds Google Calendar embeds (public .ics), Tockify and any .ics/webcal link; it prints each page title to confirm the domain.
@@ -143,6 +147,39 @@ async function readAddevent(f, tz) {
     for (const e of addeventEvents(h, u, tz)) { const k = e.n + '|' + e.start + '|' + e.loc; if (!seen.has(k)) { seen.add(k); out.push(e); } } }
   return out;
 }
+// BiblioCommons libraries (Red Deer, Edmonton, Calgary): the public gateway JSON. url = .../v2/libraries/SLUG/events/search
+// (extra filters like &locations=EPLMNA may be added). Reads the next "days" in one window, paging as needed.
+async function readBiblio(f, days) {
+  const out = [], s = new Date().toISOString().slice(0, 10), e = new Date(Date.now() + days * 864e5).toISOString().slice(0, 10);
+  for (let page = 1, pages = 1; page <= pages && page <= 10; page++) {
+    const u = new URL(f.url); u.searchParams.set('startDate', s); u.searchParams.set('endDate', e); u.searchParams.set('limit', '200'); u.searchParams.set('page', String(page));
+    const j = await (await get(u.href, 'application/json')).json(), en = j.entities || {};
+    pages = (j.events && j.events.pagination && j.events.pagination.pages) || 1;
+    const lib = (u.pathname.match(/libraries\/([^/]+)/) || [])[1];
+    for (const ev of Object.values(en.events || {})) { const d = ev.definition || {}; if (d.isCancelled) continue;
+      const aud = (d.audienceIds || []).map(a => (en.eventAudiences[a] || {}).name).filter(Boolean).join(', ');
+      const loc = d.branchLocationId ? ((en.locations || {})[d.branchLocationId] || {}).name || d.branchLocationId : '';
+      out.push({ n: strip(d.title), start: wallIso(d.start, f.tz), end: d.end ? wallIso(d.end, f.tz) : null, url: `https://${lib}.bibliocommons.com/v2/events/${ev.id}`, desc: (aud ? 'For: ' + aud + '. ' : '') + strip(d.description), loc }); }
+  }
+  return out;
+}
+// "2026-12-17T17:30" in the region's zone -> epoch ms
+const wallIso = (t, tz) => { const m = String(t).match(/(\d+)-(\d+)-(\d+)(?:T(\d+):(\d+))?/); return m ? wall(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), tz) : NaN; };
+// Parkland Regional Library System (all its member libraries): its own calendar JSON, one calendar month per call.
+async function readPrl(f, days) {
+  const out = [], seen = new Set(), d0 = new Date(), months = Math.ceil(days / 30) + 1;
+  for (let i = 0; i < months; i++) {
+    const d = new Date(d0.getFullYear(), d0.getMonth() + i, i ? 1 : d0.getDate()), u = new URL(f.url);
+    u.searchParams.set('startDate', `${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}/${d.getFullYear()}`); u.searchParams.set('view', 'list');
+    const j = await (await get(u.href, 'application/json')).json();
+    for (const ev of j.eventList || []) for (const x of ev.eventDateList || []) {
+      const k = ev.eventGuid + x.eventDateStart; if (seen.has(k)) continue; seen.add(k);
+      const ms = (t) => { const m = String(t || '').match(/(\d+)-(\d+)-(\d+) (\d+):(\d+):\d+ ([+-]\d+):(\d+)/); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5]) - (+m[6] * 60 + Math.sign(+m[6] || 1) * +m[7]) * 6e4 : NaN; };
+      out.push({ n: strip(ev.eventTitle), start: ms(x.eventDateStart), end: ms(x.eventDateEnd), allday: !!ev.isAllDayEvent, url: new URL(ev.eventUrl || '/events', 'https://prl.ab.ca').href, desc: 'For: ' + (ev.eventAudienceList || 'not stated') + '. ' + strip(ev.eventDescription), loc: ev.libraryList || '' });
+    }
+  }
+  return out;
+}
 async function readJsonld(f, tz) { return jsonldEvents(await getText(f.url, 'text/html'), f.url, tz); }
 // RSS with the RSS Event module (xmlns:ev): each <item> carries ev:startdate / ev:enddate. Items without dates are skipped.
 const xml = (s) => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#(\d+);/g, (_, c) => String.fromCharCode(+c)).replace(/&amp;/g, '&');
@@ -225,7 +262,7 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl(f, days) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
     // one calendar, several listed places: file each event under the place its location (or title) names
     const parts = [];
@@ -249,6 +286,7 @@ async function probe(sites) {
     const groups = new Map();
     for (const e of shown) { const k = e.n.toLowerCase(); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(e); }
     total += rows.length; newCount += groups.size;
+    if (f.venues && !rows.length) continue; // a venue of a shared calendar with nothing coming up
     const isPlace = placeNames.has(at) || / \(other venues/.test(at);
     console.log(`\n== ${at}${isPlace ? '' : '  [not a listed place yet: add it before its events]'}  (${rows.length} upcoming in feed, ${groups.size} family-looking not in events.js)`);
     for (const g of groups.values()) {
