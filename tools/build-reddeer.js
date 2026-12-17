@@ -169,6 +169,10 @@ rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" 
     .flatMap(re => [...t.matchAll(re)].map(m => "  ..." + t.slice(Math.max(0, m.index - 70), m.index + 40).replace(/\n/g, " ") + "..."));
   if (hits.length) throw new Error("Still Maine-specific:\n" + hits.join("\n"));
 }
+/* Canadian spelling of Favorites everywhere it's shown (the search synonym line already holds both spellings) */
+{ const SYNF = "favorite|favourite", parts = s.split(SYNF);
+  if (parts.length !== 2) throw new Error("search synonym favorite|favourite moved");
+  s = parts.map(p => p.replace(/avorite/g, "avourite")).join(SYNF); }
 new Function(s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/)[1]); // parse check
 
 s = setCsp(s, "reddeer/index.html");

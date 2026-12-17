@@ -33,7 +33,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
 <header><a href="./"><img src="logo.svg" alt="" width="42" height="28"><span><i>Free</i> Afternoons</span></a></header>
 <main>
 <h1>Privacy</h1>
-<p class="date">Effective December 12, 2026</p>
+<p class="date">Effective December 16, 2026</p>
 <div class="box">
   <p>This page covers Free Afternoons at <a href="./">freeafternoons.org</a> and the Free Afternoons app, which opens the same site.</p>
   <p><b>Who runs it.</b> Free Afternoons is run by Ryan Knaus.</p>
@@ -51,6 +51,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
   <li><b>Messages between friends.</b> The notes you and a friend send each other.</li>
   <li><b>Tips.</b> Tips you share about a place, when you were there if you say, and "still true?" votes on other families' tips.</li>
   <li><b>Friends.</b> Friend requests and your friends list, the private friend link you can share (you can reset it any time), friend groups (labels on your own friends list that only you see), trip invites and whether you said you can't make it, families you've hidden from your suggestions, and repeating trips you follow.</li>
+  <li><b>Saved lists.</b> The places and events on your Want to go list and your favorites, so they're on every device you sign in on.</li>
   <li><b>Reports and blocks.</b> Reports you send about a tip or a chat message, families you've blocked, and short-lived records that stop people from sending too many requests at once.</li>
   <li><b>Notifications.</b> Your notices about friends and trips. If you turn on phone notifications, the address your browser gives the site for sending them.</li>
 </ul>
@@ -64,6 +65,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
   <li><b>Invites.</b> Invite-only trips are seen only by the host, the people going and the families invited. The host and the people going see who was invited and whether they said they can't make it. Nobody is sent a notice when you say no.</li>
   <li><b>Tips.</b> Anyone signed in can read tips, with the family name that posted them.</li>
   <li><b>Friends.</b> Your friends list and friend groups are visible only to you. Find friends searches by exact email address, or by name only for members who turn that on in Account (it's off unless you do), and shows only names. Families you've met on trips are suggested only to you, from trips you both went on; they aren't told, and you can hide any of them.</li>
+  <li><b>Saved lists.</b> Only you can see your Want to go list and favorites.</li>
   <li><b>Blocks and reports.</b> The family you block or report isn't told. Moderators see reports, including who sent them.</li>
   <li><b>Phone notifications</b> show a family's name and the place, never what was written in a chat or a message.</li>
 </ul>
@@ -75,7 +77,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
 <p>Your account, trips, chat and tips are stored with Supabase, on servers in Oregon, in the United States. Free Afternoons and the services it uses are based in the United States, so your information is stored and handled there.</p>
 <p>These services help run the site. Each sees only what it needs:</p>
 <ul>
-  <li><b>Supabase</b> stores accounts, trips, chat, tips and friends, and runs the sign-in.</li>
+  <li><b>Supabase</b> stores accounts, trips, chat, tips, friends and saved lists, and runs the sign-in.</li>
   <li><b>Resend</b> delivers the one-time sign-in codes you ask for by email. Those are the only emails the site sends.</li>
   <li><b>Google</b> handles Sign in with Google, if you choose it. Google's sign-in button loads from Google only when you open the sign-in box.</li>
   <li><b>Cloudflare Turnstile</b> is the quick check in the sign-in box that keeps bots out. It looks at your browser's request and a few technical signals to tell people from bots.</li>
@@ -87,13 +89,13 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
 <p>Each of these services keeps its own records under its own privacy policy.</p>
 
 <h2>On your device</h2>
-<p>My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest town. The site also keeps a copy of its own pages in your browser so it can open without a connection.</p>
+<p>My location is saved only in this browser, along with what keeps you signed in. Your Want to go list and favorites are saved here too. Signed in, they're also kept with your account, so they show on all your devices, and signing out takes them off this browser. Clearing your browser data removes what's saved in it. If you use the location button, your browser asks first, and the site keeps only your nearest town. The site also keeps a copy of its own pages in your browser so it can open without a connection.</p>
 
 <h2>How long things are kept</h2>
 <ul>
   <li><b>Trips and their chat</b> are deleted automatically 90 days after the trip date, along with who was going and the notices about them. A cleanup runs every night.</li>
   <li><b>Other notices</b>, like friend requests, stay until you clear them.</li>
-  <li><b>Tips, votes, friends, messages between friends, friend groups and blocks</b> stay until you delete them or your account.</li>
+  <li><b>Tips, votes, friends, messages between friends, friend groups, blocks and saved lists</b> stay until you delete them or your account.</li>
   <li><b>Reports</b> stay until a moderator deals with them, and go when the tip or message does.</li>
   <li><b>Records that stop too many requests at once</b> hold only account IDs and are cleared within about a week.</li>
   <li><b>Backups.</b> The database doesn't keep backup copies today. If that changes, backups will be kept for no more than 7 days, so anything you delete is gone from them within a week.</li>
@@ -105,7 +107,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
   <li>Delete your own chat messages, messages to friends and tips, or leave a trip, at any time.</li>
   <li>Block a family, or report a message or tip, from where you see it.</li>
   <li>Turn phone notifications on or off in Account.</li>
-  <li><b>Delete your account</b> in Account with Delete my account. It takes effect straight away: your account, the trips you host (the people going are told it was cancelled, without your name), your messages, tips, votes, friends and notices are all removed.</li>
+  <li><b>Delete your account</b> in Account with Delete my account. It takes effect straight away: your account, the trips you host (the people going are told it was cancelled, without your name), your messages, tips, votes, friends, saved lists and notices are all removed.</li>
   <li>For a copy of what the site holds about you, or to fix something, email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</li>
 </ul>
 

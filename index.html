@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zF2Qr2wfsd7K03dEGKkgf6M/SFR4mvLUqblVmBWIdps=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pWB/aqul30+EXD7LL7PeJ8yF+7ppCnyYGbs8vYfFJF4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="1574f06139">
 <title>Free Afternoons</title>
@@ -349,6 +349,7 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .ftag{position:absolute;top:0;left:0;z-index:1;pointer-events:none;font:700 11px/1 Archivo,sans-serif;letter-spacing:.08em;padding:5px 10px 4px;border-radius:0 0 9px 0;background:color-mix(in srgb,var(--sea2) 15%,var(--card));color:var(--sea2)}
 .ftag.kf{background:var(--buoyBg);color:var(--buoy)}
 .card.fr .chead{padding-top:27px}.ev.fr{padding-top:29px}
+.card.fav{border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
 .card.want{border-color:color-mix(in srgb,var(--buoy) 55%,var(--line))}
 .chead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;border:0;background:transparent;padding:12px 14px 6px;cursor:pointer}
 .chead h3{font-size:18px}
@@ -402,7 +403,15 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 @media(hover:hover){.wbtn:hover{border-color:var(--buoy);color:var(--buoy)}}
 .wbtn[aria-pressed=true]{background:var(--buoyBg);border-color:var(--buoy);color:var(--buoy)}
 .wstar{flex:none;margin-left:-6px;border:0;background:none;padding:0;width:36px;height:36px;font-size:20px;line-height:1;cursor:pointer;color:var(--mute)}
-.wstar[aria-pressed=true]{color:var(--buoy)}@media(hover:hover){.wstar:hover{color:var(--buoy)}}
+.wstar[aria-pressed=true]{color:var(--buoy)}.wstar.s-fav,.wbtn.s-fav,.wstar.s-fav:hover,.wbtn.s-fav:hover{color:var(--warn)}.wbtn.s-fav{background:color-mix(in srgb,var(--warn) 10%,var(--card));border-color:color-mix(in srgb,var(--warn) 55%,var(--line))}
+.wstar.pop,.wbtn.pop{animation:spop .35s ease-out}@keyframes spop{40%{transform:scale(1.35)}}@media(prefers-reduced-motion:reduce){.wstar.pop,.wbtn.pop{animation:none}}
+.ev .acts .wstar{margin-left:auto}
+/* the star menu */
+.smenu{position:fixed;z-index:60;min-width:170px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.22);padding:5px}
+.smenu button{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;border-radius:8px;padding:9px 10px;font:600 14px Inter,sans-serif;color:var(--ink);cursor:pointer;text-align:left}
+.smenu button:hover,.smenu button:focus-visible{background:var(--soft);outline:none}.smenu .si{width:18px;text-align:center;font-size:16px}
+.smenu [data-sl=want] .si{color:var(--buoy)}.smenu [data-sl=fav] .si{color:var(--warn)}.smenu [aria-checked=true]{background:var(--soft)}.smenu [aria-checked=true]::after{content:"✓";margin-left:auto;color:var(--sea2)}
+.smenu [data-sl=""]{color:var(--mute);border-top:1px solid var(--line);border-radius:0 0 8px 8px;margin-top:3px}@media(hover:hover){.wstar:hover{color:var(--buoy)}}
 .card:has(.chead[aria-expanded=true]) .tags{display:none}
 .vnote{margin:0;font-size:13px;color:var(--mute)}
 .wbtn.big{border-radius:10px;padding:8px 14px;font-size:15px;min-height:40px}
@@ -1045,7 +1054,7 @@ body.giftopen{overflow:hidden}
       <li><b>Trips.</b> Anyone signed in can see open trips and how many are going; visitors who aren't signed in see where and when open trips are coming up nearby and how many are going, but never names. Names, including the host's, show only to people going and their friends. Friends-only trips are seen only by the host's friends and people going. A host can switch a trip to friends-only, or remove someone, at any time. Trips and their chat are deleted 90 days after the trip date.</li>
       <li><b>Friends.</b> Your friends list is visible only to you. Find friends searches by name (you can turn that off in Account) or exact email, and shows only names. Requests, invites, families joining your trips, new chat messages and cancelled trips show up in your notifications. If you turn on phone notifications, your browser's own push service (from Google, Apple or Mozilla) delivers them. They show a family's name and the place, never what was written in a chat.</li>
       <li><b>Chat and safety.</b> Only people going on a trip can read its chat, along with the site's moderators, who can hide a trip, remove someone or delete a message that breaks the member rules. You can report a message, which tells the moderators, or block a family so you stop seeing their messages, requests and invites. They aren't told. Accounts, trips and messages are stored with the site's database provider, Supabase. Sign-in emails are sent by an email service called Resend.</li>
-      <li><b>On this device.</b> My location and your Want to go list are saved only in this browser, along with what keeps you signed in. Clearing your browser data removes them. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town. The site also keeps a copy of its own pages in this browser so it can open without a connection.</li>
+      <li><b>On this device.</b> My location is saved only in this browser, along with what keeps you signed in. Your Want to go list and favorites are saved here too. Signed in, they're also kept with your account, so they show on all your devices, and signing out takes them off this browser. Clearing your browser data removes what's saved in it. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town. The site also keeps a copy of its own pages in this browser so it can open without a connection.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
       <li><b>Weather, tides, the map, the sign-in code library and most fonts</b> load straight into your browser from Open-Meteo, NOAA, OpenStreetMap, jsDelivr, unpkg and Google Fonts. When you open the sign-in box, Google's sign-in button loads from Google, and a spam check called Turnstile loads from Cloudflare. These services see an ordinary web request, as with any website.</li>
@@ -1226,7 +1235,7 @@ let PLX=null;const lk=(t,self,ll)=>(PLX||(PLX=PLNK.make(PLACES.map(p=>[p.n,p.id,
 /* ---------- filter state ---------- */
 /* drive time: the slider and the map buttons share F.maxMin; ANYMIN (past 2 hr) means any distance */
 const ANYMIN=150,DMINS=[[30,"30 min"],[60,"1 hr"],[90,"1½ hr"],[120,"2 hr"],[ANYMIN,"Any"]];
-const DEF={q:"",day:"",tod:"pm",s:12,e:17,maxMin:60,cost:"any",setting:"any",topics:[],types:[],hs:false,deal:false,dog:false,pg:false,pyo:false,want:false,prac:[],incCheck:true,showSeason:false,showClosed:false,sort:"suggested",map:false};
+const DEF={q:"",day:"",tod:"pm",s:12,e:17,maxMin:60,cost:"any",setting:"any",topics:[],types:[],hs:false,deal:false,dog:false,pg:false,pyo:false,want:false,fav:false,prac:[],incCheck:true,showSeason:false,showClosed:false,sort:"suggested",map:false};
 /* filters reset every visit; only the sort order and map toggle are remembered */
 const SAVED=store.get("fa.filters.v2",{});
 let F=Object.assign({},DEF,{sort:typeof SAVED.sort==="string"?SAVED.sort:DEF.sort,map:!!SAVED.map});
@@ -1243,7 +1252,14 @@ const FCOL_DEF={show:false,set:false,topics:true,kind:true,prac:false,also:true}
 let FCOL=FDESK?{}:Object.assign({},FCOL_DEF);
 document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.sec;if(!k)return;FCOL[k]=!e.target.open;
   const h=e.target.querySelector(".picked");if(h&&!FCOL[k])h.remove();else if(FCOL[k])renderSheet()},true);
-const WANT=new Set(store.get("fa.want.v1",[]));const saveWant=()=>store.set("fa.want.v1",[...WANT]);
+/* Saved lists: Want to go (★) and Favorites (♥), for places (by name) and events (by "name @ host"); an item is on one list at a time.
+   Kept in this browser; signed in, also with the account (saved_items, see loadSaved), so every device has them.
+   A merged place's old name moves to the place it joined. */
+const keepName=n=>SAMENAME[n]?(PLACES.find(p=>p.id===SAMENAME[n])||{n}).n:n;
+const WANT=new Set(store.get("fa.want.v1",[]).map(keepName)),FAV=new Set(store.get("fa.fav.v1",[]).map(keepName)),EVS=new Map(store.get("fa.evsave.v1",[]));
+FAV.forEach(n=>WANT.delete(n));
+const saveWant=()=>{store.set("fa.want.v1",[...WANT]);store.set("fa.fav.v1",[...FAV]);store.set("fa.evsave.v1",[...EVS])};
+const savedOf=p=>FAV.has(p.n)?"fav":WANT.has(p.n)?"want":"",isSaved=p=>WANT.has(p.n)||FAV.has(p.n),evKey=e=>e.n+" @ "+e.at;
 const TODS=[["now","Now"],["am","Morning"],["pm","Afternoon"],["all","Any time"],["custom","Custom"]];
 function setTod(t){F.tod=t;const now=new Date(),h=now.getHours()+now.getMinutes()/60;
   if(t==="now"){F.day=ymd(today());F.s=Math.max(6,Math.min(21,Math.round(h*2)/2));F.e=Math.min(22,F.s+3)}
@@ -1576,7 +1592,7 @@ function passes(p,st,wide){
   /* Playgrounds: only ones open on the chosen day and time, even in a search (a school playground is closed on a school-day morning) */
   if(F.pyo&&!p.fl.includes("pyo"))return false;
   if(F.pg&&(!p.fl.includes("playground")||st.k==="closed"||st.k==="season"))return false;
-  if(F.want&&!WANT.has(p.n))return false;
+  if((F.want||F.fav)&&!(F.want&&WANT.has(p.n)||F.fav&&FAV.has(p.n)))return false;
   if(F.q&&!SRCH.places(F.q,PLACES,TOP).has(p))return false;
   if(!HOME.unset&&F.maxMin<ANYMIN&&p.min>F.maxMin&&!(F.q&&F.maxMin===DEF.maxMin))return false;
   if(F.cost==="free"&&!(p.kc===0&&p.ac===0))return false;
@@ -1646,13 +1662,13 @@ const PAW=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="1
 const TAG=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.4 1.4 0 0 1 0 2l-6.7 6.7a1.4 1.4 0 0 1-2 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8.2" cy="8.2" r="1.6" fill="currentColor"/></svg>`;
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
-  if(F.hs)a.push(["hs","Homeschool programs"]);if(F.deal)a.push(["deal","Family deals"]);if(F.dog)a.push(["dog","Dog-friendly"]);if(F.pg)a.push(["pg","Playgrounds"]);if(F.pyo)a.push(["pyo","Pick your own"]);if(F.want)a.push(["want","★ Want to go"]);
+  if(F.hs)a.push(["hs","Homeschool programs"]);if(F.deal)a.push(["deal","Family deals"]);if(F.dog)a.push(["dog","Dog-friendly"]);if(F.pg)a.push(["pg","Playgrounds"]);if(F.pyo)a.push(["pyo","Pick your own"]);if(F.want)a.push(["want","★ Want to go"]);if(F.fav)a.push(["fav","♥ Favorites"]);
   if(F.setting!=="any")a.push(["setting",SET.find(c=>c[0]===F.setting)[1]]);
   F.topics.forEach(t=>a.push(["top:"+t,TOPN[t]]));F.types.forEach(t=>a.push(["type:"+t,TYPES[t]]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
   if(!F.incCheck)a.push(["inc","Listed hours only"]);if(F.showSeason)a.push(["season","Incl. out of season"]);
   if(F.q)a.push(["q","“"+F.q+"”"]);return a}
 function removeChip(k){const[a,b]=k.split(":");
-  if(a==="hs")F.hs=false;else if(a==="deal")F.deal=false;else if(a==="dog")F.dog=false;else if(a==="pg")F.pg=false;else if(a==="pyo")F.pyo=false;else if(a==="want")F.want=false;else if(a==="setting")F.setting="any";
+  if(a==="hs")F.hs=false;else if(a==="deal")F.deal=false;else if(a==="dog")F.dog=false;else if(a==="pg")F.pg=false;else if(a==="pyo")F.pyo=false;else if(a==="want")F.want=false;else if(a==="fav")F.fav=false;else if(a==="setting")F.setting="any";
   else if(a==="top")F.topics=F.topics.filter(x=>x!==b);else if(a==="type")F.types=F.types.filter(x=>x!==b);else if(a==="prac")F.prac=F.prac.filter(x=>x!==b);
   else if(a==="inc")F.incCheck=true;else if(a==="season")F.showSeason=false;else if(a==="q"){F.q="";$("#q").value=""}}
 function renderPlanner(){
@@ -1679,7 +1695,7 @@ function renderSheet(){const s=$("#sheet");
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,TAG,"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PAW,"Dog-friendly",FC.and(dogOK))}${sb('data-pgf="1"',F.pg,SWING,"Playgrounds",FC.and((p,st)=>p.fl.includes("playground")&&st.k!=="closed"&&st.k!=="season"))}${PYN?sb('data-pyof="1"',F.pyo,APPLE,"Pick your own",FC.and(p=>p.fl.includes("pyo"))):""}${sb('data-type="game"',F.types.includes("game"),BALL,"Games &amp; sports",FC.ty("game"))}${sb('data-type="market"',F.types.includes("market"),BASKET,"Markets",FC.ty("market"))}${sb('data-wantf="1"',F.want,"","★ My Want to go list",FC.and(p=>WANT.has(p.n)),"chip")}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.types.includes("game")+F.types.includes("market")))}
+    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,TAG,"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PAW,"Dog-friendly",FC.and(dogOK))}${sb('data-pgf="1"',F.pg,SWING,"Playgrounds",FC.and((p,st)=>p.fl.includes("playground")&&st.k!=="closed"&&st.k!=="season"))}${PYN?sb('data-pyof="1"',F.pyo,APPLE,"Pick your own",FC.and(p=>p.fl.includes("pyo"))):""}${sb('data-type="game"',F.types.includes("game"),BALL,"Games &amp; sports",FC.ty("game"))}${sb('data-type="market"',F.types.includes("market"),BASKET,"Markets",FC.ty("market"))}${sb('data-wantf="1"',F.want,"","★ My Want to go list",FC.and(p=>WANT.has(p.n)),"chip")}${sb('data-favf="1"',F.fav,"","♥ My favorites",FC.and(p=>FAV.has(p.n)),"chip")}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.fav+F.types.includes("game")+F.types.includes("market")))}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set",FC.set)}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
     ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type",FC.ty)}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
     ${sec("topics","Educational Topics",`<div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${Object.keys(CORE_T).length?'<span class="chipbr"></span>':""}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
@@ -1719,10 +1735,10 @@ function render(){
     $("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   renderHints();
   /* 20 results, then Show more; any change to the search starts over, while a background refresh stays put. The map still shows every match. */
-  const psig=JSON.stringify([F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.deal,F.dog,F.pg,F.pyo,F.want,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
+  const psig=JSON.stringify([F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
   if(psig!==PAGESIG){PAGESIG=psig;LIMIT=PAGE_SIZE}
   renderPager(rows.length);
-  $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):F.want&&!WANT.size?`<div class="empty">Your Want to go list is empty. Tap <b>☆</b> on any place to save it.</div>`:`<div class="empty">${F.q?"Nothing in Maine matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
+  $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favorites yet. Tap a saved <b>★</b> and choose Favorite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:`<div class="empty">${F.q?"Nothing in Maine matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
   $("#mapwrap").hidden=!F.map;$("#mapBtn").setAttribute("aria-pressed",F.map);$("#mapBtnT").textContent=F.map?"Hide map":"Map";$("#sort").value=F.sort;
   if(F.map){renderDchips();drawMap()}renderCal();renderSoon();renderBell();updateFbar()}
 /* ---------- sticky filter bar: appears once the big Filters button has scrolled out of sight ---------- */
@@ -1772,13 +1788,13 @@ const chosenMon=()=>(anyDay()?today():parseYmd(F.day)).getMonth()+1;
 let EVSOON=new Set(),EVSIG="";
 function evSoon(){const a=ymd(anyDay()?today():parseYmd(F.day));if(a===EVSIG)return EVSOON;const b=ymd(addDays(parseYmd(a),13));
   try{EVSOON=new Set(EVENTS.filter(e=>e.d&&e.d.some(x=>x>=a&&x<=b&&!(e.skip||[]).includes(x))).map(e=>e.p.id));EVSIG=a}catch(_){EVSOON=new Set()}return EVSOON}
-const sugCtx=(p,wet,warm)=>({mon:chosenMon(),ev:evSoon().has(p.id),want:WANT.has(p.n),me:!!(typeof ME!=="undefined"&&ME),max:HOME.unset?null:F.maxMin<ANYMIN?F.maxMin:90,trip:typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
+const sugCtx=(p,wet,warm)=>({mon:chosenMon(),ev:evSoon().has(p.id),want:isSaved(p),me:!!(typeof ME!=="undefined"&&ME),max:HOME.unset?null:F.maxMin<ANYMIN?F.maxMin:90,trip:typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
 function searchScore(p,st){const c=sugCtx(p,null,null);
   return SRCH.searchRank(SRCH.places(F.q,PLACES,TOP).get(p),HOME.unset?0:p.min,SRCH_PEN[st.k]??0,SRCH.bonus(p,c),HOME.unset,c)}
 /* Browsing: drive time leads, and no bonus outranks a clearly closer place (SRCH.score) */
 /* Suggested (and search) spread the kinds out: no 3rd of one kind within 6 in a row unless the search asked for that kind, and
    only swapping in places nearly as good (starred matches in a search stay ahead; scheduled-only places stay at the end) */
-function mixKinds(rows){const n=rows.findIndex(r=>r.st.k==="sched"),m=n<0?rows.length:n,tr=new Set(F.q&&ME?PLACES.filter(p=>WANT.has(p.n)).map(p=>p.id):[]),
+function mixKinds(rows){const n=rows.findIndex(r=>r.st.k==="sched"),m=n<0?rows.length:n,tr=new Set(F.q&&ME?PLACES.filter(isSaved).map(p=>p.id):[]),
     skip=F.q?SRCH.asked(F.q,PLACES,TOP):new Set(),rk=F.q?SRCH.places(F.q,PLACES,TOP):null;
   const out=SRCH.mix(rows.slice(0,m),{kind:r=>r.p.ty,score:r=>r.score,tier:r=>tr.has(r.p.id)?1:0,gap:rk?1025:25,skip});
   out.forEach((r,i)=>{rows[i]=r})}
@@ -1799,16 +1815,52 @@ function cardHTML({p,st}){
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
   const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
-  const w=WANT.has(p.n);
+  const w=savedOf(p);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
-  return`<article class="card${w?" want":""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
-const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
-function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=!WANT.has(p.n);if(on)WANT.add(p.n);else WANT.delete(p.n);saveWant();
-  if(F.want&&!on){render();return}
-  const c=document.getElementById(id);if(c){c.classList.toggle("want",on);c.querySelectorAll("[data-want]").forEach(b=>{b.setAttribute("aria-pressed",on);b.title=on?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning";b.textContent=b.classList.contains("wstar")?(on?"★":"☆"):on?"★ Want to go":"☆ Want to go"})}
-  renderPlanner();renderBell();
-  const tr=on&&upTrips().find(x=>x.pid===p.id&&x.host!=="You");
-  toast(on?(tr?"Saved. A trip is planned here "+fmtDay(parseYmd(tr.date))+" (see the bell)":ME?"Saved. We'll tell you about trips here":"Saved. Sign in to hear about trips here"):"Removed from your Want to go list")}
+  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+/* the star: tap ☆ to save to Want to go; tap a saved ★ or ♥ for a small menu (Want to go, Favorite, Remove) */
+const STAR={"":"☆",want:"★",fav:"♥"},SLBL={"":"Save",want:"Want to go",fav:"Favorite"};
+const starTitle=l=>l==="fav"?"One of your favorites. Tap to change.":l==="want"?"On your Want to go list. Tap to change.":"Save to your Want to go list";
+const starBtn=(ref,l,nm,big)=>big?`<button type="button" class="wbtn big${l?" s-"+l:""}" data-star="${ref}" aria-pressed="${!!l}" title="${starTitle(l)}">${STAR[l]} ${SLBL[l]}</button>`
+  :`<button type="button" class="wstar${l?" s-"+l:""}" data-star="${ref}" aria-pressed="${!!l}" title="${starTitle(l)}" aria-label="${l?SLBL[l]+": ":"Save "}${esc(nm)}">${STAR[l]}</button>`;
+const wantBtn=(p,big)=>starBtn("p:"+p.id,savedOf(p),p.n,big);
+const evStar=e=>starBtn("e:"+e.id,EVS.get(evKey(e))||"",e.n);
+function starRef(ref){const id=ref.slice(2);if(ref[0]==="p"){const p=PLACES.find(x=>x.id===id);return p&&{ref,kind:"place",item:p.n,name:p.n,p}}
+  const e=EVENTS.find(x=>x.id===id);return e&&{ref,kind:"event",item:evKey(e),name:e.n,e}}
+const listOf=(kind,item)=>kind==="place"?FAV.has(item)?"fav":WANT.has(item)?"want":"":EVS.get(item)||"";
+function putLocal(kind,item,l){if(kind==="place"){WANT.delete(item);FAV.delete(item);if(l==="want")WANT.add(item);else if(l==="fav")FAV.add(item)}else if(l)EVS.set(item,l);else EVS.delete(item)}
+async function setSaved(r,l,quiet){const was=listOf(r.kind,r.item);if(was===l)return;putLocal(r.kind,r.item,l);saveWant();savedUI(r,!was&&l);if(!quiet)savedToast(r,l,was);
+  if(!await pushSaved(r.kind,r.item,l)){putLocal(r.kind,r.item,was);saveWant();savedUI(r);toast("Couldn't save that to your account. Try again.")}}
+function savedUI(r,pop){const l=listOf(r.kind,r.item);
+  if(r.p&&(F.want||F.fav)){render();renderPlanner();renderBell();if(mdlg.open)renderMine();return}
+  document.querySelectorAll(`[data-star="${r.ref}"]`).forEach(b=>{const t=document.createElement("div");t.innerHTML=starBtn(r.ref,l,r.name,b.classList.contains("big"));const n=t.firstChild,f=document.activeElement===b;
+    if(pop)n.classList.add("pop");b.replaceWith(n);if(f)n.focus()});
+  if(r.p){const c=document.getElementById(r.p.id);if(c){c.classList.toggle("want",l==="want");c.classList.toggle("fav",l==="fav")}renderPlanner();renderBell()}
+  if(mdlg.open)renderMine()}
+function savedToast(r,l,was){
+  if(!l)return toast(was==="fav"?"Removed from your favorites":"Removed from your Want to go list",()=>setSaved(r,was,1));
+  if(l==="fav")return toast(r.p?(ME?"A favorite. We'll tell you about trips here":"Added to your favorites"):"Added to your favorites");
+  const tr=r.p&&upTrips().find(x=>x.pid===r.p.id&&x.host!=="You");
+  toast(!r.p?"Saved to your Want to go list":tr?"Saved. A trip is planned here "+fmtDay(parseYmd(tr.date))+" (see the bell)":ME?"Saved. We'll tell you about trips here":"Saved. Sign in to hear about trips here",()=>setSaved(r,"fav"),"Make it a favorite")}
+let SMREF=null;
+function openStarMenu(b){const r=starRef(b.dataset.star);if(!r)return;const l=listOf(r.kind,r.item);let m=$("#smenu");
+  if(!m){m=document.createElement("div");m.id="smenu";m.className="smenu";m.setAttribute("role","menu")}
+  (b.closest("dialog[open]")||document.body).append(m);SMREF=r;
+  m.setAttribute("aria-label",r.name);
+  m.innerHTML=[["want","★","Want to go"],["fav","♥","Favorite"],["","","Remove"]].map(([k,i,t])=>`<button type="button" role="${k?"menuitemradio":"menuitem"}"${k?` aria-checked="${k===l}"`:""} data-sl="${k}"><span class="si" aria-hidden="true">${i}</span>${t}</button>`).join("");
+  m.hidden=false;const a=b.getBoundingClientRect(),w=m.offsetWidth,h=m.offsetHeight;let x=Math.min(Math.max(8,a.right-w),innerWidth-w-8),y=a.bottom+6;if(y+h>innerHeight-8)y=Math.max(8,a.top-h-6);
+  m.style.left=x+"px";m.style.top=y+"px";(m.querySelector("[aria-checked=true]")||m.querySelector("button")).focus()}
+function closeStarMenu(back){const m=$("#smenu");if(!m||m.hidden)return;m.hidden=true;const r=SMREF;SMREF=null;if(back&&r){const b=document.querySelector(`[data-star="${r.ref}"]`);if(b)b.focus()}}
+document.addEventListener("click",e=>{
+  const s=e.target.closest("[data-sl]");if(s&&SMREF){e.preventDefault();e.stopPropagation();const r=SMREF;closeStarMenu(1);setSaved(r,s.dataset.sl);return}
+  if(!e.target.closest("#smenu"))closeStarMenu();
+  const b=e.target.closest("[data-star]");if(b){e.preventDefault();e.stopPropagation();const r=starRef(b.dataset.star);if(!r)return;if(listOf(r.kind,r.item))openStarMenu(b);else setSaved(r,"want");return}
+  const u=e.target.closest("[data-unsave]");if(u){e.preventDefault();const r=starRef(u.dataset.unsave);if(r)setSaved(r,"")}},true);
+document.addEventListener("keydown",e=>{const m=$("#smenu");if(!m||m.hidden)return;
+  if(e.key==="Escape"){e.preventDefault();e.stopPropagation();closeStarMenu(1)}
+  else if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const bs=[...m.querySelectorAll("button")],i=bs.indexOf(document.activeElement);bs[(i+(e.key==="ArrowDown"?1:bs.length-1))%bs.length].focus()}
+  else if(e.key==="Tab")closeStarMenu()},true);
+addEventListener("scroll",()=>closeStarMenu(),{passive:true,capture:true});addEventListener("resize",()=>closeStarMenu());
 
 /* ---------- add to home screen: the browser's own prompt where there is one (Android, desktop Chrome and Edge), the steps on iPhone and iPad ---------- */
 let INSTP=null;
@@ -1860,7 +1912,7 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-pushon]")){clos
 
 /* ---------- notifications: trips planned at places on your Want to go list ---------- */
 let NSEEN=new Set(store.get("fa.notif.v1",[])),NOTIFS=[],NOTIFSUB=null;
-const notes=()=>upTrips().filter(x=>x.host!=="You"&&WANT.has((placeOf(x.pid)||{}).n));
+const notes=()=>upTrips().filter(x=>x.host!=="You"&&isSaved(placeOf(x.pid)||{}));
 function renderBell(){document.querySelector(".notif").hidden=!ME;if(!ME&&!$("#npanel").hidden)closeBell();const n=notes().filter(x=>!NSEEN.has(x.id)).length+NOTIFS.filter(x=>!x.read_at).length,b=$("#bellN");b.hidden=!n;b.textContent=n>9?"9+":n;
   $("#bell").setAttribute("aria-label",n?"Notifications, "+n+" new":"Notifications");
   if("setAppBadge" in navigator)(n?navigator.setAppBadge(n):navigator.clearAppBadge()).catch(()=>{})}
@@ -2068,7 +2120,7 @@ function evCard(e,d){const p=e.p,fr=evFree(e);
   return`<article class="card ev${fr?" fr":""}">${fr?`<span class="ftag" aria-hidden="true">FREE</span>`:""}<div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
   <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),`<button type="button" class="plink" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
   ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
-  <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button></div></div></article>`}
+  <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${evStar(e)}</div></div></article>`}
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
   const isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
   /* an event that has already finished today drops out of the list (its next date shows under Coming up) */
@@ -2326,7 +2378,7 @@ const SOON_DAYS=5,SOON_MAX=6;let SOON_ALL=false,SOON_LATER=false;
 /* a repeating trip counts once: its next date stands for the whole series */
 const tripKey=x=>x.series||x.id,oncePer=l=>{const seen=new Set();return l.filter(x=>{const k=tripKey(x);if(seen.has(k))return false;seen.add(k);return true})};
 /* trips you'd most want to see: yours, then friends', then places on your Want to go list, then everyone else nearby */
-const tripRank=x=>x.host==="You"||x.going.includes("You")?0:frTrip(x)?1:WANT.has((placeOf(x.pid)||{}).n)?2:3;
+const tripRank=x=>x.host==="You"||x.going.includes("You")?0:frTrip(x)?1:isSaved(placeOf(x.pid)||{})?2:3;
 /* trips at one place on one day show as a single row */
 function groupTrips(list){const m=new Map();list.forEach(x=>{const k=x.pid+"|"+x.date;if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return[...m.values()]}
 function groupRow(g){if(g.length===1)return tripRow(g[0],true);const x=g[0],p=placeOf(x.pid),d=parseYmd(x.date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow",n=g.reduce((a,t)=>a+t.n,0),mine=g.some(t=>t.going.includes("You"));
@@ -2520,6 +2572,21 @@ const CHATDRAFT={};let CHATSUB=null,CHATSUBID=null,SENDING=false;
 let BLOCKS=new Set(),BLK_OK=false;const CHATREP=new Set();
 /* New accounts wait 3 days before hosting (the database enforces it; this just explains it early) */
 let HOSTWAIT=null;async function loadHostWait(){HOSTWAIT=null;if(!sb||!ME)return;const{data,error}=await sb.rpc("my_host_wait");if(!error&&data)HOSTWAIT=new Date(data)}
+/* Saved lists with the account (saved_items, update 30). The first time a member signs in on this browser, anything saved here
+   before joins their lists (a favorite wins over Want to go). If this browser last held another member's lists, they're replaced, not mixed in.
+   After that the account is the record and every change is saved both places. Signing out takes the lists off this browser. */
+let SAVED_OK=false;
+async function loadSaved(){if(!sb||!ME)return;const me=ME.id,{data,error}=await inRegion(sb.from("saved_items").select("kind,item,list"));
+  if(!ME||ME.id!==me)return;if(error){SAVED_OK=false;return}SAVED_OK=true;
+  const owner=store.get("fa.saved.owner",null),srv=new Map(data.map(r=>[r.kind+"\n"+(r.kind==="place"?keepName(r.item):r.item),r.list])),up=[];
+  const add=(kind,item,l)=>{const k=kind+"\n"+item,v=srv.get(k);if(v===l||v==="fav")return;srv.set(k,l);up.push(withRegion({kind,item,list:l}))};
+  if(owner===null){WANT.forEach(n=>add("place",n,"want"));FAV.forEach(n=>add("place",n,"fav"));EVS.forEach((l,k)=>add("event",k,l))}
+  if(up.length){const r=await sb.from("saved_items").upsert(up,{onConflict:"user_id,region,kind,item"});if(r.error||!ME||ME.id!==me)return}
+  WANT.clear();FAV.clear();EVS.clear();srv.forEach((l,k)=>{const i=k.indexOf("\n");putLocal(k.slice(0,i),k.slice(i+1),l)});
+  saveWant();store.set("fa.saved.owner",me);render();renderPlanner();renderBell();if(mdlg.open)renderMine()}
+async function pushSaved(kind,item,l){if(!SAVED_OK||!ME)return true;
+  const r=l?await sb.from("saved_items").upsert(withRegion({kind,item,list:l}),{onConflict:"user_id,region,kind,item"}):await inRegion(sb.from("saved_items").delete()).eq("kind",kind).eq("item",item);
+  return!r.error}
 async function loadBlocks(){if(!sb||!ME)return;const me=ME.id,{data,error}=await sb.from("member_blocks").select("blocked_id");
   if(!ME||ME.id!==me)return;BLK_OK=!error;BLOCKS=new Set(BLK_OK?data.map(b=>b.blocked_id):[])}
 async function loadReports(x){if(!ORG||!BLK_OK||!x||!x.chat||!x.chat.length)return;
@@ -3115,11 +3182,11 @@ $("#auBlk").addEventListener("click",async e=>{const b=e.target.closest("[data-u
   BLOCKS.delete(b.dataset.unblock);toast(b.dataset.nm+" is unblocked");renderBlocked();if(TRIP)loadChat(TRIP)});
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
   if(AUTH_READY&&uid===(ME&&ME.id))return;
-  if(!uid){ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();DMREP.clear();MATES=[];TINV={};MYINV=new Map();if(frdlg.open)frdlg.close();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
+  if(!uid){if(store.get("fa.saved.owner",null)){WANT.clear();FAV.clear();EVS.clear();saveWant();store.set("fa.saved.owner",null)}SAVED_OK=false;ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();DMREP.clear();MATES=[];TINV={};MYINV=new Map();if(frdlg.open)frdlg.close();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
   const{data}=await sb.from("profiles").select("display_name").eq("id",uid).maybeSingle();
   ME={id:uid,email:session.user.email,name:data&&data.display_name||"New family",terms:(session.user.user_metadata||{}).terms||""};AUTH_READY=true;renderAuthBtn();
   if(adlg.open)adlg.close();
-  await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait()]);loadNotifs();subNotifs();
+  await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait(),loadSaved()]);loadNotifs();subNotifs();
   const fromG=takeGoogle();if(fromG){sb.auth.updateUser({data:{adult_confirmed:true}}).catch(()=>{});
     if(/^#(trip|friend|chat)=/.test(fromG.hash)&&!location.hash)history.replaceState(null,"",fromG.hash);
     if(ME.name!=="New family")toast("You're signed in")}
@@ -3205,8 +3272,8 @@ function renderSocial(){renderSoon();renderCal()}
    only when the toast ends (or the page closes), so Undo can still take it back. */
 let toastT,toastU=null,LATER=null;
 function flushUndo(){const f=LATER;LATER=null;if(f)f()}
-function toast(m,undo){const t=$("#toast");flushUndo();t.textContent=m;toastU=typeof undo==="function"?undo:null;t.classList.toggle("u",!!toastU);
-  if(toastU){const b=document.createElement("button");b.type="button";b.className="tundo";b.textContent="Undo";b.onclick=()=>{const u=toastU;toastU=null;LATER=null;t.classList.remove("on","u");if(u)u()};t.append(b)}
+function toast(m,undo,label){const t=$("#toast");flushUndo();t.textContent=m;toastU=typeof undo==="function"?undo:null;t.classList.toggle("u",!!toastU);
+  if(toastU){const b=document.createElement("button");b.type="button";b.className="tundo";b.textContent=label||"Undo";b.onclick=()=>{const u=toastU;toastU=null;LATER=null;t.classList.remove("on","u");if(u)u()};t.append(b)}
   t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove("on","u");toastU=null;flushUndo()},toastU?5000:2600)}
 function undoable(m,commit,restore){toast(m,restore);LATER=commit}
 addEventListener("pagehide",flushUndo);
@@ -3363,7 +3430,7 @@ $("#fromIn").addEventListener("blur",()=>setTimeout(closeFrom,120));
 
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-hs],[data-deal],[data-dogf],[data-pgf],[data-pyof],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-want],[data-wantf],[data-rm],[data-clearall],[data-cleartopics]");
+  const el=e.target.closest("[data-hs],[data-deal],[data-dogf],[data-pgf],[data-pyof],[data-favf],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-wantf],[data-rm],[data-clearall],[data-cleartopics]");
   if(!el){const cd=e.target.closest("article.card");if(cd&&!e.target.closest(".det,a,button,input,select,textarea,label")){openCard(cd.id);return}
     if(FOPEN&&!e.target.closest("#sheet,#fbtn,#fbar,.hero,#tour")){FOPEN=false;renderPlanner()}return}
   const d=el.dataset;
@@ -3373,7 +3440,7 @@ document.addEventListener("click",e=>{
   else if(d.pgf){F.pg=!F.pg;render()}
   else if(d.pyof){F.pyo=!F.pyo;render()}
   else if(d.wantf){F.want=!F.want;render()}
-  else if(d.want)toggleWant(d.want);
+  else if(d.favf){F.fav=!F.fav;render()}
   else if(d.rm){removeChip(d.rm);render()}
   else if(d.clearall){const keep={day:F.day,tod:F.tod,s:F.s,e:F.e,sort:F.sort,map:F.map,maxMin:F.maxMin,cost:F.cost};F=Object.assign({},DEF,keep);$("#q").value="";render()}
   else if(d.day){F.day=d.day;if(F.tod==="now"&&d.day!==ymd(today()))setTod("pm");dayChanged();render()}
@@ -3452,14 +3519,22 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-
 const mdlg=$("#mine");
 function renderMine(){
   const trips=upTrips().filter(x=>x.going.includes("You")&&placeOf(x.pid));
-  const want=PLACES.filter(p=>WANT.has(p.n)).sort((a,b)=>a.min-b.min||a.n.localeCompare(b.n));
+  const byDrive=(a,b)=>a.min-b.min||a.n.localeCompare(b.n),want=PLACES.filter(p=>WANT.has(p.n)).sort(byDrive),fav=PLACES.filter(p=>FAV.has(p.n)).sort(byDrive);
+  /* saved events, one row per name and host, soonest first; a finished one shows "No dates coming up" until it's removed or leaves the listings */
+  const evs=l=>{const seen=new Map();EVENTS.forEach(e=>{const k=evKey(e);if(EVS.get(k)!==l)return;const d=evNext(e,today(),180),o=seen.get(k);if(!o||d&&(!o.d||d<o.d))seen.set(k,{e,d})});
+    return[...seen.values()].sort((a,b)=>(a.d?+a.d:9e15)-(b.d?+b.d:9e15))},wantE=evs("want"),favE=evs("fav");
+  const pRow=(p,l)=>`<li><button type="button" class="mt" data-place="${p.id}"><b>${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-unsave="p:${p.id}" aria-label="Remove ${esc(p.n)} from ${l}">Remove</button></li>`;
+  const eRow=({e,d},l)=>`<li><button type="button" class="mt" data-place="${e.p.id}"><b>${esc(e.n)}</b><span>${d?esc(DOWS[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()):"No dates coming up"} · ${esc(e.at)}</span></button><button type="button" class="link rm" data-unsave="e:${e.id}" aria-label="Remove ${esc(e.n)} from ${l}">Remove</button></li>`;
+  const sList=(ps,es,l,none)=>ps.length||es.length?`<ul class="mlist">${ps.map(p=>pRow(p,l)).join("")}${es.map(x=>eRow(x,l)).join("")}</ul>`:`<p class="note" style="margin:0">${none}</p>`;
   $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><span style="display:flex;gap:8px">${ORG&&TEAM_OK?`<button type="button" class="btn" data-team="1">Team notes</button>`:""}<button class="btn" value="ok">Close</button></span></div>
     ${ME?mineCalHTML():""}
     <h4>Trips you're going on (${trips.length})</h4>
     ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in</b> on someone else's trip.</p>`}
-    <h4>Want to go (${want.length})</h4>
-    ${want.length?`<ul class="mlist">${want.map(p=>`<li><button type="button" class="mt" data-place="${p.id}"><b>${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-want="${p.id}" aria-label="Remove ${esc(p.n)} from Want to go">Remove</button></li>`).join("")}</ul>`:`<p class="note" style="margin:0">Nothing saved yet. Tap <b>☆</b> on any place.</p>`}`}
-/* mini calendar: your trips shaded, friends' trips dotted; hover for a preview, tap for the list */
+    <h4>Want to go (${want.length+wantE.length})</h4>
+    ${sList(want,wantE,"Want to go","Nothing saved yet. Tap <b>☆</b> on any place or event.")}
+    <h4>Favorites (${fav.length+favE.length})</h4>
+    ${sList(fav,favE,"Favorites","Tap a saved <b>★</b> and choose Favorite to keep the places you love here.")}
+    ${sb&&!ME?`<p class="note">Saved on this device. <button type="button" class="link" data-signin="1">Sign in</button> to keep your lists on all your devices.</p>`:""}`}
 let MCM=(()=>{const t=today();return new Date(t.getFullYear(),t.getMonth(),1)})(),MSEL=null;
 function mineByDay(){const me={},fr={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
   if(mine)(me[x.date]=me[x.date]||[]).push(x);else if(frTrip(x))(fr[x.date]=fr[x.date]||[]).push(x)});return{me,fr}}
@@ -3510,8 +3585,7 @@ teamDlg.addEventListener("click",async e=>{const t=e.target;
     if(error)return toast(sbError(error,"Couldn't delete that note. Try again."));await loadTeam()}});
 mdlg.addEventListener("click",e=>{if(e.target.closest("[data-team]")){e.preventDefault();openTeam()}});
 /* inside My trips: opening a trip or a place closes the list first; removing a place redraws it */
-mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-place]");if(b)mdlg.close()},true);
-mdlg.addEventListener("click",e=>{if(e.target.closest("[data-want]"))setTimeout(renderMine)});
+mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-place],[data-signin]");if(b)mdlg.close()},true);
 /* phones: the faith symbols sit at the top of the hero (scrolling away) instead of in the sticky header */
 
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
@@ -3555,7 +3629,7 @@ const TOUR=[
   ["#sform","Search for anything","A place, a town, or an idea like playground or horses."],
   ["#mapBtn","See it on a map","Spot what's close to home, or close to where you're already headed."],
   ["[data-deal]","Find family deals","Pick a price (free, or kids $10 or less) up top, then Filters for indoors or out, topics or homeschool programs. Tap Family deals for places with free days, library passes or EBT discounts. Playgrounds shows the ones open when you're going, and Dog-friendly is there if the dog comes too."],
-  ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to your Want to go list. Signed in, you'll hear when someone plans a trip there."],
+  ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to your Want to go list, and tap it again to make it a favorite. Signed in, your lists follow you to every device, and you'll hear when someone plans a trip at a place you've saved."],
   ["#plans","Plan a trip","Pick a place and a time, then keep it to your family or invite friends and other families along. Signing in takes a moment and needs no password."]];
 let TI=-1;
 function tourTarget(sel){if(!sel)return null;let el=$(sel);if(sel==="#plans"&&(!el||!el.offsetParent)){el=$('[data-tabbtn="plans"]');if(!el||!el.offsetParent)el=$("#mineBtn")}return el&&el.offsetParent?el:null}
