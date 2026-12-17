@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WEeSt1v8IoNSt17lSmkRPTEKgJ0stPyP1VUIBzjYw/Y=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7sZYP2PQhiy0vcsiJEwFWOSXWUsIOMh2nvQx/YCUH5k=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="1574f06139">
 <title>Free Afternoons</title>
@@ -70,7 +70,7 @@ a{color:var(--sea2)}
 .mybtn[hidden]{display:none}
 .lbar{display:flex;align-items:center;justify-content:center;gap:10px;padding:7px 14px;background:var(--buoyBg);color:var(--ink);font-size:15px;border-bottom:1px solid var(--line)}
 .lbar[hidden]{display:none}.lbar svg{display:block;color:var(--buoy)}.lbar .link{font-weight:600}.lbar .lx{border:0;background:none;color:var(--mute);font-size:16px;cursor:pointer;padding:4px 6px;margin-inline-start:4px}
-.lrow{display:flex;flex-wrap:wrap;gap:8px}
+.lrow{display:flex;flex-wrap:wrap;gap:8px}.lclose{flex:none;min-width:40px;padding-inline:10px}
 /* small phones, signed in: the header is full, so Language lives in the footer (and the banner) there */
 @media(max-width:400px){.top:has(.notif:not([hidden])) .lbtn{display:none}}
 .lhow{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--soft);font-size:15px;line-height:1.5}.lhow h4{margin:0 0 6px;font-size:16px}.lhow ul{margin:0;padding-inline-start:20px}.lhow li{margin:3px 0}.lhow p{margin:8px 0 0;color:var(--mute);font-size:14px}
@@ -1165,7 +1165,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=7bb269063d"></script>
+<script src="places.js?v=56fc979985"></script>
 <script src="eats.js?v=0a2f157ad7"></script>
 <script src="events.js?v=24cb34e1bf"></script>
 <script src="towns.js?v=af155c8ba3"></script>
@@ -3582,19 +3582,20 @@ const LTXT={
 const LA=(k,extra)=>`lang="${k}" dir="${LTXT[k].rtl?"rtl":"ltr"}" translate="no"${extra||""}`;
 const ldlg=$("#langDlg"),pageTranslated=()=>/translated-(ltr|rtl)/.test(document.documentElement.className);
 let LSEL=store.get("fa.lang",null);if(!LANGS.includes(LSEL))LSEL=null;
-function renderLang(){const k=LSEL||LANGS[0],L=LTXT[k];
-  $("#langBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:20px;margin:0" id="langTitle">Read this site in your language</h3><button class="btn" value="close">Close</button></div>
-    <p class="note" style="margin:8px 0 12px">Your phone or browser can translate this page for free. Pick your language to see how.</p>
-    <div class="lrow">${LANGS.map(c=>`<button type="button" class="chip" data-lang="${c}" aria-pressed="${c===k}" ${LA(c)}>${LTXT[c].nm}</button>`).join("")}</div>
-    <div class="lhow" ${LA(k)}><h4>${L.t}</h4><ul><li>${L.a}</li><li>${L.i}</li><li>${L.c}</li></ul><p>${L.n}</p></div>`}
+/* the phone's first language, when it's one of this site's */
+const LDEV=(()=>{const k=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase().split("-")[0];return LANGS.includes(k)?k:null})();
+/* No English up top: language names in their own scripts, then the chosen one's steps (the phone's language first). */
+function renderLang(){const k=LSEL||LDEV||LANGS[0],L=LTXT[k];
+  $("#langBody").innerHTML=`<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px"><div class="lrow">${LANGS.map(c=>`<button type="button" class="chip" data-lang="${c}" aria-pressed="${c===k}" ${LA(c)}>${LTXT[c].nm}</button>`).join("")}</div><button class="btn lclose" value="close" aria-label="${L.x}" title="${L.x}" ${LA(k)}>✕</button></div>
+    <div class="lhow" ${LA(k)}><h4 id="langTitle">${L.t}</h4><ul><li>${L.a}</li><li>${L.i}</li><li>${L.c}</li></ul><p>${L.n}</p></div>`}
 function openLang(k){if(k)LSEL=k;renderLang();if(ldlg.showModal)ldlg.showModal();else ldlg.setAttribute("open","")}
 $("#langBtn").setAttribute("aria-label","Language: "+LANGS.map(c=>LTXT[c].nm).join(", "));$("#langBtn").title="Language · "+LANGS.map(c=>LTXT[c].nm).join(" · ");
 $("#langBtn").addEventListener("click",()=>openLang());
 document.addEventListener("click",e=>{if(e.target.closest("[data-langopen]")){e.preventDefault();openLang()}});
 ldlg.addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;e.preventDefault();LSEL=b.dataset.lang;store.set("fa.lang",LSEL);renderLang();const n=ldlg.querySelector(`[data-lang="${LSEL}"]`);if(n)n.focus()});
 /* the banner: the phone's first language, when it's one of this site's */
-{const k=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase().split("-")[0],bar=$("#lbar");
-  if(LANGS.includes(k)&&!store.get("fa.lang.hide",false)&&!pageTranslated()){const L=LTXT[k];
+{const k=LDEV,bar=$("#lbar");
+  if(k&&!store.get("fa.lang.hide",false)&&!pageTranslated()){const L=LTXT[k];
     bar.setAttribute("lang",k);bar.dir=L.rtl?"rtl":"ltr";bar.setAttribute("translate","no");
     bar.innerHTML=`<span aria-hidden="true">${$("#langBtn").innerHTML}</span><button type="button" class="link" data-lhow="1">${L.t}</button><button type="button" class="lx" data-lx="1" aria-label="${L.x}">✕</button>`;bar.hidden=false;
     bar.addEventListener("click",e=>{if(e.target.closest("[data-lhow]"))openLang(k);else if(e.target.closest("[data-lx]")){bar.hidden=true;store.set("fa.lang.hide",true)}});
