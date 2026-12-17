@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EA7sTzu3ICOK7BhoOwIOwM/KjG0bMiC9fxhnuyHHs5o=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-65vaj+DpgbhDaWq6JG3XVVZuFc9w1tuBQg3fvaAgQ/c=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="bd20eb7afa">
 <title>Free Afternoons · Central Alberta</title>
@@ -404,7 +404,7 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 /* the star menu */
 .smenu{position:fixed;z-index:60;min-width:170px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.22);padding:5px}
 .smenu button{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;border-radius:8px;padding:9px 10px;font:600 14px Inter,sans-serif;color:var(--ink);cursor:pointer;text-align:left}
-.smenu button:hover,.smenu button:focus-visible{background:var(--soft);outline:none}.smenu .si{width:18px;text-align:center;font-size:16px}
+.smenu button:hover,.smenu button:focus-visible{background:var(--soft);outline:none}.smenu .si{width:18px;text-align:center;font-size:16px}.fsh{width:1.05em;height:1.05em;vertical-align:-.15em;fill:#e2589b}.wstar .fsh{width:24px;height:24px;vertical-align:middle}
 .smenu [data-sl=want] .si{color:var(--buoy)}.smenu [data-sl=fav] .si{color:var(--warn)}.smenu [aria-checked=true]{background:var(--soft)}.smenu [aria-checked=true]::after{content:"✓";margin-left:auto;color:var(--sea2)}
 .smenu [data-sl=""]{color:var(--mute);border-top:1px solid var(--line);border-radius:0 0 8px 8px;margin-top:3px}@media(hover:hover){.wstar:hover{color:var(--buoy)}}
 .card:has(.chead[aria-expanded=true]) .tags{display:none}
@@ -1240,7 +1240,7 @@ const FCOL_DEF={show:false,set:false,topics:true,kind:true,prac:false,also:true}
 let FCOL=FDESK?{}:Object.assign({},FCOL_DEF);
 document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.sec;if(!k)return;FCOL[k]=!e.target.open;
   const h=e.target.querySelector(".picked");if(h&&!FCOL[k])h.remove();else if(FCOL[k])renderSheet()},true);
-/* Saved lists: Want to go (★) and Favourites (♥), for places (by name) and events (by "name @ host"); an item is on one list at a time.
+/* Saved lists: Want to go (★) and Favourites (a pink outline of the region), for places (by name) and events (by "name @ host"); an item is on one list at a time.
    Kept in this browser; signed in, also with the account (saved_items, see loadSaved), so every device has them.
    A merged place's old name moves to the place it joined. */
 const keepName=n=>SAMENAME[n]?(PLACES.find(p=>p.id===SAMENAME[n])||{n}).n:n;
@@ -1652,7 +1652,7 @@ const PAW=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="1
 const TAG=`<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.4 1.4 0 0 1 0 2l-6.7 6.7a1.4 1.4 0 0 1-2 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8.2" cy="8.2" r="1.6" fill="currentColor"/></svg>`;
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
-  if(F.hs)a.push(["hs","Homeschool programs"]);if(F.deal)a.push(["deal","Family deals"]);if(F.dog)a.push(["dog","Dog-friendly"]);if(F.pg)a.push(["pg","Playgrounds"]);if(F.pyo)a.push(["pyo","Pick your own"]);if(F.want)a.push(["want","★ Want to go"]);if(F.fav)a.push(["fav","♥ Favourites"]);
+  if(F.hs)a.push(["hs","Homeschool programs"]);if(F.deal)a.push(["deal","Family deals"]);if(F.dog)a.push(["dog","Dog-friendly"]);if(F.pg)a.push(["pg","Playgrounds"]);if(F.pyo)a.push(["pyo","Pick your own"]);if(F.want)a.push(["want","★ Want to go"]);if(F.fav)a.push(["fav","Favourites",FAVI+" "]);
   if(F.setting!=="any")a.push(["setting",SET.find(c=>c[0]===F.setting)[1]]);
   F.topics.forEach(t=>a.push(["top:"+t,TOPN[t]]));F.types.forEach(t=>a.push(["type:"+t,TYPES[t]]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
   if(!F.incCheck)a.push(["inc","Listed hours only"]);if(F.showSeason)a.push(["season","Incl. out of season"]);
@@ -1671,7 +1671,7 @@ function renderPlanner(){
   const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length;
   $("#fbtnT").innerHTML="Filters"+(nf?`<span class="cnt">${nf} on</span>`:"");
   $("#fbtn").setAttribute("aria-expanded",FOPEN);$("#fbarBtn").setAttribute("aria-expanded",FOPEN&&FFLOAT);
-  $("#achips").innerHTML=ac.map(([k,l])=>`<button type="button" class="ach" data-rm="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join("")+(ac.length>1?`<button type="button" class="clear" data-clearall="1">Clear all</button>`:"");
+  $("#achips").innerHTML=ac.map(([k,l,ico])=>`<button type="button" class="ach" data-rm="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${ico||""}${esc(l)}<span aria-hidden="true">×</span></button>`).join("")+(ac.length>1?`<button type="button" class="clear" data-clearall="1">Clear all</button>`:"");
   if(document.activeElement!==$("#q"))$("#q").value=F.q;
   renderSheet()}
 const nDrop=()=>SHOWN.filter(r=>r.st.k!=="sched").length||SHOWN.length;
@@ -1685,7 +1685,7 @@ function renderSheet(){const s=$("#sheet");
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,TAG,"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PAW,"Dog-friendly",FC.and(dogOK))}${sb('data-pgf="1"',F.pg,SWING,"Playgrounds",FC.and((p,st)=>p.fl.includes("playground")&&st.k!=="closed"&&st.k!=="season"))}${PYN?sb('data-pyof="1"',F.pyo,APPLE,"Pick your own",FC.and(p=>p.fl.includes("pyo"))):""}${sb('data-type="game"',F.types.includes("game"),BALL,"Games &amp; sports",FC.ty("game"))}${sb('data-type="market"',F.types.includes("market"),BASKET,"Markets",FC.ty("market"))}${sb('data-wantf="1"',F.want,"","★ My Want to go list",FC.and(p=>WANT.has(p.n)),"chip")}${sb('data-favf="1"',F.fav,"","♥ My favourites",FC.and(p=>FAV.has(p.n)),"chip")}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.fav+F.types.includes("game")+F.types.includes("market")))}
+    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,TAG,"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PAW,"Dog-friendly",FC.and(dogOK))}${sb('data-pgf="1"',F.pg,SWING,"Playgrounds",FC.and((p,st)=>p.fl.includes("playground")&&st.k!=="closed"&&st.k!=="season"))}${PYN?sb('data-pyof="1"',F.pyo,APPLE,"Pick your own",FC.and(p=>p.fl.includes("pyo"))):""}${sb('data-type="game"',F.types.includes("game"),BALL,"Games &amp; sports",FC.ty("game"))}${sb('data-type="market"',F.types.includes("market"),BASKET,"Markets",FC.ty("market"))}${sb('data-wantf="1"',F.want,"","★ My Want to go list",FC.and(p=>WANT.has(p.n)),"chip")}${sb('data-favf="1"',F.fav,FAVI+" ","My favourites",FC.and(p=>FAV.has(p.n)),"chip")}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.fav+F.types.includes("game")+F.types.includes("market")))}
     ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set",FC.set)}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
     ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type",FC.ty)}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
     ${sec("topics","Educational Topics",`<div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${Object.keys(CORE_T).length?'<span class="chipbr"></span>':""}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
@@ -1808,8 +1808,11 @@ function cardHTML({p,st}){
   const w=savedOf(p);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
   return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
-/* the star: tap ☆ to save to Want to go; tap a saved ★ or ♥ for a small menu (Want to go, Favourite, Remove) */
-const STAR={"":"☆",want:"★",fav:"♥"},SLBL={"":"Save",want:"Want to go",fav:"Favourite"};
+/* the star: tap ☆ to save to Want to go; tap a saved ★ or pink outline for a small menu (Want to go, Favourite, Remove) */
+/* a favourite is a little pink outline of the region (the builds swap in each region's shape) */
+const FAVSHAPE="M13.2 23.0L13.0 22.7L12.8 22.6L12.5 22.2L12.5 21.9L12.4 21.9L12.3 21.8L12.4 21.5L12.4 20.9L12.3 20.3L12.0 19.8L11.7 19.9L11.6 19.5L11.2 19.3L11.3 19.2L11.2 19.1L11.0 18.9L10.8 18.8L10.7 18.5L10.4 18.4L10.4 18.1L10.0 17.7L10.0 17.4L9.6 17.6L9.5 17.2L9.2 16.9L9.1 16.6L8.8 16.7L8.6 16.6L8.5 16.5L8.6 16.2L8.3 16.0L8.2 16.2L8.0 16.3L7.9 15.5L7.7 15.2L7.5 15.2L7.4 14.7L7.1 14.5L7.0 14.7L6.7 14.6L6.6 14.3L6.2 14.2L6.0 14.0L5.9 13.8L6.2 13.7L5.8 13.4L5.9 1.0L18.2 1.0L18.2 23.0Z";
+const FAVI=`<svg class="fsh" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${FAVSHAPE}"/></svg>`;
+const STAR={"":"☆",want:"★",fav:FAVI},SLBL={"":"Save",want:"Want to go",fav:"Favourite"};
 const starTitle=l=>l==="fav"?"One of your favourites. Tap to change.":l==="want"?"On your Want to go list. Tap to change.":"Save to your Want to go list";
 const starBtn=(ref,l,nm,big)=>big?`<button type="button" class="wbtn big${l?" s-"+l:""}" data-star="${ref}" aria-pressed="${!!l}" title="${starTitle(l)}">${STAR[l]} ${SLBL[l]}</button>`
   :`<button type="button" class="wstar${l?" s-"+l:""}" data-star="${ref}" aria-pressed="${!!l}" title="${starTitle(l)}" aria-label="${l?SLBL[l]+": ":"Save "}${esc(nm)}">${STAR[l]}</button>`;
@@ -1837,7 +1840,7 @@ function openStarMenu(b){const r=starRef(b.dataset.star);if(!r)return;const l=li
   if(!m){m=document.createElement("div");m.id="smenu";m.className="smenu";m.setAttribute("role","menu")}
   (b.closest("dialog[open]")||document.body).append(m);SMREF=r;
   m.setAttribute("aria-label",r.name);
-  m.innerHTML=[["want","★","Want to go"],["fav","♥","Favourite"],["","","Remove"]].map(([k,i,t])=>`<button type="button" role="${k?"menuitemradio":"menuitem"}"${k?` aria-checked="${k===l}"`:""} data-sl="${k}"><span class="si" aria-hidden="true">${i}</span>${t}</button>`).join("");
+  m.innerHTML=[["want","★","Want to go"],["fav",FAVI,"Favourite"],["","","Remove"]].map(([k,i,t])=>`<button type="button" role="${k?"menuitemradio":"menuitem"}"${k?` aria-checked="${k===l}"`:""} data-sl="${k}"><span class="si" aria-hidden="true">${i}</span>${t}</button>`).join("");
   m.hidden=false;const a=b.getBoundingClientRect(),w=m.offsetWidth,h=m.offsetHeight;let x=Math.min(Math.max(8,a.right-w),innerWidth-w-8),y=a.bottom+6;if(y+h>innerHeight-8)y=Math.max(8,a.top-h-6);
   m.style.left=x+"px";m.style.top=y+"px";(m.querySelector("[aria-checked=true]")||m.querySelector("button")).focus()}
 function closeStarMenu(back){const m=$("#smenu");if(!m||m.hidden)return;m.hidden=true;const r=SMREF;SMREF=null;if(back&&r){const b=document.querySelector(`[data-star="${r.ref}"]`);if(b)b.focus()}}
