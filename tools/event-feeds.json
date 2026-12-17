@@ -801,19 +801,22 @@
         "type": "jsonld",
         "url": "https://kinnelonlibrary.assabetinteractive.com/calendar/upcoming-events/",
         "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|chess club for adults|meeting room|study room|- rm \\d|rms? \\d|bridge|canasta",
-        "note": "Assabet: event data per event, about a month ahead"
+        "note": "Assabet: event data per event, about a month ahead",
+        "months": 2
       },
       {
         "at": "Ridgewood Public Library",
         "type": "jsonld",
         "url": "https://ridgewoodlibrary.assabetinteractive.com/calendar/upcoming-events/",
-        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|chess club for adults|meeting room|study room|- rm \\d|rms? \\d"
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|chess club for adults|meeting room|study room|- rm \\d|rms? \\d",
+        "months": 2
       },
       {
         "at": "Jefferson Township Public Library",
         "type": "jsonld",
         "url": "https://jeffersonlibrary.assabetinteractive.com/calendar/upcoming-events/",
-        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|chess club for adults|meeting room|study room|- rm \\d|rms? \\d"
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|chess club for adults|meeting room|study room|- rm \\d|rms? \\d",
+        "months": 2
       },
       {
         "at": "Butler Public Library",

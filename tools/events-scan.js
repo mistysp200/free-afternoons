@@ -18,7 +18,8 @@
                     LibCal  https://NAME.libcal.com/ical_subscribe.php?src=p&cid=ID   (ID is in the library's embed/calendar links)
                     LibraryMarket  https://SITE/events/feed/ical   (Drupal; sites like NAME.librarycalendar.com or a library's own domain))
      tribe        site origin; uses /wp-json/tribe/events/v1/events  (WordPress "Events Calendar")
-     jsonld       an events page that embeds schema.org Event data (many Wix, Squarespace and ticketing pages)
+     jsonld       an events page that embeds schema.org Event data (many Wix, Squarespace and ticketing pages);
+                    "months": 2 also reads the next month pages of an Assabet library calendar (/calendar/2027-january/)
      rss          an RSS feed with RSS Event module dates (ev:startdate), as Carbonhouse venue sites offer at /events/rss.
                     Times read as written (they end in Z for UTC); "floating": true reads them as local. ev:type joins the description.
      addevent     a calendar page whose cards carry AddEvent "Add to Calendar" blocks (span.start/.end/.title/.location);
@@ -180,7 +181,16 @@ async function readPrl(f, days) {
   }
   return out;
 }
-async function readJsonld(f, tz) { return jsonldEvents(await getText(f.url, 'text/html'), f.url, tz); }
+// "months": N also reads the next N month pages (Assabet library sites: /calendar/2027-january/), since their upcoming page covers about a week
+async function readJsonld(f, tz) {
+  const urls = [f.url];
+  if (f.months) { const base = f.url.replace(/upcoming-events\/?$/, ''), d = new Date();
+    for (let i = 0; i <= f.months; i++) { const m = new Date(d.getFullYear(), d.getMonth() + i, 1); urls.push(base + m.getFullYear() + '-' + m.toLocaleString('en-US', { month: 'long' }).toLowerCase() + '/'); } }
+  const seen = new Set(), out = [];
+  for (const u of urls) { let h; try { h = await getText(u, 'text/html'); } catch (e) { if (u === f.url) throw e; continue; }
+    for (const e of jsonldEvents(h, u, tz)) { const k = e.n + '|' + e.start; if (!seen.has(k)) { seen.add(k); out.push(e); } } }
+  return out;
+}
 // RSS with the RSS Event module (xmlns:ev): each <item> carries ev:startdate / ev:enddate. Items without dates are skipped.
 const xml = (s) => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#(\d+);/g, (_, c) => String.fromCharCode(+c)).replace(/&amp;/g, '&');
 function rssEvents(txt, f, tz) {
