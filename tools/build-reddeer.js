@@ -31,8 +31,8 @@ const meSrc = fs.readFileSync(path.join(ROOT, "places.js"), "utf8");
 const { n: meN, label: MENP0, nf: meNF, free: MEFREE } = placeCount(meSrc, 100);
 const MENP = MENP0;
 /* and its free count in the tagline's two spots ("1200+ of them free") */
-const ME_FREE = [/(<span class="nplaces">)\d+\+(<\/span> of them free)/g, 2];
-const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\+((?:<\/span>)? places)/g, 5];
+const ME_FREE = [/(<span class="nplaces">)\d+\+(<\/span> of them free)/g, 3];
+const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\+((?:<\/span>)? (?:places|options))/g, 6];
 {
   const f = path.join(ROOT, "index.html"), orig = fs.readFileSync(f, "utf8");
   const hits = (orig.match(ME_COUNT[0]) || []).length;
@@ -101,6 +101,7 @@ rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks
 /* language help: French, plus Tagalog and Spanish, the most common other languages in central Alberta */
 rep('const FAVSHAPE="M6.1 23.0L5.2 21.6L4.7 11.8L6.3 11.1L6.0 10.7L7.2 9.6L8.6 4.8L11.3 1.0L12.0 1.2L12.0 2.1L12.5 2.4L14.8 1.5L16.4 3.0L16.3 9.9L17.6 10.3L17.5 11.9L18.0 12.7L18.6 12.5L19.3 14.3L18.5 15.1L18.1 14.8L17.7 15.3L17.2 15.2L17.2 15.6L16.5 15.6L15.5 16.7L15.2 15.9L14.9 15.9L15.0 16.7L14.2 17.0L14.0 16.4L13.6 16.7L12.7 16.7L12.7 16.0L12.2 16.2L11.9 18.1L11.2 18.7L10.5 18.5L9.2 19.7L8.6 19.6L8.5 19.0L7.7 19.9L7.9 20.5L7.3 20.6Z";', 'const FAVSHAPE="M13.2 23.0L13.0 22.7L12.8 22.6L12.5 22.2L12.5 21.9L12.4 21.9L12.3 21.8L12.4 21.5L12.4 20.9L12.3 20.3L12.0 19.8L11.7 19.9L11.6 19.5L11.2 19.3L11.3 19.2L11.2 19.1L11.0 18.9L10.8 18.8L10.7 18.5L10.4 18.4L10.4 18.1L10.0 17.7L10.0 17.4L9.6 17.6L9.5 17.2L9.2 16.9L9.1 16.6L8.8 16.7L8.6 16.6L8.5 16.5L8.6 16.2L8.3 16.0L8.2 16.2L8.0 16.3L7.9 15.5L7.7 15.2L7.5 15.2L7.4 14.7L7.1 14.5L7.0 14.7L6.7 14.6L6.6 14.3L6.2 14.2L6.0 14.0L5.9 13.8L6.2 13.7L5.8 13.4L5.9 1.0L18.2 1.0L18.2 23.0Z";');
 rep(`const LANGS=["pt","es","so","ar","fr"];`, `const LANGS=["fr","tl","es"];`);
+rep(`<span class="nplaces">${MENP}</span> places, <span class="nplaces">${MEFREE}</span> of them free</p>`, `<span class="nplaces">${NP}</span> places, <span class="nplaces">${NFREE}</span> of them free</p>`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span class="nplaces">${MEFREE}</span> of them free.`, `<span class="nplaces">${NP}</span> places for central Alberta adventures, <span class="nplaces">${NFREE}</span> of them free.`, 2);
 rep(`<h1>Plan your Maine adventures</h1>`, `<h1>Plan your Alberta adventures</h1>`);
 /* the Homeschool programs chip goes last in Show only */
