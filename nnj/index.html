@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6dL/9XKpGGRYsjr3qrp+ZumhzU1q/OJyNrHZdQ6Dzho=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yhyN8X/t3UycDViAjUIlF37UQFJzIX2oCd5+KnXG2I8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="a50c886db8">
 <title>Free Afternoons · North Jersey</title>
@@ -345,9 +345,9 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .cmore{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--sea2);white-space:nowrap}
 .card.flash{outline:3px solid var(--buoy)}
 .card{position:relative}
-/* free places and events: a small corner tag (free for everyone green, kids free gold) */
-.ftag{position:absolute;top:0;left:0;z-index:1;pointer-events:none;font:700 11px/1 Archivo,sans-serif;letter-spacing:.08em;padding:5px 10px 4px;border-radius:0 0 9px 0;background:var(--sea2);color:var(--card)}
-.ftag.kf{background:var(--gold);color:var(--onGold)}
+/* free places and events: a small tinted corner tag (free for everyone in the site colour, kids free gold); the card line then leaves out the cost */
+.ftag{position:absolute;top:0;left:0;z-index:1;pointer-events:none;font:700 11px/1 Archivo,sans-serif;letter-spacing:.08em;padding:5px 10px 4px;border-radius:0 0 9px 0;background:color-mix(in srgb,var(--sea2) 15%,var(--card));color:var(--sea2)}
+.ftag.kf{background:var(--buoyBg);color:var(--buoy)}
 .card.fr .chead{padding-top:27px}.ev.fr{padding-top:29px}
 .card.want{border-color:color-mix(in srgb,var(--buoy) 55%,var(--line))}
 .chead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;border:0;background:transparent;padding:12px 14px 6px;cursor:pointer}
@@ -428,7 +428,6 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .crop{display:flex;align-items:center;gap:10px;margin:2px 0}.crop>span{min-width:92px;font-size:14px}.crop .mo{margin:2px 0;flex:1;max-width:260px}.crop small{color:var(--mute);font-size:12px;white-space:nowrap}
 .crop:last-of-type{margin-bottom:6px}
 .cic{display:inline-flex;gap:5px;vertical-align:-3px;margin-left:8px;color:var(--mute)}.cic .ic{width:15px;height:15px}
-.meta .free{color:var(--sea2)}
 .hsp{background:var(--buoyBg);border-radius:10px;padding:8px 10px}
 .res{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.res ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.res a{font-weight:600}.res a::after{content:" ↗";font-weight:400;opacity:.6}
 .dogs .dsrc{font-size:.85em;color:var(--mute)}.deals ul{display:block}.lpass>summary{cursor:pointer;color:var(--sea2);font-weight:600}.lpass[open]>summary{margin-bottom:4px}.lpass ul{margin:2px 0 6px;padding-left:18px}.lpass small{display:block;color:var(--mute)}.deals li{margin:3px 0}.deals .dsrc{font-weight:400;font-size:.85em;color:var(--mute)}
@@ -493,7 +492,6 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .dayv{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
 .av{width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;font:700 14px Archivo,sans-serif;color:#fff;flex:none}
 .when{font-size:13px;color:var(--mute)}
-.free{color:var(--spruce);font-weight:600}
 .acts2{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
 .ind{font-size:13px;color:var(--spruce);font-weight:600}
 .acts2 .link{font-size:13px}
@@ -1791,7 +1789,7 @@ function cardHTML({p,st}){
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=WANT.has(p.n);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
-  return`<article class="card${w?" want":""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${cost==="Free"||cost==="Kids free"?`<b class="free">${cost}</b>`:esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" want":""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
 function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=!WANT.has(p.n);if(on)WANT.add(p.n);else WANT.delete(p.n);saveWant();
   if(F.want&&!on){render();return}
