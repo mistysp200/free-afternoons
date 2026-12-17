@@ -3,13 +3,14 @@
    Run from the project folder:  node tools/build-help.js   (check.js runs it, after build-legal.js).
    Edit the words in the data files, never in the built pages. Official sources only; every entry keeps the page it was
    checked against (src) and the day (checked). Admission deals are not typed here: they come from places.js `dl`.
-   A seasonal entry takes "until":"YYYY-MM-DD" and is left out of builds after that day (rebuild to clear it).
+   A dated entry takes "until" and/or "from" ("YYYY-MM-DD"). The page shows and hides it on those days by itself, with no rebuild.
    The file's "checked" day covers every entry that has none of its own. Write phone numbers in digits. */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const https = (u, who) => { if (!/^https:\/\/[^\s"<>]+$/.test(u || "")) throw new Error(who + ": needs an https link, got " + u); return esc(u); };
-const today = new Date().toLocaleDateString("en-CA");
+const SCRIPT = `(function(){var n=new Date(),z=function(v){return(v<10?"0":"")+v},t=n.getFullYear()+"-"+z(n.getMonth()+1)+"-"+z(n.getDate());document.querySelectorAll("[data-from],[data-until]").forEach(function(e){var f=e.getAttribute("data-from"),u=e.getAttribute("data-until");e.hidden=!!(f&&t<f||u&&t>u)});document.querySelectorAll("main section").forEach(function(s){if(s.querySelector("details")||s.querySelector(".cards>li:not([hidden])"))return;s.hidden=true;var a=document.querySelector('.jump a[href="#'+s.id+'"]');if(a)a.parentNode.hidden=true})})();`;
+const SHA = require("crypto").createHash("sha256").update(SCRIPT).digest("base64");
 const CATS = { start: "Start here", food: "Food", money: "Money, health and child care", home: "Housing and heat", legal: "Free legal help", kids: "Children's extra needs", safety: "Safety", holiday: "Holiday help", outings: "Free and cheaper outings" };
 const REGIONS = [
   { key: "me", dir: "", place: "Maine", lang: "en" },
@@ -23,12 +24,13 @@ const tel = t => `<span class="tel">${esc(t).replace(/(?<![-\d])(?:(?:1[-. ])?\(
 
 for (const r of REGIONS) {
   const D = JSON.parse(fs.readFileSync(path.join(__dirname, "help-data", r.key + ".json"), "utf8"));
-  const live = D.services.filter(x => (!x.until || x.until >= today)).map(x => ({ checked: D.checked, ...x }));
+  const live = D.services.map(x => ({ checked: D.checked, ...x }));
+  for (const x of live) for (const k of ["from", "until"]) if (x[k] && !/^20\d\d-\d\d-\d\d$/.test(x[k])) throw new Error(`${r.key} help "${x.n}": ${k} must be YYYY-MM-DD`);
   for (const x of live) if (!CATS[x.cat] || !x.n || !x.d || !x.src || !x.checked) throw new Error(`${r.key} help "${x.n}": needs cat, n, d, src and checked`);
   const P = new Function(fs.readFileSync(path.join(ROOT, r.dir, "places.js"), "utf8") + ";return PLACES")().filter(p => !p.same && !p.gone);
   const deals = P.map(p => [p, (p.dl || []).filter(d => BENEFIT.test(d[0]))]).filter(x => x[1].length).sort((a, b) => a[0].n.localeCompare(b[0].n));
   const cats = Object.keys(CATS).filter(c => live.some(x => x.cat === c) || (c === "outings" && deals.length));
-  const card = x => `<li><a class="nm" href="${https(x.url, x.n)}" target="_blank" rel="noopener">${esc(x.n)}</a><p>${esc(x.d)}</p>${x.who ? `<p class="who">${esc(x.who)}</p>` : ""}${x.tel ? tel(x.tel) : ""}</li>`;
+  const card = x => `<li${x.from ? ` data-from="${x.from}" hidden` : ""}${x.until ? ` data-until="${x.until}"` : ""}><a class="nm" href="${https(x.url, x.n)}" target="_blank" rel="noopener">${esc(x.n)}</a><p>${esc(x.d)}</p>${x.who ? `<p class="who">${esc(x.who)}</p>` : ""}${x.tel ? tel(x.tel) : ""}</li>`;
   const dealList = !deals.length ? "" : `<details class="deals"><summary>${deals.length} ${deals.length === 1 ? "place" : "places"} on Free Afternoons with a benefits discount</summary><ul>${deals.map(([p, L]) => `<li><b>${esc(p.n)}</b> <span class="who">${esc(p.t)}</span>${L.map(d => `<p>${/^https:\/\//.test(d[1] || "") ? `<a href="${https(d[1], p.n)}" target="_blank" rel="noopener">${esc(d[0])}</a>` : esc(d[0])}</p>`).join("")}</li>`).join("")}</ul></details>
 <p class="who">For library passes and free days, turn on Family deals under Filters on the <a href="./">main page</a>.</p>`;
   const style = fs.readFileSync(path.join(ROOT, r.dir, "privacy.html"), "utf8").replace(/\r\n/g, "\n").match(/<style>([\s\S]*?)<\/style>/)[1];
@@ -39,7 +41,7 @@ for (const r of REGIONS) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'sha256-${SHA}'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Free help for families · Free Afternoons${r.dir ? " · " + r.place : ""}</title>
 <meta name="description" content="${esc(desc)}">${hidden ? `\n<meta name="robots" content="noindex">` : ""}
@@ -47,6 +49,7 @@ for (const r of REGIONS) {
 <link rel="icon" href="${r.dir ? "icon.png" : "logo.svg"}" type="${r.dir ? "image/png" : "image/svg+xml"}">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>${style}
+[hidden]{display:none!important}
 p{margin:0 0 8px}
 .who{color:var(--mute);font-size:14px}
 .urgent{margin:18px 0}
@@ -81,6 +84,7 @@ ${c === "outings" ? dealList : ""}</section>`).join("\n")}
 <p class="who">Each program decides who qualifies, and rules change, so check with them before you count on it. Free Afternoons isn't connected to these programs and doesn't record what you open here. Something missing or out of date? <a href="./#contact">Tell us</a>.</p>
 </main>
 <footer><a href="./">Back to Free Afternoons</a> · <a href="privacy.html">Privacy</a></footer>
+<script>${SCRIPT}</script>
 </body>
 </html>
 `;

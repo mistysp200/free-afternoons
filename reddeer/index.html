@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NClbhFBWFqvrQhZLOE5PNZWw3L59iTrKccmD96NKZB4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4a1rXJ/HqFcdO0Z28EycYmrwXo+rVqvu7QwsKXSDM4E=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="0cfb237c10">
 <title>Free Afternoons · Central Alberta</title>
@@ -1181,7 +1181,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=781904732e"></script>
+<script src="places.js?v=cf8c8117c3"></script>
 <script src="eats.js?v=47fa3e6a7d"></script>
 <script src="events.js?v=566cca59f5"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
@@ -1204,7 +1204,12 @@ function inRange(spec,mon){const[a,b]=spec.split("-").map(Number);return a<=b?mo
 const inSeason=(p,mon)=>!p.m||p.m==="all"||inRange(p.m,mon);
 function seasonText(p){if(!p.m||p.m==="all")return"Year-round";const[a,b]=p.m.split("-").map(Number);return MN[a-1]+"–"+MN[b-1]}
 function specFor(p,mon){let h=p.h;if(h&&typeof h==="object"){const e=Object.entries(h).find(([k])=>inRange(k,mon));h=e?e[1]:null}return h}
-function hoursOn(p,date){const mon=date.getMonth()+1,dow=date.getDay(),spec=specFor(p,mon);if(spec==null)return{unknown:true};
+/* closed dates (p.cx): ["12-25"] every year, ["2026-12-24","2026-12-26"] just then, a third value when only part is closed. They lapse by themselves. */
+function shutOn(p,date){if(!p.cx)return null;const z=n=>String(n).padStart(2,"0"),md=z(date.getMonth()+1)+"-"+z(date.getDate()),day=date.getFullYear()+"-"+md;
+  for(const[a,b,part]of p.cx){const t=a.length===5?md:day,to=b||a;if(t<a||t>to)continue;const[m,n]=to.slice(-5).split("-").map(Number);
+    return{part,label:part||"Closed "+(to===t?"":"through ")+MN[m-1]+" "+n}}
+  return null}
+function hoursOn(p,date){const shut=shutOn(p,date);if(shut)return shut.part?{unknown:true,shut}:{open:false,shut};const mon=date.getMonth()+1,dow=date.getDay(),spec=specFor(p,mon);if(spec==null)return{unknown:true};
   for(const seg of spec.split(";")){const[ds,ts]=seg.trim().split(" ");if(!dayList(ds).includes(dow))continue;if(!ts)return{open:true,times:null};
     const[a,b]=ts.split("-");return{open:true,times:[a==="dawn"?DAWN[mon-1]:+a,b==="dusk"?DUSK[mon-1]:+b],dawn:a==="dawn",dusk:b==="dusk"}}
   return{open:false}}
@@ -1304,8 +1309,9 @@ function status(p){
   if(anyDay())return{k:"any",label:""};
   const d=parseYmd(F.day),mon=d.getMonth()+1;
   if(!inSeason(p,mon))return{k:"season",label:"Out of season · "+seasonText(p)};
-  if(p.sched)return{k:"sched",label:"By schedule"};
   const h=hoursOn(p,d);
+  if(h.shut)return{k:h.shut.part?"check":"closed",label:h.shut.label};
+  if(p.sched)return{k:"sched",label:"By schedule"};
   if(h.unknown)return{k:"check",label:"Check ahead"};
   if(!h.open)return{k:"closed",label:"Closed "+DN[d.getDay()]};
   if(!h.times)return{k:"likely",label:"Open "+DN[d.getDay()]+", hours unconfirmed"};

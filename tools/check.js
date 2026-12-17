@@ -44,6 +44,10 @@ for (const dir of [".", "reddeer", "nnj"]) {
                  : ok(`${dir}: ${live.size} places, ${W.EVENTS.length} events, all hosts found`);
   const badM = P.filter(p => !p.same && !p.gone && p.m && !/^(all|\d{1,2}-\d{1,2})$/.test(p.m));
   if (badM.length) fail(`${dir}/places.js: months must be "all" or a range: ` + badM.map(p => p.n).join(", "));
+  const okCx = c => { if (!Array.isArray(c) || c.length < 1 || c.length > 3) return false; const [a, b = a] = c;
+    return [a, b].every(s => /^(20\d\d-)?(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(s)) && a.length === b.length && a <= b; };
+  const badCx = P.filter(p => p.cx && !(Array.isArray(p.cx) && p.cx.every(okCx)));
+  if (badCx.length) fail(`${dir}/places.js: closed dates (cx) must be [from, to?, note?]: ` + badCx.map(p => p.n).join(", "));
   try { const F = {}; new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F); ok(`${dir}: ${F.EATS.length} food spots`); }
   catch (e) { fail(`${dir}/eats.js: ` + e.message); }
 }

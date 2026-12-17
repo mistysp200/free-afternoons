@@ -51,7 +51,7 @@ for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"], ["No
       const end = d2 ? new Date(y, MON[(m2 || m1).toLowerCase()], +d2) : new Date(y, MON[m1.toLowerCase()], +d1);
       const ymd = end.toLocaleDateString("en-CA"); if (!latest || ymd > latest) { latest = ymd; shown = m[0].trim(); }
     }
-    if (latest && latest < today) past.push(`  - ${p.n} (p${i}): "${shown}"`);
+    if (latest && latest < today && !p.hy) past.push(`  - ${p.n} (p${i}): "${shown}"`);
     if (/\b(spring|summer|fall|autumn|winter)\s+(20\d\d)\b/i.test(txt)) { const yy = +RegExp.$2; if (yy < y0) past.push(`  - ${p.n} (p${i}): "${RegExp.lastMatch}"`); }
   }
   if (past.length) console.log(`\nPlaces naming a date that has passed: recheck these (${past.length}):\n` + past.join("\n"));

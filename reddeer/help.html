@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'sha256-NqY7oO43oMx1O7iDO6DyWJ24dyrywYFcWKIOuAIofBc='; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Free help for families · Free Afternoons · Central Alberta</title>
 <meta name="description" content="Free help for families in Central Alberta: food, health, housing, heat, legal help and cheaper outings, linked to official sources.">
@@ -29,6 +29,7 @@ li{margin:0 0 10px}
 .box p{margin:0 0 8px}.box p:last-child{margin:0}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:18px max(4vw,18px);text-align:center}
 
+[hidden]{display:none!important}
 p{margin:0 0 8px}
 .who{color:var(--mute);font-size:14px}
 .urgent{margin:18px 0}
@@ -103,7 +104,7 @@ a{overflow-wrap:anywhere}
 <li><a class="nm" href="https://www.alberta.ca/family-violence-find-supports" target="_blank" rel="noopener">Child Abuse Hotline</a><p>If you're worried a child is being hurt or neglected, call.</p><span class="tel"><a href="tel:18003875437">1-800-387-5437</a></span></li></ul>
 </section>
 <section id="holiday"><h2>Holiday help</h2>
-<ul class="cards"><li><a class="nm" href="https://www.theoutreachcentre.org/Program/AdoptAFamily" target="_blank" rel="noopener">Outreach Centre Adopt-a-Family</a><p>Gift cards for families needing extra help, with a focus on single parents. The application is on the page.</p><span class="tel"><a href="tel:4033472480">403-347-2480</a></span></li></ul>
+<ul class="cards"><li data-until="2026-12-24"><a class="nm" href="https://www.theoutreachcentre.org/Program/AdoptAFamily" target="_blank" rel="noopener">Outreach Centre Adopt-a-Family</a><p>Gift cards for families needing extra help, with a focus on single parents. The application is on the page.</p><span class="tel"><a href="tel:4033472480">403-347-2480</a></span></li></ul>
 </section>
 <section id="outings"><h2>Free and cheaper outings</h2>
 <ul class="cards"><li><a class="nm" href="https://www.reddeer.ca/recreation-and-culture/arts-and-culture/arts-classes-and-camps/fee-assistance-program/" target="_blank" rel="noopener">Red Deer Fee Assistance Program</a><p>Helps eligible residents with recreation program fees and drop-in access at City facilities.</p><span class="tel"><a href="tel:4033098411">403-309-8411</a></span></li>
@@ -116,5 +117,6 @@ a{overflow-wrap:anywhere}
 <p class="who">Each program decides who qualifies, and rules change, so check with them before you count on it. Free Afternoons isn't connected to these programs and doesn't record what you open here. Something missing or out of date? <a href="./#contact">Tell us</a>.</p>
 </main>
 <footer><a href="./">Back to Free Afternoons</a> · <a href="privacy.html">Privacy</a></footer>
+<script>(function(){var n=new Date(),z=function(v){return(v<10?"0":"")+v},t=n.getFullYear()+"-"+z(n.getMonth()+1)+"-"+z(n.getDate());document.querySelectorAll("[data-from],[data-until]").forEach(function(e){var f=e.getAttribute("data-from"),u=e.getAttribute("data-until");e.hidden=!!(f&&t<f||u&&t>u)});document.querySelectorAll("main section").forEach(function(s){if(s.querySelector("details")||s.querySelector(".cards>li:not([hidden])"))return;s.hidden=true;var a=document.querySelector('.jump a[href="#'+s.id+'"]');if(a)a.parentNode.hidden=true})})();</script>
 </body>
 </html>

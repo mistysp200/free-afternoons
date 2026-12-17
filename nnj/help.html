@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'sha256-NqY7oO43oMx1O7iDO6DyWJ24dyrywYFcWKIOuAIofBc='; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Free help for families · Free Afternoons · North Jersey</title>
 <meta name="description" content="Free help for families in North Jersey: food, health, housing, heat, legal help and cheaper outings, linked to official sources.">
@@ -30,6 +30,7 @@ li{margin:0 0 10px}
 .box p{margin:0 0 8px}.box p:last-child{margin:0}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:18px max(4vw,18px);text-align:center}
 
+[hidden]{display:none!important}
 p{margin:0 0 8px}
 .who{color:var(--mute);font-size:14px}
 .urgent{margin:18px 0}
@@ -79,7 +80,8 @@ a{overflow-wrap:anywhere}
 <li><a class="nm" href="https://cfanj.org/" target="_blank" rel="noopener">Center for Food Action</a><p>Emergency food, utility help and homelessness prevention for neighbors in a tight spot.</p><p class="who">Bergen and Passaic Counties</p><span class="tel"><a href="tel:2015691804">201-569-1804</a></span></li></ul>
 </section>
 <section id="money"><h2>Money, health and child care</h2>
-<ul class="cards"><li><a class="nm" href="https://njfamilycare.dhs.state.nj.us/" target="_blank" rel="noopener">NJ FamilyCare</a><p>Free or low-cost health coverage for children and many adults. Rules change January 1, 2027; applications sent by December 31, 2026 are reviewed under the older rules.</p><span class="tel"><a href="tel:18007010710">1-800-701-0710</a></span></li>
+<ul class="cards"><li data-until="2026-12-31"><a class="nm" href="https://njfamilycare.dhs.state.nj.us/" target="_blank" rel="noopener">NJ FamilyCare</a><p>Free or low-cost health coverage for children and many adults. Rules change January 1, 2027; applications sent by December 31, 2026 are reviewed under the older rules.</p><span class="tel"><a href="tel:18007010710">1-800-701-0710</a></span></li>
+<li data-from="2027-01-01" hidden><a class="nm" href="https://njfamilycare.dhs.state.nj.us/" target="_blank" rel="noopener">NJ FamilyCare</a><p>Free or low-cost health coverage for children and many adults.</p><span class="tel"><a href="tel:18007010710">1-800-701-0710</a></span></li>
 <li><a class="nm" href="https://www.childcarenj.gov/" target="_blank" rel="noopener">Child Care Assistance Program</a><p>Help paying for child care so parents can work or train.</p></li>
 <li><a class="nm" href="https://headstart.gov/center-locator" target="_blank" rel="noopener">Head Start and Early Head Start</a><p>Free early learning and family support for young children and expectant parents who qualify.</p></li>
 <li><a class="nm" href="https://www.nj.gov/dcf/divisions-offices/dfcp/fsc.shtml" target="_blank" rel="noopener">Family Success Centers</a><p>Friendly neighborhood hubs offering free family activities, parenting support and help finding services.</p></li>
@@ -111,8 +113,8 @@ a{overflow-wrap:anywhere}
 <li><a class="nm" href="https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/" target="_blank" rel="noopener">Family Helpline</a><p>Feeling stretched thin? Trained volunteers listen and point you to parenting support, day or night.</p><span class="tel"><a href="tel:18008435437">1-800-843-5437</a></span></li></ul>
 </section>
 <section id="holiday"><h2>Holiday help</h2>
-<ul class="cards"><li><a class="nm" href="https://www.projectselfsufficiency.org/holiday-toy-drive-sussex-warren-nj" target="_blank" rel="noopener">Season of Hope Toy Shop</a><p>Toys for children and teens through Project Self-Sufficiency in Newton. Registration is required, so call to ask if there is still room.</p><p class="who">Sussex and Warren Counties, and northern Morris</p><span class="tel"><a href="tel:9739403500">973-940-3500</a></span></li>
-<li><a class="nm" href="https://nj211.org/holiday-assistance-programs" target="_blank" rel="noopener">NJ 211 holiday help finder</a><p>Search for gift and holiday meal programs near you, or call the Salvation Army for your local office.</p><span class="tel"><a href="tel:211">211</a>; Salvation Army <a href="tel:18007252769">1-800-725-2769</a></span></li></ul>
+<ul class="cards"><li data-until="2026-12-24"><a class="nm" href="https://www.projectselfsufficiency.org/holiday-toy-drive-sussex-warren-nj" target="_blank" rel="noopener">Season of Hope Toy Shop</a><p>Toys for children and teens through Project Self-Sufficiency in Newton. Registration is required, so call to ask if there is still room.</p><p class="who">Sussex and Warren Counties, and northern Morris</p><span class="tel"><a href="tel:9739403500">973-940-3500</a></span></li>
+<li data-until="2026-12-25"><a class="nm" href="https://nj211.org/holiday-assistance-programs" target="_blank" rel="noopener">NJ 211 holiday help finder</a><p>Search for gift and holiday meal programs near you, or call the Salvation Army for your local office.</p><span class="tel"><a href="tel:211">211</a>; Salvation Army <a href="tel:18007252769">1-800-725-2769</a></span></li></ul>
 </section>
 <section id="outings"><h2>Free and cheaper outings</h2>
 <ul class="cards"><li><a class="nm" href="https://www.nj.gov/state/njsca/discoverypass/" target="_blank" rel="noopener">Families First Discovery Pass</a><p>SNAP, WFNJ and WIC families get free or discounted tickets at many New Jersey arts and history venues.</p></li>
@@ -124,5 +126,6 @@ a{overflow-wrap:anywhere}
 <p class="who">Each program decides who qualifies, and rules change, so check with them before you count on it. Free Afternoons isn't connected to these programs and doesn't record what you open here. Something missing or out of date? <a href="./#contact">Tell us</a>.</p>
 </main>
 <footer><a href="./">Back to Free Afternoons</a> · <a href="privacy.html">Privacy</a></footer>
+<script>(function(){var n=new Date(),z=function(v){return(v<10?"0":"")+v},t=n.getFullYear()+"-"+z(n.getMonth()+1)+"-"+z(n.getDate());document.querySelectorAll("[data-from],[data-until]").forEach(function(e){var f=e.getAttribute("data-from"),u=e.getAttribute("data-until");e.hidden=!!(f&&t<f||u&&t>u)});document.querySelectorAll("main section").forEach(function(s){if(s.querySelector("details")||s.querySelector(".cards>li:not([hidden])"))return;s.hidden=true;var a=document.querySelector('.jump a[href="#'+s.id+'"]');if(a)a.parentNode.hidden=true})})();</script>
 </body>
 </html>
