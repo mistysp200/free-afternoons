@@ -56,6 +56,8 @@ repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--b
 /* ---- words on the page: all families, no homeschool focus ---- */
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`,
   `Trails, ledges, fire towers, lakes and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
+/* language help: the most common languages after English in Bergen and Passaic counties */
+rep(`const LANGS=["pt","es","so","ar","fr"];`, `const LANGS=["es","ko","ar","pl","zh"];`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span class="nplaces">${MEFREE}</span> of them free.`, `<span class="nplaces">${NP}</span> places for North Jersey adventures, <span class="nplaces">${NFREE}</span> of them free.`, 2);
 rep(`<h1>Plan your Maine adventures</h1>`, `<h1>Plan your North Jersey adventures</h1>`);
 rep(`all:"Meet other homeschool families.`, `all:"Meet other families.`);

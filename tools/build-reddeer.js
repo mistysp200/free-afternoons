@@ -98,6 +98,8 @@ repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--b
 /* ---- words on the page ---- */
 rep(`<p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Outline: call ahead<span id="mltrips"></span></p>`);
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`, `Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
+/* language help: French, plus Tagalog and Spanish, the most common other languages in central Alberta */
+rep(`const LANGS=["pt","es","so","ar","fr"];`, `const LANGS=["fr","tl","es"];`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span class="nplaces">${MEFREE}</span> of them free.`, `<span class="nplaces">${NP}</span> places for central Alberta adventures, <span class="nplaces">${NFREE}</span> of them free.`, 2);
 rep(`<h1>Plan your Maine adventures</h1>`, `<h1>Plan your Alberta adventures</h1>`);
 /* the Homeschool programs chip goes last in Show only */

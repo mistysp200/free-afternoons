@@ -6,6 +6,13 @@
 const NOPARK = /^(?!.*\bpark\b)/i;
 module.exports = {
   me: [
+    /* other languages (the language help): same meaning as the English word */
+    ["biblioteca", "Portland", ["Portland Public Library"], 2],
+    ["praia", "Portland", ["Willard Beach"], 3],
+    ["museu", "Portland", ["Portland Museum of Art"], 3],
+    ["مكتبة", "Portland", ["Portland Public Library"], 2],
+    ["bilaash", 0, [], 10, { free: 1 }],
+    ["grátis", 0, [], 10, { free: 1 }],
     ["dogs", 0, [], 10, { flag: "dogs", not: /Morse/ }],
     ["pet friendly", 0, [], 10, { flag: "dogs" }],
     ["skate park", 0, ["Bath Skatepark (indoor)", "Matthew Townsend Parker Memorial Skatepark"], 2, { first: 1 }],
@@ -169,6 +176,9 @@ module.exports = {
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
   nj: [
+    ["도서관", 0, ["Kinnelon Public Library"], 1],
+    ["公园", 0, ["Silas Condict County Park"], 3],
+    ["parque infantil", 0, ["Boonton Avenue Fields Playground"], 3],
     ["dogs", 0, [], 10, { flag: "dogs" }],
     ["zoo", 0, ["Essex County Turtle Back Zoo", "Bergen County Zoo"], 2, { first: 1 }],
     ["turtleback zoo", 0, ["Essex County Turtle Back Zoo"], 1],

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-k5Voa9MIsBTHOndpUNZpD4yHdjVUJUoRovKiQpm/dcw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ja48Rme2hYepNQ1oyMD0xE/7QJ8PC5qmsca+alNNOiw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="a50c886db8">
 <title>Free Afternoons · North Jersey</title>
@@ -68,6 +68,12 @@ a{color:var(--sea2)}
 @media(hover:hover){.mybtn:hover{background:rgba(255,255,255,.16)}}
 .mybtn span{color:#f5c04a}
 .mybtn[hidden]{display:none}
+.lbar{display:flex;align-items:center;justify-content:center;gap:10px;padding:7px 14px;background:var(--buoyBg);color:var(--ink);font-size:15px;border-bottom:1px solid var(--line)}
+.lbar[hidden]{display:none}.lbar svg{display:block;color:var(--buoy)}.lbar .link{font-weight:600}.lbar .lx{border:0;background:none;color:var(--mute);font-size:16px;cursor:pointer;padding:4px 6px;margin-inline-start:4px}
+.lrow{display:flex;flex-wrap:wrap;gap:8px}
+/* small phones, signed in: the header is full, so Language lives in the footer (and the banner) there */
+@media(max-width:400px){.top:has(.notif:not([hidden])) .lbtn{display:none}}
+.lhow{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--soft);font-size:15px;line-height:1.5}.lhow h4{margin:0 0 6px;font-size:16px}.lhow ul{margin:0;padding-inline-start:20px}.lhow li{margin:3px 0}.lhow p{margin:8px 0 0;color:var(--mute);font-size:14px}
 .mybtn svg{width:15px;height:15px;vertical-align:-2px}
 .mlist .mt .who{display:block;font-size:13px;color:var(--mute)}
 .frback{font-size:14px;margin:0 0 2px}
@@ -871,13 +877,15 @@ body.giftopen{overflow:hidden}
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now North Jersey)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../nnj/" aria-current="page"><img src="../nnj/logo.jpg" alt="" width="36" height="24">North Jersey</a><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">450+</span> places for North Jersey adventures, <span class="nplaces">200+</span> of them free.</span></span></div>
+  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now North Jersey)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../nnj/" aria-current="page"><img src="../nnj/logo.jpg" alt="" width="36" height="24">North Jersey</a><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn" translate="no"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">450+</span> places for North Jersey adventures, <span class="nplaces">200+</span> of them free.</span></span></div>
+  <button class="bell lbtn" id="langBtn" type="button" aria-haspopup="dialog" aria-label="Language"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.6 3.7 5.6 3.7 9s-1.3 6.4-3.7 9c-2.4-2.6-3.7-5.6-3.7-9S9.6 5.6 12 3z"/></svg></button>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
   <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
+<div class="lbar" id="lbar" hidden></div>
 
 <section class="hero">
   <div class="hin">
@@ -979,6 +987,7 @@ body.giftopen{overflow:hidden}
     </div>
   </form>
 </dialog>
+<dialog id="langDlg" class="mine" aria-labelledby="langTitle"><form method="dialog" id="langBody"></form></dialog>
 <dialog id="mine" class="mine" aria-labelledby="mineTitle"><form method="dialog" id="mineBody"></form></dialog>
 <dialog id="frd" class="mine" aria-labelledby="frTitle"><form method="dialog" id="frBody"></form></dialog>
 <dialog id="team" class="mine team" aria-labelledby="teamTitle"><div id="teamBody"></div></dialog>
@@ -1208,7 +1217,7 @@ const PLNK=(()=>{
       for(const m of String(t).matchAll(re)){const k=key(m[0]),id=map.get(k);if(!id||seen.has(id))continue;
         if(isShort.has(k)&&!(ll&&pin.has(id)&&mi(ll,pin.get(id))<=15))continue;seen.add(id);out.push({id,at:m.index,s:m[0]})}return out}
     function html(t,self,ll){t=String(t??"");let o="",i=0;
-      for(const m of find(t,self,ll)){o+=E(t.slice(i,m.at))+`<button type="button" class="plink" data-plink="${m.id}">${E(m.s)}</button>`;i=m.at+m.s.length}
+      for(const m of find(t,self,ll)){o+=E(t.slice(i,m.at))+`<button type="button" class="plink" translate="no" data-plink="${m.id}">${E(m.s)}</button>`;i=m.at+m.s.length}
       return o+E(t.slice(i))}
     return{find,html,size:map.size}}
   return{make}})();
@@ -1280,7 +1289,7 @@ function status(p){
    (libary = library). Only when nothing at all matches does it try words that sound alike (skool = school).
    Where a place matches sets its rank: name, then town, then its description, then its labels; drive time comes next. */
 const SRCH=(()=>{
-  const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['’`]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+  const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['’`]/g,"").replace(/[^\p{L}\p{N}]+/gu," ").trim();
   const KEEP=new Set("falls news series species canvas atlas lens".split(" "));
   const IRR={geese:"goose",mice:"mouse",wolves:"wolf",leaves:"leaf",shelves:"shelf",people:"person",feet:"foot",teeth:"tooth",ponies:"pony"};
   const stem=w=>IRR[w]||(w.length<4||KEEP.has(w)||/(ss|us|is)$/.test(w)?w:/ies$/.test(w)&&w.length>4?w.slice(0,-3)+"y":/ie$/.test(w)?w.slice(0,-2)+"y":/(ch|sh|x|z|ss)es$/.test(w)?w.slice(0,-2):/s$/.test(w)?w.slice(0,-1):w);
@@ -1289,16 +1298,16 @@ const SRCH=(()=>{
 disc golf|discgolf|frisbee golf|frisbeegolf|frolf|folf|disk golf
 mini golf|minigolf|miniature golf|mini putt|miniputt|putt putt|puttputt|adventure golf|crazy golf
 skatepark|skate park|skateboard park|skate plaza|skateboarding park|bmx park
-playground|play ground|play area|play structure|tot lot|jungle gym|play equipment|adventure playground|nature playground|natural playground|swings|swing set|swingset|playscape
+playground|play ground|play area|play structure|tot lot|jungle gym|play equipment|adventure playground|nature playground|natural playground|swings|swing set|swingset|playscape|parquinho|parque infantil|aire de jeux|palaruan|plac zabaw|ملعب|놀이터|游乐场
 splash pad|splashpad|spray park|spraypark|spray pad|spraypad|splash park|splashpark|sprayground|spray ground
 swim|swimming|swimmer|go swimming
-pool|swimming pool|swim pool|natatorium
+pool|swimming pool|swim pool|natatorium|piscina|piscine|alberca|languyan|basen|مسبح|수영장|游泳池
 swimming hole|swimminghole|swim hole|swimhole|swimming spot|swim spot|swimming area|swim area
 wading pool|wadingpool|kiddie pool|paddling pool
 sled|sledding|sledging|sledge|sliding|sliding hill|sledding hill|sled hill|toboggan|tobogganing|toboggan hill
 tubing|snow tubing|tube park|tubing hill|snowtubing
-skate|skating|skater|ice skate|ice skating|skating rink|ice rink
-hike|hiking|hiker|go hiking
+skate|skating|skater|ice skate|ice skating|skating rink|ice rink|patinação|patinaje|patinoire|lodowisko|스케이트|滑冰
+hike|hiking|hiker|go hiking|caminhada|caminata|senderismo|randonnée|등산|徒步
 walk|walking|stroll|strolling|ramble
 bike|biking|bicycle|bicycling|bicyclist|cycling|cyclist
 mountain bike|mountain biking|mtb|mountain biker
@@ -1316,11 +1325,13 @@ bowling|bowling alley|candlepin|tenpin|ten pin|five pin|fivepin|5 pin
 trampoline|trampolining|trampoline park|jump park|bounce park
 bounce house|bouncy castle|bouncy house|inflatable|bounce castle
 arcade|video arcade|game room
-zoo|zoological|animal park|wildlife park|game farm|zoo park
+zoo|zoological|animal park|wildlife park|game farm|zoo park|zoológico|동물원|动物园|حديقة الحيوان
 petting zoo|petting farm|farm animal|barnyard|animal farm
-aquarium|aquaria|touch tank|touch pool
-library|public library
-museum|museo
+aquarium|aquaria|touch tank|touch pool|aquário|acuario|akwarium|수족관|水族馆
+park|parque|parc|parke|منتزه|공원|公园
+lake|lago|jezioro|بحيرة|호수|湖
+library|public library|biblioteca|bibliothèque|maktabad|maktabadda|aklatan|biblioteka|مكتبة|도서관|图书馆
+museum|museo|museu|musée|muzeum|متحف|박물관|博物馆
 lighthouse|light house|light station|lightstation
 tide pool|tidepool|tidepooling|tide pooling|rock pool|rockpool
 birding|birdwatching|bird watching|birder|bird watcher|birdwatcher
@@ -1352,9 +1363,9 @@ dog|puppy|pet|dog friendly|pet friendly|dogs allowed|leashed dog
 dog park|dogpark|off leash|offleash|off leash area|dog run|leash free
 picnic|picnicking|picnic area|picnic table|picnic spot|picnic shelter|picnic site|picnic ground
 toddler|preschool|preschooler|pre k|prek|tot|little one|little kid|under 5|under five|young children|early years|early childhood
-storytime|story time|story hour|storyhour|lapsit|lap sit
+storytime|story time|story hour|storyhour|lapsit|lap sit|hora do conto|hora del cuento|heure du conte
 teen|teenager|tween|teenage
-free|no cost|no charge|free admission|admission free|free entry|no fee|gratis
+free|no cost|no charge|free admission|admission free|free entry|no fee|gratis|grátis|gratuito|gratuita|gratuit|gratuite|bilaash|libre|darmowy|bezpłatny|bezplatny|za darmo|مجاني|مجانا|무료|免费
 indoor|indoors|rainy day
 outdoor|outdoors|open air
 history|historic|historical|heritage
@@ -1378,7 +1389,7 @@ sail|sailing|sailboat|sailor
 ferry|ferry ride
 whale watch|whale watching|whalewatch|whale cruise
 waterfall|water fall|falls|cascade
-beach|seashore|beachfront|sandy beach
+beach|seashore|beachfront|sandy beach|praia|playa|plage|xeeb|xeebta|dalampasigan|شاطئ|해변|海滩
 water park|waterpark|aqua park|aquapark
 waterslide|water slide
 escape room|escaperoom|escape game
@@ -1404,8 +1415,8 @@ field trip|fieldtrip|school trip|class trip|school group
 christmas|xmas|x mas|christmastime
 halloween|trick or treat|trunk or treat
 easter|egg hunt|easter egg hunt
-garden|botanical garden|botanic garden|botanical|botanic
-farm|farmstead|working farm
+garden|botanical garden|botanic garden|botanical|botanic|jardim|jardín|jardin|ogród|정원|花园
+farm|farmstead|working farm|fazenda|granja|ferme|bukid|farma|gospodarstwo|مزرعة|농장|农场
 farmers market|farmer market|farmersmarket
 childrens museum|kids museum|children museum|discovery museum
 science center|science centre|discovery center|discovery centre|science museum
@@ -1805,7 +1816,7 @@ function cardHTML({p,st}){
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=savedOf(p);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
-  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 /* the star: tap ☆ to save to Want to go; tap a saved ★ or ♥ for a small menu (Want to go, Favorite, Remove) */
 const STAR={"":"☆",want:"★",fav:"♥"},SLBL={"":"Save",want:"Want to go",fav:"Favorite"};
 const starTitle=l=>l==="fav"?"One of your favorites. Tap to change.":l==="want"?"On your Want to go list. Tap to change.":"Save to your Want to go list";
@@ -1919,7 +1930,7 @@ function noteHTML(x){const un=x.read_at?"":" unread",who=esc(x.actor_name);
   return cancelNote(x)}
 function openBell(){const list=notes(),panel=$("#npanel"),gone=NOTIFS.slice();
   panel.innerHTML=`<h3>Notifications</h3>`+gone.map(noteHTML).join("")+(list.length?list.map(x=>{const p=placeOf(x.pid),d=parseYmd(x.date);
-    return`<button type="button" class="nitem${NSEEN.has(x.id)?"":" unread"}" data-trip="${x.id}"><b>Trip planned at ${esc(p.n)}</b><span class="s">${esc(fmtDay(d))}, ${fmtTT(x)} ${x.host?" · "+esc(x.host):""} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span><span class="why">★ On your Want to go list</span></button>`}).join(""):gone.length?"":(ME?`<p class="nempty">Nothing yet. Tap <b>☆</b> on places you'd like to visit, and you'll see here when someone plans a trip to one.</p>`:`<p class="nempty">Sign in to hear when someone plans a trip to a place you've starred.</p>`));
+    return`<button type="button" class="nitem${NSEEN.has(x.id)?"":" unread"}" data-trip="${x.id}"><b>Trip planned at <span translate="no">${esc(p.n)}</span></b><span class="s">${esc(fmtDay(d))}, ${fmtTT(x)} ${x.host?" · "+esc(x.host):""} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span><span class="why">★ On your Want to go list</span></button>`}).join(""):gone.length?"":(ME?`<p class="nempty">Nothing yet. Tap <b>☆</b> on places you'd like to visit, and you'll see here when someone plans a trip to one.</p>`:`<p class="nempty">Sign in to hear when someone plans a trip to a place you've starred.</p>`));
   if(ME&&PUSHST==="off")panel.insertAdjacentHTML("beforeend",`<p class="nempty"><button type="button" class="link" data-pushon="1">Get these on your phone</button>, even when the site is closed.</p>`);
   else if(ME&&PUSHST==="ios")panel.insertAdjacentHTML("beforeend",`<p class="nempty">To get these on your iPhone, <button type="button" class="link" data-install="1">add Free Afternoons to your home screen</button>, then turn them on in Account.</p>`);
   panel.hidden=false;$("#bell").setAttribute("aria-expanded","true");
@@ -1994,7 +2005,7 @@ function lightUntil(p,d){if((p.s!=="out"&&p.s!=="both")||!p.ll)return"";const t=
 const fmtChk=s=>{const[y,m,d]=s.split("-").map(Number);return MN[m-1]+" "+d+", "+y};
 /* the library pass on a place: a tidy summary that opens to the lending libraries */
 const LPLAB={free:"Free with a library pass",reduced:"Reduced with a library pass",mixed:"Free or reduced with a library pass"};
-const lpName=(n,t)=>{const q=PLACES.find(x=>x.n===n);return(q?`<button type="button" class="plink" data-plink="${q.id}">${esc(n)}</button>`:esc(n))+(t&&!n.includes(t)?" ("+esc(t)+")":"")};
+const lpName=(n,t)=>{const q=PLACES.find(x=>x.n===n);return(q?`<button type="button" class="plink" translate="no" data-plink="${q.id}">${esc(n)}</button>`:esc(n))+(t&&!n.includes(t)?" ("+esc(t)+")":"")};
 function lpHTML(p){const a=p.lp;if(!a)return"";const n=a.libs.length;
   return`<li><details class="lpass"><summary>${LPLAB[a.l]||"Passes to borrow from local libraries"}: ${n} ${n===1?"library lends one":"libraries lend them"}</summary><ul>${a.libs.map(l=>`<li>${lpName(l[0],l[1])}${l[3]?": "+esc(l[3]):""} <a class="dsrc" href="${esc(l[4])}" target="_blank" rel="noopener">pass page</a></li>`).join("")}</ul><small>Each library sets who can borrow and how to reserve, so check its pass page first.</small></details></li>`}
 function lendsHTML(p){const L=(p.lends||[]).slice().sort((x,y)=>(x[0].nm||x[0].at[0]).localeCompare(y[0].nm||y[0].at[0]));if(!L.length)return"";
@@ -2106,7 +2117,7 @@ function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
 const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone))/i.test(e.ct);
 function evCard(e,d){const p=e.p,fr=evFree(e);
   return`<article class="card ev${fr?" fr":""}">${fr?`<span class="ftag" aria-hidden="true">FREE</span>`:""}<div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
-  <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),`<button type="button" class="plink" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
+  <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),`<button type="button" class="plink" translate="no" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
   ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${evStar(e)}</div></div></article>`}
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
@@ -2207,7 +2218,7 @@ function openCard(id,scroll){const c=document.getElementById(id);if(!c)return fa
 /* Small place card, opened from a place named in listing, event or food text ([data-plink], see PLNK). "See full listing"
    goes to the place's own card in the list. Its text links too, so one place can lead to the next. */
 function openMini(id){id=SAMEAS[id]||id;const p=PLACES.find(x=>x.id===id),dl=$("#pmini");if(!p)return;const st=status(p);
-  $("#pmBody").innerHTML=`<div class="pmh"><h3 id="pmT">${esc(p.n)}</h3><button class="pmx" value="x" aria-label="Close">×</button></div>
+  $("#pmBody").innerHTML=`<div class="pmh"><h3 id="pmT" translate="no">${esc(p.n)}</h3><button class="pmx" value="x" aria-label="Close">×</button></div>
   <div class="pmst">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</div>
   <p class="meta">${[esc(p.t),esc(TYPES[p.ty]||""),HOME.unset?"":`<b>${fmtMin(p.min)}</b>`,esc(costLbl(p))].filter(Boolean).join(" · ")}</p>
   ${p.ed?`<p class="pmed">${lk(p.ed,p.id)}</p>`:""}
@@ -2281,7 +2292,7 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   const MK={};const tday=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
   const dot=(r,top)=>{const op=r.st.k==="open"||r.st.k==="any",t=TR[r.p.id];if(!!t!==top)return;
     const o=!t?{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}:t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
-    const tip=`<b>${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${t.me?"You're going "+tday(t.me):"Trip planned "+tday(t.fr)}</span>`:""}<span class="pt-go">${touchDevice()?"Tap":"Click"} for details ›</span>`;
+    const tip=`<b translate="no">${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${t.me?"You're going "+tday(t.me):"Trip planned "+tday(t.fr)}</span>`:""}<span class="pt-go">${touchDevice()?"Tap":"Click"} for details ›</span>`;
     MK[r.p.id]=L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(r.p.id)).addTo(LLAYER)};
   ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll}));
   const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
@@ -2289,7 +2300,7 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   if(!HOME.unset)L.marker(home,{keyboard:false,pane:"homepane",icon:L.divIcon({className:"homepin",html:REGION==="me"?HOMEPIN_PRIDE:HOMEPIN_PLAIN,iconSize:[30,40],iconAnchor:[15,38],tooltipAnchor:[0,-36]})}).bindTooltip(esc(HOME.label),{direction:"top",className:"ptip"}).addTo(LLAYER);
   const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,40],maxZoom:12,animate:false});spreadPins();
   const fo=MFOCUS&&MFOCUS.sig===mfSig()&&PLACES.find(x=>x.id===MFOCUS.id);if(!fo){MFOCUS=null;return}
-  const m=MK[fo.id]||L.circleMarker(fo.ll,{radius:8,color:"#0f1a14",weight:2,fillColor:buoy,fillOpacity:1}).bindTooltip(`<b>${esc(fo.n)}</b><span class="pt-m">${esc(fo.t)}</span>`,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(fo.id)).addTo(LLAYER);
+  const m=MK[fo.id]||L.circleMarker(fo.ll,{radius:8,color:"#0f1a14",weight:2,fillColor:buoy,fillOpacity:1}).bindTooltip(`<b translate="no">${esc(fo.n)}</b><span class="pt-m">${esc(fo.t)}</span>`,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",()=>showPlace(fo.id)).addTo(LLAYER);
   LMAP.setView(fo.ll,14);m.bringToFront();m.openTooltip()}
 $("#mapmsg").addEventListener("click",e=>{if(!e.target.closest("[data-mapretry]"))return;
   if(LSTATE==="ok"){TOK=false;mapMsg("Loading the map…");LTILES.redraw()}else{LSTATE="";drawMap()}});
@@ -2376,7 +2387,7 @@ const joinable=(pid,date)=>upTrips().filter(x=>x.pid===pid&&(!date||x.date===dat
 let OPENN=null,OPENKEY="",OPENL=null;
 const openWhere=()=>HOME.unset?"in North Jersey":"within an hour of "+esc(HOME.label);
 function openRow(t){const pid=PID_BY_NAME[t.place_name],p=placeOf(pid),d=parseYmd(t.trip_date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow";
-  return`<div class="trip"><div class="tm">${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(t.trip_time.slice(0,5))}</span></div><div><button class="link" type="button" data-place="${pid}">${esc(p.n)}</button><div class="sub">${t.going} going · ${agesText(t.ages)}</div></div></div>`}
+  return`<div class="trip"><div class="tm">${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(t.trip_time.slice(0,5))}</span></div><div><button class="link" type="button" data-place="${pid}" translate="no">${esc(p.n)}</button><div class="sub">${t.going} going · ${agesText(t.ages)}</div></div></div>`}
 function openCountText(){
   if(OPENL){const l=OPENL.filter(t=>placeOf(PID_BY_NAME[t.place_name]));
     if(!l.length)return`<p class="pempty">No open trips ${openWhere()} in the next two weeks yet. Sign in to plan one, and other families can join you.</p>`;
@@ -2765,7 +2776,7 @@ function renderFriends(){if(!frdlg.open)return;const box=$("#frBody"),qf=documen
     box.innerHTML=head(esc(f.name),"Friends")+(sd?`<p class="frnote" style="margin-top:2px">Friends since ${MN[sd.getMonth()]} ${sd.getFullYear()}</p>`:"")+
       (DM_OK?`<div class="frhead"><button type="button" class="btn sea" data-dmview="${id}">${un?"New message · Read":"Message"}</button></div>`:"")+
       `<h4>Invite them</h4><div class="frchips">${mine.map(x=>{const st=stat(x),p=placeOf(x.pid);return`<button type="button" class="chip" data-invone="${x.id}"${st?" disabled":""}>${esc(p.n.split(" ").slice(0,3).join(" "))} · ${esc(shortDay(parseYmd(x.date)))}${st?" · "+st:""}</button>`}).join("")}<button type="button" class="chip add" data-planwith="${id}">+ Plan a new trip</button></div>`+
-      `<h4>Their upcoming trips you can see</h4>`+(list.length?`<ul class="mlist">${list.map(x=>{const p=placeOf(x.pid),me=x.going.includes("You");return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${esc(p.t)}</span><span class="who">${x.hostId===id?"They're hosting":x.host?"Hosted by "+esc(x.host):"They're going"} · ${x.n} going${me?" · you're in":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">Nothing coming up. Plan something and invite them.</p>`)+
+      `<h4>Their upcoming trips you can see</h4>`+(list.length?`<ul class="mlist">${list.map(x=>{const p=placeOf(x.pid),me=x.going.includes("You");return`<li><button type="button" class="mt" data-trip="${x.id}"><b translate="no">${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${esc(p.t)}</span><span class="who">${x.hostId===id?"They're hosting":x.host?"Hosted by "+esc(x.host):"They're going"} · ${x.n} going${me?" · you're in":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">Nothing coming up. Plan something and invite them.</p>`)+
       `<details class="frmore" id="frMore1"><summary>More</summary>`+
       (GR_OK?`<h4>Groups</h4>${GR.length?`<div class="frchips">${GR.map(g=>{const on=g.members.includes(id);return`<button type="button" class="chip${on?" on":""}" data-grtog="${g.id}" aria-pressed="${on}">${on?"✓ ":""}${esc(g.name)}</button>`}).join("")}</div><p class="frnote">Tap a group to add them or take them out. Only you see your groups.</p>`:`<p class="frnote">No groups yet. <button type="button" class="link" data-grview="new">Start one</button></p>`}`:"")+
       `<div class="frfoot" style="margin-top:14px"><span class="note" style="margin:0">They aren't told if you remove them.</span><button type="button" class="link" data-frrm="${id}">Remove friend</button></div></details>`;
@@ -2777,7 +2788,7 @@ function renderFriends(){if(!frdlg.open)return;const box=$("#frBody"),qf=documen
       <label class="grnm">${g?"Name":"Name it"} <input id="grName" maxlength="40" value="${esc(g?g.name:"")}" placeholder="Tuesday hikers, cousins…" autocomplete="off"></label>
       <h4 id="grN">Who's in${g?" · "+n:""}</h4>${all.length?`<div class="checks grchecks">${all.map(x=>`<label><input type="checkbox" value="${x.id}"${on.has(x.id)?" checked":""}> ${esc(x.name)}</label>`).join("")}</div>`:`<p class="note">Add some friends first, then group them here.</p>`}
       <p class="frnote" style="margin-top:6px">Someone missing? <button type="button" class="link" data-frlink="1">Invite someone new</button> with your friend link. Once you're friends, add them here.</p>`+
-      (g?`<h4>Trips they're going on</h4>${gt.length?`<ul class="mlist">${gt.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None right now.</p>`}
+      (g?`<h4>Trips they're going on</h4>${gt.length?`<ul class="mlist">${gt.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b translate="no">${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None right now.</p>`}
         <p style="margin:12px 0 0"><button type="button" class="btn pri" data-planwith="g${g.id}">Plan a trip with ${esc(g.name)}</button></p>
         <div class="frfoot" style="margin-top:14px"><span></span><button type="button" class="link" data-grdel="${g.id}">Delete group</button></div>`
        :`<div class="frfoot"><span></span><button type="button" class="btn sm sea" data-grsave="new">Save group</button></div>`);return}
@@ -3271,7 +3282,7 @@ function setTab(t){document.body.dataset.tab=t;syncTabs();if(t==="places"&&F.map
 
 /* ---------- plan dialog ---------- */
 const dlg=$("#plan");
-$("#plPlace").innerHTML='<option value="">Choose a place…</option>'+PLACES.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<option value="${p.id}">${esc(p.n)} (${esc(p.t)})</option>`).join("");
+$("#plPlace").innerHTML='<option value="">Choose a place…</option>'+PLACES.slice().sort((a,b)=>a.n.localeCompare(b.n)).map(p=>`<option value="${p.id}" translate="no">${esc(p.n)} (${esc(p.t)})</option>`).join("");
 /* ---------- repeating trips: each date is its own trip, tied by series_id; the host's visits add dates as old ones pass ---------- */
 const ORD=["1st","2nd","3rd","4th","last"],REP_AHEAD={weekly:8,biweekly:6,monthly:6};
 const nthOf=d=>Math.min(5,Math.ceil(d.getDate()/7));
@@ -3500,9 +3511,81 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
+/* ---------- Language help: phones and browsers translate the page for free, so the site shows how, in each of its
+   common languages (LANGS, set per site by the build), instead of loading a translation service. Place names, towns
+   and the wordmark are marked translate="no" so they stay as they are on signs and maps. The banner shows once for a
+   phone set to one of these languages, until it's closed or the page is translated. ---------- */
+const LANGS=["es","ko","ar","pl","zh"];
+const LTXT={
+  pt:{nm:"Português",t:"Ver este site em português",how:"Como fazer",x:"Fechar",
+    a:"Android (Chrome): toque em ⋮, no canto superior direito, e depois em Traduzir.",
+    i:"iPhone (Safari): toque no botão à esquerda da barra de endereço e depois em Traduzir.",
+    c:"Computador: clique com o botão direito na página e escolha Traduzir.",
+    n:"Os nomes dos lugares ficam em inglês, para você encontrá-los em placas e mapas."},
+  es:{nm:"Español",t:"Ver este sitio en español",how:"Cómo",x:"Cerrar",
+    a:"Android (Chrome): toca ⋮ arriba a la derecha y luego Traducir.",
+    i:"iPhone (Safari): toca el botón a la izquierda de la barra de direcciones y luego Traducir.",
+    c:"Computadora: haz clic derecho en la página y elige Traducir.",
+    n:"Los nombres de los lugares quedan en inglés para que los encuentres en letreros y mapas."},
+  so:{nm:"Soomaali",t:"Boggan ku akhri af-Soomaali",how:"Sidee",x:"Xir",
+    a:"Android (Chrome): taabo ⋮ geeska sare ee midigta, kadibna taabo Translate.",
+    i:"iPhone: boggan ku fur app-ka Chrome, taabo ⋯, kadibna taabo Translate.",
+    c:"Kombiyuutar: bogga midig ka guji, kadibna dooro Translate.",
+    n:"Magacyada meelaha Ingiriisi ayay ku qoran yihiin, si aad uga heshid calaamadaha iyo khariidadaha."},
+  ar:{nm:"العربية",t:"اعرض هذا الموقع بالعربية",how:"الطريقة",x:"إغلاق",rtl:1,
+    a:"أندرويد (كروم): اضغط على ⋮ في أعلى الشاشة، ثم اختر «ترجمة».",
+    i:"آيفون (سفاري): اضغط على الزر الموجود بجانب شريط العنوان، ثم اختر «ترجمة».",
+    c:"الكمبيوتر: انقر بزر الفأرة الأيمن على الصفحة، ثم اختر «ترجمة».",
+    n:"تبقى أسماء الأماكن باللغة الإنجليزية لتتمكن من العثور عليها على اللافتات والخرائط."},
+  fr:{nm:"Français",t:"Voir ce site en français",how:"Comment faire",x:"Fermer",
+    a:"Android (Chrome) : touchez ⋮ en haut à droite, puis Traduire.",
+    i:"iPhone (Safari) : touchez le bouton à gauche de la barre d’adresse, puis Traduire.",
+    c:"Ordinateur : faites un clic droit sur la page, puis choisissez Traduire.",
+    n:"Les noms des lieux restent en anglais, pour que vous les trouviez sur les panneaux et les cartes."},
+  tl:{nm:"Tagalog",t:"Basahin ang site na ito sa Tagalog",how:"Paano",x:"Isara",
+    a:"Android (Chrome): i-tap ang ⋮ sa kanang itaas, tapos i-tap ang Isalin (Translate).",
+    i:"iPhone: buksan ang page na ito sa Chrome app, i-tap ang ⋯, tapos i-tap ang Isalin (Translate).",
+    c:"Computer: i-right-click ang page, tapos piliin ang Isalin (Translate).",
+    n:"Nananatiling nasa Ingles ang mga pangalan ng lugar para makita mo ang mga ito sa mga karatula at mapa."},
+  ko:{nm:"한국어",t:"이 사이트를 한국어로 보기",how:"방법",x:"닫기",
+    a:"Android(Chrome): 오른쪽 위의 ⋮를 누른 다음 번역을 누르세요.",
+    i:"iPhone(Safari): 주소창 왼쪽의 버튼을 누른 다음 번역을 누르세요.",
+    c:"컴퓨터: 페이지에서 마우스 오른쪽 버튼을 클릭한 다음 번역을 선택하세요.",
+    n:"장소 이름은 표지판과 지도에서 찾을 수 있도록 영어로 그대로 표시됩니다."},
+  pl:{nm:"Polski",t:"Zobacz tę stronę po polsku",how:"Jak to zrobić",x:"Zamknij",
+    a:"Android (Chrome): dotknij ⋮ w prawym górnym rogu, a potem Przetłumacz.",
+    i:"iPhone (Safari): dotknij przycisku po lewej stronie paska adresu, a potem Przetłumacz.",
+    c:"Komputer: kliknij stronę prawym przyciskiem myszy i wybierz Przetłumacz.",
+    n:"Nazwy miejsc pozostają po angielsku, aby łatwo było je znaleźć na znakach i mapach."},
+  zh:{nm:"中文",t:"用中文浏览本网站",how:"方法",x:"关闭",
+    a:"Android（Chrome）：点按右上角的 ⋮，然后点按“翻译”。",
+    i:"iPhone（Safari）：点按地址栏左侧的按钮，然后点按“翻译”。",
+    c:"电脑：在页面上点击鼠标右键，然后选择“翻译”。",
+    n:"地点名称保留英文，方便您在路标和地图上找到。"}};
+const LA=(k,extra)=>`lang="${k}" dir="${LTXT[k].rtl?"rtl":"ltr"}" translate="no"${extra||""}`;
+const ldlg=$("#langDlg"),pageTranslated=()=>/translated-(ltr|rtl)/.test(document.documentElement.className);
+let LSEL=store.get("fa.lang",null);if(!LANGS.includes(LSEL))LSEL=null;
+function renderLang(){const k=LSEL||LANGS[0],L=LTXT[k];
+  $("#langBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:20px;margin:0" id="langTitle">Read this site in your language</h3><button class="btn" value="close">Close</button></div>
+    <p class="note" style="margin:8px 0 12px">Your phone or browser can translate this page for free. Pick your language to see how.</p>
+    <div class="lrow">${LANGS.map(c=>`<button type="button" class="chip" data-lang="${c}" aria-pressed="${c===k}" ${LA(c)}>${LTXT[c].nm}</button>`).join("")}</div>
+    <div class="lhow" ${LA(k)}><h4>${L.t}</h4><ul><li>${L.a}</li><li>${L.i}</li><li>${L.c}</li></ul><p>${L.n}</p></div>`}
+function openLang(k){if(k)LSEL=k;renderLang();if(ldlg.showModal)ldlg.showModal();else ldlg.setAttribute("open","")}
+$("#langBtn").setAttribute("aria-label","Language: "+LANGS.map(c=>LTXT[c].nm).join(", "));$("#langBtn").title="Language · "+LANGS.map(c=>LTXT[c].nm).join(" · ");
+$("#langBtn").addEventListener("click",()=>openLang());
+document.addEventListener("click",e=>{if(e.target.closest("[data-langopen]")){e.preventDefault();openLang()}});
+ldlg.addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;e.preventDefault();LSEL=b.dataset.lang;store.set("fa.lang",LSEL);renderLang();const n=ldlg.querySelector(`[data-lang="${LSEL}"]`);if(n)n.focus()});
+/* the banner: the phone's first language, when it's one of this site's */
+{const k=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase().split("-")[0],bar=$("#lbar");
+  if(LANGS.includes(k)&&!store.get("fa.lang.hide",false)&&!pageTranslated()){const L=LTXT[k];
+    bar.setAttribute("lang",k);bar.dir=L.rtl?"rtl":"ltr";bar.setAttribute("translate","no");
+    bar.innerHTML=`<span aria-hidden="true">${$("#langBtn").innerHTML}</span><button type="button" class="link" data-lhow="1">${L.t}</button><button type="button" class="lx" data-lx="1" aria-label="${L.x}">✕</button>`;bar.hidden=false;
+    bar.addEventListener("click",e=>{if(e.target.closest("[data-lhow]"))openLang(k);else if(e.target.closest("[data-lx]")){bar.hidden=true;store.set("fa.lang.hide",true)}});
+    new MutationObserver(()=>{if(pageTranslated())bar.hidden=true}).observe(document.documentElement,{attributes:true,attributeFilter:["class"]})}}
+
 /* ---------- My trips: the trips you're going on, and your Want to go list ---------- */
 const mdlg=$("#mine");
 function renderMine(){
@@ -3511,13 +3594,13 @@ function renderMine(){
   /* saved events, one row per name and host, soonest first; a finished one shows "No dates coming up" until it's removed or leaves the listings */
   const evs=l=>{const seen=new Map();EVENTS.forEach(e=>{const k=evKey(e);if(EVS.get(k)!==l)return;const d=evNext(e,today(),180),o=seen.get(k);if(!o||d&&(!o.d||d<o.d))seen.set(k,{e,d})});
     return[...seen.values()].sort((a,b)=>(a.d?+a.d:9e15)-(b.d?+b.d:9e15))},wantE=evs("want"),favE=evs("fav");
-  const pRow=(p,l)=>`<li><button type="button" class="mt" data-place="${p.id}"><b>${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-unsave="p:${p.id}" aria-label="Remove ${esc(p.n)} from ${l}">Remove</button></li>`;
+  const pRow=(p,l)=>`<li><button type="button" class="mt" data-place="${p.id}"><b translate="no">${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-unsave="p:${p.id}" aria-label="Remove ${esc(p.n)} from ${l}">Remove</button></li>`;
   const eRow=({e,d},l)=>`<li><button type="button" class="mt" data-place="${e.p.id}"><b>${esc(e.n)}</b><span>${d?esc(DOWS[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()):"No dates coming up"} · ${esc(e.at)}</span></button><button type="button" class="link rm" data-unsave="e:${e.id}" aria-label="Remove ${esc(e.n)} from ${l}">Remove</button></li>`;
   const sList=(ps,es,l,none)=>ps.length||es.length?`<ul class="mlist">${ps.map(p=>pRow(p,l)).join("")}${es.map(x=>eRow(x,l)).join("")}</ul>`:`<p class="note" style="margin:0">${none}</p>`;
   $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><span style="display:flex;gap:8px">${ORG&&TEAM_OK?`<button type="button" class="btn" data-team="1">Team notes</button>`:""}<button class="btn" value="ok">Close</button></span></div>
     ${ME?mineCalHTML():""}
     <h4>Trips you're going on (${trips.length})</h4>
-    ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b>${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in</b> on someone else's trip.</p>`}
+    ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b translate="no">${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in</b> on someone else's trip.</p>`}
     <h4>Want to go (${want.length+wantE.length})</h4>
     ${sList(want,wantE,"Want to go","Nothing saved yet. Tap <b>☆</b> on any place or event.")}
     <h4>Favorites (${fav.length+favE.length})</h4>
