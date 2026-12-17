@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nJHBXRo0XE3/Q7+JFd43BPCm4z6eNCWI3ScAaqvWG6Y=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TcSQ1maWaKCNsX5XeIgFBX9CescockzzXfz0QWuUO54=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="5055a06db1">
 <title>Free Afternoons · North Jersey</title>
@@ -269,7 +269,10 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 @media(hover:hover){.fsec>summary:hover h3{color:var(--sea2)}}
 .fsec .picked{font-weight:500;font-size:14px;color:var(--buoy)}
 .fsec .row{display:flex;flex-wrap:wrap;gap:6px}
-.chipbr{flex-basis:100%;height:0}
+.fset{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:0 0 16px}.fsetl{font-weight:700;font-size:15px}
+.seg{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.seg .chip{margin:0}.seg .chip:not([aria-pressed=true]){border-color:transparent;background:none}
+.fsub{font-size:13px;font-weight:600;color:var(--muted);margin:10px 0 6px}
 .fsec.wide{grid-column:1/-1}
 .sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
 .sfoot .btn{margin-left:auto}
@@ -1618,8 +1621,6 @@ function passes(p,st,wide){
   if(F.deal&&!hasDeal(p))return false;
   if(F.dog&&!dogOK(p))return false;
   /* Playgrounds: only ones open on the chosen day and time, even in a search (a school playground is closed on a school-day morning) */
-  if(F.pyo&&!p.fl.includes("pyo"))return false;
-  if(F.pg&&(!p.fl.includes("playground")||st.k==="closed"||st.k==="season"))return false;
   if((F.want||F.fav)&&!(F.want&&WANT.has(p.n)||F.fav&&FAV.has(p.n)))return false;
   if(F.q&&!SRCH.places(F.q,PLACES,TOP).has(p))return false;
   if(!HOME.unset&&F.maxMin<ANYMIN&&p.min>F.maxMin&&!(F.q&&F.maxMin===DEF.maxMin))return false;
@@ -1627,7 +1628,7 @@ function passes(p,st,wide){
   if(F.cost==="kids10"&&!(p.kc!=null&&p.kc<=10))return false;
   if(F.setting!=="any"&&p.s!==F.setting&&p.s!=="both")return false;
   if(F.topics.length&&!F.topics.some(t=>p.tp.includes(t)||(p.cs||[]).includes(t)))return false;
-  if(F.types.length&&!F.types.includes(p.ty))return false;
+  if(F.types.length&&!F.types.some(t=>tyIs(t,p,st)))return false;
   if(F.prac.length&&!F.prac.every(k=>p.fl.includes(k)))return false;
   if(st.k==="closed"&&!F.q&&!wide&&!F.showClosed)return false;
   if(st.k==="season"&&!F.showSeason&&!F.q)return false;
@@ -1638,6 +1639,9 @@ function passes(p,st,wide){
 const COST=[["any","Any price"],["free","Free"],["kids10","Kids $10 or less"]];
 const SET=[["any","Either"],["in","Indoors"],["out","Outdoors"]];
 /* cnt (optional): a choice that would show no places is left out, unless it is already on */
+/* a "kind" is a place type, or Playgrounds / Pick your own (flags, not types), all picked as either-or */
+const tyIs=(t,p,st)=>t==="pg"?p.fl.includes("playground")&&!(st&&(st.k==="closed"||st.k==="season")):t==="pyo"?p.fl.includes("pyo"):p.ty===t;
+const tyName=t=>t==="pg"?"Playgrounds":t==="pyo"?"Pick your own":TYPES[t];
 const chips=(arr,isOn,attr,cnt)=>arr.filter(([v])=>!cnt||isOn(v)||cnt(v)).map(([v,l])=>`<button type="button" class="chip${PICS.has(v)?" gm":""}" data-${attr}="${v}" aria-pressed="${isOn(v)}">${PIC(v)}${esc(l)}</button>`).join("");
 function wxIcon(c){const sun='<circle cx="16" cy="14" r="6" fill="#ffc94a"/>',cloud='<path d="M9 23h14a5 5 0 0 0 0-10 7 7 0 0 0-13 2 4 4 0 0 0-1 8z" fill="#dfe8ee" stroke="#8aa3b3" stroke-width=".8"/>';
   const rain='<path d="M11 26l-1 3M16 26l-1 3M21 26l-1 3" stroke="#4aa8e8" stroke-width="2" stroke-linecap="round"/>',snow='<g fill="#9fc7e6"><circle cx="11" cy="28" r="1.6"/><circle cx="16" cy="29" r="1.6"/><circle cx="21" cy="28" r="1.6"/></g>';
@@ -1676,15 +1680,15 @@ function facets(){const all=STALL,cur=all.filter(r=>passes(r.p,r.st));
   const off=(k,v)=>{const was=F[k];F[k]=v;const l=all.filter(r=>passes(r.p,r.st));F[k]=was;return l};
   const noTy=F.types.length?off("types",[]):cur,noTop=F.topics.length?off("topics",[]):cur,noSet=F.setting!=="any"?off("setting","any"):cur;
   const n=(l,f)=>{let c=0;for(const r of l)if(f(r.p,r.st))c++;return c};
-  return{and:f=>n(cur,f),ty:t=>n(noTy,p=>p.ty===t),top:t=>n(noTop,p=>p.tp.includes(t)||(p.cs||[]).includes(t)),set:v=>v==="any"||n(noSet,p=>p.s===v||p.s==="both")}}
+  return{and:f=>n(cur,f),ty:t=>n(noTy,(p,st)=>tyIs(t,p,st)),top:t=>n(noTop,p=>p.tp.includes(t)||(p.cs||[]).includes(t)),set:v=>v==="any"||n(noSet,p=>p.s===v||p.s==="both")}}
 /* painted pictures on the filter chips (Microsoft Fluent Emoji, MIT; img/chips, 64px WebP), keyed by the chip value */
 const PICS=new Set(["ag","animals","art","arts","beach","bot","camp","civ","comp","deal","dog","early","eco","ela","eng","farm","fine","game","geo","geog","group","hist","historic","hlth","in","ind","lesson","library","libs","lit","marine","market","math","mest","museum","out","pe","perf","pg","phys","play","pyo","rec","sci","skate","soc","space","swim","trail","volunteer","want"]);
 const PIC=k=>PICS.has(k)?`<img class="cpic" src="/img/chips/${k}.webp" alt="" width="22" height="22" loading="lazy" decoding="async">`:"";
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
-  if(F.hs)a.push(["hs","Classes and programs"]);if(F.deal)a.push(["deal","Family deals",PIC("deal")]);if(F.dog)a.push(["dog","Dog-friendly",PIC("dog")]);if(F.pg)a.push(["pg","Playgrounds",PIC("pg")]);if(F.pyo)a.push(["pyo","Pick your own",PIC("pyo")]);if(F.want)a.push(["want","Want to go",PIC("want")]);if(F.fav)a.push(["fav","Favorites",FAVI+" "]);
+  if(F.hs)a.push(["hs","Classes and programs"]);if(F.deal)a.push(["deal","Family deals",PIC("deal")]);if(F.dog)a.push(["dog","Dog-friendly",PIC("dog")]);if(F.want)a.push(["want","Want to go",PIC("want")]);if(F.fav)a.push(["fav","Favorites",FAVI+" "]);
   if(F.setting!=="any")a.push(["setting",SET.find(c=>c[0]===F.setting)[1],PIC(F.setting)]);
-  F.topics.forEach(t=>a.push(["top:"+t,TOPN[t],PIC(t)]));F.types.forEach(t=>a.push(["type:"+t,TYPES[t],PIC(t)]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
+  F.topics.forEach(t=>a.push(["top:"+t,TOPN[t],PIC(t)]));F.types.forEach(t=>a.push(["type:"+t,tyName(t),PIC(t)]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
   if(!F.incCheck)a.push(["inc","Listed hours only"]);if(F.showSeason)a.push(["season","Incl. out of season"]);
   if(F.q)a.push(["q","“"+F.q+"”"]);return a}
 function removeChip(k){const[a,b]=k.split(":");
@@ -1714,11 +1718,11 @@ function renderSheet(){const s=$("#sheet");
   const sec=(k,title,body,picked,wide,extra="")=>`<details class="fsec${wide?" wide":""}" data-sec="${k}"${FCOL[k]?"":" open"}><summary><h3>${title}${picked&&FCOL[k]?` <span class="picked">· ${esc(picked)}</span>`:""}${extra}</h3></summary>${body}</details>`;
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
+  <div class="fset"><span class="fsetl" id="fsetl">Indoors or out</span><div class="seg" role="group" aria-labelledby="fsetl">${chips(SET,v=>F.setting===v,"set",FC.set)}</div></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-pgf="1"',F.pg,PIC("pg"),"Playgrounds",FC.and((p,st)=>p.fl.includes("playground")&&st.k!=="closed"&&st.k!=="season"))}${PYN?sb('data-pyof="1"',F.pyo,PIC("pyo"),"Pick your own",FC.and(p=>p.fl.includes("pyo"))):""}${sb('data-type="game"',F.types.includes("game"),PIC("game"),"Games &amp; sports",FC.ty("game"))}${sb('data-type="market"',F.types.includes("market"),PIC("market"),"Markets",FC.ty("market"))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favorites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.pg+F.pyo+F.want+F.fav+F.types.includes("game")+F.types.includes("market")))}
-    ${sec("set","Indoors or out",`<div class="row">${chips(SET,v=>F.setting===v,"set",FC.set)}</div>`,F.setting!=="any"?(SET.find(c=>c[0]===F.setting)||[,""])[1]:"")}
-    ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES),v=>F.types.includes(v),"type",FC.ty)}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
-    ${sec("topics","Educational Topics",`<div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${Object.keys(CORE_T).length?'<span class="chipbr"></span>':""}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
+    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favorites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.want+F.fav),true)}
+    ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES).flatMap(e=>e[0]==="play"?[e,["pg","Playgrounds"]]:e[0]==="farm"&&PYN?[e,["pyo","Pick your own"]]:[e]),v=>F.types.includes(v),"type",FC.ty)}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
+    ${sec("topics","Educational Topics",(Object.keys(CORE_T).length>2?`<h4 class="fsub">School subjects</h4><div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}</div><h4 class="fsub">More topics</h4>`:"")+`<div class="row">${Object.keys(CORE_T).length>2?"":chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
     ${sec("prac","Amenities",`<div class="checks">${Object.entries(PRAC).filter(([k])=>F.prac.includes(k)||FC.and(p=>p.fl.includes(k))).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
     ${sec("also","Also show",`<div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div>`,[F.incCheck?"":"hiding places with no listed hours",F.showSeason?"showing out-of-season places":""].filter(Boolean).join(", "))}
   </div>`}
@@ -2169,7 +2173,7 @@ const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):"";
 const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
 /* games (pro and college teams) show only under the Games & sports chip, or when searched for by name */
 function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
-  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length?!F.types.includes(e.p.ty):e.p.ty==="game"&&!F.q)return false;return true}
+  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length?!F.types.some(t=>tyIs(t,e.p)):e.p.ty==="game"&&!F.q)return false;return true}
 /* plainly free events only: "Free", "Free admission", "Free; drop-in"; not "Free with admission", "Free for members", "Free before 5 pm" */
 const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone))/i.test(e.ct);
 function evCard(e,d){const p=e.p,fr=evFree(e);
@@ -3537,8 +3541,6 @@ document.addEventListener("click",e=>{
   if(d.hs){F.hs=!F.hs;render()}
   else if(d.deal){F.deal=!F.deal;render()}
   else if(d.dogf){F.dog=!F.dog;render()}
-  else if(d.pgf){F.pg=!F.pg;render()}
-  else if(d.pyof){F.pyo=!F.pyo;render()}
   else if(d.wantf){F.want=!F.want;render()}
   else if(d.favf){F.fav=!F.fav;render()}
   else if(d.rm){removeChip(d.rm);render()}
