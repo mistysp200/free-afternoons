@@ -3,9 +3,12 @@
 The open listing shows one "Did you know?" fact, rotating every two weeks (field `dy`, see CLAUDE.md). This is the house voice for them. Read it before writing any.
 
 ## What goes in
+- **The bar (the owner's words): related, interesting, pertinent, family-friendly, often quirky and fun.** If it reads like a plaque or an annual report, find the odd detail or cut it.
 - **Facts, never advice.** How to visit, when to go and what to bring belong in Local tip (`tip`) or Heads up (`hu`). "Cross to the island at low tide" is a tip. "The island was a summer camp for 60 years" is a fact.
 - **Named for someone? Say who.** Any place named after a person gets a one-line "who was this" fact, as long as a source actually says who they were. If nobody knows, skip it. Never guess.
-- **Otherwise only when it's genuinely interesting.** A playground with no story gets no facts and no box. Quality over count.
+- **Otherwise only when it's genuinely interesting.** Quality over count.
+- **The place doesn't need a story of its own.** A cool fact about what's there works too: strawberries at a pick-your-own farm, beavers on a pond trail, the physics of a sled on a sledding hill. Think expansively, from anything in the listing, even a word in its name. A library can take any wonderful fact about almost anything, since there's a book on it. Sideways is good: a weird Barnum & Bailey fact for a traveling circus, a dog breed at a dog park, the Zamboni at a rink. The listing or the place's own page has to show the thing is really there (never guess a species), and the fact is worded about the thing, so it never claims something about this place. A place's own story comes first.
+- **No repeats, ever.** One fact belongs to one listing, across all three sites. If a subject runs out, research more facts. A reworded twin of another fact is a repeat.
 - **2 to 4 facts a place** where there's material. One is fine.
 
 ## The voice
@@ -22,7 +25,7 @@ The open listing shows one "Did you know?" fact, rotating every two weeks (field
 ## Sources
 - **Always our own words.** Never copy or closely echo a source's phrasing, and never quote it. Quote marks only around names (a poem title, a nickname).
 - Each fact keeps one source link: `["The fact.","https://source"]`.
-- Good sources: the place's own site, state and federal agencies (parks, NOAA, USGS, NPS, Parks Canada), land trusts, town and county pages, historical societies, museums, universities.
+- Good sources: the place's own site, state and federal agencies (parks, NOAA, USGS, NPS, Parks Canada), land trusts, town and county pages, historical societies, museums, universities. For facts about what's there: extension services, science agencies, natural history and science museums, national libraries, a sport's governing body.
 - Wikipedia only to find leads. Confirm the fact on a source above and link that one.
 - maine.gov blocks scripted fetches but loads in a real browser.
 

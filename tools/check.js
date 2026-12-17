@@ -52,6 +52,14 @@ for (const dir of [".", "reddeer", "nnj"]) {
   catch (e) { fail(`${dir}/eats.js: ` + e.message); }
 }
 
+/* "Did you know?": no repeats. One fact belongs to one listing, across all three sites (tools/did-you-know.md). */
+{ const seen = new Map(), twice = [];
+  for (const dir of [".", "reddeer", "nnj"]) for (const p of new Function(fs.readFileSync(`${dir}/places.js`, "utf8") + ";return PLACES")()) {
+    if (p.same || p.gone || !p.dy) continue;
+    for (const [text] of p.dy) { const k = text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      if (seen.has(k)) twice.push(`${seen.get(k)} and ${p.n}`); else seen.set(k, p.n); } }
+  if (twice.length) fail("Did you know facts must not repeat: " + twice.slice(0, 8).join("; ")); else ok(`Did you know: ${seen.size} facts, no repeats`); }
+
 /* gap warnings (tools/gaps-log.md); they never block All clear. `node tools/check.js --gaps` lists them.
    (a) pins with under 4 decimals (read from the source text, so 44.1230 counts as 4); (a2) pins far from their town
    (b) places named in listing, event or food text (3+ word names ending in a kind of place, or ALLOW) with no listing of
