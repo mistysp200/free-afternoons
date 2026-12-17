@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CWeTkMKm870Cx1KhcUOSO//Myj0f3bp3lZiI/LOoQtE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6dL/9XKpGGRYsjr3qrp+ZumhzU1q/OJyNrHZdQ6Dzho=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="a50c886db8">
 <title>Free Afternoons · North Jersey</title>
@@ -344,6 +344,11 @@ body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=event
 .card:not(:has(.chead[aria-expanded=true])){cursor:pointer;transition:border-color .15s}@media(hover:hover){.card:not(:has(.chead[aria-expanded=true])):hover{border-color:color-mix(in srgb,var(--sea2) 55%,var(--line))}}
 .cmore{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--sea2);white-space:nowrap}
 .card.flash{outline:3px solid var(--buoy)}
+.card{position:relative}
+/* free places and events: a small corner tag (free for everyone green, kids free gold) */
+.ftag{position:absolute;top:0;left:0;z-index:1;pointer-events:none;font:700 11px/1 Archivo,sans-serif;letter-spacing:.08em;padding:5px 10px 4px;border-radius:0 0 9px 0;background:var(--sea2);color:var(--card)}
+.ftag.kf{background:var(--gold);color:var(--onGold)}
+.card.fr .chead{padding-top:27px}.ev.fr{padding-top:29px}
 .card.want{border-color:color-mix(in srgb,var(--buoy) 55%,var(--line))}
 .chead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;border:0;background:transparent;padding:12px 14px 6px;cursor:pointer}
 .chead h3{font-size:18px}
@@ -859,7 +864,7 @@ body.giftopen{overflow:hidden}
 </head>
 <body data-tab="places">
 <header class="top">
-  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now North Jersey)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../nnj/" aria-current="page"><img src="../nnj/logo.jpg" alt="" width="36" height="24">North Jersey</a><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">450+</span> places for North Jersey adventures.</span></span></div>
+  <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now North Jersey)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../nnj/" aria-current="page"><img src="../nnj/logo.jpg" alt="" width="36" height="24">North Jersey</a><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">450+</span> places for North Jersey adventures, <span class="nplaces">200+</span> of them free.</span></span></div>
   <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
   <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
@@ -869,7 +874,7 @@ body.giftopen{overflow:hidden}
 
 <section class="hero">
   <div class="hin">
-    <div class="htext"><div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">450+</span> places for North Jersey adventures.</p></div>
+    <div class="htext"><div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">450+</span> places for North Jersey adventures, <span class="nplaces">200+</span> of them free.</p></div>
     <h1>Plan your North Jersey adventures</h1>
     <p class="hsub">We've checked the hours, the prices and the parking situation.</p></div>
     <div class="from"><label for="fromIn" class="floc" title="My location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="sr">My location</span></label>
@@ -1785,7 +1790,8 @@ function cardHTML({p,st}){
   const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=WANT.has(p.n);
-  return`<article class="card${w?" want":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${cost==="Free"||cost==="Kids free"?`<b class="free">${cost}</b>`:esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
+  return`<article class="card${w?" want":""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3>${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta">${esc(p.t)}${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`} · ${cost==="Free"||cost==="Kids free"?`<b class="free">${cost}</b>`:esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 const wantBtn=(p,big)=>{const w=WANT.has(p.n);return big?`<button type="button" class="wbtn big" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}">${w?"★ Want to go":"☆ Want to go"}</button>`:`<button type="button" class="wstar" data-want="${p.id}" aria-pressed="${w}" title="${w?"On your Want to go list. Click to remove it.":"Add to your Want to go list, to keep it handy for planning"}" aria-label="Want to go: ${esc(p.n)}">${w?"★":"☆"}</button>`};
 function toggleWant(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const on=!WANT.has(p.n);if(on)WANT.add(p.n);else WANT.delete(p.n);saveWant();
   if(F.want&&!on){render();return}
@@ -2046,8 +2052,10 @@ const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
 /* games (pro and college teams) show only under the Games & sports chip, or when searched for by name */
 function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
   if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length?!F.types.includes(e.p.ty):e.p.ty==="game"&&!F.q)return false;return true}
-function evCard(e,d){const p=e.p;
-  return`<article class="card ev"><div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
+/* plainly free events only: "Free", "Free admission", "Free; drop-in"; not "Free with admission", "Free for members", "Free before 5 pm" */
+const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone))/i.test(e.ct);
+function evCard(e,d){const p=e.p,fr=evFree(e);
+  return`<article class="card ev${fr?" fr":""}">${fr?`<span class="ftag" aria-hidden="true">FREE</span>`:""}<div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
   <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),`<button type="button" class="plink" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
   ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?"Ages "+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button></div></div></article>`}

@@ -23,20 +23,24 @@ const RD = {
 };
 
 const placesSrc =fs.readFileSync(path.join(ROOT, "reddeer/places.js"), "utf8");
-const { n: nPlaces, label: NP0 } = placeCount(placesSrc, 50);
+const { n: nPlaces, label: NP0, free: NFREE } = placeCount(placesSrc, 50);
 const NP = NP0; /* one counting rule for every site: tools/build-lib.js placeCount (live places, rounded down: Maine 100, others 50) */
 
 /* Maine's place count ("500+") in the page's five spots follows places.js, rounded down to the hundred */
 const meSrc = fs.readFileSync(path.join(ROOT, "places.js"), "utf8");
-const { n: meN, label: MENP0 } = placeCount(meSrc, 100);
+const { n: meN, label: MENP0, nf: meNF, free: MEFREE } = placeCount(meSrc, 100);
 const MENP = MENP0;
+/* and its free count in the tagline's two spots ("1200+ of them free") */
+const ME_FREE = [/(<span class="nplaces">)\d+\+(<\/span> of them free)/g, 2];
 const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\+((?:<\/span>)? places)/g, 5];
 {
   const f = path.join(ROOT, "index.html"), orig = fs.readFileSync(f, "utf8");
   const hits = (orig.match(ME_COUNT[0]) || []).length;
   if (hits !== ME_COUNT[1]) throw new Error(`index.html: expected ${ME_COUNT[1]} Maine place counts, found ${hits}`);
-  const was = orig.replace(ME_COUNT[0], `$1${MENP}$2`);
-  if (was !== orig) console.log(`index.html: Maine place count set to ${MENP} (${meN} places)`);
+  const fh = (orig.match(ME_FREE[0]) || []).length;
+  if (fh !== ME_FREE[1]) throw new Error(`index.html: expected ${ME_FREE[1]} Maine free counts, found ${fh}`);
+  const was = orig.replace(ME_COUNT[0], `$1${MENP}$2`).replace(ME_FREE[0], `$1${MEFREE}$2`);
+  if (was !== orig) console.log(`index.html: Maine counts set to ${MENP} (${meN} places), ${MEFREE} free (${meNF})`);
   const now = setCsp(was, "index.html");
   if (now !== orig) fs.writeFileSync(f, now);
   if (now !== was) console.log("index.html: script fingerprint refreshed");
@@ -94,7 +98,7 @@ repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--b
 /* ---- words on the page ---- */
 rep(`<p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Outline: call ahead<span id="mltrips"></span></p>`);
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`, `Trails, riverbanks, lake ice and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
-rep(`<span class="nplaces">${MENP}</span> places for Maine adventures.`, `<span class="nplaces">${NP}</span> places for central Alberta adventures.`, 2);
+rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span class="nplaces">${MEFREE}</span> of them free.`, `<span class="nplaces">${NP}</span> places for central Alberta adventures, <span class="nplaces">${NFREE}</span> of them free.`, 2);
 rep(`<h1>Plan your Maine adventures</h1>`, `<h1>Plan your Alberta adventures</h1>`);
 /* the Homeschool programs chip goes last in Show only */
 rep(`const HSLAST=false;`, `const HSLAST=true;`);

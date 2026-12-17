@@ -28,8 +28,10 @@ function switcherHTML(here, list) {
 
 /* count of live places in a places.js source, rounded down to `step`, as "300+" */
 function placeCount(src, step) {
-  const n = new Function(src + ";return PLACES.filter(p=>!p.same&&!p.gone).length")();
-  return { n, label: Math.floor(n / step) * step + "+" };
+  const L = new Function(src + ";return PLACES.filter(p=>!p.same&&!p.gone)")(), n = L.length;
+  /* free for everyone (kid and adult cost both 0), for the tagline's "1200+ of them free" */
+  const nf = L.filter(p => p.kc === 0 && p.ac === 0).length;
+  return { n, label: Math.floor(n / step) * step + "+", nf, free: Math.floor(nf / step) * step + "+" };
 }
 
 /* exact-count replacement on a string held in a box ({s}) */
