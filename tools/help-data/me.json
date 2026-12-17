@@ -1,0 +1,310 @@
+{
+ "checked": "2026-12-17",
+ "urgent": [
+  [
+   "Emergency",
+   "911"
+  ],
+  [
+   "Crisis or thoughts of suicide, call or text",
+   "988"
+  ],
+  [
+   "Food, shelter or anything else",
+   "211"
+  ],
+  [
+   "Not safe at home",
+   "1-866-834-4357"
+  ],
+  [
+   "Worried about a child",
+   "1-800-452-1999"
+  ]
+ ],
+ "services": [
+  {
+   "cat": "start",
+   "n": "211 Maine",
+   "d": "Not sure where to begin? Dial 211 or text your ZIP code to 898-211 for free, confidential help, day or night.",
+   "tel": "211",
+   "url": "https://211maine.org/",
+   "src": "https://211maine.org/"
+  },
+  {
+   "cat": "start",
+   "n": "My Maine Connection",
+   "d": "The state's online doorway for applying for food, cash and health coverage benefits.",
+   "tel": "1-855-797-4357",
+   "url": "https://www.mymaineconnection.gov/",
+   "src": "https://www.mymaineconnection.gov/"
+  },
+  {
+   "cat": "start",
+   "n": "Community Action Agencies",
+   "d": "Your county's local agency can help with heating, weatherization and other family needs.",
+   "who": "Every county has one",
+   "url": "https://mecap.org/find-help/",
+   "src": "https://www.mecap.org/network/"
+  },
+  {
+   "cat": "food",
+   "n": "SNAP (Food Supplement)",
+   "d": "Monthly help buying groceries, loaded onto a card you use like a debit card.",
+   "url": "https://www.maine.gov/dhhs/ofi/programs-services/food-supplement",
+   "src": "https://www.maine.gov/dhhs/ofi/programs-services/food-supplement",
+   "tel": "1-855-797-4357"
+  },
+  {
+   "cat": "food",
+   "n": "WIC",
+   "d": "Healthy food, breastfeeding support and nutrition help during pregnancy and for young children.",
+   "who": "Pregnant and new parents, young children",
+   "tel": "1-800-437-9300",
+   "url": "https://www.maine.gov/dhhs/mecdc/healthy-living/wic/apply-and-get-started",
+   "src": "https://www.maine.gov/dhhs/mecdc/healthy-living/wic/apply-and-get-started"
+  },
+  {
+   "cat": "food",
+   "n": "SUN Bucks",
+   "d": "A summer grocery benefit for school-age children. Most eligible families are enrolled automatically.",
+   "url": "https://www.maine.gov/dhhs/ofi/programs-services/food-supplement/sun_bucks",
+   "src": "https://www.maine.gov/dhhs/ofi/programs-services/food-supplement/sun_bucks"
+  },
+  {
+   "cat": "food",
+   "n": "School and summer meals",
+   "d": "Eligible students get breakfast and lunch at no cost, and some districts run summer meals. Ask your school.",
+   "url": "https://www.fullplates.org/",
+   "src": "https://legislature.maine.gov/statutes/20-A/title20-Asec6602.html"
+  },
+  {
+   "cat": "food",
+   "n": "Food pantry finder",
+   "d": "Search Good Shepherd Food Bank's map for pantries near you, then call ahead for hours.",
+   "url": "https://www.gsfb.org/get-help/food-map/",
+   "src": "https://www.gsfb.org/get-help/food-map/"
+  },
+  {
+   "cat": "food",
+   "n": "Maine Harvest Bucks",
+   "d": "Shop for local food with SNAP at participating markets and farms and earn bonus dollars for more.",
+   "who": "SNAP households",
+   "url": "https://www.maineharvestbucks.org/",
+   "src": "https://www.maineharvestbucks.org/"
+  },
+  {
+   "cat": "money",
+   "n": "TANF cash assistance",
+   "d": "Temporary cash help for families with children while you get back on your feet.",
+   "url": "https://www.maine.gov/dhhs/ofi/programs-services/tanf",
+   "src": "https://www.maine.gov/dhhs/ofi/programs-services/tanf",
+   "tel": "1-855-797-4357"
+  },
+  {
+   "cat": "money",
+   "n": "MaineCare for children",
+   "d": "Free health coverage for children and young people under 21 who qualify.",
+   "url": "https://www.maine.gov/dhhs/oms/mainecare-options/children",
+   "src": "https://www.maine.gov/dhhs/oms/mainecare-options/children"
+  },
+  {
+   "cat": "money",
+   "n": "General Assistance",
+   "d": "Your town office can help with necessities like food, rent, heat and medicine when money runs out.",
+   "who": "Apply at your town office",
+   "url": "https://www.ptla.org/general-assistance-maine",
+   "src": "https://www.ptla.org/general-assistance-maine"
+  },
+  {
+   "cat": "money",
+   "n": "Child Care Affordability Program",
+   "d": "Help paying for child care while you work, study or train.",
+   "url": "https://www.maine.gov/dhhs/ocfs/support-for-families/child-care/paying-for-child-care",
+   "src": "https://www.maine.gov/dhhs/ocfs/support-for-families/child-care/paying-for-child-care",
+   "tel": "1-877-680-5866"
+  },
+  {
+   "cat": "money",
+   "n": "CA$H Maine free tax help",
+   "d": "IRS-certified volunteers prepare your taxes free and can help you claim credits you have earned.",
+   "url": "https://www.cashmaine.org/",
+   "src": "https://www.cashmaine.org/"
+  },
+  {
+   "cat": "money",
+   "n": "Maine Families home visiting",
+   "d": "Free home visits with a trained family visitor while you are expecting or caring for a new baby.",
+   "who": "Expecting and new parents",
+   "url": "https://mainefamilies.org/",
+   "src": "https://mainefamilies.org/"
+  },
+  {
+   "cat": "money",
+   "n": "Head Start and Early Head Start",
+   "d": "Free early learning and family support for eligible young children, from pregnancy to school age.",
+   "url": "https://headstart.gov/center-locator",
+   "src": "https://headstart.gov/center-locator"
+  },
+  {
+   "cat": "home",
+   "n": "Housing Choice Vouchers",
+   "d": "Rent help paid straight to your landlord for income-eligible households. Waits can apply.",
+   "tel": "(866) 357-4853",
+   "url": "https://www.mainehousing.org/programs-services/rental/rentaldetail/housing-choice-vouchers",
+   "src": "https://www.mainehousing.org/programs-services/rental"
+  },
+  {
+   "cat": "home",
+   "n": "Emergency shelter",
+   "d": "Find shelters in every county, or dial 2-1-1 if you need a place to stay tonight.",
+   "tel": "211",
+   "url": "https://www.mainehousing.org/programs-services/homeless/emergency-shelters",
+   "src": "https://www.mainehousing.org/programs-services/homeless/emergency-shelters"
+  },
+  {
+   "cat": "home",
+   "n": "HEAP heating help",
+   "d": "Help paying heating costs for eligible homeowners and renters. Apply early through your local agency.",
+   "tel": "(877) 544-3271",
+   "url": "https://www.mainehousing.org/programs-services/energy/energydetails/home-energy-assistance-program",
+   "src": "https://www.mainehousing.org/programs-services/energy/energydetails/home-energy-assistance-program"
+  },
+  {
+   "cat": "home",
+   "n": "Emergency fuel help (ECIP)",
+   "d": "Running very low on heating fuel? Crisis help is available after you apply for HEAP.",
+   "who": "Through your Community Action Agency; no online applications",
+   "url": "https://www.mainehousing.org/programs-services/energy/energydetails/home-energy-assistance-program",
+   "src": "https://www.mainehousing.org/programs-services/energy/energydetails/home-energy-assistance-program"
+  },
+  {
+   "cat": "home",
+   "n": "Electric bill help (LIAP)",
+   "d": "A credit on your electric bill for eligible households, usually requested with your HEAP application.",
+   "tel": "(877) 544-3271",
+   "url": "https://www.mainehousing.org/programs-services/energy/energydetails/low-income-assistance-plan",
+   "src": "https://www.mainehousing.org/programs-services/energy/energydetails/low-income-assistance-plan"
+  },
+  {
+   "cat": "home",
+   "n": "Weatherization",
+   "d": "A free home energy assessment and approved improvements to make eligible homes warmer and cheaper to heat.",
+   "url": "https://www.mainehousing.org/programs-services/energy/energydetails/weatherization",
+   "src": "https://www.mainehousing.org/programs-services/energy/energydetails/weatherization"
+  },
+  {
+   "cat": "legal",
+   "n": "Pine Tree Legal Assistance",
+   "d": "Free civil legal help and plain-language guides on housing, benefits, family safety and more.",
+   "tel": "207-942-8322",
+   "url": "https://www.ptla.org/",
+   "src": "https://www.ptla.org/contact-us"
+  },
+  {
+   "cat": "legal",
+   "n": "Immigrant Legal Advocacy Project (ILAP)",
+   "d": "Statewide immigration legal help for Mainers and their families.",
+   "tel": "(207) 780-1593",
+   "url": "https://ilapmaine.org/",
+   "src": "https://ilapmaine.org/"
+  },
+  {
+   "cat": "legal",
+   "n": "Maine Volunteer Lawyers Project",
+   "d": "Connects people with volunteer lawyers for civil matters, including family and work problems.",
+   "url": "https://www.vlp.org/for-those-seeking-legal-assistance",
+   "src": "https://www.vlp.org/for-those-seeking-legal-assistance"
+  },
+  {
+   "cat": "kids",
+   "n": "Child Development Services",
+   "d": "Free evaluations and early support for children from birth to age five with developmental delays or disabilities.",
+   "who": "Birth to 5",
+   "tel": "877-770-8883",
+   "url": "https://www.maine.gov/doe/cds/referrals",
+   "src": "https://www.maine.gov/doe/cds/referrals"
+  },
+  {
+   "cat": "kids",
+   "n": "Maine Parent Federation",
+   "d": "Parent-to-parent support, training and information for families of children with disabilities or health needs.",
+   "tel": "207.588.1933",
+   "url": "https://www.mpf.org/",
+   "src": "https://www.mpf.org/"
+  },
+  {
+   "cat": "kids",
+   "n": "Katie Beckett MaineCare",
+   "d": "A low-premium path to MaineCare for some children with long-term disabilities or complex needs, even when family income is higher.",
+   "url": "https://www.maine.gov/dhhs/ocfs/support-for-families/childrens-behavioral-health/katie-beckett-option",
+   "src": "https://www.maine.gov/dhhs/ocfs/support-for-families/childrens-behavioral-health/katie-beckett-option"
+  },
+  {
+   "cat": "safety",
+   "n": "988 Suicide and Crisis Lifeline",
+   "d": "Call or text 988 any time for free, private support for you or your child.",
+   "tel": "988",
+   "url": "https://988lifeline.org/",
+   "src": "https://988lifeline.org/"
+  },
+  {
+   "cat": "safety",
+   "n": "Domestic Abuse Helpline",
+   "d": "Free, confidential support around the clock if home does not feel safe.",
+   "who": "Deaf or hard of hearing: 1-800-437-1220",
+   "tel": "1-866-834-4357",
+   "url": "https://www.mcedv.org/",
+   "src": "https://www.mcedv.org/"
+  },
+  {
+   "cat": "safety",
+   "n": "Sexual Assault Helpline",
+   "d": "Free, private support any hour for survivors and the people who love them.",
+   "tel": "1-800-871-7741",
+   "url": "https://www.mecasa.org/",
+   "src": "https://www.mecasa.org/"
+  },
+  {
+   "cat": "safety",
+   "n": "Report child abuse or neglect",
+   "d": "Worried about a child? Maine takes reports by phone 24 hours a day. In an emergency, call 911.",
+   "tel": "1-800-452-1999",
+   "url": "https://www.maine.gov/dhhs/ocfs/provider-resources/reporting-suspected-child-abuse-and-neglect",
+   "src": "https://www.maine.gov/dhhs/ocfs/provider-resources/reporting-suspected-child-abuse-and-neglect"
+  },
+  {
+   "cat": "outings",
+   "n": "Museums for All",
+   "d": "Show your SNAP EBT card and photo ID for free or reduced admission at participating museums.",
+   "who": "SNAP EBT cardholders",
+   "url": "https://museums4all.org/",
+   "src": "https://museums4all.org/"
+  },
+  {
+   "cat": "outings",
+   "n": "Every Kid Outdoors",
+   "d": "Fourth graders can get a free pass that brings their family into national parks and federal lands.",
+   "who": "4th graders",
+   "url": "https://everykidoutdoors.gov/index.htm",
+   "src": "https://everykidoutdoors.gov/index.htm"
+  },
+  {
+   "cat": "outings",
+   "n": "Lifeline phone and internet discount",
+   "d": "A monthly discount on phone or internet service for eligible households, including SNAP or MaineCare members.",
+   "tel": "(800) 234-9473",
+   "url": "https://www.lifelinesupport.org/",
+   "src": "https://www.lifelinesupport.org/"
+  },
+  {
+   "cat": "holiday",
+   "n": "Gift and holiday meal help",
+   "d": "Many 2026 gift programs have closed their applications, so call 211 and ask who still has room near you.",
+   "tel": "211",
+   "url": "https://211maine.org/",
+   "src": "https://211maine.org/",
+   "until": "2026-12-25"
+  }
+ ]
+}

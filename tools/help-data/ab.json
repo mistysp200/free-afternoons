@@ -1,0 +1,319 @@
+{
+ "checked": "2026-12-17",
+ "urgent": [
+  [
+   "Emergency",
+   "911"
+  ],
+  [
+   "Crisis or thoughts of suicide, call or text",
+   "988"
+  ],
+  [
+   "Food, shelter or anything else",
+   "211"
+  ],
+  [
+   "Emergency money or shelter, 24 hours",
+   "1-866-644-5135"
+  ],
+  [
+   "Not safe at home",
+   "403-346-5643"
+  ],
+  [
+   "Worried about a child",
+   "1-800-387-5437"
+  ]
+ ],
+ "services": [
+  {
+   "cat": "start",
+   "n": "211 Alberta",
+   "d": "Call, text or chat any time, and a trained person will point you to local help with almost anything.",
+   "tel": "211",
+   "url": "https://ab.211.ca/",
+   "src": "https://ab.211.ca/"
+  },
+  {
+   "cat": "start",
+   "n": "Alberta Supports",
+   "d": "One front door to provincial programs for families, job seekers, seniors and people with disabilities.",
+   "tel": "1-877-644-9992",
+   "url": "https://www.alberta.ca/alberta-supports",
+   "src": "https://www.alberta.ca/alberta-supports"
+  },
+  {
+   "cat": "start",
+   "n": "Family Resource Networks",
+   "d": "Free parenting help, child development programs and home visits, plus help finding other services.",
+   "who": "Families with children and youth up to 24",
+   "url": "https://www.alberta.ca/family-resource-networks",
+   "src": "https://www.alberta.ca/family-resource-networks"
+  },
+  {
+   "cat": "start",
+   "n": "Red Deer and District FCSS",
+   "d": "Community Navigators connect residents with local social services.",
+   "who": "Red Deer, Red Deer County, Penhold, Bowden, Delburne, Elnora",
+   "url": "https://www.reddeer.ca/about-red-deer/social-well-being-and-community-initiatives/family-and-community-support-services/",
+   "src": "https://www.reddeer.ca/about-red-deer/social-well-being-and-community-initiatives/family-and-community-support-services/"
+  },
+  {
+   "cat": "food",
+   "n": "Red Deer Food Bank",
+   "d": "Book a grocery-style visit at the Food Hub, or drop by the Pantry without an appointment on weekdays.",
+   "tel": "403-342-5355",
+   "url": "https://www.reddeerfoodbank.com/",
+   "src": "https://www.reddeerfoodbank.com/"
+  },
+  {
+   "cat": "food",
+   "n": "Find a food bank",
+   "d": "Search for the food bank nearest your town.",
+   "url": "https://foodbanksalberta.ca/find-a-food-bank/",
+   "src": "https://foodbanksalberta.ca/find-a-food-bank/"
+  },
+  {
+   "cat": "food",
+   "n": "School Nutrition Program",
+   "d": "Participating schools serve students a nutritious daily meal, so ask your school what it offers.",
+   "url": "https://www.alberta.ca/school-nutrition-program",
+   "src": "https://www.alberta.ca/school-nutrition-program"
+  },
+  {
+   "cat": "money",
+   "n": "Income Support",
+   "d": "Help paying for basics like food, clothing and shelter when money runs out.",
+   "tel": "1-877-644-9992",
+   "url": "https://www.alberta.ca/income-support",
+   "src": "https://www.alberta.ca/income-support"
+  },
+  {
+   "cat": "money",
+   "n": "Emergency financial help",
+   "d": "A 24-hour line assesses urgent needs like food, temporary shelter, transportation and medication.",
+   "who": "Must meet Income Support rules",
+   "tel": "1-866-644-5135",
+   "url": "https://www.alberta.ca/emergency-financial-assistance",
+   "src": "https://www.alberta.ca/emergency-financial-assistance"
+  },
+  {
+   "cat": "money",
+   "n": "Alberta Child and Family Benefit",
+   "d": "A tax-free payment for lower and middle income families; file your taxes to be considered.",
+   "url": "https://www.alberta.ca/alberta-child-and-family-benefit",
+   "src": "https://www.alberta.ca/alberta-child-and-family-benefit"
+  },
+  {
+   "cat": "money",
+   "n": "Canada Child Benefit",
+   "d": "A tax-free monthly federal payment that helps with the cost of raising children under 18.",
+   "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html",
+   "src": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html"
+  },
+  {
+   "cat": "money",
+   "n": "Alberta Child Health Benefit",
+   "d": "Health coverage for children in lower income households.",
+   "url": "https://www.alberta.ca/alberta-child-health-benefit",
+   "src": "https://www.alberta.ca/alberta-child-health-benefit"
+  },
+  {
+   "cat": "money",
+   "n": "Canadian Dental Care Plan",
+   "d": "Helps make dental care more affordable for families without private dental insurance.",
+   "url": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan.html",
+   "src": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html"
+  },
+  {
+   "cat": "money",
+   "n": "Child Care Subsidy",
+   "d": "Lowers licensed child care costs for eligible families with school-age children in kindergarten to grade 6.",
+   "url": "https://www.alberta.ca/child-care-subsidy",
+   "src": "https://www.alberta.ca/child-care-subsidy"
+  },
+  {
+   "cat": "money",
+   "n": "Free tax clinics",
+   "d": "Volunteers prepare simple tax returns for free, which keeps your benefit payments coming.",
+   "who": "Modest income, simple tax situation",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program.html",
+   "src": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program.html"
+  },
+  {
+   "cat": "home",
+   "n": "Rent assistance",
+   "d": "Long and short term help with rent, applied for through local housing providers.",
+   "url": "https://www.alberta.ca/rent-assistance",
+   "src": "https://www.alberta.ca/rent-assistance"
+  },
+  {
+   "cat": "home",
+   "n": "Affordable housing",
+   "d": "Subsidized rental homes for families with lower incomes, managed by local housing providers.",
+   "url": "https://www.alberta.ca/affordable-housing-programs",
+   "src": "https://www.alberta.ca/affordable-housing-programs"
+  },
+  {
+   "cat": "home",
+   "n": "The Outreach Centre",
+   "d": "Help for Red Deer and area families facing eviction, disconnection, homelessness or family violence.",
+   "tel": "403-347-2480",
+   "url": "https://www.theoutreachcentre.org/",
+   "src": "https://www.theoutreachcentre.org/"
+  },
+  {
+   "cat": "home",
+   "n": "Utilities Consumer Advocate",
+   "d": "Free help with utility problems, including getting reconnected after a disconnection.",
+   "tel": "310-4822",
+   "url": "https://ucahelps.alberta.ca/",
+   "src": "https://ucahelps.alberta.ca/"
+  },
+  {
+   "cat": "legal",
+   "n": "Legal Aid Alberta",
+   "d": "Legal help with family, criminal, immigration and protection order matters for those who qualify.",
+   "tel": "1-866-845-3425",
+   "url": "https://www.legalaid.ab.ca/",
+   "src": "https://www.legalaid.ab.ca/contact/"
+  },
+  {
+   "cat": "legal",
+   "n": "Community Legal Clinic",
+   "d": "Free, confidential legal information and advice in Red Deer, including tenant and immigration help.",
+   "who": "People with low income",
+   "tel": "403-314-9129",
+   "url": "https://communitylegalclinic.net/",
+   "src": "https://communitylegalclinic.net/contact-us/"
+  },
+  {
+   "cat": "legal",
+   "n": "Tenancy dispute service",
+   "d": "Landlords and tenants can settle disputes by phone hearing instead of going to court.",
+   "url": "https://www.alberta.ca/residential-tenancy-dispute-resolution-service",
+   "src": "https://www.alberta.ca/residential-tenancy-dispute-resolution-service"
+  },
+  {
+   "cat": "legal",
+   "n": "Care for Newcomers",
+   "d": "English classes, settlement help, youth support and job connections for newcomers in Central Alberta.",
+   "tel": "403-346-8818",
+   "url": "https://www.carefornewcomers.ca/",
+   "src": "https://www.carefornewcomers.ca/"
+  },
+  {
+   "cat": "kids",
+   "n": "Family Support for Children with Disabilities",
+   "d": "Support and services shaped around your child's and family's needs.",
+   "url": "https://www.alberta.ca/fscd",
+   "src": "https://www.alberta.ca/fscd"
+  },
+  {
+   "cat": "kids",
+   "n": "Jordan's Principle",
+   "d": "Helps First Nations children get the health, social and education services they need, when they need them.",
+   "who": "First Nations children",
+   "tel": "1-855-572-4453",
+   "url": "https://www.sac-isc.gc.ca/eng/1568396042341/1568396159824",
+   "src": "https://www.sac-isc.gc.ca/eng/1568396042341/1568396159824"
+  },
+  {
+   "cat": "kids",
+   "n": "Red Deer Native Friendship Society",
+   "d": "Cultural programs and family support for Indigenous families.",
+   "tel": "403-340-0020",
+   "url": "https://www.rdnfs.net/",
+   "src": "https://www.rdnfs.net/"
+  },
+  {
+   "cat": "safety",
+   "n": "9-8-8 Suicide Crisis Helpline",
+   "d": "Call or text any time, day or night, if you or someone you love is struggling.",
+   "tel": "988",
+   "url": "https://988.ca/",
+   "src": "https://988.ca/"
+  },
+  {
+   "cat": "safety",
+   "n": "Health Link 811",
+   "d": "A registered nurse answers any time with health advice for you or your children.",
+   "tel": "811",
+   "url": "https://www.primarycarealberta.ca/page14176.aspx",
+   "src": "https://www.primarycarealberta.ca/page14176.aspx"
+  },
+  {
+   "cat": "safety",
+   "n": "Family Violence Info Line",
+   "d": "Confidential help any time to get safe, with information on supports and money help.",
+   "tel": "211",
+   "url": "https://www.alberta.ca/family-violence-find-supports",
+   "src": "https://www.alberta.ca/family-violence-find-supports"
+  },
+  {
+   "cat": "safety",
+   "n": "Central Alberta Women's Emergency Shelter",
+   "d": "A safe place and a 24-hour helpline for people facing abuse.",
+   "tel": "403-346-5643",
+   "url": "https://www.cawes.com/",
+   "src": "https://www.cawes.com/"
+  },
+  {
+   "cat": "safety",
+   "n": "Child Abuse Hotline",
+   "d": "If you're worried a child is being hurt or neglected, call.",
+   "tel": "1-800-387-5437",
+   "url": "https://www.alberta.ca/family-violence-find-supports",
+   "src": "https://www.alberta.ca/family-violence-find-supports"
+  },
+  {
+   "cat": "holiday",
+   "n": "Outreach Centre Adopt-a-Family",
+   "d": "Gift cards for families needing extra help, with a focus on single parents. The application is on the page.",
+   "tel": "403-347-2480",
+   "url": "https://www.theoutreachcentre.org/Program/AdoptAFamily",
+   "src": "https://www.theoutreachcentre.org/Program/AdoptAFamily",
+   "until": "2026-12-24"
+  },
+  {
+   "cat": "outings",
+   "n": "Red Deer Fee Assistance Program",
+   "d": "Helps eligible residents with recreation program fees and drop-in access at City facilities.",
+   "tel": "403-309-8411",
+   "url": "https://www.reddeer.ca/recreation-and-culture/arts-and-culture/arts-classes-and-camps/fee-assistance-program/",
+   "src": "https://www.reddeer.ca/recreation-and-culture/arts-and-culture/arts-classes-and-camps/fee-assistance-program/"
+  },
+  {
+   "cat": "outings",
+   "n": "Calgary Fair Entry",
+   "d": "One application for City of Calgary programs and services for residents with lower incomes.",
+   "who": "Calgarians with lower incomes",
+   "url": "https://www.calgary.ca/social-services/low-income/fair-entry-subsidy.html",
+   "src": "https://www.calgary.ca/social-services/low-income/fair-entry-subsidy.html"
+  },
+  {
+   "cat": "outings",
+   "n": "Edmonton Leisure Access Program",
+   "d": "Free or discounted recreation and attractions for Edmontonians with lower incomes.",
+   "url": "https://www.edmonton.ca/programs_services/leisure-access-program",
+   "src": "https://www.edmonton.ca/programs_services/leisure-access-program"
+  },
+  {
+   "cat": "outings",
+   "n": "KidSport Red Deer and County",
+   "d": "Grants toward registration fees so kids can play a season of sport.",
+   "who": "18 and under",
+   "url": "https://kidsportcanada.ca/alberta/red-deer/",
+   "src": "https://kidsportcanada.ca/alberta/red-deer/"
+  },
+  {
+   "cat": "outings",
+   "n": "Canoo",
+   "d": "A free app giving newcomers free or discounted entry to parks, museums and cultural events.",
+   "who": "New permanent residents (first 5 years) and new citizens (first year)",
+   "url": "https://www.canoo.ca/",
+   "src": "https://www.canoo.ca/"
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "checked": "2026-12-17",
+ "urgent": [
+  [
+   "Emergency",
+   "911"
+  ],
+  [
+   "Crisis or thoughts of suicide, call or text",
+   "988"
+  ],
+  [
+   "Food, shelter or anything else",
+   "211"
+  ],
+  [
+   "Not safe at home",
+   "1-800-572-7233"
+  ],
+  [
+   "Worried about a child",
+   "1-877-652-2873"
+  ]
+ ],
+ "services": [
+  {
+   "cat": "start",
+   "n": "NJ 211",
+   "d": "Free, confidential help any hour with food, housing, utilities, health care, child care and more, in many languages.",
+   "tel": "211",
+   "url": "https://www.nj211.org/",
+   "src": "https://www.nj211.org/"
+  },
+  {
+   "cat": "start",
+   "n": "NJHelps",
+   "d": "Check whether you may qualify for food, cash and health coverage help, then apply online.",
+   "url": "https://www.njhelps.gov/",
+   "src": "https://www.njhelps.gov/"
+  },
+  {
+   "cat": "start",
+   "n": "Morris County Office of Temporary Assistance",
+   "d": "Your county office for SNAP, cash help and related benefits, with a second office in Dover.",
+   "who": "Morris County",
+   "tel": "(973) 326-7800",
+   "url": "https://www.morriscountynj.gov/Residents/Community-Information/Public-Assistance",
+   "src": "https://www.nj.gov/humanservices/dfd/counties/"
+  },
+  {
+   "cat": "start",
+   "n": "Passaic County Board of Social Services",
+   "d": "Your county office for food, Medicaid and social services help, based in Paterson.",
+   "who": "Passaic County",
+   "tel": "(973) 881-0100",
+   "url": "https://pcbss.org/",
+   "src": "https://www.nj.gov/humanservices/dfd/counties/"
+  },
+  {
+   "cat": "start",
+   "n": "Sussex County Division of Social Services",
+   "d": "Your county office in Newton for SNAP, cash help and other family benefits.",
+   "who": "Sussex County",
+   "tel": "(973) 383-3600",
+   "url": "https://www.nj.gov/humanservices/dfd/counties/",
+   "src": "https://www.nj.gov/humanservices/dfd/counties/"
+  },
+  {
+   "cat": "start",
+   "n": "Bergen County Board of Social Services",
+   "d": "Your county office in Rochelle Park to apply for SNAP, cash help and NJ FamilyCare.",
+   "who": "Bergen County",
+   "tel": "(201) 368-4200",
+   "url": "https://www.bcbss.com/",
+   "src": "https://www.nj.gov/humanservices/dfd/counties/"
+  },
+  {
+   "cat": "start",
+   "n": "Essex County Family Assistance and Benefits",
+   "d": "Your county office in Newark for SNAP, cash help and other benefits.",
+   "who": "Essex County",
+   "tel": "(973) 395-8000",
+   "url": "https://essexcountynj.org/dfab/",
+   "src": "https://www.nj.gov/humanservices/dfd/counties/"
+  },
+  {
+   "cat": "start",
+   "n": "Norwescap",
+   "d": "Free community action programs that help families find their footing, from energy bills to food and goal planning.",
+   "who": "Morris and Sussex Counties",
+   "tel": "(908) 454-7000",
+   "url": "https://norwescap.org/what-we-do/get-help/",
+   "src": "https://norwescap.org/what-we-do/get-help/"
+  },
+  {
+   "cat": "start",
+   "n": "Greater Bergen Community Action",
+   "d": "One door to energy help, early childhood programs, education and housing support.",
+   "who": "Bergen and Passaic Counties",
+   "tel": "(201) 968-0200",
+   "url": "https://www.greaterbergen.org/",
+   "src": "https://www.greaterbergen.org/"
+  },
+  {
+   "cat": "food",
+   "n": "NJ SNAP",
+   "d": "Monthly help buying groceries at supermarkets, farmers markets and other approved stores.",
+   "url": "https://www.nj.gov/humanservices/njsnap/",
+   "src": "https://www.njhelps.gov/"
+  },
+  {
+   "cat": "food",
+   "n": "NJ WIC",
+   "d": "Food benefits and nutrition and breastfeeding support for pregnancy, new parents and young children.",
+   "url": "https://www.nj.gov/health/fhs/wic/",
+   "src": "https://www.nj.gov/health/fhs/wic/"
+  },
+  {
+   "cat": "food",
+   "n": "Summer EBT (SUN Bucks)",
+   "d": "Summer grocery money for eligible school children. For next summer, start with a school meals application.",
+   "url": "https://www.nj.gov/summerebt/",
+   "src": "https://www.nj.gov/summerebt/"
+  },
+  {
+   "cat": "food",
+   "n": "School and summer meals",
+   "d": "Low-cost or free school meals for families who qualify, plus summer meal programs.",
+   "url": "https://www.nj.gov/agriculture/divisions/fn/childadult/school.shtml",
+   "src": "https://www.nj.gov/agriculture/divisions/fn/childadult/school.shtml"
+  },
+  {
+   "cat": "food",
+   "n": "Community FoodBank of New Jersey",
+   "d": "Enter your ZIP code to find nearby pantries and soup kitchens, and get help applying for SNAP.",
+   "who": "Bergen, Passaic, Morris and Essex",
+   "url": "https://cfbnj.org/find-foods-services/",
+   "src": "https://cfbnj.org/find-foods-services/"
+  },
+  {
+   "cat": "food",
+   "n": "Interfaith Food Pantry Network",
+   "d": "Choose your own groceries at this Morris County pantry; call to set up an appointment.",
+   "who": "Morris County",
+   "tel": "973-538-8049 x 210",
+   "url": "https://mcifp.org/get-help-with-food/",
+   "src": "https://mcifp.org/get-help-with-food/"
+  },
+  {
+   "cat": "food",
+   "n": "Center for Food Action",
+   "d": "Emergency food, utility help and homelessness prevention for neighbors in a tight spot.",
+   "who": "Bergen and Passaic Counties",
+   "tel": "201-569-1804",
+   "url": "https://cfanj.org/",
+   "src": "https://cfanj.org/"
+  },
+  {
+   "cat": "money",
+   "n": "NJ FamilyCare",
+   "d": "Free or low-cost health coverage for children and many adults. Rules change January 1, 2027; applications sent by December 31, 2026 are reviewed under the older rules.",
+   "url": "https://njfamilycare.dhs.state.nj.us/",
+   "src": "https://njfamilycare.dhs.state.nj.us/",
+   "tel": "1-800-701-0710"
+  },
+  {
+   "cat": "money",
+   "n": "Child Care Assistance Program",
+   "d": "Help paying for child care so parents can work or train.",
+   "url": "https://www.childcarenj.gov/",
+   "src": "https://www.childcarenj.gov/"
+  },
+  {
+   "cat": "money",
+   "n": "Head Start and Early Head Start",
+   "d": "Free early learning and family support for young children and expectant parents who qualify.",
+   "url": "https://headstart.gov/center-locator",
+   "src": "https://headstart.gov/center-locator"
+  },
+  {
+   "cat": "money",
+   "n": "Family Success Centers",
+   "d": "Friendly neighborhood hubs offering free family activities, parenting support and help finding services.",
+   "url": "https://www.nj.gov/dcf/divisions-offices/dfcp/fsc.shtml",
+   "src": "https://www.nj.gov/dcf/divisions-offices/dfcp/fsc.shtml"
+  },
+  {
+   "cat": "money",
+   "n": "New Jersey Child Tax Credit",
+   "d": "A refundable state tax credit for young children; claim it even if you owe no tax.",
+   "url": "https://www.nj.gov/treasury/taxation/individuals/childtaxcredit.shtml",
+   "src": "https://www.nj.gov/treasury/taxation/individuals/childtaxcredit.shtml"
+  },
+  {
+   "cat": "money",
+   "n": "IRS free tax help (VITA)",
+   "d": "Trained volunteers prepare basic federal and state returns for free for people who qualify.",
+   "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+   "src": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers"
+  },
+  {
+   "cat": "home",
+   "n": "DCA housing assistance",
+   "d": "State programs for homelessness prevention, emergency shelter and rental vouchers.",
+   "tel": "(609) 292-4080",
+   "url": "https://www.nj.gov/dca/dhcr/offices/housing_assistance.shtml",
+   "src": "https://www.nj.gov/dca/dhcr/offices/housing_assistance.shtml"
+  },
+  {
+   "cat": "home",
+   "n": "Office of Eviction Protection",
+   "d": "Guidance and a hotline for renters facing eviction.",
+   "tel": "(609) 376-0810",
+   "url": "https://www.nj.gov/dca/dhcr/offices/evictionguide.shtml",
+   "src": "https://www.nj.gov/dca/dhcr/offices/evictionguide.shtml"
+  },
+  {
+   "cat": "home",
+   "n": "Energy bill help (LIHEAP and USF)",
+   "d": "Help paying heating, cooling and utility bills, with local agencies in every county.",
+   "tel": "1-800-510-3102",
+   "url": "https://www.nj.gov/dca/dhcr/offices/energy.shtml",
+   "src": "https://www.nj.gov/dca/dhcr/offices/energy.shtml"
+  },
+  {
+   "cat": "home",
+   "n": "Weatherization Assistance Program",
+   "d": "Energy-saving home improvements for households with lower incomes, through a local agency.",
+   "url": "https://www.nj.gov/dca/dhcr/offices/wap.shtml",
+   "src": "https://www.nj.gov/dca/dhcr/offices/wap.shtml"
+  },
+  {
+   "cat": "legal",
+   "n": "Legal Services of New Jersey hotline",
+   "d": "Free civil legal help for people with low incomes; call or apply online.",
+   "tel": "1-888-576-5529",
+   "url": "https://www.lsnjlaw.org/",
+   "src": "https://www.lsnjlaw.org/"
+  },
+  {
+   "cat": "legal",
+   "n": "Northeast New Jersey Legal Services",
+   "d": "Free civil legal help from offices in Hackensack and Paterson.",
+   "who": "Bergen and Passaic Counties",
+   "tel": "201-487-2166 (Hackensack), 973-523-2900 (Paterson)",
+   "url": "https://www.nnjls.org/contact",
+   "src": "https://www.nnjls.org/contact"
+  },
+  {
+   "cat": "legal",
+   "n": "Legal Services of Northwest Jersey",
+   "d": "Free civil legal help with offices in Morristown and Newton.",
+   "who": "Morris and Sussex Counties",
+   "tel": "(973) 285-6911 (Morris), (973) 383-7400 (Sussex)",
+   "url": "https://www.lsnwj.org/locations",
+   "src": "https://www.lsnwj.org/locations"
+  },
+  {
+   "cat": "legal",
+   "n": "Office of New Americans legal help",
+   "d": "Where immigrants can find free or pro bono legal consultations and representation programs.",
+   "url": "https://www.nj.gov/humanservices/njnewamericans/legal/resources/",
+   "src": "https://www.nj.gov/humanservices/njnewamericans/legal/resources/"
+  },
+  {
+   "cat": "kids",
+   "n": "NJ Early Intervention",
+   "d": "Evaluation and services for babies and toddlers under 3 with developmental concerns; cost depends on income.",
+   "who": "Birth to age 3",
+   "url": "https://www.nj.gov/health/fhs/eis/for-families/",
+   "src": "https://www.nj.gov/health/fhs/eis/for-families/"
+  },
+  {
+   "cat": "kids",
+   "n": "SPAN Parent Advocacy Network",
+   "d": "Free support and know-how for parents of children with disabilities or special health needs.",
+   "tel": "1-800-654-7726",
+   "url": "https://spanadvocacy.org/",
+   "src": "https://spanadvocacy.org/"
+  },
+  {
+   "cat": "kids",
+   "n": "Children's System of Care (PerformCare)",
+   "d": "Round-the-clock access to behavioral health, developmental disability and substance use services for youth.",
+   "tel": "1-877-652-7624",
+   "url": "https://www.performcarenj.org/",
+   "src": "https://www.performcarenj.org/"
+  },
+  {
+   "cat": "safety",
+   "n": "988 Suicide & Crisis Lifeline",
+   "d": "Call or text any time for free, confidential support during an emotional crisis.",
+   "tel": "988",
+   "url": "https://988lifeline.org/",
+   "src": "https://988lifeline.org/"
+  },
+  {
+   "cat": "safety",
+   "n": "NJ Domestic Violence Hotline",
+   "d": "Confidential 24-hour help and information for anyone affected by domestic violence.",
+   "tel": "1-800-572-7233",
+   "url": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/",
+   "src": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/"
+  },
+  {
+   "cat": "safety",
+   "n": "Sexual Assault Hotline",
+   "d": "Around-the-clock support that connects you with your nearest rape care center.",
+   "tel": "1-800-601-7200",
+   "url": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/",
+   "src": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/"
+  },
+  {
+   "cat": "safety",
+   "n": "Child Abuse and Neglect Hotline",
+   "d": "Report suspected child abuse or neglect any time; calls can be anonymous.",
+   "tel": "1-877-652-2873",
+   "url": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/",
+   "src": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/"
+  },
+  {
+   "cat": "safety",
+   "n": "Family Helpline",
+   "d": "Feeling stretched thin? Trained volunteers listen and point you to parenting support, day or night.",
+   "tel": "1-800-843-5437",
+   "url": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/",
+   "src": "https://www.nj.gov/dcf/stay-connected/get-involved/hotlines-helplines/"
+  },
+  {
+   "cat": "holiday",
+   "n": "Season of Hope Toy Shop",
+   "d": "Toys for children and teens through Project Self-Sufficiency in Newton. Registration is required, so call to ask if there is still room.",
+   "who": "Sussex and Warren Counties, and northern Morris",
+   "tel": "973-940-3500",
+   "url": "https://www.projectselfsufficiency.org/holiday-toy-drive-sussex-warren-nj",
+   "src": "https://www.projectselfsufficiency.org/holiday-toy-drive-sussex-warren-nj",
+   "until": "2026-12-24"
+  },
+  {
+   "cat": "holiday",
+   "n": "NJ 211 holiday help finder",
+   "d": "Search for gift and holiday meal programs near you, or call the Salvation Army for your local office.",
+   "tel": "211; Salvation Army 1-800-725-2769",
+   "url": "https://nj211.org/holiday-assistance-programs",
+   "src": "https://nj211.org/holiday-assistance-programs",
+   "until": "2026-12-25"
+  },
+  {
+   "cat": "outings",
+   "n": "Families First Discovery Pass",
+   "d": "SNAP, WFNJ and WIC families get free or discounted tickets at many New Jersey arts and history venues.",
+   "url": "https://www.nj.gov/state/njsca/discoverypass/",
+   "src": "https://www.nj.gov/state/njsca/discoverypass/"
+  },
+  {
+   "cat": "outings",
+   "n": "Museums for All",
+   "d": "Show your EBT card and ID for admission of $5 or less, for up to four people, at participating museums.",
+   "url": "https://museums4all.org/for-visitors/",
+   "src": "https://museums4all.org/for-visitors/"
+  },
+  {
+   "cat": "outings",
+   "n": "Lifeline",
+   "d": "A federal monthly discount on phone or internet service for qualifying households.",
+   "tel": "(800) 234-9473",
+   "url": "https://www.lifelinesupport.org/",
+   "src": "https://www.lifelinesupport.org/"
+  },
+  {
+   "cat": "outings",
+   "n": "Every Kid Outdoors",
+   "d": "Fourth graders can get a free pass that brings their family into national parks and federal lands.",
+   "who": "4th graders",
+   "url": "https://everykidoutdoors.gov/index.htm",
+   "src": "https://everykidoutdoors.gov/index.htm"
+  }
+ ]
+}

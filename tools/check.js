@@ -10,6 +10,8 @@ let bad = 0; const fail = m => { bad++; console.log("✗ " + m); }, ok = m => co
 
 try { execFileSync(process.execPath, ["tools/build-legal.js"], { stdio: "inherit" }); ok("privacy and member rules pages built"); }
 catch (e) { fail("build-legal failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-help.js"], { stdio: "inherit" }); ok("family services pages built"); }
+catch (e) { fail("build-help failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-reddeer.js"], { stdio: "inherit" }); ok("Alberta page built"); }
 catch (e) { fail("build-reddeer failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" }); ok("North Jersey page built"); }

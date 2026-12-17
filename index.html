@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-m+oYH9seeyVKOU/rR3IKNjrKW/ZlH6L7l8UStBtBTzc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IUoTBZforYhaHap2/0SVJtXaTj/xr3QLzZEhWpuSIaw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="f66ebc2ffb">
 <title>Free Afternoons</title>
@@ -354,6 +354,7 @@ body.fromvis .hint .hloc{display:none}
 .card{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .vsw{display:inline-flex;gap:2px;padding:3px;margin:0 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
 .vsw button{border:0;background:none;color:var(--mute);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;cursor:pointer}
+.vsw .helpl{color:var(--spruce);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
 .vsw button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
 body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=events] #mapwrap,body[data-view=events] #pager,body[data-view=events] #hints{display:none}
 .ve,body[data-view=events] .vp{display:none}body[data-view=events] .ve{display:inline}
@@ -701,6 +702,7 @@ form[hidden]{display:none}
  .vsw{display:none}
  .tabs{display:flex;position:sticky;top:var(--toph,60px);z-index:25;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(3vw,16px)}
  .tabs button{flex:1;border:0;background:none;padding:12px 4px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+ .tabs .helpl{flex:1;padding:12px 4px;font-weight:600;color:var(--spruce);border-bottom:3px solid transparent;text-align:center;text-decoration:none;white-space:nowrap}
  .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--buoy)}
  .tabs .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--buoyBg);color:var(--buoy);font-size:12px}
  .cols{display:block;padding-top:16px}
@@ -778,7 +780,7 @@ form[hidden]{display:none}
 @media(max-width:400px){.top{gap:4px}.brand{gap:5px}.logo{width:33px;height:22px}.bn{font-size:17px}.mybtn{width:44px;font-size:10px}.bell{width:38px;height:38px}}
 @media(max-width:400px){.dchips .dl{display:none}.dchips .chip{padding:4px 10px}}
 @media(max-width:372px){.bn{white-space:normal;line-height:1.02}.bn .w1,.bn .w2{display:block}}
-@media(max-width:345px){.top{gap:4px;padding-left:10px;padding-right:10px}.logo{width:27px;height:18px}.bn{font-size:15.5px}.mybtn{width:42px;font-size:9.5px}.bell{width:34px;height:34px}.tabs{padding:0 8px}.tabs button{font-size:14px;padding-left:2px;padding-right:2px}.tabs .n{min-width:16px;padding:0 4px;margin-left:3px}}
+@media(max-width:345px){.top{gap:4px;padding-left:10px;padding-right:10px}.logo{width:27px;height:18px}.bn{font-size:15.5px}.mybtn{width:42px;font-size:9.5px}.bell{width:34px;height:34px}.tabs{padding:0 8px}.tabs button{font-size:14px;padding-left:2px;padding-right:2px}.tabs .helpl{font-size:14px;padding-left:2px;padding-right:2px}.tabs .n{min-width:16px;padding:0 4px;margin-left:3px}}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 @media(max-width:560px){.toast{font-size:14px;padding:8px 14px}}
 .brand{position:relative}
@@ -953,11 +955,12 @@ body.giftopen{overflow:hidden}
   <button role="tab" data-tabbtn="places" data-tview="places" aria-selected="true">Places</button>
   <button role="tab" data-tabbtn="places" data-tview="events" aria-selected="false">Events</button>
   <button role="tab" data-tabbtn="plans" aria-selected="false">Trips<span class="n" id="nPlan"></span></button>
+  <a class="helpl" href="help.html">Free help</a>
 </nav>
 
 <div class="cols">
   <main id="results">
-    <div class="vsw" role="group" aria-label="Show places or events"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button></div>
+    <div class="vsw" role="group" aria-label="Show places or events"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button><a class="helpl" href="help.html">Free help for families</a></div>
     <div class="rhead"><div class="rtitle"><h2 id="rh">Places</h2><div class="cline"><p id="count"></p><button type="button" class="scbtn" id="scBtn" hidden></button></div></div>
       <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Places, topics, activities" aria-label="Search places by name, topic or activity"><button class="qgo" type="submit">Search</button></form>
       <div class="rtools">
@@ -1197,7 +1200,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=3d14b26ee7"></script>
+<script src="places.js?v=523bb9e795"></script>
 <script src="eats.js?v=0a2f157ad7"></script>
 <script src="events.js?v=9fe129726d"></script>
 <script src="towns.js?v=cb69dd2523"></script>
@@ -3629,7 +3632,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- Language help: phones and browsers translate the page for free, so the site shows how, in each of its
