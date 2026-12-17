@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hkRtlxY7DnK+O7qxALhHv4KH1lzPuN8tBeGu7wY/kPU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-erozKTZONTxSb+LPWsKS4v9S7iMkIfe8zzNGR5HzCCM=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="710d2f1eb1">
 <title>Free Afternoons · North Jersey</title>
@@ -92,6 +92,7 @@ a{color:var(--sea2)}
 .nrow{position:relative}.nrow>.nitem{padding-right:38px}
 .nx{position:absolute;top:5px;right:4px;width:32px;height:32px;border:0;background:transparent;border-radius:8px;color:var(--mute);font-size:20px;line-height:1;cursor:pointer}
 .nx:hover,.nx:focus-visible{background:var(--soft);color:var(--ink)}
+.nopt{display:flex;gap:8px;align-items:flex-start;margin:6px 4px 2px;padding:10px 8px 4px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);cursor:pointer}.nopt input{margin-top:2px;flex:none}
 .nitem{display:grid;gap:2px;width:100%;text-align:left;border:0;background:transparent;border-radius:10px;padding:9px 10px;cursor:pointer;font-size:14px;color:var(--ink)}
 @media(hover:hover){.nitem:hover{background:var(--soft)}}
 .nitem.unread{background:var(--buoyBg)}
@@ -1936,8 +1937,9 @@ async function renderPushBox(first){const box=$("#auPush");if(!box)return;if(fir
 document.addEventListener("click",e=>{if(e.target.closest("[data-pushon]")){closeBell();pushOn()}});
 
 /* ---------- notifications: trips planned at places on your Want to go list ---------- */
-let NSEEN=new Set(store.get("fa.notif.v1",[])),NHIDE=new Set(store.get("fa.notif.hide.v1",[])),NOTIFS=[],NOTIFSUB=null;
-const notes=()=>upTrips().filter(x=>x.host!=="You"&&!NHIDE.has(x.id)&&isSaved(placeOf(x.pid)||{}));
+let NSEEN=new Set(store.get("fa.notif.v1",[])),NHIDE=new Set(store.get("fa.notif.hide.v1",[])),NSTAR=!!store.get("fa.notif.star.v1",false),NOTIFS=[],NOTIFSUB=null;
+/* trips planned at your Want to go and Favorites places: only for members who opt in (a checkbox in the panel, per device) */
+const notes=()=>NSTAR?upTrips().filter(x=>x.host!=="You"&&!NHIDE.has(x.id)&&isSaved(placeOf(x.pid)||{})):[];
 /* each notification sits in a row with its own dismiss button (a sibling, since many items are buttons themselves) */
 const nRow=(h,k)=>`<div class="nrow">${h}<button type="button" class="nx" data-ndis="${k}" aria-label="Dismiss">×</button></div>`;
 /* dismissing: stored notices are deleted from the account (every device); trip-planned notes are hidden on this device */
@@ -1964,12 +1966,16 @@ function noteHTML(x){const un=x.read_at?"":" unread",who=esc(x.actor_name);
 function openBell(){const list=notes(),panel=$("#npanel"),gone=NOTIFS.slice();
   const any=gone.length+list.length;
   panel.innerHTML=`<div class="nhead"><h3>Notifications</h3>${any>1?`<button type="button" class="link" data-ndisall="1">Dismiss all</button>`:""}</div>`+gone.map(x=>nRow(noteHTML(x),"d"+x.id)).join("")+(list.length?list.map(x=>{const p=placeOf(x.pid),d=parseYmd(x.date);
-    return nRow(`<button type="button" class="nitem${NSEEN.has(x.id)?"":" unread"}" data-trip="${x.id}"><b>Trip planned at <span translate="no">${esc(p.n)}</span></b><span class="s">${esc(fmtDay(d))}, ${fmtTT(x)} ${x.host?" · "+esc(x.host):""} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span><span class="why">★ On your Want to go list</span></button>`,"t"+x.id)}).join(""):gone.length?"":(ME?`<p class="nempty">Nothing yet. Tap <b>☆</b> on places you'd like to visit, and you'll see here when someone plans a trip to one.</p>`:`<p class="nempty">Sign in to hear when someone plans a trip to a place you've starred.</p>`));
+    return nRow(`<button type="button" class="nitem${NSEEN.has(x.id)?"":" unread"}" data-trip="${x.id}"><b>Trip planned at <span translate="no">${esc(p.n)}</span></b><span class="s">${esc(fmtDay(d))}, ${fmtTT(x)} ${x.host?" · "+esc(x.host):""} · ${x.n} going${x.going.includes("You")?" · you're in":""}</span><span class="why">★ On your Want to go list</span></button>`,"t"+x.id)}).join(""):gone.length?"":`<p class="nempty">Nothing new.</p>`);
+  if(ME)panel.insertAdjacentHTML("beforeend",`<label class="nopt"><input type="checkbox" id="nStar"${NSTAR?" checked":""}><span>Tell me when someone plans a trip to a place on my Want to go or Favorites list</span></label>`);
   if(ME&&PUSHST==="off")panel.insertAdjacentHTML("beforeend",`<p class="nempty"><button type="button" class="link" data-pushon="1">Get these on your phone</button>, even when the site is closed.</p>`);
   else if(ME&&PUSHST==="ios")panel.insertAdjacentHTML("beforeend",`<p class="nempty">To get these on your iPhone, <button type="button" class="link" data-install="1">add Free Afternoons to your home screen</button>, then turn them on in Account.</p>`);
   panel.hidden=false;$("#bell").setAttribute("aria-expanded","true");
   list.forEach(x=>NSEEN.add(x.id));store.set("fa.notif.v1",[...NSEEN]);markNotifsRead();renderBell()}
 function closeBell(){$("#npanel").hidden=true;$("#bell").setAttribute("aria-expanded","false")}
+$("#npanel").addEventListener("change",e=>{if(e.target.id!=="nStar")return;NSTAR=e.target.checked;store.set("fa.notif.star.v1",NSTAR);
+  if(NSTAR)upTrips().forEach(x=>NSEEN.add(x.id)),store.set("fa.notif.v1",[...NSEEN]); /* start fresh: only trips planned from now on count as new */
+  renderBell();openBell();toast(NSTAR?"You'll hear about trips at your starred places":"Starred-place trips are off")});
 $("#npanel").addEventListener("click",e=>{const x=e.target.closest("[data-ndis]"),a=e.target.closest("[data-ndisall]");if(!x&&!a)return;e.preventDefault();e.stopPropagation();
   dismissNotes(x?[x.dataset.ndis]:[...$("#npanel").querySelectorAll("[data-ndis]")].map(b=>b.dataset.ndis))});
 /* Directions: the phone's own map app at the pin (Apple Maps on iPhone and iPad, geo: on Android), Google Maps with the pin's lat,lng everywhere else */

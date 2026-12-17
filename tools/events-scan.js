@@ -21,6 +21,10 @@
      jsonld       an events page that embeds schema.org Event data (many Wix, Squarespace and ticketing pages)
      rss          an RSS feed with RSS Event module dates (ev:startdate), as Carbonhouse venue sites offer at /events/rss.
                     Times read as written (they end in Z for UTC); "floating": true reads them as local. ev:type joins the description.
+     addevent     a calendar page whose cards carry AddEvent "Add to Calendar" blocks (span.start/.end/.title/.location);
+                    follows its /page/N/ links (Morris County Parks, which has no feed)
+   "venues": {"regex": "Place name", ...} files each event under the listed place its location (or title) matches, for one
+   calendar that covers several places; events matching none stay under the feed's own "at", with their location shown.
    --probe also finds Google Calendar embeds (public .ics), Tockify and any .ics/webcal link; it prints each page title to confirm the domain.
    Sites with no feed (Facebook-only, PDF calendars) stay on the manual list in REVIEW.md. */
 const fs = require('fs'), path = require('path'), vm = require('vm');
@@ -94,18 +98,52 @@ function known(ev, mine) {
 }
 
 // Pull events out of a page's JSON-LD (schema.org Event): many CMSes (Squarespace, Wix, WordPress plugins, ticketing) embed it.
-function jsonldEvents(html, base) {
+// schema.org dates: a full timestamp reads as is; a date alone (Assabet library calendars) is that local day,
+// at its doorTime when one is given, and ends after its duration (PT10800S) when there's no end time
+function ldTime(d, door, tz) { if (/T/.test(d)) return Date.parse(d); const m = String(d).match(/^(\d{4})-(\d\d)-(\d\d)/); if (!m) return NaN;
+  const t = String(door || '').match(/^(\d\d?):(\d\d)/); return wall(+m[1], +m[2], +m[3], t ? +t[1] : 0, t ? +t[2] : 0, tz); }
+function jsonldEvents(html, base, tz) {
+  tz = tz || 'America/New_York';
   const out = [];
   for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     let j; try { j = JSON.parse(m[1].trim()); } catch (e) { continue; }
     const walk = (x) => { if (!x || typeof x !== 'object') return; if (Array.isArray(x)) return x.forEach(walk);
-      const t = [].concat(x['@type'] || []); if (t.some(y => /Event$/.test(y)) && x.startDate) out.push({ n: strip(x.name), start: Date.parse(x.startDate), end: x.endDate ? Date.parse(x.endDate) : null, url: x.url ? new URL(x.url, base).href : base, desc: strip(x.description), loc: strip([].concat(x.location || []).map(l => typeof l === 'string' ? l : [l.name, l.address && (l.address.streetAddress || l.address.addressLocality || (typeof l.address === 'string' ? l.address : ''))].filter(Boolean).join(', ')).join('; ')), allday: !/T/.test(x.startDate) });
+      const t = [].concat(x['@type'] || []); if (t.some(y => /Event$/.test(y)) && x.startDate) { const st = ldTime(x.startDate, x.doorTime, tz), dur = String(x.duration || '').match(/^PT(\d+)S$/);
+        const en = /T/.test(x.endDate || '') ? Date.parse(x.endDate) : x.doorTime && dur ? st + dur[1] * 1000 : x.endDate ? ldTime(x.endDate, null, tz) : null;
+        out.push({ n: strip(x.name), start: st, end: en, url: x.url ? new URL(x.url, base).href : base, desc: strip(x.description), loc: strip([].concat(x.location || []).map(l => typeof l === 'string' ? l : [l.name, l.address && (l.address.streetAddress || l.address.addressLocality || (typeof l.address === 'string' ? l.address : ''))].filter(Boolean).join(', ')).join('; ')), allday: !/T/.test(x.startDate) && !x.doorTime }); }
       for (const k of ['@graph', 'itemListElement', 'item', 'subEvent']) walk(x[k]); };
     walk(j);
   }
   return out.filter(e => e.start && !isNaN(e.start));
 }
-async function readJsonld(f) { return jsonldEvents(await getText(f.url, 'text/html'), f.url); }
+// AddEvent widget blocks: <div class="addeventatc"> <span class="start">Wednesday, December 30, 2026 10:00 am</span> ... </div>
+function addeventEvents(html, base, tz) {
+  const out = [], ent = (x) => strip(x).replace(/&#8217;/g, '’').trim();
+  const when = (t) => { const m = String(t).match(/(\w+) (\d{1,2}), (\d{4})(?: (\d{1,2}):(\d\d) ?([ap]m))?/i); if (!m) return NaN;
+    const mo = 'janfebmaraprmayjunjulaugsepoctnovdec'.indexOf(m[1].slice(0, 3).toLowerCase()) / 3 + 1; let h = m[4] ? +m[4] % 12 : 0; if (m[6] && /p/i.test(m[6])) h += 12;
+    return wall(+m[3], mo, +m[2], h, m[5] ? +m[5] : 0, tz); };
+  // each card: the event link, then one or more AddEvent blocks (one per date)
+  const cards = html.split(/<div class="event_lst_row|<article\b/).slice(1);
+  for (const c of (cards.length ? cards : [html])) {
+    const link = (c.match(/href="([^"]+\/events?\/[^"]+)"/) || [])[1];
+    for (const b of c.matchAll(/class="addeventatc[^"]*"[^>]*>([\s\S]*?)<\/div>/g)) {
+      const sp = (k) => ((b[1].match(new RegExp('<span class="' + k + '">([\\s\\S]*?)</span>')) || [])[1] || '');
+      const st = when(sp('start')), en = when(sp('end'));
+      if (st) out.push({ n: ent(sp('title')), start: st, end: en || null, url: link ? new URL(link, base).href : base, desc: ent(sp('description')), loc: ent(sp('location')), allday: !/\d:\d\d/.test(sp('start')) });
+    }
+  }
+  return out;
+}
+async function readAddevent(f, tz) {
+  const first = await getText(f.url, 'text/html'), pages = [f.url];
+  const max = Math.max(1, ...[...first.matchAll(/\/page\/(\d+)\//g)].map(m => +m[1]));
+  for (let p = 2; p <= Math.min(max, 12); p++) pages.push(f.url.replace(/\/?$/, '/') + 'page/' + p + '/');
+  const seen = new Set(), out = [];
+  for (const u of pages) { let h; try { h = await getText(u, 'text/html'); } catch (e) { break; }
+    for (const e of addeventEvents(h, u, tz)) { const k = e.n + '|' + e.start + '|' + e.loc; if (!seen.has(k)) { seen.add(k); out.push(e); } } }
+  return out;
+}
+async function readJsonld(f, tz) { return jsonldEvents(await getText(f.url, 'text/html'), f.url, tz); }
 // RSS with the RSS Event module (xmlns:ev): each <item> carries ev:startdate / ev:enddate. Items without dates are skipped.
 const xml = (s) => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#(\d+);/g, (_, c) => String.fromCharCode(+c)).replace(/&amp;/g, '&');
 function rssEvents(txt, f, tz) {
@@ -187,9 +225,18 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f) : f.type === 'rss' ? await readRss(f, cfg.tz) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
-    const mineHere = mine.filter(m => m.at === f.at);
+    // one calendar, several listed places: file each event under the place its location (or title) names
+    const parts = [];
+    if (f.venues) { const left = [];
+      const vs = Object.entries(f.venues).map(([re, at]) => [new RegExp(re, 'i'), at]);
+      for (const e of evs) { const v = vs.find(([re]) => re.test(e.loc || '')) || vs.find(([re]) => re.test(e.n)); if (v) { e.at = v[1]; } else left.push(e); }
+      for (const at of [...new Set(vs.map(v => v[1]))]) parts.push([at, evs.filter(e => e.at === at)]);
+      if (left.length) parts.push([f.at + ' (other venues: check the location)', left]);
+    } else parts.push([f.at, evs]);
+    for (const [at, evs] of parts) {
+    const mineHere = mine.filter(m => m.at === at);
     const rows = evs.filter(e => e.start >= now - 864e5 && e.start <= until).sort((a, b) => a.start - b.start)
       .filter(e => !(f.skip && new RegExp(f.skip, 'i').test(e.n)))
       .filter(e => !f.only || new RegExp(f.only, 'i').test(e.n + ' | ' + (e.loc || '') + ' | ' + (e.desc || '').slice(0, 300)));
@@ -202,12 +249,13 @@ async function probe(sites) {
     const groups = new Map();
     for (const e of shown) { const k = e.n.toLowerCase(); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(e); }
     total += rows.length; newCount += groups.size;
-    const isPlace = placeNames.has(f.at);
-    console.log(`\n== ${f.at}${isPlace ? '' : '  [not a listed place yet: add it before its events]'}  (${rows.length} upcoming in feed, ${groups.size} family-looking not in events.js)`);
+    const isPlace = placeNames.has(at) || / \(other venues/.test(at);
+    console.log(`\n== ${at}${isPlace ? '' : '  [not a listed place yet: add it before its events]'}  (${rows.length} upcoming in feed, ${groups.size} family-looking not in events.js)`);
     for (const g of groups.values()) {
       const e = g[0], s = local(e.start, cfg.tz), en = e.end ? local(e.end, cfg.tz) : null;
       const dates = g.length > 1 ? `  [${g.length} dates: ${g.slice(0, 3).map(x => local(x.start, cfg.tz).date.slice(5)).join(', ')}${g.length > 3 ? ', ...' : ''}]` : '';
-      console.log(`  ${s.date} ${e.allday ? 'all day' : s.time + (en && en.date === s.date ? '–' + en.time : '')}  ${e.n}${dates}${known(e, mineHere) ? '  [have it]' : ''}\n      ${e.url}${e.cost ? '  cost: ' + e.cost : ''}`);
+      console.log(`  ${s.date} ${e.allday ? 'all day' : s.time + (en && en.date === s.date ? '–' + en.time : '')}  ${e.n}${dates}${known(e, mineHere) ? '  [have it]' : ''}\n      ${e.url}${e.cost ? '  cost: ' + e.cost : ''}${f.venues && !e.at && e.loc ? '  at: ' + e.loc : ''}`);
+    }
     }
   }
   console.log(`\n${newCount} candidate event(s) not in ${evFile} across ${cfg.feeds.length} feeds (${total} upcoming in feeds). Candidates are leads only: confirm on the official page, then add with tools/add-events.js.`);

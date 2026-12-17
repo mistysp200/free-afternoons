@@ -1,21 +1,42 @@
 # North Jersey event sources
 
 Where North Jersey family events come from: each organization's own calendar, never an aggregator.
-Feeds live in `tools/event-feeds.json` (the `nnj` block, 15 feeds, Dec 2026). Researched Dec 13, 2026; feeds re-tested from the PC Dec 12.
+Feeds live in `tools/event-feeds.json` (the `nnj` block, 31 feeds, Dec 17, 2026). Researched Dec 13, 2026; every feed re-tested from the PC Dec 17.
+First full scan (Dec 17, 45 days): 1,119 upcoming events in the feeds, 292 family-looking leads not yet in `nnj/events.js`.
 The NJ Audubon feeds use `"floating": true` (they stamp local times with a Z). Both showed nothing upcoming on Dec 12; recheck.
 
 ## How to keep events current (the routine)
 
-**Every 2 weeks:** `node tools/upkeep.js`, then `node tools/events-scan.js nnj` (15 feeds). Confirm each lead on its own page,
+**Every 2 weeks:** `node tools/upkeep.js`, then `node tools/events-scan.js nnj` (31 feeds; `--days 45` keeps it to a workable list). Confirm each lead on its own page,
 add with `tools/add-events.js`, run `node tools/check.js`. A host the scanner calls "not a listed place yet" needs a place first.
 
 **Once a month:** walk the "manual" rows and the "Gaps / manual checks" lists below.
 
 **Each season:** re-probe the likely-but-untested feeds (`node tools/events-scan.js --probe site.org`); sites change platforms.
 
+**Picking events (the bar):** the scan casts a wide net on purpose; the site doesn't. Take an event only when it's genuinely good
+for families, has a confirmed date and time on the host's own page, and isn't a weekly drop-in already covered by the place listing.
+Library storytime, LEGO and craft series: one entry per series (a `w` weekly or `mo` monthly event), not one per date.
+
+## Added Dec 17, 2026 (tested from the PC; the fetch service had been blocked from all of these)
+- **LibraryMarket ics works** for Montville, Parsippany, Mahwah, Chathams and Sparta (`/events/feed/ical`, type `ical`).
+- **Google Calendar ics works** for Butler (butlerlibrarynj@gmail.com) and Pompton Lakes (main plus three children's calendars;
+  one of those was empty on Dec 17).
+- **Assabet Interactive (Kinnelon, Ridgewood, Jefferson) is readable** as type `jsonld`: each event on
+  `/calendar/upcoming-events/` carries schema.org data (about a month ahead). Assabet gives a date plus a separate doorTime and a
+  duration; the scanner now reads those as local times (it used to read date-only events as the evening before).
+- **Morris County Park Commission** has a page reader: type `addevent` reads the AddEvent "Add to Calendar" blocks on
+  `/things-to-do/calendar/` and its /page/N/ pages, and the feed's `venues` map files each event under its listed park
+  (Frelinghuysen, Great Swamp Outdoor Ed, Pyramid Mountain, Fosterfields, Speedwell, Willowwood and the rest).
+  Morris Parks posts a season at a time: on Dec 17 it ran only to Dec 31. Recheck late December for January to March.
+- **Sterling Hill Mining Museum** Squarespace JSON works (type `squarespace`).
+- **Randolph Township library is broken** (the site now answers scripts with an empty bot-check page): manual until it changes.
+
 ## Worth building next
 Scanner types for **Engaged Patrons** (Pequannock, Lincoln Park, Rockaway Township, Madison: the richest kids' calendars near Kinnelon),
-**LibCal JSON** (honors the audience filter, unlike the BCCLS ics), and a page reader for **Morris County Parks** (no feed).
+**LibCal JSON** (honors the audience filter, unlike the BCCLS ics), **NY State Parks RSS** (Bear Mountain, Harriman, Sterling Forest;
+the date is in the title), and **Eventbrite organizers** (Riverdale and Denville libraries). The `venues` map now exists, so
+**See Passaic County** (tribe, several venues) can be split by venue too.
 
 ## Libraries
 
