@@ -16,9 +16,9 @@ for(const r of vals){const idx=before.findIndex(p=>p.n===r.n&&p.t===r.t&&!p.same
   const li=lines.findIndex(l=>l.startsWith('{n:'+JSON.stringify(r.n)+',')&&l.includes(',t:'+JSON.stringify(r.t)+','));if(li<0){miss.push(r.n+' (line)');continue}
   let l=lines[li];const kv=field+':'+JSON.stringify(r.v);
   const cur=curVal(l,field);
-  if(cur)l=r.v==null?l.replace(cur[0],''):l.replace(cur[0],','+kv);
+  if(cur)l=r.v==null?l.replace(cur[0],''):l.replace(cur[0],()=>','+kv);
   else if(r.v!=null){let pos=-1;for(const k of after){const m=l.indexOf(','+k+':');if(m>=0&&(pos<0||m<pos))pos=m}
-    l=pos<0?l.replace(/\}(,?)\s*$/,','+kv+'}$1'):l.slice(0,pos)+','+kv+l.slice(pos)}
+    l=pos<0?l.replace(/\}(,?)\s*$/,(_,c)=>','+kv+'}'+c):l.slice(0,pos)+','+kv+l.slice(pos)}
   lines[li]=l;done++}
 if(miss.length){console.error('not found:\n'+miss.join('\n'));process.exit(1)}
 const out=lines.join('\n'),aft=load(out);if(aft.length!==before.length)throw 'count changed';
