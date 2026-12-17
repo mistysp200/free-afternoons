@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4v4sj79lwbYhydpEwNx1Ekq7zdel1wwc2mlQwt6WiPU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-91KjJQoTcwp7bYRLQSy0QFLYLOomjGckdbSlEiEZj8A=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="bd20eb7afa">
 <title>Free Afternoons · Central Alberta</title>
@@ -224,6 +224,18 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbtn small{display:block;font-size:13px;opacity:.92}
 .fbtn .cnt{background:var(--onGold);color:#ffd57a;border-radius:999px;font:700 13px Inter,sans-serif;padding:1px 8px;margin-left:6px}
 .fbtn[aria-expanded=true]{outline:3px solid #fff;outline-offset:2px}
+/* the hero Filters button: brushed silver with a faint sheen that drifts across now and then */
+.prow .fbtn{position:relative;overflow:hidden;isolation:isolate;color:#1f2a24;background:linear-gradient(160deg,#f7f8fa 0%,#d9dde2 38%,#f1f3f5 55%,#c3c9d0 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(0,0,0,.12),0 2px 0 rgba(0,0,0,.22)}
+.prow .fbtn::after{content:"";position:absolute;inset:-40% auto -40% -60%;width:40%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75) 50%,transparent);transform:skewX(-18deg) translateX(0);animation:fsheen 7s ease-in-out 2s infinite}
+@keyframes fsheen{0%,72%{transform:skewX(-18deg) translateX(0)}100%{transform:skewX(-18deg) translateX(520%)}}
+@media(prefers-reduced-motion:reduce){.prow .fbtn::after{animation:none;display:none}}
+.prow .fbtn .cnt{background:#1f2a24;color:#e9edf1}
+@media(max-width:600px){.prow .pctl{display:flex;flex-wrap:wrap;overflow:visible}
+ .prow .pctl>*:not(.fbtn){flex:1 1 0!important}
+ .prow.hasdrive .pctl>*:not(.fbtn){flex:1 1 calc(50% - 3px)!important}
+ .prow .pctl .todsel,.prow .pctl .daybtn{field-sizing:fixed;min-width:0;width:100%;text-overflow:ellipsis}
+ .prow .pctl .fbtn{flex:1 1 100%!important;position:relative;right:auto;margin:2px 0 0;min-height:46px;border-radius:12px;justify-content:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(0,0,0,.12),0 2px 0 rgba(0,0,0,.22)}
+ .prow .pctl .fbtn b{font-size:16px}}
 .achips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .ach{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:4px 6px 4px 12px;font-size:14px;cursor:pointer;white-space:nowrap}
 @media(hover:hover){.ach:hover{background:rgba(255,255,255,.22)}}
@@ -892,7 +904,7 @@ body.giftopen{overflow:hidden}
       <select class="todsel" id="todSel" aria-label="Time of day"></select>
       <select class="todsel" id="driveSel" aria-label="Drive time" hidden></select>
       <select class="todsel pricesel" id="costSel" aria-label="Price per child"></select>
-      <button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b id="fbtnT">Filters</b></span></button>
+      <button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b id="fbtnT">Filter results here!</b></span></button>
 </div>
       <div class="custom" id="custom" hidden><select id="fS" aria-label="From"></select>to<select id="fE" aria-label="Until"></select></div>
       <div class="achips" id="achips"></div>
@@ -1670,7 +1682,7 @@ function renderPlanner(){
   ds.innerHTML=(dv.includes(F.maxMin)||F.maxMin>=ANYMIN?[]:[F.maxMin]).concat(dv).sort((a,b)=>a-b).map(v=>`<option value="${v}">${dl(v)}</option>`).join("");ds.value=String(Math.min(F.maxMin,ANYMIN));
   $("#custom").hidden=F.tod!=="custom"||anyDay();$("#fS").value=F.s;$("#fE").value=F.e;
   const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length;
-  $("#fbtnT").innerHTML="Filters"+(nf?`<span class="cnt">${nf} on</span>`:"");
+  $("#fbtnT").innerHTML="Filter results here!"+(nf?`<span class="cnt">${nf} on</span>`:"");
   $("#fbtn").setAttribute("aria-expanded",FOPEN);$("#fbarBtn").setAttribute("aria-expanded",FOPEN&&FFLOAT);
   $("#achips").innerHTML=ac.map(([k,l,ico])=>`<button type="button" class="ach" data-rm="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${ico||""}${esc(l)}<span aria-hidden="true">×</span></button>`).join("")+(ac.length>1?`<button type="button" class="clear" data-clearall="1">Clear all</button>`:"");
   if(document.activeElement!==$("#q"))$("#q").value=F.q;
