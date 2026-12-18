@@ -10,13 +10,13 @@ The owner asked for kayak/canoe rentals like the Brunswick and Freeport ones (Se
 Awesome Adventures, L.L.Bean Flying Point Paddling Center) and for ferries. Maine had a few paddling shops and no ferries;
 North Jersey had neither; Alberta had a handful of rentals and one cable ferry (Bleriot).
 
-## What this pass adds: 58 places and fixes to 26 listed places
+## What this pass adds: 58 places and fixes to 27 listed places
 
 | Region | Places | Pinned from a page | Needs a pin (PC) | Fixes (fields) on listed places |
 |---|---|---|---|---|
 | Maine | 35 | 16 | 19 | 27 fields on 17 places |
 | North Jersey | 16 | 8 | 8 | 2 fields on 2 places |
-| Central Alberta | 7 | 4 | 3 | 7 fields on 7 places |
+| Central Alberta | 7 | 4 | 3 | 10 fields on 8 places |
 
 By kind (`_kind`): Maine ferries 17, rentals 10, guided tours 5, lesson 1, free/cheap gear lending 2. North Jersey rentals 9,
 ferries 5, free kayaking 2. Alberta rentals 3, cable ferries 2, big-canoe tour 1, kids' paddle camp 1. `counts.json` has the
@@ -36,14 +36,15 @@ so it became fixes to the live Seaspray record, not a new place.
 Research-only fields: `_pinsrc`, `_how`, `_approx`, `_approx_ok`, `_pinnote`, `_addr`, `_kind`, `_note`, `_needpin`, `_free`,
 `_file`. `add-places.js` strips `_` fields. Map `_approx: true` (or a best-guess pin on an `_approx_ok` record) to `pa:1`.
 
-## Hold until the owner answers (the brief that starts you will carry his answers; if it doesn't, hold these)
+## The owner's answers (Dec 18): add all of them
 
-1. Pedal-boat and rowboat rentals, not kayaks: Verona Park Boat Rentals, Essex County Paddle Boat House (South Mountain),
-   Warinanco Park Boathouse Pedal Boats (North Jersey). Add only if he says yes.
-2. Lake Louise canoe rentals (Alberta): 191 km from Red Deer and $180 an hour. Add only if he says yes.
-3. Squirrel Island "Novelty" mailboat (Maine): a ride out and back to a private summer colony. Add only if he says yes.
-4. Alberta cable ferries (Crowfoot, Finnegan, and the live Bleriot record): no official page says they are free, so `ct` is
-   left out. Add "Free" only if he says to go on news/Wikipedia wording; otherwise leave the price out.
+1. Pedal-boat and rowboat rentals (Verona Park Boat Rentals, Essex County Paddle Boat House at South Mountain, Warinanco
+   Park Boathouse Pedal Boats): add.
+2. Lake Louise canoe rentals: add, and say plainly how expensive it is ($180 an hour). The tip already does. The site has
+   no other Lake Louise listing; if one turns up on the PC (STILL-HELD.md), put the same price note there too.
+3. Squirrel Island "Novelty" mailboat: add, as a ride out and back.
+4. Alberta cable ferries: list with a caveat, no Free tag. Crowfoot and Finnegan carry the caveat in `ct` and no kc/ac;
+   `reddeer-fixes.json` gives the live Bleriot Ferry the same `ct` and removes its kc 0 / ac 0 (set-field with v null).
 
 ## Steps, in order (one PC session)
 
@@ -53,7 +54,7 @@ Research-only fields: `_pinsrc`, `_how`, `_approx`, `_approx_ok`, `_pinnote`, `_
    Flatwater Paddle Co. at Monksville vs Long Pond Ironworks State Park (could be a fix instead; keep separate unless the
    park record already names the rental); Casco Bay Lines records vs any live Peaks Island or Fifth Maine Museum record
    (keep: the ferry is the outing). If add-places throws "dupe NAME", drop the newer record.
-3. **Add places.** `node tools/add-places.js <places file> <region>-places.json` per site (minus the held ones).
+3. **Add places.** `node tools/add-places.js <places file> <region>-places.json` per site (all of them).
 4. **Pins for the 30 needpin records.** Run `node tools/pin-audit.js <site>` and `node tools/apply-pins.js` (OpenStreetMap
    features first, then `_addr`). Shops, outfitters and ferry terminals need an exact pin at the shop, launch or terminal
    lot: no approximate pins for these. Only `_approx_ok` records (public launches: New Gloucester library boats at the

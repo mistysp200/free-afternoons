@@ -81,5 +81,38 @@
    "https://www.wetravel.com/trips/2026-in-city-public-paddling-program-hela-ventures-ltd-7615705977"
   ],
   "_file": "ab"
+ },
+ {
+  "n": "Bleriot Ferry",
+  "t": "Starland County",
+  "field": "ct",
+  "new": "No fare is listed on Alberta’s ferry page; news reports say the crossing is free, so check before you go.",
+  "why": "Owner Dec 18: Alberta cable ferries get a caveat, not a Free tag. Neither alberta.ca/alberta-ferry-schedules nor 511 Alberta states a fare or that the ferry is free.",
+  "src": [
+   "https://www.alberta.ca/alberta-ferry-schedules"
+  ],
+  "_file": "thread"
+ },
+ {
+  "n": "Bleriot Ferry",
+  "t": "Starland County",
+  "field": "kc",
+  "new": null,
+  "why": "Same: remove kc 0 so the ferry is not filtered as free.",
+  "src": [
+   "https://www.alberta.ca/alberta-ferry-schedules"
+  ],
+  "_file": "thread"
+ },
+ {
+  "n": "Bleriot Ferry",
+  "t": "Starland County",
+  "field": "ac",
+  "new": null,
+  "why": "Same: remove ac 0.",
+  "src": [
+   "https://www.alberta.ca/alberta-ferry-schedules"
+  ],
+  "_file": "thread"
  }
 ]

@@ -33,9 +33,10 @@
    "https://511.alberta.ca/help/endpoint/ferryterminals"
   ],
   "checked": "2026-12-18",
-  "_note": "FARE CHECK 2026-12-18: neither alberta.ca/alberta-ferry-schedules nor 511 Alberta's ferry page states a fare or that the ferry is free, so kc/ac/ct were removed. News sites (Daily Hive, Curiocity) and Wikipedia say Alberta's river ferries are free; if the owner accepts that, restore ct 'Free.' with kc 0, ac 0, _free true. Pin is from the sample row on 511's API help page (agency site). Blackfoot Crossing mention is a nearby-place suggestion, not from the ferry page; delete if unwanted.",
+  "_note": "FARE CHECK 2026-12-18: neither alberta.ca/alberta-ferry-schedules nor 511 Alberta's ferry page states a fare or that the ferry is free, so kc/ac/ct were removed. News sites (Daily Hive, Curiocity) and Wikipedia say Alberta's river ferries are free; if the owner accepts that, restore ct 'Free.' with kc 0, ac 0, _free true. Pin is from the sample row on 511's API help page (agency site). Blackfoot Crossing mention is a nearby-place suggestion, not from the ferry page; delete if unwanted. OWNER Dec 18: list with a caveat, no Free tag.",
   "_free": null,
-  "_file": "ab"
+  "_file": "ab",
+  "ct": "No fare is listed on Alberta’s ferry page; news reports say the crossing is free, so check before you go."
  },
  {
   "n": "Finnegan Ferry (Red Deer River)",
@@ -67,9 +68,10 @@
    "https://alberta.ca/alberta-ferry-schedules"
   ],
   "checked": "2026-12-18",
-  "_note": "FARE CHECK 2026-12-18: neither alberta.ca/alberta-ferry-schedules nor 511 Alberta's ferry page states a fare or that the ferry is free, so kc/ac/ct were removed. News sites (Daily Hive, Curiocity) and Wikipedia say Alberta's river ferries are free; if the owner accepts that, restore ct 'Free.' with kc 0, ac 0, _free true. End of season date not given on the official page (m 4-10 is a best guess, verify). 174 km from Red Deer by straight line (Wikipedia hamlet coords used only for the distance check, not as pin). Pin retry 2026-12-18: 511 help page sample data has only Crowfoot and Klondyke.",
+  "_note": "FARE CHECK 2026-12-18: neither alberta.ca/alberta-ferry-schedules nor 511 Alberta's ferry page states a fare or that the ferry is free, so kc/ac/ct were removed. News sites (Daily Hive, Curiocity) and Wikipedia say Alberta's river ferries are free; if the owner accepts that, restore ct 'Free.' with kc 0, ac 0, _free true. End of season date not given on the official page (m 4-10 is a best guess, verify). 174 km from Red Deer by straight line (Wikipedia hamlet coords used only for the distance check, not as pin). Pin retry 2026-12-18: 511 help page sample data has only Crowfoot and Klondyke. OWNER Dec 18: list with a caveat, no Free tag.",
   "_free": null,
-  "_file": "ab"
+  "_file": "ab",
+  "ct": "No fare is listed on Alberta’s ferry page; news reports say the crossing is free, so check before you go."
  },
  {
   "n": "Glenmore Sailing School canoe and kayak rentals",
@@ -259,7 +261,7 @@
   "ag": "Each canoe takes three adults, or two adults (16 and older) with two small children under 25 kg (55 lb)",
   "pk": "The Lake Louise lakeshore lot is paid parking from May to October and fills by sunrise. Parks Canada runs a shuttle from the Lake Louise Park and Ride that must be booked ahead; youth 17 and under ride free.",
   "ed": "The hotel's boathouse on the west shore rents canoes to anyone for a paddle on Lake Louise's turquoise water under the Victoria Glacier. Two parents can bring two small children in one canoe.",
-  "tip": "Rentals are first come, first served with no reservations, and the line grows quickly on summer days, so go early and plan the shuttle or parking well ahead. It is expensive, so a half hour is plenty for small kids.",
+  "tip": "Rentals are first come, first served with no reservations, and the line grows quickly on summer days, so go early and plan the shuttle or parking well ahead. At 80 an hour this is one of the priciest paddles anywhere, so a half hour is plenty for small kids, or just watch the canoes from the shore path.",
   "web": "chateau-lake-louise.com",
   "src": [
    "https://www.chateau-lake-louise.com/activities/canoeing/",
@@ -267,7 +269,7 @@
    "https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise/renseignements-sur-le-stationnement-parking-information"
   ],
   "checked": "2026-12-18",
-  "_note": "About 191 km from Red Deer by straight line, near the edge of the range: owner to decide. Prices carry no year; boathouse closed for 2026, back summer 2027 (m 6-9 is a guess from 'summer', verify). Life jackets not mentioned on the hotel pages. Parking details on the Parks Canada page are dated 2024 seasons (fee hours shown for 2024); shuttle youth-free policy from same page.",
+  "_note": "About 191 km from Red Deer by straight line, near the edge of the range: owner to decide. Prices carry no year; boathouse closed for 2026, back summer 2027 (m 6-9 is a guess from 'summer', verify). Life jackets not mentioned on the hotel pages. Parking details on the Parks Canada page are dated 2024 seasons (fee hours shown for 2024); shuttle youth-free policy from same page. OWNER Dec 18: keep, and say plainly how expensive it is.",
   "_free": false,
   "_file": "ab"
  }
