@@ -6,7 +6,7 @@ Counts: Maine 5, North Jersey 5, Central Alberta 2.
 
 ## YMCA veggie vans
 - **Maine:** I found no YMCA mobile market or veggie van. The one Y link is the Bath Area Family YMCA, which hosts an MCHPP sharing table on Thursday mornings. That table is included under Merrymeeting Gleaners.
-- **NJ:** The NJ YMCA State Alliance ran a SNAP-Ed "Veggie Van" training in Aug 2025 (njymca.org newsletter). The page names no Y that runs a van, and it gives no stops or schedule, so I left it out. The closest real thing in our counties is City Green's Veggie Mobile in Clifton/Paterson, which is included.
+- **NJ:** The NJ YMCA State Alliance ran a SNAP-Ed "Veggie Van" training in Aug 2025 (njymca.org newsletter). The page names no Y that runs a van, and it gives no stops or schedule, so I left it out. The closest real thing in our counties is City Green's Veggie Mobile in Clifton/Paterson; it was left off on the owner's word.
 - **Alberta:** I found no Y program.
 
 ## Included (and caveats)
@@ -20,7 +20,7 @@ Counts: Maine 5, North Jersey 5, Central Alberta 2.
 ### North Jersey
 - **CUMAC mobile pantry** (Passaic County): income or benefit rules apply, and you register online. The events page lists four stops on Dec 22-23. January isn't posted yet, so the stops need refreshing monthly. The page doesn't say whether produce is included. The CUMAC Marketplace itself offers fresh produce, but a household can't use both in the same month.
 - **IFPN free farmers market** (Morris Plains): only for enrolled clients. There's no income limit, but you need proof of Morris County residency. The market is on the first four Fridays and you sign up for a time slot. The nj.json file already has the general IFPN entry, and this one is specifically the produce market.
-- **City Green Veggie Mobile and winter markets** (Clifton): **not free**. It's discounted produce for sale, and SNAP and WIC FMNP shoppers get their benefits doubled through Good Food Bucks. I kept it because it's the direct "veggie van" equivalent in the region. The Veggie Mobile season has ended, and the two winter markets are Dec 16 (already past) and Jan 13, 2-5pm. Drop the entry or hide it until spring if the page should list free things only.
+- **City Green Veggie Mobile and winter markets** (Clifton): **not free**. It's discounted produce for sale, and SNAP and WIC FMNP shoppers get their benefits doubled through Good Food Bucks. Left off on the owner's word ("Leave it off"). The Veggie Mobile season has ended, and the two winter markets are Dec 16 (already past) and Jan 13, 2-5pm. Drop the entry or hide it until spring if the page should list free things only.
 - **Project Self-Sufficiency food pantry** (Newton): for Sussex and Warren County residents. The pre-bagged groceries include produce.
 - **PSS Journey mobile van:** I read the December 2026 schedule PDF. It names towns by week, but the grid doesn't tie each town clearly to a day. January isn't posted, and the page says to call for the exact parking spot. It's described as bringing "free food and essential resources", but it doesn't say whether produce is included.
 
