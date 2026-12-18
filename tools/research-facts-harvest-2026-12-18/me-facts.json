@@ -2795,7 +2795,7 @@
   "n": "Maine Historical Society & Wadsworth-Longfellow House",
   "t": "Portland",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "General Peleg Wadsworth, the poet's grandfather, built this house in 1785 as Portland's first all-brick home. It's now the oldest standing building on the peninsula.",
@@ -2806,9 +2806,34 @@
     "https://hwlongfellow.org/house_wlh_overview.shtml"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q01"
+  "facts": [
+   [
+    "In 1814 a kitchen chimney fire burned the roof off this house. The family rebuilt and added a whole third story with seven more bedrooms.",
+    "https://www.hwlongfellow.org/house_exterior.shtml"
+   ],
+   [
+    "The front door still wears its original brass knocker.",
+    "https://www.hwlongfellow.org/house_exterior.shtml"
+   ],
+   [
+    "On a clear day, the family could see the White Mountains from the second-floor windows.",
+    "https://www.hwlongfellow.org/house_exterior.shtml"
+   ],
+   [
+    "When Peleg Wadsworth bought the lot in 1784, it stretched all the way from today's Congress Street down to Back Cove.",
+    "https://hwlongfellow.org/house_garden.shtml"
+   ],
+   [
+    "The garden's Children's Gate was first made to honor the poet's fondness for kids. The original wore out and came down in the 1960s, and a copy went up in 2012.",
+    "https://hwlongfellow.org/house_garden.shtml"
+   ],
+   [
+    "A lilac from Anne Longfellow Pierce's days was dug up during the 2007 library work, nursed at a garden center and planted back home.",
+    "https://hwlongfellow.org/house_garden.shtml"
+   ]
+  ],
+  "note": "hwlongfellow.org house and garden pages",
+  "batch": "me-q05"
  },
  {
   "i": 328,
@@ -12613,80 +12638,165 @@
   "n": "Segerstrom Preserve at Squam Creek",
   "t": "Westport Island",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "An oyster starts life drifting, then glues itself to something hard and becomes a tiny \"spat.\"",
     "https://repository.library.noaa.gov/view/noaa/42007/noaa_42007_DS1.pdf"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "Timothy Dunton's family settled this land around 1740, one of the first homesteads on Westport Island.",
+    "https://www.kennebecestuary.org/segerstrom-westport-island"
+   ],
+   [
+    "The Hodgdon family's house foundation, livestock pens, stone walls and family cemetery still lie in the southern part of the preserve.",
+    "https://www.kennebecestuary.org/segerstrom-westport-island"
+   ],
+   [
+    "Carl and Barbara Segerstrom, the preserve's namesakes, bought the land from a woman who had just turned 90.",
+    "https://www.kennebecestuary.org/segerstrom-westport-island"
+   ],
+   [
+    "River otters use the salt marsh here, and a working oyster farm sits in view out on Squam Creek.",
+    "https://www.kennebecestuary.org/segerstrom-westport-island"
+   ]
+  ],
+  "note": "Kennebec Estuary Land Trust preserve page",
+  "batch": "me-q07"
  },
  {
   "i": 1173,
   "n": "Wright House and Landing",
   "t": "Westport Island",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Striped bass were once so plentiful that settlers used them to fertilize crops, until the practice was banned in 1649.",
     "https://www.fisheries.noaa.gov/feature-story/21-migratory-fish-facts-thatll-make-you-say-i-never-knew"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "The landing honors Mary and Adrien Wright, whose will gave the town first chance to buy the land.",
+    "https://lcnme.com/currentnews/westport-island-dedicates-wright-landing"
+   ],
+   [
+    "A $104,500 grant paid for the 155-foot jetty beside the boat launch.",
+    "https://lcnme.com/currentnews/westport-island-dedicates-wright-landing"
+   ],
+   [
+    "The building at the landing holds the island's history center and a food pantry.",
+    "https://www.westportisland.gov/community/public-land"
+   ]
+  ],
+  "note": "Lincoln County News on the dedication; town public-land page",
+  "batch": "me-q07"
  },
  {
   "i": 1174,
   "n": "Zak Preserve",
   "t": "Boothbay",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A horseshoe crab isn't really a crab. Its closer relatives are spiders and scorpions.",
     "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "At 208 acres, Zak is the Boothbay Region Land Trust's largest preserve.",
+    "https://bbrlt.org/preserves/zak/"
+   ],
+   [
+    "Michael and Roxanne Zak helped buy 149 acres here in 2003, then added 52 acres of their own land.",
+    "https://bbrlt.org/preserves/zak/"
+   ],
+   [
+    "The preserve holds one of the few big open fields still left on the Boothbay Peninsula.",
+    "https://bbrlt.org/preserves/zak/"
+   ],
+   [
+    "A trail runs more than seven miles north from Zak to Dodge Point in Newcastle, part of a wild corridor between the Sheepscot and Damariscotta rivers.",
+    "https://bbrlt.org/preserves/zak/"
+   ],
+   [
+    "The east side of the preserve holds the headwaters of Wildcat Creek.",
+    "https://bbrlt.org/preserves/zak/"
+   ]
+  ],
+  "note": "Boothbay Region Land Trust preserve page",
+  "batch": "me-q07"
  },
  {
   "i": 1175,
   "n": "Linekin Preserve and Burley Loop",
   "t": "Boothbay",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A beaver can swim underwater for six or seven minutes and still not be wet to the skin, thanks to its oiled fur coat.",
     "https://www.hww.ca/en/wildlife/mammals/beaver.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "Old stone walls in the Linekin section show it was once pasture, probably for sheep.",
+    "https://bbrlt.org/preserves/linekin-preserve-burley-preserve/"
+   ],
+   [
+    "The Burley section was probably never logged, and patches of old-growth evergreen woods remain.",
+    "https://bbrlt.org/preserves/linekin-preserve-burley-preserve/"
+   ],
+   [
+    "The Burley Preserve was given in 2006 to honor William and Lina Burley's wish that people should be able to walk the land.",
+    "https://bbrlt.org/preserves/linekin-preserve-burley-preserve/"
+   ],
+   [
+    "The trails climb a rocky ridge from near Linekin Bay and drop to 651 feet of Damariscotta River shore.",
+    "https://bbrlt.org/preserves/linekin-preserve-burley-preserve/"
+   ],
+   [
+    "An old beaver dam and a lily pond sit along the way.",
+    "https://bbrlt.org/preserves/linekin-preserve-burley-preserve/"
+   ]
+  ],
+  "note": "Boothbay Region Land Trust preserve page",
+  "batch": "me-q07"
  },
  {
   "i": 1176,
   "n": "Saunders Preserve",
   "t": "Boothbay",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The bacteria in one acre of soil can weigh as much as a cow or two.",
     "https://www.ars.usda.gov/plains-area/sidney-mt/northern-plains-agricultural-research-laboratory/nparl-docs/just-for-kids/soils-organisms/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "The preserve honors Marshall and Margaret Saunders, whose family gave the land in 1993 to stay a wildlife sanctuary for good.",
+    "https://bbrlt.org/preserves/saunders/"
+   ],
+   [
+    "The trail follows Kelly Brook just before it spills into Pleasant Cove on the Damariscotta River.",
+    "https://bbrlt.org/preserves/saunders/"
+   ],
+   [
+    "Trails run along both banks of Kelly Brook, with little bridges carrying the yellow trail across.",
+    "https://bbrlt.org/preserves/saunders/"
+   ]
+  ],
+  "note": "Boothbay Region Land Trust preserve page",
+  "batch": "me-q07"
  },
  {
   "i": 1177,
@@ -12821,16 +12931,33 @@
   "n": "Hatchtown Preserve",
   "t": "Bristol",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Alutiiq kayak builders measured with their own arms, hands and fingers.",
     "https://alutiiqmuseum.org/alutiiq-people/subsistence/qayat/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "A family gave these 35 acres in 2015 so the land would stay wild and open to paddlers on the Pemaquid River.",
+    "https://www.coastalrivers.org/trails/hatchtown-preserve/"
+   ],
+   [
+    "One loop circles an almost-island on the Pemaquid River, and the blue trail ends at a gentle pull-out for canoes and kayaks.",
+    "https://www.coastalrivers.org/trails/hatchtown-preserve/"
+   ],
+   [
+    "Goldenseal, blue bead lily and trout lily bloom here in spring.",
+    "https://www.coastalrivers.org/trails/hatchtown-preserve/"
+   ],
+   [
+    "Spring peepers chorus from the preserve's vernal pool and wetlands each spring.",
+    "https://www.coastalrivers.org/trails/hatchtown-preserve/"
+   ]
+  ],
+  "note": "Coastal Rivers trail page",
+  "batch": "me-q07"
  },
  {
   "i": 1182,
@@ -12936,112 +13063,223 @@
   "n": "Huston Landing",
   "t": "Damariscotta",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Most glaciers creep, but some suddenly surge, racing several yards a day for weeks.",
     "https://nsidc.org/learn/parts-cryosphere/glaciers/science-glaciers"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "A big glacial erratic, a boulder dropped by melting ice, marks a junction on the trail.",
+    "https://www.coastalrivers.org/trails/huston-landing/"
+   ],
+   [
+    "The shore has a tombolo, a strip of sand that ties an island to the mainland.",
+    "https://www.coastalrivers.org/trails/huston-landing/"
+   ],
+   [
+    "Horseshoe crabs come ashore here to spawn in spring.",
+    "https://www.coastalrivers.org/trails/huston-landing/"
+   ],
+   [
+    "The 10 acres, with more than 500 feet of Damariscotta River shore, were donated by J. Huston Dodge Sr.",
+    "https://www.coastalrivers.org/trails/huston-landing/"
+   ]
+  ],
+  "note": "Coastal Rivers trail page",
+  "batch": "me-q07"
  },
  {
   "i": 1186,
   "n": "Sarah Weston Kent Preserve",
   "t": "Bremen",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "On one forest floor, a single footstep can rest on about 16,000 tiny creatures with some 120,000 legs between them.",
     "https://www.ars.usda.gov/plains-area/sidney-mt/northern-plains-agricultural-research-laboratory/nparl-docs/just-for-kids/soils-organisms/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "The trail is planned to reach McCurdy Pond, which would make it the first public trail to that water.",
+    "https://www.coastalrivers.org/trails/sarah-weston-kent-preserve/"
+   ],
+   [
+    "The woods here are growing back after old timber cutting, which is why the trees come in so many heights.",
+    "https://www.coastalrivers.org/trails/sarah-weston-kent-preserve/"
+   ],
+   [
+    "Porcupines feed in these woods and leave their chewing behind.",
+    "https://www.coastalrivers.org/trails/sarah-weston-kent-preserve/"
+   ]
+  ],
+  "note": "Coastal Rivers trail page; namesake not given",
+  "batch": "me-q07"
  },
  {
   "i": 1187,
   "n": "Library Park",
   "t": "South Bristol",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some termite queens can lay 6,000 to 7,000 eggs a day and live for decades.",
     "https://www.uky.edu/Ag/Entomology/ythfacts/bugfun/trivia.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "The same donor gave both the park's first two parcels and the land for the library next door.",
+    "https://www.coastalrivers.org/trails/library-park/"
+   ],
+   [
+    "A link trail built in 2004 joins Library Park to the town's Tracy Shore Preserve.",
+    "https://www.coastalrivers.org/trails/library-park/"
+   ],
+   [
+    "The bench at the shore looks out over John's Bay to Witch Island.",
+    "https://www.coastalrivers.org/trails/library-park/"
+   ]
+  ],
+  "note": "Coastal Rivers trail page",
+  "batch": "me-q07"
  },
  {
   "i": 1188,
   "n": "Tracy Shore Preserve",
   "t": "South Bristol",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Fairy shrimp eggs sleep through the winter in a dry pool bed and hatch when spring fills it again.",
     "https://extension.psu.edu/vernal-ponds-seasonal-habitats-for-wildlife"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "The preserve is named for Dwight Tracy, a keen naturalist, and his wife, Dr. Tracy, a well-known pediatrician.",
+    "https://www.coastalrivers.org/trails/tracy-shore/"
+   ],
+   [
+    "The trail to Library Park follows the path the Tracys' daughter walked to school to stay off the road.",
+    "https://www.coastalrivers.org/trails/tracy-shore/"
+   ],
+   [
+    "The Tracys gave the land to The Nature Conservancy, which later handed it to the Town of South Bristol.",
+    "https://www.coastalrivers.org/trails/tracy-shore/"
+   ],
+   [
+    "Huge glacial erratics and rock outcrops give these woods their dramatic look.",
+    "https://www.coastalrivers.org/trails/tracy-shore/"
+   ],
+   [
+    "Hobblebush grows thick here, with creamy flowers in spring and red berries in fall.",
+    "https://www.coastalrivers.org/trails/tracy-shore/"
+   ]
+  ],
+  "note": "Coastal Rivers trail page",
+  "batch": "me-q07"
  },
  {
   "i": 1189,
   "n": "Colby Wildlife Preserve",
   "t": "Edgecomb",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "On a single spring night a female horseshoe crab can lay up to 20,000 eggs in the sand.",
     "https://nationalzoo.si.edu/animals/horseshoe-crab"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "Salt Marsh Cove was once a busy spot, with salt works, an ice business, a brickyard, a ferry landing, sawmills and gristmills at different times.",
+    "https://bbrlt.org/preserves/colby/"
+   ],
+   [
+    "The trail to the shore follows an old road.",
+    "https://bbrlt.org/preserves/colby/"
+   ],
+   [
+    "Salt Marsh Cove is a protected basin, counted as important to the health of the whole Damariscotta River.",
+    "https://bbrlt.org/preserves/colby/"
+   ]
+  ],
+  "note": "Boothbay Region Land Trust preserve page",
+  "batch": "me-q07"
  },
  {
   "i": 1190,
   "n": "Denny Reed and Mica Mine Trails (The Basin)",
   "t": "Phippsburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "After spring rain, a fungus called cedar apple rust turns brown knobs on cedars into orange jelly tentacles, like tiny sea anemones.",
     "https://mdc.mo.gov/discover-nature/field-guide/cedar-apple-rust"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "In 2006 an anonymous donor gave The Nature Conservancy 1,910 acres here, making the Basin its largest coastal preserve in Maine.",
+    "https://origin-www.nature.org/en-us/get-involved/how-to-help/places-we-protect/me-basin-preserve/"
+   ],
+   [
+    "The Denny Reed Trail crosses an old mill dam. In the early 1800s the tides here powered a sawmill, a gristmill and a carding mill for wool.",
+    "https://origin-www.nature.org/en-us/get-involved/how-to-help/places-we-protect/me-basin-preserve/"
+   ],
+   [
+    "Pasture Ridge, down the middle of the preserve, holds one of the largest pitch pine woodlands in Maine.",
+    "https://origin-www.nature.org/en-us/get-involved/how-to-help/places-we-protect/me-basin-preserve/"
+   ],
+   [
+    "A big stand of black gum grows here, a southern tree at the very northern edge of its range.",
+    "https://origin-www.nature.org/en-us/get-involved/how-to-help/places-we-protect/me-basin-preserve/"
+   ],
+   [
+    "A fenced orchard here grows blight-resistant American chestnut seeds for future forests.",
+    "https://origin-www.nature.org/en-us/get-involved/how-to-help/places-we-protect/me-basin-preserve/"
+   ],
+   [
+    "The Mica Mine Trail passes the remains of an old mica mine.",
+    "https://origin-www.nature.org/en-us/get-involved/how-to-help/places-we-protect/me-basin-preserve/"
+   ]
+  ],
+  "note": "The Nature Conservancy preserve page",
+  "batch": "me-q07"
  },
  {
   "i": 1191,
   "n": "Pork Point Walking Trail",
   "t": "Bowdoinham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A ruby-throated hummingbird can beat its wings more than 50 times a second.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Birds/Ruby-Throated-Hummingbird"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q04"
+  "facts": [
+   [
+    "Pork Point's farm fields sit on Winooski and Hadley silt loams, counted among the very best farming soils in Maine.",
+    "https://kennebecestuary.org/news/protecting-porkpoint-farmland"
+   ],
+   [
+    "Pork Point is squeezed between the Kennebec and Abagadasset Rivers on Merrymeeting Bay, and its shore is a freshwater marsh that still rises and falls with the tide.",
+    "https://kennebecestuary.org/news/protecting-porkpoint-farmland"
+   ]
+  ],
+  "note": "town trail pages have no story; KELT Pork Point farmland page",
+  "batch": "me-q08"
  },
  {
   "i": 1192,
@@ -13056,168 +13294,310 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "none: town pages list no history; IFW PDF failed to load",
+  "batch": "me-q08"
  },
  {
   "i": 1194,
   "n": "Butler Head Preserve",
   "t": "Bath",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One aphid can produce 50 babies in a week, and those babies can be grown up a week later.",
     "https://www.uky.edu/Ag/Entomology/ythfacts/bugfun/trivia.htm"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "Butler Head is 141 acres of city-owned woods poking out into Merrymeeting Bay, right inside Bath.",
+    "https://www.cityofbathmaine.gov/Departments/Public-Works/Forestry-Division/Butler-Head"
+   ],
+   [
+    "Protecting Butler Head for good took about twenty years of nudging. Bath and the Kennebec Estuary Land Trust finally placed a conservation easement on it in 2014.",
+    "https://www.kennebecestuary.org/news/remembering-tom-barrington"
+   ],
+   [
+    "One of the volunteers behind the effort liked to say he wore two hats, one for each head: Thorne Head and Butler Head, the two wooded points he worked to save in Bath.",
+    "https://www.kennebecestuary.org/news/remembering-tom-barrington"
+   ]
+  ],
+  "note": "city page + KELT tribute page",
+  "batch": "me-q08"
  },
  {
   "i": 1195,
   "n": "Bradley Pond Farm Preserve",
   "t": "Topsham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Rivers can help prevent floods, by giving extra rainwater and snowmelt somewhere to go.",
     "https://www.nps.gov/articles/000/idkt_rivers.htm"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "Bradley Pond Farm was the Brunswick-Topsham Land Trust's first protected land that the public was allowed to walk on, back in 1991.",
+    "https://www.btlt.org/trails-bradley-pond-farm-preserve/"
+   ],
+   [
+    "The farm is still privately owned. Its 163 acres of fields, woods and wetlands stay open to walkers through a conservation easement.",
+    "https://www.btlt.org/trails-bradley-pond-farm-preserve/"
+   ],
+   [
+    "The preserve has more than 4,000 feet of shoreline, split between Bradley Pond and the Cathance River.",
+    "https://www.btlt.org/trails-bradley-pond-farm-preserve/"
+   ]
+  ],
+  "note": "BTLT preserve page",
+  "batch": "me-q08"
  },
  {
   "i": 1196,
   "n": "Tarbox Preserve",
   "t": "Topsham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A small vernal pool can hold as many breeding frogs and salamanders as a bigger wetland, or even more.",
     "https://extension.unh.edu/resource/vernal-pools"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "In June 2020, twelve young American chestnut trees grown at the University of Maine were planted here, meant to grow into a small grove of a tree that blight nearly wiped out.",
+    "https://www.restore.org/maineenvironews/2020/6/25/american-chestnut-trees-planted-in-topsham"
+   ],
+   [
+    "One of the trails crosses an old log yard where cut timber used to be stacked. The woods have since grown back over it.",
+    "https://www.mainetrailfinder.com/trails/trail/tarbox-preserve"
+   ],
+   [
+    "Tarbox Preserve was an important place for the Abenaki people, and later generations used it for timber and farming, which is why old stone walls run through the woods.",
+    "https://www.btlt.org/trails-tarbox-preserve/"
+   ],
+   [
+    "The preserve sits between two rivers, the Cathance and the Muddy, with more than 4,000 feet of riverbank between them.",
+    "https://www.btlt.org/trails-tarbox-preserve/"
+   ]
+  ],
+  "note": "BTLT page, Maine Trail Finder, Maine Environmental News (chestnuts)",
+  "batch": "me-q08"
  },
  {
   "i": 1197,
   "n": "Androscoggin Woods",
   "t": "Topsham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "After laying eggs, a female giant water bug glues them to the male's back, and Dad carries them around until they hatch.",
     "https://mdc.mo.gov/discover-nature/field-guide/giant-water-bugs"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "The Arasagunticook, part of the Wabanaki, grew corn on the rich floodplain along this stretch of the Androscoggin and fished the river.",
+    "https://www.mainetrailfinder.com/trails/trail/androscoggin-woods"
+   ],
+   [
+    "The Androscoggin was once one of the most polluted rivers in the country. It helped spur Senator Ed Muskie of Rumford, Maine, to push the Clean Water Act through Congress in 1972.",
+    "https://www.mainetrailfinder.com/trails/trail/androscoggin-woods"
+   ],
+   [
+    "Freshwater mussels and clams living along this shore help keep the river clean.",
+    "https://www.btlt.org/trails-androscoggin-woods/"
+   ],
+   [
+    "This 53-acre preserve has nearly two miles of Androscoggin River shoreline, and was conserved in 2019.",
+    "https://www.btlt.org/trails-androscoggin-woods/"
+   ]
+  ],
+  "note": "BTLT page + Maine Trail Finder",
+  "batch": "me-q08"
  },
  {
   "i": 1198,
   "n": "Cooley Preserve at Center Pond",
   "t": "Phippsburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A beaver can close its lips behind its front teeth, so it can chew sticks underwater without getting a mouthful.",
     "https://www.hww.ca/en/wildlife/mammals/beaver.html"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "The Center Pond preserve covers 253 acres, with vernal pools, high ledges, small streams and a beaver pond all tucked inside.",
+    "https://www.mainetrailfinder.com/trails/trail/center-pond-preserve"
+   ],
+   [
+    "Three old farm foundations hide in these woods, left from the days when the land was farmed.",
+    "https://www.mainetrailfinder.com/trails/trail/center-pond-preserve"
+   ]
+  ],
+  "note": "Maine Trail Finder (land trust's own pages are directions only)",
+  "batch": "me-q08"
  },
  {
   "i": 1199,
   "n": "Ridgewell Preserve and Phippsburg Town Forest",
   "t": "Phippsburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first dinosaur skeleton ever put together and shown to the public came from Haddonfield, New Jersey, and went on display in 1868.",
     "https://drexel.edu/ans/exhibits/dinosaur-hall/"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "A trail off the ridge leads to a spot on town land known as Dinosaur Rocks.",
+    "https://www.mainetrailfinder.com/trails/trail/ridgewell-preserve?lid=14"
+   ],
+   [
+    "The main trail runs through a large stand of pitch pine.",
+    "https://www.mainetrailfinder.com/trails/trail/ridgewell-preserve?lid=14"
+   ],
+   [
+    "From this 46-acre preserve you can look out to Seguin Island and the open Atlantic.",
+    "https://www.mainetrailfinder.com/trails/trail/ridgewell-preserve?lid=14"
+   ]
+  ],
+  "note": "Maine Trail Finder",
+  "batch": "me-q08"
  },
  {
   "i": 1200,
   "n": "Sprague Pond Preserve",
   "t": "Phippsburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A beaver's flat tail is also its pantry: it stores fat there to live on in winter.",
     "https://nationalzoo.si.edu/animals/beaver"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "Sprague Pond is almost 10 acres and fed by springs, which keeps it deep and cold.",
+    "https://phippsburglandtrust.org/visit-the-land/"
+   ],
+   [
+    "A seasonal waterfall on the pond's west side goes by the name Skull Falls.",
+    "https://www.mainetrailfinder.com/trails/trail/sprague-pond-preserve"
+   ],
+   [
+    "The nearby Burnt Ledge, also called Pasture Ridge, holds one of the largest pitch pine woodlands in Maine, shaped over time by fire.",
+    "https://www.mainetrailfinder.com/trails/trail/sprague-pond-preserve"
+   ],
+   [
+    "The neighboring Basin is The Nature Conservancy's largest coastal preserve in Maine, and it has black gum trees, a southern species near the northern edge of its range.",
+    "https://www.mainetrailfinder.com/trails/trail/sprague-pond-preserve"
+   ]
+  ],
+  "note": "land trust Visit the Land page + Maine Trail Finder",
+  "batch": "me-q08"
  },
  {
   "i": 1201,
   "n": "Noble Hill Preserve",
   "t": "Phippsburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Marbled salamanders jump the gun: they lay eggs in dry pool beds in fall and wait for winter water to fill them.",
     "https://www.nps.gov/articles/spring-amphibian-timeline.htm"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "A jumble of boulders in a horse pasture here is thought to be all that remains of Fort Noble's foundation, from 1734.",
+    "https://mainetrailfinder.com/trails/trail/nobel-hill-preserve"
+   ],
+   [
+    "The preserve has more than a quarter mile of Kennebec River shoreline, plus high rock ledges on its east side.",
+    "https://mainetrailfinder.com/trails/trail/nobel-hill-preserve"
+   ],
+   [
+    "Noble Hill was given to the Phippsburg Land Trust by a couple from Lincoln, Massachusetts, Mr. and Mrs. Robert Cunningham.",
+    "https://phippsburglandtrust.org/visit-the-land/"
+   ]
+  ],
+  "note": "Maine Trail Finder + land trust page",
+  "batch": "me-q08"
  },
  {
   "i": 1202,
   "n": "Spirit Pond Preserve and McDonald Sanctuary",
   "t": "Phippsburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Birding has a World Series. It started at midnight in May 1984, when 13 teams set out on a 24-hour treasure hunt to find the most kinds of birds.",
     "https://njaudubon.org/world-series-of-birding/"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "Three stones carved with runes turned up near Spirit Pond in 1971. A leading scholar of Norse languages decided Vikings didn't carve them, and that they were probably made after 1932.",
+    "https://journals.uc.edu/index.php/vl/article/view/5158"
+   ],
+   [
+    "Spirit Pond is tidal, so it rises and falls with the ocean, and clam diggers work its flats.",
+    "https://www.mainetrailfinder.com/trails/trail/spirit-pond-preserve"
+   ],
+   [
+    "The land trust bought the McDonald Sanctuary in 2012, which saved the last stretch of Spirit Pond shore that hadn't been built on.",
+    "https://phippsburglandtrust.org/visit-the-land/"
+   ],
+   [
+    "The trails pass an old mill dam and stone walls, and the McDonald loop goes through old-growth hardwoods.",
+    "https://www.mainetrailfinder.com/trails/trail/spirit-pond-preserve"
+   ]
+  ],
+  "note": "land trust page, Maine Trail Finder, Haugen article abstract (runestones)",
+  "batch": "me-q08"
  },
  {
   "i": 1204,
   "n": "Greenleaf Preserve",
   "t": "Phippsburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A horseshoe crab flipped over by the waves can use its long pointy tail to turn itself back over.",
     "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "This old farm still shows signs of the people who lived here, from stone walls to old road beds.",
+    "https://www.mainetrailfinder.com/trails/trail/greenleaf-preserve"
+   ],
+   [
+    "The remains of an old dam here once held back a pond used by the farm and for cutting ice.",
+    "https://phippsburglandtrust.org/visit-the-land/"
+   ],
+   [
+    "Daffodils, daylilies, myrtle and honeysuckle still bloom in the woods here, planted by people long gone and now growing wild.",
+    "https://www.mainetrailfinder.com/trails/trail/greenleaf-preserve"
+   ]
+  ],
+  "note": "Maine Trail Finder + land trust page",
+  "batch": "me-q08"
  },
  {
   "i": 1205,
@@ -13232,40 +13612,66 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "none: land trust pages give only directions and a scenic line; no history found",
+  "batch": "me-q08"
  },
  {
   "i": 1206,
   "n": "Mailly Waterfront Park",
   "t": "Bowdoinham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A fish's age is written on its scales in rings, a lot like the rings in a tree trunk.",
     "https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-fascinating-fish"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "In 1858 Bowdoinham's shipbuilders launched the steam schooner C.W. Dexter, the first vessel to carry auxiliary power.",
+    "https://friendsofmerrymeetingbay.org/mmb/History/timeline.html"
+   ],
+   [
+    "In 1797, people from the neighboring town of Bowdoin built a road to Cathance Landing in Bowdoinham, and Bowdoinham paid nothing for it.",
+    "https://friendsofmerrymeetingbay.org/mmb/History/timeline.html"
+   ],
+   [
+    "In 1856, Bowdoinham was shipping 25 barrels of smelts a day to New York City.",
+    "https://friendsofmerrymeetingbay.org/mmb/History/indhist.html"
+   ],
+   [
+    "Bowdoinham's mills date back to about 1750, when a tide wheel on the Cathance River turned the saws and millstones.",
+    "https://friendsofmerrymeetingbay.org/mmb/History/indhist.html"
+   ]
+  ],
+  "note": "town pages give no history; Friends of Merrymeeting Bay history pages (Bowdoinham waterfront on the Cathance)",
+  "batch": "me-q08"
  },
  {
   "i": 1207,
   "n": "Ipcar Natural Preserve",
   "t": "Georgetown",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some insects have evolved to look just like lichen, the perfect disguise when lichen is your neighborhood.",
     "https://www.fs.usda.gov/wildflowers/beauty/lichens/didyouknow.shtml"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "facts": [
+   [
+    "The preserve is named for Adolph Ipcar, who chaired Georgetown's Conservation Commission and led the drive to buy the Five Islands wharf for the town.",
+    "https://www.georgetownme.com/wp-content/uploads/2018/08/2018-Gtown-Trails-Map.pdf"
+   ],
+   [
+    "The wharf purchase also brought in 30 acres in two wild parcels at Five Islands, paid for with help from Ford and federal grants.",
+    "https://www.georgetownme.com/wp-content/uploads/2018/08/2018-Gtown-Trails-Map.pdf"
+   ]
+  ],
+  "note": "Georgetown town trails map",
+  "batch": "me-q08"
  },
  {
   "i": 1208,
@@ -13714,7 +14120,7 @@
   "i": 1230,
   "n": "Dave Rock Trail",
   "t": "Knox",
-  "verdict": "none",
+  "verdict": "generic",
   "action": "keep",
   "current": [
    [
@@ -13723,8 +14129,8 @@
    ]
   ],
   "facts": [],
-  "note": "Trail Finder page has no story, namesake or history; search budget ran out",
-  "batch": "me-20"
+  "note": "none: Trail Finder and search give no history or namesake",
+  "batch": "me-q08"
  },
  {
   "i": 1231,
@@ -13990,6 +14396,249 @@
   ],
   "note": "Maine Trail Finder page",
   "batch": "me-20"
+ },
+ {
+  "i": 1244,
+  "n": "Sudsbury Walking Trail",
+  "t": "Milbridge",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Rainbow smelt carry their own antifreeze in their blood, so they don't freeze in icy water.",
+    "https://www.fisheries.noaa.gov/feature-story/21-migratory-fish-facts-thatll-make-you-say-i-never-knew"
+   ]
+  ],
+  "facts": [],
+  "note": "none: access guide and Trail Finder name Alfred and Cynthia Sudsbury but say nothing about who they were",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1245,
+  "n": "McClellan Park",
+  "t": "Milbridge",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Barnacles hitch rides on ship hulls and even on whales.",
+    "https://oceanservice.noaa.gov/facts/barnacles.html"
+   ]
+  ],
+  "facts": [],
+  "note": "none: access guide has features only; searches found no history",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1247,
+  "n": "Redmond's Creek Preserve",
+  "t": "Harrington",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Baby wood ducks stay in their tree-hole nest just 24 hours after hatching.",
+    "https://nationalzoo.si.edu/animals/wood-duck"
+   ]
+  ],
+  "facts": [
+   [
+    "Redmond's Creek is one of the busiest smelt brooks in the region. On dark spring nights, people have come here for generations with dip nets and flashlights to scoop up the running fish.",
+    "https://www.mainesalmonrivers.org/place/redmonds-creek-preserve/"
+   ],
+   [
+    "The preserve honors Charlie Parker, a Harrington high school teacher whose students spent years testing the water here with the Downeast Salmon Federation.",
+    "https://www.mainesalmonrivers.org/place/redmonds-creek-preserve/"
+   ],
+   [
+    "The Downeast Salmon Federation moved fast in May 2010 to buy this land, so the smelts' spawning brook and the old public fishing spot would stay protected.",
+    "https://www.mainesalmonrivers.org/place/redmonds-creek-preserve/"
+   ]
+  ],
+  "note": "Downeast Salmon Federation preserve page",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1249,
+  "n": "Elton Brooks Boat Landing and Picnic Area",
+  "t": "Robbinston",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The granite of Mount Desert Island, home of Acadia, is about 420 million years old.",
+    "https://www.nps.gov/acad/learn/nature/geology.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Geologists call the bright pinkish-gray stone around here Red Beach granite, after the nearby village of Red Beach.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1194&context=mcp_coastal_public_access_guide"
+   ],
+   [
+    "Granite from a quarry the Red Beach Granite Company opened here in 1895 went into the American Museum of Natural History in New York.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1194&context=mcp_coastal_public_access_guide"
+   ],
+   [
+    "The view from the landing reaches across the river to St. Andrews, in Canada, and south toward the Bay of Fundy.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1194&context=mcp_coastal_public_access_guide"
+   ]
+  ],
+  "note": "Maine Coastal Public Access Guide entry",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1250,
+  "n": "Sipayik Trail",
+  "t": "Perry",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Tides are really waves, very long ones, that wrap around continents much as ripples wrap around a stick in a pond.",
+    "https://oceanservice.noaa.gov/facts/moon-tide.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The Sipayik Trail runs along an old railroad bed on the Passamaquoddy reservation at Pleasant Point.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1202&context=mcp_coastal_public_access_guide"
+   ],
+   [
+    "Kci-peskiyak, a salt marsh pond beside the trail, is where Passamaquoddy basket makers have long gathered sweetgrass.",
+    "https://www.mainetrailfinder.com/trails/trail/sipayik-trail"
+   ],
+   [
+    "The tides here usually swing 18 to 20 feet, among the biggest tides in the world.",
+    "https://www.mainetrailfinder.com/trails/trail/sipayik-trail"
+   ],
+   [
+    "Passamaquoddy means pollock fishing place. The Passamaquoddy taught early settlers to fish with weirs built in their own double-curve design.",
+    "https://www.downeastfisheriestrail.org/sites/waponahki-museum-resource-center/"
+   ]
+  ],
+  "note": "access guide, Maine Trail Finder, Downeast Fisheries Trail (Waponahki Museum)",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1251,
+  "n": "Devil's Head Conservation Area",
+  "t": "Calais",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "River otters groom themselves with \"towels\" made of moss and grass.",
+    "https://www.nps.gov/mnrr/learn/nature/river-otter.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "People have been coming to Devil's Head for about 11,000 years, when Native Americans camped here to gather fish and clams.",
+    "https://calaismaine.org/devils-head"
+   ],
+   [
+    "The French colonists who tried to settle St. Croix Island in 1604-05 came to Devil's Head to hunt and gather firewood.",
+    "https://www.mainetrailfinder.com/trails/trail/devil-s-head-conservation-area"
+   ],
+   [
+    "Early French and English settlers pulled their boats up on this beach and waited for the tide to carry them up the river.",
+    "https://calaismaine.org/devils-head"
+   ],
+   [
+    "At 340 feet, Devil's Head is the highest headland east of Acadia National Park. It was protected in 2004 and is the largest undeveloped stretch of Maine coast north of Cobscook Bay.",
+    "https://www.mainetrailfinder.com/trails/trail/devil-s-head-conservation-area"
+   ]
+  ],
+  "note": "City of Calais page + Maine Trail Finder",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1253,
+  "n": "Gleason Cove",
+  "t": "Perry",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some granite grows giant crystals: in one Yosemite kind they reach 3 inches long.",
+    "https://www.nps.gov/yose/learn/nature/granite.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "A beach of red granite cobbles curls out into a spit that almost closes off the cove.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1192&context=mcp_coastal_public_access_guide"
+   ],
+   [
+    "A fishing weir stands in the sheltered cove, one of the old-style fish traps still used along this coast.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1192&context=mcp_coastal_public_access_guide"
+   ]
+  ],
+  "note": "Maine Coastal Public Access Guide entry",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1254,
+  "n": "Birch Point Trail (Petit Manan Point)",
+  "t": "Steuben",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A young bald eagle is brown and blotchy, and does not get its snowy white head until it is 4 or 5 years old.",
+    "https://nationalzoo.si.edu/animals/bald-eagle"
+   ]
+  ],
+  "facts": [
+   [
+    "Petit Manan Point used to be pastures and blueberry fields. The refuge keeps those old fields open by mowing and with controlled burns, so bobolinks and savannah sparrows can nest there.",
+    "https://fws.gov/refuge/petit-manan/about-us"
+   ],
+   [
+    "During fall migration, more than 4,000 ducks crowd into the 80-acre Cranberry Flowage on Petit Manan Point to feed on wild rice.",
+    "https://fws.gov/refuge/petit-manan/about-us"
+   ],
+   [
+    "Petit Manan Light, built in 1855, has a tower 119 feet tall. It ran with keepers until it was automated in 1972.",
+    "https://fws.gov/refuge/petit-manan/about-us"
+   ],
+   [
+    "Visitors are allowed to pick wild blueberries along the Birch Point Trail in season for themselves, but no rakes.",
+    "https://www.fws.gov/locations/petit-manan-national-wildlife-refuge/hiking"
+   ]
+  ],
+  "note": "US Fish and Wildlife refuge pages",
+  "batch": "me-q08"
+ },
+ {
+  "i": 1255,
+  "n": "Hersey Point Preserve",
+  "t": "Pembroke",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A saltmarsh sparrow chick is ready to leave the nest about 9 or 10 days after hatching.",
+    "https://www.mass.gov/info-details/saltmarsh-sparrow"
+   ]
+  ],
+  "facts": [
+   [
+    "Bald eagles nest and roost at Hersey Point, which is why walkers are asked to stay on the path.",
+    "https://www.mainetrailfinder.com/trails/trail/hersey-point"
+   ],
+   [
+    "The Nature Conservancy bought Hersey Point in 1993. Together with Coggins Head nearby, it makes up the Hersey Cove Preserve.",
+    "https://www.mainetrailfinder.com/trails/trail/hersey-point"
+   ],
+   [
+    "The 28-acre preserve sits on a peninsula between Hersey Cove and the tidal Pennamaquan River.",
+    "https://www.mainetrailfinder.com/trails/trail/hersey-point"
+   ]
+  ],
+  "note": "Maine Trail Finder",
+  "batch": "me-q08"
  },
  {
   "i": 1385,
