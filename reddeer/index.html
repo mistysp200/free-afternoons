@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4a1rXJ/HqFcdO0Z28EycYmrwXo+rVqvu7QwsKXSDM4E=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-jczcvVQftHjg4AdnsXU4mnFU9Re5SMAdujZ8jQb5EVs=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="0cfb237c10">
 <title>Free Afternoons · Central Alberta</title>
@@ -256,11 +256,9 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fsec[open]>summary::before{transform:rotate(45deg) translate(-2px,-2px)}
 .fsec[open]>summary{margin-bottom:8px}
 @media(hover:hover){.fsec>summary:hover h3{color:var(--sea2)}}
+.fsec>h3{padding:4px 0;margin-bottom:8px}
 .fsec .picked{font-weight:500;font-size:14px;color:var(--buoy)}
 .fsec .row{display:flex;flex-wrap:wrap;gap:6px}
-.fset{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:0 0 16px}.fsetl{font-weight:700;font-size:15px}
-.seg{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
-.seg .chip{margin:0}.seg .chip:not([aria-pressed=true]){border-color:transparent;background:none}
 .fsub{font-size:13px;font-weight:600;color:var(--muted);margin:10px 0 6px}
 .fsec.wide{grid-column:1/-1}
 .sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
@@ -1280,7 +1278,7 @@ let DROW=null,DTOWN=-1,WX=null,FOPEN=false,SHOWN=[],STALL=[],LIMIT=20,PAGESIG=""
 /* which filter sections are folded (true = collapsed); like the filters themselves, this resets each visit */
 /* a region's required subjects (CORE, in its places.js) lead the topic chips; regions without CORE show none */
 const CORE_T=typeof CORE!=="undefined"?CORE:{},TOPN={...CORE_T,...TOP};
-const FCOL_DEF={show:false,set:false,topics:true,kind:true,prac:false,also:true};
+const FCOL_DEF={topics:true,kind:true,prac:false,also:true};
 let FCOL=FDESK?{}:Object.assign({},FCOL_DEF);
 document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.sec;if(!k)return;FCOL[k]=!e.target.open;
   const h=e.target.querySelector(".picked");if(h&&!FCOL[k])h.remove();else if(FCOL[k])renderSheet()},true);
@@ -1642,7 +1640,8 @@ function passes(p,st,wide){
 
 /* ---------- planner: days, time, one Filters sheet ---------- */
 const COST=[["any","Any price"],["free","Free"],["kids10","Kids $10 or less"]];
-const SET=[["any","Either"],["in","Indoors"],["out","Outdoors"]];
+/* F.setting is "any" until one of these is tapped; tapping it again clears it */
+const SET=[["in","Indoors"],["out","Outdoors"]];
 /* cnt (optional): a choice that would show no places is left out, unless it is already on */
 /* a "kind" is a place type, or Playgrounds / Pick your own (flags, not types), all picked as either-or */
 const tyIs=(t,p,st)=>t==="pg"?p.fl.includes("playground")&&!(st&&(st.k==="closed"||st.k==="season")):t==="pyo"?p.fl.includes("pyo"):p.ty===t;
@@ -1680,12 +1679,13 @@ const PYN=PLACES.filter(p=>p.fl.includes("pyo")).length;
 const HSLAST=true;
 const SPK=`<svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z" fill="currentColor"/><path d="M19.5 2.5l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z" fill="currentColor" opacity=".7"/></svg>`;
 /* Filters sheet counts: how many places each choice would show with everything else as picked. Topics, kinds and indoors/out
-   are either/or within their group, so each is counted as if the rest of its group were off; Show only and amenities add to what's showing. */
+   are either/or within their group, so each is counted as if the rest of its group were off; the other Show only chips and amenities add to what's showing. */
 function facets(){const all=STALL,cur=all.filter(r=>passes(r.p,r.st));
   const off=(k,v)=>{const was=F[k];F[k]=v;const l=all.filter(r=>passes(r.p,r.st));F[k]=was;return l};
   const noTy=F.types.length?off("types",[]):cur,noTop=F.topics.length?off("topics",[]):cur,noSet=F.setting!=="any"?off("setting","any"):cur;
-  const n=(l,f)=>{let c=0;for(const r of l)if(f(r.p,r.st))c++;return c};
-  return{and:f=>n(cur,f),ty:t=>n(noTy,(p,st)=>tyIs(t,p,st)),top:t=>n(noTop,p=>p.tp.includes(t)||(p.cs||[]).includes(t)),set:v=>v==="any"||n(noSet,p=>p.s===v||p.s==="both")}}
+  /* counted like the results total (nDrop): by-schedule places only count when nothing else matches */
+  const n=(l,f)=>{let c=0,x=0;for(const r of l)if(f(r.p,r.st)){if(r.st.k==="sched")x++;else c++}return c||x};
+  return{and:f=>n(cur,f),ty:t=>n(noTy,(p,st)=>tyIs(t,p,st)),top:t=>n(noTop,p=>p.tp.includes(t)||(p.cs||[]).includes(t)),set:v=>n(noSet,p=>p.s===v||p.s==="both")}}
 /* painted pictures on the filter chips (Microsoft Fluent Emoji, MIT; img/chips, 64px WebP), keyed by the chip value */
 const PICS=new Set(["ag","animals","art","arts","beach","bot","camp","civ","comp","deal","dog","early","eco","ela","eng","farm","fine","game","geo","geog","group","hist","historic","hlth","in","ind","lesson","library","libs","lit","marine","market","math","mest","museum","out","pe","perf","pg","phys","play","pyo","rec","sci","skate","soc","space","swim","trail","volunteer","want"]);
 const PIC=k=>PICS.has(k)?`<img class="cpic" src="/img/chips/${k}.webp" alt="" width="22" height="22" loading="lazy" decoding="async">`:"";
@@ -1718,14 +1718,14 @@ function renderSheet(){const s=$("#sheet");
   if(!FOPEN){const was=FFLOAT;FFLOAT=false;s.classList.remove("float");s.hidden=true;s.innerHTML="";syncFbar();if(was&&FLOATSIG!==PAGESIG)toResults(false);return}
   s.hidden=false;s.classList.toggle("float",FFLOAT);
   const FC=facets(),sb=(at,on,ico,label,n,cls="chip gm")=>on||n?`<button type="button" class="${cls}" ${at} aria-pressed="${on}">${ico}${label}<span class="n">${n}</span></button>`:"",
+    setB=SET.map(([v,l])=>sb(`data-set="${v}"`,F.setting===v,PIC(v),l,FC.set(v))).join(""),
     hsB=sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',FC.and(p=>p.fl.includes("hsprog")),"chip hsm");
   /* each section folds open/closed; when folded, its heading says what's picked inside so nothing is hidden by surprise */
   const sec=(k,title,body,picked,wide,extra="")=>`<details class="fsec${wide?" wide":""}" data-sec="${k}"${FCOL[k]?"":" open"}><summary><h3>${title}${picked&&FCOL[k]?` <span class="picked">· ${esc(picked)}</span>`:""}${extra}</h3></summary>${body}</details>`;
   const nSel=n=>n?n+" selected":"";
   s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
-  <div class="fset"><span class="fsetl" id="fsetl">Indoors or out</span><div class="seg" role="group" aria-labelledby="fsetl">${chips(SET,v=>F.setting===v,"set",FC.set)}</div></div>
   <div class="sgrid">
-    ${sec("show","Show only",`<div class="row">${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favourites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div>`,nSel(F.hs+F.deal+F.dog+F.want+F.fav),true)}
+    <div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${setB}${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favourites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div></div>
     ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES).flatMap(e=>e[0]==="play"?[e,["pg","Playgrounds"]]:e[0]==="farm"&&PYN?[e,["pyo","Pick your own"]]:[e]),v=>F.types.includes(v),"type",FC.ty)}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
     ${sec("topics","Educational Topics",(Object.keys(CORE_T).length>2?`<h4 class="fsub">School subjects</h4><div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}</div><h4 class="fsub">More topics</h4>`:"")+`<div class="row">${Object.keys(CORE_T).length>2?"":chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
     ${sec("prac","Amenities",`<div class="checks">${Object.entries(PRAC).filter(([k])=>F.prac.includes(k)||FC.and(p=>p.fl.includes(k))).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
@@ -3553,7 +3553,7 @@ document.addEventListener("click",e=>{
   else if(d.clearall){const keep={day:F.day,tod:F.tod,s:F.s,e:F.e,sort:F.sort,map:F.map,maxMin:F.maxMin,cost:F.cost};F=Object.assign({},DEF,keep);$("#q").value="";render()}
   else if(d.day){F.day=d.day;if(F.tod==="now"&&d.day!==ymd(today()))setTod("pm");dayChanged();render()}
   else if(d.close){FOPEN=false;renderPlanner();toResults(true)}
-  else if(d.set){F.setting=d.set;RAININ=false;render()}
+  else if(d.set){F.setting=F.setting===d.set?"any":d.set;RAININ=false;render()}
   else if(d.cleartopics){e.preventDefault();F.topics=[];render()}
   else if(d.top){F.topics=F.topics.includes(d.top)?F.topics.filter(x=>x!==d.top):F.topics.concat(d.top);render()}
   else if(d.type){F.types=F.types.includes(d.type)?F.types.filter(x=>x!==d.type):F.types.concat(d.type);render()}
