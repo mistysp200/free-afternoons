@@ -1,0 +1,6 @@
+# me-ferry maybe list
+- Matinicus Ferry (Maine State Ferry Service, Rockland) | https://www.maine.gov/dot/programs-services/ferry/matinicus-ferry/schedule | Only 40 trips a year (about 4 a month in summer, 2026 dates listed), 1 h 45 min each way; the schedule page doesn't say whether the boat comes back the same day or how long you'd have ashore. Not added until a same-day return is confirmed (call Rockland Terminal 207-596-5400).
+- Frye Island Ferry (Raymond, Sebago Lake) | https://www.maine.gov/mdot/transit/docs/lcp/2019/apdx-c/_C-10-FryeIslandFerry.pdf | Town ferry to a private-lot summer town; non-residents can buy "street" tickets ($15 walk-on in 2019) but the island has nothing public to visit and the only official info found is from 2019. Not a family outing as far as we can tell.
+- Eagle Island State Historic Site (Harpswell) | https://www.maine.gov/eagleisland | Peary's island home; news leads say there is no pier now, so no ferry or tour boat lands. Recheck in 2027.
+- Seguin Island Light Station (off Popham) | https://seguinisland.org/ | Reached by a lighthouse tour boat, not a scheduled ferry: belongs with the sightseeing/lighthouse pass.
+- Isles of Shoals (Star Island) from Portsmouth NH | not checked | Leaves from New Hampshire; web search budget ran out before it could be checked.

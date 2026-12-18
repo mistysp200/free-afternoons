@@ -1,0 +1,20 @@
+# me-inland maybe list (Dec 18 session)
+
+- Maine River Runners, Bethel (66 Mayville Rd): river tube/kayak/canoe/SUP rentals and a kids' "Adventure Paddle Days" camp ($75/day, Mon-Wed, July-Aug 2025). Only source found is the Bethel chamber listing; no official site and no 2026 info. https://business.bethelmaine.com/list/member/maine-river-runners
+- Central Maine SUP, West Gardiner (serves Belgrade Lakes, China, Cobbosseecontee): SUP rentals $55/day incl. paddle and life vest; own site gives no family/kid info, season or year. http://centralmainesup.com
+- Skyline Kayak Rentals, Hampden (Greater Bangor): delivers kayaks to Pushaw, Brewer Lake, Hermon Pond; own site lists no prices, no kid/family policy. http://skylinekayakrentals.com
+- Riversbend Paddle Co., Houlton (431 Bangor St, Meduxnekeag River): opened June 2025; news says it has a child-size kayak and a tandem, about $25-$75. Own site is a script-only page the fetcher can't read, so nothing verified from it. https://riversbendpaddle.com/ (lead: https://www.bangordailynews.com/2025/05/28/aroostook/riversbend-paddle-co-houlton-new-business-paddle-aroostook-county-maine-joam40zk0w/)
+- Canoes-R-Us / Whispering Falls Campground, Fort Kent (760 Aroostook Rd, Fish River): canoe, kayak and life jacket rentals; only a Facebook page as website, not checked for recent posts. https://www.visitaroostook.com/listing/canoes-r-us
+- River's Edge Sports, Oquossoc (38 Carry Rd, Rangeley Lake dock): canoe, kayak and SUP rentals with paddles and life vests; site shows no prices, season, hours or family info (copyright 2023). https://riversedgesports.com/paddling/
+- Rangeley Region Lake Cruises & Kayaking, Oquossoc (274 Shore Rd): no official site found; tourism listings only.
+- Two Rivers Canoe & Tackle, Sherman: listed by IF&W as an outfitter; own site (c. 2021) shows no rentals or prices. https://www.tworiverscanoe.com
+- Allagash Gateway Campsite (Millinocket) and Matagamon Wilderness (Patten): IF&W says they rent canoes/kayaks; not checked (search budget ran out). https://www.maine.gov/IFW/fishing-boating/fishing/fishing-opportunities/maine-fishing-guide/katahdin-resources.html
+- Katahdin Gear Library, Patten branch (Peavey Brook Outdoor Center, 865 Shin Pond Rd): same gear library as Millinocket ($30/night paddling gear, members half off); no kid sizes listed and hours vary. Covered by the Millinocket Memorial Library fix; a separate Patten record is the owner's call. https://outdoorsi.org/kgl
+- Old Town Public Library kayaks: a 2023 radio item says two kayaks with life jackets lent for a week, ADULTS 18+ only; the library's own site doesn't mention kayaks. https://i95rocks.com/whats-the-late-fee-for-keeping-a-library-kayak-thats-overdue/
+- Maine Audubon summer paddles at Fields Pond, Holden: $10-15, canoe seat +$5; no ages stated; the 2026 Lake Ecology Paddle was canceled. Fields Pond Audubon Center is already listed. https://maineaudubon.org/events/summer-paddle-loons
+- Northern Outdoors Kennebec float trip, The Forks: from 2026 tubes only, Class I-II rapids, $32-39; page says min age 6 in one place and 8+ in another. Not flatwater, so left out. https://northernoutdoors.com/?p=5539
+- UMaine 4-H Camp at Bryant Pond "Aqua Adventures" (ages 7-10, $795/week, 2027 dates): a general camp week that includes intro kayaking, not a paddling camp. https://extension.umaine.edu/bryantpond/?p=1461
+- Safe Kids Maine / Bangor Fire Department free life jacket loaner (infant to adult sizes, day or weekend): only source is a 2018 radio item. https://q1065.fm/free-life-jacket-loaner-program-in-bangor/
+- Sea Tow Foundation life jacket loaner stations in Maine: the station map couldn't be read (the page is a submission form). https://www.boatingsafety.com/page/stationlocations/
+- Sunday River's river-trips page names Sport Thoma and Bethel Adventure Tours (Bethel) as Androscoggin paddle outfitters; not checked. https://sundayriver.com/summer-and-fall-activities/river-trips
+- Old Mill Marina, Eagle Lake: "boat and e-bike rentals", canoes/kayaks not confirmed. https://umaine.edu/undiscoveredmaine/?p=4499
