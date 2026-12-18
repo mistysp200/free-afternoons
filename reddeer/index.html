@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-jczcvVQftHjg4AdnsXU4mnFU9Re5SMAdujZ8jQb5EVs=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qjJlb4ic3jjlRyFCZ548jDq/+JF6FeIx9JbcBf5Wl68=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="0cfb237c10">
 <title>Free Afternoons · Central Alberta</title>
@@ -342,6 +342,7 @@ body.fromvis .hint .hloc{display:none}
 .vsw{display:inline-flex;gap:2px;padding:3px;margin:0 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
 .vsw button{border:0;background:none;color:var(--mute);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;cursor:pointer}
 .vsw .helpl{color:var(--spruce);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
+#xcbar p{margin:0 0 8px;color:var(--mute);font-size:14px}#xcbar .row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}body[data-view=clubs] #hints{display:none}
 .vsw button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
 body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=events] #mapwrap,body[data-view=events] #pager,body[data-view=events] #hints{display:none}
 .ve,body[data-view=events] .vp{display:none}body[data-view=events] .ve{display:inline}
@@ -694,6 +695,8 @@ form[hidden]{display:none}
  .tabs{display:flex;position:sticky;top:var(--toph,60px);z-index:25;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(3vw,16px)}
  .tabs button{flex:1;border:0;background:none;padding:12px 4px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
  .tabs .helpl{flex:1;padding:12px 4px;font-weight:600;color:var(--spruce);border-bottom:3px solid transparent;text-align:center;text-decoration:none;white-space:nowrap}
+ .tabs button,.tabs .helpl{flex:1 1 auto;font-size:14px;padding-left:3px;padding-right:3px}
+ @media(max-width:360px){.tabs{padding:0 4px}.tabs button,.tabs .helpl{font-size:12px;padding-left:1px;padding-right:1px}}
  .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--buoy)}
  .tabs .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--buoyBg);color:var(--buoy);font-size:12px}
  .cols{display:block;padding-top:16px}
@@ -944,13 +947,15 @@ body.giftopen{overflow:hidden}
 <nav class="tabs" role="tablist">
   <button role="tab" data-tabbtn="places" data-tview="places" aria-selected="true">Places</button>
   <button role="tab" data-tabbtn="places" data-tview="events" aria-selected="false">Events</button>
+  <button role="tab" data-tabbtn="places" data-tview="clubs" aria-selected="false">Sports &amp; clubs</button>
   <button role="tab" data-tabbtn="plans" aria-selected="false">Trips<span class="n" id="nPlan"></span></button>
   <a class="helpl" href="help.html">Free help</a>
 </nav>
 
 <div class="cols">
   <main id="results">
-    <div class="vsw" role="group" aria-label="Show places or events"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button><a class="helpl" href="help.html">Free help for families</a></div>
+    <div class="vsw" role="group" aria-label="Show places, events or sports and clubs"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button><button type="button" data-view="clubs" aria-pressed="false">Sports &amp; clubs</button><a class="helpl" href="help.html">Free help for families</a></div>
+    <div id="xcbar" hidden></div>
     <div class="rhead"><div class="rtitle"><h2 id="rh">Places</h2><div class="cline"><p id="count"></p><button type="button" class="scbtn" id="scBtn" hidden></button></div></div>
       <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Places, topics, activities" aria-label="Search places by name, topic or activity"><button class="qgo" type="submit">Search</button></form>
       <div class="rtools">
@@ -1179,7 +1184,7 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=560f00921d"></script>
+<script src="places.js?v=2a9aa30073"></script>
 <script src="eats.js?v=47fa3e6a7d"></script>
 <script src="events.js?v=566cca59f5"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
@@ -1620,6 +1625,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
 /* dogs: p.dg = [yes|leash|no, note, source] from an official page; welcome or leashed counts as dog-friendly */
 const dogOK=p=>!!(p.dg&&(p.dg[0]==="yes"||p.dg[0]==="leash")),DOGT={yes:"Dogs welcome",leash:"Leashed dogs welcome",no:"No dogs"};
 function passes(p,st,wide){
+  if(inXC()&&(!p.xc||XC&&p.xc!==XC))return false;
   if(F.hs&&!p.fl.includes("hsprog"))return false;
   if(F.deal&&!hasDeal(p))return false;
   if(F.dog&&!dogOK(p))return false;
@@ -1633,11 +1639,19 @@ function passes(p,st,wide){
   if(F.topics.length&&!F.topics.some(t=>p.tp.includes(t)||(p.cs||[]).includes(t)))return false;
   if(F.types.length&&!F.types.some(t=>tyIs(t,p,st)))return false;
   if(F.prac.length&&!F.prac.every(k=>p.fl.includes(k)))return false;
+  if(inXC())return true; /* programs run by season, so the day and hours don't apply */
   if(st.k==="closed"&&!F.q&&!wide&&!F.showClosed)return false;
   if(st.k==="season"&&!F.showSeason&&!F.q)return false;
   if((st.k==="check"||st.k==="likely")&&!F.incCheck)return false;
   return true}
 
+/* ---------- Sports & clubs: places with xc, organized activities outside of school ---------- */
+let XC="";
+const XCATS=[["sport","Sports"],["swim","Swim"],["art","Music & arts"],["stem","STEM"],["club","Clubs"]];
+function inXC(){return VIEW==="clubs"}
+function renderXC(){const b=$("#xcbar");b.hidden=!inXC();if(b.hidden)return;
+  const have=XCATS.filter(([k])=>k===XC||PLACES.some(p=>p.xc===k));
+  b.innerHTML=`<p>Teams, lessons and clubs outside of school. Check dates and sign-up with each one. Know one we're missing? <button type="button" class="link" data-xcsugg="1">Suggest it</button></p><div class="row">${chips([["","All"],...have],v=>v===XC,"xc")}</div>`}
 /* ---------- planner: days, time, one Filters sheet ---------- */
 const COST=[["any","Any price"],["free","Free"],["kids10","Kids $10 or less"]];
 /* F.setting is "any" until one of these is tapped; tapping it again clears it */
@@ -1684,7 +1698,7 @@ function facets(){const all=STALL,cur=all.filter(r=>passes(r.p,r.st));
   const off=(k,v)=>{const was=F[k];F[k]=v;const l=all.filter(r=>passes(r.p,r.st));F[k]=was;return l};
   const noTy=F.types.length?off("types",[]):cur,noTop=F.topics.length?off("topics",[]):cur,noSet=F.setting!=="any"?off("setting","any"):cur;
   /* counted like the results total (nDrop): by-schedule places only count when nothing else matches */
-  const n=(l,f)=>{let c=0,x=0;for(const r of l)if(f(r.p,r.st)){if(r.st.k==="sched")x++;else c++}return c||x};
+  const n=(l,f)=>{let c=0,x=0;for(const r of l)if(f(r.p,r.st)){if(r.st.k==="sched"&&!inXC())x++;else c++}return c||x};
   return{and:f=>n(cur,f),ty:t=>n(noTy,(p,st)=>tyIs(t,p,st)),top:t=>n(noTop,p=>p.tp.includes(t)||(p.cs||[]).includes(t)),set:v=>n(noSet,p=>p.s===v||p.s==="both")}}
 /* painted pictures on the filter chips (Microsoft Fluent Emoji, MIT; img/chips, 64px WebP), keyed by the chip value */
 const PICS=new Set(["ag","animals","art","arts","beach","bot","camp","civ","comp","deal","dog","early","eco","ela","eng","farm","fine","game","geo","geog","group","hist","historic","hlth","in","ind","lesson","library","libs","lit","marine","market","math","mest","museum","out","pe","perf","pg","phys","play","pyo","rec","sci","skate","soc","space","swim","trail","volunteer","want"]);
@@ -1713,7 +1727,7 @@ function renderPlanner(){
   $("#achips").innerHTML=ac.map(([k,l,ico])=>`<button type="button" class="ach" data-rm="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${ico||""}${esc(l)}<span aria-hidden="true">×</span></button>`).join("")+(ac.length>1?`<button type="button" class="clear" data-clearall="1">Clear all</button>`:"");
   if(document.activeElement!==$("#q"))$("#q").value=F.q;
   renderSheet()}
-const nDrop=()=>SHOWN.filter(r=>r.st.k!=="sched").length||SHOWN.length;
+const nDrop=()=>inXC()?SHOWN.length:SHOWN.filter(r=>r.st.k!=="sched").length||SHOWN.length;
 function renderSheet(){const s=$("#sheet");
   if(!FOPEN){const was=FFLOAT;FFLOAT=false;s.classList.remove("float");s.hidden=true;s.innerHTML="";syncFbar();if(was&&FLOATSIG!==PAGESIG)toResults(false);return}
   s.hidden=false;s.classList.toggle("float",FFLOAT);
@@ -1740,7 +1754,7 @@ function render(){
   const rank={open:0,any:0,likely:1,check:2,season:3,closed:3.5,sched:4};
   STALL=PLACES.map(p=>({p,st:status(p)}));const wide=STALL.filter(r=>passes(r.p,r.st,true));
   /* closed places stay out of the list (unless searching) until "Show closed"; the link counts the ones it would add */
-  const nClosed=F.q||anyDay()?0:wide.filter(r=>r.st.k==="closed").length,rows=wide.filter(r=>!(r.st.k==="closed"&&!F.q&&!F.showClosed));
+  const nClosed=F.q||inXC()||anyDay()?0:wide.filter(r=>r.st.k==="closed").length,rows=wide.filter(r=>inXC()||!(r.st.k==="closed"&&!F.q&&!F.showClosed));
   {const b=$("#scBtn");b.hidden=!nClosed||VIEW==="events";if(nClosed){b.textContent=F.showClosed?"Hide closed":"Show closed ("+nClosed+")";b.setAttribute("aria-pressed",String(!!F.showClosed))}}
   const wi=WX&&!anyDay()?WX.time.indexOf(F.day):-1,wet=wi>=0?WX.precipitation_probability_max[wi]:null,warm=wi>=0?WX.temperature_2m_max[wi]:null;
   rows.forEach(r=>r.score=suggest(r.p,r.st,wet,warm));
@@ -1748,26 +1762,28 @@ function render(){
      (open-ness only breaks ties), so Closest really is closest first all the way down */
   const cost=p=>(p.kc??99)+(p.ac??99)/10,tie=(a,b)=>(rank[a.st.k]-rank[b.st.k])||a.p.n.localeCompare(b.p.n);
   /* Suggested: by score (drive time leads; SRCH.browseRank has the Want to go boost). Planned trips are never pinned to the top. */
-  if(F.sort==="suggested")rows.sort((a,b)=>b.score-a.score||a.p.min-b.p.min);
+  if(F.sort==="suggested"&&inXC())rows.sort((a,b)=>HOME.unset?a.p.n.localeCompare(b.p.n):a.p.min-b.p.min||a.p.n.localeCompare(b.p.n));
+  else if(F.sort==="suggested")rows.sort((a,b)=>b.score-a.score||a.p.min-b.p.min);
   else if(F.sort==="name")rows.sort((a,b)=>a.p.n.localeCompare(b.p.n));
   else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
-  {const sch=rows.filter(r=>r.st.k==="sched");if(sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
-  if(F.sort==="suggested")mixKinds(rows);
-  SHOWN=rows;renderPlanner();
+  {const sch=rows.filter(r=>r.st.k==="sched");if(!inXC()&&sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
+  if(F.sort==="suggested"&&!inXC())mixKinds(rows);
+  SHOWN=rows;renderPlanner();renderXC();
   renderEvRow();
   if(VIEW==="events"){renderEvents();$("#mapwrap").hidden=true;renderCal();renderSoon();renderBell();updateFbar();return}
-  if(F.q){$("#rh").textContent=SRCH.places(F.q,PLACES,TOP).sounds?"Closest matches":"Search results";$("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
+  if(inXC()){$("#rh").textContent=F.q?"Sports & clubs search":"Sports & clubs";$("#count").textContent=nDrop()+" listing"+(nDrop()===1?"":"s")}
+  else if(F.q){$("#rh").textContent=SRCH.places(F.q,PLACES,TOP).sounds?"Closest matches":"Search results";$("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   else if(anyDay()){$("#rh").textContent="Places, any day";$("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   else{const part={now:"now",am:"morning",pm:"afternoon",all:"any time"}[F.tod],d=parseYmd(F.day),rd=relDay(d);
     $("#rh").textContent=F.tod==="now"?"Places open now":rd==="today"&&(F.tod==="am"||F.tod==="pm")?"Places open this "+part:"Places open "+rd+(part?(rd===fmtDay(d)?", ":" ")+part:"");
     $("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   renderHints();
   /* 20 results, then Show more; any change to the search starts over, while a background refresh stays put. The map still shows every match. */
-  const psig=JSON.stringify([F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
+  const psig=JSON.stringify([VIEW,XC,F.q,F.day,F.tod,F.s,F.e,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
   if(psig!==PAGESIG){PAGESIG=psig;LIMIT=PAGE_SIZE}
   renderPager(rows.length);
-  $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favourites yet. Tap a saved <b>★</b> and choose Favourite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
+  $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favourites yet. Tap a saved <b>★</b> and choose Favourite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
   $("#mapwrap").hidden=!F.map;$("#mapBtn").setAttribute("aria-pressed",F.map);$("#mapBtnT").textContent=F.map?"Hide map":"Map";$("#sort").value=F.sort;
   if(F.map){renderDchips();drawMap()}renderCal();renderSoon();renderBell();updateFbar()}
 /* ---------- sticky filter bar: appears once the big Filters button has scrolled out of sight ---------- */
@@ -1831,7 +1847,7 @@ function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p
   return SRCH.browseRank(p,st.k,c,HOME.unset)}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(!inXC()&&r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
 /* "Pick your own" on a card, with what's usually ready on the chosen day */
 function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ripe(p,chosenMon());
   return`<span class="tag pyo">Pick your own${r.length?": "+esc(r.join(", ").toLowerCase()):""}</span>`}
@@ -2216,10 +2232,12 @@ function renderEvRow(){const box=$("#evrow");
   box.hidden=false}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===ymd(today())&&evDoneToday(e,nowHM()))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
-function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, activities":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
+function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, activities":v==="clubs"?"Soccer, swim, violin, robotics":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
 function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));
   openPlan(e.p.id);$("#plDate").value=date;if(e.s)$("#plTime").value=e.s;if(e.e&&END_OK)$("#plEnd").value=e.e;$("#plNote").value="For the "+e.n+".";renderSame();planMoreHint()}
-document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-evplan],[data-qclear]");if(!b)return;
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-evplan],[data-qclear],[data-xc],[data-xcsugg]");if(!b)return;
+  if(b.dataset.xcsugg)return openSugg("place");
+  if(b.dataset.xc!=null){XC=b.dataset.xc;render();return}
   if(b.dataset.qclear){F.q="";$("#q").value="";render();return}
   if(b.dataset.view){if(b.dataset.view!==VIEW)setView(b.dataset.view);return}
   ev.preventDefault();ev.stopPropagation();openPlanEv(b.dataset.evplan,b.dataset.evd)},true);
@@ -2390,7 +2408,7 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   if(TOK)mapMsg("");
   LMAP.invalidateSize();LLAYER.clearLayers();
   const home=HOME.ll,buoy=cssColor("--gold"),sea2=cssColor("--sea2"),card="#ffffff";
-  const ONMAP=SHOWN.filter(r=>r.st.k!=="sched");
+  const ONMAP=inXC()?SHOWN.slice():SHOWN.filter(r=>r.st.k!=="sched");
   const spruce=cssColor("--spruce"),TR={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
     const t=TR[x.pid]||(TR[x.pid]={me:null,fr:null});if(mine){if(!t.me||x.date<t.me)t.me=x.date}else if(!t.fr||x.date<t.fr)t.fr=x.date});
   const MK={};const tday=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
