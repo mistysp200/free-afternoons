@@ -251,6 +251,22 @@
   "batch": "me-03"
  },
  {
+  "i": 23,
+  "n": "Crystal Spring Farm",
+  "t": "Brunswick",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "The woodchuck has two other names: groundhog and \"whistle pig.\"",
+    "https://natureworks.nhpbs.org/species/woodchuck/"
+   ]
+  ],
+  "facts": [],
+  "note": "not researched: limit",
+  "batch": "me-q25"
+ },
+ {
   "i": 24,
   "n": "Cathance River Nature Preserve",
   "t": "Topsham",
@@ -527,6 +543,22 @@
   "batch": "me-03"
  },
  {
+  "i": 34,
+  "n": "Viles Arboretum",
+  "t": "Augusta",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "A queen honeybee can lay as many as 2,000 eggs in a single day.",
+    "https://www.uaex.uada.edu/farm-ranch/special-programs/beekeeping/about-honey-bees.aspx"
+   ]
+  ],
+  "facts": [],
+  "note": "not researched: limit",
+  "batch": "me-q25"
+ },
+ {
   "i": 35,
   "n": "Salt Bay Farm",
   "t": "Damariscotta",
@@ -640,6 +672,209 @@
   ],
   "note": "Bates Magazine 2004 feature + Bates BMMCA page",
   "batch": "me-04"
+ },
+ {
+  "i": 40,
+  "n": "Reid State Park",
+  "t": "Georgetown",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Georgetown native Walter E. Reid, nicknamed the Mystery Man of Wall Street for avoiding reporters, gave Maine 350 acres of seashore in 1946 as a memorial to his mother.",
+    "https://downeast.com/archives/archives-september-1969"
+   ]
+  ],
+  "facts": [
+   [
+    "Reid was Maine's first state-owned saltwater beach.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=13"
+   ],
+   [
+    "Long sandy stretches like Mile Beach and Half Mile Beach are rare on Maine's rocky coast, and big dunes like the ones here are rarer still.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=13"
+   ],
+   [
+    "Three lighthouses can be picked out from the top of Griffith Head: Seguin Island, The Cuckolds and Hendricks Head.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=13"
+   ],
+   [
+    "Southport, one of the islands in view from Griffith Head, is where Rachel Carson wrote Silent Spring. Damariscove, also in sight, was a fishing community back in colonial times.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=13"
+   ]
+  ],
+  "note": "Maine Bureau of Parks and Lands Reid page",
+  "batch": "me-q25"
+ },
+ {
+  "i": 42,
+  "n": "Bradbury Mountain State Park",
+  "t": "Pownal",
+  "verdict": "own",
+  "action": "keep",
+  "current": [
+   [
+    "As the story goes, a young hunter named Samuel Bradbury got lost on this mountain in the early 1700s and never made it home. The mountain has carried his name ever since.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1036&context=parks_docs"
+   ],
+   [
+    "Pownal's first sermon by an ordained minister was preached right on the summit in 1798. Services kept meeting up here until the town built its church in 1811.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1036&context=parks_docs"
+   ],
+   [
+    "Jacob Cotton, born on the farm here in 1791, and his bride Sarah Bailey went 25 miles each way through the woods to Harpswell to find a minister to marry them.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1036&context=parks_docs"
+   ],
+   [
+    "Drovers walking cattle to market in Massachusetts hired local boys to move each herd one town along, and the animals spent nights in pounds like this one. Most were log pens, long gone. This stone one survived.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1036&context=parks_docs"
+   ],
+   [
+    "The bare cliff below the summit was a landmark for ships coming into Casco Bay, and fishermen used it to find their lobster traps again.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1036&context=parks_docs"
+   ],
+   [
+    "Feldspar dug here starting in 1928 went to New Jersey to be ground up for bathtubs and dishes.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1036&context=parks_docs"
+   ],
+   [
+    "On May 3, 2020, counters on the summit recorded 1,814 hawks and other raptors passing over in one day, the mountain's record. Most were broad-winged hawks.",
+    "https://bangordailynews.com/2020/05/08/act-out/1800-raptors-soar-over-bradbury-mountain-in-one-day-breaking-hawkwatch-record"
+   ],
+   [
+    "In the 1940s a rope tow hauled skiers up the Northern Bluff. A hundred years before that, grapes grew on terraces at its foot, and they were locally famous.",
+    "https://mainetrailfinder.com/trails/trail/bradbury-mountain-state-park-hiking-trails"
+   ]
+  ],
+  "facts": [],
+  "note": "already 8 own facts",
+  "batch": "me-q25"
+ },
+ {
+  "i": 44,
+  "n": "Wolfe's Neck Center",
+  "t": "Freeport",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "A cow can see almost all the way around itself without turning its head, but it is not great at judging how close you are.",
+    "https://nationalzoo.si.edu/animals/cow"
+   ]
+  ],
+  "facts": [],
+  "note": "not researched: limit",
+  "batch": "me-q25"
+ },
+ {
+  "i": 45,
+  "n": "Mackworth Island State Park",
+  "t": "Falmouth",
+  "verdict": "own",
+  "action": "keep",
+  "current": [
+   [
+    "Arthur Mackworth was Falmouth's first English settler. His land grant was supposed to be about 500 acres, came in near 1,300, and threw in this island almost by accident.",
+    "https://falmouthhistoricalsociety.wildapricot.org/resources/Documents/FHS%20Presents-Historic%20Sites%20on%20the%20Foreside.pdf"
+   ],
+   [
+    "Percival Baxter sold the island to Maine for a single dollar. He then put up $500,000 toward a school for the deaf and $175,000 for the causeway you drove across.",
+    "https://mecdhh.org/?p=456"
+   ],
+   [
+    "People have lived around here since the glaciers melted at the end of the last ice age. Tools the Baxters turned up on the island are now in the Maine State Museum.",
+    "https://mecdhh.org/?p=456"
+   ]
+  ],
+  "facts": [],
+  "note": "already 3 own facts; state page has no more",
+  "batch": "me-q25"
+ },
+ {
+  "i": 47,
+  "n": "Range Pond State Park",
+  "t": "Poland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The bullfrog, North America's biggest frog, can leap as far as six feet.",
+    "https://natureworks.nhpbs.org/species/bullfrog/"
+   ]
+  ],
+  "facts": [
+   [
+    "In 1965 the Maine Legislature set aside $25,000 to build a state park on Lower Range Pond.",
+    "https://lldc.mainelegislature.org/Open/Laws/1965/1965_RES_c085.pdf"
+   ],
+   [
+    "Lower Range Pond is the last in a chain of three ponds. It covers 290 acres and drops to 46 feet deep.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/androscoggin/range_pond_lower.pdf"
+   ],
+   [
+    "Along with bass and trout, Lower Range Pond holds American eels and landlocked alewives.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/androscoggin/range_pond_lower.pdf"
+   ],
+   [
+    "One of the park's trails follows an old railroad spur that once carried guests to the Poland Spring Resort.",
+    "https://www11.maine.gov/dacf/parks/trail_activities/rangepond_trail_conditions.shtml"
+   ]
+  ],
+  "note": "1965 resolve, IFW lake survey, state trail page",
+  "batch": "me-q27"
+ },
+ {
+  "i": 52,
+  "n": "Pineland Farms",
+  "t": "New Gloucester",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Children in old London sold wild strawberries strung on pieces of straw.",
+    "https://botanicgardens.uw.edu/?p=41601"
+   ]
+  ],
+  "facts": [
+   [
+    "Pineland Farms spreads across about 5,000 acres of fields and forest, more than triple the 1,600 acres it started with in 2000.",
+    "https://www.themainemag.com/the-rebirth-of-pineland-farms-maine/"
+   ],
+   [
+    "The campus opened in 1908 as a state school and home, and its residents grew food for everyone on the Valley and Hill Farms. The state closed it in 1996.",
+    "https://pinelandfarms.org/content/uploads/pineland-farms-visitors-guide-2017.pdf"
+   ],
+   [
+    "A Maine charity, the Libra Foundation, bought the empty campus and its farmland in 2000 for about $750,000.",
+    "https://www.themainemag.com/the-rebirth-of-pineland-farms-maine/"
+   ],
+   [
+    "The Smokehouse, where farm visits check in, was made over from an early-1900s dairy barn and smokehouse.",
+    "https://pinelandfarms.org/content/uploads/pineland-farms-visitors-guide-2017.pdf"
+   ],
+   [
+    "Cheese making that began in Pineland's old creamery grew into Maine's largest cheese producer.",
+    "https://www.themainemag.com/the-rebirth-of-pineland-farms-maine/"
+   ]
+  ],
+  "note": "Maine Magazine article + Pineland's own 2017 visitors guide PDF",
+  "batch": "me-q26"
+ },
+ {
+  "i": 58,
+  "n": "White's Beach & Campground",
+  "t": "Brunswick",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Jellyfish get by with no brain, no blood, and not even a heart.",
+    "https://oceanservice.noaa.gov/facts/jellyfish.html"
+   ]
+  ],
+  "facts": [],
+  "note": "not researched: limit",
+  "batch": "me-q27"
  },
  {
   "i": 78,
@@ -1479,6 +1714,96 @@
   "batch": "me-05"
  },
  {
+  "i": 116,
+  "n": "Crescent Beach State Park",
+  "t": "Cape Elizabeth",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some white tropical sand has been through a fish: big parrotfish can poop out hundreds of pounds of it a year.",
+    "https://oceanservice.noaa.gov/facts/sand.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Crescent Beach State Park opened in 1966 and takes its name from the curve of its mile-long beach.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=4"
+   ],
+   [
+    "The meadow here gets mowed on a schedule to keep its milkweed, the only plant monarch caterpillars can eat. Monarchs come for it in late summer and fall.",
+    "https://www.mainetrailfinder.com/trails/trail/crescent-beach-and-kettle-cove-state-parks"
+   ],
+   [
+    "An old apple orchard still grows in the park's meadow, which looks out toward Richmond Island.",
+    "https://www.mainetrailfinder.com/trails/trail/crescent-beach-and-kettle-cove-state-parks"
+   ],
+   [
+    "Striped bass are the fish surf casters pull in most often off this beach.",
+    "https://www11.maine.gov/dacf/parks/water_activities/tkc-beach-conditions.shtml"
+   ]
+  ],
+  "note": "Maine parks pages and Maine Trail Finder; geology guide PDF would not load",
+  "batch": "me-q25"
+ },
+ {
+  "i": 119,
+  "n": "Owls Head State Park (Owls Head Light)",
+  "t": "Owls Head",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "In the 1930s the keeper's springer spaniel, Spot, rang the fog bell with his teeth whenever a ship whistled. In one blizzard he barked from the cliff until the mail boat's captain heard him.",
+    "https://www.nelights.com/blog/spot-the-rescue-lighthouse-dog-of-owls-head-light-in-maine/"
+   ],
+   [
+    "In December 1850, two shipwreck survivors, Lydia Dyer and Richard Ingraham, were found on the ledges here frozen inside a block of ice. They were thawed out, recovered, and later married.",
+    "https://www.newenglandlighthouses.net/owls-head-light-history.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Samuel de Champlain sailed past in 1605 and called this point Bedabedec, said to mean Cape of the Winds. Nobody is sure where the owl came from.",
+    "https://www.newenglandlighthouses.net/owls-head-light-history.html"
+   ],
+   [
+    "The lighthouse tower is short because it doesn't need to be tall: the headland lifts the light to exactly 100 feet above the sea.",
+    "https://www.newenglandlighthouses.net/owls-head-light-history.html"
+   ],
+   [
+    "The Fresnel lens put in back in 1856 is still the one shining from the tower.",
+    "https://www.newenglandlighthouses.net/owls-head-light-history.html"
+   ],
+   [
+    "Edward Rowe Snow, known as the Flying Santa, used to circle the lighthouse at Christmas and drop packages down to the keeper's family.",
+    "https://www.newenglandlighthouses.net/owls-head-light-history.html"
+   ],
+   [
+    "Keeper Lucy Stearns was once knocked off the top of the tower by a gust while trimming the wicks, and only just missed being blown into the sea.",
+    "https://www.newenglandlighthouses.net/owls-head-light-history.html"
+   ]
+  ],
+  "note": "newenglandlighthouses.net history page",
+  "batch": "me-q25"
+ },
+ {
+  "i": 120,
+  "n": "Birch Point State Park",
+  "t": "Owls Head",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Sand can start its trip to the beach thousands of miles inland, breaking down a little more all the way down the rivers.",
+    "https://oceanservice.noaa.gov/facts/sand.html"
+   ]
+  ],
+  "facts": [],
+  "note": "none: state page, Visit Maine, Trail Finder and 2 searches gave no story of its own",
+  "batch": "me-q25"
+ },
+ {
   "i": 121,
   "n": "Holbrook Island Sanctuary",
   "t": "Brooksville",
@@ -1514,6 +1839,167 @@
   ],
   "note": "Maine parks guide PDF + park page",
   "batch": "me-05"
+ },
+ {
+  "i": 122,
+  "n": "Fort Point State Park",
+  "t": "Stockton Springs",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Fort Pownall guarded Penobscot Bay but never saw action. In 1775 the British took its guns, and a Continental colonel burned it and filled in the moat.",
+    "https://www.battlefields.org/visit/heritage-sites/fort-pownall"
+   ],
+   [
+    "General Samuel Waldo, the man Waldo County is named for, was first buried at the fort's ruins, and a marker shows the spot.",
+    "https://www.battlefields.org/visit/heritage-sites/fort-pownall"
+   ]
+  ],
+  "facts": [
+   [
+    "Governor Thomas Pownall built the fort here in 1759, and both the point and the park take their name from it.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=33"
+   ]
+  ],
+  "note": "Maine Bureau of Parks and Lands Fort Point page",
+  "batch": "me-q25"
+ },
+ {
+  "i": 123,
+  "n": "Moose Point State Park",
+  "t": "Searsport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sea stars are not fish, and they have no blood. They pump plain seawater around their bodies instead.",
+    "https://oceanservice.noaa.gov/facts/starfish.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The ledges along this shore are about 490 million years old. The sand, clay and boulders sitting on top of them are youngsters, left between 30,000 and 15,000 years ago as the Ice Age ended.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1483&amp=&context=mgs_publications"
+   ],
+   [
+    "The Ice Age glacier was so heavy it pushed the land down hundreds of feet. When it melted, the sea here rose nearly 300 feet higher than it is today.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1483&amp=&context=mgs_publications"
+   ],
+   [
+    "One small patch of ledge here still has glacier scratches, and rubbing a pencil over them shows the ice was moving south-southeast.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1483&amp=&context=mgs_publications"
+   ],
+   [
+    "The big white granite boulder on the shore doesn't match the rock beneath it. The ice sheet hauled it in from the north and dropped it here as it melted.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1483&amp=&context=mgs_publications"
+   ],
+   [
+    "The flat-topped hill across the water in Stockton Springs is an old delta, built up in the sea right at the edge of the melting ice.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1483&amp=&context=mgs_publications"
+   ]
+  ],
+  "note": "Maine Geological Survey Site of the Month, May 2013 (Thompson)",
+  "batch": "me-q25"
+ },
+ {
+  "i": 124,
+  "n": "Swan Lake State Park",
+  "t": "Swanville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Mute swans aren't really mute, and their wingbeats may be heard as much as a mile away.",
+    "https://www.audubon.org/field-guide/bird/mute-swan"
+   ]
+  ],
+  "facts": [
+   [
+    "Swan Lake shows up as Goose Pond on some early maps, and the river that flows out of it is still called the Goose River.",
+    "https://maineanencyclopedia.com/swanville"
+   ],
+   [
+    "Swanville was carved out of a place called Swan's Tract Plantation and became a town in 1818.",
+    "https://maineanencyclopedia.com/swanville"
+   ],
+   [
+    "Swan Lake spreads over about 1,370 acres and reaches 87 feet deep.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/waldo/swan_lake.pdf"
+   ],
+   [
+    "A small population of wild lake trout lives in Swan Lake, protected by special rules until the fish are old enough to spawn.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/waldo/swan_lake.pdf"
+   ]
+  ],
+  "note": "Maine: An Encyclopedia + IFW lake survey",
+  "batch": "me-q27"
+ },
+ {
+  "i": 125,
+  "n": "Lake St. George State Park",
+  "t": "Liberty",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Most birds have hollow bones. Loons have solid ones, which help them sink and steer underwater.",
+    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Birds/Common-Loon"
+   ]
+  ],
+  "facts": [
+   [
+    "Maine set up this park in 1940 as the Saint George Lake Recreational Area, planned with help from the U.S. Soil Conservation Service.",
+    "https://apps.web.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/lakestgeorgeguide.pdf"
+   ],
+   [
+    "The park land was once a farmstead, and its old barn and farmhouse still stand. The farmhouse is now the park manager's home.",
+    "https://apps.web.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/lakestgeorgeguide.pdf"
+   ],
+   [
+    "Lake St. George covers 1,017 acres and is 65 feet deep at its deepest, with lots of small wild islands in the main basin.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/waldo/st_george_lake.pdf"
+   ],
+   [
+    "The lake's salmon were known for trophy size in the 1970s. Brook trout have been stocked here every year since 1980.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/waldo/st_george_lake.pdf"
+   ]
+  ],
+  "note": "state park guide PDF + IFW lake survey",
+  "batch": "me-q27"
+ },
+ {
+  "i": 126,
+  "n": "Damariscotta Lake State Park",
+  "t": "Jefferson",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Mallards are among the very first ducks to show up at their nesting grounds each spring.",
+    "https://www.hww.ca/en/wildlife/birds/mallard.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Damariscotta Lake is the biggest body of water in Lincoln County, at more than 4,300 acres split into three basins.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/lincoln/damariscotta_lake.pdf"
+   ],
+   [
+    "The lake's north basin drops to 114 feet, while the south basin bottoms out at 38.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/lincoln/damariscotta_lake.pdf"
+   ],
+   [
+    "One of Maine's largest alewife runs ends here. More than 100,000 of the fish swam up into the lake in 1995 to spawn.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/lincoln/damariscotta_lake.pdf"
+   ],
+   [
+    "Damariscotta Lake stretches about twelve miles from end to end.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=5"
+   ]
+  ],
+  "note": "IFW lake survey + park page",
+  "batch": "me-q27"
  },
  {
   "i": 127,
@@ -1730,6 +2216,35 @@
   "batch": "me-05"
  },
  {
+  "i": 134,
+  "n": "Sebago Lake State Park",
+  "t": "Casco",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Nearly one in six Mainers drinks Sebago Lake water, and it's clean enough to skip filtering. Only about 50 of the country's 13,000 surface water supplies get that exemption.",
+    "https://www.pwd.org/sebago-lake"
+   ]
+  ],
+  "facts": [
+   [
+    "Sebago Lake State Park opened in 1938 as one of Maine's five original state parks.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=26"
+   ],
+   [
+    "Sebago is Maine's deepest lake and its second largest, covering about 45 square miles.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=26"
+   ],
+   [
+    "Ancient rivers first carved the Sebago basin, then Ice Age glaciers scoured it out of granite that had been weathering for millions of years.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=26"
+   ]
+  ],
+  "note": "Maine Bureau of Parks and Lands Sebago page",
+  "batch": "me-q25"
+ },
+ {
   "i": 135,
   "n": "Androscoggin Riverlands State Park",
   "t": "Turner",
@@ -1761,6 +2276,76 @@
   ],
   "note": "Maine parks guide PDF",
   "batch": "me-05"
+ },
+ {
+  "i": 136,
+  "n": "Mount Blue State Park",
+  "t": "Weld",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Young Civilian Conservation Corps crews built log lean-tos here during the Depression, and some of them are still standing.",
+    "https://www.tclf.org/landscapes/mount-blue-state-park"
+   ]
+  ],
+  "facts": [
+   [
+    "Mount Blue is Maine's largest state park, about 8,000 acres split into two pieces by Webb Lake.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=18"
+   ],
+   [
+    "The first farm here went in in 1798. Most farms were abandoned by the early 1900s, and their stone walls and cellar holes are still out in the woods.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=18"
+   ],
+   [
+    "During the Great Depression the federal government bought up 51 pieces of worn-out farmland here, and they became the start of the park.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=18"
+   ],
+   [
+    "Ice sheets covered this area from about 18,000 to 14,000 years ago and scooped out the valley that holds Webb Lake.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=18"
+   ]
+  ],
+  "note": "Maine Bureau of Parks and Lands Mount Blue page",
+  "batch": "me-q25"
+ },
+ {
+  "i": 137,
+  "n": "Peaks-Kenny State Park",
+  "t": "Dover-Foxcroft",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The last ice sheet once reached all the way out to Martha's Vineyard and Nantucket, then backed off into the Gulf of Maine.",
+    "https://pubs.usgs.gov/gip/capecod/glacial.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The park is named for Joseph and Eliza Peaks and their daughter Annie Peaks Kenny. Their son and brother, Dover-Foxcroft lawyer Francis Peaks, gave the land to Maine in 1964.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=20"
+   ],
+   [
+    "Peaks-Kenny opened on the Fourth of July, 1969. Its white sand beach at South Cove had been a favorite picnic spot long before.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=20"
+   ],
+   [
+    "A shorefront home on Sebec Lake called the Castle was built in 1890 by a Foxcroft lawyer who became Maine's first fish and game commissioner.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=20"
+   ],
+   [
+    "Steamboats once towed logs across Sebec Lake, and its shores have held a spool mill, a short-lived slate quarry and a fish hatchery.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=20"
+   ],
+   [
+    "An ice sheet about 15,000 years ago scraped out the deep bowl of Sebec Lake. The big boulders kids climb in the campground are glacial leftovers too.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=20"
+   ]
+  ],
+  "note": "state park page (rich)",
+  "batch": "me-q27"
  },
  {
   "i": 138,
@@ -1798,6 +2383,51 @@
   ],
   "note": "Maine parks Grafton/Mahoosuc guide PDF",
   "batch": "me-05"
+ },
+ {
+  "i": 139,
+  "n": "Lamoine State Park",
+  "t": "Lamoine",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "This was a U.S. Navy coal station, finished in 1902 and barely used because ships were already switching to oil. In World War I it stored nitrates for making explosives.",
+    "https://www.lamoine-me.gov/history/"
+   ]
+  ],
+  "facts": [
+   [
+    "Around 1900 the Gault Hotel stood right where the park is now.",
+    "https://www.lamoine-me.gov/history/"
+   ],
+   [
+    "After World War I most of the old Navy coal station was taken apart and sold for scrap. In the 1930s the University of Maine turned some of its buildings into a biology lab.",
+    "https://www.lamoine-me.gov/history/"
+   ],
+   [
+    "Lamoine takes its name from Andre LeMoyne, an early resident, and became its own town in 1870.",
+    "https://www.lamoine-me.gov/history/"
+   ]
+  ],
+  "note": "Town of Lamoine history page",
+  "batch": "me-q25"
+ },
+ {
+  "i": 141,
+  "n": "Scarborough Beach State Park",
+  "t": "Scarborough",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Many tan beaches get their color from a touch of iron, which tints the quartz grains light brown.",
+    "https://oceanservice.noaa.gov/facts/sand.html"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own site, state page and 2 searches gave no story; nearby Prouts Neck history is not this place",
+  "batch": "me-q25"
  },
  {
   "i": 142,
@@ -1911,6 +2541,35 @@
   "batch": "me-05"
  },
  {
+  "i": 155,
+  "n": "Smiling Hill Farm Barnyard",
+  "t": "Westbrook",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Alpacas do spit, but mostly at each other, as a way of filing a complaint.",
+    "https://nationalzoo.si.edu/animals/alpaca"
+   ]
+  ],
+  "facts": [
+   [
+    "The barnyard keeps more than 175 animals, and next to the goats and pigs live a few surprises: emus, deer and alpacas.",
+    "https://smilinghill.com/barnyard/"
+   ],
+   [
+    "Mary-Ann, the old steam shovel in the barnyard, is there for kids to climb on.",
+    "https://smilinghill.com/barnyard/"
+   ],
+   [
+    "The Maternity Barn opens in May and June, when expectant mothers and their newborns move in.",
+    "https://smilinghill.com/barnyard/"
+   ]
+  ],
+  "note": "barnyard page; farm history facts given to i210 to avoid repeats",
+  "batch": "me-q26"
+ },
+ {
   "i": 157,
   "n": "Birdsacre (Stanwood Wildlife Sanctuary)",
   "t": "Ellsworth",
@@ -1985,6 +2644,59 @@
   "batch": "me-05"
  },
  {
+  "i": 166,
+  "n": "Pumpkin Vine Family Farm",
+  "t": "Somerville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Goats are quick studies, including at things you'd rather they skipped, like opening gate latches.",
+    "https://nationalzoo.si.edu/animals/goat"
+   ]
+  ],
+  "facts": [
+   [
+    "The farm began in 1808, when Sebra and Lydia Crooker arrived by ox cart with their one-year-old son and cleared a 500-acre land grant with hand tools.",
+    "https://pumpkinvinefamilyfarm.com/history/"
+   ],
+   [
+    "Sheep were the farm's business in the late 1800s, until a new generation talked the family into switching to chickens and dairy.",
+    "https://pumpkinvinefamilyfarm.com/history/"
+   ],
+   [
+    "Electric lines didn't reach the farm until 1946, and its first tractor, a John Deere Model B, arrived in 1952.",
+    "https://pumpkinvinefamilyfarm.com/history/"
+   ],
+   [
+    "Don Hewett, who milked cows here until 1986, kept haying the fields until he was 86.",
+    "https://pumpkinvinefamilyfarm.com/history/"
+   ],
+   [
+    "The name comes from a Trinidadian saying: a pumpkin vine family is the web of ties that links people together.",
+    "https://www.pumpkinvinefamilyfarm.com/"
+   ]
+  ],
+  "note": "farm's own History page + homepage",
+  "batch": "me-q26"
+ },
+ {
+  "i": 192,
+  "n": "Goldfish Swim School Portland",
+  "t": "Portland",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "Baby dippers, a kind of bird, can swim and dive as soon as they leave the nest.",
+    "https://www.nps.gov/romo/learn/nature/american_dipper.htm"
+   ]
+  ],
+  "facts": [],
+  "note": "swim-lesson business with no place story of its own; not researched further: limit",
+  "batch": "me-q27"
+ },
+ {
   "i": 202,
   "n": "Maine Discovery Museum",
   "t": "Bangor",
@@ -2049,6 +2761,34 @@
   ],
   "note": "museum blog, Morning Sentinel, BDN 2022",
   "batch": "me-02"
+ },
+ {
+  "i": 210,
+  "n": "Smiling Hill Farm",
+  "t": "Westbrook",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [],
+  "facts": [
+   [
+    "Smiling Hill goes back to 1720, when the Knight family set up a homestead here, and Knight descendants still run it three centuries later.",
+    "https://www.maine.gov/sos/maineatlas/explore-the-atlas/smiling-hill-farm"
+   ],
+   [
+    "Long before big dairy companies, this farm delivered its milk door to door in Portland.",
+    "https://www.maine.gov/sos/maineatlas/explore-the-atlas/smiling-hill-farm"
+   ],
+   [
+    "The farm's milk still comes in glass bottles, and the empties go back to the farm to be used again.",
+    "https://smilinghill.com/"
+   ],
+   [
+    "Earlier generations of Knights cut ice, tapped trees and stacked firewood here as the seasons turned.",
+    "https://smilinghill.com/"
+   ]
+  ],
+  "note": "no current facts; Maine Atlas (Secretary of State) + farm homepage",
+  "batch": "me-q26"
  },
  {
   "i": 212,
@@ -2123,6 +2863,39 @@
   ],
   "note": "NRHP nomination for the Porteous building, ICA page",
   "batch": "me-02"
+ },
+ {
+  "i": 218,
+  "n": "Treworgy Family Orchards",
+  "t": "Levant",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Several famous apples, including McIntosh and Golden Delicious, started as lucky surprises that sprouted from seeds.",
+    "https://agresearchmag.ars.usda.gov/2006/jan/form"
+   ]
+  ],
+  "facts": [
+   [
+    "The orchard started in 1983 on 42 acres that were not much more than a pond and a cornfield.",
+    "https://treworgyorchards.com/about"
+   ],
+   [
+    "The first apple trees were wiped out by round-headed borers, beetles that tunnel into trunks, just as they were about to bear fruit. The family planted again.",
+    "https://treworgyorchards.com/about"
+   ],
+   [
+    "The first apples didn't sell until 1995, a dozen years after the land was bought.",
+    "https://treworgyorchards.com/about"
+   ],
+   [
+    "More than 18 family members help run the farm these days.",
+    "https://treworgyorchards.com/about"
+   ]
+  ],
+  "note": "orchard's About page",
+  "batch": "me-q26"
  },
  {
   "i": 254,
@@ -2540,6 +3313,43 @@
   "batch": "me-05"
  },
  {
+  "i": 318,
+  "n": "Johnson Field Preserve at Mackerel Cove",
+  "t": "Harpswell",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The bridge that brings everyone onto Bailey Island squeaked through a 1924 town vote, 254 to 251. It took the state's highest court looking over the ballots to settle it.",
+    "https://harpswellhistorical.org/?p=913"
+   ]
+  ],
+  "facts": [
+   [
+    "Lobsterman H. Elroy Johnson, who lived just above this field, posed for the Maine fisherman statue made for the 1939 New York World's Fair. It now stands at Land's End.",
+    "https://hhltmaine.org/9417/johnson-field-preserve-finding-safe-harbor/"
+   ],
+   [
+    "Bailey Island's first settler, Will Black, arrived around 1758, back when the place was known as Will's Island.",
+    "https://hhltmaine.org/9417/johnson-field-preserve-finding-safe-harbor/"
+   ],
+   [
+    "Deeds from 1803 spell this cove all sorts of ways, including Macril and Mackrell Cove.",
+    "https://hhltmaine.org/9417/johnson-field-preserve-finding-safe-harbor/"
+   ],
+   [
+    "A September 1869 hurricane wrecked the schooner Potomac right here in Mackerel Cove. Every one of its crew made it through.",
+    "https://hhltmaine.org/9417/johnson-field-preserve-finding-safe-harbor/"
+   ],
+   [
+    "In 1904 the Ocean View hotel near the cove charged $2 a night, or $8 for a whole week.",
+    "https://hhltmaine.org/9417/johnson-field-preserve-finding-safe-harbor/"
+   ]
+  ],
+  "note": "Harpswell Heritage Land Trust history article, Finding Safe Harbor",
+  "batch": "me-q25"
+ },
+ {
   "i": 319,
   "n": "Green Point Preserve",
   "t": "West Bath",
@@ -2871,6 +3681,38 @@
   ],
   "note": "museum history page",
   "batch": "me-02"
+ },
+ {
+  "i": 350,
+  "n": "Kettle Cove State Park",
+  "t": "Cape Elizabeth",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Bermuda's pink beaches get their blush from the shells of tiny one-celled creatures.",
+    "https://oceanservice.noaa.gov/facts/sand.html"
+   ]
+  ],
+  "facts": [],
+  "note": "none: state page and Trail Finder hold no story; geology guide PDF would not load",
+  "batch": "me-q25"
+ },
+ {
+  "i": 362,
+  "n": "Wiscasset Community Center",
+  "t": "Wiscasset",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Killer whales often hunt as a team, coordinating like a pack of wolves with fins.",
+    "https://www.fisheries.noaa.gov/species/killer-whale"
+   ]
+  ],
+  "facts": [],
+  "note": "not researched: limit",
+  "batch": "me-q27"
  },
  {
   "i": 366,
@@ -3989,6 +4831,43 @@
   "batch": "me-06"
  },
  {
+  "i": 473,
+  "n": "Step Falls",
+  "t": "Newry",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The beluga's scientific name, Delphinapterus, means \"dolphin without a fin.\"",
+    "https://www.fisheries.noaa.gov/species/beluga-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "Step Falls preserve covers 24 acres on both banks of Wight Brook. The Nature Conservancy handed it over to the Mahoosuc Land Trust in 2012.",
+    "https://www.mahoosuc.org/step-falls"
+   ],
+   [
+    "The granite and pegmatite the brook slides over formed about 385 million years ago, in the Devonian Period.",
+    "https://www.mahoosuc.org/step-falls"
+   ],
+   [
+    "The deepest pools at Step Falls were made by ice and water prying apart the granite underneath.",
+    "https://www.mahoosuc.org/step-falls"
+   ],
+   [
+    "Below the falls the brook splits into a braided stretch that weaves around rocks, just the kind of water brook trout like.",
+    "https://www.mahoosuc.org/step-falls"
+   ],
+   [
+    "A small grove of red pine grows near the top end of the preserve, among the birch, beech and hemlock.",
+    "https://www.mahoosuc.org/step-falls"
+   ]
+  ],
+  "note": "Mahoosuc Land Trust page",
+  "batch": "me-q27"
+ },
+ {
   "i": 474,
   "n": "Mt. Pisgah Conservation Area",
   "t": "Winthrop",
@@ -4722,6 +5601,254 @@
   "batch": "me-07"
  },
  {
+  "i": 500,
+  "n": "Barrett's Cove Beach",
+  "t": "Camden",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Lakes can slosh like a bathtub. The back-and-forth swing is a standing wave, and the same thing can happen in a cup of coffee.",
+    "https://oceanservice.noaa.gov/facts/seiche.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Daniel Barrett moved to Camden from Concord, Massachusetts, in 1792, built the turnpike road past Lake Megunticook that is now Route 52, and farmed beside it.",
+    "https://hub.catalogit.app/walshhistorycenter/folder/entry/28ad93d0-b299-11f0-afe8-93312cfb8c77"
+   ],
+   [
+    "Daniel Barrett's son William was known around Camden as Wild Bill Barrett for his hermit ways. He kept grapes and bees on the family farm by the lake.",
+    "https://hub.catalogit.app/camden-rockport-historical-society/folder/entry/0927fda0-795c-11eb-bf6b-49cc7ff3c7dc"
+   ]
+  ],
+  "note": "Camden-Rockport Historical Society / Walsh History Center records; neither page says outright that the cove is named for the Barretts, so facts avoid claiming it. Lake survey not fetched: limit",
+  "batch": "me-q27"
+ },
+ {
+  "i": 501,
+  "n": "Willard Beach",
+  "t": "South Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Seahorses can change color to blend in with their surroundings.",
+    "https://oceanservice.noaa.gov/facts/seahorse.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Willard Beach is only four acres, tucked into Simonton Cove between Fisherman's Point and the community college campus.",
+    "https://southportland.gov/529/Willard-Beach-Waterfront"
+   ],
+   [
+    "Simonton Cove was once home to a busy fishing community, with about a dozen schooners setting out from here.",
+    "https://newengland.com/travel/maine/south-portland-fishing-shacks/"
+   ],
+   [
+    "Wooden fishing shacks for nets and gear stood on Fisherman's Point from the late 1870s. The Blizzard of 1978 took three, and a January 2024 storm swept away the last two.",
+    "https://newengland.com/travel/maine/south-portland-fishing-shacks/"
+   ],
+   [
+    "Spring Point Ledge Light, at the north end of the beach walk, has marked the entrance to Portland Harbor since 1897.",
+    "https://southportland.gov/529/Willard-Beach-Waterfront"
+   ]
+  ],
+  "note": "city page + Yankee Magazine fishing shacks article",
+  "batch": "me-q27"
+ },
+ {
+  "i": 502,
+  "n": "Pemaquid Beach Park",
+  "t": "Bristol",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Cape Lookout's giant lens held more than 1,000 glass prisms, and every one had to stay clean.",
+    "https://www.nps.gov/calo/learn/historyculture/lh-keeper.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Native travelers used to carry their canoes overland to Pemaquid Beach to skip the rough water around Pemaquid Point.",
+    "https://web.colby.edu/csc-home/?p=8715"
+   ],
+   [
+    "Archaeologists have dug up the remains of an old trading post and shipyard close to Pemaquid Beach.",
+    "https://web.colby.edu/csc-home/?p=8715"
+   ]
+  ],
+  "note": "Colby College 1967 radio talk on Pemaquid history; town page has no history; more not researched: limit",
+  "batch": "me-q27"
+ },
+ {
+  "i": 503,
+  "n": "The Swimming Hole at Bristol Mills",
+  "t": "Bristol",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "\"Run of the mill\" first meant everything a mill turned out, before anyone sorted the good from the ordinary.",
+    "https://www.darkecountyparks.org/news/2024/9/17/old-mill-sayings-part-2"
+   ]
+  ],
+  "facts": [
+   [
+    "The dam that makes the Bristol Mills swimming hole went up in 1914 to make hydropower. Today it sets the water level for a whole chain of lakes upstream.",
+    "https://lcnme.com/currentnews/new-bristol-mills-fish-ladder-opens/"
+   ],
+   [
+    "The fish ladder beside the swimming hole climbs in 18 little pools, each one 9 inches higher than the last, and many of its stones came out of neighbors' yards and old stone walls.",
+    "https://lcnme.com/currentnews/new-bristol-mills-fish-ladder-opens/"
+   ],
+   [
+    "Alewives head up the Pemaquid River past this dam each spring to spawn in ponds upstream, after spending three or four years out at sea.",
+    "https://lcnme.com/currentnews/new-bristol-mills-fish-ladder-opens/"
+   ],
+   [
+    "The swimming hole does double duty: the Bristol Fire Department draws water from it.",
+    "https://lcnme.com/currentnews/new-bristol-mills-fish-ladder-opens/"
+   ],
+   [
+    "In 1828 two brothers, Oakman and Benjamin Ford, bought a fulling mill at Bristol Mills, where wooden mallets pounded woolen cloth clean, along with a dye house and carding machines.",
+    "https://lcnme.com/announcements/two-families-dominated-old-mills-history/"
+   ]
+  ],
+  "note": "Lincoln County News fish-ladder article + mills history column",
+  "batch": "me-q28"
+ },
+ {
+  "i": 504,
+  "n": "Lake Grove Park",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The spring peeper wears an X on its back.",
+    "https://natureworks.nhpbs.org/species/spring-peeper/"
+   ]
+  ],
+  "facts": [
+   [
+    "Auburn's Lake Grove opened on Lake Auburn in 1883 as Maine's first park built by a railway. A nickel bought a 45-minute horse-drawn car ride out from Lewiston and Auburn.",
+    "https://mainememory.net/sitebuilder/site/1989/display?use_mmn=1"
+   ],
+   [
+    "The old Lake Grove started with picnic grounds and a small menagerie, and later added a dime museum with a stuffed catamount among its curiosities.",
+    "https://mainememory.net/sitebuilder/site/1989/display?use_mmn=1"
+   ],
+   [
+    "Lake Grove's roller rink, the Rollway, opened in 1906, and trolleys ran every half hour to keep up with the skaters.",
+    "https://mainememory.net/sitebuilder/site/1989/display?use_mmn=1"
+   ],
+   [
+    "Winter at the old Lake Grove meant skating parties on scraped ice under strung lights, with hot cocoa. The park closed in 1928, once cars had cut into trolley fares.",
+    "https://mainememory.net/sitebuilder/site/1989/display?use_mmn=1"
+   ],
+   [
+    "This park was once called the Municipal Outlet Beach and Park.",
+    "https://www.auburnmaine.gov/departments/parks/lake_grove_park.php"
+   ]
+  ],
+  "note": "Maine Memory trolley-parks exhibit (Lake Grove, Lake Auburn) + city page; old park's exact spot vs today's not confirmed, facts worded about Auburn's Lake Grove",
+  "batch": "me-q28"
+ },
+ {
+  "i": 505,
+  "n": "Woodbury Pond Park",
+  "t": "Litchfield",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The muskrat is named for its two musk glands.",
+    "https://www.hww.ca/en/wildlife/mammals/muskrat.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Woodbury, Buker and Sand Ponds were once known together as the Purgatory Ponds. Of the three, only Sand Pond wasn't named for a Litchfield family.",
+    "https://www.historicalsocietyoflitchfieldmaine.org/historicaltrivia.htm"
+   ],
+   [
+    "Purgatory, the Litchfield village that shares the ponds' old name, had the town's first post office and its hall for the performing arts, but never a church.",
+    "https://www.historicalsocietyoflitchfieldmaine.org/historicaltrivia.htm"
+   ]
+  ],
+  "note": "Litchfield Historical Society trivia page; town page has no history",
+  "batch": "me-q28"
+ },
+ {
+  "i": 506,
+  "n": "Stover's Point Preserve",
+  "t": "Harpswell",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A harbor seal's whiskers help it find food even in dark or cloudy water.",
+    "https://natureworks.nhpbs.org/species/harbor-seal/"
+   ]
+  ],
+  "facts": [
+   [
+    "A map from 1742 shows this gravel spit shaped just as it is today, and a Bowdoin student found its outline hadn't budged between 1894 and 2001.",
+    "https://hhltmaine.org/6170/stovers-cove-preserve-a-picnic-spot-and-much-more/"
+   ],
+   [
+    "Stover's Point is a rarity: few, if any, other Casco Bay beaches are spits poking out into a sound.",
+    "https://hhltmaine.org/6170/stovers-cove-preserve-a-picnic-spot-and-much-more/"
+   ],
+   [
+    "This point could have been dug up for sand and gravel. Instead it was deeded to The Nature Conservancy in 1970, then passed to the Harpswell Garden Club and finally the land trust in 2000.",
+    "https://hhltmaine.org/6170/stovers-cove-preserve-a-picnic-spot-and-much-more/"
+   ],
+   [
+    "Sand was dug from the marsh behind the beach in the 1960s and hauled off for fill, which reshaped the marsh.",
+    "https://hhltmaine.org/6170/stovers-cove-preserve-a-picnic-spot-and-much-more/"
+   ]
+  ],
+  "note": "HHLT article on the preserve's history",
+  "batch": "me-q28"
+ },
+ {
+  "i": 507,
+  "n": "Lake Wood",
+  "t": "Bar Harbor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Swallows and swifts don't stop for drinks. When they get thirsty, they fly low over a lake or pond and scoop up water with their beaks as they pass.",
+    "https://askdruniverse.wsu.edu/2026/06/25/how-do-birds-drink/"
+   ]
+  ],
+  "facts": [
+   [
+    "Lake Wood covers just 16 acres and is only 11 feet deep at its deepest spot.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/hancock/lake_wood.pdf"
+   ],
+   [
+    "For years Lake Wood was managed mainly as a place to catch bait fish. In the late 1990s the state tried stocking it with young brook trout after anglers asked for more trout fishing on the island.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/hancock/lake_wood.pdf"
+   ],
+   [
+    "This little lake holds a mixed crowd of fish: brook trout, rainbow smelt, banded killifish, redbelly dace and even American eels.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/hancock/lake_wood.pdf"
+   ],
+   [
+    "Lake Wood warms up enough in summer that its brook trout don't survive to two years old.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/hancock/lake_wood.pdf"
+   ]
+  ],
+  "note": "Maine IF&W lake survey map; NPS pages have no story",
+  "batch": "me-q28"
+ },
+ {
   "i": 508,
   "n": "Pretty Marsh Picnic Area",
   "t": "Mount Desert",
@@ -4741,6 +5868,204 @@
   ],
   "note": "NPS Building Acadia page; little else found, fetch budget ran out",
   "batch": "me-07"
+ },
+ {
+  "i": 509,
+  "n": "Rangeley Lake State Park",
+  "t": "Rangeley",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Mallard ducklings go for their first swim within a day of hatching.",
+    "https://natureworks.nhpbs.org/species/mallard/"
+   ]
+  ],
+  "facts": [
+   [
+    "Word of Rangeley's brook trout spread in the 1860s, and soon anglers called sports were pouring in, filling new camps, guide services and grand hotels.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=25"
+   ],
+   [
+    "Rangeley's guides came up with their own boat, the Rangeley boat, a slim and narrow rowing craft built for these lakes.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=25"
+   ],
+   [
+    "The era of the Rangeley rusticators, summer visitors who came for the woods and water, lasted close to a hundred years before fading out in the 1950s.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=25"
+   ],
+   [
+    "Rangeley Lake runs nine miles long, and the park's beach looks across the water toward Saddleback Mountain.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=25"
+   ]
+  ],
+  "note": "Maine state park page",
+  "batch": "me-q28"
+ },
+ {
+  "i": 510,
+  "n": "Lily Bay State Park",
+  "t": "Greenville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A moose's growing antlers are soft and spongy, with blood vessels running through them.",
+    "https://www.hww.ca/en/wildlife/mammals/moose.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Lily Bay State Park began with 570 acres of woodland given to Maine by the Scott Paper Company. The state bought more over time, and the park now covers 925 acres.",
+    "https://www.maine.gov/DACF/parksearch/PropertyGuides/PDF_GUIDE/lilybayguide.pdf"
+   ],
+   [
+    "Moosehead Lake, which Lily Bay sits on, is the biggest lake in New England, spreading over 117 square miles.",
+    "https://www.maine.gov/DACF/parksearch/PropertyGuides/PDF_GUIDE/lilybayguide.pdf"
+   ],
+   [
+    "Winds come up fast on Moosehead, and its waves can build to 6 feet.",
+    "https://www.maine.gov/DACF/parksearch/PropertyGuides/PDF_GUIDE/lilybayguide.pdf"
+   ]
+  ],
+  "note": "Maine state park guide PDF (founding year conflicts between pages, left out)",
+  "batch": "me-q28"
+ },
+ {
+  "i": 511,
+  "n": "Peacock Beach",
+  "t": "Richmond",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Piping plover eggs blend into the sand so well that they're very hard to spot.",
+    "https://natureworks.nhpbs.org/species/piping-plover/"
+   ]
+  ],
+  "facts": [
+   [
+    "Peacock Beach began as a state park, a 32-acre stretch of waterfront that the town of Richmond ran for years on a 25-year lease from the state.",
+    "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=179564"
+   ],
+   [
+    "In 2024, Maine lawmakers took up a bill to hand Peacock Beach over to Richmond outright, so the town could make its own improvements more easily.",
+    "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=179564"
+   ]
+  ],
+  "note": "legislative testimony on LD 2061; town pages have no history",
+  "batch": "me-q28"
+ },
+ {
+  "i": 512,
+  "n": "Schoodic Beach at Donnell Pond",
+  "t": "Franklin",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sand is a size, not a stuff. To count, the grains have to be bigger than dust and smaller than little pebbles, whatever they're made of.",
+    "https://oceanservice.noaa.gov/facts/sand.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Prospectors in the 1800s dug into nearby Catherine Mountain hoping for gold, silver and molybdenum. They found little, and their old diggings have nearly vanished.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=48"
+   ],
+   [
+    "For close to 200 years, before refrigerators, neighbors cut ice from Tunk Lake each winter and kept it in icehouses packed with sawdust.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=48"
+   ],
+   [
+    "An estate built in the 1920s at the south end of Tunk Lake later belonged to the polar explorer Admiral Richard E. Byrd. It stood as a historic landmark until a fire in the 1980s.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=48"
+   ],
+   [
+    "The public land around Donnell Pond covers more than 14,000 acres and includes a pond so small it's called Wizard Pond.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=48"
+   ],
+   [
+    "From the bare, flat top of Schoodic Mountain, above this beach, you can see all the way around, out over Frenchman Bay to Mount Desert Island.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=48"
+   ]
+  ],
+  "note": "Maine Bureau of Parks and Lands Donnell Pond unit page",
+  "batch": "me-q28"
+ },
+ {
+  "i": 513,
+  "n": "Tassel Top Park",
+  "t": "Raymond",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Harbor porpoises are the shy ones: unlike many of their cousins, they do not come over to surf the waves off boats.",
+    "https://www.fisheries.noaa.gov/species/harbor-porpoise"
+   ]
+  ],
+  "facts": [
+   [
+    "Tassel Top was a family camp first. Dr. Earl Hall and his wife Margaret bought these 35 lakeside acres in 1931 for $6,000.",
+    "https://www.tasseltoppark.com/park-history"
+   ],
+   [
+    "The name likely comes from the park's pines, whose needles look like tassels. Margaret Hall, known as Maggie, gave it the name, maybe with a nudge from Canadian loggers.",
+    "https://www.tasseltoppark.com/park-history"
+   ],
+   [
+    "The park's snack bar used to be the Hall family's boathouse.",
+    "https://www.tasseltoppark.com/park-history"
+   ],
+   [
+    "When Jim Hall passed the land on to the state, he asked for one thing: keep the Tassel Top name, in honor of his mother.",
+    "https://www.tasseltoppark.com/park-history"
+   ],
+   [
+    "Tassel Top opened to the public in the summer of 1993 and has run ever since on what visitors pay, with no tax money.",
+    "https://www.tasseltoppark.com/park-history"
+   ]
+  ],
+  "note": "park's own history page",
+  "batch": "me-q28"
+ },
+ {
+  "i": 514,
+  "n": "Pine Point Beach (Hurd Park)",
+  "t": "Scarborough",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some beach animals dig down into wet sand to wait out low tide.",
+    "https://www.nps.gov/caco/learn/nature/beaches.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Pine Point was once a clamming village with nearly 300 clammers, and kids pitched in by cutting clams at home.",
+    "https://scarboroughhistoricalsociety.org/?p=3551"
+   ],
+   [
+    "Snow's clam factory opened at Pine Point in 1921 and shipped Scarboro clams all over the country, in chowders and pickled.",
+    "https://scarboroughhistoricalsociety.org/?p=3551"
+   ],
+   [
+    "Pine Point's one-room schoolhouse taught about 50 students, and its windows looked straight out at the ocean.",
+    "https://scarboroughhistoricalsociety.org/?p=3551"
+   ],
+   [
+    "Summer visitors used to arrive at Pine Point by train and finish the trip in horse-drawn carriages.",
+    "https://scarboroughhistoricalsociety.org/?p=3551"
+   ],
+   [
+    "The town firehouse built on Pine Point in 1914 served all of Scarborough.",
+    "https://scarboroughhistoricalsociety.org/?p=3551"
+   ]
+  ],
+  "note": "Scarborough Historical Society, The Villages of Scarborough; no source says who Hurd was",
+  "batch": "me-q25"
  },
  {
   "i": 533,
@@ -4953,6 +6278,507 @@
   "batch": "me-07"
  },
  {
+  "i": 550,
+  "n": "Rangeley Town Park",
+  "t": "Rangeley",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Some little shorebirds travel from the Arctic to South America, using beaches like gas stations on the way.",
+    "https://www.nps.gov/caco/learn/nature/beaches.htm"
+   ]
+  ],
+  "facts": [],
+  "note": "not researched: limit (RLHT page had no story; town page not reached)",
+  "batch": "me-q25"
+ },
+ {
+  "i": 567,
+  "n": "Reiche Community Pool (Hap Frank Pool)",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The deepest spot in the ocean, the Challenger Deep, is named after a ship whose crew sounded those depths in 1875.",
+    "https://oceanservice.noaa.gov/facts/oceandepth.html"
+   ]
+  ],
+  "facts": [
+   [
+    "This pool sits inside Reiche Elementary School, where swim lessons have been part of the school day since the school opened in 1974.",
+    "https://thewestendnews.com/reiche-swimming/"
+   ],
+   [
+    "Every grade at Reiche swam until 2000, when budget cuts ended the lessons. The West End's neighborhood association stepped in to pay for lessons for one grade each year.",
+    "https://thewestendnews.com/reiche-swimming/"
+   ]
+  ],
+  "note": "West End News article; namesake Hap Frank not found",
+  "batch": "me-q28"
+ },
+ {
+  "i": 568,
+  "n": "South Portland Community Center Pool",
+  "t": "South Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A monkfish gulps dinner whole and traps it behind rows of teeth that point backward.",
+    "https://www.fisheries.noaa.gov/species/monkfish"
+   ]
+  ],
+  "facts": [
+   [
+    "South Portland's pool sees about 50,000 swims a year and is home water for the high school's Red Riots swim and dive team.",
+    "https://southportland.gov/567/Aquatics-Programs"
+   ],
+   [
+    "The deep end here drops to 12 feet, under a 1-meter springboard, and the pool has its own water wheelchair for rolling in down the ramp.",
+    "https://southportland.gov/567/Aquatics-Programs"
+   ]
+  ],
+  "note": "city aquatics page; no history found",
+  "batch": "me-q28"
+ },
+ {
+  "i": 569,
+  "n": "Richards Community Pool",
+  "t": "Cape Elizabeth",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A mother monkfish releases her eggs in one big floating veil that can hold more than a million of them.",
+    "https://www.fisheries.noaa.gov/species/monkfish"
+   ]
+  ],
+  "facts": [
+   [
+    "The pool was named in 1991 for Donald L. Richards, who coached Cape Elizabeth High School swimmers for 30 years.",
+    "http://www.capecommunityservices.org/departments/richards-community-pool/"
+   ],
+   [
+    "Coach Richards' teams won 11 state titles and finished second 15 more times, and he went into the Maine Sports Hall of Fame in 2020.",
+    "http://www.capecommunityservices.org/departments/richards-community-pool/"
+   ]
+  ],
+  "note": "pool's own page",
+  "batch": "me-q28"
+ },
+ {
+  "i": 570,
+  "n": "Greater Portland Branch YMCA",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A seahorse dad can give birth to as many as 1,000 babies at once.",
+    "https://oceanservice.noaa.gov/facts/seahorse.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Portland's YMCA once stood at Congress Square, in an 1897 building at High and Free Streets. That building, later called the Libby Building, came down in 1980 to make room for the Portland Museum of Art's expansion.",
+    "https://www.portlandlandmarks.org/ymcalibby-building"
+   ],
+   [
+    "The Portland Y still runs a men's dormitory, and it's the only branch in its group with a gym and four squash and racquetball courts.",
+    "https://www.ymcaofsouthernmaine.org/locations/branch/portland-branch/"
+   ]
+  ],
+  "note": "Greater Portland Landmarks page + branch page",
+  "batch": "me-q28"
+ },
+ {
+  "i": 571,
+  "n": "Y Health Club & Spa (YMCA of Auburn-Lewiston)",
+  "t": "Lewiston",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "Coral is an animal, yet it builds the biggest structures made by any living thing on Earth.",
+    "https://oceanservice.noaa.gov/facts/coral.html"
+   ]
+  ],
+  "facts": [],
+  "note": "own page has no story; facility/program",
+  "batch": "me-q28"
+ },
+ {
+  "i": 572,
+  "n": "Kennebec Valley YMCA",
+  "t": "Augusta",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Harp seals can dive 1,300 feet down and stay under for about 16 minutes.",
+    "https://www.fisheries.noaa.gov/species/harp-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "The Kennebec Valley Y moved into its Union Street home in 2006. Its old 1914 building on State Street, right next to the Lithgow Library, was torn down in 2011.",
+    "https://mainememory.net/record/100414"
+   ],
+   [
+    "The Y's family pool starts at zero depth like a beach, slopes down to 7 feet, and is kept at a bath-warm 86 to 87 degrees.",
+    "https://kvymca.org/pools/"
+   ]
+  ],
+  "note": "Maine Memory record + Y's pool page",
+  "batch": "me-q28"
+ },
+ {
+  "i": 573,
+  "n": "Bangor Region YMCA",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A sawfish's long toothy snout can sense the faint electricity given off by other animals.",
+    "https://www.fisheries.noaa.gov/species/smalltooth-sawfish"
+   ]
+  ],
+  "facts": [
+   [
+    "The YMCA has served the Bangor region for nearly 160 years.",
+    "https://mainebiz.biz/article/bangor-region-ymca-breaks-ground-on-58m-downtown-facility/"
+   ],
+   [
+    "The Bangor Y is building a new home nearly twice the size of today's, with an eight-lane pool and a six-lane pool, set to open in August 2027.",
+    "https://mainebiz.biz/article/bangor-region-ymca-breaks-ground-on-58m-downtown-facility/"
+   ],
+   [
+    "The new Bangor Y will carry the name of Cathy Gero, a longtime member and supporter who died in 2022.",
+    "https://mainebiz.biz/article/bangor-region-ymca-breaks-ground-on-58m-downtown-facility/"
+   ]
+  ],
+  "note": "Mainebiz groundbreaking article",
+  "batch": "me-q28"
+ },
+ {
+  "i": 574,
+  "n": "Down East Family YMCA, Wiggins Center",
+  "t": "Ellsworth",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "Summer flounder are nicknamed chameleons of the sea, because they change color to match the bottom they lie on.",
+    "https://www.fisheries.noaa.gov/species/summer-flounder"
+   ]
+  ],
+  "facts": [],
+  "note": "no history on own pages; namesake not confirmed by a source",
+  "batch": "me-q28"
+ },
+ {
+  "i": 575,
+  "n": "Down East Family YMCA, Lawrence Center",
+  "t": "Blue Hill",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "The sky looks blue because blue light, with its short waves, gets bounced around by the air far more than other colors.",
+    "https://spaceplace.nasa.gov/blue-sky/en/"
+   ]
+  ],
+  "facts": [],
+  "note": "no history on own pages",
+  "batch": "me-q28"
+ },
+ {
+  "i": 576,
+  "n": "Waldo County YMCA",
+  "t": "Belfast",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "A summer flounder swims flat, with both of its eyes on the left side of its body.",
+    "https://www.fisheries.noaa.gov/species/summer-flounder"
+   ]
+  ],
+  "facts": [],
+  "note": "own pages have no story",
+  "batch": "me-q28"
+ },
+ {
+  "i": 577,
+  "n": "Boothbay Region YMCA",
+  "t": "Boothbay Harbor",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "The common eider is the biggest duck in the northern half of the world.",
+    "https://www.hww.ca/en/wildlife/birds/common-eider.html"
+   ]
+  ],
+  "facts": [],
+  "note": "own pages and one search turned up no story",
+  "batch": "me-q28"
+ },
+ {
+  "i": 578,
+  "n": "Gentile Hall Pool, University of Maine at Presque Isle",
+  "t": "Presque Isle",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Scallops can swim: by snapping their two shells open and shut, they propel themselves through the water.",
+    "https://www.fisheries.noaa.gov/species/atlantic-sea-scallop"
+   ]
+  ],
+  "facts": [
+   [
+    "Gentile Hall is named for Caroline D. Gentile, known to generations of students as Miss Gentile. She was hired in 1946 to build the school's physical education program and stayed for decades.",
+    "https://www.umpi.edu/gentile-hall/our-legacy/"
+   ],
+   [
+    "Miss Gentile ran the college's graduation ceremonies for more than 50 years, with a sharp eye for every tradition.",
+    "https://www.umpi.edu/gentile-hall/our-legacy/"
+   ],
+   [
+    "Her $500,000 gift in 2002 was the largest any one person had ever given the school, and it helped build the center that bears her name.",
+    "https://www.umpi.edu/gentile-hall/our-legacy/"
+   ],
+   [
+    "Caroline Gentile was inducted into the Maine Women's Hall of Fame in 2000 and the Maine Sports Legends Hall of Honors in 2003.",
+    "https://www.umpi.edu/gentile-hall/our-legacy/"
+   ]
+  ],
+  "note": "UMPI Gentile Hall legacy page",
+  "batch": "me-q28"
+ },
+ {
+  "i": 588,
+  "n": "Aldermere Farm",
+  "t": "Rockport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "At George Crum's restaurant, a basket of potato chips sat on every table.",
+    "https://lemelson.mit.edu/resources/george-crum"
+   ]
+  ],
+  "facts": [
+   [
+    "Aldermere's Belted Galloway herd began in 1953 with one bull and six cows, and it's the oldest herd of the breed in the US that has never stopped running.",
+    "https://www.aldermere.org/about/history/"
+   ],
+   [
+    "Belted Galloways come from the hills of southwest Scotland, and that white stripe around the middle earned them the nickname Oreo cookie cows.",
+    "https://www.aldermere.org/about/belted-galloways/"
+   ],
+   [
+    "A Scottish cow named Whittingehame Serena Neilson, mother of two heifers brought here in 1966, weighed 1,600 pounds, the biggest Beltie the farm's founder ever saw.",
+    "https://www.aldermere.org/about/belted-galloways/"
+   ],
+   [
+    "Albert Chatfield Jr. lived to 99 and a half and left the 136-acre farm to Maine Coast Heritage Trust in his will in 1999.",
+    "https://www.aldermere.org/about/history/"
+   ],
+   [
+    "Around 1800 the Barrett family raised sheep, fruit and vegetables on this land, a century before a Cincinnati couple bought it as a summer place in 1899.",
+    "https://www.aldermere.org/about/history/"
+   ]
+  ],
+  "note": "aldermere.org History and Belted Galloways pages; current potato-chip fact unrelated",
+  "batch": "me-q26"
+ },
+ {
+  "i": 652,
+  "n": "Pumpkin Valley Farm",
+  "t": "Dayton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A pumpkin is technically a berry. A very, very large berry.",
+    "https://www.botanicgardens.org/node/22136"
+   ]
+  ],
+  "facts": [
+   [
+    "The same family has worked this farm for nearly 150 years, for most of that time growing vegetables to sell wholesale.",
+    "https://www.pressherald.com/?p=7210263"
+   ],
+   [
+    "When hiring enough farmhands for wholesale got too hard, the family opened the farm to visitors instead, and it now employs more people than it did selling vegetables.",
+    "https://www.pressherald.com/?p=7210263"
+   ],
+   [
+    "By fall the corn maze walls can stand 9 or 10 feet tall.",
+    "https://www.pressherald.com/?p=7210263"
+   ]
+  ],
+  "note": "Portland Press Herald 2023 article; farm site has no history",
+  "batch": "me-q26"
+ },
+ {
+  "i": 653,
+  "n": "Sunflower Farm Creamery",
+  "t": "Cumberland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A grown dwarf goat can weigh just 20 pounds, while the biggest breeds reach 250.",
+    "https://nationalzoo.si.edu/animals/goat"
+   ]
+  ],
+  "facts": [
+   [
+    "The herd is Nigerian Dwarf dairy goats, a miniature breed from West Africa that's counted as rare by livestock conservationists.",
+    "https://www.sunflowerfarm.info/herd"
+   ],
+   [
+    "Sweet Pea, a mini Nubian, calls the family out to the barn every morning while the coffee is brewing.",
+    "https://www.sunflowerfarm.info/herd"
+   ],
+   [
+    "Don Pedro, the farm's very first goat, acts more like a dog and greets visitors at their car doors.",
+    "https://www.sunflowerfarm.info/herd"
+   ],
+   [
+    "A goat here named Amelia E. once gave about 7.5 cups of milk in a single milking, a lot for a goat this small.",
+    "https://www.sunflowerfarm.info/herd"
+   ],
+   [
+    "Every goat on the farm has a name, its own call, favorite treats and a preferred scratching spot.",
+    "https://www.sunflowerfarm.info/"
+   ]
+  ],
+  "note": "farm's Our Herd page + homepage",
+  "batch": "me-q26"
+ },
+ {
+  "i": 654,
+  "n": "McDougal Orchards",
+  "t": "Springvale",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Johnny Appleseed got his seeds from cider mills, scooping them out of the presses and planting orchards as he traveled.",
+    "https://www.uvm.edu/extension/news/all-about-apples"
+   ]
+  ],
+  "facts": [
+   [
+    "This land was bought at a tax auction in 1779 for fifty-two pounds ten shillings, and the same family has farmed it for seven generations since.",
+    "https://mcdougalorchards.com/about-us/"
+   ],
+   [
+    "From 1930 to 1933, Alva McDougal planted 1,600 McIntosh trees on 17 acres, the patch still called the Main Orchard.",
+    "https://mcdougalorchards.com/about-us/"
+   ],
+   [
+    "Pick-your-own started here in 1974, after a hailstorm ruined the apples meant for stores. Locals thought it was a crazy idea.",
+    "https://mcdougalorchards.com/about-us/"
+   ],
+   [
+    "Mary Hanson met Alva McDougal while she was a World War I nurse at a fort in New Mexico and he was a soldier back from France.",
+    "https://mcdougalorchards.com/about-us/"
+   ],
+   [
+    "Judge George Hanson grew Baldwin apples here and shipped them by the barrel all the way to England.",
+    "https://mcdougalorchards.com/about-us/"
+   ],
+   [
+    "The cider donuts come out of a Belshaw Donut Robot the family bought in 2005.",
+    "https://mcdougalorchards.com/about-us/"
+   ]
+  ],
+  "note": "orchard's About Us page (rich family history)",
+  "batch": "me-q26"
+ },
+ {
+  "i": 655,
+  "n": "Boothby's Farm Market & Orchard",
+  "t": "Livermore",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Johnny Appleseed spent nearly 50 years planting apple seeds across the frontier.",
+    "https://agresearchmag.ars.usda.gov/2006/jan/form"
+   ]
+  ],
+  "facts": [
+   [
+    "The Boothby family has farmed this land for about 150 years.",
+    "https://boothbysorchard.com/the-orchard"
+   ],
+   [
+    "Tucked in the back orchards is a hand-built log cabin, and an antique hay wagon still carries riders down the lane.",
+    "https://boothbysorchard.com/the-orchard"
+   ],
+   [
+    "Baldwin, one of the orchard's late apples, was once shipped across the ocean from New England to Europe.",
+    "https://boothbysorchard.com/the-orchard"
+   ]
+  ],
+  "note": "The Orchard page; no history page on site",
+  "batch": "me-q26"
+ },
+ {
+  "i": 656,
+  "n": "Northern Solstice Alpaca Farm",
+  "t": "Unity",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Alpacas chat by humming.",
+    "https://nationalzoo.si.edu/animals/alpaca"
+   ]
+  ],
+  "facts": [
+   [
+    "The farm has raised alpacas since 2004, and its herd now gives about 400 pounds of fiber a year.",
+    "https://mainealpacaexperience.com/"
+   ],
+   [
+    "Each year's fleece is sorted and graded right on the farm, then shipped off to artisans who turn it into clothing.",
+    "https://mainealpacaexperience.com/"
+   ],
+   [
+    "Breeding here comes down to science: each alpaca's fiber is analyzed before the farm decides who to pair up.",
+    "https://mainealpacaexperience.com/"
+   ]
+  ],
+  "note": "farm homepage About section",
+  "batch": "me-q26"
+ },
+ {
+  "i": 723,
+  "n": "The Maple Moose",
+  "t": "Easton",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "In a good year, a single tap in a maple tree can give 40 to 60 gallons of sap.",
+    "https://extension.umaine.edu/publications/7036e/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: home + About pages only say it began as a small hobby run by a family; no story of its own",
+  "batch": "me-q26"
+ },
+ {
   "i": 727,
   "n": "Veterans Park (B-52 missile display)",
   "t": "Presque Isle",
@@ -5013,6 +6839,64 @@
   ],
   "note": "BDN 2023 article on the center's revival; Caribou Historical Society formed 1975",
   "batch": "me-03"
+ },
+ {
+  "i": 729,
+  "n": "Goughan's Berry Farm",
+  "t": "Caribou",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The shed where syrup is made is called a sugarhouse, because most sap used to be boiled all the way into sugar.",
+    "https://www.massmaple.org/about-maple-syrup/"
+   ]
+  ],
+  "facts": [
+   [
+    "One year the corn maze was secretly a giant birthday card, a crop portrait of the family's matriarch for her 60th, while the family told everyone it was a pirate ship.",
+    "https://thecounty.me/?p=92183"
+   ],
+   [
+    "The corn maze usually pulls in at least 2,000 visitors a season, depending on the weather.",
+    "https://thecounty.me/?p=92183"
+   ],
+   [
+    "In maple season, sap boils in front of visitors in a little theater right on the farm.",
+    "https://www.visitaroostook.com/listing/goughans-farm"
+   ]
+  ],
+  "note": "The County (Aroostook Republican) 2015 article + Visit Aroostook listing",
+  "batch": "me-q26"
+ },
+ {
+  "i": 731,
+  "n": "Portage Lake Public Beach",
+  "t": "Portage Lake",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Tiny worms and shrimp-like creatures live in the spaces between sand grains.",
+    "https://www.nps.gov/caco/learn/nature/beaches.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Portage Lake's seaplane base was once a busy hub, where small planes flew supplies and sportsmen off into the North Maine Woods.",
+    "https://townofportage.org/recreation/attractions/"
+   ],
+   [
+    "Each August, paddlers in the historical society's Canoe Carry come ashore at the old seaplane base.",
+    "https://townofportage.org/recreation/attractions/"
+   ],
+   [
+    "The lakeside Centennial Pavilion stands where The Flats used to be, a neighborhood of mill workers from 1910 to 1920. It went up in 2008, ahead of the town's 100th birthday.",
+    "https://townofportage.org/recreation/attractions/"
+   ]
+  ],
+  "note": "Town of Portage attractions page",
+  "batch": "me-q25"
  },
  {
   "i": 736,
@@ -5659,6 +7543,701 @@
   ],
   "note": "lighthousefriends.com Wood Island page",
   "batch": "me-01"
+ },
+ {
+  "i": 832,
+  "n": "Spiller Farm",
+  "t": "Wells",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A French engineer who doubled as a spy brought big Chilean strawberry plants home to France in 1714. Today's garden strawberries descend from them.",
+    "https://botanicgardens.uw.edu/?p=41601"
+   ]
+  ],
+  "facts": [
+   [
+    "The Spiller family has farmed in Wells since 1894.",
+    "https://www.spillerfarm.com/"
+   ],
+   [
+    "The farm covers about 110 acres on both sides of Route 9A, including 4 acres of strawberries, 4 of apples and 1 of raspberries.",
+    "https://www.spillerfarm.com/"
+   ]
+  ],
+  "note": "farm homepage",
+  "batch": "me-q26"
+ },
+ {
+  "i": 833,
+  "n": "Hansel's Orchard",
+  "t": "North Yarmouth",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Apples bob in water because about a quarter of each one is air.",
+    "https://chippewa.extension.wisc.edu/2025/10/07/fun-apple-facts/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: home and press pages have no history; site has no About page",
+  "batch": "me-q26"
+ },
+ {
+  "i": 834,
+  "n": "Old Farm Christmas Place",
+  "t": "Cape Elizabeth",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "President Franklin Pierce put the first Christmas tree in the White House, in 1856.",
+    "https://extension.illinois.edu/christmas-trees/christmas-tree-facts"
+   ]
+  ],
+  "facts": [
+   [
+    "William Dyer built the farmhouse before 1790, a story-and-a-half cape that still stands with nearly all its original features.",
+    "https://www.oldfarmchristmas.com/history1.php"
+   ],
+   [
+    "The first deed, signed in January 1787, sold 6½ acres for nineteen pounds and ten shillings, back when Maine was part of Massachusetts.",
+    "https://www.oldfarmchristmas.com/history1.php"
+   ],
+   [
+    "The Dyer and Hutchinson families owned and worked this farm for about two centuries, until 1991.",
+    "https://www.oldfarmchristmas.com/history1.php"
+   ],
+   [
+    "The house joined the National Register of Historic Places in 1997, one of only seven listed places in Cape Elizabeth.",
+    "https://www.oldfarmchristmas.com/history1.php"
+   ],
+   [
+    "Christmas trees went into the ground here in 2002, once the old house had been restored.",
+    "https://www.oldfarmchristmas.com/history1.php"
+   ],
+   [
+    "In the 1950s, Cape Elizabeth farms sometimes shipped 2,000 crates of iceberg lettuce a day to Boston.",
+    "https://www.oldfarmchristmas.com/history1.php"
+   ]
+  ],
+  "note": "farm's own History page",
+  "batch": "me-q26"
+ },
+ {
+  "i": 835,
+  "n": "Balsam Ridge Christmas Tree Farm",
+  "t": "Raymond",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "One president, Harry Truman, lit the national Christmas tree in Washington by remote control from his home in Missouri.",
+    "https://extension.illinois.edu/christmas-trees/christmas-tree-facts"
+   ]
+  ],
+  "facts": [
+   [
+    "Balsam Ridge began in 1993 on 50 acres of hardwood forest that were cleared, bit by bit, into 11 tree fields.",
+    "https://www.balsamridgechristmas.com/about-us"
+   ],
+   [
+    "Many of the fields are now growing their fifth round of Christmas trees.",
+    "https://www.balsamridgechristmas.com/about-us"
+   ],
+   [
+    "The farm added a sugarhouse in 2007, so it makes maple syrup as well as Christmas trees.",
+    "https://www.balsamridgechristmas.com/about-us"
+   ]
+  ],
+  "note": "About Us page (11 fields from homepage, same site)",
+  "batch": "me-q26"
+ },
+ {
+  "i": 836,
+  "n": "Great Works Farm",
+  "t": "North Berwick",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Around 1900, Maine was shipping more than a million Christmas trees a year to Boston and New York.",
+    "https://christmastrees.ces.ncsu.edu/christmastrees-chapter-1-getting-started/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: farm pages have season info only, no history",
+  "batch": "me-q26"
+ },
+ {
+  "i": 837,
+  "n": "Hummer Tree Farm",
+  "t": "Bath",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "That Christmas tree may be older than some of the kids decorating it: a typical one takes about 7 years to reach 6 or 7 feet.",
+    "https://yardandgarden.extension.iastate.edu/how-to/christmas-tree-facts-and-legends"
+   ]
+  ],
+  "facts": [],
+  "note": "none: FAQ/dates pages only, no history page",
+  "batch": "me-q26"
+ },
+ {
+  "i": 838,
+  "n": "Weston's Farm",
+  "t": "Fryeburg",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "America's first cut-your-own Christmas tree farm opened in Mercer County, New Jersey, in 1901.",
+    "https://sebsnjaesnews.rutgers.edu/2023/12/christmas-tree-dos-and-donts-how-to-choose-the-best-christmas-tree-this-season"
+   ]
+  ],
+  "facts": [
+   [
+    "The first Weston came from Massachusetts in 1799 and bought 46 acres along the Saco River. Seven generations later the family is still farming the same soil.",
+    "https://www.westonsfarm.com/about-us/"
+   ],
+   [
+    "The Westons were best known as livestock traders, driving cattle, sheep, pigs and horses across the countryside and later shipping them by rail from Fryeburg station.",
+    "https://www.westonsfarm.com/about-us/"
+   ],
+   [
+    "In the 1930s and 1940s the farm grew corn, beans and squash for three canning factories in town.",
+    "https://www.westonsfarm.com/about-us/"
+   ],
+   [
+    "The family's first produce stand opened at the end of the driveway in 1985.",
+    "https://www.westonsfarm.com/about-us/"
+   ],
+   [
+    "Weston's Farm is listed on the National Register of Historic Places and now manages more than 1,000 acres.",
+    "https://www.westonsfarm.com/"
+   ]
+  ],
+  "note": "About Us page + homepage",
+  "batch": "me-q26"
+ },
+ {
+  "i": 839,
+  "n": "Rocky Ridge Orchard",
+  "t": "Bowdoin",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "It takes about 36 apples to make a single gallon of cider.",
+    "https://chippewa.extension.wisc.edu/2025/10/07/fun-apple-facts/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: homepage only, no history or About page",
+  "batch": "me-q26"
+ },
+ {
+  "i": 840,
+  "n": "Little River Flower Farm",
+  "t": "Buxton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Astronauts can make sandwiches with tortillas because, unlike regular bread, they don't create crumbs.",
+    "https://www.nasa.gov/humans-in-space/space-station-20th-food-on-iss/"
+   ]
+  ],
+  "facts": [
+   [
+    "The farm grows about 7,000 cut flowers a year in its fields and greenhouses.",
+    "https://www.littleriverflowerfarm.com/"
+   ],
+   [
+    "Moose, bobcats, coyotes, turtles and toads share the land with the flower beds.",
+    "https://www.littleriverflowerfarm.com/"
+   ],
+   [
+    "It has been a certified organic farm for almost 25 years, growing flowers, highbush blueberries, lavender and herbs.",
+    "https://www.littleriverflowerfarm.com/"
+   ],
+   [
+    "The greenhouse keeps hundreds of different succulents going all year.",
+    "https://www.littleriverflowerfarm.com/"
+   ]
+  ],
+  "note": "farm homepage; current astronaut-tortilla fact was unrelated",
+  "batch": "me-q26"
+ },
+ {
+  "i": 841,
+  "n": "Hope Orchards",
+  "t": "Hope",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "An apple tree spends the energy of about 50 leaves to make just one apple.",
+    "https://chippewa.extension.wisc.edu/2025/10/07/fun-apple-facts/"
+   ]
+  ],
+  "facts": [
+   [
+    "Ralph Wentworth, a county agricultural agent, planted the first apple trees at Hope Corner in 1935.",
+    "https://hopeorchards.com/wp-content/uploads/2020/04/History-of-Hope-Orchards.pdf"
+   ],
+   [
+    "The old orchard held more than 40 varieties, many of them experiments, and any apple nobody could identify was simply called a Wentworth.",
+    "https://hopeorchards.com/wp-content/uploads/2020/04/History-of-Hope-Orchards.pdf"
+   ],
+   [
+    "A nursery once shipped Spartan trees by mistake instead of Golden Delicious. People liked them so much that three full rows of Spartans were planted on purpose.",
+    "https://hopeorchards.com/wp-content/uploads/2020/04/History-of-Hope-Orchards.pdf"
+   ],
+   [
+    "Workers in the orchard's red building once adopted two chipmunks and named them Mac and Tosh.",
+    "https://hopeorchards.com/wp-content/uploads/2020/04/History-of-Hope-Orchards.pdf"
+   ],
+   [
+    "In 1982, apples here sold for 16 cents a pound.",
+    "https://hopeorchards.com/wp-content/uploads/2020/04/History-of-Hope-Orchards.pdf"
+   ]
+  ],
+  "note": "History of Hope Orchards PDF linked from the orchard's About page",
+  "batch": "me-q26"
+ },
+ {
+  "i": 842,
+  "n": "Daisychain Farm",
+  "t": "Belfast",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Those specks on a strawberry are technically tiny fruits of their own, each with a seed tucked inside. One strawberry is really a crowd.",
+    "https://ipm.missouri.edu/meg/2012/5/strawberry-a-brief-history"
+   ]
+  ],
+  "facts": [],
+  "note": "none: home and The Farmers pages have no history",
+  "batch": "me-q26"
+ },
+ {
+  "i": 843,
+  "n": "North Branch Farm",
+  "t": "Monroe",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "New Jersey got its official state fruit, the highbush blueberry, after fourth graders noticed the state didn't have one and petitioned for it.",
+    "https://libguides.njstatelib.org/nj/blueberry"
+   ]
+  ],
+  "facts": [
+   [
+    "North Branch Farm covers 330 acres of fields and woods, bought in 2009.",
+    "https://www.northbranchfarm.org/about-us/about-the-farm/"
+   ],
+   [
+    "The farm gets its work done with a mix of horsepower, hand power and tractors.",
+    "https://www.northbranchfarm.org/about-us/about-the-farm/"
+   ],
+   [
+    "The spring tree sale offers about 50 apple varieties, along with hundreds of other trees.",
+    "https://www.northbranchfarm.org"
+   ],
+   [
+    "The blueberry patch grows at least seven varieties, from Duke and Patriot to Blue Jay and Nelson.",
+    "https://www.northbranchfarm.org"
+   ]
+  ],
+  "note": "About the Farm page + homepage; current fact was about New Jersey",
+  "batch": "me-q26"
+ },
+ {
+  "i": 844,
+  "n": "Sweet Season Farm",
+  "t": "Washington",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some bees shake blueberry flowers with a loud buzz to knock the pollen loose. Honey bees never learned the trick.",
+    "https://extension.psu.edu/pollination-of-blueberry-crops-in-pennsylvania"
+   ]
+  ],
+  "facts": [
+   [
+    "Sweet Season Farm has opened its blueberry fields to pickers for 23 seasons, and the rows look straight across at Appleton Ridge.",
+    "https://efreardon.wixsite.com/mysite"
+   ]
+  ],
+  "note": "own homepage (about page failed); thin",
+  "batch": "me-q27"
+ },
+ {
+  "i": 845,
+  "n": "Thistle Moon Farmstead (Wilton Blueberry Farm)",
+  "t": "Wilton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "In one visit to a blueberry flower, a wild bee delivers about four times as much pollen as a honey bee does.",
+    "https://extension.psu.edu/pollination-of-blueberry-crops-in-pennsylvania"
+   ]
+  ],
+  "facts": [
+   [
+    "The 3,000-plus blueberry bushes here went into the ground between 1947 and 1949.",
+    "https://thistlemoonfarmstead.com/pages/at-the-farm"
+   ],
+   [
+    "Nine highbush blueberry varieties grow here, sorted into early, middle and late bloomers, so a good year can stretch picking into September.",
+    "https://thistlemoonfarmstead.com/pages/at-the-farm"
+   ],
+   [
+    "Thistle Moon Farmstead used to go by a plainer name: Wilton Blueberry Farm.",
+    "https://thistlemoonfarmstead.com/pages/at-the-farm"
+   ]
+  ],
+  "note": "own at-the-farm page",
+  "batch": "me-q27"
+ },
+ {
+  "i": 846,
+  "n": "Sites Farm",
+  "t": "Athens",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Strawberries were traveling chilled by 1843. Ohio farmers piled ice on boxes of berries and shipped them off by wagon.",
+    "https://hgic.clemson.edu/?p=35810"
+   ]
+  ],
+  "facts": [
+   [
+    "The family behind Sites Farm has been growing strawberries here since 1970.",
+    "https://sitesfarm.com/berries-and-beef/"
+   ],
+   [
+    "Nearly 1,000 highbush blueberry plants stand here in pruned rows, planted more than 25 years ago.",
+    "https://sitesfarm.com/berries-and-beef/"
+   ],
+   [
+    "The raspberry patch is just half an acre of trellised rows. At the height of the season it has room for about 10 pickers a day.",
+    "https://sitesfarm.com/berries-and-beef/"
+   ]
+  ],
+  "note": "own berries page",
+  "batch": "me-q27"
+ },
+ {
+  "i": 847,
+  "n": "Cayford Orchards",
+  "t": "Skowhegan",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Apples belong to the rose family, along with pears, cherries and apricots.",
+    "https://www.uvm.edu/extension/news/all-about-apples"
+   ]
+  ],
+  "facts": [
+   [
+    "Cayford Orchards is a six-generation family farm on Hilton Hill in Skowhegan.",
+    "https://www.cayfordorchards.com"
+   ],
+   [
+    "The orchard packs 1,200 trees onto 18 acres, and those trees grow 57 different varieties.",
+    "https://www.cayfordorchards.com"
+   ],
+   [
+    "Heirloom apples are the specialty here, with old names like Wolf River, Wealthy and Northern Spy on the picking calendar.",
+    "https://www.cayfordorchards.com"
+   ]
+  ],
+  "note": "own homepage",
+  "batch": "me-q27"
+ },
+ {
+  "i": 848,
+  "n": "Ben and Molly's Christmas Trees",
+  "t": "China",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Since 1947, the people of Oslo, Norway have sent Westminster, England a Christmas tree every single year.",
+    "https://extension.illinois.edu/christmas-trees/christmas-tree-facts"
+   ]
+  ],
+  "facts": [
+   [
+    "About 6,000 Christmas trees grow on this farm's rolling fields in South China.",
+    "https://benandmollystrees.com"
+   ],
+   [
+    "The farm's photo album goes back to Field 1A in 2010. The newest plantations now hold trees from 5 to 12 feet tall.",
+    "https://benandmollystrees.com"
+   ],
+   [
+    "The tree farm has its own children's books, including one about a spooky pumpkin patch and a holiday coloring book.",
+    "https://benandmollystrees.com"
+   ]
+  ],
+  "note": "own homepage; Ben and Molly not identified, so not described",
+  "batch": "me-q27"
+ },
+ {
+  "i": 849,
+  "n": "Trees To Please",
+  "t": "Norridgewock",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Nova Scotia sends Boston a Christmas tree as a thank-you for the help Boston rushed north after a huge harbor explosion in 1917.",
+    "https://extension.illinois.edu/christmas-trees/christmas-tree-facts"
+   ]
+  ],
+  "facts": [
+   [
+    "About 45,000 Christmas trees are tended across this farm's two properties, the 76-acre Norridgewock farm and a smaller one in Rome.",
+    "https://trees-to-please.com/about-us/"
+   ],
+   [
+    "Christmas trees came first here. Tree profits paid for everything else, from greenhouses to mums to a potted fruit tree nursery.",
+    "https://trees-to-please.com/about-us/"
+   ],
+   [
+    "The farm built its first heated greenhouse in 2016 and now has four. Its fields also turn out more than 3,000 pots of mums.",
+    "https://trees-to-please.com/about-us/"
+   ],
+   [
+    "Branches left over from the Christmas tree harvest get a second life as wreaths, made in a workshop right on the farm.",
+    "https://trees-to-please.com/about-us/"
+   ],
+   [
+    "A 16-acre stand of sugar maples at the Rome farm supplies the farm's maple syrup.",
+    "https://trees-to-please.com/about-us/"
+   ]
+  ],
+  "note": "own about-us page",
+  "batch": "me-q27"
+ },
+ {
+  "i": 850,
+  "n": "McElwain's Strawberry Farm",
+  "t": "Caribou",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A single strawberry wears about 150 to 200 seeds on the outside, like freckles.",
+    "https://hgic.clemson.edu/?p=35810"
+   ]
+  ],
+  "facts": [
+   [
+    "David McElwain bought this farm in 1910 after coming down from Canada with his brothers Frank and John.",
+    "https://www.mcelwainstrawberryfarm.com/history.html"
+   ],
+   [
+    "Brother John McElwain started his own farm in Caribou. His farmhouse is now a historic site and home to the Northern Maine Regional Planning Commission.",
+    "https://www.mcelwainstrawberryfarm.com/history.html"
+   ],
+   [
+    "Long before strawberries, this farm raised potatoes, sugar beets, turkeys and dairy cows. The strawberry business began in 1985.",
+    "https://www.mcelwainstrawberryfarm.com/history.html"
+   ],
+   [
+    "The farm stand started in 1971, when a daughter of the family ran one to help pay for college.",
+    "https://www.mcelwainstrawberryfarm.com/history.html"
+   ],
+   [
+    "The farmstand is a retired country schoolhouse.",
+    "https://www.mcelwainstrawberryfarm.com/"
+   ]
+  ],
+  "note": "own history page + homepage",
+  "batch": "me-q27"
+ },
+ {
+  "i": 851,
+  "n": "Smithereen Farm",
+  "t": "Pembroke",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Many cranberry bogs in one corner of Massachusetts were built where people once dug up iron ore.",
+    "https://www.umass.edu/agriculture-food-environment/cranberry/about/cranberry"
+   ]
+  ],
+  "facts": [
+   [
+    "The farmstead dates to around 1820, when a settlement boom was filling this fishing and farming coast.",
+    "https://www.smithereenfarm.com/about/"
+   ],
+   [
+    "Cobscook Bay, below the farm, once had 27 canneries, and in 1850 steamships ran to Boston nearly every day.",
+    "https://www.smithereenfarm.com/about/"
+   ],
+   [
+    "The outbuildings behind the farm store were once used by mining companies to test rock cores.",
+    "https://www.smithereenfarm.com/about/"
+   ],
+   [
+    "Smithereen Farm got its start with blueberry jam and grew from there into a store, campground, nursery and shared kitchen.",
+    "https://www.smithereenfarm.com/about/"
+   ],
+   [
+    "The gardens are fed with rockweed that washes up on the shore, plus manure from a neighboring farm.",
+    "https://www.smithereenfarm.com/about/"
+   ],
+   [
+    "The farm's wild neighbors include whales, moose, bobcats, owls and porcupines.",
+    "https://www.smithereenfarm.com/about/"
+   ]
+  ],
+  "note": "own about page",
+  "batch": "me-q27"
+ },
+ {
+  "i": 852,
+  "n": "Perseverance Wild Blueberry Farm",
+  "t": "Kingsbury Plantation",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Nobody plants Maine's wild blueberries. Many grow on sandy plains left behind by melting glaciers about 10,000 years ago.",
+    "https://extension.umaine.edu/blueberries/about/"
+   ]
+  ],
+  "facts": [
+   [
+    "The farm's 100 acres of blueberries cover Cowett Hill, with the Barren Mountains in view.",
+    "https://www.perseverancefarm.com/"
+   ],
+   [
+    "The berries here are sour-top, also called velvet-leaf blueberries, a kind that grows higher up than the usual Downeast lowbush berries.",
+    "https://www.perseverancefarm.com/"
+   ],
+   [
+    "The Cowett family owned this farm in the 1930s and '40s. One old photo shows Amos Cowett on his Jitterbug in 1946.",
+    "https://www.perseverancefarm.com/history/"
+   ],
+   [
+    "The old Kingsbury blacksmith shop still stands on the property. These days it is used for storage.",
+    "https://www.perseverancefarm.com/history/"
+   ],
+   [
+    "The farm was pieced together from several old farmsteads, and their stone walls still run across the land, dug and moved long before modern machines.",
+    "https://www.perseverancefarm.com/history/"
+   ]
+  ],
+  "note": "own homepage + history page",
+  "batch": "me-q27"
+ },
+ {
+  "i": 853,
+  "n": "Nutkin Knoll Farm",
+  "t": "Newburgh",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Electric Christmas tree lights were dreamed up in 1882 by Thomas Edison's assistant, Edward Johnson.",
+    "https://extension.illinois.edu/christmas-trees/christmas-tree-facts"
+   ]
+  ],
+  "facts": [
+   [
+    "Nutkin Knoll was settled nearly 200 years ago as a typical small New England family farm.",
+    "https://maine-christmas-trees.com/about/"
+   ],
+   [
+    "In 2005 the farm was named Maine's Outstanding Tree Farm for how it cares for its woodlot and opens it to the public.",
+    "https://maine-christmas-trees.com/about/"
+   ],
+   [
+    "The sugarbush here is certified by Audubon as bird friendly, and more than 140 bird species have been recorded on the farm between March and November.",
+    "https://maine-christmas-trees.com"
+   ],
+   [
+    "Two fields that had gone back to forest were reclaimed and planted with 6,500 baby Christmas trees.",
+    "https://maine-christmas-trees.com"
+   ],
+   [
+    "The farm has grown and made dried flower wreaths for 35 years.",
+    "https://maine-christmas-trees.com"
+   ]
+  ],
+  "note": "own homepage + about page",
+  "batch": "me-q27"
+ },
+ {
+  "i": 854,
+  "n": "Ricker Hill Orchards",
+  "t": "Turner",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "There are more than 7,500 kinds of apples grown around the world.",
+    "https://www.uvm.edu/extension/news/all-about-apples"
+   ]
+  ],
+  "facts": [
+   [
+    "Ricker Hill has been growing on this land in Turner since 1803, nearly nine generations.",
+    "https://rickerhill.com/"
+   ],
+   [
+    "One block of the orchard was pulled out in 1983. The field grew hay, corn and vegetables until new trees went in during the spring of 1999.",
+    "https://www.uvm.edu/~orchard/organica/CaseStudies/rickerhillorchards.html"
+   ],
+   [
+    "Soil tests on that field showed a pH near 7, unusually sweet for Maine, thanks to hen manure spread there in earlier years.",
+    "https://www.uvm.edu/~orchard/organica/CaseStudies/rickerhillorchards.html"
+   ]
+  ],
+  "note": "own homepage + UVM organic case study",
+  "batch": "me-q27"
+ },
+ {
+  "i": 855,
+  "n": "Morrison Hill Orchard",
+  "t": "Farmington",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Johnny Appleseed was a real person: Jonathan Chapman, born in Massachusetts in 1774.",
+    "https://www.uvm.edu/extension/news/all-about-apples"
+   ]
+  ],
+  "facts": [
+   [
+    "Morrison Hill Orchard began in 1988, and most of its trees were planted and cared for by the couple who started it.",
+    "https://www.morrisonhillorchard.net/about"
+   ],
+   [
+    "The orchard makes its own hard and fresh cider under the name Ayuh Cidery.",
+    "https://www.morrisonhillorchard.net/"
+   ]
+  ],
+  "note": "own about page + homepage; no land history found",
+  "batch": "me-q27"
  },
  {
   "i": 856,
@@ -8519,6 +11098,38 @@
   "batch": "me-q05"
  },
  {
+  "i": 954,
+  "n": "Raymond Beach",
+  "t": "Raymond",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "The outboard motor owes something to ice cream. Ole Evinrude rowed five miles round trip in 90-degree heat to fetch some for his sweetheart, and decided a boat could really use an engine.",
+    "https://lemelson.mit.edu/resources/ole-evinrude"
+   ]
+  ],
+  "facts": [],
+  "note": "town pages and comp-plan history have nothing on the beach itself",
+  "batch": "me-q28"
+ },
+ {
+  "i": 955,
+  "n": "Crescent Beach (Raymond)",
+  "t": "Raymond",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "A horseshoe crab's two biggest eyes help it find a mate.",
+    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Horseshoe-Crab"
+   ]
+  ],
+  "facts": [],
+  "note": "town pages and comp-plan history have nothing on the beach itself",
+  "batch": "me-q28"
+ },
+ {
   "i": 956,
   "n": "Douglas Mountain Preserve",
   "t": "Sebago",
@@ -8794,6 +11405,31 @@
   ],
   "note": "Town of Freeport outdoors page (thin); search budget ran out before quarry history",
   "batch": "me-12"
+ },
+ {
+  "i": 967,
+  "n": "Sandy Beach",
+  "t": "Freeport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Kemp's ridley is the only sea turtle that routinely comes ashore to nest in broad daylight.",
+    "https://www.fisheries.noaa.gov/species/kemps-ridley-turtle"
+   ]
+  ],
+  "facts": [
+   [
+    "Clammers use this little town beach to get down to the mud flats of the Harraseeket River, which runs right past it with Wolf Neck across the water.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%209Yarmouth%20to%20Freeport_May2026_compressed.pdf"
+   ],
+   [
+    "Sandy Beach is a narrow strip that can vanish entirely under the Harraseeket at high tide.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%209Yarmouth%20to%20Freeport_May2026_compressed.pdf"
+   ]
+  ],
+  "note": "Maine DMR coastal access guide",
+  "batch": "me-q28"
  },
  {
   "i": 968,
@@ -18023,6 +20659,39 @@
   "batch": "me-q11"
  },
  {
+  "i": 1357,
+  "n": "Snell Family Farm",
+  "t": "Buxton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A barn swallow has been clocked at close to 47 miles an hour.",
+    "https://www.hww.ca/en/wildlife/birds/barn-swallow.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Snell Family Farm began in 1926, when Henry Snell moved to Buxton for fresher air while getting over tuberculosis.",
+    "https://www.snellfamilyfarm.com/about"
+   ],
+   [
+    "Henry Snell found a small apple orchard on the farm and kept planting until it was much bigger. Its apples were once trucked to Boston.",
+    "https://www.snellfamilyfarm.com/about"
+   ],
+   [
+    "The farm raised chickens for meat and eggs until the early 1960s, then built refrigerated storage for apples.",
+    "https://www.snellfamilyfarm.com/about"
+   ],
+   [
+    "Window boxes at the roadside stand drew more attention than the vegetables, so the family built its first greenhouse. Greenhouse Number One is still standing.",
+    "https://www.snellfamilyfarm.com/about"
+   ]
+  ],
+  "note": "own about page",
+  "batch": "me-q27"
+ },
+ {
   "i": 1358,
   "n": "Goat Hill Accessible Trail",
   "t": "Acton",
@@ -19140,6 +21809,35 @@
   "batch": "me-q13"
  },
  {
+  "i": 1494,
+  "n": "Mowry Beach Preserve",
+  "t": "Lubec",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Bog mats of peat moss can hold many times their own weight in water, enough to drown out other plants.",
+    "https://friendsofacadia.org/visiting-acadia/activities/wild-gardens-of-acadia/wild-gardens-acadia-bog/"
+   ]
+  ],
+  "facts": [
+   [
+    "Mowry Beach is one of the easternmost sandy beaches in the whole country.",
+    "https://downeastcoastalconservancy.org/mowry-beach-preserve/"
+   ],
+   [
+    "The raised boardwalk here runs about 1,700 feet, along the edge of a sphagnum bog and a cattail swamp.",
+    "https://downeastcoastalconservancy.org/mowry-beach-preserve/"
+   ],
+   [
+    "The beach is an Important Birding Area, used by birds that nest here, birds passing through on migration and birds spending the winter.",
+    "https://downeastcoastalconservancy.org/mowry-beach-preserve/"
+   ]
+  ],
+  "note": "Downeast Coastal Conservancy preserve page; who Mowry was not found",
+  "batch": "me-q25"
+ },
+ {
   "i": 1495,
   "n": "Middle River Park",
   "t": "Machias",
@@ -19361,6 +22059,55 @@
   ],
   "note": "MCHT preserve page",
   "batch": "me-q13"
+ },
+ {
+  "i": 1509,
+  "n": "Loring Cove Preserve",
+  "t": "Perry",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Beach wrack, the line of washed-up seaweed, can grow into a sand dune: it catches blowing sand and often carries beachgrass roots.",
+    "https://www.nps.gov/caco/learn/nature/beaches.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Fishermen have worked from this shore since the 1800s, building herring weirs around the cove and tending them until about 2000.",
+    "https://www.mcht.org/preserve/loring-cove/"
+   ],
+   [
+    "A new fish weir went up in the cove in 2019, and commercial fishermen still cross the preserve to tend it.",
+    "https://www.mcht.org/preserve/loring-cove/"
+   ],
+   [
+    "The preserve's beach is a gravel barrier that stretches north across a strip of salt marsh, with a skinny spit on the south side of the tidal channel.",
+    "https://www.mcht.org/preserve/loring-cove/"
+   ],
+   [
+    "The state lists Loring Cove as important tidal habitat for ducks, geese and wading birds.",
+    "https://www.mcht.org/preserve/loring-cove/"
+   ]
+  ],
+  "note": "Maine Coast Heritage Trust preserve page",
+  "batch": "me-q25"
+ },
+ {
+  "i": 1510,
+  "n": "Jasper Beach",
+  "t": "Machiasport",
+  "verdict": "own",
+  "action": "keep",
+  "current": [
+   [
+    "Instead of sand, the beach is all rounded stones, and when a wave drains back through them they clatter like a crowd applauding.",
+    "https://www.bangordailynews.com/2025/04/16/down-east/downeast-culture/down-east-cobblestone-jasper-beach-offers-solitary-conversation-joam40zk0w/"
+   ]
+  ],
+  "facts": [],
+  "note": "town page had nothing new; more not researched: limit",
+  "batch": "me-q25"
  },
  {
   "i": 1511,
@@ -26244,5 +28991,83 @@
   ],
   "note": "state park search page",
   "batch": "me-q24"
+ },
+ {
+  "i": 1873,
+  "n": "Katahdin Woods and Waters: Katahdin Loop Road and Overlook",
+  "t": "T2 R8 WELS (Katahdin Woods and Waters)",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Giant sloths, mastodons and mammoths probably spread the seeds of the Kentucky coffee tree. The tree is still around; its big customers are not.",
+    "https://mdc.mo.gov/discover-nature/field-guide/kentucky-coffee-tree"
+   ]
+  ],
+  "facts": [
+   [
+    "Katahdin Woods and Waters became the first International Dark Sky Place in New England in 2020, and only the second Dark Sky Sanctuary anywhere in the National Park Service.",
+    "https://www.nps.gov/kaww/learn/news/katahdin-woods-and-waters-national-monument-designated-as-international-dark-sky-sanctuary.htm"
+   ],
+   [
+    "The International Appalachian Trail begins at the Barnard Mountain trailhead on this loop, runs 30 miles through the monument, then heads north into Canada. More of it picks up in Europe and North Africa.",
+    "https://npgallery.nps.gov/GetAsset/67640809-6fd8-4389-a486-e147b817efe0/original.pdf"
+   ],
+   [
+    "Penobscot guide Joe Polis led Henry David Thoreau through this country, one of many travelers Penobscot guides brought into these woods.",
+    "https://npgallery.nps.gov/GetAsset/67640809-6fd8-4389-a486-e147b817efe0/original.pdf"
+   ],
+   [
+    "The East Branch of the Penobscot, which runs along the monument, carried its very last log drive in 1971.",
+    "https://npgallery.nps.gov/GetAsset/67640809-6fd8-4389-a486-e147b817efe0/original.pdf"
+   ],
+   [
+    "The monument's oldest rocks, near Grand Pitch, are more than 500 million years old, and fossils in them match ones found on the far side of the Atlantic.",
+    "https://npgallery.nps.gov/GetAsset/67640809-6fd8-4389-a486-e147b817efe0/original.pdf"
+   ],
+   [
+    "In some Wabanaki creation stories, Gluskabe shot an arrow into an ash tree, and the spirits set free from inside became the first people.",
+    "https://npgallery.nps.gov/GetAsset/67640809-6fd8-4389-a486-e147b817efe0/original.pdf"
+   ]
+  ],
+  "note": "NPS park brochure (npgallery) and NPS dark sky news release",
+  "batch": "me-q25"
+ },
+ {
+  "i": 1876,
+  "n": "Rocky Lake Public Land: Patrick Lake",
+  "t": "Marion Township (near East Machias)",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Migrating eagles like to travel in the middle of the day, when rising warm air gives them a free lift.",
+    "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus"
+   ]
+  ],
+  "facts": [
+   [
+    "The lakes here all run north to south, lined up with the path the glacier took as it ground across this land.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=64"
+   ],
+   [
+    "Local families once cut marsh hay along these lakes and rivers to feed their horses and oxen.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=64"
+   ],
+   [
+    "The East Machias River, which runs through this public land, carried log drives through the 1800s and into the early 1900s.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=64"
+   ],
+   [
+    "Some of the young aspen groves here sprang up after small fires set on purpose between the 1960s and 1980s to make better homes for deer.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=64"
+   ],
+   [
+    "Patrick Lake's little sandy beach only appears in summer, once the water level drops enough to uncover it.",
+    "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=64"
+   ]
+  ],
+  "note": "Maine Bureau of Parks and Lands Rocky Lake page",
+  "batch": "me-q25"
  }
 ]
