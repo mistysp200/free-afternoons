@@ -1,7 +1,7 @@
 # Hand-off: own-story "Did you know?" facts (Dec 18 harvest)
 
 ## Why
-Ryan, Dec 18: places with their own story (example: Coffin Pond's ice-cutting history on friendsofcoffinicepond.org) should carry several facts from their own pages, rotated, instead of a generic fact about a kind of thing. His words: "I would have wanted 3-4 facts 'harvested' from that informative page, to be rotated...that is the expectation", "*or more, how hard can some text be to store?", "all interesting facts, yeah". Coffin Pond itself was fixed in a separate PC session and is not in these files.
+The owner, Dec 18: places with their own story (example: Coffin Pond's ice-cutting history on friendsofcoffinicepond.org) should carry several facts from their own pages, rotated, instead of a generic fact about a kind of thing. His words: "I would have wanted 3-4 facts 'harvested' from that informative page, to be rotated...that is the expectation", "*or more, how hard can some text be to store?", "all interesting facts, yeah". Coffin Pond itself was fixed in a separate PC session and is not in these files.
 
 ## What's here
 - `me-facts.json`, `nj-facts.json`, `ab-facts.json`: one entry per researched place.
