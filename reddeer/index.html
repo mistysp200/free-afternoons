@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qjJlb4ic3jjlRyFCZ548jDq/+JF6FeIx9JbcBf5Wl68=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-V1ckN+VEY6y3PYVIeUW7eZiFZv/7U7cMIU1mtmIDP9s=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="0cfb237c10">
 <title>Free Afternoons · Central Alberta</title>
@@ -2842,7 +2842,7 @@ async function frAct(kind,id,via){if(!ME||!FR_OK)return;const f=FR.get(id),nm=f?
   toast(kind==="add"?"Friend request sent":"You and "+nm+" are now friends");
   await loadFriends();if(kind!=="add")loadTrips();if(kind==="accept")await loadNotifs();if(!$("#npanel").hidden)openBell()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-fradd],[data-fraccept],[data-frdecline],[data-frrm],[data-frlink]");if(!b)return;e.preventDefault();const d=b.dataset;
-  if(d.frlink!==undefined)shareFriendLink();else if(d.fradd)frAct("add",d.fradd,d.via);else if(d.fraccept)frAct("accept",d.fraccept);else if(d.frdecline)frAct("decline",d.frdecline);else frAct("rm",d.frrm)});
+  if(d.frlink!==undefined)openFriendCard();else if(d.fradd)frAct("add",d.fradd,d.via);else if(d.fraccept)frAct("accept",d.fraccept);else if(d.frdecline)frAct("decline",d.frdecline);else frAct("rm",d.frrm)});
 /* Friends (header button). One screen: search (your friends first, then members), requests, groups, your friends with their
    next trip, families you've met on trips, and requests you've sent. A friend's page has their trips, one-tap invites, groups
    and Message. No feed, no profiles, no friend counts for others to see. */
@@ -3019,7 +3019,9 @@ async function shareLink(subject,text,url,copied){
   $("#shrCopy").onclick=async()=>{try{await navigator.clipboard.writeText(text+" "+url);d.close();toast(copied)}catch(e){prompt("Copy this link:",url)}};
   if(d.showModal)d.showModal();else d.setAttribute("open","")}
 $("#shr").addEventListener("click",e=>{if(e.target.closest("#shrGmail,#shrMail,#shrSms"))setTimeout(()=>$("#shr").close(),300)});
-function shareFriendLink(){if(!MYCODE)return;shareLink("Add me as a friend on Free Afternoons","Add me as a friend on Free Afternoons, for planning adventures around central Alberta:",siteURL()+"#friend="+MYCODE,"Friend link copied. Paste it to a friend.")}
+/* the friend link opens invite/, a small page with its own link preview (a card picture), which passes the code on to the site */
+const friendMsg=()=>({subject:"Add me as a friend on Free Afternoons",text:"Add me as a friend on Free Afternoons, for planning adventures around central Alberta:",url:inviteURL(),copied:"Friend link copied. Paste it to a friend."});
+function shareFriendLink(){if(!MYCODE)return;const m=friendMsg();shareLink(m.subject,m.text,m.url,m.copied)}
 /* opening someone's friend link (or a friends-trip invite): ask, then send them a friend request */
 async function addByLink(code,why,dead){const{data:nm,error}=await sb.rpc("friend_link_name",{link:code});
   if(error||!nm){toast(error&&!/function|schema/i.test(error.message||"")?sbError(error,"That friend link didn't work."):dead||"That friend link no longer works. Ask for a new one.");return false}
@@ -3175,10 +3177,10 @@ const TCARD={};
 /* a small preview of the card in the big share box, shown once it is drawn */
 async function cardThumbs(root){for(const b of root.querySelectorAll(".tcthumb[data-tcard]")){const x=S.trips.find(t=>t.id==b.dataset.tcard);if(!x)continue;try{const c=await tripCard(x);b.querySelector("img").src=c.toDataURL("image/jpeg",.85);b.hidden=false}catch(e){}}}
 async function openTripCard(id){const x=S.trips.find(t=>t.id==id);if(!x)return;const dlg=$("#tcard"),m=tripMsg(x),tc=touchDevice();
-  $("#tcImg").removeAttribute("src");$("#tcBtns").innerHTML="";$("#tcNote").textContent="Making your card…";if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
+  $("#tcTitle").textContent="Your trip card";$("#tcImg").removeAttribute("src");$("#tcBtns").innerHTML="";$("#tcNote").textContent="Making your card…";if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
   const c=await tripCard(x),blob=await new Promise(r=>c.toBlob(r,"image/png"));if(!blob){$("#tcNote").textContent="The card couldn't be made in this browser. Copy the link instead.";return}
   const p=placeOf(x.pid),fname="trip-"+p.n.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,40)+".png",file=new File([blob],fname,{type:"image/png"});
-  if(TCARD.url)URL.revokeObjectURL(TCARD.url);Object.assign(TCARD,{x,blob,file,url:URL.createObjectURL(blob)});
+  if(TCARD.url)URL.revokeObjectURL(TCARD.url);Object.assign(TCARD,{x,msg:null,blob,file,url:URL.createObjectURL(blob)});
   const img=$("#tcImg");img.src=TCARD.url;img.alt="Trip card: "+p.n+", "+DFULL[parseYmd(x.date).getDay()]+" at "+fmtTT(x)+", "+agesText(x.ages);
   const share=tc&&navigator.canShare&&navigator.canShare({files:[file]}),copy=!!(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write),key=/Mac|iPhone|iPad/.test(navigator.platform)?"⌘V":"Ctrl+V";
   $("#tcNote").textContent=share?"Send it in a text, an email or a post. The link goes with it, so friends can see the trip and join.":copy?"Copy the card and paste it into an email or a post"+(tc?"":" ("+key+")")+". Friends can scan the code on it to see the trip and join.":"Save the card, then add it to an email or a post with the link.";
@@ -3186,12 +3188,86 @@ async function openTripCard(id){const x=S.trips.find(t=>t.id==id);if(!x)return;c
     (!tc&&copy?`<a class="btn" data-tc="gmail" href="https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.text+"\n\n"+m.url)}" target="_blank" rel="noopener">Gmail</a>`:"")+
     `<a class="btn" href="${TCARD.url}" download="${fname}">Save image</a><button type="button" class="btn" data-tc="link">Copy link</button>`}
 const copyCard=()=>navigator.clipboard.write([new ClipboardItem({"image/png":TCARD.blob})]);
-$("#tcard").addEventListener("click",async e=>{const b=e.target.closest("[data-tc]");if(!b||!TCARD.x)return;const t=b.dataset.tc,x=TCARD.x,m=tripMsg(x);
+$("#tcard").addEventListener("click",async e=>{const b=e.target.closest("[data-tc]");if(!b||!TCARD.x&&!TCARD.msg)return;const t=b.dataset.tc,x=TCARD.x,m=TCARD.msg||tripMsg(x);
   if(t==="share"){try{await navigator.share({files:[TCARD.file],title:m.subject,text:m.text+" "+m.url})}catch(err){if(!(err&&err.name==="AbortError"))toast("Sharing didn't work. Try Save image.")}}
   else if(t==="copy")copyCard().then(()=>toast("Card copied. Paste it into an email or a post."),()=>toast("This browser can't copy pictures. Use Save image instead."));
   else if(t==="gmail")copyCard().then(()=>toast("Card copied. Press "+(/Mac/.test(navigator.platform)?"⌘V":"Ctrl+V")+" in the email to add it."),()=>{});
-  else if(t==="link")copyInvite(x.id)});
+  else if(t==="link"){if(TCARD.msg){$("#tcard").close();shareFriendLink()}else copyInvite(x.id)}});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tcard]");if(!b)return;e.preventDefault();openTripCard(b.dataset.tcard)});
+/* ---------- friend card: the friend link as a picture, in the trip card's style ---------- */
+/* FCARD-START: self-contained (uses nothing else from this page), because tools/build-invite.js draws the link-preview picture with it too.
+   o: {W,H,square (no rounded corners),name (blank for the preview picture),area,region,month,logo (an Image or null),places,free,host,url,qr (a function or null)} */
+async function friendCardDraw(o){
+  const W=o.W||1200,H=o.H||675,c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d");
+  const rr=(x0,y0,w,h,r)=>{g.beginPath();if(g.roundRect)g.roundRect(x0,y0,w,h,r);else g.rect(x0,y0,w,h)};
+  if(!o.square){rr(0,0,W,H,34);g.clip()}
+  /* a late-afternoon sky over the region's hills, snowy in winter */
+  const mo=o.month,ab=o.region==="ab",winter=mo===12||mo<=2||ab&&(mo===11||mo===3);
+  let gr=g.createLinearGradient(0,0,0,300);gr.addColorStop(0,"#6f80c6");gr.addColorStop(1,"#f6c27c");g.fillStyle=gr;g.fillRect(0,0,W,320);
+  const sx=930,sy=150,sun="#ffd98a";gr=g.createRadialGradient(sx,sy,10,sx,sy,150);gr.addColorStop(0,sun);gr.addColorStop(.3,sun+"88");gr.addColorStop(1,sun+"00");g.fillStyle=gr;g.fillRect(sx-150,sy-150,300,300);
+  g.fillStyle=sun;g.beginPath();g.arc(sx,sy,42,0,7);g.fill();
+  const pal=winter?["#dfe8ef","#c6d5e0"]:ab?["#cdbb73","#a3b062"]:["#7fa58a","#4f8463"];
+  const hill=(y0,amp,ph,col)=>{g.fillStyle=col;g.beginPath();g.moveTo(0,H);g.lineTo(0,y0);for(let i=0;i<=W;i+=20)g.lineTo(i,y0-amp*Math.sin(i/W*Math.PI*1.6+ph)-amp*.4*Math.sin(i/W*Math.PI*4.3+ph*2));g.lineTo(W,H);g.fill()};
+  hill(200,30,.4,pal[0]);hill(245,24,2.1,pal[1]);
+  const pine=(px,py,s,col)=>{const T=[[.38,14],[.7,20],[1,26]],Y=f=>py-60*s+60*s*f;g.fillStyle=col;g.fillRect(px-3*s,py-4,6*s,12*s);g.beginPath();g.moveTo(px,py-60*s);
+    T.forEach(([f,w],i)=>{if(i)g.lineTo(px+T[i-1][1]*s*.45,Y(T[i-1][0]));g.lineTo(px+w*s,Y(f))});
+    for(let i=2;i>=0;i--){g.lineTo(px-T[i][1]*s,Y(T[i][0]));if(i)g.lineTo(px-T[i-1][1]*s*.45,Y(T[i-1][0]))}g.closePath();g.fill()};
+  const tree=winter?"#3b5d4c":ab?"#4b6e3a":"#24503a";
+  (ab?[[90,286,1],[140,294,.8],[1110,284,.9]]:[[70,294,1.2],[118,290,.9],[160,300,1],[1050,290,1],[1100,282,1.3],[1150,296,.9]]).forEach(([tx,ty,s])=>pine(tx,ty,s,tree));
+  /* two walkers on the near hill, side by side */
+  const walker=(px,py,s,col)=>{g.fillStyle=col;g.beginPath();g.arc(px,py-34*s,6*s,0,7);g.fill();rr(px-5*s,py-27*s,10*s,18*s,4*s);g.fill();g.fillRect(px-4*s,py-10*s,3*s,12*s);g.fillRect(px+1*s,py-10*s,3*s,12*s)};
+  walker(560,258,1.15,"#2d3b33");walker(588,262,.85,"#2d3b33");
+  /* the card's face, with a soft wave along its top */
+  const top=H-375;g.fillStyle="#fffdf5";g.beginPath();g.moveTo(0,H);g.lineTo(0,top+18);g.bezierCurveTo(300,top-8,620,top+30,W,top);g.lineTo(W,H);g.fill();
+  g.strokeStyle="#f2b33d";g.lineWidth=4;g.beginPath();g.moveTo(0,top+18);g.bezierCurveTo(300,top-8,620,top+30,W,top);g.stroke();
+  /* gloss */
+  gr=g.createLinearGradient(0,0,W*.55,H*.7);gr.addColorStop(0,"rgba(255,255,255,.32)");gr.addColorStop(.45,"rgba(255,255,255,.06)");gr.addColorStop(.46,"rgba(255,255,255,0)");g.fillStyle=gr;g.fillRect(0,0,W,H);
+  /* brand */
+  g.save();g.shadowColor="rgba(0,0,0,.35)";g.shadowBlur=10;g.shadowOffsetY=2;
+  if(o.logo){rr(48,40,72,48,9);g.save();g.clip();g.drawImage(o.logo,48,40,72,48);g.restore();g.strokeStyle="#fff";g.lineWidth=3;rr(48,40,72,48,9);g.stroke()}
+  g.textBaseline="alphabetic";g.fillStyle="#f5c04a";g.font="italic 700 40px 'FA Wordmark',Georgia,serif";g.fillText("Free",136,74);const fw=g.measureText("Free ").width;
+  g.fillStyle="#fff";g.font="800 40px 'FA Wordmark',Georgia,serif";g.fillText("Afternoons",136+fw,74);
+  g.font="600 17px Inter,sans-serif";g.letterSpacing="3px";g.fillText((o.area||"").toUpperCase(),138,99);g.restore();g.letterSpacing="0px";
+  g.font="700 24px Archivo,sans-serif";const pill="Friend invite",pw=g.measureText(pill).width+44;
+  g.save();g.shadowColor="rgba(0,0,0,.25)";g.shadowBlur=8;g.fillStyle="#f2b33d";rr(W-48-pw,44,pw,46,23);g.fill();g.restore();g.fillStyle="#2e1f02";g.fillText(pill,W-48-pw+22,75);
+  /* who it's from */
+  const L=60,qr=o.qr&&o.url?o.qr(o.url):null,RW=qr?820:W-2*L,ink="#18291f",mute="#566a5c",gold="#8a5a00";
+  g.fillStyle=gold;g.font="700 18px Archivo,sans-serif";g.letterSpacing="2.5px";g.fillText(o.name?"AN INVITE FROM":"A FRIEND INVITE",L,top+68);g.letterSpacing="0px";
+  const big=o.name||"Plan adventures together";let fs=64;
+  for(;fs>36;fs-=2){g.font=`800 ${fs}px Archivo,sans-serif`;if(g.measureText(big).width<=RW)break}
+  let t=big;while(g.measureText(t).width>RW&&t.length>4)t=t.slice(0,-2).trim()+"…";
+  g.fillStyle=ink;g.letterSpacing="-1px";g.fillText(t,L,top+72+fs);g.letterSpacing="0px";
+  let y=top+72+fs+42;g.fillStyle=mute;g.font="500 25px Inter,sans-serif";
+  g.fillText(o.name?"Be friends on Free Afternoons and plan adventures together.":"A friend would like to add you on Free Afternoons.",L,y);
+  /* the plain facts */
+  const det=[["Places",o.places],["Free to visit",o.free],["To join","Free, no ads"]].filter(r=>r[1]);
+  y=H-72;let cx=L;const gap=34;
+  det.forEach(([k,v],i)=>{g.fillStyle=gold;g.font="600 15px Inter,sans-serif";g.letterSpacing="2px";g.fillText(k.toUpperCase(),cx,y-40);g.letterSpacing="0px";
+    const kw=g.measureText(k.toUpperCase()).width+2*k.length;g.fillStyle=ink;g.font="700 32px Archivo,sans-serif";g.fillText(v,cx,y);cx+=Math.max(kw,g.measureText(v).width)+gap;
+    if(i<det.length-1){g.fillStyle="#e2dcc2";g.fillRect(cx,y-58,2,66);cx+=gap}});
+  g.fillStyle=mute;g.font="500 19px Inter,sans-serif";g.fillText((qr?"Open the link or scan the code to say yes · ":"Open the link to say yes · ")+(o.host||""),L,H-24);
+  /* the code to scan */
+  if(qr){const n=qr.length,box=212,bx=W-60-box,by=top+42,ms=Math.floor((box-28)/n),off=(box-ms*n)/2;
+    g.save();g.shadowColor="rgba(24,41,31,.18)";g.shadowBlur=18;g.shadowOffsetY=4;g.fillStyle="#fff";rr(bx,by,box,box,18);g.fill();g.restore();
+    g.fillStyle=ink;qr.forEach((row,yy)=>row.forEach((on,xx)=>{if(on)g.fillRect(bx+off+xx*ms,by+off+yy*ms,ms,ms)}));
+    g.fillStyle=gold;g.font="600 15px Inter,sans-serif";g.letterSpacing="2px";const sc="SCAN TO SAY YES";g.fillText(sc,bx+(box-g.measureText(sc).width)/2,by+box+30);g.letterSpacing="0px"}
+  if(!o.square){g.strokeStyle="rgba(0,0,0,.08)";g.lineWidth=2;rr(1,1,W-2,H-2,33);g.stroke()}
+  return c}
+/* FCARD-END */
+const inviteURL=()=>location.origin+location.pathname.replace(/[^/]*$/,"")+"invite/#friend="+MYCODE;
+async function openFriendCard(){if(!MYCODE||!ME)return;const dlg=$("#tcard"),m=friendMsg(),tc=touchDevice();
+  $("#tcTitle").textContent="Your friend card";$("#tcImg").removeAttribute("src");$("#tcBtns").innerHTML="";$("#tcNote").textContent="Making your card…";if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
+  await Promise.all(["800 60px Archivo","700 30px Archivo","500 24px Inter","600 18px Inter","800 40px 'FA Wordmark'","italic 700 40px 'FA Wordmark'"].map(f=>document.fonts.load(f).catch(()=>{})));
+  const np=[...document.querySelectorAll(".nplaces")].map(e=>e.textContent.trim());
+  const c=await friendCardDraw({name:ME.name,area:CARD_AREA,region:REGION,month:today().getMonth()+1,logo:await loadImg(($(".logo")||{}).src||"logo.svg"),places:np[0],free:np[1],host:(location.host+location.pathname).replace(/\/$/,""),url:m.url,qr:qrCode});
+  const blob=await new Promise(r=>c.toBlob(r,"image/png"));if(!blob){$("#tcNote").textContent="The card couldn't be made in this browser. Send the link instead.";$("#tcBtns").innerHTML=`<button type="button" class="btn sea" data-tc="link">Send link</button>`;Object.assign(TCARD,{x:null,msg:m});return}
+  const file=new File([blob],"free-afternoons-friend-invite.png",{type:"image/png"});
+  if(TCARD.url)URL.revokeObjectURL(TCARD.url);Object.assign(TCARD,{x:null,msg:m,blob,file,url:URL.createObjectURL(blob)});
+  const img=$("#tcImg");img.src=TCARD.url;img.alt="Friend card: an invite from "+ME.name+" to be friends on Free Afternoons";
+  const share=tc&&navigator.canShare&&navigator.canShare({files:[file]}),copy=!!(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write);
+  $("#tcNote").textContent=share?"Send it in a text, an email or a message. The link goes with it, so your friend can say yes in one tap.":copy?"Copy the card and paste it into an email or a message. Your friend can scan the code on it, or use the link.":"Save the card, then send it with the link.";
+  $("#tcBtns").innerHTML=(share?`<button type="button" class="btn sea" data-tc="share">Share card</button>`:"")+(copy?`<button type="button" class="btn${share?"":" sea"}" data-tc="copy">Copy card</button>`:"")+
+    `<a class="btn" href="${TCARD.url}" download="free-afternoons-friend-invite.png">Save image</a><button type="button" class="btn" data-tc="link">Send link only</button>`}
 /* friends who could be invited on the site: not already going; on a friends trip only the host invites */
 function invitable(x){if(!canPick(x))return[];const was=PK.trip;PK.trip=x.id;const l=myFriends().filter(id=>!pkStat(id));PK.trip=was;return l}
 /* One picker for a trip and for Plan. Group chips pick everyone in them (half-filled when some are picked);
