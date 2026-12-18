@@ -1,6 +1,6 @@
 # "Did you know?" facts: how to write them
 
-The open listing shows one "Did you know?" fact, rotating every two weeks (field `dy`, see CLAUDE.md). This is the house voice for them. Read it before writing any.
+The open listing shows one "Did you know?" fact, a new one every 3 days per place (field `dy`, see CLAUDE.md). Each browser rests a fact it has shown for six months, showing facts it has never shown first, so the more facts a place has, the longer each one rests: 6 facts give a daily visitor about 16 days between repeats, and anyone opening the place monthly a full six months. Add facts with `node tools/add-facts.js <dir> facts.json` (it refuses repeats). This is the house voice for them. Read it before writing any.
 
 ## What goes in
 - **The bar (the owner's words): related, interesting, pertinent, family-friendly, often quirky and fun.** If it reads like a plaque or an annual report, find the odd detail or cut it.
@@ -9,7 +9,7 @@ The open listing shows one "Did you know?" fact, rotating every two weeks (field
 - **Otherwise only when it's genuinely interesting.** Quality over count.
 - **The place doesn't need a story of its own.** A cool fact about what's there works too: strawberries at a pick-your-own farm, beavers on a pond trail, the physics of a sled on a sledding hill. Think expansively, from anything in the listing, even a word in its name. A library can take any wonderful fact about almost anything, since there's a book on it. Sideways is good: a weird Barnum & Bailey fact for a traveling circus, a dog breed at a dog park, the Zamboni at a rink. The listing or the place's own page has to show the thing is really there (never guess a species), and the fact is worded about the thing, so it never claims something about this place. A place's own story comes first.
 - **No repeats, ever.** One fact belongs to one listing, across all three sites. If a subject runs out, research more facts. A reworded twin of another fact is a repeat.
-- **2 to 4 facts a place** where there's material. One is fine.
+- **4 to 6 facts a place** where there's material (more is fine). One is fine when that's all there is.
 
 ## The voice
 - **Like a person talking, not a plaque.** Casual, warm, quick. Plain words.

@@ -165,6 +165,10 @@ catch (e) { fail("search tests: " + e.message); }
 try { const out = execFileSync(process.execPath, ["tools/link-tests.js"], { encoding: "utf8" }).trim(); ok(out.replace(/^✓ /, "")); }
 catch (e) { fail("place links:\n" + String(e.stdout || e.message).trim()); }
 
+/* Did you know: the fact picker rotates every 3 days and rests shown facts (tools/dyk-tests.js) */
+try { ok(execFileSync(process.execPath, ["tools/dyk-tests.js"], { encoding: "utf8" }).trim()); }
+catch (e) { fail(String(e.stderr || e.stdout || e.message).trim()); }
+
 /* listed-places SQL: each file may delete only its own region's rows, never the whole table, never TRUNCATE (the database refuses cross-region deletes) */
 { const want = { maine: "me", nnj: "nj", reddeer: "ab" };
   for (const [f, rg] of Object.entries(want)) {
