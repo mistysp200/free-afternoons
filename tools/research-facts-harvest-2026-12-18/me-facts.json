@@ -2137,8 +2137,8 @@
    ]
   ],
   "facts": [],
-  "note": "current facts already about this place; extra look skipped because the shared web-fetch budget ran out",
-  "batch": "me-02"
+  "note": "read museum About page: nothing new beyond accreditation/admissions; current fact kept",
+  "batch": "me-q01"
  },
  {
   "i": 258,
@@ -2256,16 +2256,25 @@
   "n": "Maine Lighthouse Museum",
   "t": "Rockland",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Retired Coast Guardsman Ken Black started collecting lighthouse lenses in the 1960s. The biggest kind, a first-order lens, is roomy enough for a family of four to stand inside.",
     "https://soundingsonline.com/?p=37652"
    ]
   ],
-  "facts": [],
-  "note": "current facts already about this place; extra look skipped because the shared web-fetch budget ran out",
-  "batch": "me-02"
+  "facts": [
+   [
+    "The museum holds the largest collection of lighthouse, lifesaving and Coast Guard artifacts anywhere in the country.",
+    "https://mainelighthousemuseum.org/"
+   ],
+   [
+    "Ken Black, known as Mr. Lighthouse, gathered artifacts from Coast Guard stations across six northeastern states. His haul outgrew its first display at the Rockland Coast Guard Station.",
+    "https://mainelighthousemuseum.org/about-us/"
+   ]
+  ],
+  "note": "museum home + About Us pages",
+  "batch": "me-q01"
  },
  {
   "i": 268,
@@ -2798,8 +2807,8 @@
    ]
   ],
   "facts": [],
-  "note": "current facts already about this place; extra look skipped because the shared web-fetch budget ran out",
-  "batch": "me-02"
+  "note": "not researched: limit",
+  "batch": "me-q01"
  },
  {
   "i": 328,
@@ -3238,7 +3247,7 @@
   "n": "Moosehead Marine Museum and Steamboat Katahdin",
   "t": "Greenville",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "The Katahdin was built at Bath Iron Works in 1914, far from the lake. She was delivered to Greenville in sections and put together there.",
@@ -3249,9 +3258,22 @@
     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78003435_text"
    ]
   ],
-  "facts": [],
-  "note": "current facts already about this place; extra look skipped because the shared web-fetch budget ran out",
-  "batch": "me-02"
+  "facts": [
+   [
+    "The Katahdin goes by the nickname Kate. She is about 102 feet long, yet she floats in less than four feet of water.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78003435_text"
+   ],
+   [
+    "The Katahdin was the last and biggest steamer the Coburn Steamboat Company ran on Moosehead Lake. Summer guests rode her on outings from the grand Mount Kineo House.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78003435_text"
+   ],
+   [
+    "The Katahdin kept hauling pulpwood booms for paper companies until 1976. Somewhere along the way her steam engine was traded for a diesel.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78003435_text"
+   ]
+  ],
+  "note": "NRHP nomination text (already the source)",
+  "batch": "me-q01"
  },
  {
   "i": 399,
@@ -3324,7 +3346,7 @@
   "n": "Monhegan Museum and Lighthouse",
   "t": "Monhegan",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "The government bought Monhegan's hilltop for $100. When the light first shone there in 1824, it was the highest in Maine.",
@@ -3339,9 +3361,26 @@
     "https://www.lighthousefriends.com/light.asp?ID=777"
    ]
   ],
-  "facts": [],
-  "note": "current facts already about this place; extra look skipped because the shared web-fetch budget ran out",
-  "batch": "me-02"
+  "facts": [
+   [
+    "Thomas Seavey, Monhegan's first lighthouse keeper, moved his family into the keeper's house on July 2, 1824.",
+    "https://monheganmuseum.org/history/"
+   ],
+   [
+    "The first light used ten lamps burning sperm whale oil, each with a 16-inch reflector, perched 170 feet above the high-tide line.",
+    "https://monheganmuseum.org/history/"
+   ],
+   [
+    "In 1970 one of the old lighthouse outbuildings became an exhibit on Monhegan's ice-cutting days. The next year another was turned into a copy of an island fish house.",
+    "https://monheganmuseum.org/history/"
+   ],
+   [
+    "The museum also looks after an island artists' home and studio tied to painters Rockwell Kent and James Fitzgerald, which came to it in 2004.",
+    "https://monheganmuseum.org/history/"
+   ]
+  ],
+  "note": "museum History page",
+  "batch": "me-q01"
  },
  {
   "i": 404,
@@ -3426,7 +3465,7 @@
   "n": "Margaret Chase Smith Library",
   "t": "Skowhegan",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Margaret Chase Smith, born and buried in Skowhegan, was the first woman to serve in both houses of Congress. She first won her House seat in 1940, after her husband, who held it, died.",
@@ -3437,9 +3476,26 @@
     "https://www.nps.gov/people/margaret-chase-smith.htm"
    ]
   ],
-  "facts": [],
-  "note": "current facts already about this place; extra look skipped because the shared web-fetch budget ran out",
-  "batch": "me-02"
+  "facts": [
+   [
+    "Margaret Chase Smith was the first woman whose name was put in nomination for president by a major party, in 1964. She finished second to Barry Goldwater.",
+    "https://www.mcslibrary.org/bio"
+   ],
+   [
+    "In 1950 Smith became the first senator to publicly condemn the tactics of her colleague Joseph McCarthy.",
+    "https://www.mcslibrary.org/bio"
+   ],
+   [
+    "During a 1944 visit to troops in the Pacific, Congresswoman Smith pulled kitchen duty on Guam, waiting in the chow line and scrubbing mess kits.",
+    "https://mcslibrary.org/"
+   ],
+   [
+    "President Eisenhower came to see Smith at her Skowhegan home in 1955. Over her life she collected 95 honorary degrees.",
+    "https://www.mcslibrary.org/bio"
+   ]
+  ],
+  "note": "library home + Bio page",
+  "batch": "me-q01"
  },
  {
   "i": 455,
@@ -12565,8 +12621,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1173,
@@ -12581,8 +12637,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1174,
@@ -12597,8 +12653,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1175,
@@ -12613,8 +12669,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1176,
@@ -12629,72 +12685,136 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1177,
   "n": "Plummer Point Preserve",
   "t": "South Bristol",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Seals can't tuck their hind flippers under to walk like sea lions, so on land they have to wriggle.",
     "https://www.fisheries.noaa.gov/species/harbor-seal"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "facts": [
+   [
+    "An old rock quarry on the point shows this land was once put to work for its stone.",
+    "https://www.coastalrivers.org/trails/plummer-point-preserve/"
+   ],
+   [
+    "The land trust bought the first 71 acres in 1991, but the last 14 acres at the very tip only joined in 2022, after a fundraising drive.",
+    "https://www.coastalrivers.org/trails/plummer-point-preserve/"
+   ],
+   [
+    "Seals often rest on a ledge northeast of the point that only shows at low tide.",
+    "https://www.coastalrivers.org/trails/plummer-point-preserve/"
+   ],
+   [
+    "Winter wrens and hermit thrushes sing in the spruce woods along these trails.",
+    "https://www.coastalrivers.org/trails/plummer-point-preserve/"
+   ]
+  ],
+  "note": "own preserve page",
+  "batch": "me-q04"
  },
  {
   "i": 1178,
   "n": "Cosima's Preserve",
   "t": "Bristol",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "River otters are cousins of weasels, mink and fishers, all members of the same family.",
     "https://www.nps.gov/olym/learn/nature/river-otter.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "facts": [
+   [
+    "Old woods roads and stone walls still run through this land, which was donated as a preserve in 2016.",
+    "https://www.coastalrivers.org/trails/cosimas-preserve/"
+   ],
+   [
+    "With its neighbors, this preserve is part of more than 1,000 acres of connected habitat and about 4,000 feet of Pemaquid River shoreline.",
+    "https://www.coastalrivers.org/trails/cosimas-preserve/"
+   ],
+   [
+    "Glacial erratics, big boulders carried here by ancient ice, sit in these woods along with a large ledge outcrop.",
+    "https://www.coastalrivers.org/trails/cosimas-preserve/"
+   ],
+   [
+    "A wildflower called sweet fringed polygala blooms in a patch near the riverside ledge each spring.",
+    "https://www.coastalrivers.org/trails/cosimas-preserve/"
+   ]
+  ],
+  "note": "own preserve page; namesake not explained there",
+  "batch": "me-q04"
  },
  {
   "i": 1179,
   "n": "Bearce Allen and NORGAL Preserves",
   "t": "Bristol",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The air in the top 8 inches of well-drained soil gets completely swapped out about every hour.",
     "https://www.ars.usda.gov/plains-area/sidney-mt/northern-plains-agricultural-research-laboratory/nparl-docs/just-for-kids/soils-organisms/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "facts": [
+   [
+    "A forest fire swept through eastern Bristol in 1953, and the edge of the burn still shows halfway around the blue loop: gray birch on the burned side, red oak and white pine on the other.",
+    "https://www.coastalrivers.org/trails/bearce-allen-and-norgal-preserves/"
+   ],
+   [
+    "The Bearce Allen Preserve was donated in 1991 and now serves as a demonstration forest for sustainable forestry.",
+    "https://www.coastalrivers.org/trails/bearce-allen-and-norgal-preserves/"
+   ],
+   [
+    "Stone walls crisscross the NORGAL land, a sign that its soft spruce and pine woods are second-growth forest.",
+    "https://www.coastalrivers.org/trails/bearce-allen-and-norgal-preserves/"
+   ],
+   [
+    "Lady slipper orchids bloom here from late May into early June.",
+    "https://www.coastalrivers.org/trails/bearce-allen-and-norgal-preserves/"
+   ]
+  ],
+  "note": "own preserve page",
+  "batch": "me-q04"
  },
  {
   "i": 1180,
   "n": "Bristol Recreational Trail",
   "t": "Bristol",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Way Down East around Eastport and Cobscook Bay, the tide rises and falls about 20 feet, the biggest swing on the U.S. East Coast.",
     "https://oceanservice.noaa.gov/facts/highesttide.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "facts": [
+   [
+    "The town and the local watershed group built this loop in 2006, with help from the Maine Conservation Corps.",
+    "https://www.coastalrivers.org/trails/bristol-recreational-trail/"
+   ],
+   [
+    "Some of the biggest and oldest red oaks in the area grow along this trail.",
+    "https://www.coastalrivers.org/trails/bristol-recreational-trail/"
+   ],
+   [
+    "Skunk cabbage blooms in clusters along the streams in early spring, and its flowers are about as strange-looking as flowers get.",
+    "https://www.coastalrivers.org/trails/bristol-recreational-trail/"
+   ]
+  ],
+  "note": "own trail page",
+  "batch": "me-q04"
  },
  {
   "i": 1181,
@@ -12709,8 +12829,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1182,
@@ -12824,8 +12944,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1186,
@@ -12840,8 +12960,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1187,
@@ -12856,8 +12976,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1188,
@@ -12872,8 +12992,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1189,
@@ -12888,8 +13008,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1190,
@@ -12904,8 +13024,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1191,
@@ -12920,8 +13040,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared web-fetch budget exhausted (403 from proxy on repeated tries); rerun needed",
-  "batch": "me-19"
+  "note": "not researched: limit",
+  "batch": "me-q04"
  },
  {
   "i": 1192,
@@ -14461,7 +14581,7 @@
   "n": "Burnt Island Light Station",
   "t": "Boothbay Harbor",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Sheep farmers kept setting the island on fire to freshen the grazing, which is how it got its name.",
@@ -14472,8 +14592,25 @@
     "https://www.lighthousefriends.com/light.asp?ID=503"
    ]
   ],
-  "facts": [],
-  "note": "current facts already about this place; extra look skipped because the shared web-fetch budget ran out",
-  "batch": "me-02"
+  "facts": [
+   [
+    "Burnt Island Light had 31 keepers between 1821 and 1988. When it finally went automatic, it was one of only eleven lighthouses in the country still staffed.",
+    "https://www.lighthousefriends.com/light.asp?ID=503"
+   ],
+   [
+    "A 1,000-pound fog bell was hung in a new bell tower here in 1895. In 1962 an electric striker took over the ringing.",
+    "https://www.lighthousefriends.com/light.asp?ID=503"
+   ],
+   [
+    "Keeper Joseph Muise's family lived on the island from 1936 to 1951, and the living history program portrays them today. The grown Muise children came back in 1999 to share their memories.",
+    "https://www.lighthousefriends.com/light.asp?ID=503"
+   ],
+   [
+    "Burnt Island Light was the ninth lighthouse built in Maine, and the town threw it a 200th birthday party in 2021.",
+    "https://www.lighthousefriends.com/light.asp?ID=503"
+   ]
+  ],
+  "note": "lighthousefriends page (already the source) had more",
+  "batch": "me-q01"
  }
 ]
