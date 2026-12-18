@@ -82,3 +82,8 @@ Research is done. This folder holds it:
 - Look at it at 390px and desktop, light and dark, before publishing: header, tab strip, a long group card, the
   law tab's lists.
 - Write the usual hand-off note: what shipped, the commit, anything you changed from this brief and why.
+
+## Update Dec 18
+- The Dec 16 PC session published the Maine legend icon fix (574d86c2) and stopped at the usage limit while still reading code for this page. Nothing for this page was changed on main. Start the build fresh from current main: index.html has changed a lot since Dec 15 (Sports & clubs tab, new Filters panel, home pin picker), so re-read it rather than trusting line numbers anywhere.
+- Gardiner Public Library's Homeschooling Coop is confirmed current: weekly Mondays 11–1, Dec 21, 2026 through Apr 5, 2027 (coops.json updated).
+- Still open with Ryan: whether the 9 `on_site_pending` groups stay off the Groups tab. Default if he hasn't answered: keep them on the map, off the Groups tab.
