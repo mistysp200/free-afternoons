@@ -626,10 +626,11 @@
         "venues": {
           "^Downtown": "Red Deer Public Library – Downtown Branch",
           "^Dawe": "Red Deer Public Library – Dawe Branch",
-          "^Timberlands": "Red Deer Public Library – Timberlands Branch"
+          "^Timberlands": "Red Deer Public Library – Timberlands Branch",
+          "^Collicutt": "Collicutt Centre"
         },
         "skip": "\\b(adults?|seniors?|ESL|English (conversation|language)|book club|knitting|genealogy|resume|tax|computer help|tech help|job|career|meeting|board)\\b",
-        "note": "Red Deer Public Library (BiblioCommons). Collicutt Branch and online events stay under \"other venues\"; Collicutt Branch is not a listed place."
+        "note": "Red Deer Public Library (BiblioCommons). Collicutt Branch programs are filed under the Collicutt Centre; online events stay under \"other venues\"."
       },
       {
         "at": "Blackfalds Public Library",
