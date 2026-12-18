@@ -1,0 +1,11 @@
+# me-bangor-downeast: held
+- Bangor West Little League (Bangor): official league page shows only 2024 registration dates; no 2026 season info. Recheck in spring.
+- Orono youth sports and recreation: run through Orono schools' community education site, so school-run.
+- Old Town-Orono YMCA (Old Town): no official website found that I could read; swim team page is behind a Google sign-in.
+- Ellsworth Parks & Recreation: city page lists parks only, no youth programs.
+- Hermon Recreation (Hermon): town page points to its registration site, which showed no current program listings.
+- UMaine Campus Recreation youth swim lessons and RAD camps (Orono): open to the public, but the official page gives no location, dates or fees. Recheck the swim lessons page.
+- Maine Twirling Corps (Brewer studio, 72 Center St): baton classes for ages 3–22 seen only through Bangor Parks & Rec's registration site; its own site was not checked. Covered for now inside the Bangor Parks & Recreation listing.
+- Down East Family YMCA swim team (DEFY Dolphins): team page gives no ages or season; it is part of the already-listed Ellsworth and Blue Hill branches (tagged), so no separate listing.
+- Robinson Ballet (existing listing, Bangor): could not open its site to confirm youth classes before the fetch limit ran out. Likely tag as art once checked.
+- Not reached: the shared web search and page-fetch limits for this session ran out partway through, so these were not researched: gymnastics, dance studios, martial arts schools, youth soccer and hockey associations, Little Leagues other than Bangor West, music schools, community theater, art centers, STEM/robotics, tutoring centers (including Children's Dyslexia Center of Bangor), chess clubs, scouts councils, Boys & Girls Clubs, sailing programs (MDI, Blue Hill, Castine), New Hermon Mountain ski school, Calais Recreation, Washington County 4-H, and all of Washington County (Machias, Calais, Eastport, Lubec, Jonesport, Milbridge, Cherryfield, Harrington).

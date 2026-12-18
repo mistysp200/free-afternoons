@@ -1,0 +1,38 @@
+# me-portland held
+
+- Westbrook Community Services (youth programs), Westbrook: program catalog (rec1.com) could not be read; city pages list no youth programs. Recheck on secure.rec1.com/ME/westbrook-me/catalog.
+- Freeport Recreation / RSU5 Community Programs, Freeport: run by the RSU 5 school district (school-run community ed).
+- Baxter Academy Chess Series, Portland: run by a public charter school; unclear if open to non-students.
+- Greely Football Boosters (youth football and cheer K–12), Cumberland: booster group tied to Greely High School athletics; no field address or fees on site.
+- Cumberland/North Yarmouth Little League, Cumberland: active (2026 opening day posted) but site gives no fields, ages or fees.
+- Scarborough Little League, Scarborough: official site would not load.
+- Scarborough Youth Football, Scarborough: homepage's only date is from 2021; looks stale.
+- Scarborough Travel Basketball, Scarborough: site (sportngin) blocks reading.
+- Southern Maine Youth Hockey Association: homepage shows only an undated bylaws notice; no season, rink or fees.
+- Maine Mussels Lacrosse, Portland: active (Summer 2027 teams) but no venue, fees or dates on the homepage.
+- Westbrook Seals Swim Club, Westbrook: homepage lacks ages, pool and fees; subpages not checked.
+- Bluefish Maine swim team: site would not load.
+- Cumberland/North Yarmouth Youth Lacrosse: site blocks reading.
+- Windham Little League (baseball and softball): site would not load.
+- Windham Youth Football: site (sportngin) blocks reading.
+- Windham Youth Lacrosse (WYLO), Windham: homepage shows no season year, fees or field; couldn't confirm it's current.
+- Portland Ultimate: no youth program details; homepage footer dated 2011.
+- Portland Sea Cadets: the link on Scarborough's Outside Programs page leads to a unit in Portland, England, not Maine. Not listed.
+- Lyric Music Theater, South Portland: homepage shows no youth classes or camps; not tagged.
+- Pond Cove Chess Tournament / Maine Chess Association events page: site could not be read; not tagged.
+- Mayo Street Arts, Portland: lists a children's puppet workshop but no dates or ages; not tagged.
+- Riding To The Top, Windham: therapeutic riding; no ages, dates or fees on homepage; not tagged.
+- Osher Map Library Worldbuilders summer camp, Portland: page shows only 2024 session (stale).
+- Thompson's Point Rink, Portland: one-off intro skating sessions only; not tagged as an extracurricular.
+- Young Author Camps (Southern Maine Writing Project, USM), Gorham/Westbrook/Yarmouth: 2026 week listed but no grades, fees or addresses; likely at school buildings.
+- Gorham Sports Center (Southern Maine Community Recreation Center), Gorham: homepage has no address, programs or dates.
+- Saint Joseph's College aquatics swim lessons, Standish: lessons page points to Fall 2025 and says no group lessons May–August; no current sessions.
+- Saint Joseph's College Monks Athletics summer camps, Standish: camp list shows no year (class years suggest 2024–25); looks stale.
+- Swarm AAU Basketball (linked from Scarborough): link now leads to an Iowa club; not a local org.
+- Windham Youth Cheerleading, Windham: active (2026 raffle) but no season, location or fees on homepage.
+- Scarborough Youth Lacrosse: only registration page found is the 2024 spring season; stale.
+- Scarborough Cheer Club, Scarborough: newest dated item is a Fall 2022 schedule; no current season info.
+- Ready Set Go Outside (Raven Rangers), Freeport: already listed; it's a homeschool day program rather than an after-school extracurricular, so not tagged.
+- Kotzschmar Organ (FOKO) kids program, Portland: free concert tickets for kids, not classes; not tagged.
+- Raymond recreation: town site would not load.
+- Gray and New Gloucester recreation, Portland-area dance, martial arts, music, theater and chess clubs: not reached; the web search budget ran out before these could be looked up.
