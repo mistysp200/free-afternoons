@@ -1,0 +1,43 @@
+[
+ {
+  "n": "Montclair Public Library, Bellevue Avenue Branch",
+  "t": "Montclair",
+  "addr": "185 Bellevue Avenue, Montclair, NJ 07043",
+  "url": "https://montclairlibrary.org/",
+  "src": [
+   "https://montclairlibrary.org/",
+   "https://bccls.libcal.com/ajax/calendar/list?c=10306&date=2027-01-25&perpage=60&page=1&audience=1123"
+  ],
+  "ty": "library",
+  "ll": null,
+  "pin_source": "needs pin",
+  "note": "Branch of Montclair Public Library (Upper Montclair). Hours Mon and Wed 10-6, Tue and Thu 10-8, Fri-Sat 2-6, closed Sun. Several existing 'Montclair Public Library' events (Free Play Social Time Wed 10:30, Mr. Michael's Songs & Stories Thu 10:30 and 3:00) actually meet here; consider moving them to this place. Nominatim refused the fetch service (robots), so no pin was taken."
+ },
+ {
+  "n": "Morristown Green",
+  "t": "Morristown",
+  "addr": "Morristown Green, Park Place, Morristown, NJ 07960 (the official page names only 'Morristown Green')",
+  "url": "https://www.morristown-nj.org/",
+  "src": [
+   "https://www.morristown-nj.org/event/christmasfestivaldec20"
+  ],
+  "ty": "historic",
+  "ll": null,
+  "pin_source": "needs pin",
+  "note": "The town square in the center of Morristown, run for events by the Morristown Partnership. Street address is not on the event page; the Green is bounded by Park Place. Nominatim refused the fetch service (robots)."
+ },
+ {
+  "n": "Brundage Park Playhouse",
+  "t": "Randolph",
+  "addr": "Brundage Park Recreation Complex, 2 W Bungalow Lane, Randolph, NJ 07869",
+  "url": "https://brundageparkplayhouse.org/",
+  "src": [
+   "https://randolphnj.org/calendar.aspx?EID=1969",
+   "https://randolphnj.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar"
+  ],
+  "ty": "arts",
+  "ll": null,
+  "pin_source": "needs pin",
+  "note": "Randolph Township's community theater in Brundage Park. Address is the one the township calendar gives for the recreation complex. The playhouse's own site (brundageparkplayhouse.org) was linked for tickets but not read. Nominatim refused the fetch service (robots)."
+ }
+]

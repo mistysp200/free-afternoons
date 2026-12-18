@@ -1,0 +1,114 @@
+[
+ {
+  "at": "Red Deer Public Library – Dawe Branch",
+  "type": "bibliocommons",
+  "url": "https://gateway.bibliocommons.com/v2/libraries/rdpl/events/search?startDate=YYYY-MM-DD&endDate=YYYY-MM-DD&limit=200",
+  "skip": "SMART Recovery|Book Club|Cancer Connect|Ask A Lawyer|CRA|Elizabeth Fry|Ageism|Aging on Purpose|Board Meeting|Let's speak Cree|Youth Group|Teen Caf|Genealogy|Paranormal|Legal Information|Puzzles|Sip n' Stitch|Swing in Rhythm|Paging All Writers|Concert Series|Travel Memories|Garage Band|Lit Line|Cozy Evenings|Readers' Theatre|Rainbow DnD",
+  "note": "Same gateway as the existing RDPL Downtown entry; add a branch map DAWE -> this place. Filter client-side to audience ids ...1523 (school-age), ...4497 (preschool), ...1522 and ...153a (babies/toddlers), ...772d (all ages).",
+  "tested": "yes, 112 events seen Dec 19-Jan 31 across all branches (about 25-30% are kid/family)"
+ },
+ {
+  "at": "Red Deer Public Library – Timberlands Branch",
+  "type": "bibliocommons",
+  "url": "https://gateway.bibliocommons.com/v2/libraries/rdpl/events/search?startDate=YYYY-MM-DD&endDate=YYYY-MM-DD&limit=200",
+  "skip": "(same as Dawe)",
+  "note": "Branch id TIMBERLAND -> this place.",
+  "tested": "yes (same call)"
+ },
+ {
+  "at": "Collicutt Centre",
+  "type": "bibliocommons",
+  "url": "https://gateway.bibliocommons.com/v2/libraries/rdpl/events/search?startDate=YYYY-MM-DD&endDate=YYYY-MM-DD&limit=200",
+  "skip": "(same as Dawe)",
+  "note": "Branch id COLLICUTT ('Collicutt Branch, 3031 30 Avenue') = RDPL programs held at the Collicutt Centre (Stories & More for Littles, Mon and Thu 10:00). Map COLLICUTT -> Collicutt Centre. Note the page returns ~120 KB per call; a 6-week window is truncated by WebFetch but fine for a real scanner.",
+  "tested": "yes (same call)"
+ },
+ {
+  "at": "Ponoka Jubilee Library",
+  "type": "prl",
+  "url": "https://prl.ab.ca/api/prl/eventcalendarapi/get?startDate=MM/DD/YYYY&view=list&libId={87EBA3B5-56C8-4FD6-AED5-96FCBF3BCEAC}",
+  "skip": "Book Club|Knitting|Crochet|Conversation|English",
+  "note": "Same PRL API as the existing Blackfalds entry. Ponoka Playgroup is held off-site at United Church Hall (5020 52 Ave). Lightsaber club is ages 9+.",
+  "tested": "yes, 2 series seen"
+ },
+ {
+  "at": "Rocky Mountain House Public Library",
+  "type": "prl",
+  "url": "https://prl.ab.ca/api/prl/eventcalendarapi/get?startDate=MM/DD/YYYY&view=list&libId={71A92D56-1B99-440E-9099-CA750320309C}",
+  "skip": "Teen Trivia|Uke'in",
+  "note": "Afternoon Fun Club (Wed 3:45) already listed.",
+  "tested": "yes, 3 series seen"
+ },
+ {
+  "at": "Innisfail Public Library",
+  "type": "prl",
+  "url": "https://prl.ab.ca/api/prl/eventcalendarapi/get?startDate=MM/DD/YYYY&view=list&libId={EC54180A-3426-48F0-BBAB-8C0ECAA20808}",
+  "skip": "Book Club|Silent Book Club",
+  "note": "Innisfail posts each week's programs as single dated events (e.g. Free Play Friday 10:30-5 on Dec 18, ABC Adventures in the fall), usually only a week ahead, so a weekly scan is the only way to catch them.",
+  "tested": "yes, 3 events seen (Dec 18 to Jan 5)"
+ },
+ {
+  "at": "Sundre Municipal Library",
+  "type": "prl",
+  "url": "https://prl.ab.ca/api/prl/eventcalendarapi/get?startDate=MM/DD/YYYY&view=list&libId={16BDDB1A-FC05-4082-BE97-2E875D656AAB}",
+  "skip": "Teen|Book Club",
+  "note": "Family Gym Time is at the Sundre Community Centre. The library also publishes a monthly PDF newsletter with more programs than the API.",
+  "tested": "yes, 1 series seen"
+ },
+ {
+  "at": "Eckville Municipal Library",
+  "type": "prl",
+  "url": "https://prl.ab.ca/api/prl/eventcalendarapi/get?startDate=MM/DD/YYYY&view=list&libId={BA4A3725-8748-44AC-A8D3-BD3A59B5B709}",
+  "skip": "1000 Books",
+  "note": "Only the 1000 Books Before Kindergarten reading challenge was listed (not an event).",
+  "tested": "not testable (GUID read from prl.ab.ca/eckville; nothing but the reading challenge in the all-library calls)"
+ },
+ {
+  "at": "Delburne Municipal Library",
+  "type": "prl",
+  "url": "https://prl.ab.ca/api/prl/eventcalendarapi/get?startDate=MM/DD/YYYY&view=list&libId={2958CC03-FEB8-4B81-81C0-17F3492DD696}",
+  "skip": "",
+  "note": "Nothing posted for the window; the library mainly posts on Facebook.",
+  "tested": "not testable (GUID from prl.ab.ca/delburne; 0 events seen in all-library calls)"
+ },
+ {
+  "at": "Flatiron Building Museum",
+  "type": "ical",
+  "url": "https://lacombemuseum.com/events/?ical=1",
+  "skip": "",
+  "note": "WordPress The Events Calendar (search results show ?ical=1 links on lacombemuseum.com event pages; /wp-json/tribe/events/v1/events should also work). Current items are exhibits (Holidays Exhibit & Santa's Workshop to Dec 24; Throwing Clay from Jan 14), not timed programs.",
+  "tested": "not testable (list page read; feed URL not fetched)"
+ },
+ {
+  "at": "Sunnybrook Farm Museum",
+  "type": "ical",
+  "url": "https://calendar.google.com/calendar/ical/c_929e081480cc4fb286c5135dca52deacf28b2d300247569b1816008826aa4213%40group.calendar.google.com/public/basic.ics",
+  "skip": "",
+  "note": "Calendar id from the embed on sunnybrookmuseum.ca/events. Winter: site open weekdays, buildings by appointment; Family Snow Day ran Feb 16, 2026 (lead for Family Day 2027).",
+  "tested": "not testable (Google blocks the fetcher via robots)"
+ },
+ {
+  "at": "Red Deer Museum + Art Gallery (MAG)",
+  "type": "jsonld",
+  "url": "https://reddeermuseum.com/wp-json/wc/store/v1/products?per_page=100&category=event",
+  "skip": "Make Art: Feel Better|Speaker Series|Curator's Talk|School Programs",
+  "note": "Not JSON-LD: WooCommerce Store API (events are products). Date is in each product page, not a field; the list page reddeermuseum.com/product-category/event shows dates. miniMAG (Mon 10-11:30) and MAGSaturdays are weekly; MAGSparks Tue 10-11:30.",
+  "tested": "yes, ~20 products seen (Jan 4 onward)"
+ },
+ {
+  "at": "Sylvan Lake Beachfront & Pier",
+  "type": "tribe",
+  "url": "https://experiencesylvanlake.ca/wp-json/tribe/events/v1/events",
+  "skip": "Bonspiel|Tournament|Gardeners",
+  "note": "Town tourism site (all Sylvan Lake venues). Dec 13 research found the tribe API blocked by robots.txt; HTML event list works.",
+  "tested": "not testable"
+ },
+ {
+  "at": "Westerner Park",
+  "type": "tribe",
+  "url": "https://visitreddeer.com/wp-json/tribe/events/v1/events?start_date=YYYY-MM-DD&end_date=YYYY-MM-DD&per_page=50",
+  "skip": "Brunch|Gala|Karaoke|Comedy|Improv|Yoga|Somatic|Acrobatics|Cooking|Film Festival|Bonspiel|vs\\.",
+  "note": "Tourism Red Deer, multi-venue; lead source only (needs a venue map and family filter). January 2027 has almost no family items.",
+  "tested": "yes, 17+ events Dec 19-21, 13 with search=family Dec 22-Jan 31"
+ }
+]

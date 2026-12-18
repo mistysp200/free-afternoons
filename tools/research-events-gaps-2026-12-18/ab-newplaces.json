@@ -1,0 +1,63 @@
+[
+ {
+  "n": "Innisfail High School & Middle School gyms (Town drop-in programs)",
+  "t": "Innisfail",
+  "addr": "4459 51 Avenue, Innisfail, AB T4G 1A8",
+  "url": "https://innisfail.ca/events/drop-in-climbing/",
+  "src": [
+   "https://innisfail.ca/events/drop-in-climbing/",
+   "https://innisfail.ca/events/drop-in-badminton-mondays/",
+   "https://innisfail.ca/community-events/"
+  ],
+  "ty": "rec",
+  "ll": null,
+  "pin_source": "needs pin",
+  "note": "Town of Innisfail runs evening drop-ins (climbing, badminton, basketball, pickleball) in the IHS/IMS gyms. Programs are in Gym #4 at Innisfail Middle School; the town lists the IHS address. Enter from the northwest corner of the east parking lot on 51 Avenue. Nominatim was blocked for this fetcher (robots), so no OSM pin."
+ },
+ {
+  "n": "Penhold Regional Multiplex",
+  "t": "Penhold",
+  "addr": "1 Waskasoo Avenue, Penhold, AB (address of Penhold & District Public Library; the town's Multiplex page gives no street address)",
+  "url": "https://townofpenhold.ca/p/penhold-regional-multiplex-1",
+  "src": [
+   "https://townofpenhold.ca/p/penhold-regional-multiplex-1",
+   "https://townofpenhold.ca/p/drop-in-rec"
+  ],
+  "ty": "rec",
+  "ll": [
+   52.14169,
+   -113.8594
+  ],
+  "pin_source": "copied from the existing places-list entry 'Penhold Regional Multiplex – Public Skating' (same building)",
+  "note": "Town recreation complex (arena, gymnasium). Hosts Kid's Gym (under 5) Mon 10-11:30 and Thu 9:30-11, plus drop-in badminton, basketball and pickleball. Builder may prefer to attach Kid's Gym to the existing skating place instead of adding a new place."
+ },
+ {
+  "n": "Family Services of Central Alberta (50 Avenue)",
+  "t": "Red Deer",
+  "addr": "5409 50 Avenue, Red Deer, AB",
+  "url": "https://fsca.ca/",
+  "src": [
+   "https://fsca.ca/mess-is-best/",
+   "https://fsca.ca/families/"
+  ],
+  "ty": "play",
+  "ll": null,
+  "pin_source": "needs pin",
+  "note": "Non-profit family agency; hosts Pop In & Play (Tuesdays 9:30-3, kids 6 and under, $5 per family). Nominatim blocked for this fetcher."
+ },
+ {
+  "n": "Family Services of Central Alberta Play Space (Parkland Mall)",
+  "t": "Red Deer",
+  "addr": "410, 4747 67 Street, Red Deer, AB (Parkland Mall, across from Ardene)",
+  "url": "https://fsca.ca/come-play/",
+  "src": [
+   "https://fsca.ca/come-play/",
+   "https://fsca.ca/",
+   "https://parklandmall.ca/stores/parklandmall-parkland-mall-family-service-play"
+  ],
+  "ty": "play",
+  "ll": null,
+  "pin_source": "needs pin (Parkland Mall)",
+  "note": "Indoor play space run by Family Services of Central Alberta. Come Play! drop-in Mon and Thu 9:30-12 ($5 per family, ages 0-5); Fun with Friends registered group Wednesdays. Phone 403-309-5653."
+ }
+]

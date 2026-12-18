@@ -1,0 +1,74 @@
+[
+ {
+  "at": "Randolph Township (municipal events)",
+  "type": "ical",
+  "url": "https://randolphnj.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+  "skip": "(?i)closed|meeting|senior|mocktail",
+  "note": "CivicPlus 'Events & Programs' calendar (CID 14). Mixes Brundage Park Playhouse shows, community-center workshops, Eggstravaganza and office closures. Host for playhouse rows = Brundage Park Playhouse (new place). Other CIDs: 23 public meetings, 26 senior services.",
+  "tested": "yes, 39 events seen (Dec 2026 - Apr 2027)"
+ },
+ {
+  "at": "Morristown & Morris Township Library",
+  "type": "ical",
+  "url": "https://mmtlibrary.libcal.com/ical_subscribe.php?src=p&cid=21894",
+  "skip": "(?i)book club|scavenger|closed",
+  "note": "Already recorded Dec 13 (Events for Kids). Rechecked via LibCal JSON on Dec 18: posted through at least Jan 30, 2027.",
+  "tested": "yes, kids JSON returned ~100 events Dec 19 - Jan 30 (re-check of Dec 13 feed)"
+ },
+ {
+  "at": "Oakland Public Library",
+  "type": "ical",
+  "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10316",
+  "skip": "(?i)teen|adult|troop|girl scouts|pack \\d|closed|tutor|grab|to go",
+  "note": "Re-check of Dec 13 feed; Scout troop room bookings show up as events and need skipping.",
+  "tested": "yes, JSON list read Dec 18 (children's events through Jan 29)"
+ },
+ {
+  "at": "Wyckoff Public Library",
+  "type": "ical",
+  "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10344",
+  "skip": "(?i)yarn|author|adult|teen|movie|closed",
+  "note": "Re-check of Dec 13 feed; winter storytime session (Toddler Tales, Rhyme Time, Little Learners) now posted for Jan 11 onward.",
+  "tested": "yes, JSON list read Dec 18"
+ },
+ {
+  "at": "Ringwood Public Library",
+  "type": "tribe",
+  "url": "https://www.ringwoodlibrary.org",
+  "skip": "(?i)writing from the heart|french|tutoring|mah jong|fiber|advisory|closed|y\\.a\\.|teen",
+  "note": "Re-check of Dec 13 feed. Mostly adult/tutoring rows; kids rows are LEGO/Chess/Pokemon/Read to Winky/Tween events.",
+  "tested": "yes, JSON returned Dec 21-30 rows on Dec 18"
+ },
+ {
+  "at": "Randolph Township Free Public Library",
+  "type": "tribe",
+  "url": "https://randolphlibrarynj.org",
+  "skip": "(?i)closed|comedy|adult",
+  "note": "Re-check of Dec 13 feed; January fully posted (32 events, 30 kids). Use category 'Kids'.",
+  "tested": "yes, 32 events Jan 2027"
+ },
+ {
+  "at": "Boonton (municipal)",
+  "type": "ical",
+  "url": "https://www.boonton.org/iCalendar.aspx",
+  "skip": "(?i)meeting|council|closed",
+  "note": "CivicPlus subscribe page (category list, not a single feed); Main Calendar CID 14 -> https://www.boonton.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar (not tested). Almost no family events; low value.",
+  "tested": "not testable"
+ },
+ {
+  "at": "Montville Township (municipal)",
+  "type": "ical",
+  "url": "https://montvillenj.org/iCalendar.aspx",
+  "skip": "(?i)senior|55\\+|meeting|closed",
+  "note": "CivicPlus; categories Recreation, Event Calendar, Senior Activities etc. CIDs not visible. December 2026 shows only 55+ programs. Low value.",
+  "tested": "not testable"
+ },
+ {
+  "at": "Pequannock Township (municipal)",
+  "type": "ical",
+  "url": "https://peqtwp.org/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+  "skip": "(?i)closed|meeting",
+  "note": "CivicPlus Main Calendar CID 14 (has a 'Parks and Recreation' category too, CID unknown). Only a Christmas closure in December. Low value.",
+  "tested": "not testable"
+ }
+]

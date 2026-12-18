@@ -1,0 +1,66 @@
+[
+ {
+  "at": "NJ Audubon Lorrimer Sanctuary",
+  "type": "tribe",
+  "url": "https://njaudubon.org/wp-json/tribe/events/v1/events?categories=lorrimer-sanctuary",
+  "skip": "(?i)wreath|yoga|soap|fire cider|phonograph|sowing|volunteer",
+  "note": "Category feed also returns off-site walks (DeKorte Park, Hawk Rise, Barnegat); map those by venue, not to Lorrimer. Start/end carry a UTC label but the clock values are New Jersey local time (same caveat as the Dec 13 notes). Ical variant: https://njaudubon.org/calendar/category/lorrimer-sanctuary/list/?ical=1",
+  "tested": "yes, 11 events seen (Dec 19 to Jan 15 range query)"
+ },
+ {
+  "at": "Scherman Hoffman Wildlife Sanctuary",
+  "type": "tribe",
+  "url": "https://njaudubon.org/wp-json/tribe/events/v1/events?categories=scherman-hoffman-wildlife-sanctuary",
+  "skip": "(?i)yoga|virtual|photography|identification workshop|birds of the world|christmas bird count",
+  "note": "Same NJ Audubon origin and UTC-label caveat as Lorrimer. Kids' programs (Reptiles Up Close, Built to Survive) are mid-week 3:30 pm. Also lists off-site walks at Lord Stirling Park and Hawk Rise. The HTML list (calendar/category/scherman-hoffman-wildlife-sanctuary/list/) was read; the JSON URL itself was not fetched this round.",
+  "tested": "not testable"
+ },
+ {
+  "at": "Duke Farms",
+  "type": "tribe",
+  "url": "https://www.dukefarms.org/wp-json/tribe/events/v1/events",
+  "skip": "(?i)campus open|campus closed|cafe open|hours",
+  "note": "Feed works but Dec 19 to Jan 31 holds only hours rows plus one adult owl walk.",
+  "tested": "yes, only hours rows seen in window"
+ },
+ {
+  "at": "Sterling Hill Mining Museum",
+  "type": "squarespace",
+  "url": "https://sterlinghillminingmuseum.org/special-events",
+  "skip": "",
+  "note": "Squarespace events collection; the fetch tool reads the HTML but ?format=json was not tested. Lists Christmas-break tour days.",
+  "tested": "not testable"
+ },
+ {
+  "at": "Flat Rock Brook Nature Center",
+  "type": "squarespace",
+  "url": "https://www.flatrockbrook.org/calendar-2",
+  "skip": "(?i)volunteer|feederwatch",
+  "note": "Calendar page refused the fetch tool (client error); individual event pages and the public-programs-2 page load. Test from the scanner.",
+  "tested": "not testable"
+ },
+ {
+  "at": "Teaneck Creek Conservancy",
+  "type": "squarespace",
+  "url": "https://www.teaneckcreek.org/upcoming-programming",
+  "skip": "(?i)book club|tree care|volunteer",
+  "note": "Squarespace events collection; HTML read, 8 events Dec 19 to Jan 27. Many are Bergen County Audubon walks (all ages but adult-paced).",
+  "tested": "not testable"
+ },
+ {
+  "at": "Closter Nature Center",
+  "type": "ical",
+  "url": "https://calendar.google.com/calendar/ical/np309gq3jpfaro7m5htre0jlt0%40group.calendar.google.com/public/basic.ics",
+  "skip": "",
+  "note": "Public Google Calendar linked from closternaturecenter.org/calendar (embed id np309gq3jpfaro7m5htre0jlt0). The site's own calendar shows nothing after Nov 7, 2026. basic.ics URL built from the embed id per the RULES pattern; not fetched.",
+  "tested": "not testable"
+ },
+ {
+  "at": "Hudson Highlands Nature Center: Outdoor Discovery Campus",
+  "type": "squarespace",
+  "url": "https://hhnaturecenter.org/specialevents",
+  "skip": "(?i)gala|benefit|volunteer",
+  "note": "Squarespace site (hudson-highlands.squarespace.com). Page mixes years; only Dec 19 solstice and a winter mini-camp were current. Event location varies between the Outdoor Discovery Campus, the Wildlife Education Center and Warwick, so the scanner needs per-event venue mapping.",
+  "tested": "not testable"
+ }
+]
