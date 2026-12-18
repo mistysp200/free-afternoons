@@ -47,6 +47,8 @@ async function get(url, accept) {
 }
 const strip = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&#(\d+);/g, (_, c) => String.fromCharCode(+c)).replace(/&amp;/g, '&').replace(/&#8217;|&rsquo;/g, '’').replace(/&#038;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
+// Zones whose published rules changed (Alberta went to permanent UTC-6 in Nov 2026): feeds that name them use the region's fixed zone instead.
+const OLD_ZONES = new Set(['America/Edmonton']);
 function local(ms, tz) {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(ms)).map(x => [x.type, x.value]));
   return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
@@ -77,7 +79,7 @@ async function readIcal(f, tz) {
       const v = raw.slice(raw.lastIndexOf(':') + 1), zone = (raw.match(/TZID=([^:;]+)/) || [])[1];
       const m = v.match(/^(\d{4})(\d\d)(\d\d)(?:T(\d\d)(\d\d)(?:\d\d)?)?(Z?)$/); if (!m) return null;
       if (m[6] && !f.floating) return Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0));
-      return wall(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), zone && /^[A-Za-z]+\/[A-Za-z_]+$/.test(zone) ? zone : tz);
+      return wall(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), zone && /^[A-Za-z]+\/[A-Za-z_]+$/.test(zone) && !OLD_ZONES.has(zone) ? zone : tz);
     };
     const un = (s) => s.replace(/\\n/g, ' ').replace(/\\,/g, ',').replace(/\\;/g, ';').replace(/\\\\/g, '\\');
     out.push({ n: strip(un(line('SUMMARY').replace(/^[;:]/, ''))), start: t('DTSTART'), end: t('DTEND'), url: (line('URL').match(/https?:.*$/) || [f.url])[0], desc: strip(un(line('DESCRIPTION').replace(/^[;:]/, ''))), loc: strip(un(line('LOCATION').replace(/^[;:]/, ''))), allday: /VALUE=DATE[:;]/.test(line('DTSTART')) || !/T/.test(line('DTSTART')) });
@@ -175,7 +177,8 @@ async function readPrl(f, days) {
     const j = await (await get(u.href, 'application/json')).json();
     for (const ev of j.eventList || []) for (const x of ev.eventDateList || []) {
       const k = ev.eventGuid + x.eventDateStart; if (seen.has(k)) continue; seen.add(k);
-      const ms = (t) => { const m = String(t || '').match(/(\d+)-(\d+)-(\d+) (\d+):(\d+):\d+ ([+-]\d+):(\d+)/); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5]) - (+m[6] * 60 + Math.sign(+m[6] || 1) * +m[7]) * 6e4 : NaN; };
+      // The feed's clock time is right, but its offset (-7:00) predates Alberta's permanent UTC-6, so read the clock time in the region's zone and ignore the offset.
+      const ms = (t) => { const m = String(t || '').match(/(\d+)-(\d+)-(\d+) (\d+):(\d+)/); return m ? wall(+m[1], +m[2], +m[3], +m[4], +m[5], f.tz) : NaN; };
       out.push({ n: strip(ev.eventTitle), start: ms(x.eventDateStart), end: ms(x.eventDateEnd), allday: !!ev.isAllDayEvent, url: new URL(ev.eventUrl || '/events', 'https://prl.ab.ca').href, desc: 'For: ' + (ev.eventAudienceList || 'not stated') + '. ' + strip(ev.eventDescription), loc: ev.libraryList || '' });
     }
   }
@@ -272,7 +275,7 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl(f, days) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
     // one calendar, several listed places: file each event under the place its location (or title) names
     const parts = [];

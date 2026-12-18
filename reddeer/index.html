@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZMoV44wGL6UjbEdqx/KS3Qg9eYw/JHi42t4tXNlyi9A=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZssBeHDjjFsrFUntNSnTp9ay8S5eKGw3XEAZAHHgopw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="b01be18b06">
 <title>Free Afternoons · Central Alberta</title>
@@ -263,16 +263,18 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fsec.wide{grid-column:1/-1}
 .sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
 .sfoot .btn{margin-left:auto}
-.fbar{position:fixed;left:0;right:0;top:var(--fbartop,60px);height:52px;z-index:24;display:flex;align-items:center;gap:12px;padding:0 max(3vw,16px);background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 -1px 0 var(--bg),0 4px 12px rgba(0,0,0,.14)}
-.fbar[hidden]{display:none}
-.fbarb{flex:none;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px 0 10px;border:0;border-radius:10px;background:var(--gold);color:var(--onGold);cursor:pointer}
-.fbarb svg{width:20px;height:20px;flex:none}
-.fbarb b{font:800 15px Archivo,sans-serif}
-.fbarb .cnt{background:var(--onGold);color:#ffd57a;border-radius:999px;font:700 12px Inter,sans-serif;padding:1px 7px}
-.fbarb[aria-expanded=true]{outline:2px solid var(--ink);outline-offset:2px}
-.fbarc{flex:1;min-width:0;font-size:14px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fbar{position:sticky;top:var(--fbartop,60px);z-index:24;display:flex;align-items:center;gap:12px;height:52px;margin:0 0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
+.fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px 0 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer;font:600 15px Inter,sans-serif}
+@media(hover:hover){.fbarb:hover{border-color:var(--gold)}}
+.fbarb svg{width:20px;height:20px;flex:none;color:var(--gold)}
+.fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute)}
+.fbarc:not(:empty)::after{content:" \00b7"}
+.fbarf{flex:none;white-space:nowrap}
+.fbarf b{font:800 15px Archivo,sans-serif}
+.fbarb[aria-expanded=true]{outline:2px solid var(--gold);outline-offset:1px}
 #fbarClear{flex:none;font-size:14px}
-.sheet.float{position:fixed;z-index:26;left:max(3vw,16px);right:max(3vw,16px);top:calc(var(--fbartop,60px) + 58px);margin:0;max-height:calc(100dvh - var(--fbartop,60px) - 70px);overflow:auto;overscroll-behavior:contain}
+#results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}
+.sheet.float{position:fixed;z-index:26;left:max(3vw,16px);right:max(3vw,16px);top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
 .sheet.float .sfoot{top:0}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px;white-space:nowrap}
 @media(hover:hover){.chip:hover{border-color:var(--sea2)}}
@@ -347,7 +349,15 @@ body.fromvis .hint .hloc{display:none}
 body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=events] #mapwrap,body[data-view=events] #pager,body[data-view=events] #hints{display:none}
 .ve,body[data-view=events] .vp{display:none}body[data-view=events] .ve{display:inline}
 .evh{margin:14px 2px 6px;font:700 13px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}.evh:first-child{margin-top:0}
-.ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:12px 14px}
+.ev{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:12px 14px}
+.evday{display:flex;align-items:baseline;gap:10px;margin:26px 2px 10px;padding-top:12px;border-top:2px solid var(--line);font:800 17px Archivo,sans-serif;color:var(--ink)}
+.evday:first-child,.evh+.evday{margin-top:0}
+.evh+.evday{border-top:0;padding-top:4px}
+.evday:first-child{border-top:0;padding-top:0}
+.evn{font:600 14px Inter,sans-serif;color:var(--mute)}
+.evn::before{content:"\00b7";margin-right:10px}
+.evd.evt b{font:800 15px Archivo,sans-serif;text-transform:none}
+.evd.evt span{font-size:12.5px;font-weight:600;margin-top:2px}
 .evd{text-align:center;border-radius:10px;background:var(--buoyBg);color:var(--buoy);padding:6px 2px;align-self:start;line-height:1.15}.evd b{display:block;font:800 13px Archivo,sans-serif;text-transform:uppercase}.evd span{display:block;font-size:13px;font-weight:600}
 .ev h3{margin:0 0 2px;font-size:17px}.ev p{margin:6px 0 0;font-size:14.5px;line-height:1.45}
 .evx{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--mute)}
@@ -930,19 +940,12 @@ body.giftopen{overflow:hidden}
       <select class="todsel" id="todSel" aria-label="Time of day"></select>
       <select class="todsel" id="driveSel" aria-label="Drive time" hidden></select>
       <select class="todsel pricesel" id="costSel" aria-label="Price per child"></select>
-      <button class="fbtn" id="fbtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b id="fbtnT">Filter results here!</b></span></button>
 </div>
       <div class="custom" id="custom" hidden><select id="fS" aria-label="From"></select>to<select id="fE" aria-label="Until"></select></div>
-      <div class="achips" id="achips"></div>
     </div>
     <div class="sheet" id="sheet" hidden></div>
   </div>
 </section>
-<div class="fbar" id="fbar" hidden>
-  <button class="fbarb" id="fbarBtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><b>Filters</b><span class="cnt" id="fbarN" hidden></span></button>
-  <span class="fbarc" id="fbarC"></span>
-  <button class="link" id="fbarClear" type="button" data-clearall="1" hidden>Clear all</button>
-</div>
 
 <nav class="tabs" role="tablist">
   <button role="tab" data-tabbtn="places" data-tview="places" aria-selected="true">Places</button>
@@ -963,6 +966,11 @@ body.giftopen{overflow:hidden}
         <button class="btn" id="mapBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span id="mapBtnT">Map</span></button>
       </div>
     </div>
+    <div class="fbar" id="fbar">
+      <button class="fbarb" id="fbarBtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="fbarc" id="fbarC"></span><span class="fbarf"><b>Filters</b><span id="fbarN" hidden></span></span></button>
+      <button class="link" id="fbarClear" type="button" data-clearall="1" hidden>Clear all</button>
+    </div>
+    <div class="achips" id="achips"></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
       <p class="maplegend">Pink: open then · Outline: call ahead<span id="mltrips"></span></p></div>
     <div id="hints"></div>
@@ -1724,22 +1732,21 @@ function renderPlanner(){
   ds.innerHTML=(dv.includes(F.maxMin)||F.maxMin>=ANYMIN?[]:[F.maxMin]).concat(dv).sort((a,b)=>a-b).map(v=>`<option value="${v}">${dl(v)}</option>`).join("");ds.value=String(Math.min(F.maxMin,ANYMIN));
   $("#custom").hidden=F.tod!=="custom"||anyDay();$("#fS").value=F.s;$("#fE").value=F.e;
   const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length;
-  $("#fbtnT").innerHTML="Filter results here!"+(nf?`<span class="cnt">${nf} on</span>`:"");
-  $("#fbtn").setAttribute("aria-expanded",FOPEN);$("#fbarBtn").setAttribute("aria-expanded",FOPEN&&FFLOAT);
+  $("#fbarBtn").setAttribute("aria-expanded",FOPEN);
   $("#achips").innerHTML=ac.map(([k,l,ico])=>`<button type="button" class="ach" data-rm="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${ico||""}${esc(l)}<span aria-hidden="true">×</span></button>`).join("")+(ac.length>1?`<button type="button" class="clear" data-clearall="1">Clear all</button>`:"");
   if(document.activeElement!==$("#q"))$("#q").value=F.q;
   renderSheet()}
 const nDrop=()=>inXC()?SHOWN.length:SHOWN.filter(r=>r.st.k!=="sched").length||SHOWN.length;
 function renderSheet(){const s=$("#sheet");
   if(!FOPEN){const was=FFLOAT;FFLOAT=false;s.classList.remove("float");s.hidden=true;s.innerHTML="";syncFbar();if(was&&FLOATSIG!==PAGESIG)toResults(false);return}
-  s.hidden=false;s.classList.toggle("float",FFLOAT);
+  FFLOAT=true;s.hidden=false;s.classList.add("float");syncFbar();
   const FC=facets(),sb=(at,on,ico,label,n,cls="chip gm")=>on||n?`<button type="button" class="${cls}" ${at} aria-pressed="${on}">${ico}${label}<span class="n">${n}</span></button>`:"",
     setB=SET.map(([v,l])=>sb(`data-set="${v}"`,F.setting===v,PIC(v),l,FC.set(v))).join(""),
     hsB=sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',FC.and(p=>p.fl.includes("hsprog")),"chip hsm");
   /* each section folds open/closed; when folded, its heading says what's picked inside so nothing is hidden by surprise */
   const sec=(k,title,body,picked,wide,extra="")=>`<details class="fsec${wide?" wide":""}" data-sec="${k}"${FCOL[k]?"":" open"}><summary><h3>${title}${picked&&FCOL[k]?` <span class="picked">· ${esc(picked)}</span>`:""}${extra}</h3></summary>${body}</details>`;
   const nSel=n=>n?n+" selected":"";
-  s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">Show ${nDrop()} place${nDrop()===1?"":"s"}</button></div>
+  s.innerHTML=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">${VIEW==="events"?"Show "+($("#count").textContent||"events"):`Show ${nDrop()} place${nDrop()===1?"":"s"}`}</button></div>
   <div class="sgrid">
     <div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${setB}${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favourites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div></div>
     ${sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES).flatMap(e=>e[0]==="play"?[e,["pg","Playgrounds"]]:e[0]==="farm"&&PYN?[e,["pyo","Pick your own"]]:[e]),v=>F.types.includes(v),"type",FC.ty)}</div>`,FCOL.kind?nSel(F.types.length):"",true)}
@@ -1788,20 +1795,21 @@ function render(){
   $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favourites yet. Tap a saved <b>★</b> and choose Favourite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
   $("#mapwrap").hidden=!F.map;$("#mapBtn").setAttribute("aria-pressed",F.map);$("#mapBtnT").textContent=F.map?"Hide map":"Map";$("#sort").value=F.sort;
   if(F.map){renderDchips();drawMap()}renderCal();renderSoon();renderBell();updateFbar()}
-/* ---------- sticky filter bar: appears once the big Filters button has scrolled out of sight ---------- */
+/* ---------- Filters bar: sits right above the results and sticks under the header while scrolling; the panel drops down from it ---------- */
 let FBT=-1;
 function fbarTop(){const tabs=$(".tabs");return $(".top").offsetHeight+(getComputedStyle(tabs).display==="none"?0:tabs.offsetHeight)}
 function syncFbar(){const t=fbarTop();if(t!==FBT){FBT=t;document.documentElement.style.setProperty("--fbartop",t+"px")}
-  const phoneTabs=getComputedStyle($(".tabs")).display!=="none",onPlaces=!phoneTabs||document.body.dataset.tab==="places",anchor=FOPEN&&!FFLOAT?$("#sheet"):$("#fbtn");
-  $("#fbar").hidden=!(onPlaces&&(FFLOAT||anchor.getBoundingClientRect().bottom<t))}
-function updateFbar(){const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length,n=$("#fbarN");n.hidden=!nf;n.textContent=nf+" on";$("#fbarC").textContent=$("#count").textContent;$("#fbarClear").hidden=!ac.length;syncFbar()}
+  if(FOPEN&&FFLOAT)document.documentElement.style.setProperty("--fsheet",Math.round($("#fbar").getBoundingClientRect().bottom+6)+"px")}
+function updateFbar(){const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length,n=$("#fbarN");n.hidden=!nf;n.textContent=" ("+nf+")";$("#fbarC").textContent=$("#count").textContent;const sc=$("#sheet [data-close]");if(sc&&VIEW==="events")sc.textContent="Show "+($("#count").textContent||"events");$("#fbarClear").hidden=!ac.length;syncFbar()}
 /* scroll so the results heading sits just below the sticky bar */
 function toResults(smooth){const y=$("#rh").getBoundingClientRect().top+window.scrollY-fbarTop()-52-10;window.scrollTo({top:y,behavior:smooth?"smooth":"auto"})}
 window.addEventListener("scroll",syncFbar,{passive:true});
 window.addEventListener("resize",syncFbar);
 $("#fbarBtn").addEventListener("click",()=>{
-  if(FOPEN&&FFLOAT){FOPEN=false;renderPlanner();return}
-  const h=FOPEN?$("#sheet").offsetHeight:0;FOPEN=true;FFLOAT=true;FLOATSIG=PAGESIG;renderPlanner();if(h)window.scrollBy(0,-h)});
+  if(FOPEN){FOPEN=false;renderPlanner();return}
+  /* low on the screen: bring the bar up under the header first, so the panel has room */
+  const b=$("#fbar").getBoundingClientRect();if(b.bottom>innerHeight*.4)window.scrollBy(0,b.top-fbarTop());
+  FOPEN=true;FFLOAT=true;FLOATSIG=PAGESIG;syncFbar();renderPlanner()});
 $("#fbar").addEventListener("click",e=>{if(e.target.closest("[data-clearall]"))setTimeout(()=>toResults(false))});
 /* while the floating panel is open, a click elsewhere just closes it */
 document.addEventListener("click",e=>{if(FOPEN&&FFLOAT&&!e.target.closest("#sheet,#fbar,#tour")){e.stopPropagation();e.preventDefault();FOPEN=false;renderPlanner()}},true);
@@ -2193,7 +2201,9 @@ function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)ret
   if(parts.every(m=>!m[1]))return"Every "+parts.map(m=>DOWL[DOWS.indexOf(m[2])]).join(" and ");
   if(parts.length>1&&parts.every(m=>m[1]&&m[1]!=="-1"&&m[2]===parts[0][2]))return"Every "+parts.map(m=>NTH[+m[1]]).join(" and ")+" "+DOWL[DOWS.indexOf(parts[0][2])];
   return parts.map(m=>(m[1]==="-1"?"Last ":"Every "+NTH[+m[1]]+" ")+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
-const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):"";
+const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):e.ad?"All day":"";
+/* the time column on an event card: start, then end where known; "All day" (ad: 1); otherwise point to the event page */
+const evClock=e=>e.s?`<b>${fmtH(hNum(e.s))}</b>${e.e?`<span>to ${fmtH(hNum(e.e))}</span>`:""}`:e.ad?"<b>All day</b>":`<span>Times on the ${e.web?"event page":"host's site"}</span>`;
 const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
 /* games (pro and college teams) show only under the Games & sports chip, or when searched for by name */
 function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
@@ -2201,8 +2211,8 @@ function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
 /* plainly free events only: "Free", "Free admission", "Free; drop-in"; not "Free with admission", "Free for members", "Free before 5 pm" */
 const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone))/i.test(e.ct);
 function evCard(e,d){const p=e.p,fr=evFree(e);
-  return`<article class="card ev${fr?" fr":""}">${fr?`<span class="ftag" aria-hidden="true">FREE</span>`:""}<div class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></div><div>
-  <h3>${esc(e.n)}</h3><div class="meta">${[evTime(e),`<button type="button" class="plink" translate="no" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
+  return`<article class="card ev${fr?" fr":""}">${fr?`<span class="ftag" aria-hidden="true">FREE</span>`:""}<div class="evd evt">${evClock(e)}</div><div>
+  <h3>${esc(e.n)}</h3><div class="meta">${[`<button type="button" class="plink" translate="no" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
   ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?(/^\d/.test(e.ag)?"Ages ":"")+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${evStar(e)}</div></div></article>`}
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
@@ -2214,11 +2224,13 @@ function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.fil
   const inW=e=>F.tod==="all"||!e.s||hNum(e.s)<F.e&&(e.e?hNum(e.e):hNum(e.s)+1)>F.s,onW=on.filter(inW),onX=on.filter(e=>!inW(e));
   const rd=relDay(from);$("#rh").textContent=F.q?"Events matching your search":anyDay()?"Events coming up":rd==="today"?"Coming up":"Events "+rd;
   const n=on.length+later.length;$("#count").textContent=n?n+" event"+(n===1?"":"s"):"";
-  const rel=rd==="today"||rd==="tomorrow",dn=rel?rd:fmtDay(from),cap=x=>x[0].toUpperCase()+x.slice(1),pt={am:"morning",pm:"afternoon"}[F.tod];
+  const nEv=k=>`<span class="evn">${k} event${k===1?"":"s"}</span>`,rel=rd==="today"||rd==="tomorrow",dn=rel?rd:fmtDay(from),cap=x=>x[0].toUpperCase()+x.slice(1),pt={am:"morning",pm:"afternoon"}[F.tod];
   const h1=F.tod==="now"?"Now and soon":pt?(rd==="today"?"This "+pt:rel?cap(dn)+" "+pt:dn+", "+pt):F.tod==="custom"?cap(dn)+", "+fmtH(F.s)+"–"+fmtH(F.e):cap(dn);
-  $("#list").innerHTML=(onW.length?`<h3 class="evh">${esc(h1)}</h3>`+onW.map(e=>evCard(e,from)).join(""):"")
-    +(onX.length?`<h3 class="evh">${esc(onW.length?(F.tod==="now"?"Later today":"Also "+dn):cap(dn)+", other times")}</h3>`+onX.map(e=>evCard(e,from)).join(""):"")
-    +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Later on":"Next 60 days"}</h3>`+later.map(x=>evCard(x.e,x.d)).join(""):"")
+  const byDay=[];for(const x of later){const g=byDay[byDay.length-1];if(g&&ymd(g.d)===ymd(x.d))g.l.push(x.e);else byDay.push({d:x.d,l:[x.e]})}
+  const dayH=d=>`${DOWS[d.getDay()]} ${MN[d.getMonth()]} ${d.getDate()}`;
+  $("#list").innerHTML=(onW.length?`<h3 class="evday">${esc(h1)}${nEv(onW.length)}</h3>`+onW.map(e=>evCard(e,from)).join(""):"")
+    +(onX.length?`<h3 class="evday">${esc(onW.length?(F.tod==="now"?"Later today":"Also "+dn):cap(dn)+", other times")}${nEv(onX.length)}</h3>`+onX.map(e=>evCard(e,from)).join(""):"")
+    +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Later on":"Next 60 days"}</h3>`+byDay.map(g=>`<h4 class="evday">${esc(dayH(g.d))}${nEv(g.l.length)}</h4>`+g.l.map(e=>evCard(e,g.d)).join("")).join(""):"")
     +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
 /* Places search: the next few matching events (soonest first, 3 at most) in a box above the places; each opens the Events tab.
    Not shown for sound-alike matches, which are too loose for a box of their own. */
@@ -3638,7 +3650,7 @@ $("#fromIn").addEventListener("blur",()=>setTimeout(closeFrom,120));
 document.addEventListener("click",e=>{
   const el=e.target.closest("[data-hs],[data-deal],[data-dogf],[data-pgf],[data-pyof],[data-favf],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-wantf],[data-rm],[data-clearall],[data-cleartopics]");
   if(!el){const cd=e.target.closest("article.card");if(cd&&!e.target.closest(".det,a,button,input,select,textarea,label")){openCard(cd.id);return}
-    if(FOPEN&&!e.target.closest("#sheet,#fbtn,#fbar,.hero,#tour")){FOPEN=false;renderPlanner()}return}
+    if(FOPEN&&!e.target.closest("#sheet,#fbar,.hero,#tour")){FOPEN=false;renderPlanner()}return}
   const d=el.dataset;
   if(d.hs){F.hs=!F.hs;render()}
   else if(d.deal){F.deal=!F.deal;render()}
@@ -3664,7 +3676,6 @@ document.addEventListener("click",e=>{
   else if(d.findday){F.day=d.findday;dayChanged();FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:"smooth"})}
   else if(d.tabbtn){setTab(d.tabbtn);if(d.tview&&d.tview!==VIEW)setView(d.tview)}
   else if(d.join)joinTrip(d.join)});
-$("#fbtn").addEventListener("click",()=>{FOPEN=!FOPEN;renderPlanner()});
 /* the slider only updates its label while dragging; results refresh on release */
 let qT;
 document.addEventListener("change",e=>{const t=e.target;
@@ -3686,7 +3697,7 @@ $("#mapBtn").addEventListener("click",()=>{F.map=!F.map;render()});
 $("#mPrev").addEventListener("click",()=>{CM=new Date(CM.getFullYear(),CM.getMonth()-1,1);renderCal()});
 $("#mNext").addEventListener("click",()=>{CM=new Date(CM.getFullYear(),CM.getMonth()+1,1);renderCal()});
 
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&FOPEN){const fl=FFLOAT;FOPEN=false;renderPlanner();(fl?$("#fbarBtn"):$("#fbtn")).focus({preventScroll:fl})}if(e.key==="Escape"&&!$("#npanel").hidden){closeBell();$("#bell").focus()}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&FOPEN){const fl=FFLOAT;FOPEN=false;renderPlanner();$("#fbarBtn").focus({preventScroll:true})}if(e.key==="Escape"&&!$("#npanel").hidden){closeBell();$("#bell").focus()}});
 $("#bell").addEventListener("click",()=>{if($("#npanel").hidden)openBell();else closeBell()});
 document.addEventListener("click",e=>{if(!$("#npanel").hidden&&(!e.target.closest(".notif")||e.target.closest("[data-trip]")))closeBell()});
 
@@ -3905,7 +3916,7 @@ const TOUR=[
   ["#fromIn","Start with your town","Tell us where you're starting from, and every drive time and forecast falls into place."],
   ["#sform","Search for anything","A place, a town, or just a whim: playground, horses, rainy day."],
   ["#mapBtn","See it on a map","Find what's close to home, or near wherever you're already headed. Tap a cluster to zoom in, then a dot to meet the place."],
-  ["#fbtn","Narrow it down","Set a price up top, then Filters for indoors or out, kinds of places, topics or homeschool programs. Anything that costs nothing wears a FREE tag. Tap Family deals for places with free days, admission by donation or kids-free entry."],
+  ["#fbarBtn","Narrow it down","Set a price up top, then tap Filters, just above the results, for indoors or out, kinds of places, topics or homeschool programs. Anything that costs nothing wears a FREE tag. Tap Family deals for places with free days, admission by donation or kids-free entry."],
   ['[data-view="events"][aria-pressed]',"See what's on","Storytimes, festivals, nature walks and more, each one confirmed on the host's own calendar."],
   ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to Want to go, and tap again to make it a favourite. Sign in and your lists follow you to every device, with a heads-up when someone plans a trip to a place you've saved."],
   ["#plans","Plan a trip","Pick a place and a time, then keep it in the family or invite friends along. Signing in takes a moment, and there's no password to remember."]];

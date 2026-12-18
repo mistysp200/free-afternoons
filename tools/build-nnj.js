@@ -69,7 +69,7 @@ rep(`A swimming hole, a homeschool class, a correction, or an idea for the site.
 rep(`<label><input type="radio" name="kind" value="homeschool"> Homeschool program</label>\n`, ``);
 rep(`homeschool:"Homeschool program",`, ``);
 rep(`Know a homeschool program, class or family event that should be here?`, `Know a class or family event that should be here?`);
-rep(`then Filters for indoors or out, kinds of places, topics or homeschool programs.`, `then Filters for indoors or out, kinds of places or topics.`);
+rep(`just above the results, for indoors or out, kinds of places, topics or homeschool programs.`, `just above the results, for indoors or out, kinds of places or topics.`);
 /* no hsprog places, so the Homeschool programs chip hides itself (a choice with no places is left out); its labels turn neutral */
 rep(`Homeschool programs`, `Classes and programs`, 5);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
