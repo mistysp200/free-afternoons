@@ -6,6 +6,12 @@
 const NOPARK = /^(?!.*\bpark\b)/i;
 module.exports = {
   me: [
+    ["ferry", "Portland", ["Casco Bay Lines: Peaks Island Ferry", "Casco Bay Lines: Ferries to Long, Chebeague, Cliff and the Diamond Islands"], 3],
+    ["ferry", "Rockland", ["Vinalhaven Ferry (Maine State Ferry Service)", "North Haven Ferry (Maine State Ferry Service)"], 3],
+    ["ferry boat", "Bar Harbor", ["Bar Harbor-Winter Harbor Ferry (Downeast Windjammer)"], 3],
+    ["kayak", "Bar Harbor", ["Coastal Kayaking Tours (Family Harbor Tour)"], 3],
+    ["canoe rental", "Fryeburg", ["On the Saco Family Campground river rentals (canoe, kayak and tube)"], 3],
+    ["pedal boat", 0, ["Lake St. George State Park"], 3],
     /* other languages (the language help): same meaning as the English word */
     ["campground", "Portland", ["Wolfe's Neck Oceanfront Camping"], 1],
     ["moose tour", "Greenville", ["Northwoods Outfitters Moose and Wildlife Tours"], 3],
@@ -83,7 +89,7 @@ module.exports = {
     ["boothbay harbor", 0, ["Boothbay Harbor Memorial Library"], 2],
     ["children's museum", 0, ["Children's Discovery Museum", "Children's Museum & Theatre of Maine"], 2],
     ["kids museum", 0, ["Children's Discovery Museum", "Children's Museum & Theatre of Maine"], 2],
-    ["puffins", 0, ["Hardy Boat Puffin & Seal Cruises", "Project Puffin Visitor Center"], 2],
+    ["puffins", 0, ["Hardy Boat: Monhegan Ferry, Puffin & Seal Cruises", "Project Puffin Visitor Center"], 2],
     ["kayak", 0, ["Midcoast Kayak", "Maine Kayak"], 2],
     ["bowling", 0, ["Interstate Bowling Center", "Big 20 Bowling Center"], 2],
     ["bowlling", 0, ["Interstate Bowling Center"], 1],
@@ -106,6 +112,8 @@ module.exports = {
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
   ab: [
+    ["ferry", "Drumheller", ["Bleriot Ferry", "Finnegan Ferry (Red Deer River)"], 3],
+    ["canoe", "Banff", ["Banff Canoe Club big canoe tours and rentals"], 3],
     ["dogs", 0, [], 10, { flag: "dogs" }],
     ["skate park", 0, ["Red Deer Skatepark", "Glendale Skatepark"], 2, { first: 1 }],
     ["skatepark", 0, ["Red Deer Skatepark", "Glendale Skatepark"], 2, { first: 1 }],
@@ -181,6 +189,9 @@ module.exports = {
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
   nj: [
+    ["ferry", "Jersey City", ["Statue of Liberty and Ellis Island Ferry from Liberty State Park (Statue City Cruises)", "Staten Island Ferry"], 3],
+    ["kayak", "Hackensack", ["Overpeck Park Kayak Center (Hackensack Riverkeeper)"], 3],
+    ["free kayaking", "Hoboken", ["Downtown Boathouse Free Kayaking (Pier 26)", "Hoboken Cove Community Boathouse (Free Paddle Days)"], 3],
     ["도서관", 0, ["Kinnelon Public Library"], 1],
     ["公园", 0, ["Silas Condict County Park"], 3],
     ["parque infantil", 0, ["Boonton Avenue Fields Playground"], 3],
