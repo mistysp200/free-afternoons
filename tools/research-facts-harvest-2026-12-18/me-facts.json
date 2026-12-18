@@ -7774,48 +7774,91 @@
   "n": "Virgil Parris Forest: Lowell Trail",
   "t": "Buckfield",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Glaciers, the great movers of boulders, behave a bit like taffy. They're solid, yet they ooze and flow under their own weight.",
     "https://askdruniverse.wsu.edu/2026/02/26/what-creates-icebergs/"
    ]
   ],
-  "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "facts": [
+   [
+    "The road into Virgil Parris Forest follows an old railroad bed.",
+    "https://www.mainetrailfinder.com/trails/trail/virgil-parris-forest"
+   ],
+   [
+    "North Hill's steep face was scraped by glaciers, and the boulders they dropped still sit along the lower trail, some of them handy lookouts.",
+    "https://www.mainetrailfinder.com/trails/trail/virgil-parris-forest"
+   ],
+   [
+    "Two streams run through the forest, each with its own small waterfalls, and the ground holds whalebacks and talus slopes left from the ice age.",
+    "https://www.wfltmaine.org/virgil-parris-forest"
+   ]
+  ],
+  "note": "wfltmaine.org page + Maine Trail Finder page; namesake not explained on either",
+  "batch": "me-r1"
  },
  {
   "i": 927,
   "n": "Hunter Cove Wildlife Sanctuary",
   "t": "Rangeley",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Spring peepers are about as long as a paper clip, yet they fill spring evenings with sound.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Spring-Peeper"
    ]
   ],
-  "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "facts": [
+   [
+    "Hunter Cove Wildlife Sanctuary was mostly open pasture in the early 1900s. Today it's 100 acres of woods running down to Rangeley Lake.",
+    "https://rlht.org/hunter-cove-wildlife-sanctuary/"
+   ],
+   [
+    "More than 8,000 Norway spruce were planted by the parking area in 1962. They aren't native to Maine, so the land trust set out to remove them.",
+    "https://rlht.org/hunter-cove-wildlife-sanctuary/"
+   ],
+   [
+    "Maine Audubon looked after this land for 30 years, from 1974 until it handed it to the Rangeley Lakes Heritage Trust in 2004.",
+    "https://rlht.org/hunter-cove-wildlife-sanctuary/"
+   ],
+   [
+    "Part of the sanctuary is a deer wintering area, where deer gather to ride out the snowy months.",
+    "https://rlht.org/hunter-cove-wildlife-sanctuary/"
+   ]
+  ],
+  "note": "rlht.org sanctuary page",
+  "batch": "me-r1"
  },
  {
   "i": 928,
   "n": "Hunter Cove Uplands",
   "t": "Rangeley",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "People in China have kept crickets as pets, first of all for their singing.",
     "https://mdc.mo.gov/discover-nature/field-guide/field-crickets"
    ]
   ],
-  "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "facts": [
+   [
+    "Every step of the upper loop at Hunter Cove Uplands was cut by hand. The lower loop borrows old logging roads.",
+    "https://rlht.org/hunter-cove-uplands/"
+   ],
+   [
+    "The Rangeley Lakes Heritage Trust bought these 172 acres in 2010, overlook of Rangeley Lake included.",
+    "https://rlht.org/hunter-cove-uplands/"
+   ],
+   [
+    "The lichen on the rocks here is so fragile that a few footsteps off the trail can damage it.",
+    "https://rlht.org/hunter-cove-uplands/"
+   ]
+  ],
+  "note": "rlht.org uplands page",
+  "batch": "me-r1"
  },
  {
   "i": 929,
@@ -7830,8 +7873,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 931,
@@ -7846,8 +7889,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 933,
@@ -7862,8 +7905,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 934,
@@ -7878,8 +7921,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 936,
@@ -7894,8 +7937,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 937,
@@ -7910,8 +7953,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 938,
@@ -7926,8 +7969,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 939,
@@ -7942,8 +7985,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 940,
@@ -7958,8 +8001,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 943,
@@ -7974,8 +8017,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 944,
@@ -7990,8 +8033,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 945,
@@ -8006,8 +8049,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 946,
@@ -8022,8 +8065,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 947,
@@ -8038,8 +8081,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 948,
@@ -8054,8 +8097,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 949,
@@ -8070,8 +8113,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 950,
@@ -8086,8 +8129,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 956,
@@ -8102,8 +8145,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 958,
@@ -8118,8 +8161,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 959,
@@ -8134,8 +8177,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 960,
@@ -8150,8 +8193,8 @@
    ]
   ],
   "facts": [],
-  "note": "not reached (fetch budget)",
-  "batch": "me-11"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 961,
@@ -8273,7 +8316,7 @@
   "i": 965,
   "n": "Hedgehog Mountain",
   "t": "Freeport",
-  "verdict": "none",
+  "verdict": "generic",
   "action": "keep",
   "current": [
    [
@@ -8282,8 +8325,8 @@
    ]
   ],
   "facts": [],
-  "note": "Town page gives only trail mileage; no own story found before search budget ran out",
-  "batch": "me-12"
+  "note": "not researched: limit",
+  "batch": "me-r1"
  },
  {
   "i": 966,
@@ -9009,8 +9052,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 994,
@@ -9025,8 +9068,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 995,
@@ -9041,8 +9084,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 996,
@@ -9057,8 +9100,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 997,
@@ -9106,8 +9149,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 999,
@@ -9122,8 +9165,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1001,
@@ -9179,8 +9222,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1004,
@@ -9195,8 +9238,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1005,
@@ -9211,8 +9254,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1007,
@@ -9227,8 +9270,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1008,
@@ -9243,8 +9286,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1010,
@@ -9259,8 +9302,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1011,
@@ -9292,48 +9335,99 @@
   "n": "Chandler Brook Preserve",
   "t": "North Yarmouth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Atlantic sturgeon eggs were once prized as high-quality caviar.",
     "https://www.fisheries.noaa.gov/species/atlantic-sturgeon"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "facts": [
+   [
+    "Bits of an old farm are still scattered through the preserve, and two of its old hayfields are still open fields.",
+    "https://www.rrct.org/locations/chandler-brook-preserve"
+   ],
+   [
+    "Chandler Brook is one of the main streams feeding the Royal River. Its banks are so steep that boats can't get in from shore.",
+    "https://www.rrct.org/locations/chandler-brook-preserve"
+   ],
+   [
+    "Paddlers working up the brook from the Royal River meet a short stretch of small rapids right under the North Road bridge.",
+    "https://www.rrct.org/locations/chandler-brook-preserve"
+   ]
+  ],
+  "note": "RRCT preserve page",
+  "batch": "me-r2"
  },
  {
   "i": 1013,
   "n": "Skyline Farm",
   "t": "North Yarmouth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The mourning dove's soft cooing is sometimes mistaken for an owl.",
     "https://natureworks.nhpbs.org/species/mourning-dove/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "facts": [
+   [
+    "Thomas Loring settled this land in the late 1700s. Skyline is one of the few farms in North Yarmouth's village center that still has its original acreage.",
+    "https://www.rrct.org/locations/skyline-farm"
+   ],
+   [
+    "Skyline became a riding school in the 1940s. Its indoor ring, finished around 1959, is believed to be the oldest purpose-built riding arena still standing in Maine.",
+    "https://www.rrct.org/locations/skyline-farm"
+   ],
+   [
+    "The farm's collection of sleighs and carriages started in the 1970s and has grown to more than 300 pieces.",
+    "https://www.rrct.org/locations/skyline-farm"
+   ],
+   [
+    "The fields and woods sit right on top of the aquifer that gives Yarmouth and North Yarmouth their drinking water.",
+    "https://www.rrct.org/locations/skyline-farm"
+   ],
+   [
+    "Local residents formed a nonprofit in 1999 and bought the farm so its land would stay open for good.",
+    "https://www.rrct.org/locations/skyline-farm"
+   ]
+  ],
+  "note": "RRCT Skyline Farm page",
+  "batch": "me-r2"
  },
  {
   "i": 1014,
   "n": "Bradbury-Pineland Corridor and Tryon Mountain",
   "t": "Pownal",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Skunk cabbage pulls itself deeper into the mud: its roots shrink and tug the stem down, until the plant is nearly impossible to dig up.",
     "https://www.fs.usda.gov/wildflowers/plant-of-the-week/symplocarpus_foetidus.shtml"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "facts": [
+   [
+    "A spur trail climbs Tryon Mountain, where old quarries still give rockhounds a place to hunt for minerals.",
+    "https://www.rrct.org/locations/bradbury-pineland-corridor"
+   ],
+   [
+    "The state started this corridor in 1970 with 300 acres and later added about 1,800 more.",
+    "https://www.rrct.org/locations/bradbury-pineland-corridor"
+   ],
+   [
+    "Tryon Fields are kept open for wildlife, for the view, and for sledding once the snow comes.",
+    "https://www.rrct.org/locations/bradbury-pineland-corridor"
+   ],
+   [
+    "The trail links Bradbury Mountain State Park to Pineland's state forests, crossing big bridges over Thoits Branch and Chandler Brook on the way.",
+    "https://www.rrct.org/locations/bradbury-pineland-corridor"
+   ]
+  ],
+  "note": "RRCT corridor page",
+  "batch": "me-r2"
  },
  {
   "i": 1015,
@@ -9361,64 +9455,108 @@
   "n": "Hawkes Preserve",
   "t": "Gorham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ospreys can close their nostrils when they plunge into the water after a fish.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Birds/Osprey"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "facts": [
+   [
+    "Part of the loop follows the old towpath of the Cumberland and Oxford Canal, and pieces of the canal itself still show beside the trail.",
+    "https://www.prlt.org/hawkes-preserve"
+   ],
+   [
+    "Nearly 2,000 feet of the trail runs along the Presumpscot River, under hemlocks.",
+    "https://www.prlt.org/hawkes-preserve"
+   ]
+  ],
+  "note": "PRLT preserve page",
+  "batch": "me-r2"
  },
  {
   "i": 1017,
   "n": "Little River Preserve (Gorham)",
   "t": "Gorham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A groundhog is actually a member of the squirrel family.",
     "https://mdc.mo.gov/discover-nature/field-guide/woodchuck-groundhog"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "facts": [
+   [
+    "Red trillium and jack-in-the-pulpit are among the spring wildflowers that come up along the trails here.",
+    "https://www.prlt.org/little-river-preserve"
+   ]
+  ],
+  "note": "PRLT preserve page (thin; one own fact)",
+  "batch": "me-r2"
  },
  {
   "i": 1018,
   "n": "Frazier Preserve",
   "t": "Gorham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Making just a fingernail's width of new soil by weathering rock can take a hundred to a thousand years.",
     "https://www.ars.usda.gov/plains-area/sidney-mt/northern-plains-agricultural-research-laboratory/nparl-docs/just-for-kids/soils-organisms/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "facts": [
+   [
+    "This six-acre patch of wetland and forest sits right in downtown Gorham, a short walk from the town's schools and the USM campus.",
+    "https://www.prlt.org/frazier"
+   ],
+   [
+    "The preserve's wide path is a rail trail, easy enough for an all-terrain stroller.",
+    "https://static1.squarespace.com/static/5ab534a8697a985af70b73ca/t/6b0dcdebd5aa7a4aa6396939/1796066795254/Explorer's+Guide+-+PRLT+-+Update+11.2026.pdf"
+   ],
+   [
+    "Gorham Trails, a local trails group, first protected these woods before handing them to the land trust in 2017. They're now one link in the town's Cross Town Trail.",
+    "https://www.prlt.org/frazier"
+   ]
+  ],
+  "note": "PRLT page + PRLT Explorer's Guide",
+  "batch": "me-r2"
  },
  {
   "i": 1019,
   "n": "Gambo Preserve",
   "t": "Gorham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One spadeful of rich garden soil can hold more kinds of living things than live above ground in the whole Amazon rain forest.",
     "https://www.ars.usda.gov/plains-area/sidney-mt/northern-plains-agricultural-research-laboratory/nparl-docs/just-for-kids/soils-organisms/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out",
-  "batch": "me-13"
+  "facts": [
+   [
+    "This was the Oriental Powder Mill, the first gunpowder mill in Maine when it opened in 1824, and later the largest.",
+    "https://www.prlt.org/gambo-preserve"
+   ],
+   [
+    "During the Civil War, the Oriental Powder Mill made about a quarter of the Union Army's gunpowder.",
+    "https://www.prlt.org/gambo-preserve"
+   ],
+   [
+    "The powder mill shut down in 1905, just before Gambo Dam went in next door. One of its ruins now sits underwater.",
+    "https://www.prlt.org/gambo-preserve"
+   ],
+   [
+    "The towpath trail passes the dug channel of the Cumberland and Oxford Canal, an old overflow weir, and one of the canal's ruined locks.",
+    "https://www.prlt.org/gambo-preserve"
+   ]
+  ],
+  "note": "PRLT Gambo page",
+  "batch": "me-r2"
  },
  {
   "i": 1020,
@@ -9585,120 +9723,215 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r2"
  },
  {
   "i": 1027,
   "n": "Greely Woods",
   "t": "Cumberland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ravens often search for food in pairs, sometimes working together to flush out a meal.",
     "https://www.audubon.org/field-guide/bird/common-raven"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "facts": [
+   [
+    "These woods were once private woodlots, but nobody has logged them in several decades.",
+    "https://www.ccltmaine.org/greely-woods"
+   ],
+   [
+    "Greely Woods is three separate parcels the town picked up in the 1990s and held onto because they sat so close to Cumberland Center.",
+    "https://www.ccltmaine.org/greely-woods"
+   ]
+  ],
+  "note": "CCLT page",
+  "batch": "me-r2"
  },
  {
   "i": 1029,
   "n": "Rock Ridge",
   "t": "Cumberland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "In winter, moose, deer, grouse and porcupines all look to hemlocks for food and a break from the wind.",
     "https://blogs.cornell.edu/nyshemlockinitiative/hemlock-woolly-adelgid/why-hemlock-trees/"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "facts": [
+   [
+    "At least eight kinds of trees grow in this one 39-acre preserve, from hemlock and beech to alder and fir.",
+    "https://www.ccltmaine.org/rock-ridge"
+   ],
+   [
+    "Rock Ridge wraps all the way around a neighborhood off Harris Road, so the woods form a ring around the houses.",
+    "https://www.ccltmaine.org/rock-ridge"
+   ]
+  ],
+  "note": "CCLT page",
+  "batch": "me-r2"
  },
  {
   "i": 1030,
   "n": "Farwell Forest",
   "t": "Cumberland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The pileated woodpecker, with its flaming red crest, is North America's largest living woodpecker.",
     "https://www.audubon.org/field-guide/bird/pileated-woodpecker"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "facts": [
+   [
+    "The Farwell family owned this land for 175 years, from 1850 to 2025.",
+    "https://www.ccltmaine.org/farwell-forest"
+   ],
+   [
+    "For more than a century this was a working farm, sending out produce, livestock and hay, with a woodlot for lumber and firewood.",
+    "https://www.ccltmaine.org/farwell-forest"
+   ],
+   [
+    "Opening the woods to everyone was the dream of a Farwell family member who taught in Cumberland's schools for more than 30 years. The family thought of the land as an outdoor classroom.",
+    "https://www.ccltmaine.org/farwell-forest"
+   ],
+   [
+    "For decades the local snowmobile club kept up a web of winter trails through these woods.",
+    "https://www.ccltmaine.org/farwell-forest"
+   ]
+  ],
+  "note": "CCLT page; teacher not named",
+  "batch": "me-r2"
  },
  {
   "i": 1031,
   "n": "Bruce Hill",
   "t": "Cumberland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Soft as they are, shaggy mane mushrooms can pop up through hard ground and even asphalt parking lots.",
     "https://mdc.mo.gov/discover-nature/field-guide/shaggy-mane"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "facts": [
+   [
+    "The Federal Aviation Administration bought this hill in 1994 to put up a 77-foot radar tower for the Portland Jetport.",
+    "https://www.ccltmaine.org/bruce-hill"
+   ],
+   [
+    "Bruce Hill straddles a town line: 57 acres are in Cumberland and 19 in North Yarmouth, each watched over by a different land trust.",
+    "https://www.ccltmaine.org/bruce-hill"
+   ],
+   [
+    "The clearing around the radar tower and the power line cut open up wide views from the hill.",
+    "https://www.ccltmaine.org/bruce-hill"
+   ],
+   [
+    "The trails here connect straight into the 213-acre Knight's Pond Preserve next door.",
+    "https://www.ccltmaine.org/bruce-hill"
+   ]
+  ],
+  "note": "CCLT page",
+  "batch": "me-r2"
  },
  {
   "i": 1032,
   "n": "The Hook (Indian Point)",
   "t": "Chebeague Island",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Luna moth caterpillars can make clicking noises to scare off would-be diners.",
     "https://mdc.mo.gov/discover-nature/field-guide/luna-moth"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "facts": [
+   [
+    "The Hook runs out to a tidal sandbar that links Chebeague to Little Chebeague Island.",
+    "https://www.ccltmaine.org/indian-point"
+   ],
+   [
+    "The point packs 3,700 feet of shoreline into just 16 acres.",
+    "https://www.ccltmaine.org/indian-point"
+   ],
+   [
+    "Mussel beds here shift around from season to season, and seabirds gather to feed when the tide is out.",
+    "https://www.ccltmaine.org/indian-point"
+   ],
+   [
+    "Indian Point is itself a sandbar, one of the habitats most easily worn away by erosion.",
+    "https://www.ccltmaine.org/indian-point"
+   ],
+   [
+    "The Indian Island Company had its eye on this land back in the 1930s. Its stockholders ended up protecting it for good in 1999.",
+    "https://www.ccltmaine.org/indian-point"
+   ]
+  ],
+  "note": "CCLT page",
+  "batch": "me-r2"
  },
  {
   "i": 1033,
   "n": "Deer Point",
   "t": "Chebeague Island",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A water strider's feet dimple the water, and you can sometimes spot the round shadows of those dimples on the bottom.",
     "https://mdc.mo.gov/discover-nature/field-guide/water-striders"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "facts": [
+   [
+    "Deer Point's two-acre tip is protected as forever wild, so the only trees that ever come out are ones that are already dead or damaged.",
+    "https://www.ccltmaine.org/deer-point"
+   ],
+   [
+    "Deer Point's 13 protected acres run along the seaward side of the steep ridge at Chebeague's southwest end, and the point has been a favorite picnic spot for a long time.",
+    "https://www.ccltmaine.org/deer-point"
+   ]
+  ],
+  "note": "CCLT preserve page only; web search refused for limit before more digging",
+  "batch": "me-r3"
  },
  {
   "i": 1034,
   "n": "Gray Path (Fisherman's Beach)",
   "t": "Chebeague Island",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The underground threads of a single fungus can form a network anywhere from microscopic to miles wide.",
     "https://home.nps.gov/kaww/learn/nature/mushrooms.htm"
    ]
   ],
-  "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "facts": [
+   [
+    "Fisherman's Beach earned its name honestly: fishermen living nearby moored their boats in its sheltered water for many years. Islanders also call this stretch the Back Shore.",
+    "https://www.ccltmaine.org/gray-path"
+   ],
+   [
+    "Gray Path squeezes woods, vernal pools, a meadow and about 150 feet of Casco Bay shoreline into just 1.2 acres.",
+    "https://www.ccltmaine.org/gray-path"
+   ],
+   [
+    "The bluff at the end of Gray Path looks out on Littlejohn and Moshier islands and the mouth of the Royal River over in Yarmouth.",
+    "https://www.ccltmaine.org/gray-path"
+   ]
+  ],
+  "note": "CCLT preserve page; easement donors not named (private individuals)",
+  "batch": "me-r3"
  },
  {
   "i": 1035,
@@ -9713,8 +9946,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1036,
@@ -9729,8 +9962,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1037,
@@ -9745,8 +9978,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1038,
@@ -9761,8 +9994,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1039,
@@ -9777,8 +10010,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1040,
@@ -9793,8 +10026,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1042,
@@ -9809,8 +10042,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1044,
@@ -9825,8 +10058,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1046,
@@ -9841,8 +10074,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1047,
@@ -9857,8 +10090,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1048,
@@ -9873,8 +10106,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1049,
@@ -9889,8 +10122,8 @@
    ]
   ],
   "facts": [],
-  "note": "NOT RESEARCHED: shared WebFetch and WebSearch budgets ran out; rerun this place",
-  "batch": "me-14"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1050,
@@ -10276,7 +10509,7 @@
   "i": 1066,
   "n": "Crystal Cove Preserve",
   "t": "Stonington",
-  "verdict": "none",
+  "verdict": "generic",
   "action": "keep",
   "current": [
    [
@@ -10285,8 +10518,8 @@
    ]
   ],
   "facts": [],
-  "note": "none: Island Heritage Trust page's history section is blank; no other source reachable (search budget ran out)",
-  "batch": "me-15"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1067,
@@ -10487,7 +10720,7 @@
   "i": 1074,
   "n": "Bluff Head Preserve",
   "t": "Sedgwick",
-  "verdict": "none",
+  "verdict": "generic",
   "action": "keep",
   "current": [
    [
@@ -10496,8 +10729,8 @@
    ]
   ],
   "facts": [],
-  "note": "none: Blue Hill Heritage Trust page has no history or natural detail; search budget ran out",
-  "batch": "me-15"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1075,
@@ -11475,8 +11708,8 @@
    ]
   ],
   "facts": [],
-  "note": "GRLT page has no history or namesake; web-fetch budget ran out before further searches",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1120,
@@ -11491,8 +11724,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1121,
@@ -11532,8 +11765,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1124,
@@ -11548,8 +11781,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1125,
@@ -11564,8 +11797,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1126,
@@ -11580,8 +11813,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1127,
@@ -11596,8 +11829,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1128,
@@ -11612,8 +11845,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1129,
@@ -11628,104 +11861,202 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r3"
  },
  {
   "i": 1130,
   "n": "Hatchet Mountain Preserve",
   "t": "Hope",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some western harvester ants decorate their mounds with tiny dark red gems they find, along with ordinary pebbles.",
     "https://geology.utah.gov/map-pub/survey-notes/glad-you-asked/glad-you-asked-do-ants-mine-gold/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "facts": [
+   [
+    "Hatchet Mountain is easy to pick out from Lake Megunticook, Beech Hill and the Camden Hills, which has made it a landmark for the whole area.",
+    "https://www.coastalmountains.org/preserves/hatchet-mountain-preserve/"
+   ],
+   [
+    "The small chestnut trees along the trail were planted on purpose. They're American chestnuts of a blight-resistant kind.",
+    "https://www.coastalmountains.org/preserves/hatchet-mountain-preserve/"
+   ],
+   [
+    "Some of the red oaks on the steep slopes have snapped-off crowns, damage left behind by ice storms.",
+    "https://www.coastalmountains.org/preserves/hatchet-mountain-preserve/"
+   ],
+   [
+    "Hope residents chipped in to help protect this 27-acre preserve in 2007, alongside a donation from the landowner.",
+    "https://www.coastalmountains.org/preserves/hatchet-mountain-preserve/"
+   ]
+  ],
+  "note": "Coastal Mountains Land Trust preserve page",
+  "batch": "me-r4"
  },
  {
   "i": 1132,
   "n": "Tip Toe Mountain",
   "t": "Vinalhaven",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A hunting tick practices \"questing\": it climbs a grass stem, hangs on with its back legs and waves its front ones at passersby.",
     "https://mdc.mo.gov/discover-nature/field-guide/ticks"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "facts": [
+   [
+    "The name Tip Toe Mountain comes from a story about the Wabanaki keeping a quiet watch from the summit on colonial boats passing below.",
+    "https://vinalhavenlandtrust.org/tip-toe-mountain-preserve"
+   ],
+   [
+    "The rock here formed in at least three separate rounds of volcanic activity, roughly 360 million years ago in the Devonian period.",
+    "https://vinalhavenlandtrust.org/tip-toe-mountain-preserve"
+   ],
+   [
+    "Tip Toe Mountain Road threads through the Gorge, a spot where a fault split the Earth's crust and conveniently left room for a road.",
+    "https://vinalhavenlandtrust.org/tip-toe-mountain-preserve"
+   ],
+   [
+    "Native people gathered stone from this shore to shape into points for arrows and spears.",
+    "https://vinalhavenlandtrust.org/tip-toe-mountain-preserve"
+   ],
+   [
+    "An 1858 map shows this land as a patchwork of forest and pasture. Today it's grown back into mature spruce and fir woods.",
+    "https://vinalhavenlandtrust.org/tip-toe-mountain-preserve"
+   ],
+   [
+    "In early fall, dozens and sometimes hundreds of hawks circle together on rising air above Big Tip Toe. Birders call a swirl like that a kettle.",
+    "https://vinalhavenlandtrust.org/tip-toe-mountain-preserve"
+   ]
+  ],
+  "note": "Vinalhaven Land Trust preserve page",
+  "batch": "me-r4"
  },
  {
   "i": 1134,
   "n": "Boy Scout Point Town Park",
   "t": "Vinalhaven",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The pileated woodpecker's rapid call sounds a little like maniacal laughter.",
     "https://mdc.mo.gov/discover-nature/field-guide/pileated-woodpecker"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "facts": [
+   [
+    "Boy Scout Point was given to Vinalhaven in 1976 on one condition: that it be used for the learning and play of the island's young people.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ],
+   [
+    "The same donor also brought most of the abandoned 30-acre Armbrust Hill granite quarry back to life, largely by her own hand, and gave that to the town too.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ]
+  ],
+  "note": "Vinalhaven Land Trust town parks page",
+  "batch": "me-r4"
  },
  {
   "i": 1135,
   "n": "Burnt Island",
   "t": "North Haven",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Bay of Fundy is just the right size for its water to slosh in step with the tides, like a kid pumping a swing.",
     "https://science.nasa.gov/earth/earth-observatory/massive-muddy-tides-in-the-bay-of-fundy-145784/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "facts": [
+   [
+    "Burnt Island is only an island part of the day. Around low tide you can walk to it, but at high water the route is gone.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "The remains of an old homestead and farm sit on Burnt Island's south shore.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "Burnt Island covers 74 acres and was given to the town in 2000.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "Being cut off from the rest of North Haven makes Burnt Island an especially good place to spot migrating birds.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ]
+  ],
+  "note": "North Haven Conservation Partners trail map PDF",
+  "batch": "me-r4"
  },
  {
   "i": 1137,
   "n": "North Shore Preserve",
   "t": "North Haven",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some very tiny midges beat their wings more than 1,000 times every second.",
     "https://www.uky.edu/Ag/Entomology/ythfacts/bugfun/trivia.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "facts": [
+   [
+    "The North Shore Preserve is the biggest piece of a long effort to protect Charlie Brown's Pond. Three-quarters of the land in that effort is now owned or managed by the conservation group.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "Its woods are a mix of spruce, oak, sugar maple and apple trees.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "Freshwater wetlands on the preserve feed Charlie Brown's Pond.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "The preserve was pieced together from several gifts of land, the first in 2007.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ]
+  ],
+  "note": "North Haven Conservation Partners trail map PDF",
+  "batch": "me-r4"
  },
  {
   "i": 1138,
   "n": "Peleg Thomas Farm Preserve",
   "t": "North Haven",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Leafcutter bees snip pieces out of leaves and use them to build little capsule rooms for their young.",
     "https://mdc.mo.gov/discover-nature/field-guide/leafcutter-bees"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "facts": [
+   [
+    "Southern Harbor House, North Haven's eldercare home, sits on three of the old Peleg Thomas Farm's 8.6 acres.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "The Dumplings, the little islands off this shore, are what separate Southern Harbor from the Fox Islands Thorofare.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ],
+   [
+    "The farm land was given in 2015 to two island groups at once: the conservation partners and a local housing nonprofit.",
+    "https://webgen1files1.revize.com/northhavenme/Document%20Center/Community/Maps/NHCP_Recreation_TrailMaps.pdf"
+   ]
+  ],
+  "note": "North Haven Conservation Partners trail map PDF",
+  "batch": "me-r4"
  },
  {
   "i": 1139,
@@ -11740,8 +12071,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1141,
@@ -11756,24 +12087,41 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1142,
   "n": "Starboard Rock Sanctuary",
   "t": "Vinalhaven",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The granite in many curling stones cooled from melted rock around 60 million years ago, just after the dinosaurs.",
     "https://www.nms.ac.uk/discover-catalogue/the-roaring-game-scotlands-curling-stone-island"
    ]
   ],
-  "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "facts": [
+   [
+    "A fire-spotting tower once stood on Starboard Rock, a sensible choice given its 180-degree view over Penobscot Bay.",
+    "https://vinalhavenlandtrust.org/starboard-rock-sanctuary"
+   ],
+   [
+    "Canada yew, a native evergreen shrub, grows here. It's hard to find almost anywhere else on Vinalhaven.",
+    "https://vinalhavenlandtrust.org/starboard-rock-sanctuary"
+   ],
+   [
+    "Starboard Rock squeezes seven different plant communities into just 18 acres.",
+    "https://vinalhavenlandtrust.org/starboard-rock-sanctuary"
+   ],
+   [
+    "Protection here began in 1989 with a conservation easement. The landowner later gave the whole rock to the land trust, and a summit bench honors him.",
+    "https://vinalhavenlandtrust.org/starboard-rock-sanctuary"
+   ]
+  ],
+  "note": "Vinalhaven Land Trust sanctuary page",
+  "batch": "me-r4"
  },
  {
   "i": 1146,
@@ -11788,8 +12136,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1147,
@@ -11804,8 +12152,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1148,
@@ -11820,8 +12168,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1152,
@@ -11836,8 +12184,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (proxy refused fetches)",
-  "batch": "me-17"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1153,
@@ -11852,8 +12200,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1155,
@@ -12041,8 +12389,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1161,
@@ -12057,8 +12405,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1162,
@@ -12073,8 +12421,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1163,
@@ -12089,8 +12437,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1164,
@@ -12105,8 +12453,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1165,
@@ -12121,8 +12469,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1167,
@@ -12137,8 +12485,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1168,
@@ -12153,8 +12501,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1169,
@@ -12169,8 +12517,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1170,
@@ -12185,8 +12533,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1171,
@@ -12201,8 +12549,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: shared web-fetch budget ran out (coastalrivers/midcoastconservancy hosts blocked for curl); current fact is generic, redo",
-  "batch": "me-18"
+  "note": "not researched: limit",
+  "batch": "me-r4"
  },
  {
   "i": 1172,
