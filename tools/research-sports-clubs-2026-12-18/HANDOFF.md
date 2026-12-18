@@ -20,7 +20,7 @@ Rules followed (RULES.md is the brief each researcher used): organizations only,
 
 ## Steps (one PC session; Sonnet is fine for 2–6, Opus for step 1)
 
-1. **Quick check.** Read each new record once against its `src` pages. 27 records carry `f` flag `verify` (thin pages or no 2026 dates). Keep `verify` where the page still shows no current season. Drop anything that has closed or turned out to be school-run. Record names stay as they are unless the page names the organization differently.
+1. **Quick check.** Read each new record once against its `src` pages. 28 records carry `f` flag `verify` (thin pages or no 2026 dates). Keep `verify` where the page still shows no current season. Drop anything that has closed or turned out to be school-run. Record names stay as they are unless the page names the organization differently.
 2. **Pins (required).** Every new record has `ll: null` and an `addr` from the organization's own site. Geocode with `node tools/food-geo.js <in.json> <out.json>` (it reads `addr`).
    - Records with `_approx: true` (no fixed venue: leagues at town fields, councils, 4-H offices, rec departments with programs at several sites) take the best-supported pin for the named field, office or rec center and get `pa:1`, per the owner's Dec 15 pin rule for iffy pins.
    - A few `addr` values are only a town ("Camrose, AB", "Red Deer, AB", "Vernon, NJ"): pin the named field or office from the record's own `pk`/`hs` if one is named; otherwise use the town center with `pa:1`, or hold it and list it in your report.
@@ -45,3 +45,19 @@ held/*.md lists, per region, every organization found but held (stale site, page
 
 Add this row to tools/gaps-log.md:
 `| Dec 18 | Sports & clubs tab thin outside Greater Portland | The tab started from places already listed; leagues, rec departments and studios weren't a listing kind before Dec 17 | Region-by-region research of town rec, leagues, studios and clubs from their own sites; held lists carry the rest into batch 2 |`
+
+## Round 2 (Maine only, added Dec 18 after batch 1)
+
+Files: maine-round2-places.json (20 new) and maine-round2-tags.json (10 tags), plus held/me-south2-held.md, held/me-central2-held.md, held/me-northeast2-held.md. Apply them with the same steps as batch 1 (same fields, `addr` for pins, `_approx` for `pa:1`).
+
+**Already covered, so skip these in any new research:**
+- New listings in Auburn, Bangor, Biddeford, Blue Hill, Eliot, Farmington, Gray (with New Gloucester and Raymond Little League), Kittery, Lewiston, Lincoln, Madawaska, Orono, Paris (Oxford County 4-H), Saco, Skowhegan, Standish, Waterboro and Westbrook. Kinds: town rec departments (Kittery, Eliot, Waterboro, Farmington, Skowhegan, Lewiston, Lincoln, Madawaska), Franklin and Oxford County 4-H, Boys & Girls Club (Auburn-Lewiston), Katahdin Area Council scouting, Children's Dyslexia Center of Bangor, Kollegewidgwok sailing, three Biddeford-Saco dance studios, a Westbrook karate school, Schoolhouse Arts Center.
+- Tags checked: Titcomb Mountain, Black Mountain of Maine, Camden Snow Bowl, Lost Valley, The Pitch, Heartwood Regional Theater, Robinson Ballet, Fort Kent Outdoor Center, Lonesome Pine Trails, Hackmatack Playhouse. Checked and NOT tagged (no regular youth classes or no current dates): Merrymeeting Arts Center, Maine State Music Theatre, Theater at Monmouth, Johnson Hall, Waterville Creates, Quarry Road, Quoggy Jo, Big Moose.
+
+**One merge:** "Lewiston Recreation (youth programs)" in round 2 covers the batch 1 record "Lewiston Recreation Jr. Blue Devils Youth Basketball". Add only the round 2 record and drop the batch 1 one from maine-places.json.
+
+**Overlap to keep:** the new Farmington and Skowhegan rec listings sit beside the existing single-program listings "Farmington Community Center (Homeschool Gym)" and "Skowhegan Community Center (Homeschool Meet & Greet)". They cover different things, so keep both unless check.js objects.
+
+**Still not reached anywhere (start here):** Little Leagues (most sites stale or unreadable), youth hockey and lacrosse, music schools, STEM/coding, chess, Washington County, Greenville, Milo, Millinocket, Newport, Dover-Foxcroft, Calais, Buxton, Hollis, Berwicks; North Jersey and Alberta gaps as listed in batch 1's held files.
+
+Totals with round 2: Maine 75 new (one to drop in the merge, so 74), 29 tags; North Jersey 32 new, 3 tags; Alberta 18 new, 5 tags.
