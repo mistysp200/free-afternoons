@@ -10,16 +10,16 @@ The owner asked for kayak/canoe rentals like the Brunswick and Freeport ones (Se
 Awesome Adventures, L.L.Bean Flying Point Paddling Center) and for ferries. Maine had a few paddling shops and no ferries;
 North Jersey had neither; Alberta had a handful of rentals and one cable ferry (Bleriot).
 
-## What this pass adds: 58 places and fixes to 27 listed places
+## What this pass adds: 57 places and fixes to 27 listed places
 
 | Region | Places | Pinned from a page | Needs a pin (PC) | Fixes (fields) on listed places |
 |---|---|---|---|---|
 | Maine | 35 | 16 | 19 | 27 fields on 17 places |
 | North Jersey | 16 | 8 | 8 | 2 fields on 2 places |
-| Central Alberta | 7 | 4 | 3 | 10 fields on 8 places |
+| Central Alberta | 6 | 4 | 2 | 10 fields on 8 places |
 
 By kind (`_kind`): Maine ferries 17, rentals 10, guided tours 5, lesson 1, free/cheap gear lending 2. North Jersey rentals 9,
-ferries 5, free kayaking 2. Alberta rentals 3, cable ferries 2, big-canoe tour 1, kids' paddle camp 1. `counts.json` has the
+ferries 5, free kayaking 2. Alberta rentals 2, cable ferries 2, big-canoe tour 1, kids' paddle camp 1. `counts.json` has the
 exact numbers. "Paddle Maine" is not a separate business: it is Seaspray's own brand (Seaspray's site lists it under Locations),
 so it became fixes to the live Seaspray record, not a new place.
 
@@ -40,8 +40,7 @@ Research-only fields: `_pinsrc`, `_how`, `_approx`, `_approx_ok`, `_pinnote`, `_
 
 1. Pedal-boat and rowboat rentals (Verona Park Boat Rentals, Essex County Paddle Boat House at South Mountain, Warinanco
    Park Boathouse Pedal Boats): add.
-2. Lake Louise canoe rentals: add, and say plainly how expensive it is ($180 an hour). The tip already does. The site has
-   no other Lake Louise listing; if one turns up on the PC (STILL-HELD.md), put the same price note there too.
+2. Lake Louise canoe rentals: leave it off (owner, Dec 18). Removed from reddeer-places.json; do not add it.
 3. Squirrel Island "Novelty" mailboat: add, as a ride out and back.
 4. Alberta cable ferries: list with a caveat, no Free tag. Crowfoot and Finnegan carry the caveat in `ct` and no kc/ac;
    `reddeer-fixes.json` gives the live Bleriot Ferry the same `ct` and removes its kc 0 / ac 0 (set-field with v null).
@@ -55,7 +54,7 @@ Research-only fields: `_pinsrc`, `_how`, `_approx`, `_approx_ok`, `_pinnote`, `_
    park record already names the rental); Casco Bay Lines records vs any live Peaks Island or Fifth Maine Museum record
    (keep: the ferry is the outing). If add-places throws "dupe NAME", drop the newer record.
 3. **Add places.** `node tools/add-places.js <places file> <region>-places.json` per site (all of them).
-4. **Pins for the 30 needpin records.** Run `node tools/pin-audit.js <site>` and `node tools/apply-pins.js` (OpenStreetMap
+4. **Pins for the 29 needpin records.** Run `node tools/pin-audit.js <site>` and `node tools/apply-pins.js` (OpenStreetMap
    features first, then `_addr`). Shops, outfitters and ferry terminals need an exact pin at the shop, launch or terminal
    lot: no approximate pins for these. Only `_approx_ok` records (public launches: New Gloucester library boats at the
    Fairgrounds) may take a plausible best-guess pin with `pa:1`. Anything that can't be placed stays off the live site and
@@ -98,7 +97,7 @@ Research-only fields: `_pinsrc`, `_how`, `_approx`, `_approx_ok`, `_pinnote`, `_
 - North Jersey: Seastreak (about 45 miles, over an hour's drive), NYC Ferry (no NJ landings), Kittatinny Canoes (no ages or
   prices), Laurel Hill (rentals on hold in 2026). Newburgh-Beacon ferry is buses only until the Beacon landing is repaired.
   NJ state parks (Spruce Run, Round Valley, Swartswood, Hopatcong): park pages came back empty; no official rental found.
-- Alberta: Hawrelak Park boathouse (reopened with rentals; operator site shows no prices or ages), The Paddle Station
+- Alberta: Lake Louise canoe rentals (owner said leave it off), Hawrelak Park boathouse (reopened with rentals; operator site shows no prices or ages), The Paddle Station
   (Calgary; no season), Kananaskis Boathouse (no kid policy, prices in an image), Canmore Raft Tours and other raft floats,
   Sun Sport (Sylvan Lake; mostly motorboats), Wabamun Marina (2023 prices), KAYAKOMAT kiosks (shown unavailable).
 - Not reached (search limit): Isles of Shoals, small Maine water taxis, Jackman/Moose River, The Birches (Rockwood),
