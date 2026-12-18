@@ -30,7 +30,7 @@ Research only. Nothing in nnj/, reddeer/ or the help data was changed on this br
    - Tourism Red Deer and Experience Sylvan Lake feeds are leads only (aggregators): every event still needs the host's own page.
 5. New scanner type worth building: **WebTrac** (Morris County Park Commission and Somerset County Parks registration). The public calendar on morrisparks.net shows December only, but WebTrac already lists January to March programs. URL patterns are in nnj-parks-notes.md. This is the richest NJ family source.
 6. Re-run `node tools/events-scan.js nnj` and `node tools/events-scan.js reddeer` now: most January library calendars have posted since the last scan.
-7. Free help page: add the entries in food-help.json to tools/help-data/{me,nj,ab}.json (drop the research-only `schedule` field; `d` and `who` are the page text). 12 entries: Maine 5, North Jersey 5, Alberta 2. No YMCA veggie van was found in any region. City Green's Veggie Mobile (Clifton) is discounted produce with SNAP/WIC doubled, not free; keep or drop by the Free help page's rule. CUMAC and PSS Journey post monthly stops and need a monthly recheck.
+7. Free help page: add the entries in food-help.json to tools/help-data/{me,nj,ab}.json (drop the research-only `schedule` field; `d` and `who` are the page text). 11 entries: Maine 5, North Jersey 4, Alberta 2. No YMCA veggie van was found in any region. City Green's Veggie Mobile (Clifton) was removed on the owner's word ("Leave it off"): it sells discounted produce rather than giving free help. Do not add it. CUMAC and PSS Journey post monthly stops and need a monthly recheck.
 8. `node tools/check.js`; publish only on All clear.
 
 ## Alberta next (still thin after this branch)
