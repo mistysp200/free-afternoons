@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MdK3iiyvFhsHX1CzjAC96jDma6gczuuy4cOD2s/M1x8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hw6cmRnrD/4vI2bbk0PKnv4TP7WOoThxnLvbMxA8idI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2c7300abe8">
 <title>Free Afternoons</title>
@@ -1198,8 +1198,10 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 /* cards: hairline, soft lift, quieter labels */
 .list{gap:12px}
 .card{border-color:var(--hair);border-radius:14px;box-shadow:var(--sh1)}
-@media(hover:hover){.card:not(:has(.chead[aria-expanded=true])):hover{border-color:var(--hair2);box-shadow:var(--sh2)}}
-.card:has(.chead[aria-expanded=true]){box-shadow:var(--sh2)}
+/* hover: a clear but quiet lift, readable in light and dark (site-color edge, faint tint, shadow) */
+@media(hover:hover){.card:not(:has(.chead[aria-expanded=true])):hover{border-color:color-mix(in srgb,var(--sea2) 55%,var(--card));background:color-mix(in srgb,var(--sea2) 4%,var(--card));box-shadow:var(--sh2),0 0 0 1px color-mix(in srgb,var(--sea2) 18%,transparent)}}
+/* open: an unmistakable 2px edge in the site color (a ring, so nothing shifts) */
+.card:has(.chead[aria-expanded=true]){border-color:var(--sea2);box-shadow:0 0 0 1px var(--sea2),var(--sh2)}
 .chead{padding:14px 16px 6px}
 .card.fr .chead{padding-top:30px}
 .tags,.tstrip{padding-left:16px;padding-right:16px}
@@ -1241,6 +1243,8 @@ dialog form>p,dialog form>h3{margin-top:0;margin-bottom:0}
 dialog form{padding:20px}
 
 /* phones: hold the day row's full height from the first paint, so the heading never jumps when the cards and weather arrive */
+/* narrow phones: "Free Afternoons" stays on one line */
+@media(max-width:372px){.bn{white-space:nowrap;line-height:1.05}.bn .w1,.bn .w2{display:inline}}
 @media(max-width:600px){.hero .days{min-height:105px}.hero .dayswrap{min-height:115px}}
 /* and a same-size stand-in for the cover's Homeschool Resources link, which the script adds a moment later */
 .hsres{visibility:hidden;pointer-events:none}.hspill:not(.hsres)+.hsres{display:none}
@@ -2294,7 +2298,7 @@ function cardHTML({p,st}){
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=savedOf(p);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
-  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">See hours, parking &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 /* the star: tap ☆ to save to Want to go; tap a saved ★ or pink outline for a small menu (Want to go, Favorite, Remove) */
 /* a favorite is a little pink outline of the region (the builds swap in each region's shape) */
 const FAVSHAPE="M6.1 23.0L5.2 21.6L4.7 11.8L6.3 11.1L6.0 10.7L7.2 9.6L8.6 4.8L11.3 1.0L12.0 1.2L12.0 2.1L12.5 2.4L14.8 1.5L16.4 3.0L16.3 9.9L17.6 10.3L17.5 11.9L18.0 12.7L18.6 12.5L19.3 14.3L18.5 15.1L18.1 14.8L17.7 15.3L17.2 15.2L17.2 15.6L16.5 15.6L15.5 16.7L15.2 15.9L14.9 15.9L15.0 16.7L14.2 17.0L14.0 16.4L13.6 16.7L12.7 16.7L12.7 16.0L12.2 16.2L11.9 18.1L11.2 18.7L10.5 18.5L9.2 19.7L8.6 19.6L8.5 19.0L7.7 19.9L7.9 20.5L7.3 20.6Z";

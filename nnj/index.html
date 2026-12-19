@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2jGEXomeJqvsu9Ef6/KfC6WVkpfKJDQ9ZJ+zBISpdfw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lBI/76rWlpPPzIT+DA68LMnsUt+GMyGvVZZusqLRMxc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="be8429b2ff">
 <title>Free Afternoons · North Jersey</title>
@@ -1199,8 +1199,10 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 /* cards: hairline, soft lift, quieter labels */
 .list{gap:12px}
 .card{border-color:var(--hair);border-radius:14px;box-shadow:var(--sh1)}
-@media(hover:hover){.card:not(:has(.chead[aria-expanded=true])):hover{border-color:var(--hair2);box-shadow:var(--sh2)}}
-.card:has(.chead[aria-expanded=true]){box-shadow:var(--sh2)}
+/* hover: a clear but quiet lift, readable in light and dark (site-color edge, faint tint, shadow) */
+@media(hover:hover){.card:not(:has(.chead[aria-expanded=true])):hover{border-color:color-mix(in srgb,var(--sea2) 55%,var(--card));background:color-mix(in srgb,var(--sea2) 4%,var(--card));box-shadow:var(--sh2),0 0 0 1px color-mix(in srgb,var(--sea2) 18%,transparent)}}
+/* open: an unmistakable 2px edge in the site color (a ring, so nothing shifts) */
+.card:has(.chead[aria-expanded=true]){border-color:var(--sea2);box-shadow:0 0 0 1px var(--sea2),var(--sh2)}
 .chead{padding:14px 16px 6px}
 .card.fr .chead{padding-top:30px}
 .tags,.tstrip{padding-left:16px;padding-right:16px}
@@ -1242,6 +1244,8 @@ dialog form>p,dialog form>h3{margin-top:0;margin-bottom:0}
 dialog form{padding:20px}
 
 /* phones: hold the day row's full height from the first paint, so the heading never jumps when the cards and weather arrive */
+/* narrow phones: "Free Afternoons" stays on one line */
+@media(max-width:372px){.bn{white-space:nowrap;line-height:1.05}.bn .w1,.bn .w2{display:inline}}
 @media(max-width:600px){.hero .days{min-height:105px}.hero .dayswrap{min-height:115px}}
 /* and a same-size stand-in for the cover's Homeschool Resources link, which the script adds a moment later */
 .hsres{visibility:hidden;pointer-events:none}.hspill:not(.hsres)+.hsres{display:none}
@@ -2284,7 +2288,7 @@ function cardHTML({p,st}){
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=savedOf(p);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
-  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">Details &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}">${fr?`<span class="ftag${fr==="FREE"?"":" kf"}" aria-hidden="true">${fr}</span>`:""}<button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">See hours, parking &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 /* the star: tap ☆ to save to Want to go; tap a saved ★ or pink outline for a small menu (Want to go, Favorite, Remove) */
 /* a favorite is a little pink outline of the region (the builds swap in each region's shape) */
 const FAVSHAPE="M15.5 3.0L17.9 4.4L17.0 7.1L15.9 7.7L15.2 9.1L17.2 9.8L17.3 10.9L16.5 15.9L14.3 19.6L12.8 20.7L11.6 23.0L10.9 21.5L8.8 20.7L6.3 18.7L6.1 17.1L7.2 15.5L9.1 14.7L9.2 14.0L11.4 12.5L11.7 11.6L9.7 9.8L9.6 8.6L8.7 8.3L8.6 7.2L9.7 5.6L9.1 4.6L10.9 2.7L11.3 1.7L12.3 1.0Z";
