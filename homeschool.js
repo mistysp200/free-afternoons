@@ -2,18 +2,21 @@
    #homeschool=law, =advice, =groups, =resources). index.html draws it; this file holds only the words and sources.
    Facts come only from official sources (maine.gov, legislature.maine.gov, or the organization's own site), with a
    source on every answer or item. Research: tools/research-homeschool-2026-12-15/ (content.md).
-   Markup in text: **bold**, [label](https://…). Listed place names become links to their cards by themselves.
+   Markup in text: **bold**, [label](https://…), and links within the page: [label](#law:4) opens that tab at that spot
+   (start:N or start:key = FAQ item, law:N = section, advice:N = card, resources:N = heading, resources:meetups; FAQ items take an optional key as a 4th field). Listed place names become links to their cards by themselves.
    The Groups tab is drawn from places.js (listings with a `gp` field), not from here.
    A region without this file has no Homeschool button; the Alberta and North Jersey builds drop the tag. */
 window.HSR = {
   title: "Homeschool Resources",
   intro: "Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.",
-  foot: "This page explains Maine's rules in plain words. It isn't legal advice. For a question about your own situation, see the Advice tab.",
+  foot: "This page explains Maine's rules in plain words. It isn't legal advice. For a question about your own situation, see the [Advice tab](#advice).",
   S: {
     REQ: "https://www.maine.gov/doe/schools/schoolops/homeinstruction/requirements",
     HI: "https://www.maine.gov/doe/schools/schoolops/homeinstruction",
     A: "https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html",
     B: "https://legislature.maine.gov/statutes/20-A/title20-Asec5021.html",
+    IMM: "https://legislature.maine.gov/statutes/20-A/title20-Asec6355.html",
+    CDCFAQ: "https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/Immunization%20Requirements%20for%20School%20Children%20FAQ%20Updated%207-13-2026.pdf",
     EC: "https://www.maine.gov/doe/learning/highered/earlycollege/eligibility",
     HOME: "https://www.homeschoolersofmaine.org/",
     HS: "https://www.homeschoolersofmaine.org/start-homeschooling/high-school-and-beyond/",
@@ -25,20 +28,21 @@ window.HSR = {
   faq: [
     ["Is homeschooling legal in Maine?", "Yes. Maine law calls it home instruction, and it's one of the recognized alternatives to attending public school.", ["A"]],
     ["Which kids does the law cover?", "Children from age 6 until their 17th birthday. A 5-year-old has to attend only if enrolled in public school and not withdrawn, so a 5-year-old who isn't enrolled needs no paperwork.", ["A"]],
-    ["How do I start?", "Send a notice of intent within 10 calendar days of starting home instruction, or by September 1 if you start in the fall. File online through the Maine DOE's Home Instruction Portal, or on paper to your local superintendent's office.", ["REQ"]],
+    ["How do I start?", "Send a notice of intent within 10 calendar days of starting home instruction, or by September 1 if you start in the fall. File online through the Maine DOE's [Home Instruction Portal](https://www.maine.gov/doe/schools/schoolops/homeinstruction/requirements), or on paper to your local superintendent's office.", ["REQ"]],
     ["What goes in the notice?", "Your name, signature and address, your child's name and age, the start date, and your promise of at least 175 days of instruction a year and an annual assessment.", ["REQ", "A"]],
     ["Do I need a teaching degree or certificate?", "No. The law lists what the notice must include, and a teaching credential isn't on the list.", ["A"]],
     ["What subjects do I have to cover?", "English and language arts, math, science, social studies, physical education, health, library skills and fine arts. Maine studies once between grades 6 and 12, and computer proficiency shown once between grades 7 and 12. You choose how to teach them.", ["REQ", "A"]],
     ["Who picks the curriculum? Does the state pay for it?", "You do, and no. The DOE says parents choose the curriculum and take full responsibility for their child's education, and that home instruction is funded by the parent.", ["HI"]],
-    ["Is there testing?", "Not in your first year homeschooling in Maine. Each year after that, you choose one of five ways to show progress and send the result with your September 1 letter. The law tab lists all five.", ["REQ"]],
-    ["Can my child still take a class or play a sport at our public school?", "Yes. Apply in writing (to the superintendent for a class, to the principal for an activity), and your child follows the same rules and eligibility standards as enrolled students. The law says approval may not be unreasonably withheld.", ["B"]],
+    ["Is there testing?", "Not in your first year homeschooling in Maine. Each year after that, you choose one of five ways to show progress and send the result with your September 1 letter. [The law](#law:4) lists all five.", ["REQ"]],
+    ["Can my child still take a class or play a sport at our public school?", "Yes. Apply in writing (to the superintendent for a class, to the principal for an activity), and your child follows the same rules and eligibility standards as enrolled students. The law says approval may not be unreasonably withheld. More in [The law, section 6](#law:6).", ["B"]],
+    ["What vaccination records does the school need?", "For sports and other extracurricular activities, the same immunization records (and physical exam) as enrolled students. Maine allows only medical exemptions, signed by a doctor, nurse practitioner or physician associate. For a class on its own, check with your school.", ["B", "CDCFAQ", "IMM"], "vaccines"],
     ["What about special education?", "Homeschooled students are eligible for special education services under state and federal rules. Start with your local school district's special education office.", ["B"]],
-    ["Can my teen take college classes?", "Yes. Homeschooled Maine high schoolers who filed a notice of intent are eligible for the state's Aspirations program, which covers tuition for college courses at Maine community colleges and University of Maine campuses.", ["EC"]],
-    ["Is an online public school the same as homeschooling?", "No. Maine Connections Academy, for example, is a virtual public charter school, and its own FAQ says it is not homeschooling.", ["https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs"]],
-    ["Who gives the high school diploma?", "Maine has no state homeschool diploma. Homeschoolers of Maine explains that parents decide when high school is finished and issue the diploma and transcript themselves.", ["HS"]],
+    ["Can my teen take college classes?", "Yes. Homeschooled Maine high schoolers who filed a notice of intent are eligible for the state's [Aspirations program](https://www.maine.gov/doe/learning/highered/earlycollege/eligibility), which covers tuition for college courses at Maine community colleges and University of Maine campuses.", ["EC"]],
+    ["Is an online public school the same as homeschooling?", "No. [Maine Connections Academy](https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs), for example, is a virtual public charter school, and its own FAQ says it is not homeschooling.", ["https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs"]],
+    ["Who gives the high school diploma?", "Maine has no state homeschool diploma. [Homeschoolers of Maine](https://www.homeschoolersofmaine.org/start-homeschooling/high-school-and-beyond/) explains that parents decide when high school is finished and issue the diploma and transcript themselves.", ["HS"]],
     ["What if we go back to school later?", "A school-age child who stops home instruction has to enroll in a public school or another approved alternative. The school decides grade placement, and in high school the principal decides how earlier work counts.", ["A"]],
     ["What records should I keep?", "Copies of everything you file, until home instruction ends. The state can ask to see them. What you file is confidential.", ["A"]],
-    ["Where do I find other homeschool families?", "See the Groups tab, and the library homeschool meetups on the Resources tab.", []]
+    ["Where do I find other homeschool families?", "See the [Groups tab](#groups), and the [library homeschool meetups](#resources:meetups) on the Resources tab.", []]
   ],
 
   /* The law */
@@ -63,12 +67,12 @@ window.HSR = {
     { h: "Public school classes, activities and sports", p: ["Under Maine law, homeschooled students can:"], ul: [
         "**Take individual classes** at their local public school, with the superintendent's written approval. They follow class rules, do the assignments and tests, and earn credit on the same standards as everyone else. They can ride existing school buses.",
         "**Audit a course,** with written approval.",
-        "**Join co-curricular activities** (approved by the principal) and **try out for extracurriculars,** including sports, meeting the same physicals, insurance, age and academic standards as other students.",
+        "**Join co-curricular activities** (approved by the principal) and **try out for extracurriculars,** including sports, meeting the same physicals, immunization records, insurance, age and academic standards as other students ([what the school needs](#start:vaccines)).",
         "**Use school facilities, textbooks and library books,** when it doesn't disrupt the school and relates to their studies.",
         "**Get special education services** they're eligible for."], s: ["B"] },
     { h: "High school, diplomas and college", ul: [
-        "There are no state graduation or credit requirements for homeschoolers, and parents issue the diploma and transcript, as Homeschoolers of Maine explains.",
-        "**College courses:** homeschooled high schoolers can use the Aspirations program for tuition-free college courses: up to 12 credits a year at the community colleges, and 18 tuition-free credits in total at the University of Maine starting with the Class of 2027."], s: ["HS", "EC", "https://mccs.me.edu/our-programs/early-college-programs-courses/course-college/free-reduced-tuition-eligibility", "https://umaine.edu/earlycollege/faq/"] },
+        "There are no state graduation or credit requirements for homeschoolers, and parents issue the diploma and transcript, as [Homeschoolers of Maine](https://www.homeschoolersofmaine.org/start-homeschooling/high-school-and-beyond/) explains.",
+        "**College courses:** homeschooled high schoolers can use the [Aspirations program](https://www.maine.gov/doe/learning/highered/earlycollege/eligibility) for tuition-free college courses: up to 12 credits a year at the community colleges, and 18 tuition-free credits in total at the University of Maine starting with the Class of 2027."], s: ["HS", "EC", "https://mccs.me.edu/our-programs/early-college-programs-courses/course-college/free-reduced-tuition-eligibility", "https://umaine.edu/earlycollege/faq/"] },
     { h: "Records and privacy", p: ["Keep copies of what you file until home instruction ends. What you file is confidential under state and federal privacy law."], s: ["A"] }
   ],
   lawLinks: [
@@ -80,25 +84,25 @@ window.HSR = {
   /* Advice: one card per source of help */
   adviceLead: "Maine has no state homeschool advisor. The DOE answers questions about filing, and what and how to teach is up to you. These are the people who can help with the rest.",
   advice: [
-    { h: "Maine Department of Education", f: "Questions about the notice of intent, the Home Instruction Portal and annual filing.", how: "Email the DOE's School Enrollment Representative at [SchoolQuestions.DOE@maine.gov](mailto:SchoolQuestions.DOE@maine.gov).", s: ["HI"] },
-    { h: "Your local superintendent's office", f: "Paper notices, assessments arranged with the district (choices 2 and 5), and applying for public school classes, activities or sports.", how: "Your town office or district website lists the superintendent's office.", s: ["REQ", "B"] },
+    { h: "Maine Department of Education", w: "HI", f: "Questions about the notice of intent, the [Home Instruction Portal](https://www.maine.gov/doe/schools/schoolops/homeinstruction/requirements) and annual filing.", how: "Email the DOE's School Enrollment Representative at [SchoolQuestions.DOE@maine.gov](mailto:SchoolQuestions.DOE@maine.gov).", s: ["HI"] },
+    { h: "Your local superintendent's office", f: "Paper notices, assessments arranged with the district ([choices 2 and 5](#law:4)), and applying for [public school classes, activities or sports](#law:6).", how: "Your town office or district website lists the superintendent's office.", s: ["REQ", "B"] },
     { h: "Your district's special education office", f: "Evaluations and special education services.", how: "Ask the superintendent's office to connect you.", s: ["B"] },
-    { h: "Homeschoolers of Maine (HOME)", f: "The statewide homeschool organization.", ul: [
+    { h: "Homeschoolers of Maine (HOME)", w: "HOME", f: "The statewide homeschool organization.", ul: [
         "Regional representatives in six regions covering all 16 counties, a first point of contact for new families.",
-        "Portfolio reviews by Maine-certified teachers (one of the five assessment choices), by mail, in groups or online.",
+        "[Portfolio reviews](https://www.homeschoolersofmaine.org/events-services/home-portfolio-evaluations/) by Maine-certified teachers ([one of the five assessment choices](#law:4)), by mail, in groups or online.",
         "Plain-language law pages, and an annual convention (next: March 18–20, 2027, at the Samoset Resort in Rockport).",
         "Paid membership; some services are for members."],
       how: "Call [207-763-2880](tel:+12077632880), or write to PO Box 159, Camden, ME 04843.",
       s: ["HOME", "https://www.homeschoolersofmaine.org/find-support/home-regional-contacts/", "PORT", "https://www.homeschoolersofmaine.org/events-services/annual-convention/"],
       xt: ["2027-03-20", "Plain-language law pages, and an annual convention (next: March 18–20, 2027, at the Samoset Resort in Rockport).", "Plain-language law pages, and an annual convention each spring."] },
-    { h: "A Maine-certified teacher", f: "The yearly progress review (assessment choice 3).", how: "Any person with a current Maine teacher's certificate can do it.", s: ["REQ"] },
+    { h: "A Maine-certified teacher", f: "The yearly progress review ([assessment choice 3](#law:4)).", how: "Any person with a current Maine teacher's certificate can do it.", s: ["REQ"] },
     { h: "A lawyer", f: "A legal question about your own family's situation.", how: "The Legislature's statute pages don't give legal advice; a Maine attorney can.", s: ["B"] },
-    { h: "Other homeschool families", f: "Everything else.", how: "See the Groups tab, and the library homeschool meetups on the Resources tab.", s: [] }
+    { h: "Other homeschool families", f: "Everything else.", how: "See the [Groups tab](#groups), and the [library homeschool meetups](#resources:meetups) on the Resources tab.", s: [] }
   ],
 
   /* Groups (cards come from places.js listings with gp) */
   groupsLead: "Co-ops, nature groups and learning communities around Maine, with the plain facts. Each group sets its own rules, so ask before you go.",
-  groupsEnd: "Don't see your area? Many local homeschool groups run on Facebook, and Homeschoolers of Maine's regional representatives can point you to families nearby.",
+  groupsEnd: "Don't see your area? Many local homeschool groups run on Facebook, and [Homeschoolers of Maine's regional representatives](https://www.homeschoolersofmaine.org/find-support/home-regional-contacts/) can point you to families nearby.",
   fbPlace: "Homeschool Facebook groups around Maine",
   kinds: { "co-op": "Co-ops", "nature group": "Nature groups", "learning center": "Learning centers", "enrichment program": "Enrichment", "4-H club": "4-H" },
   areas: [["Southern", "York Cumberland"], ["Midcoast", "Sagadahoc Lincoln Knox Waldo"], ["Central", "Kennebec Androscoggin Somerset"], ["Western", "Oxford Franklin"], ["Downeast", "Hancock Washington"], ["North", "Penobscot Piscataquis Aroostook"]],
@@ -107,31 +111,31 @@ window.HSR = {
   resLead: "The extras that make homeschooling in Maine easier, most of them free.",
   res: [
     { h: "Your library card", items: [
-        ["MaineCat and interlibrary loan", "Request books from about 100 Maine libraries through your own.", ["https://www.maineinfonet.org/mainecat/about/", "https://maine.gov/msl/libs/resource_sharing"]],
-        ["Digital Maine Library", "Online magazines, newspapers and reference databases, free for Maine residents.", ["https://library.digitalmaine.org", "https://maine.gov/msl/digitalmainelibrary"]],
-        ["Download Library (cloudLibrary)", "E-books and audiobooks shared by Maine libraries.", ["https://www.maine.gov/msl/topics/index.shtml"]],
+        ["[MaineCat](https://www.maineinfonet.org/mainecat/about/) and interlibrary loan", "Request books from about 100 Maine libraries through your own.", ["https://www.maineinfonet.org/mainecat/about/", "https://maine.gov/msl/libs/resource_sharing"]],
+        ["[Digital Maine Library](https://library.digitalmaine.org)", "Online magazines, newspapers and reference databases, free for Maine residents.", ["https://library.digitalmaine.org", "https://maine.gov/msl/digitalmainelibrary"]],
+        ["[Download Library](https://www.maine.gov/msl/topics/index.shtml) (cloudLibrary)", "E-books and audiobooks shared by Maine libraries.", ["https://www.maine.gov/msl/topics/index.shtml"]],
         ["Borrow at other libraries", "Cardholders at participating libraries can borrow in person at other participating ones.", ["https://www.maine.gov/msl/libs/reciprocal_borrowing/patron_faqs.shtml"]],
         ["Museum and state park passes", "Many libraries lend them free; ask yours. Here, the Family deals filter shows places with library passes.", ["https://curtislibrary.com/?p=72498"]]] },
     { h: "State parks", items: [
         ["Fees and passes", "Annual pass $105 per vehicle or $55 per person. Resident day fees are $2–$6 for adults, $1 for ages 5–11, and free under 5.", ["https://www.maine.gov/DACF/parks/park_passes_fees_rules/park_day_use_fees.shtml"]],
-        ["Library Card Free Day", "Each September, Maine library cardholders get in free at participating parks.", ["https://www.maine.gov/msl/libs/documents/State_Parks_Library_Free_Day_09-19-26_Press_Release.pdf"]],
+        ["[Library Card Free Day](https://www.maine.gov/msl/libs/documents/State_Parks_Library_Free_Day_09-19-26_Press_Release.pdf)", "Each September, Maine library cardholders get in free at participating parks.", ["https://www.maine.gov/msl/libs/documents/State_Parks_Library_Free_Day_09-19-26_Press_Release.pdf"]],
         ["Ranger programs for groups", "Parks offer programs on request; contact the park manager ahead.", ["https://www.maine.gov/DACF/parks/discover_history_explore_nature/nature_exploration/teacher_resources.shtml"]],
-        ["Kids' activities", "Park Passport, a geocaching GeoTour, activity pages and Nature Notes.", ["https://www.maine.gov/dacf/parks/discover_history_explore_nature/nature_exploration/kids.shtml"]]] },
+        ["Kids' activities", "[Park Passport, a geocaching GeoTour](https://www.maine.gov/dacf/parks/discover_history_explore_nature/nature_exploration/kids.shtml), activity pages and Nature Notes.", ["https://www.maine.gov/dacf/parks/discover_history_explore_nature/nature_exploration/kids.shtml"]]] },
     { h: "Museums", items: [
-        ["Maine State Museum", "Free gallery programs and tours for homeschool groups of up to 15 people.", ["https://mainestatemuseum.org/learn/home-schools/"]],
-        ["Museums for All", "$5 or less per person, for up to four people, with a SNAP EBT card at participating museums.", ["https://museums4all.org/for-visitors/"]]] },
+        ["[Maine State Museum](https://mainestatemuseum.org/learn/home-schools/)", "Free gallery programs and tours for homeschool groups of up to 15 people.", ["https://mainestatemuseum.org/learn/home-schools/"]],
+        ["[Museums for All](https://museums4all.org/for-visitors/)", "$5 or less per person, for up to four people, with a SNAP EBT card at participating museums.", ["https://museums4all.org/for-visitors/"]]] },
     { h: "Planning and lessons", items: [
-        ["Maine Learning Results", "The state's standards by subject and grade, handy for planning what to cover.", ["https://www.maine.gov/doe/learning/content"]],
-        ["Maine Memory Network lessons", "Maine history lessons built on primary sources, grades 3 and up, from the Maine Historical Society. Useful for Maine studies.", ["https://mainememory.net/education/lessonplans.shtml"]],
-        ["GMRI Learning Resource Hub", "The Gulf of Maine Research Institute's middle school science curriculum, online.", ["https://www.gmri.org/projects/learning-resource-hub/"]],
-        ["4-H STEM Toolkits", "Science kits with lesson plans that UMaine Extension lends to Maine youth groups.", ["https://extension.umaine.edu/4h/stem-toolkits/"]],
-        ["4-H Virtual Learning Hub", "Live online sessions for ages 5–18.", ["https://extension.umaine.edu/4h/virtual-learning-hub/"]]] },
+        ["[Maine Learning Results](https://www.maine.gov/doe/learning/content)", "The state's standards by subject and grade, handy for planning what to cover.", ["https://www.maine.gov/doe/learning/content"]],
+        ["[Maine Memory Network](https://mainememory.net/education/lessonplans.shtml) lessons", "Maine history lessons built on primary sources, grades 3 and up, from the Maine Historical Society. Useful for Maine studies.", ["https://mainememory.net/education/lessonplans.shtml"]],
+        ["[GMRI Learning Resource Hub](https://www.gmri.org/projects/learning-resource-hub/)", "The Gulf of Maine Research Institute's middle school science curriculum, online.", ["https://www.gmri.org/projects/learning-resource-hub/"]],
+        ["[4-H STEM Toolkits](https://extension.umaine.edu/4h/stem-toolkits/)", "Science kits with lesson plans that UMaine Extension lends to Maine youth groups.", ["https://extension.umaine.edu/4h/stem-toolkits/"]],
+        ["[4-H Virtual Learning Hub](https://extension.umaine.edu/4h/virtual-learning-hub/)", "Live online sessions for ages 5–18.", ["https://extension.umaine.edu/4h/virtual-learning-hub/"]]] },
     { h: "Clubs and activities", items: [
-        ["4-H", "Clubs in every county, and kids can also join as independent or family members through their county Extension office.", ["https://extension.umaine.edu/4h/"]],
-        ["Scouting", "Local packs and troops through Pine Tree Council (southern and central Maine) or Katahdin Area Council (northern and eastern Maine). Scouting America's Lone Scout option, which names homeschoolers as an example, lets a youth take part with an approved adult counselor.", ["https://www.pinetreescouting.org/", "https://katahdinareabsa.org/", "https://www.scouting.org/commissioners/lone-scout"]],
-        ["Public school sports and activities", "See The law, section 6.", []]] },
+        ["[4-H](https://extension.umaine.edu/4h/)", "Clubs in every county, and kids can also join as independent or family members through their county Extension office.", ["https://extension.umaine.edu/4h/"]],
+        ["Scouting", "Local packs and troops through [Pine Tree Council](https://www.pinetreescouting.org/) (southern and central Maine) or [Katahdin Area Council](https://katahdinareabsa.org/) (northern and eastern Maine). Scouting America's [Lone Scout option](https://www.scouting.org/commissioners/lone-scout), which names homeschoolers as an example, lets a youth take part with an approved adult counselor.", ["https://www.pinetreescouting.org/", "https://katahdinareabsa.org/", "https://www.scouting.org/commissioners/lone-scout"]],
+        ["Public school sports and activities", "See [The law, section 6](#law:6).", []]] },
     { h: "High school and beyond", items: [
-        ["Aspirations (early college)", "Tuition-free college courses for homeschooled high schoolers.", ["EC"]],
-        ["Portfolio reviews", "Homeschoolers of Maine offers reviews by certified teachers.", ["PORT"]]] }
+        ["[Aspirations](https://www.maine.gov/doe/learning/highered/earlycollege/eligibility) (early college)", "Tuition-free college courses for homeschooled high schoolers.", ["EC"]],
+        ["Portfolio reviews", "[Homeschoolers of Maine](https://www.homeschoolersofmaine.org/events-services/home-portfolio-evaluations/) offers reviews by certified teachers.", ["PORT"]]] }
   ]
 };

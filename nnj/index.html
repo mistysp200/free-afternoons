@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bdvO+bQ9IHEBw6fGaYIVGRfJ/y4rWSRqL9lQ6JBrPcw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Hh8UVCnek9ryESXkYCCGBsGJ2PmXIDGVTiztdbVz0D8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="be8429b2ff">
 <title>Free Afternoons · North Jersey</title>
@@ -36,7 +36,7 @@
    COLOUR "Twilight": indigo-violet band, white ground, spruce green support, goldenrod accent (--gold fills with dark --onGold text; --buoy is the text-safe gold)
    TYPE Archivo 800 display + Inter text
    LAYOUT laptop: planner band, then results | plan-together column; under 1000px: two tabs */
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#1b2a8a,#152068);--sea2:light-dark(#2438b0,#9db1ff);--spruce:light-dark(#1d5596,#93c2f2);--buoy:light-dark(#805d00,#ffd147);--buoyBg:light-dark(#fdf2c8,#2e250a);--gold:#ffc61a;--onGold:#1d1500;--mapb:#ffc61a}
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#1b2a8a,#152068);--sea2:light-dark(#2438b0,#9db1ff);--spruce:var(--sea2);--buoy:var(--sea2);--buoyBg:light-dark(#e9edfb,#18224a);--gold:light-dark(#2438b0,#3d52c4);--onGold:#fff;--mapb:var(--gold);--onMap:#fff;--hlB:#c3cdff;--cntc:var(--gold)}
 /* outlines: the site color and two complements, so controls read clearly in dark mode too */
 :root{--edge:color-mix(in srgb,var(--sea2) 62%,var(--card));--edge2:color-mix(in srgb,var(--c2,var(--gold)) 72%,var(--card));--edge3:color-mix(in srgb,var(--spruce) 68%,var(--card))}
 :root[data-theme=light]{color-scheme:light}
@@ -54,21 +54,21 @@ a{color:var(--sea2)}
 @font-face{font-family:"FA Wordmark";font-style:italic;font-weight:700;font-display:swap;src:url(../fonts/fraunces-wordmark-italic.woff2) format("woff2")}
 .logo{width:54px;height:36px;flex:none;display:block;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 .bn{font-family:"FA Wordmark",Georgia,serif;font-size:28px;line-height:1.05;letter-spacing:-.01em}
-.bn .w1{font-style:italic;font-weight:700;color:#f5c04a}
+.bn .w1{font-style:italic;font-weight:700;color:var(--hlB,#f5c04a)}
 .bn .w2{font-weight:800}
 .bt{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap}
 .tagline{font:400 14px/1.3 Inter,sans-serif;letter-spacing:0;opacity:.75;white-space:nowrap;align-self:center}
-.from label{font-size:15px;opacity:.85}.floc{display:flex;color:var(--gold)}.floc svg{width:22px;height:22px}
+.from label{font-size:15px;opacity:.85}.floc{display:flex;color:var(--hlB,var(--gold))}.floc svg{width:22px;height:22px}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .notif{position:relative}
 .mtop{display:none}.mph{display:none}
 .hsub{margin:6px auto 0;font-size:clamp(15px,1.5vw,17px);opacity:.88;max-width:40em;text-wrap:balance}
-.nplaces{color:var(--gold)}
+.nplaces{color:var(--hlB,var(--gold))}
 .bell{position:relative;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
 @media(hover:hover){.bell:hover{background:rgba(255,255,255,.16)}}
 .mybtn{flex:none;height:40px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
 @media(hover:hover){.mybtn:hover{background:rgba(255,255,255,.16)}}
-.mybtn span{color:#f5c04a}
+.mybtn span{color:var(--hlB,#f5c04a)}
 .mybtn[hidden]{display:none}
 .lbar{display:flex;align-items:center;justify-content:center;gap:10px;padding:7px 14px;background:var(--buoyBg);color:var(--ink);font-size:15px;border-bottom:1px solid var(--line)}
 .lbar[hidden]{display:none}.lbar svg{display:block;color:var(--buoy)}.lbar .link{font-weight:600}.lbar .lx{border:0;background:none;color:var(--mute);font-size:16px;cursor:pointer;padding:4px 6px;margin-inline-start:4px}
@@ -162,10 +162,10 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .geo:disabled{opacity:.5;cursor:default}
 .geo:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .geo svg{width:18px;height:18px}
-.from.need #fromIn{border-color:var(--gold)}
+.from.need #fromIn{border-color:var(--hlB,var(--gold))}
 #fromIn{flex:1;min-width:0;width:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:7px 10px;color:#fff;font-size:16px}
 #fromIn::placeholder{color:rgba(255,255,255,.85)}
-#fromIn:focus{outline:2px solid var(--gold);background:rgba(255,255,255,.2)}
+#fromIn:focus{outline:2px solid var(--hlB,var(--gold));background:rgba(255,255,255,.2)}
 #fromList{position:absolute;left:0;top:calc(100% + 6px);width:min(300px,calc(100vw - 32px));max-height:340px;overflow:auto;margin:0;padding:4px;list-style:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:40}
 #fromList li{padding:8px 10px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-weight:600}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
@@ -264,7 +264,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbtn svg{width:22px;height:22px;flex:none}
 .fbtn b{font:800 17px Archivo,sans-serif}
 .fbtn small{display:block;font-size:13px;opacity:.92}
-.fbtn .cnt{background:var(--onGold);color:#ffd57a;border-radius:999px;font:700 13px Inter,sans-serif;padding:1px 8px;margin-left:6px}
+.fbtn .cnt{background:var(--onGold);color:var(--cntc,#ffd57a);border-radius:999px;font:700 13px Inter,sans-serif;padding:1px 8px;margin-left:6px}
 .fbtn[aria-expanded=true]{outline:3px solid #fff;outline-offset:2px}
 /* the hero Filters button: brushed silver with a faint sheen that drifts across now and then */
 .prow .fbtn{position:relative;overflow:hidden;isolation:isolate;color:#ffd57a;background:linear-gradient(160deg,color-mix(in srgb,var(--sea) 60%,#000) 0%,color-mix(in srgb,var(--sea) 90%,#000) 60%,color-mix(in srgb,var(--sea) 68%,#000) 100%);box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
@@ -311,7 +311,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute)}
 .fbart{display:flex;align-items:baseline;gap:14px;min-width:0}
 .fbarf{flex:none;white-space:nowrap;color:var(--sea2)}
-.fbarf b{font:800 19px Archivo,sans-serif;background:linear-gradient(100deg,light-dark(var(--sea2),#ffd57a) 0%,light-dark(#a8690f,#8fd3a8) 25%,light-dark(#b23f78,#ffc2ea) 50%,light-dark(#2d64ad,#9cc7ff) 75%,light-dark(var(--sea2),#ffd57a) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
+.fbarf b{font:800 19px Archivo,sans-serif;background:linear-gradient(100deg,light-dark(var(--shim,var(--sea2)),#ffd57a) 0%,light-dark(#a8690f,#8fd3a8) 25%,light-dark(#b23f78,#ffc2ea) 50%,light-dark(#2d64ad,#9cc7ff) 75%,light-dark(var(--shim,var(--sea2)),#ffd57a) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
 .fbarb[aria-expanded=true]{box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 22%,transparent),0 3px 12px rgba(0,0,0,.1)}
 #fbarClear{flex:none;font-size:14px}
 /* wide screens: a big centered button, Clear all off to the side. Phones: once stuck under the header it shrinks to a small shimmering tab (the bar keeps its height, so nothing jumps) */
@@ -355,7 +355,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 @media(hover:hover){.qbox .qgo:hover{filter:brightness(1.08)}}
 .qbox .qgo:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
 .rtools .sel,.rtools #mapBtn{min-height:48px}
-#mapBtn{background:var(--mapb,#4fd39a);border-color:var(--mapb,#4fd39a);color:#0f1a14;font-weight:700}@media(hover:hover){#mapBtn:hover{filter:brightness(1.06)}}
+#mapBtn{background:var(--mapb,#4fd39a);border-color:var(--mapb,#4fd39a);color:var(--onMap,#0f1a14);font-weight:700}@media(hover:hover){#mapBtn:hover{filter:brightness(1.06)}}
 .qbox input:focus{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 30%,transparent)}
 .sel{border:1.5px solid var(--edge3);border-radius:10px;padding:7px 8px;background:var(--card);font-size:15px;min-height:40px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--edge);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;color:var(--ink);font-size:15px}
@@ -375,7 +375,7 @@ body.fromvis .hint .hloc{display:none}
 .map{height:340px;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden;isolation:isolate}
 #mapbox{position:absolute;inset:0;background:var(--soft);font:inherit}
 .fcost .chip{flex:0 1 190px;min-height:44px;font:700 15px Archivo,sans-serif;white-space:nowrap}.fcost .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold)}@media(max-width:480px){.fcost .chip{flex:1 1 auto;font-size:14px;padding:6px 2px}}
-.hplace{position:relative;display:inline-block}.hplace::after{content:"";position:absolute;left:.03em;right:.03em;bottom:.04em;height:max(2px,.055em);border-radius:999px;background:var(--gold)}
+.hplace{position:relative;display:inline-block}.hplace::after{content:"";position:absolute;left:.03em;right:.03em;bottom:.04em;height:max(2px,.055em);border-radius:999px;background:var(--hlB,var(--gold))}
 .drow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.drow>#mapBtn{flex:none;min-height:46px;margin-left:auto}body[data-view=events] .drow>#mapBtn{display:none}@media(max-width:600px){.drow>#mapBtn{flex:1 1 100%;justify-content:center}}
 .lhead .rtools{width:auto}.lhead .rtools .sel{flex:none}
 .dchips{flex:1 1 320px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}.dchips[hidden]{display:none}.dchips .chip{flex:1 1 0;min-height:46px;padding:6px 8px;font:700 16px Archivo,sans-serif;white-space:nowrap}.dchips .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold)}.dchips .dl{font:700 16px Archivo,sans-serif;margin-right:4px}
@@ -619,7 +619,7 @@ dialog::backdrop{background:rgba(5,20,30,.55)}
 .mprev .mppin{position:absolute;left:50%;top:50%;width:26px;height:36px;transform:translate(-50%,-100%);filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));pointer-events:none}
 .mprev .mpgo{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;padding:8px;font:inherit}
 .mprev .mpgo span{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;box-shadow:0 2px 6px rgba(0,0,0,.2)}
-.mprev .mpgo:focus-visible span{background:var(--mapb,#4fd39a);color:#0f1a14;border-color:var(--mapb,#4fd39a)}@media(hover:hover){.mprev .mpgo:hover span{background:var(--mapb,#4fd39a);color:#0f1a14;border-color:var(--mapb,#4fd39a)}}
+.mprev .mpgo:focus-visible span{background:var(--mapb,#4fd39a);color:var(--onMap,#0f1a14);border-color:var(--mapb,#4fd39a)}@media(hover:hover){.mprev .mpgo:hover span{background:var(--mapb,#4fd39a);color:var(--onMap,#0f1a14);border-color:var(--mapb,#4fd39a)}}
 .mprev .mpap{position:absolute;left:0;top:0;z-index:1;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:2px 7px;border-radius:0 0 8px 0;pointer-events:none}
 .mprev .mplive{position:absolute;inset:0;z-index:0}.mprev.live .mpt,.mprev.live .mppin,.mprev.live .mpcr{display:none}
 .mprev.live .mpgo{inset:auto;left:0;bottom:0;width:auto;z-index:1000}.mprev.live .mpap{z-index:1000}.mplpin{background:none;border:0}.mplpin svg{display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
@@ -642,7 +642,7 @@ dialog .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .thanks{padding:22px 18px;display:grid;gap:12px}
 .tripd{max-width:min(620px,calc(100vw - 24px))}
 .thd{background:var(--sea);color:#fff;padding:18px 20px 16px;position:relative}
-.thd .k{font-size:13px;font-weight:700;color:#f5c04a}
+.thd .k{font-size:13px;font-weight:700;color:var(--hlB,#f5c04a)}
 .thd h2{font-size:clamp(24px,4vw,30px);margin:4px 40px 6px 0}
 .thd .when2{font:700 17px Archivo,sans-serif}
 .thd .host{font-size:14px;opacity:.85;margin-top:2px}
@@ -881,7 +881,7 @@ form[hidden]{display:none}
 .mcd[aria-pressed=true]{outline:2px solid var(--sea2)}
 .mcalh{display:flex;align-items:center;gap:8px;margin:6px 0}.mcalh b{min-width:130px;text-align:center}
 .mcleg{font-size:13px;color:var(--mute);display:flex;gap:14px;margin:4px 0 6px}.mcleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.tourhi{outline:3px solid var(--gold);outline-offset:4px;border-radius:10px;box-shadow:0 0 0 9px rgba(242,179,61,.22);transition:outline-color .2s}
+.tourhi{outline:3px solid var(--gold);outline-offset:4px;border-radius:10px;box-shadow:0 0 0 9px color-mix(in srgb,var(--gold) 22%,transparent);transition:outline-color .2s}
 .tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(400px,calc(100% - 24px));z-index:60;color:var(--ink);border:2px solid transparent;border-radius:18px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#e6b84f 0%,#ffc2ea 40%,#9cc7ff 70%,#e6b84f 100%) border-box;box-shadow:0 22px 50px -14px rgba(0,0,0,.4),0 0 24px -10px rgba(217,107,189,.5);padding:18px 20px 14px;animation:tourIn .25s ease-out}
 @media (min-width:1000px){.tour{bottom:clamp(16px,11vh,110px)}}
 .tour.welcome{bottom:50%;transform:translate(-50%,50%);padding:24px 22px 16px}
@@ -983,7 +983,7 @@ body.giftopen{overflow:hidden}
 .hspill{display:none}
 @media(min-width:901px) and (max-width:999px){#hsBtn{margin-left:auto}#hsBtn~#authBtn{margin-left:0}}
 @media(min-width:1000px){#hsBtn{display:none}}
-@media(max-width:900px){#hsBtn{display:none}.hero .hspill{display:flex;width:fit-content;align-items:center;gap:6px;margin:-4px auto 10px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(10,30,20,.45);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}.hero .hspill svg{width:16px;height:16px;color:#f5c04a}}
+@media(max-width:900px){#hsBtn{display:none}.hero .hspill{display:flex;width:fit-content;align-items:center;gap:6px;margin:-4px auto 10px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(10,30,20,.45);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}.hero .hspill svg{width:16px;height:16px;color:var(--hlB,#f5c04a)}}
 #hsd{max-width:min(780px,calc(100vw - 16px));padding:0}
 #hsd[open]{display:flex;flex-direction:column;height:min(920px,calc(100dvh - 24px))}
 #hsd .hstop{flex:none;padding:16px 18px 0;border-bottom:1px solid var(--line)}
@@ -1076,7 +1076,7 @@ body.giftopen{overflow:hidden}
  .hin h1,.hero .mtag{text-align:left}
  .hin h1{font-size:clamp(30px,8.8vw,38px);line-height:1.06;white-space:normal;overflow:visible;letter-spacing:-.025em;text-shadow:0 2px 14px rgba(0,0,0,.35)}
  .hero .mph{margin:10px 0 0;font-size:15px;font-weight:600;opacity:1;color:#fff;display:inline-block;align-self:flex-start;padding:3px 11px;border-radius:999px;background:rgba(0,0,0,.34);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);text-shadow:0 1px 3px rgba(0,0,0,.6)}
- .hero .mph .nplaces{font-weight:800;color:color-mix(in srgb,var(--gold) 72%,#fff)}
+ .hero .mph .nplaces{font-weight:800;color:var(--hlB,color-mix(in srgb,var(--gold) 72%,#fff))}
  .hero .hspill{margin:16px 0 0;padding:2px 0;border:0;background:none;font:500 13.5px Inter,sans-serif;color:rgba(255,255,255,.88);text-shadow:0 1px 3px rgba(0,0,0,.5);text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:4px}
  .hero .hspill svg{width:14px;height:14px}
  .from{margin-top:22px}
@@ -1268,6 +1268,22 @@ dialog form{padding:20px}
 .fclr[hidden]{display:none}.fclr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 @media(hover:hover){.fclr:hover{background:rgba(255,255,255,.3)}}
 .from:has(.fclr:not([hidden])) #fromIn{padding-right:38px}
+/* Homeschool Resources: the spot an in-page link jumps to glows briefly */
+@keyframes hsflash{0%,40%{background:color-mix(in srgb,var(--sea2) 16%,transparent)}100%{background:transparent}}
+#hsp .hsflash{animation:hsflash 1.6s var(--ease);border-radius:10px}
+/* trips: each row a tidy card with a date block (day, date, time stacked), a quiet place link and a muted line */
+.trip{grid-template-columns:64px minmax(0,1fr);gap:0 12px;align-items:center;padding:10px 12px 10px 10px;margin:8px 0;border:1px solid var(--hair);border-radius:14px;background:var(--card);box-shadow:var(--sh1)}
+.trip:first-of-type{border-top:1px solid var(--hair)}
+.trip .tm,.tgrp .tm{display:grid;justify-items:center;align-content:center;gap:2px;min-height:58px;padding:6px 4px;border-radius:10px;background:color-mix(in srgb,var(--sea2) 10%,var(--card));color:var(--sea2);font:800 11.5px/1.1 Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;white-space:normal;text-align:center}
+.trip .dt,.tgrp .dt{display:block;font:700 15px/1.1 Archivo,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.trip .tt,.tgrp .tt{display:block;font:500 11.5px/1.2 Inter,sans-serif;letter-spacing:0;text-transform:none;color:var(--mute)}
+.trip.mine .tm,.tgrp .tm.mine{background:var(--buoyBg);color:var(--buoy)}
+.trip>div:last-child>.link{font:600 15px/1.3 Archivo,sans-serif;color:var(--ink);text-decoration:none;text-align:left;padding:0}
+@media(hover:hover){.trip>div:last-child>.link:hover{color:var(--sea2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
+.trip .sub{margin-top:2px;font-size:13px;line-height:1.4;color:var(--mute)}.trip .sub b{font-weight:600;color:var(--ink)}
+.trip.sample{border-style:dashed;box-shadow:none}
+.pempty,.howto{font-size:14px;line-height:1.5;color:var(--mute)}.pempty .link,.howto .link{color:var(--sea2);font-weight:600;text-decoration:none}
+@media(hover:hover){.pempty .link:hover,.howto .link:hover{text-decoration:underline;text-underline-offset:3px}}
 /* the dialog close X: small, round, line icon, pinned to the top corner while the dialog scrolls */
 .dlgx{position:sticky;top:10px;float:right;z-index:5;margin:10px 10px 4px 12px;width:34px;height:34px;display:grid;place-items:center;padding:0;border:1px solid var(--hair);border-radius:999px;background:color-mix(in srgb,var(--card) 88%,transparent);color:var(--ink);cursor:pointer;box-shadow:var(--sh1);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .15s var(--ease),border-color .15s var(--ease)}
 .dlgx svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
@@ -1576,7 +1592,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <script src="eats.js?v=06544cb468"></script>
 <script src="events.js?v=400c66fa95"></script>
 <script src="towns.js?v=b47b8f18de"></script>
-<script src="homeschool.js?v=fa7a1c5386"></script>
+<script src="homeschool.js?v=52395cd01f"></script>
 <script src="reading.js?v=4573fc026a"></script>
 <script>
 {
@@ -2996,7 +3012,7 @@ const AGEL={"0-4":[0,4],"5-8":[5,8],"9-12":[9,12],"13+":[13,99]};
 function agesText(a){if(!a||!a.length)return"All ages";const r=a.map(k=>AGEL[k]).filter(Boolean).sort((p,q)=>p[0]-q[0]);const out=[];r.forEach(([lo,hi])=>{const l=out[out.length-1];if(l&&lo===l[1]+1)l[1]=hi;else out.push([lo,hi])});
   return"Ages "+out.map(([lo,hi])=>hi>=99?lo+"+":lo+"–"+hi).join(", ")}
 function tripRow(x,showDate){const p=placeOf(x.pid),d=parseYmd(x.date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow";
-  const tm=showDate?`${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtTT(x)}</span>`:fmtTT(x);
+  const tm=showDate?`${esc(rel?fd:DN[d.getDay()])}${rel?"":`<span class="dt">${esc(MN[d.getMonth()]+" "+d.getDate())}</span>`}<span class="tt">${fmtTT(x)}</span>`:fmtTT(x);
   return`<div class="trip${x.going.includes("You")?" mine":""}"><div class="tm">${tm}</div><div><button class="link" type="button" data-trip="${x.id}">${esc(p?p.n:"Place")}</button><div class="sub">${x.host?esc(x.host)+(x.vis==="all"?" · open to all":""):x.vis==="all"?"Open to all members":"Friends trip"}${x.rule?" · "+{weekly:"weekly",biweekly:"every 2 weeks",monthly:"monthly"}[x.rule]:""} · ${agesText(x.ages)}${x.note?" · "+esc(x.note.length>70?x.note.slice(0,68).trim()+"…":x.note):""}</div>${going(x)}</div></div>`}
 
 /* ---------- next 5 days, above the calendar ---------- */
@@ -3008,16 +3024,16 @@ const tripRank=x=>x.host==="You"||x.going.includes("You")?0:frTrip(x)?1:isSaved(
 /* trips at one place on one day show as a single row */
 function groupTrips(list){const m=new Map();list.forEach(x=>{const k=x.pid+"|"+x.date;if(!m.has(k))m.set(k,[]);m.get(k).push(x)});return[...m.values()]}
 function groupRow(g){if(g.length===1)return tripRow(g[0],true);const x=g[0],p=placeOf(x.pid),d=parseYmd(x.date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow",n=g.reduce((a,t)=>a+t.n,0),mine=g.some(t=>t.going.includes("You"));
-  return`<details class="tgrp"><summary><div class="tm${mine?" mine":""}">${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(g[0].time)}–${fmtT(g[g.length-1].time)}</span></div><div><span class="pl">${esc(p?p.n:"Place")}</span><div class="sub">${g.length} trips · ${n} going</div></div></summary>${g.map(t=>tripRow(t,false)).join("")}</details>`}
+  return`<details class="tgrp"><summary><div class="tm${mine?" mine":""}">${esc(rel?fd:DN[d.getDay()])}${rel?"":`<span class="dt">${esc(MN[d.getMonth()]+" "+d.getDate())}</span>`}<span class="tt">${fmtT(g[0].time)}–${fmtT(g[g.length-1].time)}</span></div><div><span class="pl">${esc(p?p.n:"Place")}</span><div class="sub">${g.length} trips · ${n} going</div></div></summary>${g.map(t=>tripRow(t,false)).join("")}</details>`}
 /* trips you could join at this place on this day (for the plan dialog and place cards) */
 const joinable=(pid,date)=>upTrips().filter(x=>x.pid===pid&&(!date||x.date===date)&&!x.hidden&&x.host!=="You");
 let OPENN=null,OPENKEY="",OPENL=null;
 const openWhere=()=>HOME.unset?"in North Jersey":"within an hour of "+esc(HOME.label);
 function openRow(t){const pid=PID_BY_NAME[t.place_name],p=placeOf(pid),d=parseYmd(t.trip_date),fd=fmtDay(d),rel=fd==="Today"||fd==="Tomorrow";
-  return`<div class="trip"><div class="tm">${esc(rel?fd:DN[d.getDay()])}<span class="dt">${rel?"":esc(MN[d.getMonth()]+" "+d.getDate())+" · "}${fmtT(t.trip_time.slice(0,5))}</span></div><div><button class="link" type="button" data-place="${pid}" translate="no">${esc(p.n)}</button><div class="sub">${t.going} going · ${agesText(t.ages)}</div></div></div>`}
+  return`<div class="trip"><div class="tm">${esc(rel?fd:DN[d.getDay()])}${rel?"":`<span class="dt">${esc(MN[d.getMonth()]+" "+d.getDate())}</span>`}<span class="tt">${fmtT(t.trip_time.slice(0,5))}</span></div><div><button class="link" type="button" data-place="${pid}" translate="no">${esc(p.n)}</button><div class="sub">${t.going} going · ${agesText(t.ages)}</div></div></div>`}
 /* one labelled example, shown when no trips are coming up, so families can see what a posted trip looks like (never a real trip: nothing to join) */
 function sampleTrip(){const p=PLACES.filter(p=>p.ty==="trail"&&!p.kc&&!p.ac).sort((a,b)=>(a.min??0)-(b.min??0))[0];if(!p)return"";const d=addDays(today(),(6-today().getDay()+7)%7||7);
-  return`<div class="trip sample"><div class="tm">${esc(DN[d.getDay()])}<span class="dt">${esc(MN[d.getMonth()]+" "+d.getDate())} · ${fmtT("10:00")}</span></div><div><button class="link" type="button" data-place="${p.id}" translate="no">${esc(p.n)}</button><div class="sub"><b>Example trip</b> · 4 going · ages 5–9</div></div></div>`}
+  return`<div class="trip sample"><div class="tm">${esc(DN[d.getDay()])}<span class="dt">${esc(MN[d.getMonth()]+" "+d.getDate())}</span><span class="tt">${fmtT("10:00")}</span></div><div><button class="link" type="button" data-place="${p.id}" translate="no">${esc(p.n)}</button><div class="sub"><b>Example trip</b> · 4 going · ages 5–9</div></div></div>`}
 function openCountText(){
   if(OPENL){const l=OPENL.filter(t=>placeOf(PID_BY_NAME[t.place_name]));
     if(!l.length)return`<p class="pempty">No open trips ${openWhere()} in the next two weeks yet. Sign in to plan one, and other families can join you.</p>`;
@@ -4326,6 +4342,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   const dl=$("#hsd"),pn=$("#hsp"),T=ymd(new Date()),HW=H.word||"homeschool";let TAB="start";const G={area:"",kind:""};
   /* text: **bold**, [label](url); listed place names become card links (full names only: the page has no location) */
   const fmt=t=>String(t).split(/(\[[^\]]+\]\([^)\s]+\))/).map(s=>{const m=s.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    const io=m&&m[2].match(/^#(\w+)(?::([\w-]+))?$/);
+    if(io)return`<a href="#homeschool=${esc(io[1])}" data-hsto="${esc(io[1])}" data-hsat="${esc(io[2]||"")}">${esc(m[1])}</a>`;
     if(m)return`<a href="${esc(m[2])}"${/^https?:/.test(m[2])?' target="_blank" rel="noopener"':""}>${esc(m[1])}</a>`;
     return lk(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}).join("");
   const url=k=>H.S[k]||k,host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(_){return"source"}};
@@ -4346,12 +4364,12 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
       +web(g,p)+`</article>`}
   const chip=(k,v,l,on)=>`<button type="button" class="chip" data-hsg="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}</button>`;
   const V={
-    start:()=>H.faq.map(([q,a,s])=>`<details class="hsq"><summary>${esc(q)}</summary><p>${fmt(a)}${src(s)}</p></details>`).join(""),
+    start:()=>H.faq.map(([q,a,s,k],i)=>`<details class="hsq" id="hs-start-${k||i+1}"><summary>${esc(q)}</summary><p>${fmt(a)}${src(s)}</p></details>`).join(""),
     law:()=>`<p class="lead">${fmt(H.lawLead)}</p><ol class="hssteps" aria-label="The yearly steps">${H.steps.map((s,i)=>`${i?'<span class="ar" aria-hidden="true">→</span>':""}<li><b>${i+1}</b>${esc(s)}</li>`).join("")}</ol>`
-      +H.law.map((x,i)=>`<h3>${i+1}. ${esc(x.h)}</h3>${(x.p||[]).slice(0,1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ul?`<ul>${x.ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${(x.p||[]).slice(1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ol?`<ol>${x.ol.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol>`:""}<p>${src(x.s)}</p>`).join("")
+      +H.law.map((x,i)=>`<h3 id="hs-law-${i+1}">${i+1}. ${esc(x.h)}</h3>${(x.p||[]).slice(0,1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ul?`<ul>${x.ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${(x.p||[]).slice(1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ol?`<ol>${x.ol.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol>`:""}<p>${src(x.s)}</p>`).join("")
       +`<h3>Read it yourself</h3><ul>${H.lawLinks.map(([l,k])=>`<li><a href="${esc(url(k))}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("")}</ul>`,
-    advice:()=>`<p class="lead">${fmt(H.adviceLead)}</p>`+H.advice.map(a=>{let ul=a.ul||[];if(a.xt&&T>a.xt[0])ul=ul.map(t=>t===a.xt[1]?a.xt[2]:t);
-      return`<section class="hscard"><h3>${esc(a.h)}</h3><dl><dt>For</dt><dd>${fmt(a.f)}</dd><dt>How</dt><dd>${fmt(a.how)}</dd></dl>${ul.length?`<ul>${ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${a.s.length?`<p>${src(a.s)}</p>`:""}</section>`}).join(""),
+    advice:()=>`<p class="lead">${fmt(H.adviceLead)}</p>`+H.advice.map((a,i)=>{let ul=a.ul||[];if(a.xt&&T>a.xt[0])ul=ul.map(t=>t===a.xt[1]?a.xt[2]:t);
+      return`<section class="hscard" id="hs-advice-${i+1}"><h3>${a.w?`<a href="${esc(url(a.w))}" target="_blank" rel="noopener">${esc(a.h)}</a>`:esc(a.h)}</h3><dl><dt>For</dt><dd>${fmt(a.f)}</dd><dt>How</dt><dd>${fmt(a.how)}</dd></dl>${ul.length?`<ul>${ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${a.s.length?`<p>${src(a.s)}</p>`:""}</section>`}).join(""),
     groups:()=>{const all=groups(),A=H.areas.map(a=>a[0]).filter(a=>all.some(x=>x.areas.includes(a))),K=Object.keys(H.kinds).filter(k=>all.some(x=>x.g.k===k));
       const l=all.filter(x=>(!G.area||x.areas.includes(G.area))&&(!G.kind||x.g.k===G.kind)).sort((a,b)=>HOME.unset?a.n.localeCompare(b.n):a.min-b.min||a.n.localeCompare(b.n));
       const fb=PLACES.find(p=>p.n===H.fbPlace);
@@ -4366,16 +4384,21 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
       const libs=[...new Map(EVENTS.filter(e=>e.hs&&e.p.ty==="library"&&evNext(e,today(),75)).map(e=>[e.p.id,e])).values()].sort((a,b)=>HOME.unset?a.p.n.localeCompare(b.p.n):a.p.min-b.p.min);
       return`<p class="lead">${fmt(H.resLead)}</p><h3>On Free Afternoons</h3><div class="hsgo"><button type="button" class="btn pri" data-hsgo="places">See ${n} places with ${HW} programs</button><button type="button" class="btn" data-hsgo="events">See ${HW} events</button></div>`
         +(ev.length?`<h3>Coming up</h3>`+ev.slice(0,6).map(({e,d})=>`<div class="hsev"><span class="evd"><b>${DOWS[d.getDay()]}</b>${esc(MN[d.getMonth()])} ${d.getDate()}</span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),btn(e.p),esc(e.p.t),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></div>`).join(""):"")
-        +(libs.length?`<h3>Library ${HW} meetups</h3><ul>${libs.map(e=>`<li>${btn(e.p)} (${esc(e.p.t)}): ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).toLowerCase()):""}</li>`).join("")}</ul>`:"")
-        +H.res.map(r=>`<h3>${esc(r.h)}</h3><dl class="hsres">${r.items.map(([b,t,s])=>`<dt>${fmt(b)}</dt><dd>${fmt(t)}${src(s)}</dd>`).join("")}</dl>`).join("")}};
+        +(libs.length?`<h3 id="hs-resources-meetups">Library ${HW} meetups</h3><ul>${libs.map(e=>`<li>${btn(e.p)} (${esc(e.p.t)}): ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).toLowerCase()):""}</li>`).join("")}</ul>`:"")
+        +H.res.map((r,i)=>`<h3 id="hs-resources-${i+1}">${esc(r.h)}</h3><dl class="hsres">${r.items.map(([b,t,s])=>`<dt>${fmt(b)}</dt><dd>${fmt(t)}${src(s)}</dd>`).join("")}</dl>`).join("")}};
   function show(t,focus){if(!V[t])t="start";TAB=t;dl.querySelectorAll("[data-hstab]").forEach(b=>{const on=b.dataset.hstab===t;b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1});
-    pn.setAttribute("aria-labelledby","hst-"+t);pn.innerHTML=V[t]()+`<p class="hsfoot">${esc(H.foot)}</p>`;pn.scrollTop=0;
+    pn.setAttribute("aria-labelledby","hst-"+t);pn.innerHTML=V[t]()+`<p class="hsfoot">${fmt(H.foot)}</p>`;pn.scrollTop=0;
     const want="#homeschool"+(t==="start"?"":"="+t);if(location.hash!==want)history.replaceState(null,"",location.pathname+location.search+want);
     if(focus)$("#hst-"+t).focus()}
   function open(t){show(t||TAB);if(!dl.open)dl.showModal();$("#hst-"+TAB).focus()}
   dl.addEventListener("close",()=>{if(/^#homeschool/.test(location.hash))history.replaceState(null,"",location.pathname+location.search)});
   dl.addEventListener("keydown",e=>{const b=e.target.closest("[data-hstab]");if(!b)return;const ks=H.tabs.map(x=>x[0]),i=ks.indexOf(b.dataset.hstab);
     const j=e.key==="ArrowRight"?(i+1)%ks.length:e.key==="ArrowLeft"?(i-1+ks.length)%ks.length:e.key==="Home"?0:e.key==="End"?ks.length-1:-1;if(j<0)return;e.preventDefault();show(ks[j],true)});
+  /* a link to another part of this page ([label](#law:4)): open that tab, open the question if it is one, and scroll to it */
+  function goTo(t,k){show(t);const el=k&&pn.querySelector("#hs-"+t+"-"+k);if(!el)return $("#hst-"+t).focus();if(el.tagName==="DETAILS")el.open=true;
+    pn.scrollTop+=el.getBoundingClientRect().top-pn.getBoundingClientRect().top-8;el.classList.remove("hsflash");void el.offsetWidth;el.classList.add("hsflash");
+    const f=el.tagName==="DETAILS"?el.querySelector("summary"):el;if(f){if(!f.hasAttribute("tabindex")&&!/^(SUMMARY|A|BUTTON)$/.test(f.tagName))f.tabIndex=-1;f.focus({preventScroll:true})}}
+  dl.addEventListener("click",e=>{const a=e.target.closest("[data-hsto]");if(a){e.preventDefault();goTo(a.dataset.hsto,a.dataset.hsat);return}});
   dl.addEventListener("click",e=>{const b=e.target.closest("[data-hstab],[data-hsclose],[data-hsg],[data-hsgo],[data-hssugg]");if(!b)return;const d=b.dataset;
     if(d.hstab)return show(d.hstab);if(d.hsclose)return dl.close();
     if(d.hsg){G[d.hsg]=d.v;const y=pn.scrollTop;show("groups");pn.scrollTop=y;return}

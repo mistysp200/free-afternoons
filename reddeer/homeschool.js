@@ -10,7 +10,7 @@ window.HSR = {
   btn: "Home-ed",
   word: "home-ed",
   intro: "Thinking about home education in Alberta, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.",
-  foot: "This page explains Alberta's rules in plain words. It isn't legal advice. For a question about your own situation, see the Advice tab.",
+  foot: "This page explains Alberta's rules in plain words. It isn't legal advice. For a question about your own situation, see the [Advice tab](#advice).",
   S: {
     HE: "https://www.alberta.ca/home-education",
     HB: "https://open.alberta.ca/publications/home-education-handbook",
@@ -21,29 +21,33 @@ window.HSR = {
     FM: "https://open.alberta.ca/publications/1485-5542",
     AHEA: "https://www.aheaonline.com/",
     AB: "https://www.aheaonline.com/home-education-info/home-education-associate-boards-or-associate-private-independent-schools/",
-    CUR: "https://www.alberta.ca/curriculum"
+    CUR: "https://www.alberta.ca/curriculum",
+    SSA: "https://schoolsportalberta.ca/system/files/2025-06/asaa-2025-26-policy-handbook_1.pdf",
+    IMM: "https://myhealth.alberta.ca/Topic/Immunization/Pages/school.aspx"
   },
   tabs: [["start", "Start here"], ["law", "The law"], ["advice", "Advice"], ["groups", "Groups"], ["resources", "Resources"]],
 
   /* Start here: [question, answer, sources] */
   faq: [
-    ["Is home education legal in Alberta?", "Yes. The Education Act lets a parent provide a home education program, at home or elsewhere, under the Home Education Regulation. The Act even counts a parent providing one as a school.", ["ACT"]],
+    ["Is home education legal in Alberta?", "Yes. The [Education Act](https://kings-printer.alberta.ca/documents/Acts/E00P3.pdf) lets a parent provide a home education program, at home or elsewhere, under the [Home Education Regulation](https://kings-printer.alberta.ca/documents/Regs/2019_089.pdf). The Act even counts a parent providing one as a school.", ["ACT"]],
     ["Which kids does the law cover?", "Children who live in Alberta and are 6 or older on September 1, until they turn 16. Kindergarten is optional.", ["ACT", "HB"]],
-    ["What are my choices?", "Two kinds of home education program. **Supervised:** a willing school board or accredited funded independent school oversees it, and it's eligible for funding. **Not supervised:** you notify the province only, and there's no funding.", ["HE"]],
+    ["What are my choices?", "Two kinds of home education program. **Supervised:** a willing school board or accredited funded independent school oversees it, and it's eligible for funding. **Not supervised:** you notify the province only, and there's no funding. More in [The law, section 2](#law:2).", ["HE"]],
     ["How do I start?", "Supervised: pick a willing school board or independent school and send it the Home Education Notification Form. It has 15 school days to tell you whether it accepts. Not supervised: notify the Minister of Education by mail or online through myPass. Either way, you notify again each year.", ["HE", "REG", "HB"]],
     ["When should I sign up?", "You can start any time. To get funding, a supervising school must accept your notification by the province's September count date (September 29 in 2026). Alberta suggests looking for a supervising school in the spring before the school year.", ["HE", "FM"]],
     ["Do I need a teaching certificate?", "No. The regulation puts planning, teaching and evaluating in the parent's hands and doesn't ask for a teaching credential.", ["REG", "HE"]],
-    ["What do I have to teach?", "You choose the learning outcomes: Alberta's programs of study (the school curriculum), the regulation's own schedule of outcomes, or a mix of the two. The schedule's core is language arts, math, science and social studies.", ["REG", "HB"]],
+    ["What do I have to teach?", "You choose the learning outcomes: Alberta's [programs of study](https://www.alberta.ca/curriculum) (the school curriculum), the regulation's own schedule of outcomes, or a mix of the two. The schedule's core is language arts, math, science and social studies.", ["REG", "HB"]],
     ["Who picks the curriculum? Does the province pay for it?", "You pick the resources and methods. Supervised programs are funded: for 2026/27, $1,856.06 per student in Grades 1 to 12 goes to the supervising school, which must offer half (about $928) to parents for materials, paid back against receipts. Programs that aren't supervised get no funding.", ["HE", "FM", "REG"]],
     ["Is there testing?", "In a supervised program, a teacher from your supervising school evaluates your child's progress at least twice a year. Your child can write the Grade 6 and Grade 9 Provincial Achievement Tests, and you decide which subjects, if any. Nothing is required. Children in programs that aren't supervised can't write these tests.", ["REG", "HB"]],
-    ["Can my child take some classes from a school?", "Yes, with a supervising school. In a shared responsibility program, a school teaches 20% to 80% of the program and you do the rest. Supervised high schoolers can also take one online or distance course a year (up to 5 credits).", ["SR", "HB"]],
-    ["What about special needs?", "The province funds the Association of Independent Schools and Colleges of Alberta (AISCA) to help home education families who ask: resources, workshops, virtual consultations, and an assessment when needed.", ["HE"]],
-    ["Is an online school the same as home education?", "No. In online learning, certificated teachers employed by a school authority teach and supervise your child, and families don't get home education funding. In home education, you direct the learning.", ["OL", "HE"]],
-    ["How does high school work?", "In a supervised program, your child can earn credits through course challenges, one online or distance course a year, or shared responsibility, and can write diploma exams. That can lead to an Alberta High School Diploma. Without supervision, credits and a diploma are only possible as a mature student.", ["HB"]],
+    ["Can my child take some classes from a school?", "Yes, with a supervising school. In a [shared responsibility program](https://www.alberta.ca/shared-responsibility-program), a school teaches 20% to 80% of the program and you do the rest. Supervised high schoolers can also take one online or distance course a year (up to 5 credits). More in [The law, section 9](#law:9).", ["SR", "HB"]],
+    ["Can my child play on a school sports team?", "Sometimes, at high school. [School Sport Alberta](https://schoolsportalberta.ca/) lets a home-ed student play for a member school's team if you live in that school's attendance area, your program is registered through a member school, your school division has a policy that allows it, and both principals support it. Check with your school board.", ["SSA"], "sports"],
+    ["What vaccination records does the school need?", "Alberta Health Services' school immunization program reviews immunization records in Grades 1, 6 and 9, and gives vaccines at school only with your consent. For a class or a team, check with your school.", ["IMM"], "vaccines"],
+    ["What about special needs?", "The province funds the [Association of Independent Schools and Colleges of Alberta (AISCA)](https://aisca.ab.ca/) to help home education families who ask: resources, workshops, virtual consultations, and an assessment when needed.", ["HE"]],
+    ["Is an online school the same as home education?", "No. In [online learning](https://www.alberta.ca/online-learning), certificated teachers employed by a school authority teach and supervise your child, and families don't get home education funding. In home education, you direct the learning.", ["OL", "HE"]],
+    ["How does high school work?", "In a supervised program, your child can earn credits through course challenges, one online or distance course a year, or shared responsibility, and can write diploma exams. That can lead to an Alberta High School Diploma. Without supervision, credits and a diploma are only possible as a mature student. More in [The law, section 10](#law:10).", ["HB"]],
     ["What if we go back to school later?", "Give your supervising school written notice and enrol your child in a school. The new school may assess your child to decide grade or course placement. Children aged 6 to 16 must be enrolled in another program.", ["REG", "HB"]],
     ["What records should I keep?", "Dated samples of your child's work, a general record of activities, and a note of how and when you evaluated progress.", ["REG"]],
     ["What about kindergarten?", "Alberta's home education kindergarten pilot runs through the 2026/27 school year, for supervised programs only. Children must be at least 4 years 8 months, and no older than 6, on September 1.", ["HE"]],
-    ["Where do I find other home-ed families?", "See the Groups tab, and the library meetups on the Resources tab.", []]
+    ["Where do I find other home-ed families?", "See the [Groups tab](#groups), and the [library meetups](#resources:meetups) on the Resources tab.", []]
   ],
 
   /* The law */
@@ -77,7 +81,7 @@ window.HSR = {
         "The supervising school can't fund families enrolled in its online or regular programs."], s: ["FM", "REG", "HE", "HB"] },
     { h: "Shared responsibility", p: ["With a supervising school's agreement, a certificated teacher plans, teaches and evaluates some courses (20% to 80% of the program), in school, online or by distance learning, and you teach the rest. Your share of the funding is prorated. Schools don't have to offer it, and it isn't open to kindergarten or to programs that aren't supervised."], s: ["SR", "HB"] },
     { h: "High school", ul: [
-        "**Supervised:** on a high school principal's recommendation, your child can earn credits through a course challenge (a formal assessment; schools don't have to offer it), one online or distance course a year (up to 5 credits), or shared responsibility. 100 credits in the required areas earns an Alberta High School Diploma.",
+        "**Supervised:** on a high school principal's recommendation, your child can earn credits through a course challenge (a formal assessment; schools don't have to offer it), one online or distance course a year (up to 5 credits), or [shared responsibility](#law:9). 100 credits in the required areas earns an Alberta High School Diploma.",
         "**Not supervised:** credits and a diploma are possible only as a mature student.",
         "Alberta keeps an official high school transcript for every student, which colleges and employers often ask for."], s: ["HB", "REG"] },
     { h: "Ending a program", p: ["To end a supervised program, give your supervising school written notice and enrol your child in a school, move to another supervising school, or notify the Minister that you'll continue without supervision. A supervising school can end a program if a child isn't making reasonable progress or the rules aren't met; it must give written reasons and stays responsible for your child's schooling for the rest of the year."], s: ["REG", "HB"] }
@@ -93,10 +97,10 @@ window.HSR = {
   /* Advice: one card per source of help */
   adviceLead: "Alberta Education answers questions about the rules, and in a supervised program your supervising school is your first stop. These are the people who can help with the rest.",
   advice: [
-    { h: "Alberta Education Field Services", f: "General questions about home education.", how: "Call [780-427-6272](tel:+17804276272). For the notification form for programs that aren't supervised, call Student Records at [780-427-5732](tel:+17804275732). In Alberta, dial 310-0000 first to call toll free.", s: ["HE"] },
-    { h: "Your supervising school", f: "Help writing your program plan, the two yearly evaluations, Provincial Achievement Tests and diploma exams, reimbursements, shared responsibility and high school credits.", how: "Each supervising school must share its home education policies and tell you about its services and resources. The Alberta Home Education Association keeps a list of boards and independent schools that supervise home education, with questions worth asking each one.", s: ["REG", "AB"] },
-    { h: "AISCA learner supports", f: "Support for a child with special needs.", how: "The province funds the Association of Independent Schools and Colleges of Alberta to offer resources, workshops, virtual consultations and, when needed, assessments to home education families who ask.", s: ["HE"] },
-    { h: "Alberta Home Education Association (AHEA)", f: "The provincial home education society, registered in 1986.", ul: [
+    { h: "Alberta Education Field Services", w: "HE", f: "General questions about home education.", how: "Call [780-427-6272](tel:+17804276272). For the notification form for programs that aren't supervised, call Student Records at [780-427-5732](tel:+17804275732). In Alberta, dial 310-0000 first to call toll free.", s: ["HE"] },
+    { h: "Your supervising school", f: "Help writing your program plan, the two yearly evaluations, Provincial Achievement Tests and diploma exams, reimbursements, shared responsibility and high school credits.", how: "Each supervising school must share its home education policies and tell you about its services and resources. The [Alberta Home Education Association keeps a list](https://www.aheaonline.com/home-education-info/home-education-associate-boards-or-associate-private-independent-schools/) of boards and independent schools that supervise home education, with questions worth asking each one.", s: ["REG", "AB"] },
+    { h: "AISCA learner supports", w: "https://aisca.ab.ca/", f: "Support for a child with special needs.", how: "The province funds the Association of Independent Schools and Colleges of Alberta to offer resources, workshops, virtual consultations and, when needed, assessments to home education families who ask.", s: ["HE"] },
+    { h: "Alberta Home Education Association (AHEA)", w: "AHEA", f: "The provincial home education society, registered in 1986.", ul: [
         "An annual convention and curriculum fair (next: May 27–29, 2027), a used curriculum sale, and a graduation ceremony.",
         "Plain-language pages for families new to home education, on high school and on special needs.",
         "Membership is $40 a year per person; members agree to the association's foundational documents, which state Christian values."],
@@ -104,8 +108,8 @@ window.HSR = {
       s: ["AHEA", "https://www.aheaonline.com/events/", "https://www.aheaonline.com/ahea-membership-information/", "https://www.aheaonline.com/about-ahea/", "https://www.aheaonline.com/contact-us/"],
       xt: ["2027-05-29", "An annual convention and curriculum fair (next: May 27–29, 2027), a used curriculum sale, and a graduation ceremony.", "An annual convention and curriculum fair each spring, a used curriculum sale, and a graduation ceremony."] },
     { h: "Alberta Education Exam Administration", f: "Registering for diploma exams.", how: "Arrange a writing centre with your supervising school, then register in myPass. For more help, email [exam.admin@gov.ab.ca](mailto:exam.admin@gov.ab.ca).", s: ["HB"] },
-    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "The Law Society of Alberta's Lawyer Directory lets you search by city or town and practice area.", s: ["https://www.lawsociety.ab.ca/public/findalawyer/"] },
-    { h: "Other home-ed families", f: "Everything else.", how: "See the Groups tab, and the library meetups on the Resources tab.", s: [] }
+    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "The Law Society of Alberta's [Lawyer Directory](https://www.lawsociety.ab.ca/public/findalawyer/) lets you search by city or town and practice area.", s: ["https://www.lawsociety.ab.ca/public/findalawyer/"] },
+    { h: "Other home-ed families", f: "Everything else.", how: "See the [Groups tab](#groups), and the [library meetups](#resources:meetups) on the Resources tab.", s: [] }
   ],
 
   /* Groups (cards come from places.js listings with gp) */
@@ -127,23 +131,23 @@ window.HSR = {
   resLead: "The extras that make home education in Central Alberta easier, most of them free.",
   res: [
     { h: "Your library card", items: [
-        ["Borrow across Alberta", "A card from your local library lets you borrow at public libraries all over Alberta, and return items to any participating library.", ["https://prl.ab.ca/about-us/alberta-wide-borrowing"]],
-        ["Red Deer Public Library", "Cards are free for City of Red Deer residents. The library also keeps reading lists for each grade of Alberta's new social studies curriculum.", ["https://rdpl.org/membership/", "https://rdpl.org/"]],
-        ["eLibrary", "Parkland Regional Library System's online collection: e-books and audiobooks (Libby and cloudLibrary), language learning, and research resources.", ["https://prl.ab.ca/elibrary"]]] },
+        ["[Borrow across Alberta](https://prl.ab.ca/about-us/alberta-wide-borrowing)", "A card from your local library lets you borrow at public libraries all over Alberta, and return items to any participating library.", ["https://prl.ab.ca/about-us/alberta-wide-borrowing"]],
+        ["[Red Deer Public Library](https://rdpl.org/)", "Cards are free for City of Red Deer residents. The library also keeps reading lists for each grade of Alberta's new social studies curriculum.", ["https://rdpl.org/membership/", "https://rdpl.org/"]],
+        ["[eLibrary](https://prl.ab.ca/elibrary)", "Parkland Regional Library System's online collection: e-books and audiobooks (Libby and cloudLibrary), language learning, and research resources.", ["https://prl.ab.ca/elibrary"]]] },
     { h: "Parks", items: [
-        ["Nature Source", "Alberta Parks' free learning activities, photos and videos about wildlife and nature through the seasons.", ["https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/programs-events-and-tours/nature-source-learning-resources/"]],
+        ["[Nature Source](https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/programs-events-and-tours/nature-source-learning-resources/)", "Alberta Parks' free learning activities, photos and videos about wildlife and nature through the seasons.", ["https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/programs-events-and-tours/nature-source-learning-resources/"]],
         ["Programs in parks", "Alberta Parks educators run programs in parks, and some by videoconference. Check with the park you plan to visit.", ["https://www.albertaparks.ca/albertaparks-ca/plan-your-visit/programs-events-and-tours/school-programs/"]],
-        ["Kananaskis Conservation Pass", "Heading to Kananaskis Country or the Bow Valley? Parked vehicles need a pass: $15 a day or $90 a year for a personal vehicle.", ["https://www.alberta.ca/kananaskis-conservation-pass"]]] },
+        ["[Kananaskis Conservation Pass](https://www.alberta.ca/kananaskis-conservation-pass)", "Heading to Kananaskis Country or the Bow Valley? Parked vehicles need a pass: $15 a day or $90 a year for a personal vehicle.", ["https://www.alberta.ca/kananaskis-conservation-pass"]]] },
     { h: "Museums and science centres", items: [
-        ["Homeschool days and home-ed rates", "Some museums run days just for home-ed students, like the Royal Tyrrell Museum of Palaeontology's Homeschool Day, and TELUS Spark Science Centre offers home education admission booked by phone a day ahead. Each place's card has the details.", ["https://www.tyrrellmuseum.com/whats_on/special_events/homeschool_days", "https://kb.sparkscience.ca/home-education-bookings"]]] },
+        ["Homeschool days and home-ed rates", "Some museums run days just for home-ed students, like the Royal Tyrrell Museum of Palaeontology's [Homeschool Day](https://www.tyrrellmuseum.com/whats_on/special_events/homeschool_days), and TELUS Spark Science Centre offers [home education admission](https://kb.sparkscience.ca/home-education-bookings) booked by phone a day ahead. Each place's card has the details.", ["https://www.tyrrellmuseum.com/whats_on/special_events/homeschool_days", "https://kb.sparkscience.ca/home-education-bookings"]]] },
     { h: "Planning and lessons", items: [
-        ["Alberta's curriculum", "What students learn in each subject and grade, online at LearnAlberta. Alberta is renewing its curriculum, with new social studies in Grades 4 to 6 in 2026/27.", ["CUR", "https://curriculum.learnalberta.ca/home/en"]],
+        ["Alberta's curriculum", "What students learn in each subject and grade, online at [LearnAlberta](https://curriculum.learnalberta.ca/home/en). Alberta is renewing its curriculum, with new social studies in Grades 4 to 6 in 2026/27.", ["CUR", "https://curriculum.learnalberta.ca/home/en"]],
         ["LearnAlberta resources", "All parents can use LearnAlberta's public resources, searchable by grade, subject and type.", ["HB"]],
-        ["Home Education Handbook", "Alberta's own guide to both kinds of program, with a quick-reference table at the end.", ["HB"]]] },
+        ["[Home Education Handbook](https://open.alberta.ca/publications/home-education-handbook)", "Alberta's own guide to both kinds of program, with a quick-reference table at the end.", ["HB"]]] },
     { h: "Clubs and activities", items: [
-        ["4-H", "Clubs across Alberta for ages 9 to 20, and Cleaver Kids for ages 6 to 8. The membership fee is $145 a year. 4-H Alberta's club map shows clubs near you.", ["https://4hab.com/faqs/", "https://4hab.com/cleaver-kids/", "https://4hab.com/new-to-4h/"]]] },
+        ["[4-H](https://4hab.com/)", "Clubs across Alberta for ages 9 to 20, and [Cleaver Kids](https://4hab.com/cleaver-kids/) for ages 6 to 8. The membership fee is $145 a year. 4-H Alberta's club map shows clubs near you.", ["https://4hab.com/faqs/", "https://4hab.com/cleaver-kids/", "https://4hab.com/new-to-4h/"]]] },
     { h: "High school and beyond", items: [
-        ["Credits and diploma exams", "See The law, section 10.", []],
+        ["Credits and diploma exams", "See [The law, section 10](#law:10).", []],
         ["Transcripts", "Alberta keeps an official Transcript of High School Achievement for every student who earns high school credits or diploma exam marks.", ["HB"]]] }
   ]
 };

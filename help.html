@@ -46,6 +46,10 @@ section{scroll-margin-top:12px}
 .cards p{margin:0 0 4px}
 .tel{display:inline-block;padding:6px 0;font-weight:600;white-space:normal}
 a{overflow-wrap:anywhere}
+/* desktop: a wider page with the programs in a grid, so it reads compactly (phones unchanged) */
+@media(min-width:900px){main{max-width:1160px}main>p,.who{max-width:68ch}.urgent{max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;align-items:start}.cards>li{margin:0;height:100%}}
+@media(min-width:1500px){main{max-width:1320px}.cards{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
