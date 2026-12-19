@@ -52,7 +52,7 @@ module.exports = {
     ["sleding", 0, ["Legion Field sledding hill (McMann Recreational Complex)"], 5],
     ["ice skating", 0, ["Brunswick Mall Ice Rink"], 1],
     ["library", "Bangor", ["Bangor Public Library"], 1, { first: 1 }],
-    ["library", "Portland", ["Portland Public Library", "South Portland Public Library"], 2],
+    ["library", "Portland", ["Portland Public Library", "South Portland Public Library"], 3],
     ["libraries", 0, ["Skidompha Library"], 2],
     ["liberry", 0, ["Skidompha Library", "Patten Free Library"], 3],
     // pick your own: the pyo flag and crops (p.cr) are searchable; "pick out books" isn't u-pick
