@@ -23,10 +23,9 @@ The owner, Dec 18: places with their own story (example: Coffin Pond's ice-cutti
 ## Applying with tools/add-facts.js
 Main now has tools/add-facts.js, which reads these harvest files as they are (`node tools/add-facts.js . tools/research-facts-harvest-2026-12-18/me-facts.json --dry`, then without --dry, then `node tools/check.js`). It skips keep entries, refuses repeats across all three sites, and lists places whose live dy changed since research for a hand merge.
 
-## Status (paused Dec 18, 6:05 PM, at the owner's request)
-- Maine: 928 of 1,821 places researched (52 of 73 batches' worth). 877 places have new facts (820 replace, 57 add), 3,294 facts in all. Trails, preserves, historic sites, museums, beaches and farms are done.
-- Maine still to research: 901 places, mostly libraries (120), rec (120), playgrounds (186), lessons (123), swim spots (85), markets, arts, games, skating, camps, groups. List: `queue/maine-remaining.json` (unresearched places put back at the front).
-- North Jersey (19 batches, 468 places) and Alberta (24 batches, 586 places): not started. Batches are in `queue/nj-*.json` and `queue/ab-*.json`.
+## Status (Dec 19, 4:40 PM)
+- Maine: all 1,821 places looked at except 32 cut off by the page-read cap (listed in queue/maine-remaining.json). 1,509 places have new facts (1,445 replace, 64 add), 5,430 facts in all. The rest were "none" (programs, leagues and businesses with no story of their own) or already had their own facts.
+- North Jersey (19 batches, 468 places) and Alberta (24 batches, 586 places): not started. Batches are in queue/nj-*.json and queue/ab-*.json.
 
 ## Resuming (a cloud research session)
 1. Read RESEARCH-BRIEF.md (the researcher brief) and tools/did-you-know.md.
