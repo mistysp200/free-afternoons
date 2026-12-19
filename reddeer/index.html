@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eD7szXL2FgSYa30azodIRFcPTnP7rNH7YnkHWoeX+TA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Tf2p9qTzP3UjMz4Sx6Pms7SqsCjiwCZf1/kqAUuO3Qk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2f653eb7e0">
 <title>Free Afternoons · Central Alberta</title>
@@ -290,25 +290,24 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .sfoot .link{text-decoration:none;color:light-dark(#b3261e,#ff9c93);border:1.5px solid currentColor;background:light-dark(#fdeceb,#2c1716)}
 .sfoot .btn.pri{background:var(--sea2);border-color:var(--sea2);color:light-dark(#fff,#0b1d12)}
 .fbar{position:sticky;top:var(--fbartop,60px);z-index:24;display:flex;align-items:center;gap:12px;height:66px;margin:0 0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
-.fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px 0 18px;border:0;border-radius:14px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(160deg,color-mix(in srgb,var(--sea) 60%,#000) 0%,color-mix(in srgb,var(--sea) 90%,#000) 60%,color-mix(in srgb,var(--sea) 68%,#000) 100%);color:#ffd57a;cursor:pointer;font:600 16px Inter,sans-serif;box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
-/* the Filters button: an animated rainbow border (3px), no gold outline */
-.fbarb::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:3px;pointer-events:none;background:linear-gradient(100deg,#e6b84f 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#e6b84f 100%);background-size:200% 100%;animation:magic 12s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
-.fbarb:focus-visible{outline:3px solid #fff;outline-offset:2px}
-@media(prefers-reduced-motion:reduce){.fbarb::before,.fbarf b{animation:none}}
-@media(hover:hover){.fbarb:hover{filter:brightness(1.12)}}
-.fbarb svg{width:22px;height:22px;flex:none;color:#ffd57a}
-.fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:rgba(255,255,255,.78)}
+.fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px 0 18px;border:2px solid var(--sea2);border-radius:999px;position:relative;background:var(--card);color:var(--ink);cursor:pointer;font:500 16px Inter,sans-serif;box-shadow:0 3px 12px rgba(0,0,0,.1);transition:box-shadow .2s,background-color .2s}
+/* the Filters button: the search bar's pill and outline; only the word Filters shimmers */
+.fbarb:focus-visible{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 30%,transparent)}
+@media(prefers-reduced-motion:reduce){.fbarf b{animation:none}}
+@media(hover:hover){.fbarb:hover{background:color-mix(in srgb,var(--sea2) 5%,var(--card))}}
+.fbarb svg{width:22px;height:22px;flex:none;color:var(--sea2)}
+.fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute)}
 .fbart{display:flex;align-items:baseline;gap:14px;min-width:0}
-.fbarf{flex:none;white-space:nowrap}
-.fbarf b{font:800 19px Archivo,sans-serif;background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
-.fbarb[aria-expanded=true]{box-shadow:0 0 24px -4px rgba(217,107,189,.95),0 2px 0 rgba(0,0,0,.3)}
+.fbarf{flex:none;white-space:nowrap;color:var(--sea2)}
+.fbarf b{font:800 19px Archivo,sans-serif;background:linear-gradient(100deg,light-dark(var(--sea2),#ffd57a) 0%,light-dark(#a8690f,#8fd3a8) 25%,light-dark(#b23f78,#ffc2ea) 50%,light-dark(#2d64ad,#9cc7ff) 75%,light-dark(var(--sea2),#ffd57a) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
+.fbarb[aria-expanded=true]{box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 22%,transparent),0 3px 12px rgba(0,0,0,.1)}
 #fbarClear{flex:none;font-size:14px}
 /* wide screens: a big centered button, Clear all off to the side. Phones: once stuck under the header it shrinks to a small shimmering tab (the bar keeps its height, so nothing jumps) */
 @media(min-width:701px){.fbar{justify-content:center;height:64px}.fbar:has(#fbarClear:not([hidden])) .fbarb{width:min(560px,100% - 160px)}.fbarb{width:min(560px,100%);justify-content:center;height:50px;font-size:17px}.fbarf b{font-size:23px}.fbarb svg{width:26px;height:26px}#fbarClear{position:absolute;right:0}}
 @media(max-width:700px){.fbar{justify-content:center}
 .fbar.stuck{background:none;border-color:transparent;pointer-events:none}
-.fbar.stuck .fbarb{pointer-events:auto;align-self:flex-start;height:32px;padding:0 16px;gap:6px;border-radius:12px}
-.fbar.stuck .fbarb::before{padding:2px}.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:14px}
+.fbar.stuck .fbarb{pointer-events:auto;align-self:flex-start;height:34px;padding:0 16px;gap:6px;border-width:1.5px}
+.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:14px}
 .fbar.stuck .fbarc,.fbar.stuck #fbarClear{display:none}
 /* pinned: a strip in the page color under the header, fading out below, so the cards slide underneath the button */
 .fbar.stuck{height:50px;margin-bottom:26px;background:var(--bg);border-image:conic-gradient(var(--bg) 0 0) fill 0/0/0 100vmax;pointer-events:auto}
@@ -1122,16 +1121,133 @@ body.giftopen{overflow:hidden}
  .hero .hin{flex:1;display:flex;flex-direction:column}
  .hero .htext{flex:1;display:flex;flex-direction:column;justify-content:center}
 }
+/* POLISH LAYER (Dec 19, 2026): one quiet finish over everything above, all three sites.
+   Type: Archivo for headings, Inter for text; sizes 11 / 13 / 14 / 15 / 16 / 18 / 22 / 30+.
+   Space: 4, 8, 12, 16, 20, 24. Corners: 8 small, 12 controls, 14 cards, 20 dialogs.
+   Lines: neutral hairlines (--hair, --hair2) instead of three rotating outline colors.
+   Color: the site color for action and status, gold for homeschool and primary buttons; nothing animated for show.
+   To undo, delete this block. */
+:root{--hair:color-mix(in srgb,var(--ink) 11%,transparent);--hair2:color-mix(in srgb,var(--ink) 19%,transparent);
+ --sh1:0 1px 2px rgb(16 28 22/.05),0 1px 3px rgb(16 28 22/.04);--sh2:0 8px 24px -10px rgb(16 28 22/.22),0 2px 6px -2px rgb(16 28 22/.08);
+ --sh3:0 28px 60px -20px rgb(8 18 14/.42),0 10px 20px -10px rgb(8 18 14/.16);--ease:cubic-bezier(.2,.75,.25,1);
+ --edge:var(--hair2);--edge2:var(--hair2);--edge3:var(--hair2)}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+.st,.dc,.evd,.md,.trip .tm,.tchip .td{font-variant-numeric:tabular-nums}
+/* motion: one easing, short and soft */
+.btn,.chip,.wbtn,.mybtn,.bell,.geo,.sel,.qbox input,.ach,.vsw button,.tabs .ti,.card{transition:background-color .2s var(--ease),border-color .2s var(--ease),box-shadow .25s var(--ease),color .2s var(--ease),transform .15s var(--ease)}
+@media(hover:none){.btn:active,.chip:active,.wbtn:active,.dc:active,.qbox .qgo:active{transform:scale(.97)}}
+@media(prefers-reduced-motion:reduce){.btn,.chip,.wbtn,.dc,.qbox .qgo{transform:none!important}}
+/* focus: one ring in the site color (white over the photo) */
+.btn:focus-visible,.chip:focus-visible,.chead:focus-visible,.wstar:focus-visible,.todsel:focus-visible,.md:focus-visible,.tabs button:focus-visible,.ach:focus-visible,.wbtn:focus-visible,.tchip:focus-visible,.qbox .qgo:focus-visible,.link:focus-visible{outline:2px solid var(--sea2);outline-offset:2px}
+.dc:focus-visible,.hero .chip:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* header: borderless, matched controls; icons in one color */
+.mybtn,.bell{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.06)}
+@media(hover:hover){.mybtn:hover,.bell:hover{background:rgba(255,255,255,.14)}}
+.mybtn span{color:inherit}
+.mybtn svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mybtn svg [fill=currentColor]{stroke:none}
+@media(max-width:600px){
+ .top .mybtn,.top .bell{height:40px;border:0;background:transparent;border-radius:12px}
+ .top .bell{width:40px}
+ .top .mybtn{width:auto;min-width:46px;padding:0 3px;gap:3px;font:600 10.5px/1.1 Inter,sans-serif;letter-spacing:.01em}
+ .top .mybtn svg{width:20px;height:20px}
+ .top .mybtn:active,.top .bell:active{background:rgba(255,255,255,.14)}
+}
+
+/* Filters: the site color, solid, a gold count; no rainbow and no glow */
+.fbarb{background:var(--sea);color:#fff;box-shadow:var(--sh2)}
+.fbarb::before{display:none}
+.fbarb svg{color:color-mix(in srgb,var(--gold) 80%,#fff)}
+.fbarf b,.prow .fbtn b{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#fff;-webkit-text-fill-color:#fff;animation:none;font-weight:700}
+.fbarc{color:rgba(255,255,255,.72)}
+.fbarb[aria-expanded=true]{box-shadow:0 0 0 3px color-mix(in srgb,var(--sea2) 35%,transparent),var(--sh2)}
+@media(hover:hover){.fbarb:hover{filter:none;background:color-mix(in srgb,var(--sea) 93%,#fff)}}
+@media(min-width:701px){.fbarf b{font-size:20px}.fbarb{height:48px;border-radius:14px}}
+.prow .fbtn{background:var(--sea);color:#fff}.prow .fbtn::before{display:none}
+
+/* Homeschool chip: still gold, but still */
+.chip.hsm{box-shadow:none}
+.hsm .mag{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--buoy);-webkit-text-fill-color:currentColor;animation:none}
+.hsm .spk{animation:none}
+.chip.hsm[aria-pressed=true] .mag{background:none;color:#fff}
+
+/* search, sort, map */
+.qbox input{border:1px solid var(--hair2);box-shadow:var(--sh1)}
+.qbox input:focus{border-color:var(--sea2);box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 18%,transparent)}
+.sel{border-width:1px;border-radius:12px}
+#mapBtn{background:var(--card);border:1px solid var(--hair2);color:var(--sea2);box-shadow:var(--sh1)}
+@media(hover:hover){#mapBtn:hover{filter:none;border-color:var(--sea2)}}
+.vsw{border-color:var(--hair)}
+.hint{background:var(--soft);border-color:transparent;color:var(--mute)}
+
+/* buttons */
+.btn{border-width:1px;border-radius:12px}
+.btn:not(.pri):not(.sea):not(.in){border-color:var(--hair2)}
+@media(hover:hover){.btn:not(.pri):not(.sea):not(.in):hover{border-color:var(--sea2);color:var(--sea2)}}
+.btn.pri,.btn.sea,.btn.in{box-shadow:var(--sh1)}
+.wbtn{border-color:var(--hair2)}
+.chip{border-width:1px}
+
+/* cards: hairline, soft lift, quieter labels */
+.list{gap:12px}
+.card{border-color:var(--hair);border-radius:14px;box-shadow:var(--sh1)}
+@media(hover:hover){.card:not(:has(.chead[aria-expanded=true])):hover{border-color:var(--hair2);box-shadow:var(--sh2)}}
+.card:has(.chead[aria-expanded=true]){box-shadow:var(--sh2)}
+.chead{padding:14px 16px 6px}
+.card.fr .chead{padding-top:30px}
+.tags,.tstrip{padding-left:16px;padding-right:16px}
+.tags{padding-bottom:14px}
+.ftag{top:0;left:0;padding:6px 10px 5px 16px;border-radius:0 0 10px 0;font-size:10.5px;letter-spacing:.1em}
+.meta{font-size:14px}
+.tag{border-radius:999px;padding:2px 9px}
+.tag.tp{color:var(--mute);background:var(--soft)}
+.st-open{background:color-mix(in srgb,var(--sea2) 12%,transparent);color:var(--sea2)}
+.cmore{color:var(--mute);font-weight:500}
+@media(hover:hover){.card:hover .cmore{color:var(--sea2)}}
+.det{padding:14px 16px 16px;border-top-color:var(--hair)}
+.det .sech{border-top:1px solid var(--hair);font-weight:700;font-size:18px;color:var(--ink);margin-top:10px}
+.gl{background:var(--soft);border-color:transparent}
+.res,.tshare,.mlist li,.ncard,.evrow{border-color:var(--hair)}
+
+/* events */
+.evday{border-top:1px solid var(--hair);font-weight:700}
+.evday:first-child,.evh+.evday{border-top:0}
+.ev p{font-size:15px}
+
+/* side column, panels, suggestion bar, footer */
+.panel{border-color:var(--hair);border-radius:16px}
+.suggbar{border:1px solid var(--hair);background:var(--soft)}
+.foot{border-top-color:var(--hair)}
+
+/* welcome card and tour: a plain card with a soft shadow */
+.tour{border:1px solid var(--hair);background:var(--card);box-shadow:var(--sh3);border-radius:20px}
+.tour.welcome h3{font-size:21px}
+.tour p{color:color-mix(in srgb,var(--ink) 82%,var(--card))}
+
+/* dialogs: soft entrance, no doubled gaps */
+dialog{border-color:var(--hair);border-radius:20px;box-shadow:var(--sh3)}
+dialog::backdrop{background:rgb(6 16 12/.5);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+dialog[open]{animation:dlgIn .24s var(--ease)}
+@keyframes dlgIn{from{opacity:0;transform:translateY(10px) scale(.985)}}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
+dialog form>p,dialog form>h3{margin-top:0;margin-bottom:0}
+dialog form{padding:20px}
+
+/* phones: hold the day row's full height from the first paint, so the heading never jumps when the cards and weather arrive */
+@media(max-width:600px){.hero .days{min-height:105px}.hero .dayswrap{min-height:115px}}
+/* and a same-size stand-in for the cover's Homeschool Resources link, which the script adds a moment later */
+.hsres{visibility:hidden;pointer-events:none}.hspill:not(.hsres)+.hsres{display:none}
 </style>
 </head>
 <body data-tab="places">
 <header class="top">
   <div class="brand"><button type="button" class="logob" id="siteSw" aria-haspopup="true" aria-expanded="false" aria-controls="siteMenu" aria-label="Switch region (now Central Alberta)"><img class="logo" src="logo.jpg" alt="" width="54" height="36"></button><div class="sitem" id="siteMenu" hidden><a href="../"><img src="../logo.svg" alt="" width="36" height="24">Maine</a><a href="../reddeer/" aria-current="page"><img src="../reddeer/logo.jpg" alt="" width="36" height="24">Central Alberta</a></div><span class="bt"><span class="bn" translate="no"><span class="w1">Free</span> <span class="w2">Afternoons</span></span><span class="tagline"><span class="nplaces">800+</span> places for central Alberta adventures, <span class="nplaces">500+</span> of them free.</span></span></div>
   <button class="bell lbtn" id="langBtn" type="button" aria-haspopup="dialog" aria-label="Language"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.6 3.7 5.6 3.7 9s-1.3 6.4-3.7 9c-2.4-2.6-3.7-5.6-3.7-9S9.6 5.6 12 3z"/></svg></button>
-  <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog">Sign in</button>
-  <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true">★</span> My trips</button>
+  <button class="mybtn" id="authBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.4-3.9 3.4-6.4 7.2-6.4s6.8 2.5 7.2 6.4"/></svg></span> Sign in</button>
+  <button class="mybtn" id="mineBtn" type="button" aria-haspopup="dialog"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></svg></span> My trips</button>
   <button class="mybtn" id="frBtn" type="button" aria-haspopup="dialog" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="16.8" cy="9" r="2.6" fill="currentColor" opacity=".75"/><path d="M16.2 13.6c3.1-.2 5.3 2 5.3 5.4h-4.4c0-2.2-.4-3.9-.9-5.4z" fill="currentColor" opacity=".75"/></svg></span> Friends</button>
-  <div class="notif"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
+  <div class="notif" hidden><button class="bell" id="bell" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="npanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zM9.5 18a2.5 2.5 0 0 0 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="badge" id="bellN" hidden></span></button>
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
 <div class="lbar" id="lbar" hidden></div>
@@ -1151,6 +1267,7 @@ body.giftopen{overflow:hidden}
     <div class="prow"><div class="pctl"><button type="button" class="daybtn" id="dayBtn" aria-expanded="false" aria-controls="dayswrap"></button>
 </div>
     </div>
+    <span class="hspill hsres" aria-hidden="true">Resources</span>
     <div class="sheet" id="sheet" hidden></div>
   </div>
 </section>
@@ -1291,7 +1408,7 @@ body.giftopen{overflow:hidden}
 <dialog id="about" aria-labelledby="aboutTitle">
   <form method="dialog">
     <h3 style="font-size:22px" id="aboutTitle">About Free Afternoons</h3>
-    <p>Free Afternoons was made as a gift, a simple way for families to find new places and explore central Alberta with friends, without digging through facebook and yelp to get there.</p>
+    <p>Free Afternoons was made as a gift, a simple way for families to find new places and explore central Alberta with friends, without digging through Facebook and Yelp to get there.</p>
     <p>Free Afternoons doesn't cost anything to use. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
     <p class="note"><a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></p>
     <p class="note">We check listings against each place's own website and mark any we're still confirming. Hours and prices change, so check before you go. Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
@@ -3657,7 +3774,7 @@ function openAccount(first){$("#auAcctH").textContent=first?"What name should ot
   $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;$("#auNewLP").hidden=first||!FR_OK||!MYCODE;AUFIRST=first;
   $("#auFindT").innerHTML=first?"Let families find me by name. You can change this later in Account.":'Let members find me by name in Find friends<br><span class="note">Anyone who knows your email address can still find you.</span>';
   if(first){$("#auFind").checked=false;$("#auFindL").hidden=false}else loadFindable();renderPushBox(first);if(first)$("#auBlk").hidden=true;else renderBlocked();$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
-function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:"Sign in";$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
+function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.4-3.9 3.4-6.4 7.2-6.4s6.8 2.5 7.2 6.4"/></svg></span> Sign in`;$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
   authMsg("#auEmailErr","");const ct=tsToken();if(ct===null)return;btn.disabled=true;btn.textContent="Sending…";
