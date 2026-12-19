@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-S8RS4PCWAdfc6G8ufqC/95WCWk6ZL4514UEFhrZEg20=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Fd5HTGxUNYC9WEqg7O/PLhp6pZRAXq7gwbj0L2RKgns=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2f653eb7e0">
 <title>Free Afternoons · Central Alberta</title>
@@ -154,7 +154,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .invbox .checks label{display:flex;gap:8px;align-items:center;font-size:14px}
 .invbox .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .nempty{padding:4px 10px 10px;font-size:14px;color:var(--mute);margin:0}
-.from{position:relative;display:flex;align-items:center;gap:8px;margin:10px auto 0;max-width:560px}
+.from{position:relative;display:flex;align-items:center;gap:8px;margin:18px auto 0;max-width:560px}
 .geo{flex:none;width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.3);border-radius:8px;background:rgba(255,255,255,.12);color:#fff;cursor:pointer}
 .geo[hidden]{display:none}
 @media(hover:hover){.geo:hover{background:rgba(255,255,255,.2)}}
@@ -180,7 +180,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .faiths .fl{fill:currentColor}
 .faiths .hub{fill:var(--bg);stroke:currentColor;stroke-width:1.6}
 .faiths .om{fill:currentColor;font:500 18px "Noto Sans Devanagari","Nirmala UI","Devanagari Sangam MN",sans-serif}
-.days{position:relative;display:flex;gap:6px;overflow-x:auto;padding:14px 2px 4px;scroll-snap-type:x proximity}
+.days{position:relative;display:flex;gap:8px;overflow-x:auto;padding:22px 2px 6px;scroll-snap-type:x proximity}
 .dayswrap{position:relative}
 .dayswrap.paged{padding:0 34px}
 .dnav{position:absolute;top:calc(50% + 5px);transform:translateY(-50%);width:30px;height:30px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.16);color:#fff;display:none;place-items:center;cursor:pointer}
@@ -191,7 +191,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .dayswrap.paged .dnav{display:grid}
 .dnav.off{visibility:hidden}
 .days.paged{scrollbar-width:none;scroll-snap-type:x mandatory;clip-path:inset(0 2px 0 0)}
-.days.paged>.dc{flex:0 0 calc((100% - 4px - (var(--dn) - 1)*6px)/var(--dn));min-width:0;scroll-snap-align:start}
+.days.paged>.dc{flex:0 0 calc((100% - 4px - (var(--dn) - 1)*8px)/var(--dn));min-width:0;scroll-snap-align:start}
 .days.paged.more{-webkit-mask-image:none;mask-image:none}
 /* touch screens swipe the day cards, so no arrows there (a mouse can't swipe); the right-edge fade says there are more days */
 @media(hover:none) and (pointer:coarse){.dayswrap.paged{padding:0}.dayswrap.paged .dnav{display:none}.days.paged.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}}
@@ -771,7 +771,7 @@ form[hidden]{display:none}
  .hero{padding-top:14px;padding-bottom:14px}
  .days{padding-top:10px}
  .dnav{top:calc(50% + 3px)}
- .prow{gap:8px;margin-top:8px}
+ .prow{gap:8px;margin-top:12px}
  .foot a{display:inline-block;padding:6px 0}
  .todsel{flex:none}
  /* with the drive-time pill showing, the four controls make two even rows: time and distance, then price and Filters */
@@ -795,11 +795,11 @@ form[hidden]{display:none}
  .hin h1{font-size:clamp(18px,5.4vw,23px);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
  .hsub,.htext::before{display:none}
  .from,.prow{width:100%;box-sizing:border-box}
- .from{margin-top:8px}
+ .from{margin-top:14px}
  #fromIn{max-width:none;min-height:40px}
  .dayswrap{order:5;display:none}
  .hero.dopen .dayswrap{display:block}
- .days{padding-top:8px}
+ .days{padding-top:12px}
  .sheet{order:6}
  .prow{margin-top:8px;gap:8px}
  .pctl{display:flex;flex:1 1 100%;gap:6px;overflow-x:auto;scrollbar-width:none}
@@ -1402,7 +1402,10 @@ const RLNK=(()=>{
    place in its list, so neighbours don't change together. This browser remembers what it has shown (fa.dyk, on the device only) and rests a fact
    for six months or more: facts it has never shown come first, then the one shown longest ago (so a place with few facts cycles oldest first). Tested by tools/dyk-tests.js. */
 const dykPick=(a,name,now,m)=>{if(a.length<2)return a[0];const hs=t=>{let x=0;for(const c of t)x=(x*31+c.charCodeAt(0))|0;return x>>>0},h=hs(name),day=Math.floor(now/864e5),beat=Math.floor((day+h%3)/3),fk=f=>hs(f[0]).toString(36);m.f=m.f||{};m.p=m.p||{};for(const k in m.f)if(day-m.f[k]>366)delete m.f[k];for(const k in m.p)if(Math.abs(beat-m.p[k][0])>2)delete m.p[k];const l=m.p[name];let f=l&&l[0]===beat?a.find(x=>fk(x)===l[1]):null;if(!f){const c=(beat+h)%a.length;let o=null;for(let k=0;k<a.length&&!f;k++){const x=a[(c+k)%a.length],d=m.f[fk(x)];if(d==null)f=x;else if(!o||d<m.f[fk(o)])o=x}f=f||o}m.f[fk(f)]=day;m.p[name]=[beat,fk(f)];return f};
-const dykHTML=p=>{const a=p.dy;if(!Array.isArray(a)||!a.length)return"";const m=store.get("fa.dyk",{}),f=dykPick(a,p.n,Date.now(),m);if(a.length>1)store.set("fa.dyk",m);const u=/^https:\/\//.test(f[1]||"")?f[1]:"";return`<div class="w dyk"><b>Did you know?</b>${lk(f[0],p.id)}${u?` <a class="dsrc" href="${esc(u)}" target="_blank" rel="noopener">source</a>`:""}</div>`};
+/* Library and book facts (LIBF, filled by the pool block below): public libraries draw from this shared pool. A library with no facts of its own gets the whole pool, each in its own order; one with 3 or more of its own adds three from the pool after them. */
+const LIBF=[/*LIBF-START*/];/*LIBF-END*/
+const dykList=p=>{const own=Array.isArray(p.dy)?p.dy:[];if(p.ty!=="library"||!LIBF.length)return own;let h=0;for(const c of p.n)h=(h*31+c.charCodeAt(0))|0;h>>>=0;const k=h%LIBF.length,pool=LIBF.slice(k).concat(LIBF.slice(0,k));return own.length>=3?own.concat(pool.slice(0,3)):own.length?own.concat(pool.slice(0,Math.max(0,6-own.length))):pool};
+const dykHTML=p=>{const a=dykList(p);if(!a.length)return"";const m=store.get("fa.dyk",{}),f=dykPick(a,p.n,Date.now(),m);if(a.length>1)store.set("fa.dyk",m);const u=/^https:\/\//.test(f[1]||"")?f[1]:"";return`<div class="w dyk"><b>Did you know?</b>${lk(f[0],p.id)}${u?` <a class="dsrc" href="${esc(u)}" target="_blank" rel="noopener">source</a>`:""}</div>`};
 let PLX=null;const lk=(t,self,ll)=>(PLX||(PLX=PLNK.make(PLACES.map(p=>[p.n,p.id,p.ll]).concat(Object.entries(SAMENAME)),PLACES.map(p=>p.t)))).html(t,self,ll);
 /* Trails, preserves, beaches and park playgrounds with no posted hours are open dawn to dusk, so they count as open, not "check ahead".
    Classes, clubs, shows, games, markets and volunteer groups with no open hours run on their own dates: they get "By schedule" and
@@ -1818,7 +1821,7 @@ const wxText=i=>`${wxWord(WX.weather_code[i])}, ${Math.round(WX.temperature_2m_m
 function fadeDays(){const d=$("#days"),more=d.scrollWidth-d.clientWidth-d.scrollLeft>4;d.classList.toggle("more",more);$("#dPrev").classList.toggle("off",d.scrollLeft<=4);$("#dNext").classList.toggle("off",!more)}
 /* when the day cards do not all fit, they show as whole cards (same width, even margins) with arrows to page through them */
 function layoutDays(){const d=$("#days"),w=$("#dayswrap");w.classList.remove("paged");d.classList.remove("paged");d.style.removeProperty("--dn");
-  if(d.scrollWidth>d.clientWidth+1){w.classList.add("paged");d.style.setProperty("--dn",Math.max(2,Math.min(6,Math.floor((d.clientWidth+6)/84))));d.classList.add("paged");
+  if(d.scrollWidth>d.clientWidth+1){w.classList.add("paged");d.style.setProperty("--dn",Math.max(2,Math.min(6,Math.floor((d.clientWidth+8)/86))));d.classList.add("paged");
     const on=d.querySelector(".dc[aria-pressed=true]");if(on&&(on.offsetLeft<d.scrollLeft||on.offsetLeft+on.offsetWidth>d.scrollLeft+d.clientWidth))d.scrollLeft=on.offsetLeft-2}
   fadeDays()}
 const dayNums=i=>{const c=WX.weather_code[i],snow=c>=71&&c<=77||c===85||c===86,p=WX.precipitation_probability_max[i]??0;return`<div class="dt">${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°</div><div class="dp">${p}% ${snow?"snow":"rain"}</div>`};
