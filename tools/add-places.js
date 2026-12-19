@@ -8,6 +8,7 @@ const P=new Function(fs.readFileSync(file,'utf8')+';return PLACES')();
 const lines=a.filter(e=>!(fix[e.n]&&fix[e.n].drop)).map(e=>{Object.assign(e,fix[e.n]||{});if(P.some(p=>p.n===e.n))throw 'dupe '+e.n;
  for(const k of ['ed','tip','ct','hs','pk'])if(e[k]&&/!|isn't posted|sources disagree|unclear|unconfirmed/i.test(e[k]))throw e.n+' '+k+': '+e[k];
  if(e.web)e.web=e.web.replace(/^https?:\/\//,'').replace(/\/$/,'');
+ if(e.f)e.f=String(e.f).split(/[\s,]+/).filter(Boolean).join(' '); // flags are space-separated
  return '{'+K.filter(k=>e[k]!==undefined&&!(k==='hu'&&!e[k].length)).map(k=>k+':'+JSON.stringify(e[k])).join(',')+'}'});
 let s=fs.readFileSync(file,'utf8');const i=s.indexOf('\n];\n',s.indexOf('const PLACES=['));if(i<0)throw 'end';
 const before=s.slice(0,i).replace(/,?\s*$/,'');s=before+(before.endsWith('[')?'\n':',\n')+lines.join(',\n')+s.slice(i);fs.writeFileSync(file,s);
