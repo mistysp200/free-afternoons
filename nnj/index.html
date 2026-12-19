@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://freeafternoons.org/nnj/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey">
+<meta property="og:image:alt" content="The swim dock at Fayson Lakes in Kinnelon, New Jersey">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Free Afternoons: a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties, made for homeschool families. Pick a day and drive time to see 650+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
 <link rel="icon" href="icon.png" type="image/png">
@@ -176,6 +176,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 /*MAINE-BANNER*/
 /* The banner photo (Fayson Lakes) has bright clouds behind the headline: a soft dark band sits behind the headline and subtitle only, plus a quiet photo credit. The Alberta build drops this block. */
 .hero{position:relative;overflow-x:clip}
+@media(min-width:901px){.hero{min-height:341px}}
 .htext{position:relative;isolation:isolate}
 .htext::before{content:"";position:absolute;z-index:-1;left:calc(50% - 50vw);width:100vw;top:-12px;bottom:-24px;pointer-events:none;background:linear-gradient(to bottom,rgba(10,20,44,0) 0,rgba(10,20,44,.12) 14%,rgba(10,20,44,.3) 30%,rgba(10,20,44,.42) 46%,rgba(10,20,44,.42) 58%,rgba(10,20,44,.3) 74%,rgba(10,20,44,.12) 88%,rgba(10,20,44,0) 100%)}
 .hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgba(0,0,0,.5)}
@@ -1060,6 +1061,7 @@ body.giftopen{overflow:hidden}
     </div>
     <div class="sheet" id="sheet" hidden></div>
   </div>
+  <span class="phcred by">by Ryan Knaus</span>
 </section>
 
 <nav class="tabs" role="tablist">
@@ -1228,7 +1230,7 @@ body.giftopen{overflow:hidden}
     </ul>
     <p class="note">Drive times are by road from the center of your town, so allow extra for traffic, weather and stops.</p>
     <h3 style="font-size:18px">Credits</h3>
-    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL</a>), which also help place the pins; the map is drawn with <a href="https://leafletjs.com/" rel="noopener">Leaflet</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using OpenStreetMap roads. Some addresses were located with the U.S. Census Bureau geocoder. Fonts: Archivo, Inter, Noto Sans Devanagari and Fraunces (<a href="https://openfontlicense.org/" rel="noopener">SIL Open Font License</a>). Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Link preview photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>
+    <p class="note">Weather by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a>. Map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL</a>), which also help place the pins; the map is drawn with <a href="https://leafletjs.com/" rel="noopener">Leaflet</a>. Drive times from <a href="https://project-osrm.org/" rel="noopener">OSRM</a>, using OpenStreetMap roads. Some addresses were located with the U.S. Census Bureau geocoder. Fonts: Archivo, Inter, Noto Sans Devanagari and Fraunces (<a href="https://openfontlicense.org/" rel="noopener">SIL Open Font License</a>). Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>).</p>
     <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>

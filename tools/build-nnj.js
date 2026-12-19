@@ -40,7 +40,7 @@ rep(`<meta name="theme-color" content="#0b4330"`, `<meta name="theme-color" cont
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
-rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey"`);
+rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="The swim dock at Fayson Lakes in Kinnelon, New Jersey"`);
 rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
   `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties, made for homeschool families. Pick a day and drive time to see ${NP} places that are open, with cost, learning topics and homeschool programs.`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
@@ -52,6 +52,8 @@ repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 /* Alberta and North Jersey: a quiet email line at the bottom of About (no Contact-us footer link) */
 rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
+/* the top of the page lost its time and price rows on Dec 18, which made the banner about 37px shorter and cropped the dock: keep the old height on wide screens */
+rep(`.hero{position:relative;overflow-x:clip}`, `.hero{position:relative;overflow-x:clip}\n@media(min-width:901px){.hero{min-height:341px}}`);
 /* hero: the dry dock at Fayson Lakes, Kinnelon (hero.jpg, 2400x1200, the owner's own photo; anchored near the top of the deck so wide screens show the deck top, treeline and sky) */
 rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 34%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
@@ -60,8 +62,6 @@ repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--b
 /* ---- words on the page ---- */
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`,
   `Trails, ledges, fire towers, lakes and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
-/* the hero photo is not the owner's: its credit is in the footer line */
-rep(`  <span class="phcred by">by Ryan Knaus</span>\n`, "");
 /* language help: the most common languages after English in Bergen and Passaic counties */
 rep('const FAVSHAPE="M6.1 23.0L5.2 21.6L4.7 11.8L6.3 11.1L6.0 10.7L7.2 9.6L8.6 4.8L11.3 1.0L12.0 1.2L12.0 2.1L12.5 2.4L14.8 1.5L16.4 3.0L16.3 9.9L17.6 10.3L17.5 11.9L18.0 12.7L18.6 12.5L19.3 14.3L18.5 15.1L18.1 14.8L17.7 15.3L17.2 15.2L17.2 15.6L16.5 15.6L15.5 16.7L15.2 15.9L14.9 15.9L15.0 16.7L14.2 17.0L14.0 16.4L13.6 16.7L12.7 16.7L12.7 16.0L12.2 16.2L11.9 18.1L11.2 18.7L10.5 18.5L9.2 19.7L8.6 19.6L8.5 19.0L7.7 19.9L7.9 20.5L7.3 20.6Z";', 'const FAVSHAPE="M15.5 3.0L17.9 4.4L17.0 7.1L15.9 7.7L15.2 9.1L17.2 9.8L17.3 10.9L16.5 15.9L14.3 19.6L12.8 20.7L11.6 23.0L10.9 21.5L8.8 20.7L6.3 18.7L6.1 17.1L7.2 15.5L9.1 14.7L9.2 14.0L11.4 12.5L11.7 11.6L9.7 9.8L9.6 8.6L8.7 8.3L8.6 7.2L9.7 5.6L9.1 4.6L10.9 2.7L11.3 1.7L12.3 1.0Z";');
 rep(`const LANGS=["pt","es","so","ar","fr"];`, `const LANGS=["es","ko","ar","pl","zh"];`);
@@ -70,7 +70,7 @@ rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span cla
 rep(`<h1>Plan your <span class="hplace">Maine</span> adventures</h1>`, `<h1>Plan your <span class="hplace">North Jersey</span> adventures</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
-  ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Link preview photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);
+  ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>).</p>`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of North Jersey.`);
 rep(`HOME.unset?"in Maine":`, `HOME.unset?"in North Jersey":`);
