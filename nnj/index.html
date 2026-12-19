@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-uZkmbey/3pW6yQFQ3QaccOIBH+VRrm48uhZ8v8GY7NU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QEJ7LVIsAQ9+LO6TXL3Pek5u1YEdFGrtywtGM1Bv9+E=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="86bd1a21dc">
 <title>Free Afternoons · North Jersey</title>
@@ -29,6 +29,7 @@
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&text=Filters&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday: a quick, friendly planner for families
    IDEA the harbour notice board: pick a day, see what's open, see who's going
@@ -283,17 +284,17 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 @media(hover:hover){.fbarb:hover{filter:brightness(1.12)}}
 .fbarb svg{width:22px;height:22px;flex:none;color:#ffd57a}
 .fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:rgba(255,255,255,.78)}
-.fbarc:not(:empty)::after{content:" \00b7"}
+.fbarc:not(:empty)::before{content:"\00b7";margin-right:.4em}
 .fbarf{flex:none;white-space:nowrap}
-.fbarf b{font:800 17px Archivo,sans-serif;background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
+.fbarf b{display:inline-block;padding:0 5px;font:700 27px/1.3 "Dancing Script",cursive;background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
 .fbarb[aria-expanded=true]{box-shadow:0 0 24px -4px rgba(217,107,189,.95),0 2px 0 rgba(0,0,0,.3)}
 #fbarClear{flex:none;font-size:14px}
 /* wide screens: a big centered button, Clear all off to the side. Phones: once stuck under the header it shrinks to a small shimmering tab (the bar keeps its height, so nothing jumps) */
-@media(min-width:701px){.fbar{justify-content:center;height:74px}.fbar:has(#fbarClear:not([hidden])) .fbarb{width:min(560px,100% - 160px)}.fbarb{width:min(560px,100%);justify-content:center;height:60px;font-size:17px}.fbarf b{font-size:20px}.fbarb svg{width:26px;height:26px}#fbarClear{position:absolute;right:0}}
+@media(min-width:701px){.fbar{justify-content:center;height:74px}.fbar:has(#fbarClear:not([hidden])) .fbarb{width:min(560px,100% - 160px)}.fbarb{width:min(560px,100%);justify-content:center;height:60px;font-size:17px}.fbarf b{font-size:34px}.fbarb svg{width:26px;height:26px}#fbarClear{position:absolute;right:0}}
 @media(max-width:700px){.fbar{justify-content:center}
 .fbar.stuck{background:none;border-color:transparent;pointer-events:none}
 .fbar.stuck .fbarb{pointer-events:auto;align-self:flex-start;height:32px;padding:0 16px;gap:6px;border-radius:0 0 12px 12px}
-.fbar.stuck .fbarb::before{padding:2px}.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:14px}
+.fbar.stuck .fbarb::before{padding:2px}.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:20px}
 .fbar.stuck .fbarc,.fbar.stuck #fbarClear{display:none}}
 #results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}
 .sheet.float{position:fixed;z-index:26;left:max(3vw,16px);right:max(3vw,16px);top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
@@ -310,10 +311,8 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 #results{grid-area:re;scroll-margin-top:120px}
 #plans{grid-area:pl;display:grid;gap:14px}
 .rhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:0 0 12px}
-.rtitle{margin-right:auto}
-.rtitle h2{font-size:clamp(24px,2.6vw,30px)}
-.rtitle p{margin:3px 0 0;color:var(--mute);font-weight:500}
-.cline{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px}
+.lhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:14px 0 12px}.lhead h2{margin:0 auto 0 0;font-size:clamp(24px,2.6vw,30px)}
+.scrow{text-align:center}.scrow:has(#scBtn[hidden]){display:none}
 .scbtn{border:0;background:none;padding:6px 0 0;margin:0;font:inherit;font-size:13px;font-weight:500;color:var(--mute);text-decoration:underline;text-underline-offset:2px;cursor:pointer;opacity:.85}
 @media(hover:hover){.scbtn:hover{opacity:1}}
 .scbtn:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
@@ -363,11 +362,12 @@ body.fromvis .hint .hloc{display:none}
 .pager[hidden]{display:none}
 .pager .ptot{flex-basis:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:2px}
 .card{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
-.vsw{display:inline-flex;gap:2px;padding:3px;margin:0 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
-.vsw button{border:0;background:none;color:var(--mute);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;cursor:pointer}
-.vsw .helpl{color:var(--spruce);font:600 14px Inter,sans-serif;padding:7px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.vsw{display:flex;gap:4px;padding:5px;margin:0 0 14px;border:1px solid color-mix(in srgb,var(--sea2) 45%,transparent);border-radius:999px;background:var(--soft)}
+.vsw button{flex:1;border:0;background:none;color:var(--ink);font:700 17px Archivo,sans-serif;padding:13px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.vsw .helpl{flex:1.4;text-align:center;color:var(--spruce);font:700 16px Archivo,sans-serif;padding:13px 10px;border-radius:999px;text-decoration:none;white-space:nowrap}
 #xcbar p{margin:0 0 8px;color:var(--mute);font-size:14px}#xcbar .row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}body[data-view=clubs] #hints{display:none}
-.vsw button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+@media(hover:hover){.vsw button:hover,.vsw .helpl:hover{background:color-mix(in srgb,var(--sea2) 18%,transparent)}}
+.vsw button[aria-pressed=true]{background:var(--sea2);color:light-dark(#fff,#0f1a14);box-shadow:0 2px 8px rgba(0,0,0,.25)}
 body[data-view=events] #sort,body[data-view=events] #mapBtn,body[data-view=events] #mapwrap,body[data-view=events] #pager,body[data-view=events] #hints{display:none}
 .ve,body[data-view=events] .vp{display:none}body[data-view=events] .ve{display:inline}
 .evh{margin:14px 2px 6px;font:700 13px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}.evh:first-child{margin-top:0}
@@ -738,7 +738,7 @@ form[hidden]{display:none}
  .tabs .helpl{flex:1;padding:12px 4px;font-weight:600;color:var(--spruce);border-bottom:3px solid transparent;text-align:center;text-decoration:none;white-space:nowrap}
  .tabs button,.tabs .helpl{flex:1 1 auto;font-size:14px;padding-left:3px;padding-right:3px}
  @media(max-width:360px){.tabs{padding:0 4px}.tabs button,.tabs .helpl{font-size:12px;padding-left:1px;padding-right:1px}}
- .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--buoy)}
+ .tabs button[aria-selected=true]{color:var(--ink);font-weight:700;background:color-mix(in srgb,var(--sea2) 20%,transparent);border-bottom-color:var(--sea2)}
  .tabs .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--buoyBg);color:var(--buoy);font-size:12px}
  .cols{display:block;padding-top:16px}
  body[data-tab=places] #plans{display:none}
@@ -991,24 +991,27 @@ body.giftopen{overflow:hidden}
   <main id="results">
     <div class="vsw" role="group" aria-label="Show places, events or sports and clubs"><button type="button" data-view="places" aria-pressed="true">Places</button><button type="button" data-view="events" aria-pressed="false">Events</button><button type="button" data-view="clubs" aria-pressed="false">Sports &amp; clubs</button><a class="helpl" href="help.html">Free help for families</a></div>
     <div id="xcbar" hidden></div>
-    <div class="rhead"><div class="rtitle"><h2 id="rh">Places</h2><div class="cline"><p id="count"></p><button type="button" class="scbtn" id="scBtn" hidden></button></div></div>
+    <div class="rhead">
       <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Places, topics, activities" aria-label="Search places by name, topic or activity"><button class="qgo" type="submit">Search</button></form>
-      <div class="rtools">
-        <select class="sel" id="sort" aria-label="Sort"><option value="suggested">Suggested</option><option value="dist">Closest</option><option value="cost">Cheapest</option><option value="name">A to Z</option></select>
-        <button class="btn" id="mapBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span id="mapBtnT">Map</span></button>
-      </div>
     </div>
     <div class="fbar" id="fbar">
-      <button class="fbarb" id="fbarBtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="fbarc" id="fbarC"></span><span class="fbarf"><b>Filters</b><span id="fbarN" hidden></span></span></button>
+      <button class="fbarb" id="fbarBtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="fbarf"><b>Filters</b><span id="fbarN" hidden></span></span><span class="fbarc" id="fbarC"></span></button>
       <button class="link" id="fbarClear" type="button" data-clearall="1" hidden>Clear all</button>
     </div>
     <div class="achips" id="achips"></div>
     <div id="mapwrap" hidden><div class="dchips" id="dchips" role="group" aria-label="Drive time from My location"></div><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div></div>
       <p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p></div>
     <div id="hints"></div>
+    <div class="lhead"><h2 id="rh">Places</h2><p id="count" hidden></p>
+      <div class="rtools">
+        <select class="sel" id="sort" aria-label="Sort"><option value="suggested">Suggested</option><option value="dist">Closest</option><option value="cost">Cheapest</option><option value="name">A to Z</option></select>
+        <button class="btn" id="mapBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span id="mapBtnT">Map</span></button>
+      </div>
+    </div>
     <section class="evrow" id="evrow" aria-label="Matching events" hidden></section>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
+    <div class="scrow"><button type="button" class="scbtn" id="scBtn" hidden></button></div>
     <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
   </main>
 
@@ -2373,7 +2376,6 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-plink],[da
 function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint"><span>Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}.</span><button type="button" data-hint="in">Show indoor places</button></div>`}
-  if(LATE&&F.tod==="pm"&&F.day===ymd(addDays(today(),1)))h+=`<div class="hint"><span>It's late, so here's tomorrow afternoon.</span><button type="button" data-hint="today">Today</button></div>`;
   if(HOME.unset)h+=`<div class="hint"><span>Showing all of North Jersey.</span><button type="button" class="hloc" data-fromfocus="1">Choose your location</button></div>`;
   $("#hints").innerHTML=h}
 
