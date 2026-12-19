@@ -1059,16 +1059,29 @@
   "n": "Brunswick Mall Ice Rink",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Figure skaters like their ice a bit warmer and softer for landings; hockey players want it colder, harder and faster.",
     "https://physicstoday.aip.org/features/why-is-ice-slippery"
    ]
   ],
-  "facts": [],
-  "note": "town Winter Activities page has no history; search not done: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The land under Brunswick's Mall was handed to the town in 1823 for five cents, on the condition that it stay a public walk.",
+    "https://brunswickme.gov/Facilities/Facility/Details/Lower-Mall-18"
+   ],
+   [
+    "Brunswick's Mall started out as a swamp, which was filled in soon after the town took it over.",
+    "https://brunswickme.gov/Facilities/Facility/Details/Lower-Mall-18"
+   ],
+   [
+    "A postcard of the Mall from about 1890 shows a fountain, a flagpole and a gazebo already standing on the green.",
+    "https://mainememory.net/record/23062"
+   ]
+  ],
+  "note": "town Lower Mall facility page; Maine Memory Network postcard record",
+  "batch": "me-q63"
  },
  {
   "i": 60,
@@ -1108,48 +1121,83 @@
   "n": "Lishness Hockey Rink",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Hockey pucks are frozen before a game to take the bounce out of them, and kept frozen between periods.",
     "https://annex.exploratorium.edu/hockey/gear2.html"
    ]
   ],
-  "facts": [],
-  "note": "town page only says park is on land leased from Brunswick Sewer District; namesake not found; search not done: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Lishness Park sits on land the Brunswick Sewer District lends to the town on a long-term lease.",
+    "https://brunswickme.gov/Facilities/Facility/Details/Lishness-Park-4"
+   ],
+   [
+    "The Pejepscot History Center keeps a photo of Lishness Park taken during the April 1987 flood.",
+    "https://hub.catalogit.app/pejepscot-history-center/folder/entry/lishness-park"
+   ],
+   [
+    "Lishness Park also has a Born Learning Trail, laid out for preschool-age kids.",
+    "https://brunswickme.gov/Facilities/Facility/Details/Lishness-Park-4"
+   ]
+  ],
+  "note": "town park page, Pejepscot record; namesake not found",
+  "batch": "me-q63"
  },
  {
   "i": 62,
   "n": "Orland H. Blake Skating Pond",
   "t": "Yarmouth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ottawa's famous canal skating route began in 1971 with a crew clearing a small patch of ice using brooms and shovels.",
     "https://ncc-ccn.gc.ca/places/history-rideau-canal-skateway"
    ]
   ],
-  "facts": [],
-  "note": "YCS page has no history; one search found nothing on Orland Blake; more not done: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Yarmouth's skating pond froze hard enough for skating on only 17 days in the winter of 2023-24; a decade earlier it averaged 50 to 60 days.",
+    "https://yarmouth.me.us/_T17_R133.php"
+   ],
+   [
+    "Because the pond freezes less often now, Yarmouth added a $26,000 backup rink on Memorial Green, an idea that came from residents.",
+    "https://yarmouth.me.us/_T17_R133.php"
+   ]
+  ],
+  "note": "town rink page (the listing's src); Orland Blake not identified",
+  "batch": "me-q63"
  },
  {
   "i": 63,
   "n": "Thomas College Ice Vault",
   "t": "Hallowell",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Back in 1859, the scientist Michael Faraday suggested that ice wears a very thin coat of liquid, even when far below freezing.",
     "https://physicstoday.aip.org/features/why-is-ice-slippery"
    ]
   ],
-  "facts": [],
-  "note": "own homepage has no history; search not done: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The Ice Vault replaced the Kennebec Ice Arena, a 1973 rink whose roof gave way under heavy snow and ice on March 2, 2011.",
+    "https://www.centralmaine.com/2012/07/28/ready-for-another-generation_2012-07-27/"
+   ],
+   [
+    "The new arena went up in about five months and opened on July 7, 2012, at a cost of about $4 million.",
+    "https://www.centralmaine.com/2012/07/28/ready-for-another-generation_2012-07-27/"
+   ],
+   [
+    "Thomas College's men's hockey team has called this rink home since 2016, and a women's team joined it in fall 2025.",
+    "https://www.thomas.edu/the-maine-ice-vault-to-be-named-thomas-college-ice-vault/"
+   ]
+  ],
+  "note": "Kennebec Journal 2012 opening story; Thomas College naming news",
+  "batch": "me-q63"
  },
  {
   "i": 64,
@@ -1259,80 +1307,189 @@
   "n": "Mid Coast Hunger Prevention Program",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Golden lion tamarin babies are carried and cared for by the whole group, with dad usually doing the biggest share.",
     "https://nationalzoo.si.edu/animals/golden-lion-tamarin"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Mid Coast Hunger Prevention Program has been feeding the Brunswick area since 1983, and its early days were spent at St. Paul's Church.",
+    "https://www.mchpp.org/mission"
+   ],
+   [
+    "In 2026 alone, MCHPP served about 1.39 million meals and moved 1.95 million pounds of food, with help from 1,020 volunteers.",
+    "https://www.mchpp.org/mission"
+   ],
+   [
+    "The MCHPP food pantry runs like a small grocery store, with shelves of meat, produce, dairy and bread rather than a pre-packed box.",
+    "https://www.mchpp.org/volunteer/"
+   ],
+   [
+    "MCHPP's Merrymeeting Gleaners pick up surplus crops from local farms such as Goranson Farm, Six River Farm and Growing to Give.",
+    "https://www.mchpp.org/volunteer/"
+   ]
+  ],
+  "note": "mission page and volunteer page",
+  "batch": "me-q63"
  },
  {
   "i": 68,
   "n": "Growing to Give",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "In a dwarf mongoose pack, older youngsters and newcomers take turns babysitting.",
     "https://nationalzoo.si.edu/animals/dwarf-mongoose"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Growing to Give started in April 2017 on a Brunswick hobby farm, hoping to give away about two tons of organic vegetables in its first season.",
+    "https://growingtogive.farm/our-story/"
+   ],
+   [
+    "In its first three seasons the farm grew more than 35,000 pounds of vegetables on roughly half an acre.",
+    "https://growingtogive.farm/our-story/"
+   ],
+   [
+    "Growing to Give has donated more than 145,000 pounds of organic vegetables since it began.",
+    "https://www.growingtogive.farm/"
+   ],
+   [
+    "The farm Growing to Give works on, Scatter Good Farm, is also home to seven Nigerian Dwarf goats.",
+    "https://growingtogive.farm/our-story/"
+   ],
+   [
+    "Growing to Give farms with electric equipment and works biochar into its fields, part of its climate-friendly approach.",
+    "https://growingtogive.farm/our-story/"
+   ]
+  ],
+  "note": "Our Story page and homepage",
+  "batch": "me-q63"
  },
  {
   "i": 69,
   "n": "Kennebec Estuary Land Trust events",
   "t": "Bath",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "When alewives swam home to Maine's China Lake after dams came out, it was the first time they'd managed the trip on their own since 1783.",
     "https://www.fws.gov/story/life-along-fish-highway-fish-migration-across-america"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Kennebec Estuary Land Trust grew out of talks by Arrowsic's conservation commission in the late 1980s, when hardly anyone knew what a land trust was supposed to do.",
+    "https://www.kennebecestuary.org/mission-history-accreditation"
+   ],
+   [
+    "Six rivers pour into Merrymeeting Bay, and together they drain nearly 40 percent of Maine.",
+    "https://www.kennebecestuary.org/about-this-place"
+   ],
+   [
+    "The lower Kennebec's strong tides and salty water keep it from freezing over in winter.",
+    "https://www.kennebecestuary.org/about-this-place"
+   ],
+   [
+    "All twelve kinds of migratory fish found in Maine, sturgeon and alewives among them, live in the Kennebec River.",
+    "https://www.kennebecestuary.org/about-this-place"
+   ],
+   [
+    "The Kennebec delivers an average of six billion gallons of water a day to the Gulf of Maine.",
+    "https://www.kennebecestuary.org/about-this-place"
+   ],
+   [
+    "Wild rice grows in the shallow, nutrient-rich waters of Merrymeeting Bay.",
+    "https://www.kennebecestuary.org/about-this-place"
+   ]
+  ],
+  "note": "KELT history page and About This Place page",
+  "batch": "me-q63"
  },
  {
   "i": 70,
   "n": "Midcoast Humane",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Lab rats figured out on their own how to open a little door and free a trapped cagemate.",
     "https://news.uchicago.edu/story/helping-your-fellow-rat-rodents-show-empathy-driven-behavior"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Midcoast Humane traces back to 1950, when Brunswick volunteers ran an animal shelter out of an old barn on Range Road.",
+    "https://midcoasthumane.org/about/our-history/"
+   ],
+   [
+    "The Brunswick shelter's first president was Stanley Chase, an English professor at Bowdoin College.",
+    "https://midcoasthumane.org/about/our-history/"
+   ],
+   [
+    "In 1965 the shelter put up a small two-room kennel building sized for a few hundred dogs and cats a year.",
+    "https://midcoasthumane.org/about/our-history/"
+   ],
+   [
+    "Midcoast Humane now helps more than 4,000 animals a year from 39 Midcoast towns.",
+    "https://www.midcoasthumane.org/"
+   ],
+   [
+    "The name Midcoast Humane dates to 2018, after the Brunswick shelter joined forces with the Lincoln County shelter in Edgecomb.",
+    "https://midcoasthumane.org/about/our-history/"
+   ]
+  ],
+  "note": "Our History page and homepage",
+  "batch": "me-q63"
  },
  {
   "i": 71,
   "n": "Harpswell Heritage Land Trust work days",
   "t": "Harpswell",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Skunk cabbage is such an early bird that it can start blooming in February.",
     "https://www.fs.usda.gov/wildflowers/plant-of-the-week/symplocarpus_foetidus.shtml"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Harpswell Heritage Land Trust started in 1983 with no office at all: volunteers met in trustees' kitchens and living rooms, and board meetings were held in a church hall.",
+    "https://hhltmaine.org/16325/more-than-an-office/"
+   ],
+   [
+    "The land trust office on Harpswell Neck Road, finished in 2006, was designed to look like a traditional Maine house with a connected barn.",
+    "https://hhltmaine.org/16325/more-than-an-office/"
+   ],
+   [
+    "A passerby who stopped in to ask about conserving land ended up protecting 37 acres on Harpswell Neck.",
+    "https://hhltmaine.org/16325/more-than-an-office/"
+   ],
+   [
+    "Since 2006, the land the trust protects has grown by more than 60 percent, to about 1,890 acres.",
+    "https://hhltmaine.org/16325/more-than-an-office/"
+   ],
+   [
+    "The trust's Nature Day Camp grew from a one-week volunteer event into a six-week program for more than 170 children.",
+    "https://hhltmaine.org/16325/more-than-an-office/"
+   ],
+   [
+    "Houghton Graves Park on Orr's Island was once part of Royal Rest, a family-run guest property with cottages named Snugle In, Spyglass and Pine Cone.",
+    "https://hhltmaine.org/14561/anniversary-stories-memories-on-orrs-island/"
+   ]
+  ],
+  "note": "land trust articles: office history and Orr's Island memories",
+  "batch": "me-q63"
  },
  {
   "i": 72,
@@ -1368,16 +1525,33 @@
   "n": "Happy Wheels Skate Center",
   "t": "Westbrook",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A pinball craze swept America during the Great Depression of the 1930s.",
     "https://www.museumofplay.org/toys/pinball/"
    ]
   ],
-  "facts": [],
-  "note": "own homepage has no history; search not done: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The first Happy Wheels opened in 1973 and rolled on until 2019, the last rink left from a chain that once had rinks across New England.",
+    "https://downeast.com/arts-leisure/happy-wheels-a-celebrated-westbrook-roller-rink-is-reborn"
+   ],
+   [
+    "When Happy Wheels closed in 2019, Maine was left with just four roller rinks.",
+    "https://downeast.com/arts-leisure/happy-wheels-a-celebrated-westbrook-roller-rink-is-reborn"
+   ],
+   [
+    "The new Westbrook rink copied the old layout, reused salvaged kickboards, tables and candy machines, and painted the walls the original colors.",
+    "https://downeast.com/arts-leisure/happy-wheels-a-celebrated-westbrook-roller-rink-is-reborn"
+   ],
+   [
+    "On busy nights, about 350 skaters roll through Happy Wheels.",
+    "https://downeast.com/arts-leisure/happy-wheels-a-celebrated-westbrook-roller-rink-is-reborn"
+   ]
+  ],
+  "note": "Down East magazine story on the revival",
+  "batch": "me-q63"
  },
  {
   "i": 75,
@@ -6379,32 +6553,58 @@
   "n": "Sawyer Arena",
   "t": "Bangor",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ice stretches as it warms. On a lake about a mile wide, warming 20 degrees Fahrenheit could make the ice about 4 feet wider.",
     "https://seagrant.umn.edu/news-info/featured-stories/sounds-ice"
    ]
   ],
-  "facts": [],
-  "note": "city page has no history; one search inconclusive; not researched further: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Sawyer Arena began as an inflatable bubble over an ice rink, until a storm knocked the bubble flat.",
+    "https://archive.bdnblogs.com/?p=48677"
+   ],
+   [
+    "Sawyer Arena didn't get its fourth and final wall until 1991.",
+    "https://archive.bdnblogs.com/?p=48677"
+   ],
+   [
+    "Sawyer Arena was built mainly for youth hockey, and its ice has long had a name as some of the fastest in Maine.",
+    "https://archive.bdnblogs.com/?p=48677"
+   ]
+  ],
+  "note": "Bangor Daily News archive piece",
+  "batch": "me-q63"
  },
  {
   "i": 353,
   "n": "William B. Troubh Ice Arena",
   "t": "Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "In spring, rotting lake ice can jingle. People call it candle ice.",
     "https://seagrant.umn.edu/news-info/featured-stories/sounds-ice"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The arena is named for William B. Troubh, a former Portland mayor who helped get it built and was the first president of its arena association.",
+    "https://www.bangordailynews.com/2014/11/11/sports/portland-ice-arena-to-be-renamed-for-former-mayor/"
+   ],
+   [
+    "William Troubh also sat on the 1992 committee that brought the Portland Sea Dogs baseball team to town.",
+    "https://www.bangordailynews.com/2014/11/11/sports/portland-ice-arena-to-be-renamed-for-former-mayor/"
+   ],
+   [
+    "Troubh Arena is an NHL-size rink owned by the city, and about 200,000 skaters and fans pass through it each season.",
+    "https://www.mainesportscommission.com/?p=532"
+   ]
+  ],
+  "note": "BDN 2014 renaming story; Maine Sports Commission venue page",
+  "batch": "me-q63"
  },
  {
   "i": 354,
@@ -6465,16 +6665,33 @@
   "n": "Penobscot Ice Arena",
   "t": "Brewer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The thicker pond ice gets, the slower it grows, because the ice itself keeps the water underneath warmer.",
     "https://northernwoodlands.org/outside_story/article/ice-magic"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Penobscot Ice Arena's Zamboni came secondhand from a city rink in Michigan and got a bright yellow wrap.",
+    "https://brewermaine.gov/news/new-owners-upgrade-facilities-at-penobscot-ice-arena"
+   ],
+   [
+    "When new owners took over the rink in 2013, cleaning it alone took more than 975 hours of work.",
+    "https://www.bangordailynews.com/2014/02/28/sports/players-coaches-relishing-100-percent-turnaround-at-penobscot-ice-arena/"
+   ],
+   [
+    "Keeping the ice frozen here cost about $5,500 to $7,500 a month in 2014, mostly for electricity.",
+    "https://www.bangordailynews.com/2014/02/28/sports/players-coaches-relishing-100-percent-turnaround-at-penobscot-ice-arena/"
+   ],
+   [
+    "Penobscot Ice Arena is home ice for the Brewer High School hockey team.",
+    "https://brewermaine.gov/news/new-owners-upgrade-facilities-at-penobscot-ice-arena"
+   ]
+  ],
+  "note": "City of Brewer news item; BDN 2014 story",
+  "batch": "me-q63"
  },
  {
   "i": 357,
@@ -7525,7 +7742,7 @@
   "i": 413,
   "n": "HAVEN Homeschool Collective (Woolwich \"OG\" campus)",
   "t": "Woolwich",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7534,14 +7751,14 @@
    ]
   ],
   "facts": [],
-  "note": "own FAQ + About pages have no story; further research cut off: not researched: limit",
-  "batch": "me-q58"
+  "note": "homeschool program; FAQ has no history",
+  "batch": "me-q61"
  },
  {
   "i": 414,
   "n": "HAVEN SOUTH (HAVEN Homeschool Collective, Standish)",
   "t": "Standish",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7550,14 +7767,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "homeschool program; FAQ has no history",
+  "batch": "me-q61"
  },
  {
   "i": 415,
   "n": "HAVEN HIGH (teen program)",
   "t": "Topsham",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7566,14 +7783,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "teen program; no history on own pages",
+  "batch": "me-q61"
  },
  {
   "i": 416,
   "n": "Gather: Southern Maine Homeschool Community",
   "t": "Gorham",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7582,14 +7799,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "homeschool group; only a Facebook page",
+  "batch": "me-q61"
  },
  {
   "i": 417,
   "n": "SEEK Homeschool Co-op",
   "t": "North Berwick",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7598,14 +7815,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "own site has schedule and purpose only, no story",
+  "batch": "me-q62"
  },
  {
   "i": 418,
   "n": "Calvary Chapel Greater Portland Homeschool Co-op",
   "t": "Westbrook",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7614,46 +7831,68 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "own co-op page has schedule and motto only, no story",
+  "batch": "me-q62"
  },
  {
   "i": 420,
   "n": "School Around Us",
   "t": "Arundel",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "An adult's skin weighs about 9 pounds.",
     "https://faculty.washington.edu/chudler/facts.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "School Around Us opened in 1970, started by parents who gave up waiting for the local schools to change and built the school they wanted themselves.",
+    "https://schoolaroundus.org/history"
+   ],
+   [
+    "The name comes from a wheel: the building was meant to be only the hub, with spokes running out to learning all over the community.",
+    "https://schoolaroundus.org/history"
+   ],
+   [
+    "For its first 50 years School Around Us was a small K-8 school run by its parents, and in its 50th year it reworked how it runs to fit modern times.",
+    "https://schoolaroundus.org/history"
+   ]
+  ],
+  "note": "own history page",
+  "batch": "me-q62"
  },
  {
   "i": 421,
   "n": "Ready Set Go Outside (Raven Rangers homeschool program)",
   "t": "Freeport",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The smallest bone in your body is in your ear. It is shaped like a stirrup and is shorter than a grain of rice.",
     "https://faculty.washington.edu/chudler/bigear.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "Much of the learning gear at Ready Set Go comes straight from the forest, and the rest is reused or recycled from around the community.",
+    "https://readysetgolc.com"
+   ],
+   [
+    "Ready Set Go keeps a short rulebook: no lining up, no tests and no screens, for kids from age 2 up to 13.",
+    "https://readysetgolc.com"
+   ]
+  ],
+  "note": "own homepage; about and homeschool pages came back empty",
+  "batch": "me-q62"
  },
  {
   "i": 422,
   "n": "Winding Path Co-op (Winding Wednesdays)",
   "t": "Brunswick",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7662,14 +7901,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "Facebook/Canva pages only, no story",
+  "batch": "me-q62"
  },
  {
   "i": 423,
   "n": "Homeschool Facebook groups around Maine",
   "t": "Across Maine",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7678,14 +7917,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "list of Facebook groups, nothing of its own",
+  "batch": "me-q62"
  },
  {
   "i": 426,
   "n": "Root & Bloom Homeschool Co-op",
   "t": "Farmington",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7694,46 +7933,64 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "Facebook page only; current Farmington fact kept",
+  "batch": "me-q62"
  },
  {
   "i": 427,
   "n": "Sweet Tomatoes Learning Center",
   "t": "Jay",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A single corn plant can make 2 to 5 million grains of pollen.",
     "https://crops.extension.iastate.edu/post/birds-and-bees-corn-pollination"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "Sweet Tomatoes holds classes on a farm in Jay, where the animals include horses, mini horses, ponies, chickens, cats and dogs.",
+    "https://sweettomatoeslc.weebly.com/"
+   ],
+   [
+    "Sweet Tomatoes ran in Washington State before it put down roots on a Maine farmhouse and acreage.",
+    "https://sweettomatoeslc.weebly.com/"
+   ],
+   [
+    "The center first tried to open in Auburn, but that land sits in the Lake Auburn watershed, which meant extra permits to keep phosphorus out of the lake, so it moved to Jay.",
+    "https://www.restore.org/maineenvironews/2025/3/19/auburn-couple-finds-support-in-jay-to-open-nature-based-learning-center"
+   ]
+  ],
+  "note": "own site + Maine Environmental News article",
+  "batch": "me-q62"
  },
  {
   "i": 428,
   "n": "WPCC School (parent co-op)",
   "t": "Bethel",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some animals, like elephants, get by on a few hours of sleep, while others, like armadillos, snooze most of the day.",
     "https://kids.frontiersin.org/articles/10.3389/frym.2019.00103"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "West Parish Congregational Church in Bethel, the WPCC in the school's name, was organized back in 1796.",
+    "https://www.bethelcongregationalchurch.org/about"
+   ]
+  ],
+  "note": "church about page (only the founding year)",
+  "batch": "me-q62"
  },
  {
   "i": 429,
   "n": "Fairfield Family Homeschool Co-op",
   "t": "Fairfield",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7742,14 +7999,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "own page has schedule only, no story",
+  "batch": "me-q62"
  },
  {
   "i": 430,
   "n": "The Homeschool Enrichment Hub",
   "t": "Waterville",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7758,14 +8015,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "own about page: church ministry, no story beyond what it offers",
+  "batch": "me-q62"
  },
  {
   "i": 431,
   "n": "THRIVE Homeschool Program (Study With ME KV)",
   "t": "Manchester",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7774,46 +8031,76 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "own page has program details only",
+  "batch": "me-q62"
  },
  {
   "i": 434,
   "n": "Calvary Belfast Academy",
   "t": "Morrill",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Hawksbill turtles can live mostly on sponges, a meal no other sea turtle can manage on.",
     "https://www.fisheries.noaa.gov/species/hawksbill-turtle"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "Calvary Belfast Academy meets in Morrill at Veracity Chapel, a church building that used to be Morrill Baptist.",
+    "https://calvarybelfastacademy.org/"
+   ],
+   [
+    "Calvary Belfast Academy draws about 100 students from nine partner churches, with roughly one teacher for every five kids.",
+    "https://calvarybelfastacademy.org/"
+   ],
+   [
+    "The academy's rallying cry on its website comes straight out of C.S. Lewis: For Narnia.",
+    "https://calvarybelfastacademy.org/"
+   ],
+   [
+    "Calvary Belfast Academy began with about 60 kids and doubled in size, with classes running from gym to marine biology.",
+    "https://themainemonitor.org/maine-homeschooling-growing/"
+   ]
+  ],
+  "note": "own homepage + Maine Monitor article",
+  "batch": "me-q62"
  },
  {
   "i": 435,
   "n": "Sacramentum Conservatory",
   "t": "Belfast",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The ancient Romans built giant bridge-like channels called aqueducts to carry fresh water from distant springs into their cities.",
     "https://askdruniverse.wsu.edu/2018/08/31/dr-universe-people-ancient-times-filter-water/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "Sacramentum Conservatory tripled in size, from 16 students in 2022 to nearly 50, and now keeps a waitlist.",
+    "https://themainemonitor.org/maine-homeschooling-growing/"
+   ],
+   [
+    "Sacramentum teaches in three classical stages, called grammar, logic and rhetoric, with four days a week of schoolwork at home.",
+    "https://themainemonitor.org/maine-homeschooling-growing/"
+   ],
+   [
+    "Sacramentum Conservatory shares its building with another homeschool program, Calvary Belfast Academy.",
+    "https://themainemonitor.org/maine-homeschooling-growing/"
+   ]
+  ],
+  "note": "Maine Monitor article",
+  "batch": "me-q62"
  },
  {
   "i": 436,
   "n": "Otter Trails",
   "t": "Belfast",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7822,46 +8109,68 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "own about page has staff bios only, no story of the program",
+  "batch": "me-q62"
  },
  {
   "i": 437,
   "n": "White Ash Learning Cooperative",
   "t": "Monroe",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Chocolate depends on tiny flies: cocoa flowers have to be pollinated by midges before the tree can bear fruit.",
     "https://www.fs.usda.gov/wildflowers/pollinators/animals/flies.shtml"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "White Ash learners play a stalking game called Towhee, named for a bird, in which players try to sneak up on a mother bird.",
+    "https://whiteashlearning.org"
+   ],
+   [
+    "One winter, White Ash kids kept going back to study a giant ice floe on Reeds Brook as it changed.",
+    "https://whiteashlearning.org"
+   ]
+  ],
+  "note": "own homepage blog posts",
+  "batch": "me-q62"
  },
  {
   "i": 438,
   "n": "Calvary Co-op",
   "t": "Orrington",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Dreams are mostly pictures. Sounds, tastes and smells rarely show up in them.",
     "https://kids.frontiersin.org/articles/10.3389/frym.2019.00140"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "facts": [
+   [
+    "Calvary Co-op started out as an informal circle of parents who held regular potlucks to back each other up.",
+    "https://themainemonitor.org/maine-homeschooling-growing/"
+   ],
+   [
+    "Calvary Co-op now welcomes about 200 students each year.",
+    "https://themainemonitor.org/maine-homeschooling-growing/"
+   ],
+   [
+    "Calvary Co-op met only on Fridays until demand near the start of the pandemic pushed it to add Thursdays.",
+    "https://themainemonitor.org/maine-homeschooling-growing/"
+   ]
+  ],
+  "note": "Maine Monitor article",
+  "batch": "me-q62"
  },
  {
   "i": 439,
   "n": "The Rock Homeschool",
   "t": "Bangor",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7870,14 +8179,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "own page has enrollment steps only",
+  "batch": "me-q62"
  },
  {
   "i": 441,
   "n": "Comrades of the Cross Co-op",
   "t": "Ellsworth",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -7886,8 +8195,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q58"
+  "note": "Facebook group only",
+  "batch": "me-q62"
  },
  {
   "i": 442,
@@ -7923,128 +8232,260 @@
   "n": "Friends of Acadia drop-in stewardship volunteers",
   "t": "Bar Harbor",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ants can carry more than 10 times their own weight home to the nest.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Ants"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Friends of Acadia was incorporated in 1986 with a starting gift of $50.",
+    "https://friendsofacadia.org/about-us/history/"
+   ],
+   [
+    "The first Take Pride in Acadia Day, in 1991, brought out 57 volunteers.",
+    "https://friendsofacadia.org/about-us/history/"
+   ],
+   [
+    "Acadia became the first national park in the country with an endowed trail system, through a campaign Friends of Acadia announced in 1999.",
+    "https://friendsofacadia.org/about-us/history/"
+   ],
+   [
+    "Restoring all 45 miles of Acadia's carriage roads took decades; the last stretch, at Eagle Lake, was finished in 2021.",
+    "https://friendsofacadia.org/about-us/history/"
+   ],
+   [
+    "The Wild Gardens of Acadia, started in 1961, show off more than 400 kinds of native plants.",
+    "https://friendsofacadia.org/about-us/history/"
+   ],
+   [
+    "The Island Explorer bus, which Friends of Acadia helped launch in 1999, carried its 10 millionth rider by 2024.",
+    "https://friendsofacadia.org/about-us/history/"
+   ]
+  ],
+  "note": "FOA history page",
+  "batch": "me-q63"
  },
  {
   "i": 446,
   "n": "Downeast Gleaning Initiative (Healthy Acadia)",
   "t": "Ellsworth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Dwarf mongooses and hornbills make a team: the birds snap up bugs the pack stirs up, and shout a warning when hawks show up.",
     "https://nationalzoo.si.edu/animals/dwarf-mongoose"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Since 2013, Downeast Gleaning Initiative volunteers have collected more than 474,000 pounds of extra fruits and vegetables that would otherwise have gone to waste.",
+    "https://www.healthyacadia.org/hffa-degi"
+   ],
+   [
+    "The gleaners work with more than 50 farms, orchards and other food producers and pass the harvest to over 30 pantries, meal programs and school backpack programs.",
+    "https://www.healthyacadia.org/hffa-degi"
+   ],
+   [
+    "The Downeast program's success led communities elsewhere in Maine and beyond to start gleaning programs of their own.",
+    "https://www.healthyacadia.org/hffa-degi"
+   ]
+  ],
+  "note": "program page",
+  "batch": "me-q63"
  },
  {
   "i": 447,
   "n": "Bangor Humane Society volunteers",
   "t": "Bangor",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A clouded leopard's special ankle bones let it climb down a tree headfirst.",
     "https://nationalzoo.si.edu/animals/clouded-leopard"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Bangor Humane Society began in 1869 as the Bangor Society for the Prevention of Cruelty to Animals, with 136 members, and took its current name in 1882.",
+    "https://www.bangorhumane.org/who-we-are/history/"
+   ],
+   [
+    "In the 1800s, Bangor's animal welfare work focused on livestock and the city's workhorses, long before cats and dogs took center stage.",
+    "https://www.bangorhumane.org/who-we-are/history/"
+   ],
+   [
+    "Bangor's first official animal shelter opened on Howard Street in 1933, and the shelter moved out to Mount Hope Avenue in 1964.",
+    "https://www.bangorhumane.org/who-we-are/history/"
+   ],
+   [
+    "Since 2017, Bangor Humane has brought in dogs from rescue partners as far away as Georgia and Florida.",
+    "https://www.bangorhumane.org/who-we-are/history/"
+   ],
+   [
+    "The shelter takes in about 3,000 animals a year.",
+    "https://www.bangorhumane.org/who-we-are/history/"
+   ]
+  ],
+  "note": "history page",
+  "batch": "me-q63"
  },
  {
   "i": 448,
   "n": "Animal Welfare Society youth volunteers",
   "t": "West Kennebunk",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A dog's nose print is one of a kind, the same as your fingerprint.",
     "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Animal Welfare Society was founded in 1967 and runs its shelter on Holland Road in Kennebunk.",
+    "https://animalwelfaresociety.org/about-aws/"
+   ],
+   [
+    "In 2025 alone, Animal Welfare Society programs served 27,210 pets and people.",
+    "https://animalwelfaresociety.org/about-aws/community-impact/"
+   ]
+  ],
+  "note": "About and Community Impact pages; no fuller history online",
+  "batch": "me-q63"
  },
  {
   "i": 449,
   "n": "Kennebec Valley Humane Society (Pet Haven Lane) volunteers",
   "t": "Augusta",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The roseate spoonbill, a pink bird of the southern coasts, has occasionally wandered as far north as Maine.",
     "https://nationalzoo.si.edu/animals/roseate-spoonbill"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Kennebec Valley Humane Society started in August 1927 as the Augusta Humane Society, founded by Mabel Connor and a small group of animal lovers.",
+    "https://pethavenlane.org/about/"
+   ],
+   [
+    "Construction on the Pet Haven Lane shelter began in 1961, and its original building was named for Mabel Connor.",
+    "https://pethavenlane.org/about/"
+   ],
+   [
+    "After Maine's 1973 leash law made every town responsible for its strays, the 1961 shelter was soon swamped by more than 3,000 animals a year from 23 towns.",
+    "https://pethavenlane.org/about/"
+   ],
+   [
+    "The shelter now serves as the animal control facility for 24 towns.",
+    "https://pethavenlane.org/about/"
+   ]
+  ],
+  "note": "About page",
+  "batch": "me-q63"
  },
  {
   "i": 450,
   "n": "Coastal Rivers horseshoe crab count and Trail Tamers",
   "t": "Damariscotta",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The ocean lags behind the moon: in some places high tide shows up hours, or nearly a whole day, after you'd expect.",
     "https://oceanservice.noaa.gov/facts/moon-tide.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Coastal Rivers volunteers have counted spawning horseshoe crabs on the Damariscotta River every spring since 2009, tracking how the population changes.",
+    "https://www.coastalrivers.org/events/community-science/horseshoe-crab-monitoring/"
+   ],
+   [
+    "The horseshoe crab count happens every day from May 1 to June 15, timed to the daytime high tide.",
+    "https://www.coastalrivers.org/events/community-science/horseshoe-crab-monitoring/"
+   ],
+   [
+    "Coastal Rivers was formed from two groups: the Damariscotta River Association, from 1973, and the Pemaquid Watershed Association, which began in 1966 as the Biscay Pond Association.",
+    "https://www.coastalrivers.org/about/our-story/"
+   ],
+   [
+    "Members of those two groups voted in fall 2018 to join forces as Coastal Rivers Conservation Trust.",
+    "https://www.coastalrivers.org/about/our-story/"
+   ]
+  ],
+  "note": "horseshoe crab program page and Our Story",
+  "batch": "me-q63"
  },
  {
   "i": 451,
   "n": "Portland Trails public volunteer days",
   "t": "Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A prairie dog lookout barks a whistling warning to the whole town before ducking into its own burrow.",
     "https://nationalzoo.si.edu/animals/black-tailed-prairie-dog"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Portland Trails was founded in 1991 and has grown its network to almost 100 miles of trails.",
+    "https://www.trails.org/about-us/"
+   ],
+   [
+    "Every home in Portland is within half a mile of a Portland Trails trail, and 95 percent are within a quarter mile.",
+    "https://www.trails.org/about-us/"
+   ],
+   [
+    "The Portland Trails network gets visited more than a million times a year.",
+    "https://www.trails.org/about-us/"
+   ],
+   [
+    "Nearly a thousand volunteers help keep the Portland Trails network in shape each year.",
+    "https://www.trails.org/get-involved/volunteer-opportunities/"
+   ]
+  ],
+  "note": "About page and volunteer page",
+  "batch": "me-q63"
  },
  {
   "i": 452,
   "n": "Maine Huts & Trails volunteer work days",
   "t": "Kingfield",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Golden lion tamarins share their food with family, but rarely with anyone outside it.",
     "https://nationalzoo.si.edu/animals/golden-lion-tamarin"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Maine Huts & Trails grew from a 1970s dream of backcountry huts for multi-day ski trips from Moosehead Lake to the Mahoosuc Mountains, modeled on Alpine hut-to-hut treks.",
+    "https://mainehuts.org/history/"
+   ],
+   [
+    "Maine Huts & Trails keeps 50 miles of trail open all year, running from West Forks to Carrabassett Valley.",
+    "https://mainehuts.org/history/"
+   ],
+   [
+    "The huts go through 10 to 14 cords of firewood each winter.",
+    "https://mainehuts.org/volunteer"
+   ]
+  ],
+  "note": "history page and volunteer page",
+  "batch": "me-q63"
  },
  {
   "i": 453,
@@ -10787,6 +11228,316 @@
   "batch": "me-q29"
  },
  {
+  "i": 553,
+  "n": "Delta Dental Park at Hadlock Field",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The great shortstop Honus Wagner was the second player inducted into the Baseball Hall of Fame, tied with Babe Ruth.",
+    "https://www.museumofplay.org/toys/baseball/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Maine Monster in left field stands 37 feet tall, the same height as Fenway Park's Green Monster. It went up in 2003, when the Sea Dogs became a Red Sox farm team.",
+    "https://www.milb.com/portland/ballpark/hadlockfield"
+   ],
+   [
+    "A miniature lighthouse modeled on Portland Head Light pops up behind the center field wall whenever a Sea Dog homers or the team wins.",
+    "https://mlb.com/news/featured/visit-hadlock-field-home-of-the-portland-sea-dogs"
+   ],
+   [
+    "Slugger, the Sea Dogs' seal mascot, became the first minor league mascot ever voted into the Mascot Hall of Fame, in 2023.",
+    "https://mlb.com/news/featured/visit-hadlock-field-home-of-the-portland-sea-dogs"
+   ],
+   [
+    "Two furry Trash Monsters, one green and one orange, wander the Hadlock stands gobbling up wrappers.",
+    "https://mlb.com/news/featured/visit-hadlock-field-home-of-the-portland-sea-dogs"
+   ],
+   [
+    "Some nights the Sea Dogs suit up as somebody else entirely: the Maine Whoopie Pies, the Red Snappers, the Bean Suppahs or the Lobster Bakes.",
+    "https://mlb.com/news/featured/visit-hadlock-field-home-of-the-portland-sea-dogs"
+   ]
+  ],
+  "note": "milb.com ballpark page + mlb.com visitor feature",
+  "batch": "me-q64"
+ },
+ {
+  "i": 554,
+  "n": "Cross Insurance Arena",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "On a slapshot, a hockey player's stick can hit the ice a foot or more before it ever touches the puck.",
+    "https://annex.exploratorium.edu/hockey/shooting1.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The arena opened on March 3, 1977, as the Cumberland County Civic Center, and ZZ Top played the very first concert.",
+    "https://mainememory.net/record/148518"
+   ],
+   [
+    "Elvis Presley was booked here for two nights in August 1977 but died the day before the first show. Many of the 17,000 ticket holders kept their tickets instead of cashing them in.",
+    "https://www.mmone.org/cumberland-county-civic-center-cross-insurance-arena/"
+   ],
+   [
+    "The arena's first year brought Shaun Cassidy, Boston, Lynyrd Skynyrd, Yes and Gordon Lightfoot to Portland.",
+    "https://mainememory.net/record/148518"
+   ],
+   [
+    "Pack it for a concert and the arena can hold up to 9,500 people, though only about 6,200 seats are bolted down.",
+    "https://mainememory.net/record/148518"
+   ]
+  ],
+  "note": "Maine Memory Network record + mmone.org Maine music history page",
+  "batch": "me-q64"
+ },
+ {
+  "i": 555,
+  "n": "Portland Expo",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Basketball's inventor asked the janitor for two square boxes to use as goals. The janitor came back with peach baskets.",
+    "https://springfield.edu/where-basketball-was-invented-the-birthplace-of-basketball"
+   ]
+  ],
+  "facts": [
+   [
+    "The Expo went up in 1914 for about $81,000, which makes it the second-oldest arena still in use anywhere in the United States.",
+    "https://mainememory.net/record/78422"
+   ],
+   [
+    "Babe Ruth himself once made an appearance at the Expo.",
+    "https://mainememory.net/record/78422"
+   ],
+   [
+    "The Expo's basement used to hold a spot called Cafe Dumont.",
+    "https://mainememory.net/record/78422"
+   ],
+   [
+    "When most of the Expo's old bleachers came out, about 800 of the southern yellow pine boards were saved and turned into reclaimed lumber instead of being tossed.",
+    "https://longleaflumber.com/the-portland-expo/"
+   ]
+  ],
+  "note": "Maine Memory Network record + Longleaf Lumber salvage page",
+  "batch": "me-q64"
+ },
+ {
+  "i": 556,
+  "n": "Fitzpatrick Stadium",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Soccer's red and yellow cards were inspired by traffic lights. A referee boss dreamed them up while stopped on a drive home from a match.",
+    "https://www.theifab.com/history/milestones/red-and-yellow-cards/"
+   ]
+  ],
+  "facts": [
+   [
+    "The stadium is named for Jimmy Fitzpatrick, who taught at Portland High from 1921 to 1966 and coached its football, baseball, basketball and golf teams.",
+    "https://www.mainebaseballhalloffame.com/post/fitzpatrick-james-j-fitzy-74"
+   ],
+   [
+    "Jimmy Fitzpatrick lettered in four sports at Boston College: baseball, football, basketball and hockey.",
+    "https://www.mainebaseballhalloffame.com/post/fitzpatrick-james-j-fitzy-74"
+   ],
+   [
+    "As a left-handed pitcher, Jimmy Fitzpatrick once faced Babe Ruth in an exhibition game at Portland's old Bayside Park.",
+    "https://www.mainebaseballhalloffame.com/post/fitzpatrick-james-j-fitzy-74"
+   ],
+   [
+    "Maine's top high school football player each year wins the Fitzpatrick Trophy, known as the Fitzy, named for the same man as the stadium.",
+    "https://www.mainebaseballhalloffame.com/post/fitzpatrick-james-j-fitzy-74"
+   ]
+  ],
+  "note": "Maine Baseball Hall of Fame bio of namesake (states stadium named for him)",
+  "batch": "me-q64"
+ },
+ {
+  "i": 557,
+  "n": "Sidney J. Watson Arena",
+  "t": "Brunswick",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Scientists at a San Francisco museum needed nearly a ton of pulling force to break one hockey stick.",
+    "https://annex.exploratorium.edu/hockey/shooting1.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Watson Arena was the first newly built ice arena in the country to earn LEED green-building certification, in the summer of 2009.",
+    "https://athletics.bowdoin.edu/facilities/?id=2"
+   ],
+   [
+    "The arena is named for Sid Watson, who coached Bowdoin hockey to great heights, later ran the whole athletic department, and retired in 1998.",
+    "https://athletics.bowdoin.edu/facilities/?id=2"
+   ],
+   [
+    "The rink's ice sheet measures 200 by 90 feet, with seats for about 1,900 fans plus standing room for several hundred more.",
+    "https://www.bowdoin.edu/facilities/campus-construction/completed-projects/watson.html"
+   ]
+  ],
+  "note": "Bowdoin athletics facility page + Bowdoin facilities project page",
+  "batch": "me-q64"
+ },
+ {
+  "i": 558,
+  "n": "Morrell Gymnasium",
+  "t": "Brunswick",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The first baskets still had their bottoms, so someone was stationed up on the balcony to fish the ball out.",
+    "https://springfield.edu/where-basketball-was-invented-the-birthplace-of-basketball"
+   ]
+  ],
+  "facts": [
+   [
+    "Morrell Gym opened in 1965 and carries the name of Mal Morrell, Bowdoin's longtime athletic director.",
+    "https://athletics.bowdoin.edu/facilities/morrell-gymnasium/1"
+   ],
+   [
+    "The gym holds about 1,500 fans and has hosted dozens of conference and NCAA tournament basketball games.",
+    "https://athletics.bowdoin.edu/facilities/morrell-gymnasium/1"
+   ]
+  ],
+  "note": "Bowdoin athletics Morrell facility page",
+  "batch": "me-q64"
+ },
+ {
+  "i": 559,
+  "n": "Harold Alfond Sports Arena",
+  "t": "Orono",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Scientists timing crowd tremors found one burst of cheering and jumping that kept the ground moving for nearly 30 seconds.",
+    "https://attheu.utah.edu/science-technology/a-plethora-of-seismic-eruptions-aka-utequakes/"
+   ]
+  ],
+  "facts": [
+   [
+    "Alfond Arena was dedicated on February 5, 1977, and Black Bear teams have since piled up more than 700 wins on its ice.",
+    "https://goblackbears.com/news/2026/8/7/general-maine-athletics-to-celebrate-50th-anniversary-of-alfond-arena-throughout-2026-27-season"
+   ],
+   [
+    "Harold Alfond, the arena's namesake, got his start in 1958 by buying a shut-down woolen mill in Dexter for $10,000. It became the Dexter Shoe Company.",
+    "https://goblackbears.com/news/2026/8/7/general-maine-athletics-to-celebrate-50th-anniversary-of-alfond-arena-throughout-2026-27-season"
+   ],
+   [
+    "Harold Alfond gave more than $200 million to UMaine sports over the years, more than anyone else in the school's history.",
+    "https://goblackbears.com/news/2026/8/7/general-maine-athletics-to-celebrate-50th-anniversary-of-alfond-arena-throughout-2026-27-season"
+   ]
+  ],
+  "note": "goblackbears 50th anniversary article",
+  "batch": "me-q64"
+ },
+ {
+  "i": 560,
+  "n": "Memorial Gym (The Pit)",
+  "t": "Orono",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "James Naismith borrowed an idea for basketball from \"duck on a rock,\" a game he played as a kid in Ontario.",
+    "https://springfield.edu/where-basketball-was-invented-the-birthplace-of-basketball"
+   ]
+  ],
+  "facts": [
+   [
+    "Memorial Gym was built in 1933 and named for the more than 40 UMaine students and alumni who died in the Spanish-American War and World War I.",
+    "https://goblackbears.com/facilities/the-pit-in-memorial-gymnasium/15"
+   ],
+   [
+    "The court in the Pit sits about ten feet below the first row of seats, so fans look down on the game from wooden chair-back bleachers.",
+    "https://goblackbears.com/facilities/the-pit-in-memorial-gymnasium/15"
+   ],
+   [
+    "Look up at the south front of Memorial Gym for its Art Deco figures, and above the three doors for steel athletes frozen mid-sport.",
+    "https://umaine.edu/sights/?p=45"
+   ],
+   [
+    "Both Black Bear basketball teams hold every single practice in the Pit, with locker rooms that open straight onto the court.",
+    "https://goblackbears.com/facilities/the-pit-in-memorial-gymnasium/15"
+   ]
+  ],
+  "note": "goblackbears Pit facility page + UMaine sights page",
+  "batch": "me-q64"
+ },
+ {
+  "i": 561,
+  "n": "USM Ice Arena (Huskies hockey)",
+  "t": "Gorham",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Zamboni became famous around the world after it was used at the 1960 Winter Olympics.",
+    "https://www.invent.org/blog/inventors/who-invented-zamboni"
+   ]
+  ],
+  "facts": [
+   [
+    "The USM Ice Arena opened in the fall of 1998 with an Olympic-size sheet of ice.",
+    "https://usm.maine.edu/ice-arena/about-us/"
+   ],
+   [
+    "The ice arena grew out of the 1963 Hill Gym, which was later enlarged to take in the rink and a field house.",
+    "https://usm.maine.edu/special-collections/university-history/"
+   ]
+  ],
+  "note": "USM Ice Arena about page + USM special collections history",
+  "batch": "me-q64"
+ },
+ {
+  "i": 562,
+  "n": "Hill Gymnasium",
+  "t": "Gorham",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Basketball was invented to give a restless gym class somewhere to burn off energy indoors after football season ended.",
+    "https://springfield.edu/where-basketball-was-invented-the-birthplace-of-basketball"
+   ]
+  ],
+  "facts": [
+   [
+    "Hill Gym is named for Warren G. Hill, a 1939 Gorham graduate who went on to become Maine's Commissioner of Education.",
+    "https://usm.maine.edu/special-collections/university-history/"
+   ],
+   [
+    "Hill Gym went up in 1963 because the old gym in Russell Hall had grown too small. The new one seats 2,500.",
+    "https://usm.maine.edu/special-collections/university-history/"
+   ],
+   [
+    "The Gorham campus began in 1878 as a teachers school. Its first class of 85 students arrived in January 1879, and the whole course lasted just one year.",
+    "https://usm.maine.edu/special-collections/university-history/"
+   ],
+   [
+    "USM women's basketball holds the NCAA Division III record for consecutive 20-win seasons, with 30 in a row.",
+    "https://southernmainehuskies.com/sports/2020/8/13/information-Husky-Quick-Facts.aspx"
+   ]
+  ],
+  "note": "USM special collections university history + Husky Quick Facts",
+  "batch": "me-q64"
+ },
+ {
   "i": 567,
   "n": "Reiche Community Pool (Hap Frank Pool)",
   "t": "Portland",
@@ -12537,16 +13288,33 @@
   "n": "Augusta Civic Center",
   "t": "Augusta",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "For centuries, some paint colors were made from ground-up insects and others from minerals as expensive as gold.",
     "https://artsandculture.google.com/story/a-colorful-history-of-paints-and-pigments/DQJSps9LN6ctLQ"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "Elvis Presley played here in May 1977. It was the only concert he ever gave in Maine.",
+    "https://newscentermaine.com/article/news/community/augusta-civic-center-celebrating-its-50th-anniversary-maine-community-events-culture-concerts-basketball-fairs-politics/97-efd15d21-897e-463d-b697-6a61a9746ad6"
+   ],
+   [
+    "Every Maine governor since Jim Longley in 1975 has been inaugurated here.",
+    "https://newscentermaine.com/article/news/community/augusta-civic-center-celebrating-its-50th-anniversary-maine-community-events-culture-concerts-basketball-fairs-politics/97-efd15d21-897e-463d-b697-6a61a9746ad6"
+   ],
+   [
+    "During the first year of the COVID-19 pandemic, the whole Maine Legislature moved its sessions into this building.",
+    "https://newscentermaine.com/article/news/community/augusta-civic-center-celebrating-its-50th-anniversary-maine-community-events-culture-concerts-basketball-fairs-politics/97-efd15d21-897e-463d-b697-6a61a9746ad6"
+   ],
+   [
+    "Bob Hope, Chubby Checker and Fats Domino have all performed on the civic center stage.",
+    "https://newscentermaine.com/article/news/community/augusta-civic-center-celebrating-its-50th-anniversary-maine-community-events-culture-concerts-basketball-fairs-politics/97-efd15d21-897e-463d-b697-6a61a9746ad6"
+   ]
+  ],
+  "note": "NEWS CENTER Maine 50th anniversary article",
+  "batch": "me-q61"
  },
  {
   "i": 634,
@@ -12656,208 +13424,453 @@
   "n": "Skowhegan State Fairgrounds",
   "t": "Skowhegan",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The name \"Cracker Jack\" came from a salesman's shout when he first tasted it. It was slang for wonderful.",
     "https://www.nps.gov/articles/000/inventions-from-the-world-s-columbian-exposition.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The first Skowhegan fair was held in January 1819, when Maine was still part of Massachusetts. Statehood came the next year.",
+    "https://skowheganstatefair.com/our-history/"
+   ],
+   [
+    "The fair ran under the name Somerset Central Agricultural Society for more than 120 years before becoming the Skowhegan State Fair in 1942.",
+    "https://skowheganstatefair.com/our-history/"
+   ],
+   [
+    "A wagon that took first prize here in 1844 was later sold to a government official from New Brunswick for $150.",
+    "https://skowheganstatefair.com/our-history/"
+   ],
+   [
+    "In 1911 a pilot brought a monoplane to the fair, but engine trouble kept it on the ground. A different flier got about two miles the next year, then wrecked the plane landing.",
+    "https://skowheganstatefair.com/our-history/"
+   ],
+   [
+    "Prize money at the fair now tops $200,000. About ninety years ago the whole pot was roughly $3,000.",
+    "https://skowheganstatefair.com/our-history/"
+   ]
+  ],
+  "note": "fair's own Our History page",
+  "batch": "me-q61"
  },
  {
   "i": 638,
   "n": "Cumberland Fairgrounds",
   "t": "Cumberland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Popcorn is a seriously old snack. The oldest ever found turned up in a New Mexico cave and is about 5,600 years old.",
     "https://askdruniverse.wsu.edu/2020/03/13/how-was-popcorn-discovered/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The first Cumberland fair, in 1869, lasted two days, cost a dime to get in, and was held behind what is now Greely High School.",
+    "https://cumberlandfair.com/about-the-fair/history/"
+   ],
+   [
+    "Maine's first pig scramble happened here in 1893, and the fair still holds one on its last Saturday morning.",
+    "https://cumberlandfair.com/about-the-fair/history/"
+   ],
+   [
+    "For a few years in the 1870s, two rival clubs ran fairs in town, each insisting theirs was the real Cumberland Fair. The rivals gave up in 1878.",
+    "https://cumberlandfair.com/about-the-fair/history/"
+   ],
+   [
+    "The fairgrounds got three telephones in 1942 but no electricity until 1945. Night racing under lights followed in 1948.",
+    "https://cumberlandfair.com/about-the-fair/history/"
+   ],
+   [
+    "The pig races star piglets the farmers club gives to 4-H members, who raise and train them for the track.",
+    "https://cumberlandfair.com/about-the-fair/history/"
+   ]
+  ],
+  "note": "fair's own History page",
+  "batch": "me-q61"
  },
  {
   "i": 639,
   "n": "Windsor Fairgrounds",
   "t": "Windsor",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Asparagus comes in boys and girls. The boys grow fatter spears, since they don't spend any energy making seeds.",
     "https://extension.illinois.edu/gardening/asparagus"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "A small village of twelve historical society buildings stands on the fairgrounds, stocked with 19th and early 20th century artifacts.",
+    "https://windsorfair.com/about-us/windsor-historical-society/"
+   ],
+   [
+    "During fair week that village gets busy, with a working blacksmith shop, a hand-run printing press, a loom and a pottery shop all in action.",
+    "https://windsorfair.com/about-us/windsor-historical-society/"
+   ],
+   [
+    "One of the village's newest pieces is a windmill from the old Weeks Mills Water Company.",
+    "https://windsorfair.com/about-us/windsor-historical-society/"
+   ],
+   [
+    "The Common Ground Country Fair rented these grounds after outgrowing Litchfield in 1981, and its crowds here climbed past 50,000 before it moved to its own land.",
+    "https://www.mofga.org/the-fair/history-and-mission/"
+   ]
+  ],
+  "note": "Windsor Fair historical society page; MOFGA history page",
+  "batch": "me-q61"
  },
  {
   "i": 640,
   "n": "Common Ground Education Center (Common Ground Country Fair)",
   "t": "Unity",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "George Ferris modeled his giant wheel on a bicycle wheel.",
     "https://lemelson.mit.edu/resources/george-ferris"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "MOFGA bought more than 200 acres of fields and forest in Unity in 1996. The grounds opened to the public on the first day of the 1998 fair.",
+    "https://www.mofga.org/the-fair/history-and-mission/"
+   ],
+   [
+    "A contest picks the fair's artwork each year, and the posters go back five decades.",
+    "https://www.mofga.org/the-fair/history-and-mission/"
+   ],
+   [
+    "The fair needs more than 2,000 volunteers every year, plus over a thousand exhibitors and speakers.",
+    "https://www.mofga.org/the-fair/"
+   ],
+   [
+    "One fair contest, the Harry S. Truman Manure Pitch Off, tests how well visitors can fling manure.",
+    "https://www.mofga.org/about-the-fair-faq/"
+   ],
+   [
+    "The fair's Sunday 5K calls itself the only organic footrace in Maine.",
+    "https://www.mofga.org/about-the-fair-faq/"
+   ]
+  ],
+  "note": "MOFGA history, fair and FAQ pages",
+  "batch": "me-q61"
  },
  {
   "i": 641,
   "n": "Ossipee Valley Fairgrounds",
   "t": "Hiram",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The zipper made an early appearance at a world's fair, in Chicago in 1893.",
     "https://www.nps.gov/articles/000/inventions-from-the-world-s-columbian-exposition.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "Twenty-four local people signed the charter for the Ossipee Valley Agricultural Society in May 1977, inspired by the revival of the old Cornish Fair for that town's bicentennial.",
+    "https://www.ossipeevalleyfair.com/about-us"
+   ],
+   [
+    "The first fair on these grounds opened July 10, 1980, only months after the land was bought. People called it the miracle fair, and it was very dusty.",
+    "https://www.ossipeevalleyfair.com/about-us"
+   ],
+   [
+    "The fields here are still famous for one crop that never fails: rocks.",
+    "https://www.ossipeevalleyfair.com/about-us"
+   ],
+   [
+    "The old Cornish fairgrounds the society came from had a track with banked turns, almost unheard of in Maine, and over 8,000 visitors on a single day in 1914.",
+    "https://www.ossipeevalleyfair.com/about-us"
+   ],
+   [
+    "A local family whose champion dairy goat herd began as their three sons' 4-H project helped pay for the fair's goat barn in the early 1980s.",
+    "https://www.ossipeevalleyfair.com/the-fairgrounds"
+   ]
+  ],
+  "note": "fair's About Us (history) and Fairgrounds pages",
+  "batch": "me-q61"
  },
  {
   "i": 642,
   "n": "Blue Hill Fairgrounds",
   "t": "Blue Hill",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Sheep in a Cambridge study learned to pick out celebrities' faces from photos, choosing right eight times out of ten.",
     "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "E.B. White lived in nearby Brooklin and walked this fair, and it helped inspire Charlotte's Web.",
+    "https://www.mainepublic.org/arts-and-culture/2022-09-02/meet-wilbur-and-his-friends-at-the-maine-fair-that-inspired-charlottes-web"
+   ],
+   [
+    "In 2022 the fair built a permanent barnyard for the book, with the White family's blessing: a Zuckerman's sign, a runt pig, and the words some pig strung across the rafters.",
+    "https://www.mainepublic.org/arts-and-culture/2022-09-02/meet-wilbur-and-his-friends-at-the-maine-fair-that-inspired-charlottes-web"
+   ],
+   [
+    "The Hancock County Agricultural Society has been putting on this fair since 1891.",
+    "https://www.bluehillfair.com/"
+   ]
+  ],
+  "note": "Maine Public 2022 article; fair homepage",
+  "batch": "me-q61"
  },
  {
   "i": 643,
   "n": "Litchfield Fairgrounds",
   "t": "Litchfield",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first Ferris wheel carried 36 cars, and each could hold up to 60 people if they stood.",
     "https://lemelson.mit.edu/resources/george-ferris"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The Litchfield Agricultural Society formed in 1857 and held its first fair the next year. It became the Litchfield Farmers Club in 1904, and the name stuck.",
+    "https://historicalsocietyoflitchfieldmaine.org/agriculture.htm"
+   ],
+   [
+    "The 1877 fair showed off a squash billed as the biggest ever grown in Maine, more than seven feet and heavier than a barrel of flour.",
+    "https://historicalsocietyoflitchfieldmaine.org/agriculture.htm"
+   ],
+   [
+    "A quilt shown at the 1877 fair had 15,999 pieces, and the girl who sewed it was five years old.",
+    "https://historicalsocietyoflitchfieldmaine.org/agriculture.htm"
+   ],
+   [
+    "About 12,000 people came to the 1910 fair, where greased pig races were on the program.",
+    "https://historicalsocietyoflitchfieldmaine.org/agriculture.htm"
+   ],
+   [
+    "The very first Common Ground Country Fair was held here in 1977, a harvest festival that drew about 10,000 people.",
+    "https://www.mofga.org/the-fair/history-and-mission/"
+   ]
+  ],
+  "note": "Historical Society of Litchfield agriculture page; MOFGA history page",
+  "batch": "me-q61"
  },
  {
   "i": 644,
   "n": "Piscataquis Valley Fairgrounds",
   "t": "Dover-Foxcroft",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "George Ferris built his first wheel to outdo the Eiffel Tower, the showpiece of an earlier fair in Paris.",
     "https://lemelson.mit.edu/resources/george-ferris"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The first fair in this line was held in 1841 on a farm in Guilford, and for years afterward it hopped between Sangerville, Dover and Foxcroft villages.",
+    "https://www.piscataquisvalleyfair.com/history.html"
+   ],
+   [
+    "In 1944 and 1945 the exhibit halls held no exhibits. They were housing workers from Jamaica who had come to pick potatoes.",
+    "https://www.piscataquisvalleyfair.com/history.html"
+   ],
+   [
+    "The fair's milking parlor was the first of its kind at any fair in Maine.",
+    "https://www.piscataquisvalleyfair.com/history.html"
+   ],
+   [
+    "In 1921 the society sold its old park land to a spool factory and handed the leftover money to the town for a playground.",
+    "https://www.piscataquisvalleyfair.com/history.html"
+   ],
+   [
+    "After a Depression-era break, the American Legion brought the fair back in 1936.",
+    "https://www.piscataquisvalleyfair.com/history.html"
+   ]
+  ],
+  "note": "fair's own History page",
+  "batch": "me-q61"
  },
  {
   "i": 645,
   "n": "Fryeburg Fairgrounds",
   "t": "Fryeburg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first Ferris wheel stood 264 feet high.",
     "https://lemelson.mit.edu/resources/george-ferris"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "Fryeburg Fair started in 1851, when a handful of local farmers and shopkeepers gathered to show off their crops, cattle and goods.",
+    "https://www.fryeburgfair.org/p/about1/the-history-of-fryeburg-fair"
+   ],
+   [
+    "At that first fair, the best acre of corn won its grower $3. Best seed wheat was worth $1.",
+    "https://www.fryeburgfair.org/p/about1/the-history-of-fryeburg-fair"
+   ],
+   [
+    "The fairgrounds cover 200 acres with more than 100 buildings, and the eight-day fair brings in over 3,000 animals.",
+    "https://www.fryeburgfair.org/p/about1/the-history-of-fryeburg-fair"
+   ],
+   [
+    "More than 225,000 people come each year. In New England, only the Eastern States Exposition in Massachusetts is bigger.",
+    "https://www.fryeburgfair.org/p/about1/the-history-of-fryeburg-fair"
+   ],
+   [
+    "The fair's farm museum covers old New England trades from log driving and potash making to ice cutting and beekeeping, and there's a little red schoolhouse too.",
+    "https://www.fryeburgfair.org/p/exhibitions/history-museum"
+   ]
+  ],
+  "note": "fair's History and Farm Museum pages",
+  "batch": "me-q61"
  },
  {
   "i": 646,
   "n": "Topsham Fairgrounds",
   "t": "Topsham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Horses have 17 facial expressions for getting a point across, including puckering their lips and dropping their jaws.",
     "https://askdruniverse.wsu.edu/2021/04/16/horses-sense-feel/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The Sagadahoc Agricultural and Horticultural Society was formed in 1854 and held its first fair here in October 1855.",
+    "https://npgallery.nps.gov/GetAsset/578cb7a1-7e6e-4258-b2cf-586b8d7a40a8"
+   ],
+   [
+    "The wooden grandstand went up sometime between 1863 and 1877. It's one of only three known grandstands still standing that a 19th-century county farm society built.",
+    "https://npgallery.nps.gov/GetAsset/578cb7a1-7e6e-4258-b2cf-586b8d7a40a8"
+   ],
+   [
+    "The grandstand seems to have grown in three stages, middle section first, and its long front is split into eighteen bays.",
+    "https://npgallery.nps.gov/GetAsset/578cb7a1-7e6e-4258-b2cf-586b8d7a40a8"
+   ],
+   [
+    "An 1877 bird's-eye map of Topsham already shows the oval racetrack beside the grandstand.",
+    "https://npgallery.nps.gov/GetAsset/578cb7a1-7e6e-4258-b2cf-586b8d7a40a8"
+   ]
+  ],
+  "note": "NRHP nomination for Topsham Fairgrounds Grandstand",
+  "batch": "me-q61"
  },
  {
   "i": 647,
   "n": "Oxford County Fairgrounds",
   "t": "Oxford",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The axle of the first Ferris wheel was the largest piece of steel ever forged in the United States at the time.",
     "https://lemelson.mit.edu/resources/george-ferris"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The Oxford County Fair goes back to 1842, when it began as the Oxford County Agricultural Society's fair.",
+    "https://mainememory.net/sitebuilder/site/3382/display?use_mmn=1"
+   ],
+   [
+    "In the 1960s the fair's old grounds were needed for the new Oxford Hills high school, so it took a long break before starting over on new grounds.",
+    "https://mainememory.net/sitebuilder/site/3382/display?use_mmn=1"
+   ],
+   [
+    "Old-time fairgoers could sit on a swinging scale while a showman guessed their weight. If he guessed right he won, and if he missed, they got a prize.",
+    "https://mainememory.net/sitebuilder/site/3382/display?use_mmn=1"
+   ],
+   [
+    "In 1907, dinner at the fair's dining hall cost a quarter.",
+    "https://mainememory.net/sitebuilder/site/3382/display?use_mmn=1"
+   ]
+  ],
+  "note": "Maine Memory Network student exhibit (Oxford Hills HS)",
+  "batch": "me-q61"
  },
  {
   "i": 648,
   "n": "Union Fairgrounds",
   "t": "Union",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first Ferris wheel was turned by steam engines and stopped with a giant air brake.",
     "https://lemelson.mit.edu/resources/george-ferris"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The first Union fair, in October 1869, had plowing contests with horses and oxen, and its exhibits filled a carriage shop on Union Common.",
+    "https://www.unionfair.org/history"
+   ],
+   [
+    "Five neighboring towns once took turns hosting the fair. In 1886 they agreed to hold it in Union for good.",
+    "https://www.unionfair.org/history"
+   ],
+   [
+    "Horse races here once paid the winners in sheaves of oats, which is how they got the name oat races.",
+    "https://www.unionfair.org/history"
+   ],
+   [
+    "In 1893 a round-trip train ride from Rockland to the fair cost 85 cents, admission included.",
+    "https://www.unionfair.org/history"
+   ],
+   [
+    "At the first blueberry pie-eating contest, the winner put away a whole pie in under five minutes.",
+    "https://www.unionfair.org/history"
+   ],
+   [
+    "A real patch of Maine wild blueberries grows on the fairgrounds, near a museum all about the berry.",
+    "https://www.unionfair.org/blueberry-festival"
+   ]
+  ],
+  "note": "fair's History and Blueberry Festival pages",
+  "batch": "me-q61"
  },
  {
   "i": 650,
   "n": "Pittston Fairgrounds",
   "t": "Pittston",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Wrigley sold baking powder and threw in gum as a freebie. People liked the gum better, so the company showed off a new flavor at a world's fair: Juicy Fruit.",
     "https://www.nps.gov/articles/000/inventions-from-the-world-s-columbian-exposition.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The fair's historical museum holds a bobsled, an ice saw, clamp-on ice skates and an old milking machine.",
+    "https://www.pittstonfair.com/history-museum"
+   ],
+   [
+    "Tucked in among the hand tools and kitchen gadgets at the fair museum is an old military jeep.",
+    "https://www.pittstonfair.com/history-museum"
+   ]
+  ],
+  "note": "fair's Historical Museum page; no history narrative found",
+  "batch": "me-q61"
  },
  {
   "i": 651,
@@ -14772,16 +15785,33 @@
   "n": "John A. Millar Civic Center (ice rink)",
   "t": "Houlton",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One pro hockey game typically uses up 15 to 20 pucks, between fresh ones swapped in and the ones that sail over the glass.",
     "https://www.nhl.com/kraken/news/professor-of-the-puck-308491498"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The civic center is named for John A. Millar II, who co-founded the Houlton Hockey Association in 1966 and brought organized figure skating to town.",
+    "https://archive.bdnblogs.com/2003/02/22/john-a-millar-ii-85-maine-sports-organizer/?amp=1"
+   ],
+   [
+    "At the old Millar Arena's weekend public skates, local radio station WHOU played over the speakers and games ran about every hour.",
+    "https://thecounty.me/2020/01/31/news/skaters-recall-fond-memories-of-former-millar-arena/"
+   ],
+   [
+    "The first Millar Arena caved in under record snow and ice at 2 p.m. on Jan. 30, 1998, three hours before public skating was due to start.",
+    "https://thecounty.me/2020/01/31/news/skaters-recall-fond-memories-of-former-millar-arena/"
+   ],
+   [
+    "Houlton rebuilt on the same spot in 1999-2000; the new rink measures 85 by 200 feet, and the main hall seats up to 3,260 people.",
+    "https://www.houlton-maine.com/departments/civic-center/"
+   ]
+  ],
+  "note": "BDN 2003 obituary, Houlton Pioneer Times 2020, town page",
+  "batch": "me-q63"
  },
  {
   "i": 731,
@@ -17237,32 +18267,70 @@
   "n": "Biddeford Ice Arena",
   "t": "Biddeford",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "In 1676, four Dutch friends skated through 12 towns, about 200 miles, in under 17 hours.",
     "https://isu-skating.com/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Biddeford Ice Arena was built in 1973 by two investors from Sanford and opened in 1974.",
+    "https://biddefordarena.com/about-us/"
+   ],
+   [
+    "In its early years the rink ran season to season, never sure it would open again the next winter.",
+    "https://biddefordarena.com/about-us/"
+   ],
+   [
+    "The Maine Mariners pro hockey team held its very first scrimmage at this rink, against the Nova Scotia Voyageurs.",
+    "https://biddefordarena.com/about-us/"
+   ],
+   [
+    "Maine Mariners players helped raise money to keep the rink going, including by washing cars.",
+    "https://biddefordarena.com/about-us/"
+   ],
+   [
+    "Biddeford voters agreed in 1979 to buy the arena for $285,000, and the city leased it to a local nonprofit to run.",
+    "https://biddefordarena.com/about-us/"
+   ]
+  ],
+  "note": "arena About Us history",
+  "batch": "me-q63"
  },
  {
   "i": 817,
   "n": "Thompson's Point Rink",
   "t": "Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The inventor of the Zamboni used to make and sell big blocks of ice to keep produce cold.",
     "https://www.invent.org/blog/inventors/who-invented-zamboni"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Thompson's Point was the harbor end of the Cumberland and Oxford Canal in the 1800s, when barges and boats crowded in here.",
+    "https://www.thompsonspoint.com/our-history"
+   ],
+   [
+    "The rail yard here once fixed locomotives and had Maine's first electric crane.",
+    "https://www.thompsonspoint.com/our-history"
+   ],
+   [
+    "The big open shed on the point is the last surviving piece of Portland's Union Station. Losing that station to the wrecking ball in 1961 is what got Greater Portland Landmarks started.",
+    "https://www.thompsonspoint.com/our-history"
+   ],
+   [
+    "The giant doorways on the Brick South building were made wide enough to roll locomotives inside for repairs.",
+    "https://www.thompsonspoint.com/our-history"
+   ]
+  ],
+  "note": "thompsonspoint.com our-history (rink site's parent); Landmarks page confirms rink under the platform shed",
+  "batch": "me-q64"
  },
  {
   "i": 818,
@@ -17396,16 +18464,37 @@
   "n": "Paul J. Schupf Art Center",
   "t": "Waterville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Violet shows up in the rainbow, but purple does not. Your eyes make purple from a mix of blue and red light.",
     "https://www.nationalgallery.org.uk/podcast/colour-stories-purple"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "The center is named for Paul J. Schupf, a Belgian-born investor and self-taught art expert who gave Colby's museum an entire wing devoted to the work of Alex Katz.",
+    "https://news.colby.edu/story/trustee-emeritus-paul-j-schupf-ll-d-06-dies/"
+   ],
+   [
+    "Paul Schupf, the center's namesake, was a longtime Colby trustee and a barefoot Grateful Dead fan, and he gave Colby works by Richard Serra and Christo too.",
+    "https://news.colby.edu/story/trustee-emeritus-paul-j-schupf-ll-d-06-dies/"
+   ],
+   [
+    "The center opened on December 17, 2022, the same weekend as the season's first snow, after about seven years of planning and building.",
+    "https://news.colby.edu/story/schupf-arts-opens-with-strong-community-support/"
+   ],
+   [
+    "The Maine Film Center moved here from Railroad Square and now runs three screening rooms in the building.",
+    "https://www.watervillecreates.org/paul-j-schupf-art-center-community-capital-campaign/"
+   ],
+   [
+    "Inside are a clay studio, a sky bridge, and a downtown gallery of the Colby College Museum of Art.",
+    "https://www.watervillecreates.org/paul-j-schupf-art-center-community-capital-campaign/"
+   ]
+  ],
+  "note": "Colby News (opening, Schupf obituary); Waterville Creates campaign page",
+  "batch": "me-q61"
  },
  {
   "i": 823,
@@ -17437,16 +18526,29 @@
   "n": "Rollerama",
   "t": "Houlton",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first roller skates had one big problem: they could not turn.",
     "https://www.museumofplay.org/toys/roller-skates/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Rollerama opened in 1994 as the area's first rink built only for roller skating.",
+    "https://thecounty.me/2019/10/01/business-news/large-crowd-attends-rollerama-opening/"
+   ],
+   [
+    "The skate floor is made of inch-thick panels, each four by eight feet and weighing more than 100 pounds.",
+    "https://thecounty.me/2019/10/01/business-news/large-crowd-attends-rollerama-opening/"
+   ],
+   [
+    "The Houlton Band of Maliseet Indians revamped the rink and reopened it in 2019, buying 71 new pairs of skates, both classic quads and inlines.",
+    "https://thecounty.me/2019/10/01/business-news/large-crowd-attends-rollerama-opening/"
+   ]
+  ],
+  "note": "Houlton Pioneer Times (thecounty.me) 2019 reopening article; FB page not used",
+  "batch": "me-q64"
  },
  {
   "i": 825,
@@ -17592,16 +18694,25 @@
   "n": "Merrymeeting Arts Center",
   "t": "Bowdoinham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some brown paint is simply earth: soil with iron and manganese in it gives shades from golden ochre to deep umber.",
     "https://www.nationalgallery.org.uk/podcast/colour-stories-brown"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "Merrymeeting Arts Center opened in September 2007, taking its spirit from Bryce Muir, whose work ran from drawings and sculpture to music, writing and boat building.",
+    "https://www.merrymeetingartscenter.org/about.html"
+   ],
+   [
+    "The S at the end of Arts in the center's name is there on purpose.",
+    "https://www.merrymeetingartscenter.org/about.html"
+   ]
+  ],
+  "note": "center's own About page",
+  "batch": "me-q61"
  },
  {
   "i": 832,
@@ -21209,16 +22320,29 @@
   "n": "Mill Street Park Skating Rink",
   "t": "Standish",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "\"Keep your nose to the grindstone\" used to have a second half: \"and keep your eye to the road.\"",
     "https://engr.psu.edu/MTAH/articles/mills_millers.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The woods at the end of Mill Street were a working lumberyard from the late 1800s until about 1980. Forty years of regrowth turned it back into meadow and forest.",
+    "https://www.prlt.org/steep-falls-village-preserve"
+   ],
+   [
+    "Steep Falls once had Gunter's Mill on the Saco River, which sawed lumber in eight-foot lengths and sometimes ran three crews around the clock.",
+    "https://www.mainememory.net/artifact/18595"
+   ],
+   [
+    "The preserve at the end of Mill Street borders about 4,000 acres that the State of Maine keeps wild as the Steep Falls Wildlife Management Area.",
+    "https://www.prlt.org/steep-falls-village-preserve"
+   ]
+  ],
+  "note": "PRLT Steep Falls Village Preserve page (in src) + Maine Memory Gunter's Mill record",
+  "batch": "me-q64"
  },
  {
   "i": 953,
@@ -22627,16 +23751,29 @@
   "n": "Mill Creek Park",
   "t": "South Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ponds usually freeze from the edges in. The shallows hold less heat than the deep middle, so they chill to freezing first.",
     "https://seagrant.umn.edu/news-info/featured-stories/lake-river-ice-formation-classification"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Mill Creek Park was dedicated in 1954, and the plaque marking the date sits on an old millstone.",
+    "https://mainememory.net/record/21654"
+   ],
+   [
+    "Besides the usual mallards and Canada geese, the park's pond sometimes draws cormorants.",
+    "https://southportland.gov/Facilities/Facility/Details/Mill-Creek-Park-14"
+   ],
+   [
+    "The Greenbelt Walkway runs straight through the middle of the park, following Trout Brook.",
+    "https://southportland.gov/Facilities/Facility/Details/Mill-Creek-Park-14"
+   ]
+  ],
+  "note": "Maine Memory 1963 photo record + city facility page",
+  "batch": "me-q64"
  },
  {
   "i": 1004,
@@ -31070,8 +32207,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "note": "none: town facility page, DMR access guide and a search gave no history or namesake",
+  "batch": "me-q64"
  },
  {
   "i": 1301,
@@ -32918,16 +34055,25 @@
   "n": "Waterhouse Center Ice Rink",
   "t": "Kennebunk",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Figure skaters were once scored mostly on tracing shapes on the ice. In 1948, those school figures counted for 60 percent.",
     "https://halloffamers.sportshall.ca/?barbara_ann_scott=&language=EN"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The Waterhouse Center is an open-sided pavilion 100 by 120 feet, set right on Main Street in downtown Kennebunk.",
+    "https://www.kennebunkmaine.us/509/The-Waterhouse-Center"
+   ],
+   [
+    "A Kennebunk grandmother and her granddaughter gave $1.5 million in 2013 to an endowment that keeps the Waterhouse Center's year-round kids' activities going.",
+    "https://kennebunkmaine.us/916/Waterhouse-Center"
+   ]
+  ],
+  "note": "town Waterhouse Center pages; donors left unnamed (may be living)",
+  "batch": "me-q64"
  },
  {
   "i": 1367,
@@ -34017,7 +35163,7 @@
   "i": 1408,
   "n": "The Creative Soul",
   "t": "Kennebunk",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -34026,8 +35172,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "note": "paint-your-own studio; own site has no history",
+  "batch": "me-q61"
  },
  {
   "i": 1409,
@@ -34634,8 +35780,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "note": "none: city parks page only gives location next to Penobscot Ice Arena; search found no namesake/history",
+  "batch": "me-q64"
  },
  {
   "i": 1432,
@@ -34707,16 +35853,29 @@
   "n": "High Street Ice Rink",
   "t": "Belfast",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Water has an odd habit that makes pond skating possible: just before it freezes it gets lighter and rises, so ponds ice over at the top.",
     "https://seagrant.umn.edu/news-info/featured-stories/lake-river-ice-formation-classification"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "The High Street rink began in 2011, when the Friends of Belfast Parks gave $5,000 for a portable rink with a vinyl liner and sideboards beside Waterfall Arts.",
+    "https://www.bangordailynews.com/2011/11/17/news/free-outdoor-ice-rink-to-be-installed-in-belfast"
+   ],
+   [
+    "Before this rink, Belfast skated on Kirby Lake, nicknamed the Muck. One year a city truck went through its ice, and the next year a city tractor sank.",
+    "https://www.bangordailynews.com/2011/11/17/news/free-outdoor-ice-rink-to-be-installed-in-belfast"
+   ],
+   [
+    "The rink measures 104 by 72 feet, and the city ran a water line to the spot just so it could be flooded.",
+    "https://www.bangordailynews.com/2011/11/17/news/free-outdoor-ice-rink-to-be-installed-in-belfast"
+   ]
+  ],
+  "note": "Bangor Daily News 2011 article on the rink's start; city page gives address 256 High St only",
+  "batch": "me-q64"
  },
  {
   "i": 1436,
@@ -38375,16 +39534,25 @@
   "n": "Sanford's Pond",
   "t": "Chebeague Island",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "It's surprisingly bright under pond ice. The crystals let so much light through that algae and plants can keep growing down there.",
     "https://seagrant.umn.edu/news-info/featured-stories/lake-river-ice-formation-classification"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q60"
+  "facts": [
+   [
+    "Sanford's Pond became protected land in March 2021, when the Chebeague & Cumberland Land Trust took on all 1.8 acres.",
+    "https://www.ccltmaine.org/sanfords-pond"
+   ],
+   [
+    "Sanford's Pond hosted pond hockey well before it was protected. The land trust's photos include a game played on it in the 1980s.",
+    "https://www.ccltmaine.org/sanfords-pond"
+   ]
+  ],
+  "note": "CCLT preserve page (history section says more to come)",
+  "batch": "me-q64"
  },
  {
   "i": 1569,
@@ -39120,6 +40288,27 @@
   "batch": "me-q44"
  },
  {
+  "i": 1598,
+  "n": "Jalbert Park Outdoor Rink",
+  "t": "Fort Kent",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some pro hockey pucks have worn mood rings, sort of. A special purple coating turns clear when the puck gets too warm, so officials know to swap it.",
+    "https://www.nhl.com/news/winter-classic-pucks-to-feature-thermochromic-coatings-302708094"
+   ]
+  ],
+  "facts": [
+   [
+    "Jalbert Park sits on the banks of the Fish River, and a short woodland trail along its edge ends at a small outdoor nature-learning park with information kiosks.",
+    "https://mainetrailfinder.com/trails/trail/jalbert-park-trail"
+   ]
+  ],
+  "note": "Maine Trail Finder trail page; town page has no namesake/history",
+  "batch": "me-q64"
+ },
+ {
   "i": 1599,
   "n": "Fort Kent Town Pool & Mini Golf",
   "t": "Fort Kent",
@@ -39276,7 +40465,7 @@
   "i": 1605,
   "n": "Color Me Mine Portland",
   "t": "Portland",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -39285,8 +40474,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "note": "franchise studio; own site has no story",
+  "batch": "me-q61"
  },
  {
   "i": 1606,
@@ -39878,6 +41067,47 @@
   "batch": "me-q55"
  },
  {
+  "i": 1628,
+  "n": "Dover-Foxcroft Municipal Ice Rink",
+  "t": "Dover-Foxcroft",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Some early Zamboni ice machines had a whole Jeep hiding inside. They were built right on top of one.",
+    "https://zamboni.com/about/zamboni-archives/the-zamboni-story/3/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: town rec page and a search found nothing on the Fairview Ave rink",
+  "batch": "me-q64"
+ },
+ {
+  "i": 1629,
+  "n": "Cottage Street Recreation Park Ice Rink",
+  "t": "Norway",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Around 1180, a London writer described young men tying animal leg bones to their feet and whizzing over a frozen marsh.",
+    "https://isu-skating.com/speed-skating/news/from-bones-to-blades-the-origins-of-speed-skating/"
+   ]
+  ],
+  "facts": [
+   [
+    "The rink's 24-by-30-foot warming hut was built by the Oxford Hills Technical School construction class as a community project, with $15,000 from the New Balance Foundation.",
+    "https://www.sunjournal.com/2011/12/28/students-build-warming-hut-norway-rink/"
+   ],
+   [
+    "The Cottage Street rink's old warming hut held about 100 pairs of skates but was so small that cold skaters tended to just head home.",
+    "https://www.sunjournal.com/2011/12/28/students-build-warming-hut-norway-rink/"
+   ]
+  ],
+  "note": "Sun Journal 2011 article on the warming hut; town page has no history",
+  "batch": "me-q64"
+ },
+ {
   "i": 1630,
   "n": "Paris River Park",
   "t": "Paris",
@@ -40336,6 +41566,35 @@
   ],
   "note": "York Parks page + ASCE landmark page",
   "batch": "me-q32"
+ },
+ {
+  "i": 1647,
+  "n": "Mackey Skate Park (winter skating)",
+  "t": "York",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Peat moss is a bit of a bully: it makes the water around it more sour, which suits it just fine.",
+    "https://friendsofacadia.org/visiting-acadia/activities/wild-gardens-of-acadia/wild-gardens-acadia-bog/"
+   ]
+  ],
+  "facts": [
+   [
+    "Mackey Skate Park is named for Robert Mackey, a York pediatrician.",
+    "https://www.bangordailynews.com/2018/11/30/news/for-more-than-20-years-2-local-men-paid-for-the-skating-rinks-now-the-town-is-offering-to-pitch-in/"
+   ],
+   [
+    "One local volunteer started these rinks in the late 1990s. For over 20 years he and a fellow volunteer paid for upkeep themselves, adding electricity, a warming hut and a hockey-only second rink.",
+    "https://www.bangordailynews.com/2018/11/30/news/for-more-than-20-years-2-local-men-paid-for-the-skating-rinks-now-the-town-is-offering-to-pitch-in/"
+   ],
+   [
+    "The volunteers who built Mackey's rinks never asked for donations. Their one condition when the town stepped in to help was that public skating stay free.",
+    "https://www.bangordailynews.com/2018/11/30/news/for-more-than-20-years-2-local-men-paid-for-the-skating-rinks-now-the-town-is-offering-to-pitch-in/"
+   ]
+  ],
+  "note": "York Weekly/BDN 2018 article; volunteers left unnamed",
+  "batch": "me-q64"
  },
  {
   "i": 1648,
@@ -46887,7 +48146,7 @@
   "i": 1901,
   "n": "Scarborough Dance Center",
   "t": "Scarborough",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -46896,8 +48155,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "note": "dance school; About page only awards/years teaching",
+  "batch": "me-q61"
  },
  {
   "i": 1904,
@@ -46993,7 +48252,7 @@
   "i": 1907,
   "n": "Boys & Girls Club (South Portland)",
   "t": "South Portland",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -47002,19 +48261,63 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "note": "club page and org pages have no South Portland story; org 1909 founding already used for Portland club",
+  "batch": "me-q62"
+ },
+ {
+  "i": 1909,
+  "n": "Casco Bay Hockey Association",
+  "t": "Falmouth",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "A typical pro hockey game goes through 15 to 20 pucks.",
+    "https://www.nhl.com/kraken/news/professor-of-the-puck-308491498"
+   ]
+  ],
+  "facts": [],
+  "note": "none: youth hockey program, no place story",
+  "batch": "me-q64"
+ },
+ {
+  "i": 1910,
+  "n": "Maine Evolution Youth Hockey",
+  "t": "Gorham",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "none: youth hockey program, no place story; current is empty",
+  "batch": "me-q64"
  },
  {
   "i": 1912,
   "n": "STAGES Youth Theater",
   "t": "Portland",
-  "verdict": "none",
-  "action": "keep",
+  "verdict": "generic",
+  "action": "replace",
   "current": [],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "facts": [
+   [
+    "STAGES started in 2007, and some of its first weekly classes were for babies as young as three months old.",
+    "https://stagesyouththeater.org/our-story/"
+   ],
+   [
+    "Since its very first all-student show, STAGES has put on nearly 200 plays and musicals, and it now stages 11 or 12 full productions a year.",
+    "https://stagesyouththeater.org/our-story/"
+   ],
+   [
+    "In 2010 the theater moved into the historic Hutchins School in South Portland, sharing the building with Mad Horse Theatre Company.",
+    "https://stagesyouththeater.org/our-story/"
+   ],
+   [
+    "During the pandemic the theater kept kids performing with theater kits left at their doors.",
+    "https://stagesyouththeater.org/our-story/"
+   ]
+  ],
+  "note": "had no fact; theater's own Our Story page",
+  "batch": "me-q61"
  },
  {
   "i": 1913,
@@ -47024,8 +48327,8 @@
   "action": "keep",
   "current": [],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q57"
+  "note": "program; own site has no history or about page",
+  "batch": "me-q61"
  },
  {
   "i": 1915,
@@ -47110,16 +48413,33 @@
   "n": "Boys & Girls Clubs of Kennebec Valley",
   "t": "Gardiner",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first boys' club started in Hartford, Connecticut, in 1860, when three women invited some lonely neighborhood boys home for snacks and games. They called it the Dashaway Club.",
     "https://socialwelfare.library.vcu.edu/youth/boys-girls-clubs/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "When the Gardiner club earned its Boys & Girls Clubs of America charter, it was the first new club chartered in Maine in 80 years. Only Waterville and Portland came before it.",
+    "https://www.bgckv.org/history"
+   ],
+   [
+    "Before it had a clubhouse, Gardiner's child care program was spread across four spots, one of them the old railroad station.",
+    "https://www.bgckv.org/history"
+   ],
+   [
+    "The club's first home of its own was Pray Street School, which the city leased for it before the club bought the building outright.",
+    "https://www.bgckv.org/history"
+   ],
+   [
+    "The new Sandra M. Prescott Clubhouse came out of a fundraising drive aiming for $10 million, and construction started during the pandemic.",
+    "https://www.bgckv.org/history"
+   ]
+  ],
+  "note": "own history page",
+  "batch": "me-q62"
  },
  {
   "i": 1935,
@@ -47162,48 +48482,87 @@
   "n": "Auburn PAL Center",
   "t": "Auburn",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Police Athletic League grew out of a 1914 push in New York City to turn vacant lots into playgrounds and close some city blocks to traffic so kids could play.",
     "https://palnyc.org/history"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Auburn police chose the PAL Center's spot using a map of the city: one patch under half a square mile, right where the center now sits, accounted for nearly a quarter of youth crime.",
+    "https://www.auburnpal.com/about-us"
+   ],
+   [
+    "The PAL Center opened in spring 2013 in an empty city building on Chestnut Street that the City Council handed over.",
+    "https://www.auburnpal.com/about-us"
+   ],
+   [
+    "Auburn opened a new PAL Community Center on September 5, 2025, with a gym, a teen space, showers and lockers.",
+    "https://www.auburnpal.com/about-us"
+   ]
+  ],
+  "note": "own about page",
+  "batch": "me-q62"
  },
  {
   "i": 1949,
   "n": "Aroostook County 4-H",
   "t": "Presque Isle",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Before 4-H had a name, kids joined project clubs with names like the Tomato Club, the Corn Club and the Pig Club.",
     "https://4-h.org/about/history/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Aroostook 4-H's big show season is the Northern Maine Fair, and any animal that might set foot in the show ring needs a form first, borrowed ones included.",
+    "https://extension.umaine.edu/aroostook/?p=11993"
+   ],
+   [
+    "The Easton After School Club spent a month exploring China, tasting congee and learning games from the country.",
+    "https://extension.umaine.edu/aroostook/?p=11993"
+   ],
+   [
+    "Sheep and goats headed for Aroostook 4-H shows need scrapie tags to pass the state vet's inspection.",
+    "https://extension.umaine.edu/aroostook/?p=11993"
+   ]
+  ],
+  "note": "county 4-H newsletter June 2026",
+  "batch": "me-q62"
  },
  {
   "i": 1950,
   "n": "Piscataquis County 4-H",
   "t": "Dover-Foxcroft",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A 4-H flag has been to outer space. Astronaut Mary Cleave carried it aboard the Space Shuttle Atlantis.",
     "https://4-h.org/about/history/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Piscataquis County 4-H kids and grownups painted and decoupaged a giant black fly model and sent it off to the Black Fly Festival.",
+    "https://extension.umaine.edu/piscataquis/?p=10452"
+   ],
+   [
+    "Nightwings Archery, a Piscataquis 4-H club, spends summers shooting at targets in a horse arena in Sangerville.",
+    "https://extension.umaine.edu/piscataquis/?p=10452"
+   ],
+   [
+    "The county's 4-H Joy Truck turns donated cardboard tubes, bottle caps, old T-shirts and yarn into kids' craft projects.",
+    "https://extension.umaine.edu/piscataquis/?p=10452"
+   ]
+  ],
+  "note": "county 4-H newsletter July 2026",
+  "batch": "me-q62"
  },
  {
   "i": 1970,
@@ -47220,44 +48579,71 @@
   "i": 1972,
   "n": "Oxford County 4-H",
   "t": "Paris",
-  "verdict": "none",
-  "action": "keep",
+  "verdict": "generic",
+  "action": "replace",
   "current": [],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Oxford County 4-H clubs come with names like No Horsing Around, Curly Tails, Maine and Tails, and the Oxford Caprine Milkers, a goat club in Denmark.",
+    "https://extension.umaine.edu/oxford/4-h-clubs-in-oxford-county/"
+   ],
+   [
+    "Oxford County has a dozen active 4-H clubs, stretching from Canton to Fryeburg.",
+    "https://extension.umaine.edu/oxford/4-h-clubs-in-oxford-county/"
+   ]
+  ],
+  "note": "county 4-H clubs page; current facts were empty",
+  "batch": "me-q62"
  },
  {
   "i": 1976,
   "n": "Boys & Girls Club (Auburn-Lewiston)",
   "t": "Auburn",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Herbert Hoover, an orphan himself, became chairman of Boys' Clubs of America in 1936, when there were nearly 300 clubs. By 1960 there were more than 600.",
     "https://hoover.blogs.archives.gov/2021/08/18/herbert-hoover-and-boys-clubs-of-america/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Boys & Girls Clubs of Southern Maine began in 1909 as a single club and has grown to four clubhouses, including Auburn and Lewiston.",
+    "https://bgcmaine.org/about-bgcsm"
+   ]
+  ],
+  "note": "About page; no Auburn or Lewiston clubhouse history found (Armory search turned up nothing usable)",
+  "batch": "me-q63"
  },
  {
   "i": 1978,
   "n": "Scouting America, Katahdin Area Council",
   "t": "Orono",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A Scouting program for younger boys was first proposed in 1927 and fully launched in 1933. Back then it was called Cubbing.",
     "https://onscouting.org/2014/05/15/a-look-back-at-cubbing/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q59"
+  "facts": [
+   [
+    "Katahdin Area Council has been running Scouting across northern Maine since 1920, and its mission statement dates to August of that year.",
+    "https://katahdinareabsa.org/council-info/about-kac/"
+   ],
+   [
+    "Camp Roosevelt covers about 1,800 acres of Eddington woods, tucked under Black Cap Mountain on the shore of Little Fitts Pond.",
+    "https://katahdinareabsa.org/camps/camp-roosevelt/"
+   ],
+   [
+    "The council's high-adventure base sits far up in the North Maine Woods, on Grand Lake Matagamon.",
+    "https://katahdinareabsa.org/council-info/about-kac/"
+   ]
+  ],
+  "note": "council About page and Camp Roosevelt page",
+  "batch": "me-q63"
  },
  {
   "i": 2002,
