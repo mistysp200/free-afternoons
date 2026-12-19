@@ -274,15 +274,19 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fsec.wide{grid-column:1/-1}
 .sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
 .sfoot .btn{margin-left:auto}
-.fbar{position:sticky;top:var(--fbartop,60px);z-index:24;display:flex;align-items:center;gap:12px;height:52px;margin:0 0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
-.fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px 0 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer;font:600 15px Inter,sans-serif}
-@media(hover:hover){.fbarb:hover{border-color:var(--gold)}}
-.fbarb svg{width:20px;height:20px;flex:none;color:var(--gold)}
-.fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute)}
+.fbar{position:sticky;top:var(--fbartop,60px);z-index:24;display:flex;align-items:center;gap:12px;height:66px;margin:0 0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
+.fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 22px 0 18px;border:0;border-radius:14px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(160deg,#0c1f17 0%,#143526 60%,#0e2419 100%);color:#ffd57a;cursor:pointer;font:600 16px Inter,sans-serif;box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
+/* the Filters button: an animated rainbow border (3px), no gold outline */
+.fbarb::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:3px;pointer-events:none;background:linear-gradient(100deg,#e6b84f 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#e6b84f 100%);background-size:200% 100%;animation:magic 12s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.fbarb:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.fbarb::before,.fbarf b{animation:none}}
+@media(hover:hover){.fbarb:hover{filter:brightness(1.12)}}
+.fbarb svg{width:22px;height:22px;flex:none;color:#ffd57a}
+.fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:rgba(255,255,255,.78)}
 .fbarc:not(:empty)::after{content:" \00b7"}
 .fbarf{flex:none;white-space:nowrap}
-.fbarf b{font:800 15px Archivo,sans-serif}
-.fbarb[aria-expanded=true]{outline:2px solid var(--gold);outline-offset:1px}
+.fbarf b{font:800 17px Archivo,sans-serif;background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
+.fbarb[aria-expanded=true]{box-shadow:0 0 24px -4px rgba(217,107,189,.95),0 2px 0 rgba(0,0,0,.3)}
 #fbarClear{flex:none;font-size:14px}
 #results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}
 .sheet.float{position:fixed;z-index:26;left:max(3vw,16px);right:max(3vw,16px);top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
