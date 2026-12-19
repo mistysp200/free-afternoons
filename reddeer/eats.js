@@ -57,5 +57,21 @@ window.EATS=[
 {n:"Elements Dining Hall (Olds College)",t:"Olds",ll:[51.78926,-114.0946],k:"college dining hall",w:"Olds College's main dining hall, with posted per-meal prices: breakfast $10.82, lunch $14.96, dinner $19.22.",m:"all",web:"oldscollege.ca/student-life/dining/index.html"},
 {n:"Spark Eatery (TELUS Spark Science Centre)",t:"Calgary",ll:[51.05389,-114.02444],k:"museum café",w:"Second-floor eatery at the science centre with home cooking and a menu for kids and adults; open daily.",m:"all",web:"sparkscience.ca/spark-eatery"},
 {n:"Railway Café (Heritage Park)",t:"Calgary",ll:[50.98225,-114.10135],k:"museum café",w:"1930s-style café in Heritage Park's plaza with baked goods, soup and sandwiches; open every day, all year.",m:"all",web:"heritagepark.ca/exhibits/railway-cafe/"},
-{n:"Ellis Teahouse (Ellis Nature Centre, formerly Ellis Bird Farm)",t:"Lacombe",ll:[52.39038,-113.60374],k:"museum café",w:"Summer teahouse at a free-entry nature centre with bird gardens near Lacombe; open late May to mid-October.",m:"5-10",web:"ellisnaturecentre.ca/visit/cafe/"}
+{n:"Ellis Teahouse (Ellis Nature Centre, formerly Ellis Bird Farm)",t:"Lacombe",ll:[52.39038,-113.60374],k:"museum café",w:"Summer teahouse at a free-entry nature centre with bird gardens near Lacombe; open late May to mid-October.",m:"5-10",web:"ellisnaturecentre.ca/visit/cafe/"},
+{n:"Virsa Sweets & Restaurant",t:"Beaumont",ll:[53.3402,-113.4133],k:"family restaurant",w:"Family-founded Indian and Punjabi restaurant and sweet shop with dine-in, open every day",m:"all",web:"virsasweetsandrestaurant.com"},
+{n:"Zambelli's",t:"Leduc",ll:[53.2772,-113.5496],k:"family restaurant",w:"Leduc restaurant that calls itself a family restaurant, with delivery too",m:"all",web:"zambellis.com"},
+{n:"China Zone Restaurant",t:"Vegreville",ll:[53.4984,-112.0629],k:"family restaurant",w:"Chinese food served since 1991, with discounts for children and seniors",m:"all",web:"chinazone.ca"},
+{n:"Dunn & Company Kitchen + Mercantile",t:"Chestermere",ll:[51.0516,-113.825],k:"breakfast",w:"Casual, friendly all-day breakfast spot using local farm produce",m:"all",web:"dunnandcompany.ca"},
+{n:"Strathmore Pizzeria",t:"Strathmore",ll:[51.0419,-113.3947],k:"pizza",w:"Pizza with dine-in, pickup and family combo meals, open every day",m:"all",web:"strathmorepizzeria.ca"},
+{n:"The Delburne Bistro",t:"Delburne",ll:[52.1975,-113.2427],k:"family restaurant",w:"Family restaurant with a kids' menu and ice cream, open every day",m:"all",web:"thedelburnebistro.com"},
+{n:"DNA Gardens",t:"Elnora",ll:[52.0197,-113.1477],k:"farm café",w:"Farm café beside a 25-acre U-pick orchard of saskatoons and other fruit",m:"5-10",web:"dnagardens.ca"},
+{n:"Tilly's Family Dining",t:"Tofield",ll:[53.3688,-112.6682],k:"family restaurant",w:"Family-run since 1996, with breakfast through supper seven days a week",m:"all",web:"tillysintofield.com"},
+{n:"Mountain Restaurant",t:"Lake Louise",ll:[51.4262,-116.1768],k:"family restaurant",w:"Family-owned since 1984, serving burgers and Canadian comfort food",m:"all",web:"lakelouisemountainrestaurant.ca"},
+{n:"Cinnamon Spoon",t:"Bragg Creek",ll:[50.9517,-114.5605],k:"café",w:"Coffee shop with bagels, sandwiches and smoothies, open early every day",m:"all",web:"cinnamonspoon.ca"},
+{n:"The Summit Cafe",t:"Canmore",ll:[51.0869,-115.3313],k:"café",w:"Family-friendly breakfast and lunch café with a kids' menu",m:"all",web:"summitcafe.ca"},
+{n:"Stacked Bistro and Bakery",t:"Crossfield",ll:[51.4325,-114.0261],k:"bakery",w:"Home-style meals and cinnamon buns; closed Sundays and holidays",m:"all",web:"stackedbistro.com"},
+{n:"Love at First Scoop (Calgary Farmers' Market West)",t:"Calgary",ll:[51.0884,-114.2218],k:"ice cream",w:"Family-run ice cream counter at the farmers' market, open Wednesday to Sunday",m:"all",web:"loveatfirstscoop.com/location/calgary-farmers-market-west/"},
+{n:"The Candy Store in Nanton",t:"Nanton",ll:[50.3466,-113.7766],k:"ice cream",w:"Candy shop with locally made Foothills Creamery ice cream",m:"all",web:"nantoncandy.com"},
+{n:"The Westwood",t:"Diamond Valley",ll:[50.6883,-114.2338],k:"restaurant",w:"Local spot serving breakfast, with a separate kids' section on the menu",m:"all",web:"thewestwood.ca"},
+{n:"Tom's House of Pizza",t:"Calgary",ll:[50.9006,-114.0948],k:"pizza",w:"Calgary pizza maker since 1963",m:"all",web:"tomshouseofpizza.com"}
 ];

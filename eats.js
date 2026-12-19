@@ -108,5 +108,18 @@ window.EATS=[
 {n:"Reed Commons (Northern Maine Community College)",t:"Presque Isle",ll:[46.6964,-68.0356],k:"college dining hall",w:"NMCC's all-you-care-to-eat dining room welcomes the general public; breakfast, lunch and supper",m:"9-5",web:"nmcc.edu/student-life/life-nmcc/dining"},
 {n:"PMA Café (Portland Museum of Art)",t:"Portland",ll:[43.65389,-70.26261],k:"museum café",w:"Coffee, pastries and snacks inside the art museum; no ticket needed to stop in. Tue-Sun, closes an hour before the museum",m:"all",web:"portlandmuseum.org/visit"},
 {n:"The Café at Coastal Maine Botanical Gardens",t:"Boothbay",ll:[43.87202,-69.65947],k:"museum café",w:"Garden café by the Great Lawn with breakfast, lunch and grab-and-go; daily 9 am-4:30 pm, May to mid-October",m:"5-10",web:"mainegardens.org/visit/cafe"},
-{n:"D'Ellies Bakery & Deli",t:"Carrabassett Valley",ll:[45.0538,-70.3093],k:"bakery and deli",w:"A bakery and deli in Sugarloaf's village for a quick lunch or treat, eat in or take out",m:"all",web:"dellies.net"}
+{n:"D'Ellies Bakery & Deli",t:"Carrabassett Valley",ll:[45.0538,-70.3093],k:"bakery and deli",w:"A bakery and deli in Sugarloaf's village for a quick lunch or treat, eat in or take out",m:"all",web:"dellies.net"},
+{n:"Muscongus Bay Lobster",t:"Round Pond",ll:[43.94556,-69.45808],k:"seafood shack",w:"Family-owned lobster spot with outdoor tables on Round Pond Harbor",m:"5-9",web:"mainefreshlobster.com"},
+{n:"Athens Pizzeria",t:"Thomaston",ll:[44.07903,-69.18307],k:"family restaurant",w:"Pizza, subs and pasta on Main Street, to eat in or take out",m:"all",web:"theathenspizza.com"},
+{n:"Al's Pizza",t:"Skowhegan",ll:[44.7629,-69.71553],k:"family restaurant",w:"Family-owned pizza and sandwich shop, open every day",m:"all",web:"alspizzaskowhegan.com"},
+{n:"Governor's Restaurant & Bakery",t:"Presque Isle",ll:[46.67889,-68.01514],k:"family restaurant",w:"Maine family restaurant with breakfast, lunch, dinner and homemade desserts",m:"all",web:"governorsrestaurant.com"},
+{n:"MeMe G's",t:"Old Town",ll:[44.93455,-68.64546],k:"family restaurant",w:"Pizza and fresh donuts from a family keeping up its own recipes",m:"all",web:"memegs.com"},
+{n:"Root Down Market",t:"New Sharon",ll:[44.64055,-70.01839],k:"café",w:"Farmer-run restaurant and market with its own bakery, Thursday through Sunday",m:"all",web:"rootdownmarket.com"},
+{n:"LDI Lobster",t:"Little Deer Isle",ll:[44.29035,-68.69352],k:"seafood shack",w:"Waterside lobster and ice cream with a kids' menu",m:"6-9",web:"ldilobster.com"},
+{n:"Spinney's",t:"Phippsburg",ll:[43.75255,-69.78399],k:"family restaurant",w:"Seafood and more beside Popham Beach, open in the summer season",m:"6-9",web:"spinneysmaine.com"},
+{n:"Sweet Pea's Cafe",t:"Bar Harbor",ll:[44.43515,-68.31245],k:"café",w:"Wood-fired pizza and coffee on a farm just outside town",m:"6-9",web:"sweetpeascafemaine.com"},
+{n:"Antigoni's Pizza",t:"Turner",ll:[44.2345,-70.25687],k:"family restaurant",w:"Pizza to eat in, take out or have delivered",m:"all",web:"antigonispizza.com"},
+{n:"Boulangerie",t:"Kennebunk",ll:[43.38552,-70.53941],k:"bakery",w:"Village bakery with croissants and muffins and seats on a brick patio",m:"all",web:"aproperbakery.com"},
+{n:"Red Door Market & Deli",t:"Old Orchard Beach",ll:[43.51691,-70.37697],k:"family restaurant",w:"Sandwiches from a market and deli near the beach",m:"all",web:"reddoormarketanddeli.com"},
+{n:"Day's Store",t:"Belgrade Lakes",ll:[44.52916,-69.88854],k:"café",w:"Family-run lakeside store since 1958, with a deli and cafe",m:"6-9",web:"daysstore.com"}
 ];
