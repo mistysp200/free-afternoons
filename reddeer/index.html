@@ -259,8 +259,10 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fsec .row{display:flex;flex-wrap:wrap;gap:6px}
 .fsub{font-size:13px;font-weight:600;color:var(--muted);margin:10px 0 6px}
 .fsec.wide{grid-column:1/-1}
-.sfoot{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
-.sfoot .btn{margin-left:auto}
+.sfoot{display:flex;align-items:stretch;justify-content:center;gap:14px;margin:-18px -18px 16px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card);border-radius:16px 16px 0 0;position:sticky;top:var(--toph,64px);z-index:5}
+.sfoot .btn,.sfoot .link{min-width:200px;min-height:44px;padding:8px 20px;border-radius:999px;font-weight:700;text-align:center}
+.sfoot .link{text-decoration:none;color:light-dark(#b3261e,#ff9c93);border:1.5px solid currentColor;background:light-dark(#fdeceb,#2c1716)}
+.sfoot .btn.pri{background:var(--sea2);border-color:var(--sea2);color:light-dark(#fff,#0b1d12)}
 .fbar{position:sticky;top:var(--fbartop,60px);z-index:24;display:flex;align-items:center;gap:12px;height:66px;margin:0 0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
 .fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px 0 18px;border:0;border-radius:14px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(160deg,#0c1f17 0%,#143526 60%,#0e2419 100%);color:#ffd57a;cursor:pointer;font:600 16px Inter,sans-serif;box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
 /* the Filters button: an animated rainbow border (3px), no gold outline */
@@ -770,6 +772,7 @@ form[hidden]{display:none}
  .sheet{padding:14px}
  .sfoot{margin:-14px -14px 14px;padding:10px 14px;gap:10px}
  .sfoot .link{font-size:14px}
+ .sfoot .btn,.sfoot .link{min-width:0;padding:8px 14px}
  .sfoot .btn{white-space:nowrap;flex:none}
  .sfoot .btn{flex:1}
 }
