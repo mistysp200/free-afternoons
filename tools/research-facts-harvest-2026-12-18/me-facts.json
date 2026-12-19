@@ -255,16 +255,41 @@
   "n": "Crystal Spring Farm",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The woodchuck has two other names: groundhog and \"whistle pig.\"",
     "https://natureworks.nhpbs.org/species/woodchuck/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q25"
+  "facts": [
+   [
+    "On February 16, 1946, a fire that started under a tractor being thawed out burned the barn and milk house. All 43 cows made it out.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/04000369_text"
+   ],
+   [
+    "The new barn walls were poured flat on the ground, then tipped upright. Blocks of ice under the panels let workers ease them into place as the ice melted.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/04000369_text"
+   ],
+   [
+    "The Dionne family made Dee's Ice Cream here and sold it into the 1970s, with ads that stretched the word delicious out with a row of extra e's.",
+    "https://www.mainememory.net/artifact/12327"
+   ],
+   [
+    "The Masse family bought the farm in 1908 and ran a dairy that delivered milk around Brunswick, especially to the town's French Canadian families.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/04000369_text"
+   ],
+   [
+    "The Woodside family farmed this land for about 120 years, starting in 1783, raising grain, hay and dairy goods.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/04000369_text"
+   ],
+   [
+    "The farm's hay barn is a Quonset hut, one of the curved metal buildings put up after the 1946 fire.",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/04000369_text"
+   ]
+  ],
+  "note": "NRHP nomination 04000369 and Maine Memory/Pejepscot photo record",
+  "batch": "me-q29"
  },
  {
   "i": 24,
@@ -547,16 +572,41 @@
   "n": "Viles Arboretum",
   "t": "Augusta",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A queen honeybee can lay as many as 2,000 eggs in a single day.",
     "https://www.uaex.uada.edu/farm-ranch/special-programs/beekeeping/about-honey-bees.aspx"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q25"
+  "facts": [
+   [
+    "The arboretum started out in 1981 as the Pine Tree State Arboretum. It took the name of William and Elsie Viles, Augusta philanthropists who rallied friends behind it, in 2010.",
+    "https://vilesarboretum.org/about/our-story"
+   ],
+   [
+    "This land was once the State Hospital's farm, which raised dairy cows, pigs, poultry and vegetables across Hospital Street until 1972.",
+    "https://vilesarboretum.org/about/our-story"
+   ],
+   [
+    "In 1843 the hospital piped spring water about a mile through lead pipe. The Hosta Trail now follows that old pipe's path.",
+    "https://vilesarboretum.org/about/our-story"
+   ],
+   [
+    "Viles Pond was made in 1880 by damming a ravine to give the hospital a third reservoir.",
+    "https://vilesarboretum.org/about/our-story"
+   ],
+   [
+    "The old Piggery, a three-story barn, burned and was rebuilt in 1904, then burned again in 1944, which ended pig raising here for good.",
+    "https://vilesarboretum.org/about/our-story"
+   ],
+   [
+    "The ancestral apple orchard was grown from seed gathered in the wild apple forests of Central Asia, including the mountains of Kazakhstan and Kyrgyzstan.",
+    "https://vilesarboretum.org/visit/our-plants"
+   ]
+  ],
+  "note": "arboretum Our Story and Our Plants pages",
+  "batch": "me-q29"
  },
  {
   "i": 35,
@@ -755,16 +805,37 @@
   "n": "Wolfe's Neck Center",
   "t": "Freeport",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A cow can see almost all the way around itself without turning its head, but it is not great at judging how close you are.",
     "https://nationalzoo.si.edu/animals/cow"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q25"
+  "facts": [
+   [
+    "A saltbox house from the 1750s stands on the farm and is on the National Register of Historic Places. Archaeologists have surveyed the ground around it.",
+    "https://wolfesneck.org/our-work/casco-history-lab/"
+   ],
+   [
+    "English settlers began farming Wolfe's Neck in the 1660s, on land that had been Wabanaki homeland for thousands of years.",
+    "https://wolfesneck.org/our-work/casco-history-lab/"
+   ],
+   [
+    "The Mallet Barn, a big post-and-beam barn, has been standing since 1890.",
+    "https://wolfesneck.org/our-work/casco-history-lab/"
+   ],
+   [
+    "The Seven Sisters garden here grows crops the Wabanaki cultivated, likely the first time they have grown on this land in more than 270 years.",
+    "https://wolfesneck.org/our-work/casco-history-lab/"
+   ],
+   [
+    "Googins Island, just offshore, is protected osprey habitat with a pair that nests there.",
+    "https://www.wolfesneck.org/so-what-is-there-to-do-here/"
+   ]
+  ],
+  "note": "Casco History Lab page and visitor page",
+  "batch": "me-q29"
  },
  {
   "i": 45,
@@ -873,8 +944,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q27"
+  "note": "none: own site lists only amenities; Pejepscot photo records carry no history",
+  "batch": "me-q29"
  },
  {
   "i": 78,
@@ -2684,7 +2755,7 @@
   "i": 192,
   "n": "Goldfish Swim School Portland",
   "t": "Portland",
-  "verdict": "none",
+  "verdict": "generic",
   "action": "keep",
   "current": [
    [
@@ -2693,8 +2764,8 @@
    ]
   ],
   "facts": [],
-  "note": "swim-lesson business with no place story of its own; not researched further: limit",
-  "batch": "me-q27"
+  "note": "none: franchise swim school, no story of its own",
+  "batch": "me-q29"
  },
  {
   "i": 202,
@@ -3711,8 +3782,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q27"
+  "note": "none: town page gives only opening year (1998) and amenities; nothing interesting enough",
+  "batch": "me-q29"
  },
  {
   "i": 366,
@@ -6290,8 +6361,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (RLHT page had no story; town page not reached)",
-  "batch": "me-q25"
+  "note": "none: town page and RLHT page list only amenities; one search found no history of the park",
+  "batch": "me-q29"
  },
  {
   "i": 567,
@@ -12151,6 +12222,39 @@
   "batch": "me-q05"
  },
  {
+  "i": 993,
+  "n": "Higgins Beach",
+  "t": "Scarborough",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sei whales can swim faster than 34 miles an hour.",
+    "https://www.fisheries.noaa.gov/species/sei-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "On August 10, 1897, the coal schooner Howard W. Middleton, up from Philadelphia, ran aground here in thick fog. The crew got off safely, and neighbors hauled away much of the coal.",
+    "https://scarboroughhistoricalsociety.org/2016/10/maritime-tales-shipyards-and-shipwrecks-part-2-of-2/"
+   ],
+   [
+    "Ribs of that 1897 shipwreck still poke out of the beach when the sand runs low.",
+    "https://seagrant.umaine.edu/?p=3414"
+   ],
+   [
+    "Higgins Beach is a sand spit a bit over half a mile long, pinned between bedrock at one end and the Spurwink River at the other, and it keeps creeping toward the river.",
+    "https://seagrant.umaine.edu/?p=3414"
+   ],
+   [
+    "The state's coastal access guide calls Higgins the best surfing beach in Maine, because its waves build far offshore before breaking close to land.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%205Scarborough%20to%20South%20Portland_May2026.pdf"
+   ]
+  ],
+  "note": "Scarborough Historical Society, Maine Sea Grant, DMR access guide",
+  "batch": "me-q29"
+ },
+ {
   "i": 994,
   "n": "Great Pond Trail",
   "t": "Cape Elizabeth",
@@ -12349,6 +12453,22 @@
   "batch": "me-q06"
  },
  {
+  "i": 1000,
+  "n": "Cliff House Beach",
+  "t": "Cape Elizabeth",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "A group of pilot whales out looking for food can spread out half a mile wide.",
+    "https://www.fisheries.noaa.gov/species/short-finned-pilot-whale"
+   ]
+  ],
+  "facts": [],
+  "note": "none: DMR guide only describes a small cobble beach and its view; one search found nothing on the beach itself",
+  "batch": "me-q29"
+ },
+ {
   "i": 1001,
   "n": "Spring Point Shoreway and Fort Preble",
   "t": "South Portland",
@@ -12475,6 +12595,47 @@
   ],
   "note": "South Portland Land Trust page",
   "batch": "me-q06"
+ },
+ {
+  "i": 1006,
+  "n": "Eastern Promenade and East End Beach",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Spinner dolphins leap clear of the water and can spin up to seven times before splashing down.",
+    "https://www.fisheries.noaa.gov/species/spinner-dolphin"
+   ]
+  ],
+  "facts": [
+   [
+    "Portland bought its first 12 acres on the brow of Munjoy Hill in 1828, and by 1837 a 40-foot-wide carriage road lined with trees ran along the top.",
+    "https://sah-archipedia.org/buildings/ME-01-005-0041"
+   ],
+   [
+    "Fort Allen dates to about 1775 and was rebuilt in 1814. The city bought it in 1890 and turned it into a nine-acre park at the promenade's south end.",
+    "https://sah-archipedia.org/buildings/ME-01-005-0041"
+   ],
+   [
+    "In 1905 the Olmsted Brothers firm laid out the park in four parts: a baseball field, a play field, a children's playground and a \"Little Children's Lawn.\"",
+    "https://www.nps.gov/places/eastern-promenade.htm"
+   ],
+   [
+    "East End Beach was closed to swimming in 1963 because the water was so polluted. A sewage plant went in at the foot of the hill in 1979, and the beach reopened in 1980.",
+    "https://sah-archipedia.org/buildings/ME-01-005-0041"
+   ],
+   [
+    "The 1905 plan called for a monument to George Cleave, Portland's founder. It never got built.",
+    "https://sah-archipedia.org/buildings/ME-01-005-0041"
+   ],
+   [
+    "The waterfront trail below the hill follows an old rail line, and a narrow gauge railroad still runs a mile-and-a-half scenic ride along the shore.",
+    "https://sah-archipedia.org/buildings/ME-01-005-0041"
+   ]
+  ],
+  "note": "SAH Archipedia entry and NPS Olmsted page",
+  "batch": "me-q29"
  },
  {
   "i": 1007,
@@ -12977,6 +13138,39 @@
   "batch": "me-14"
  },
  {
+  "i": 1025,
+  "n": "Broad Cove Reserve",
+  "t": "Cumberland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Spring tides have nothing to do with the season. The name is about the tide springing up, and they come twice each lunar month, all year.",
+    "https://oceanservice.noaa.gov/facts/springtide.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Broad Cove was an important Abenaki fishing ground, and much later the land became Cumberland's town farm.",
+    "https://www.townofcumberlandmaine.gov/Facilities/Facility/Details/Broad-Cove-Reserve-1"
+   ],
+   [
+    "After a developer bought the shorefront, Cumberland voters chose in November 2014 to buy the beach, the pier and about 12 acres of shore for the public.",
+    "https://www.ccltmaine.org/broad-cove-reserve"
+   ],
+   [
+    "A 1997 conservation deal capped this land at 10 houses, though it had room for several dozen building lots, and opened a public trail across it.",
+    "https://www.ccltmaine.org/broad-cove-reserve"
+   ],
+   [
+    "The Spears Hill Trail, finished in 2022, makes a loop of about a mile and a half through the fields and woods above the cove.",
+    "https://www.ccltmaine.org/broad-cove-reserve"
+   ]
+  ],
+  "note": "town facility page and CCLT reserve page",
+  "batch": "me-q29"
+ },
+ {
   "i": 1026,
   "n": "Cumberland Town Forest",
   "t": "Cumberland",
@@ -13411,6 +13605,31 @@
   "batch": "me-q06"
  },
  {
+  "i": 1043,
+  "n": "Sandy Point Beach",
+  "t": "Yarmouth",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "There is such a thing as singing sand, which squeaks or barks underfoot. It performs best high on the beach where it's dry, because wet grains stick together.",
+    "https://www.mass.gov/info-details/cz-tip-discover-fascinating-features-forms-and-even-fossils-at-the-beach"
+   ]
+  ],
+  "facts": [
+   [
+    "Cousins Island families were already picnicking on Sandy Point in 1927. The Yarmouth Historical Society keeps a photo of one family gathered here that September.",
+    "https://mainememory.net/record/61204"
+   ],
+   [
+    "At high water Sandy Point shrinks to a thin strip of sand, while low tide uncovers a long sand bar reaching out from the beach.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%209Yarmouth%20to%20Freeport_May2026_compressed.pdf"
+   ]
+  ],
+  "note": "Maine Memory (Yarmouth Historical Society photo) and DMR access guide; bridge namesake only on Wikipedia, skipped",
+  "batch": "me-q29"
+ },
+ {
   "i": 1044,
   "n": "Camp SOCI",
   "t": "Yarmouth",
@@ -13442,6 +13661,35 @@
   ],
   "note": "Town of Yarmouth Camp SOCI management plan PDF; park page",
   "batch": "me-q06"
+ },
+ {
+  "i": 1045,
+  "n": "Old Town Landing",
+  "t": "Yarmouth",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sea stars walk on rows of tiny tube feet, which also come in handy for holding on to dinner.",
+    "https://oceanservice.noaa.gov/facts/starfish.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Old Town Landing earned its name: this little pebble beach was once Yarmouth's town landing, where boats came and went.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%209Yarmouth%20to%20Freeport_May2026_compressed.pdf"
+   ],
+   [
+    "At low water a bar reaches from the shore out to a cluster of rocks, and tide pools fill in around them.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%209Yarmouth%20to%20Freeport_May2026_compressed.pdf"
+   ],
+   [
+    "Wading birds and coastal ducks work this sheltered cove, which is why birders turn up with binoculars.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%209Yarmouth%20to%20Freeport_May2026_compressed.pdf"
+   ]
+  ],
+  "note": "DMR coastal access guide; Yarmouth history society tour had nothing on it",
+  "batch": "me-q29"
  },
  {
   "i": 1046,
@@ -13767,6 +14015,27 @@
   "batch": "me-15"
  },
  {
+  "i": 1058,
+  "n": "Bloomfield Park",
+  "t": "Lamoine",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A year before the Boston Tea Party, colonists had already rioted over pine trees.",
+    "https://lumbermuseum.org/pine-trees-the-kings-mark-and-revolution/"
+   ]
+  ],
+  "facts": [
+   [
+    "Around 1900, ice cut on Blunt's Pond was one of Lamoine's important products, and it was shipped all the way to Boston.",
+    "https://www.lamoine-me.gov/history/"
+   ]
+  ],
+  "note": "Lamoine town history page; namesake not found",
+  "batch": "me-q29"
+ },
+ {
   "i": 1059,
   "n": "Pine Hill Preserve",
   "t": "Deer Isle",
@@ -13880,6 +14149,31 @@
   ],
   "note": "Island Heritage Trust preserve page (Wabanaki, ferry, farm, geology)",
   "batch": "me-15"
+ },
+ {
+  "i": 1063,
+  "n": "Reach Beach",
+  "t": "Deer Isle",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Risso's dolphins can hold their breath for half an hour.",
+    "https://www.fisheries.noaa.gov/species/rissos-dolphin"
+   ]
+  ],
+  "facts": [
+   [
+    "The landowner gave this beach to Island Heritage Trust in 2003, because so many fishermen and islanders used it that she felt it should stay open to everyone.",
+    "https://www.islandheritagetrust.org/reach-beach/"
+   ],
+   [
+    "Its full name is Reach Beach at Gray's Cove, the name the donor asked for when she gave it away.",
+    "https://www.islandheritagetrust.org/reach-beach/"
+   ]
+  ],
+  "note": "Island Heritage Trust preserve page",
+  "batch": "me-q29"
  },
  {
   "i": 1064,
@@ -14639,6 +14933,35 @@
   "batch": "me-16"
  },
  {
+  "i": 1091,
+  "n": "Little Tunk Pond Preserve",
+  "t": "Sullivan",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Inside a manatee's flipper are jointed finger bones, much like the ones in your hand.",
+    "https://animals.sandiegozoo.org/animals/manatee"
+   ]
+  ],
+  "facts": [
+   [
+    "The beach here runs about 400 feet along an undeveloped pond, and its sand is unusually fine and granular.",
+    "https://frenchmanbay.org/preserve/little-tunk-pond/"
+   ],
+   [
+    "The preserve's big alder thickets once sheltered woodcock, and the land is now managed to bring that habitat back.",
+    "https://frenchmanbay.org/preserve/little-tunk-pond/"
+   ],
+   [
+    "In 2019 a Maine Conservation Corps crew rebuilt the trail, setting long steps of logs and packed native soil where it heads downhill to the pond.",
+    "https://frenchmanbay.org/preserve/little-tunk-pond/"
+   ]
+  ],
+  "note": "Frenchman Bay Conservancy preserve page; one search found no further history",
+  "batch": "me-q29"
+ },
+ {
   "i": 1092,
   "n": "Great Pond Mountain Wildlands",
   "t": "Orland",
@@ -14806,6 +15129,43 @@
   ],
   "note": "MCHT preserve page",
   "batch": "me-16"
+ },
+ {
+  "i": 1097,
+  "n": "Preble Cove Preserve",
+  "t": "Cranberry Isles",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sloths can barely crawl on the ground, yet they are surprisingly good swimmers.",
+    "https://nationalzoo.si.edu/animals/two-toed-sloth"
+   ]
+  ],
+  "facts": [
+   [
+    "The Preble House has stood on the hill above Preble Cove since Captain Samuel Hadlock Jr. began building it in 1826. It is named for its second owner, William Pitt Preble.",
+    "https://www.mainememory.net/sitebuilder/site/2423/page/3901/print?popup=1"
+   ],
+   [
+    "William Pitt Preble came to Great Cranberry Island as a schoolteacher and went on to be postmaster, storekeeper, shipbuilder, selectman and even shipwreck appraiser.",
+    "https://www.mainememory.net/sitebuilder/site/2423/page/3901/print?popup=1"
+   ],
+   [
+    "Preble raised the roof of his house so boatbuilders could live on the third floor.",
+    "https://www.mainememory.net/sitebuilder/site/2423/page/3901/print?popup=1"
+   ],
+   [
+    "Rachel Field's children's book Hitty, Her First Hundred Years has a setting much like the Preble House above the cove.",
+    "https://www.mainememory.net/sitebuilder/site/2423/page/3901/print?popup=1"
+   ],
+   [
+    "Preble Cove's cobble beach turns to sand from mid tide down, under a forest of maturing spruce and fir.",
+    "https://www.mcht.org/preserve/preble-cove/"
+   ]
+  ],
+  "note": "Maine Memory exhibit by Great Cranberry Island Historical Society; MCHT page",
+  "batch": "me-q29"
  },
  {
   "i": 1099,
@@ -14996,6 +15356,22 @@
   ],
   "note": "Vinalhaven Land Trust preserve page",
   "batch": "me-16"
+ },
+ {
+  "i": 1107,
+  "n": "Sandy Beach (South End Beach)",
+  "t": "Rockland",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Cuvier's beaked whales are serious divers. One went almost 2 miles down, and one dive lasted 222 minutes.",
+    "https://www.fisheries.noaa.gov/species/cuviers-beaked-whale"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page lists only access; one search found nothing on the beach itself",
+  "batch": "me-q29"
  },
  {
   "i": 1112,
@@ -15190,6 +15566,35 @@
   ],
   "note": "Bangor Daily News 2015 article; GRLT page",
   "batch": "me-q06"
+ },
+ {
+  "i": 1119,
+  "n": "Crescent Beach",
+  "t": "Owls Head",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Polar bears have been known to swim more than 60 miles without a rest, paddling with their front feet and steering with their back legs.",
+    "https://animals.sandiegozoo.org/animals/polar-bear"
+   ]
+  ],
+  "facts": [
+   [
+    "Owls Head held its first regular town meeting on March 20, 1922, in the pavilion of the Crescent Beach Inn.",
+    "https://owlshead.maine.gov/our_community/history.php"
+   ],
+   [
+    "Open-air summer trolleys ran out to Crescent Beach starting in 1905, and that run was the line's most popular.",
+    "https://owlshead.maine.gov/our_community/history.php"
+   ],
+   [
+    "Crescent Beach was one of the neighborhoods that became part of the brand-new town of Owls Head on July 9, 1921.",
+    "https://owlshead.maine.gov/our_community/history.php"
+   ]
+  ],
+  "note": "Owls Head town history page",
+  "batch": "me-q29"
  },
  {
   "i": 1120,
@@ -15510,6 +15915,35 @@
   "batch": "me-r4"
  },
  {
+  "i": 1131,
+  "n": "Geary's Beach Town Park (State Beach)",
+  "t": "Vinalhaven",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A tidal bore racing up a river can roar like an oncoming train.",
+    "https://science.nasa.gov/earth/earth-observatory/massive-muddy-tides-in-the-bay-of-fundy-145784/"
+   ]
+  ],
+  "facts": [
+   [
+    "The State of Maine gave this beach to Vinalhaven in 1988, and plenty of people still call it State Beach.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ],
+   [
+    "Geary's Beach is an island at high tide that turns into a peninsula when the tide goes out.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ],
+   [
+    "The road out to the beach passes a restored statue that islanders call the Coke bottle Statue of Liberty.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ]
+  ],
+  "note": "Vinalhaven Land Trust town parks page",
+  "batch": "me-q29"
+ },
+ {
   "i": 1132,
   "n": "Tip Toe Mountain",
   "t": "Vinalhaven",
@@ -15609,6 +16043,47 @@
   "batch": "me-r4"
  },
  {
+  "i": 1136,
+  "n": "Pulpit Harbor Preserve",
+  "t": "North Haven",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "At the Lumberjack World Championships, competitors race between docks across a chain of floating logs that spin underfoot.",
+    "https://lumberjackworldchampionships.com/events/"
+   ]
+  ],
+  "facts": [
+   [
+    "In the late 1800s Pulpit Harbor was the busiest corner of North Haven, with farms, fishing schooners, a school, a post office and stores along the shore.",
+    "https://northhavenconservation.org/pulpit-harbor-history"
+   ],
+   [
+    "Conservation land along the harbor's north shore still holds traces of the village's old main road, lined with cellar holes, lilac groves and gnarled apple trees.",
+    "https://northhavenconservation.org/pulpit-harbor-history"
+   ],
+   [
+    "A cooper shop by the harbor made barrels to hold the salted fish the schooners brought in.",
+    "https://northhavenconservation.org/pulpit-harbor-history"
+   ],
+   [
+    "When the mackerel catch dropped off sharply, families moved away and the village's stores and school closed.",
+    "https://northhavenconservation.org/pulpit-harbor-history"
+   ],
+   [
+    "Boats were built in a converted fish house near today's town dock until 1918.",
+    "https://northhavenconservation.org/pulpit-harbor-history"
+   ],
+   [
+    "Pulpit Rock, which boats pass on the way into the harbor, usually has an osprey nest on it.",
+    "https://guides.cruisingclub.org/harbor/pulpit-harbor/"
+   ]
+  ],
+  "note": "North Haven Conservation Partners harbor history page; Cruising Club guide for the osprey",
+  "batch": "me-q29"
+ },
+ {
   "i": 1137,
   "n": "North Shore Preserve",
   "t": "North Haven",
@@ -15704,6 +16179,22 @@
   "batch": "me-q07"
  },
  {
+  "i": 1140,
+  "n": "Laite Memorial Beach",
+  "t": "Camden",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Old lighthouse lamp wicks needed trimming every four hours, all night, or the smoke would fog the glass.",
+    "https://www.nps.gov/calo/learn/historyculture/lh-keeper.htm"
+   ]
+  ],
+  "facts": [],
+  "note": "none: town page gives only the view; two searches found no namesake or history",
+  "batch": "me-q29"
+ },
+ {
   "i": 1141,
   "n": "Martin Point Wildlife Reserve",
   "t": "Friendship",
@@ -15768,6 +16259,35 @@
   ],
   "note": "Vinalhaven Land Trust sanctuary page",
   "batch": "me-r4"
+ },
+ {
+  "i": 1145,
+  "n": "Goodie's Beach",
+  "t": "Rockport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Dall's porpoises, black and white like tiny orcas, can sprint at 34 miles an hour.",
+    "https://www.fisheries.noaa.gov/species/dalls-porpoise"
+   ]
+  ],
+  "facts": [
+   [
+    "Rockport Harbor was home to Andre, a famous seal, and to harbormaster Harry Goodridge. A statue of Andre now looks out over the water from the harbor park.",
+    "https://rockportmaine.gov/harbor"
+   ],
+   [
+    "Old lime kilns still line the park around Rockport Harbor, where Goodie's Beach sits.",
+    "https://rockportmaine.gov/harbor"
+   ],
+   [
+    "The ship captain credited with inventing the donut came from Rockport, a point the town is happy to bring up.",
+    "https://rockportmaine.gov/harbor"
+   ]
+  ],
+  "note": "Rockport harbor page; PenBay Pilot places the beach at Rockport Marine Park; name origin not found",
+  "batch": "me-q29"
  },
  {
   "i": 1146,
@@ -15861,6 +16381,43 @@
   "batch": "me-q07"
  },
  {
+  "i": 1151,
+  "n": "Hendricks Head Beach",
+  "t": "Southport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some kinds of sea stars have 10, 20 or even 40 arms, and they can grow a lost one back.",
+    "https://oceanservice.noaa.gov/facts/starfish.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The first Hendricks Head Light, on the point beside the beach, went up in 1829 as a granite building. John Upham was its first keeper.",
+    "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1944548/hendricks-head-lighthouse/"
+   ],
+   [
+    "The original lighthouse burned, and the brick tower standing today was first lit in 1875.",
+    "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1944548/hendricks-head-lighthouse/"
+   ],
+   [
+    "Two keepers named Marr, Jaruel and then Wolcott, tended the light for 64 years in a row, from 1866 to 1930.",
+    "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1944548/hendricks-head-lighthouse/"
+   ],
+   [
+    "The light went dark in 1933 and was sold, but in 1951 the Coast Guard switched it back on because so many more boats were out on the water.",
+    "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1944548/hendricks-head-lighthouse/"
+   ],
+   [
+    "A 1978 storm swept the lighthouse's boathouse away and wrecked the walkways out to the bell tower and oil house.",
+    "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1944548/hendricks-head-lighthouse/"
+   ]
+  ],
+  "note": "US Coast Guard History Office lighthouse page; DMR guide confirms the light is visible from the beach",
+  "batch": "me-q29"
+ },
+ {
   "i": 1152,
   "n": "Waldoboro Marine Park",
   "t": "Waldoboro",
@@ -15909,6 +16466,39 @@
   ],
   "note": "Maine Coastal Public Access Guide entry; Friends of Merrymeeting Bay page",
   "batch": "me-q07"
+ },
+ {
+  "i": 1154,
+  "n": "Monhegan Swim Beach",
+  "t": "Monhegan",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A male hooded seal can blow up part of his nose until it looks like a bright red balloon.",
+    "https://www.fisheries.noaa.gov/species/hooded-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "Theodore Edison, son of inventor Thomas Edison, loved Monhegan's wild side. Starting in 1938 he bought up 23 pieces of land to keep them undeveloped, then gave them all to a land trust.",
+    "https://monheganassociates.org/who-we-are/about-monhegan/"
+   ],
+   [
+    "When Europeans first came to Monhegan in the early 1600s, the fish were so thick that visitors were amazed, and the island became a fishing camp.",
+    "https://monheganassociates.org/who-we-are/about-monhegan/"
+   ],
+   [
+    "By the early 1900s, Monhegan had become an artists' colony, drawing well-known painters and their students.",
+    "https://monheganassociates.org/who-we-are/about-monhegan/"
+   ],
+   [
+    "Arrowheads found on Monhegan, left by Native people who fished and hunted here long before written history, are on display at the island's museum.",
+    "https://monheganassociates.org/who-we-are/about-monhegan/"
+   ]
+  ],
+  "note": "Monhegan Associates 'About Monhegan' (no beach-specific history)",
+  "batch": "me-q30"
  },
  {
   "i": 1155,
@@ -17541,6 +18131,43 @@
   "batch": "me-20"
  },
  {
+  "i": 1210,
+  "n": "Nequasset Park",
+  "t": "Woolwich",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Monk seals sometimes take their naps in small underwater caves.",
+    "https://www.fisheries.noaa.gov/species/hawaiian-monk-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "Every spring, alewives swim in from the sea and climb a fish ladder into Nequasset Lake to lay their eggs. The young fish head back out to sea by late summer or fall.",
+    "https://www.kennebecestuary.org/nequasset-restoration"
+   ],
+   [
+    "An old Woolwich law gave every widow in town two free bushels of alewives a year, and widows still pick up their fish at the harvest site.",
+    "https://www.kennebecestuary.org/nequasset-restoration"
+   ],
+   [
+    "Fish have had a way past the dam here for a long time. A wooden fishway was last rebuilt in 1889, a stone one came in 1920, and today's ladder dates from 2014.",
+    "https://www.kennebecestuary.org/nequasset-restoration"
+   ],
+   [
+    "Nequasset is one of Maine's 19 remaining alewife runs open to commercial fishing. The catch is sold as lobster bait or salted and smoked.",
+    "https://www.kennebecestuary.org/nequasset-restoration"
+   ],
+   [
+    "Nequasset Lake covers 392 acres, reaches 63 feet deep, and supplies the drinking water for the city of Bath.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/sagadahoc/nequasset_pond.pdf"
+   ]
+  ],
+  "note": "Kennebec Estuary Land Trust Nequasset alewife run page + Maine IF&W lake survey map",
+  "batch": "me-q30"
+ },
+ {
   "i": 1211,
   "n": "Stream Road Conservation Area (Marsh Stream Loop)",
   "t": "Winterport",
@@ -17626,6 +18253,39 @@
   ],
   "note": "Town of Monroe trails page",
   "batch": "me-20"
+ },
+ {
+  "i": 1214,
+  "n": "Ducktrap Park and Murray Preserve",
+  "t": "Lincolnville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some seaweeds can dry out completely at low tide, then plump right back up when the water returns.",
+    "https://www.montereybayaquarium.org/animals-the-ocean/ecosystems/rocky-shore"
+   ]
+  ],
+  "facts": [
+   [
+    "The grassy field in the Murray Preserve was once a hay and blueberry field. About 7 acres still get mowed every year so the view from Route 1 down to Penobscot Bay stays open.",
+    "https://www.coastalmountains.org/wp-content/uploads/2022/11/MurrayCMLT_TrailGuide2017.pdf"
+   ],
+   [
+    "The Murray Preserve was given to Coastal Mountains Land Trust in 2007, in memory of two couples from the Murray family.",
+    "https://www.coastalmountains.org/wp-content/uploads/2022/11/MurrayCMLT_TrailGuide2017.pdf"
+   ],
+   [
+    "Wild turkeys come to feed in the preserve's field and the young woods around it, and late summer brings a spread of colorful asters.",
+    "https://www.coastalmountains.org/wp-content/uploads/2022/11/MurrayCMLT_TrailGuide2017.pdf"
+   ],
+   [
+    "The Ducktrap River, which meets the sea at this beach, is wild Atlantic salmon habitat. Its banks upstream have been protected piece by piece since 1996.",
+    "https://www.coastalmountains.org/?p=965"
+   ]
+  ],
+  "note": "CMLT Murray trail guide 2017 + CMLT Ducktrap River Preserve page",
+  "batch": "me-q30"
  },
  {
   "i": 1215,
@@ -17860,6 +18520,122 @@
   "batch": "me-20"
  },
  {
+  "i": 1224,
+  "n": "Sandy Point Beach Park",
+  "t": "Stockton Springs",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "When sand sparkles, it's often mica. The flakes are so light and flat that they lie right on top of the beach and catch the sun.",
+    "https://www.mass.gov/info-details/cz-tip-discover-fascinating-features-forms-and-even-fossils-at-the-beach"
+   ]
+  ],
+  "facts": [
+   [
+    "Sandy Point Beach Park became public land in 1990, when the state bought 96 acres here. Neighbors gave 8 more acres in 2003.",
+    "https://www.bangordailynews.com/2012/07/03/outdoors/act-out/1-minute-hike-sandy-point-beach-park-in-stockton-springs/"
+   ],
+   [
+    "In the 1800s, schooners were built right on this beach in several shipyards, with a sawmill at its north end. During World War I the War Department added a shipyard on the south side.",
+    "https://www.bangordailynews.com/2012/07/03/outdoors/act-out/1-minute-hike-sandy-point-beach-park-in-stockton-springs/"
+   ],
+   [
+    "Passenger steamboats stopped here in the early 1900s, and the stumps of their old wharf still show in the middle of the beach at low tide.",
+    "https://www.bangordailynews.com/2012/07/03/outdoors/act-out/1-minute-hike-sandy-point-beach-park-in-stockton-springs/"
+   ],
+   [
+    "Ospreys have raised their young on the old pier pilings off this beach.",
+    "https://www.bangordailynews.com/2012/07/03/outdoors/act-out/1-minute-hike-sandy-point-beach-park-in-stockton-springs/"
+   ],
+   [
+    "Things found along this shore show that people summered and traded here thousands of years ago, and the Penobscot people came here later.",
+    "https://www.bangordailynews.com/2012/07/03/outdoors/act-out/1-minute-hike-sandy-point-beach-park-in-stockton-springs/"
+   ]
+  ],
+  "note": "Bangor Daily News 2012 '1-minute hike: Sandy Point Beach Park'",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1225,
+  "n": "Saturday Cove Public Landing",
+  "t": "Northport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Someday, far in the future, our Sun will swell into a red giant about 2,000 times brighter than it is now.",
+    "https://spaceplace.nasa.gov/sun-age/en/"
+   ]
+  ],
+  "facts": [
+   [
+    "Saturday Cove got its name from the day a party of Belfast's early settlers came ashore here: a Saturday.",
+    "https://genealogy.bio/reference/Maine/400.html"
+   ],
+   [
+    "For 43 years, until 1920, the Elwell store at Saturday Cove doubled as the town post office. In winter, neighbors crowded around its pot-bellied stove to plan town meeting and swap yarns.",
+    "https://mainememory.net/record/109059"
+   ]
+  ],
+  "note": "1882 Gazetteer of Maine p.400 (name) + Maine Memory 109059 (Elwell store)",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1226,
+  "n": "Ruggles Park at Bayside",
+  "t": "Northport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some northern elephant seals swim more than 13,000 miles on a single round trip.",
+    "https://www.fisheries.noaa.gov/species/northern-elephant-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "Methodists held their first camp meeting in this seaside grove in 1849. The early worshippers slept in canvas tents before anyone built a cottage.",
+    "https://mainememory.net/record/98816"
+   ],
+   [
+    "In 1850 the Northport Campground Association bought 28 acres on the water here. By the early 1900s the old religious camp had turned into a summer village and taken the name Bayside.",
+    "https://www.tclf.org/landscapes/bayside"
+   ],
+   [
+    "About 158 of Bayside's small Gothic-style cottages still stand, packed close together on winding lanes, many with big porches and bright paint.",
+    "https://www.tclf.org/landscapes/bayside"
+   ],
+   [
+    "The Northport Hotel opened here in 1891 with 64 rooms, along with a pavilion that could seat 1,000 people for concerts, lectures and dances. A fire took the hotel in 1919.",
+    "https://mainememory.net/record/98816"
+   ]
+  ],
+  "note": "Maine Memory (Penobscot Marine Museum) 98816 + TCLF Bayside landscape page",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1227,
+  "n": "Charlotte's Cove",
+  "t": "Islesboro",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "On calm days, a male eider's pigeon-like cooing can carry a long way across the water.",
+    "https://www.hww.ca/en/wildlife/birds/common-eider.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Shell heaps left on Islesboro show that Penobscot people lived on these islands for parts of each year, long before European settlers came.",
+    "https://www.islandinstitute.org/community-profiles/islesboro/"
+   ]
+  ],
+  "note": "no cove-specific history found; Island Institute Islesboro profile",
+  "batch": "me-q30"
+ },
+ {
   "i": 1228,
   "n": "Sheepscot Headwaters Preserve (Northern Headwaters Trails)",
   "t": "Montville",
@@ -18058,6 +18834,35 @@
   "batch": "me-20"
  },
  {
+  "i": 1236,
+  "n": "Lincolnville Beach",
+  "t": "Lincolnville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The capybara, a big rodent, can stay underwater for up to five minutes to hide from predators.",
+    "https://animals.sandiegozoo.org/animals/capybara"
+   ]
+  ],
+  "facts": [
+   [
+    "The ferry to Islesboro has left from Lincolnville Beach since June 17, 1936. The first boat, the Governor Brann, carried only six cars, at a dollar a car and a quarter a passenger.",
+    "https://www.mainememory.net/artifact/98808"
+   ],
+   [
+    "The Governor Brann proved too small almost right away. In 1937 it was cut and lengthened by 27 feet so it could carry 12 cars.",
+    "https://www.mainememory.net/artifact/98808"
+   ],
+   [
+    "Four-masted schooners once tied up at a steamboat wharf just south of what is now called Ferry Beach.",
+    "https://sites.google.com/view/lincolnvillehistory/history/neighborhoods/lincolnville-beach"
+   ]
+  ],
+  "note": "Maine Memory 98808 (Penobscot Marine Museum) + Lincolnville Historical Society site",
+  "batch": "me-q30"
+ },
+ {
   "i": 1237,
   "n": "Turtle Head Preserve",
   "t": "Islesboro",
@@ -18178,6 +18983,35 @@
   "batch": "me-20"
  },
  {
+  "i": 1241,
+  "n": "Islesboro Town Beach at Pendleton Point",
+  "t": "Islesboro",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A baby gray seal can gain about 5 pounds a day on its mother's very rich milk.",
+    "https://nationalzoo.si.edu/animals/gray-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "From 1913 to 1933, cars were banned from Islesboro's public roads. Summer residents who wanted peace and quiet pushed the law through.",
+    "https://www.mainememory.net/artifact/98808"
+   ],
+   [
+    "The Pendleton name runs deep on Islesboro. In the early 1900s, island brothers F.S. and Edwin Pendleton ran a New York shipping business with one of the biggest fleets of commercial sailing ships in the country.",
+    "https://maineboats.com/node/4756"
+   ],
+   [
+    "Around 1900, wealthy summer families built grand houses they called cottages at the island's south end, near this point, creating the Dark Harbor summer colony.",
+    "https://maineboats.com/node/4756"
+   ]
+  ],
+  "note": "Maine Memory 98808 + Maine Boats Homes & Harbors Islesboro article",
+  "batch": "me-q30"
+ },
+ {
   "i": 1242,
   "n": "Hills to Sea Trail: City Point to Route 137",
   "t": "Belfast",
@@ -18205,6 +19039,22 @@
   ],
   "note": "Maine Trail Finder page",
   "batch": "me-20"
+ },
+ {
+  "i": 1243,
+  "n": "Sandy River Beach",
+  "t": "Jonesport",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "A mother sea lion can pick out her own pup among hundreds just by its voice.",
+    "https://www.fisheries.noaa.gov/species/california-sea-lion"
+   ]
+  ],
+  "facts": [],
+  "note": "none: small town right-of-way; coastal access guide and one search found no story; kept current",
+  "batch": "me-q30"
  },
  {
   "i": 1244,
@@ -18239,6 +19089,22 @@
   "batch": "me-q08"
  },
  {
+  "i": 1246,
+  "n": "Wallace Cove Beach",
+  "t": "Milbridge",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "The ocean you hear in a seashell is really the noise of wherever you are, bouncing around inside. A shell in a bedroom is playing you the bedroom.",
+    "https://askdruniverse.wsu.edu/2016/08/25/seashell/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: small town right-of-way; coastal access guide and one search found no story; kept current",
+  "batch": "me-q30"
+ },
+ {
   "i": 1247,
   "n": "Redmond's Creek Preserve",
   "t": "Harrington",
@@ -18266,6 +19132,27 @@
   ],
   "note": "Downeast Salmon Federation preserve page",
   "batch": "me-q08"
+ },
+ {
+  "i": 1248,
+  "n": "Walter's Beach",
+  "t": "Cutler",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Northern fur seals can outrun a person on slippery rocks and climb cliffs that are nearly straight up.",
+    "https://www.fisheries.noaa.gov/species/northern-fur-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "The 2,860-acre peninsula along the west side of Little Machias Bay is a Navy radio station. It opened in 1961 to keep in touch with ships, planes and submarines across the North Atlantic.",
+    "https://www.navfac.navy.mil/Divisions/Environmental/Products-and-Services/Environmental-Restoration/Mid-Atlantic/Cutler-NCTAMS/"
+   ]
+  ],
+  "note": "no beach-specific history; NAVFAC Cutler station page (borders Little Machias Bay)",
+  "batch": "me-q30"
  },
  {
   "i": 1249,
@@ -19293,6 +20180,31 @@
   "batch": "me-q10"
  },
  {
+  "i": 1285,
+  "n": "Saco Falls Town Park",
+  "t": "Columbia",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Elephant seals at sea dive for 20 to 30 minutes at a time, pausing only briefly for air before heading down again.",
+    "https://www.fisheries.noaa.gov/species/northern-elephant-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "Despite its name, Saco Falls isn't on the Saco River. It's on the Pleasant River, and a fishway beside the falls helps migrating fish get past them.",
+    "https://www.mainesalmonrivers.org/place/saco-falls-town-park-and-preserve/"
+   ],
+   [
+    "The 10-acre park belongs to the town of Columbia. It was created with the Downeast Salmon Federation, which holds an easement to keep the land protected.",
+    "https://www.mainesalmonrivers.org/place/saco-falls-town-park-and-preserve/"
+   ]
+  ],
+  "note": "Downeast Salmon Federation (mainesalmonrivers.org) park page",
+  "batch": "me-q30"
+ },
+ {
   "i": 1286,
   "n": "Spragues Falls Preserve",
   "t": "Cherryfield",
@@ -19384,6 +20296,89 @@
   "batch": "me-q10"
  },
  {
+  "i": 1289,
+  "n": "Ogunquit Beach (Main Beach)",
+  "t": "Ogunquit",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A thresher shark has an enormous curved tail that it whips to stun fish.",
+    "https://www.fisheries.noaa.gov/species/atlantic-common-thresher-shark"
+   ]
+  ],
+  "facts": [
+   [
+    "In 1923, worried they might lose their beach, Ogunquit residents got the legislature to let them buy it by eminent domain for $45,000. It has been a public park ever since.",
+    "https://mainememory.net/record/69898"
+   ],
+   [
+    "Ogunquit's name comes from the Abenaki people and means beautiful place by the sea.",
+    "https://newengland.com/yankee-magazine/travel/maine/ogunquit/ogunquit-beach-has-it-all/"
+   ],
+   [
+    "A wooden bridge once carried beachgoers across to the sand, and a bathing pavilion stood nearby until it burned on March 7, 1941.",
+    "https://mainememory.net/record/69898"
+   ]
+  ],
+  "note": "Maine Memory 69898 (beach history) + Yankee Magazine (name)",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1290,
+  "n": "Footbridge Beach",
+  "t": "Ogunquit",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Albacore tuna can never stop for a rest: they have to keep swimming with their mouths open to breathe.",
+    "https://www.fisheries.noaa.gov/species/pacific-albacore-tuna"
+   ]
+  ],
+  "facts": [
+   [
+    "Ogunquit was a quiet fishing village until artists began showing up in the late 1800s, and summer visitors have kept coming ever since.",
+    "https://newengland.com/yankee-magazine/travel/maine/ogunquit/ogunquit-beach-has-it-all/"
+   ]
+  ],
+  "note": "no Footbridge-specific history found; Yankee Magazine Ogunquit Beach article",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1291,
+  "n": "Little Beach (Ogunquit)",
+  "t": "Ogunquit",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Albacore tuna travel in schools that can stretch 19 miles across.",
+    "https://www.fisheries.noaa.gov/species/pacific-albacore-tuna"
+   ]
+  ],
+  "facts": [
+   [
+    "Little Beach is one of the best-known landmarks along the Marginal Way, the cliffside path between Perkins Cove and the village.",
+    "https://newengland.com/yankee-magazine/travel/maine/ogunquit/marginal-way-walk/"
+   ],
+   [
+    "The Marginal Way was a gift. In 1925, Josiah Chase handed the path, and all the land between it and the sea, to the village for everyone to use.",
+    "https://www.maine.gov/mhpc/programs/national-register-of-historic-places/recent-listings/marginal-way"
+   ],
+   [
+    "Josiah Chase Jr., who gave the Marginal Way to the public, was a Civil War officer and conservationist who lived from 1840 to 1928.",
+    "https://mainememory.net/record/69963"
+   ],
+   [
+    "Parts of the Marginal Way were first surveyed in 1891 as a lane for a planned neighborhood of summer cottages.",
+    "https://www.maine.gov/mhpc/programs/national-register-of-historic-places/recent-listings/marginal-way"
+   ]
+  ],
+  "note": "Yankee Marginal Way article (landmark), Maine Historic Preservation Commission NR listing, Maine Memory 69963",
+  "batch": "me-q30"
+ },
+ {
   "i": 1292,
   "n": "Marginal Way",
   "t": "Ogunquit",
@@ -19417,6 +20412,72 @@
   "batch": "me-q10"
  },
  {
+  "i": 1293,
+  "n": "Bayview Beach",
+  "t": "Saco",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Swordfish can swim as fast as a car on the highway, up to about 50 miles an hour.",
+    "https://www.fisheries.noaa.gov/species/north-atlantic-swordfish"
+   ]
+  ],
+  "facts": [
+   [
+    "The Bay View Hotel went up on this stretch of shore in the early 1870s. In 1948 an order of Catholic sisters bought it as a convent and inn, and they have welcomed guests ever since.",
+    "https://mainememory.net/record/25454"
+   ]
+  ],
+  "note": "Maine Memory 25454 (Dyer Library/Saco Museum)",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1294,
+  "n": "Camp Ellis Beach and Jetty",
+  "t": "Saco",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "An Atlantic bluefin tuna can grow to 13 feet long and weigh as much as a small car.",
+    "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna"
+   ]
+  ],
+  "facts": [
+   [
+    "Around 1880, a little train nicknamed the Dummy ran along the dunes here.",
+    "https://seagrant.umaine.edu/resource/brief-history-of-camp-ellis-2019"
+   ],
+   [
+    "Coal once came up the Saco River past this point by schooner. In 1883 about 40 to 50 schooners made the trip, and the last coal boat came upriver in 1940.",
+    "https://seagrant.umaine.edu/resource/brief-history-of-camp-ellis-2019"
+   ],
+   [
+    "Many of Camp Ellis's first cottages went up on new land left behind when a huge sand shoal off the river mouth collapsed. The sea began wearing that land away soon after.",
+    "https://seagrant.umaine.edu/resource/brief-history-of-camp-ellis-2019"
+   ]
+  ],
+  "note": "Maine Sea Grant 'Brief history of Camp Ellis' (2019)",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1295,
+  "n": "Kinney Shores Beach",
+  "t": "Saco",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "A capybara can peek out with just the top of its head while the rest of it hides underwater.",
+    "https://animals.sandiegozoo.org/animals/capybara"
+   ]
+  ],
+  "facts": [],
+  "note": "none: no Kinney Shores history found (Saco page thin, MGS pages only erosion data); kept current",
+  "batch": "me-q30"
+ },
+ {
   "i": 1299,
   "n": "Salmon Falls Reserve",
   "t": "Lebanon",
@@ -19436,6 +20497,64 @@
   ],
   "note": "Maine Trail Finder page only (thin); search found no official history page",
   "batch": "me-q10"
+ },
+ {
+  "i": 1303,
+  "n": "Parsons Beach",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The ground of a salt marsh is peat, made of old plants, and it is often several feet thick.",
+    "https://oceanservice.noaa.gov/facts/saltmarsh.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Parsons Beach is named for a summer family. Brothers George and Charles Parsons each bought big pieces of land here in the late 1800s, and Charles's family built their Big House in 1888.",
+    "https://kporths.com/?p=17125"
+   ],
+   [
+    "Songwriter Cole Porter spent college vacations at the Parsons house here. He roomed with a Parsons grandson at Yale and wrote a song about the family's aunt, Llewellyn Parsons.",
+    "https://kporths.com/?p=17125"
+   ],
+   [
+    "Cole Porter left about 700 pages of school notes, sheet music and lyric sketches behind at the Parsons house. The family found them decades later and gave them to Yale in 1992.",
+    "https://kporths.com/?p=17125"
+   ],
+   [
+    "Around 1910 the family built a playhouse with its own stage, where Parsons of every age put on shows.",
+    "https://kporths.com/?p=17125"
+   ]
+  ],
+  "note": "Kennebunkport Historical Society article 'Cole Porter at Parsons Beach'",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1304,
+  "n": "Colony Beach (Arundel Beach)",
+  "t": "Kennebunkport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The decorator crab dresses up as a disguise, sticking seaweed, sponges and anemones onto its own back.",
+    "https://www.montereybayaquarium.org/animals-the-ocean/ecosystems/rocky-shore"
+   ]
+  ],
+  "facts": [
+   [
+    "The Colony Hotel across the road opened in 1914 under the name Breakwater Court. It stands where the Ocean Bluff Hotel burned down in 1898.",
+    "https://kporths.com/?p=22065"
+   ],
+   [
+    "The Colony Hotel was built in the winter of 1913 to 1914 under the eye of George Clark, a third-generation shipbuilder from the Kennebunks.",
+    "https://kporths.com/?p=22065"
+   ]
+  ],
+  "note": "Kennebunkport Historical Society Colony Hotel article (town page places beach across from hotel)",
+  "batch": "me-q30"
  },
  {
   "i": 1305,
@@ -19551,6 +20670,39 @@
   ],
   "note": "TNC preserve page",
   "batch": "me-q10"
+ },
+ {
+  "i": 1311,
+  "n": "Old Orchard Beach (main beach and pier)",
+  "t": "Old Orchard Beach",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The beach wind works shifts. On sunny afternoons it blows in from the sea, then at night the land cools faster and the breeze turns around.",
+    "https://askdruniverse.wsu.edu/2026/08/14/how-does-the-wind-move/"
+   ]
+  ],
+  "facts": [
+   [
+    "The first steel pier here went up in 1898, built by the town's Board of Trade under Herbert Hildreth to draw more summer visitors. It went on to survive fires and storms.",
+    "https://digitalarchives.maine.gov/view/398709/old-orchard-beach-pier-herbert-hildreth"
+   ],
+   [
+    "Three piers have stood here. Storms chopped the first two shorter, and today's pier dates from 1980.",
+    "https://www.mainememory.net/record/70025"
+   ],
+   [
+    "This beach was once a runway. From 1927 to 1939, pilots took off from the hard sand here trying to fly across the Atlantic, using aviator Harry M. Jones's airport on the beach.",
+    "https://www.hmdb.org/m.asp?m=50263"
+   ],
+   [
+    "Car races were once held right on the sand here, and Palace Playland's amusement rides have stood on the beachfront since 1902.",
+    "https://www.mainememory.net/record/70025"
+   ]
+  ],
+  "note": "Maine State Archives pier record, Maine Memory 70025, hmdb Runway to Glory marker",
+  "batch": "me-q30"
  },
  {
   "i": 1312,
@@ -20411,6 +21563,47 @@
   "batch": "me-q11"
  },
  {
+  "i": 1343,
+  "n": "Goose Rocks Beach",
+  "t": "Kennebunkport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Canada geese feed on land like tiny lawn mowers, and in water they sometimes tip up, tail to the sky.",
+    "https://www.audubon.org/field-guide/bird/canada-goose"
+   ]
+  ],
+  "facts": [
+   [
+    "The beach takes its name from two clusters of rocks out between the tide lines. Thousands of wild geese once gathered on them, and hunters came from far away.",
+    "https://kporths.com/?p=20337"
+   ],
+   [
+    "Goose Rocks Beach spent years under other names. Land sellers pushed Forest Beach in 1892, the post office called it Beachwood from 1895, and in 1930 voters brought back the old name.",
+    "https://kporths.com/?p=20337"
+   ],
+   [
+    "The beach's first tourist hotel, the Goose Rocks House, opened in 1870.",
+    "https://kporths.com/?p=20337"
+   ],
+   [
+    "An old shipwreck lies buried under the sand here. It was uncovered briefly in 1888, just long enough for a local man to sketch it.",
+    "https://kporths.com/?p=23851"
+   ],
+   [
+    "When the schooner Rachel Ann ran aground at Goose Rocks in 1852, her sails, rigging and chains were sold right on the beach two days later.",
+    "https://kporths.com/?p=23851"
+   ],
+   [
+    "Timber Point and Timber Island, in view from the beach, were saved by a $2 million campaign. They added 97 acres and a 13-acre island to the Rachel Carson National Wildlife Refuge.",
+    "https://www.kporttrust.org/goose-rocks-beach"
+   ]
+  ],
+  "note": "Kennebunkport Historical Society (name history, shipwrecks) + Kennebunkport Conservation Trust page",
+  "batch": "me-q30"
+ },
+ {
   "i": 1346,
   "n": "Ferry Landing Trail",
   "t": "Saco",
@@ -20630,6 +21823,64 @@
   "batch": "me-q11"
  },
  {
+  "i": 1353,
+  "n": "Wells Beach",
+  "t": "Wells",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Every haddock swims around with a black mark on each side, known as its thumbprint.",
+    "https://www.fisheries.noaa.gov/species/haddock"
+   ]
+  ],
+  "facts": [
+   [
+    "A big hotel called the Island Ledge House opened at Wells Beach in 1872. After it burned, nobody built another grand resort like it here.",
+    "https://me-wells.civicplus.com/601/History-Of-Wells"
+   ],
+   [
+    "Atlantic Avenue was laid out in the early 1890s, and a map from 1891 to 1892 shows just nine cottages along it.",
+    "https://me-wells.civicplus.com/601/History-Of-Wells"
+   ],
+   [
+    "In 1757 a colonial law went after farm animals grazing the beach grass at Wells. Their trampling let the sea wash sand over the salt marsh, whose hay the settlers' livestock depended on.",
+    "https://me-wells.civicplus.com/601/History-Of-Wells"
+   ]
+  ],
+  "note": "Town of Wells 'History of Wells' page",
+  "batch": "me-q30"
+ },
+ {
+  "i": 1354,
+  "n": "Drakes Island Beach",
+  "t": "Wells",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Jaguars have been seen tapping the water with their tails to draw fish close, like a furry fishing line.",
+    "https://animals.sandiegozoo.org/animals/jaguar"
+   ]
+  ],
+  "facts": [
+   [
+    "Drakes Island is named for Thomas Drake, a trader and voyager from Casco Bay.",
+    "https://me-wells.civicplus.com/601/History-Of-Wells"
+   ],
+   [
+    "A map from 1891 to 1892 shows a single cottage on Drakes Island. It was divided into house lots in the early 1900s.",
+    "https://me-wells.civicplus.com/601/History-Of-Wells"
+   ],
+   [
+    "Long before roads were practical, the beaches here served as the main highway along the coast, and traders and fishermen were using them by the 1500s.",
+    "https://me-wells.civicplus.com/601/History-Of-Wells"
+   ]
+  ],
+  "note": "Town of Wells 'History of Wells' page",
+  "batch": "me-q30"
+ },
+ {
   "i": 1355,
   "n": "Guild Park Trails (Ocean Park)",
   "t": "Old Orchard Beach",
@@ -20657,6 +21908,22 @@
   ],
   "note": "Ocean Park Association trails page + OOB trail brochure",
   "batch": "me-q11"
+ },
+ {
+  "i": 1356,
+  "n": "Middle Beach (Biddeford)",
+  "t": "Biddeford",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Dolphins do not chew: they swallow fish whole and head first, so the spines do not catch in their throats.",
+    "https://www.fisheries.noaa.gov/species/pacific-white-sided-dolphin"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city beaches page, DMR coastal access guide and Fortunes Rocks history page have nothing on Middle Beach itself",
+  "batch": "me-q31"
  },
  {
   "i": 1357,
@@ -20931,6 +22198,27 @@
   "batch": "me-q12"
  },
  {
+  "i": 1367,
+  "n": "Middle Beach (Kennebunk)",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "False killer whales, which are big dark dolphins, sometimes leap right out of the water while hunting.",
+    "https://www.fisheries.noaa.gov/species/false-killer-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "Middle Beach mixes sand and gravel and sits in front of a big concrete seawall. It has been engineered for so long that no air photo shows what its natural shoreline did.",
+    "https://seagrant.umaine.edu/?p=3413"
+   ]
+  ],
+  "note": "Maine Sea Grant beach profile (State of Maine Beaches 2007)",
+  "batch": "me-q31"
+ },
+ {
   "i": 1374,
   "n": "Kennebec River Rail Trail",
   "t": "Hallowell",
@@ -20968,6 +22256,56 @@
   "batch": "me-q12"
  },
  {
+  "i": 1378,
+  "n": "Oakland Waterfront Park",
+  "t": "Oakland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A floating sea lion may stick its flippers up in the air to soak up warmth.",
+    "https://www.fisheries.noaa.gov/species/steller-sea-lion"
+   ]
+  ],
+  "facts": [
+   [
+    "The park's 30-foot gazebo has ten sides and hosts Oakland's summer concert series on Thursday nights.",
+    "https://oaklandme.gov/departments/recreation/explore-the-rec-department"
+   ],
+   [
+    "Central Maine Power got its start in Oakland: in 1899 two men bought a small water-powered electric plant on Messalonskee Stream, and by 1901 it lit Waterville's streets.",
+    "https://mainememory.net/record/74731"
+   ],
+   [
+    "Messalonskee Lake, also called Snow Pond, is the lowest lake in the Belgrade chain and plunges to 113 feet.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/kennebec/messalonskee_lake.pdf"
+   ]
+  ],
+  "note": "Oakland rec page, Maine Memory Network, IFW lake survey",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1379,
+  "n": "Pleasant Point Park",
+  "t": "Oakland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A grown-up Atlantic puffin can carry as many as 30 small fish in its bill at once.",
+    "https://natureworks.nhpbs.org/species/atlantic-puffin/"
+   ]
+  ],
+  "facts": [
+   [
+    "Oakland bought Pleasant Point, at the northern tip of McGrath Pond, in 1999 and set it aside for residents to play on.",
+    "https://oaklandme.gov/departments/recreation/explore-the-rec-department"
+   ]
+  ],
+  "note": "Oakland rec page; little else found",
+  "batch": "me-q31"
+ },
+ {
   "i": 1385,
   "n": "Aroostook County Historical and Art Museum",
   "t": "Houlton",
@@ -20995,6 +22333,22 @@
   ],
   "note": "Clio entry; museum's own site gives founding 1937 by Ransford W. Shaw (Clio says 1938, so founding year left out)",
   "batch": "me-03"
+ },
+ {
+  "i": 1395,
+  "n": "Sugarloaf Sports & Fitness Center (indoor pool)",
+  "t": "Carrabassett Valley",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "A bunch of sea lions floating together at the surface is called a raft.",
+    "https://www.fisheries.noaa.gov/species/steller-sea-lion"
+   ]
+  ],
+  "facts": [],
+  "note": "none: resort fitness center, own page has no story",
+  "batch": "me-q31"
  },
  {
   "i": 1418,
@@ -21236,6 +22590,47 @@
   "batch": "me-q12"
  },
  {
+  "i": 1430,
+  "n": "Beth Pancoe Municipal Aquatic Center",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Rubber ducks have a racing circuit. In charity duck races, they're all let go at once to float for the finish, and the first ones across win prizes.",
+    "https://www.duckrace.com"
+   ]
+  ],
+  "facts": [
+   [
+    "Beth Pancoe, the center's namesake, was a standout diver at Bangor High School who died of leukemia in 1999 while still in college.",
+    "https://www.bangordailynews.com/2024/07/31/bdn-maine/city-celebrates-20th-anniversary-of-pancoe-aquatic-center"
+   ],
+   [
+    "The aquatic center opened in June 2004 for nearly $1.8 million, and authors Stephen and Tabitha King put up $1.4 million of it.",
+    "https://www.bangordailynews.com/2024/07/31/bdn-maine/city-celebrates-20th-anniversary-of-pancoe-aquatic-center"
+   ]
+  ],
+  "note": "BDN 20th-anniversary article",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1434,
+  "n": "Lura Hoit Memorial Pool",
+  "t": "Hampden",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Sockeye salmon usually swim many miles upstream to lay eggs in the very stream or lake where they hatched.",
+    "https://www.fisheries.noaa.gov/species/sockeye-salmon"
+   ]
+  ],
+  "facts": [],
+  "note": "namesake not confirmed: a Lura Hoit (Hampden Academy grad, taught in Hampden, Brewer coach, d. 1993) is in Brewer HS Hall of Fame (gobrewerwitches.com) but no page ties her to the pool",
+  "batch": "me-q31"
+ },
+ {
   "i": 1440,
   "n": "Houlton Riverfront Park",
   "t": "Houlton",
@@ -21333,6 +22728,56 @@
   ],
   "note": "Sun Journal 2007 history column on Hosmer Field",
   "batch": "me-q12"
+ },
+ {
+  "i": 1445,
+  "n": "Highland Lake Beach",
+  "t": "Bridgton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Most of the waves that roll onto a beach are the wind's doing: the harder it blows, the bigger they can get.",
+    "https://askdruniverse.wsu.edu/2017/08/07/water-ocean-move/"
+   ]
+  ],
+  "facts": [
+   [
+    "Highland Lake spreads over 1,401 acres, with rocky shores, islands and shoals that suit both cold- and warm-water fish.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/cumberland/highlandlake.pdf"
+   ],
+   [
+    "Brown trout have been stocked in Highland Lake every year since 1964, and some grow to 3 or 4 pounds.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/cumberland/highlandlake.pdf"
+   ]
+  ],
+  "note": "IFW lake survey; no history found for the beach",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1446,
+  "n": "Woods Pond Beach",
+  "t": "Bridgton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Standing on floating wood is a championship sport. In lumberjack logrolling, the logs keep getting smaller as the contest goes on, and the smaller the log, the faster it spins.",
+    "https://lumberjackworldchampionships.com/events/"
+   ]
+  ],
+  "facts": [
+   [
+    "Woods Pond is long and skinny, 442 acres but only 29 feet at its deepest.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/cumberland/woods_pond.pdf"
+   ],
+   [
+    "Bass are newcomers to Woods Pond: smallmouth were brought in in 1952 and largemouth in 1961, and both now raise their own young.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/cumberland/woods_pond.pdf"
+   ]
+  ],
+  "note": "IFW lake survey; no beach history found",
+  "batch": "me-q31"
  },
  {
   "i": 1454,
@@ -21904,6 +23349,27 @@
   "batch": "me-q13"
  },
  {
+  "i": 1499,
+  "n": "Howard Fox Memorial Pool",
+  "t": "Calais",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "River otters swim up to 8 miles an hour, pushed along by their strong tails.",
+    "https://nationalzoo.si.edu/animals/north-american-river-otter"
+   ]
+  ],
+  "facts": [
+   [
+    "The Howard Fox pool draws about 8,000 swimmers a year. When its filter failed in 2016, local businesses, a bank and a college class raised money to get it open again.",
+    "https://www.bangordailynews.com/2016/03/28/news/businesses-raise-funds-for-calais-pool-renovation/"
+   ]
+  ],
+  "note": "BDN 2016; namesake not found",
+  "batch": "me-q31"
+ },
+ {
   "i": 1502,
   "n": "Wreaths Across America Museum",
   "t": "Columbia Falls",
@@ -22098,16 +23564,25 @@
   "n": "Jasper Beach",
   "t": "Machiasport",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Instead of sand, the beach is all rounded stones, and when a wave drains back through them they clatter like a crowd applauding.",
     "https://www.bangordailynews.com/2025/04/16/down-east/downeast-culture/down-east-cobblestone-jasper-beach-offers-solitary-conversation-joam40zk0w/"
    ]
   ],
-  "facts": [],
-  "note": "town page had nothing new; more not researched: limit",
-  "batch": "me-q25"
+  "facts": [
+   [
+    "Jasper Beach is a pocket beach, tucked into Howard Cove with bedrock framing it on both ends.",
+    "https://machiasport.org/?p=141"
+   ],
+   [
+    "Behind the bank of stones, the beach is split by freshwater and saltwater lagoons and a strip of salt marsh.",
+    "https://machiasport.org/?p=141"
+   ]
+  ],
+  "note": "town of Machiasport Jasper Beach page",
+  "batch": "me-q29"
  },
  {
   "i": 1511,
@@ -22308,6 +23783,35 @@
   "batch": "me-q13"
  },
  {
+  "i": 1518,
+  "n": "Dundee Park",
+  "t": "Windham",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "On a birchbark canoe, the white side of the bark faces in. The outside of the boat is the side that grew against the tree.",
+    "https://home.nps.gov/articles/000/building-a-bark-canoe-at-grand-portage.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Dundee Pond is not a natural lake. It was made by damming the Presumpscot River, and it now covers 197 acres and runs 41 feet deep.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/cumberland/dundee_pond.pdf"
+   ],
+   [
+    "When Dundee Pond's water dropped low, old stone walls from the 1700s and 1800s turned up on the bottom, along with a shoe made for an ox.",
+    "https://newscentermaine.com/article/news/history/presumpscot-river-dundee-pond-windham-maine/97-c5f676f2-cd57-4e59-a063-5eaf004c3437"
+   ],
+   [
+    "This stretch of the Presumpscot was once a busy route from Sebago Lake to Casco Bay, with oxen hauling boats along a canal toward Portland.",
+    "https://newscentermaine.com/article/news/history/presumpscot-river-dundee-pond-windham-maine/97-c5f676f2-cd57-4e59-a063-5eaf004c3437"
+   ]
+  ],
+  "note": "IFW Dundee Pond survey; NEWS CENTER Maine story on the drawdown",
+  "batch": "me-q31"
+ },
+ {
   "i": 1519,
   "n": "Windham Community Forest: Atherton Hill Trailhead",
   "t": "Windham",
@@ -22490,6 +23994,27 @@
   "batch": "me-q13"
  },
  {
+  "i": 1526,
+  "n": "Lawson's Quarry",
+  "t": "Vinalhaven",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Manta rays have two extra flaps by the mouth that funnel in food, giving them three pairs of limbs.",
+    "https://www.fisheries.noaa.gov/species/giant-manta-ray"
+   ]
+  ],
+  "facts": [
+   [
+    "Vinalhaven granite went into eight huge columns for New York City's Cathedral of St. John the Divine, cut between 1899 and 1902. Finished pieces weighed 90 tons.",
+    "https://penobscotbayhistory.org/pbho-1/working-the-bay/nineteenth-century-industries-granite"
+   ]
+  ],
+  "note": "Penobscot Bay History Online; nothing specific to Lawson's found",
+  "batch": "me-q31"
+ },
+ {
   "i": 1528,
   "n": "Blueberry Plains",
   "t": "Old Orchard Beach",
@@ -22579,6 +24104,27 @@
   ],
   "note": "Gardiner city park page",
   "batch": "me-q13"
+ },
+ {
+  "i": 1535,
+  "n": "Alfond Municipal Pool",
+  "t": "Waterville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Asian small-clawed otters can close their ears and nostrils while they swim.",
+    "https://nationalzoo.si.edu/animals/asian-small-clawed-otter"
+   ]
+  ],
+  "facts": [
+   [
+    "The Harold Alfond Foundation gave Waterville $570,000 in 2018 to replace the pool's slide, the first step in a bigger makeover of the whole complex.",
+    "https://www.washingtontimes.com/news/2018/apr/12/waterville-gets-570000-gift-for-new-pool-water-sli/"
+   ]
+  ],
+  "note": "AP via Washington Times; naming history not found",
+  "batch": "me-q31"
  },
  {
   "i": 1536,
@@ -23267,6 +24813,72 @@
   "batch": "me-q14"
  },
  {
+  "i": 1567,
+  "n": "South Beach (Long Island)",
+  "t": "Long Island",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Explorer Marco Polo wrote of singing sands that filled the air with sounds like drums and musical instruments.",
+    "https://www.cam.ac.uk/research/news/what-makes-a-sand-dune-sing"
+   ]
+  ],
+  "facts": [
+   [
+    "Long Island broke away from Portland by a vote in 1992 and began running as its own town on July 1, 1993.",
+    "https://www.Maine.gov/dacf/municipalplanning/comp_plans/Long_Island_2022.pdf"
+   ],
+   [
+    "During World War II the Navy built a fuel depot on Long Island to supply the North Atlantic destroyer fleet, taking close to a third of the 900-acre island.",
+    "https://www.Maine.gov/dacf/municipalplanning/comp_plans/Long_Island_2022.pdf"
+   ],
+   [
+    "Captain John Smith wrote down a stop at Long Island on his 1614 trip along the New England coast.",
+    "https://www.Maine.gov/dacf/municipalplanning/comp_plans/Long_Island_2022.pdf"
+   ],
+   [
+    "Abenaki people came out to Long Island in the warm months to fish, gather and hunt, and the shell heaps they left still show it.",
+    "https://www.Maine.gov/dacf/municipalplanning/comp_plans/Long_Island_2022.pdf"
+   ],
+   [
+    "Long Island counted just 146 residents at its first census in 1830. Regular steamboat service arrived in 1864.",
+    "https://www.Maine.gov/dacf/municipalplanning/comp_plans/Long_Island_2022.pdf"
+   ]
+  ],
+  "note": "Long Island 2022 comprehensive plan",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1569,
+  "n": "Higgins Farm Beach",
+  "t": "Chebeague Island",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "African penguins can hold their breath for over two minutes and dive more than 400 feet down.",
+    "https://animals.sandiegozoo.org/animals/african-penguin"
+   ]
+  ],
+  "facts": [
+   [
+    "The Higgins family farmed this land for close to a hundred years, and it may once have been the biggest working farm on any island in Casco Bay.",
+    "https://www.ccltmaine.org/higgins-farm"
+   ],
+   [
+    "Produce grown here on Chebeague was shipped off the island to Portland, Boston and farther still.",
+    "https://www.ccltmaine.org/higgins-farm"
+   ],
+   [
+    "The beach stays open for the island's traditional uses, so local fishermen still work from it and berry pickers still roam it.",
+    "https://www.ccltmaine.org/higgins-farm"
+   ]
+  ],
+  "note": "CCLT Higgins Farm page",
+  "batch": "me-q31"
+ },
+ {
   "i": 1570,
   "n": "Castine Community Storywalk",
   "t": "Castine",
@@ -23329,6 +24941,72 @@
   "batch": "me-q14"
  },
  {
+  "i": 1572,
+  "n": "Walker's Pond Public Access",
+  "t": "Sedgwick",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The axolotl, a smiley salamander, can develop working lungs, yet it breathes underwater with big feathery gills.",
+    "https://animals.sandiegozoo.org/animals/axolotl"
+   ]
+  ],
+  "facts": [
+   [
+    "Walker Pond covers 697 acres and ranks among the top three stocked brown trout waters in Downeast Maine.",
+    "https://maine.gov/ifw/docs/lake-survey-maps/hancock/walker_pond.pdf"
+   ],
+   [
+    "Small alewives swim up Walker Pond's outlet from the sea every spring.",
+    "https://maine.gov/ifw/docs/lake-survey-maps/hancock/walker_pond.pdf"
+   ]
+  ],
+  "note": "IFW lake survey",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1573,
+  "n": "Johnson Memorial Park at Chickawaukie Pond",
+  "t": "Rockland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sea otters float easily thanks to air trapped in their fur. River otters have to keep swimming to stay up.",
+    "https://animals.sandiegozoo.org/animals/otter"
+   ]
+  ],
+  "facts": [
+   [
+    "Chickawaukie Pond's ice was so clear that you could read a newspaper headline through a block 30 inches thick.",
+    "https://www.fishermensvoice.com/archives/201502BackThen.html"
+   ],
+   [
+    "Ice was cut on Chickawaukie for the market until the 1950s. In the 1890 boom, 25,000 tons went into hastily built icehouses, banking on big prices down south.",
+    "https://www.fishermensvoice.com/archives/201502BackThen.html"
+   ],
+   [
+    "Rockland drank from Chickawaukie Pond starting in 1852, back when it went by Tolman's Pond.",
+    "https://www.fishermensvoice.com/archives/201502BackThen.html"
+   ],
+   [
+    "The Rockland-Rockport town line cuts across Chickawaukie Pond on a slant, splitting it nearly in two.",
+    "https://www.fishermensvoice.com/archives/201502BackThen.html"
+   ],
+   [
+    "Iceboaters have prized Chickawaukie since at least the 1920s, because less snow piles up on its ice than on neighboring ponds.",
+    "https://www.fishermensvoice.com/archives/201502BackThen.html"
+   ],
+   [
+    "Chickawaukie Pond covers 352 acres and is home to American eels and sea-run alewives along with its trout and bass.",
+    "https://www.maine.gov/ifw/docs/lake-survey-maps/knox/chickawaukie_pond.pdf"
+   ]
+  ],
+  "note": "Fishermen's Voice 'Back Then' column (from Bunting's historic photo book); IFW lake survey",
+  "batch": "me-q31"
+ },
+ {
   "i": 1574,
   "n": "Rockland Breakwater Lighthouse",
   "t": "Rockland",
@@ -23366,6 +25044,31 @@
   "batch": "me-01"
  },
  {
+  "i": 1575,
+  "n": "Booth's Quarry and Narrows Town Park",
+  "t": "Vinalhaven",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Every manta ray wears its own pattern of spots on its belly, so people can tell them apart.",
+    "https://www.fisheries.noaa.gov/species/giant-manta-ray"
+   ]
+  ],
+  "facts": [
+   [
+    "Booth's is one of several granite quarries left behind on Vinalhaven, and spring water filled it once the cutting stopped.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ],
+   [
+    "Granite quarrying on Vinalhaven began in 1829 with stone for a Massachusetts prison. At its busiest, 1,200 to 1,500 men worked the island's quarries.",
+    "https://penobscotbayhistory.org/pbho-1/working-the-bay/nineteenth-century-industries-granite"
+   ]
+  ],
+  "note": "Vinalhaven Land Trust; Penobscot Bay History Online",
+  "batch": "me-q31"
+ },
+ {
   "i": 1576,
   "n": "Middle Mountain Town Park",
   "t": "Vinalhaven",
@@ -23385,6 +25088,80 @@
   ],
   "note": "Vinalhaven Land Trust town parks page; no history found",
   "batch": "me-q14"
+ },
+ {
+  "i": 1577,
+  "n": "Tar Tank Beach (Narrow Place Beach)",
+  "t": "North Haven",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Young king crabs pile together in pods of thousands, something like a fish school on the sea floor.",
+    "https://www.fisheries.noaa.gov/species/red-king-crab"
+   ]
+  ],
+  "facts": [
+   [
+    "This beach answers to three names: Narrow Place, Tar Tank and Tank Five.",
+    "https://northhavenconservation.org/?p=242"
+   ],
+   [
+    "North Haven Conservation Partners bought the beach in 2014 so islanders and their guests could keep using it.",
+    "https://northhavenconservation.org/?p=242"
+   ],
+   [
+    "After winter storms chewed away at the beach and the road beside it, crews laid stone riprap along the shore and built a set of granite steps.",
+    "https://northhavenconservation.org/wp-content/uploads/2024/02/stabilization-at-Narrow-Place-Beach.pdf"
+   ]
+  ],
+  "note": "NHCP property page and stabilization report; name origin not found",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1578,
+  "n": "Shirttail Point",
+  "t": "Camden",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Giant kelp, the Pacific coast's underwater forest, can grow 18 inches in a single day.",
+    "https://oceanservice.noaa.gov/facts/kelp.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The stone tower on top of Mount Battie went up in 1921 to honor Camden's World War I soldiers.",
+    "https://www.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/CamdenHillsGuide.pdf"
+   ],
+   [
+    "A hotel called the Summit House stood on top of Mount Battie from 1897 until it was torn down in 1920.",
+    "https://www.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/CamdenHillsGuide.pdf"
+   ],
+   [
+    "Edna St. Vincent Millay's poem 'Renascence' grew out of the view from the top of Mount Battie.",
+    "https://www.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/CamdenHillsGuide.pdf"
+   ]
+  ],
+  "note": "no Shirttail Point history found; town page says park looks at Mt. Battie, facts from Camden Hills State Park guide",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1583,
+  "n": "Gray's Beach",
+  "t": "Machiasport",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Beavers can swim up to 6 miles an hour.",
+    "https://nationalzoo.si.edu/animals/beaver"
+   ]
+  ],
+  "facts": [],
+  "note": "none: coastal access guide describes only the beach; no history found",
+  "batch": "me-q31"
  },
  {
   "i": 1585,
@@ -23445,6 +25222,56 @@
   "batch": "me-q14"
  },
  {
+  "i": 1591,
+  "n": "Crescent Beach (Wells)",
+  "t": "Wells",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Gharials, crocodile cousins with very skinny snouts, stay in the river except to sunbathe and nest.",
+    "https://nationalzoo.si.edu/animals/gharial"
+   ]
+  ],
+  "facts": [
+   [
+    "Seals haul out on Bucklin Rock, just off Crescent Beach.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%202Ogunquit%20to%20Wells_May2026.pdf"
+   ]
+  ],
+  "note": "DMR coastal public access guide",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1593,
+  "n": "Gobeil Park at Little Ossipee Pond",
+  "t": "Waterboro",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Ruddy ducklings can dive for their own food just 24 hours after hatching.",
+    "https://nationalzoo.si.edu/animals/ruddy-duck"
+   ]
+  ],
+  "facts": [
+   [
+    "Little Ossipee Lake reaches 72 feet deep and is split into three main basins by its twisty shoreline.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/york/ossipee_lake_little.pdf"
+   ],
+   [
+    "Little Ossipee Lake is a regular stop on the bass tournament circuit, with both smallmouth and largemouth bass.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/york/ossipee_lake_little.pdf"
+   ],
+   [
+    "Waterboro's own planners call Little Ossipee Lake the town's single most important natural resource.",
+    "https://cms6.revize.com/revize/waterborome/document_center/comp_plan/Recreation_Facilities_Chapter.pdf"
+   ]
+  ],
+  "note": "no namesake info found; IFW lake survey, Waterboro comp plan",
+  "batch": "me-q31"
+ },
+ {
   "i": 1595,
   "n": "Vaughan Woods & Historic Homestead",
   "t": "Hallowell",
@@ -23496,6 +25323,52 @@
   "facts": [],
   "note": "none: city rec page gives only acreage and amenities; search found no park history",
   "batch": "me-q15"
+ },
+ {
+  "i": 1599,
+  "n": "Fort Kent Town Pool & Mini Golf",
+  "t": "Fort Kent",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sea turtles cannot pull their heads or flippers into their shells the way many turtles on land can.",
+    "https://www.fisheries.noaa.gov/species/loggerhead-turtle"
+   ]
+  ],
+  "facts": [
+   [
+    "The main pool holds 194,400 gallons of water, and the whole complex sits on the bank of the Fish River.",
+    "https://www.fortkent.org/recreation"
+   ]
+  ],
+  "note": "Fort Kent rec page",
+  "batch": "me-q31"
+ },
+ {
+  "i": 1600,
+  "n": "Birch Point Beach on Long Lake",
+  "t": "Madawaska",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The ridges that waves and wind draw in sand are called ripple marks. They look a lot like the ones on a potato chip.",
+    "https://www.mass.gov/info-details/cz-tip-discover-fascinating-features-forms-and-even-fossils-at-the-beach"
+   ]
+  ],
+  "facts": [
+   [
+    "Long Lake is the deepest lake in the Fish River chain, dropping to 163 feet, and it stretches over about 6,000 acres.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/aroostook/long_lake_t17_r4.pdf"
+   ],
+   [
+    "Long Lake's salmon and brook trout fishing is considered important to the whole state, and anglers catch smelt here in both summer and winter.",
+    "https://www.maine.gov/IFW/docs/lake-survey-maps/aroostook/long_lake_t17_r4.pdf"
+   ]
+  ],
+  "note": "IFW lake survey",
+  "batch": "me-q31"
  },
  {
   "i": 1606,
@@ -23767,6 +25640,39 @@
   "batch": "me-q15"
  },
  {
+  "i": 1631,
+  "n": "Salmon Point Beach",
+  "t": "Bridgton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Uno is a campground success story. Its inventors drove around with a camper trailer, playing the game and selling decks at campground clubhouses along the way.",
+    "https://www.museumofplay.org/toys/uno/"
+   ]
+  ],
+  "facts": [
+   [
+    "Long Lake, the water off Salmon Point, covers about 4,867 acres. The state counts it as the second-largest lake in southern Maine.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/cumberland/long_lake.pdf"
+   ],
+   [
+    "Salmon Point still lives up to its name. Landlocked salmon are one of Long Lake's main fish, along with lake trout, which Mainers call togue.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/cumberland/long_lake.pdf"
+   ],
+   [
+    "When the state surveyed Long Lake, the surface water was 80 degrees, while 55 feet down it held at a chilly 57.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/cumberland/long_lake.pdf"
+   ],
+   [
+    "Long Lake's fish list goes well past salmon and bass. American eels, cusk and rainbow smelt all live in it too.",
+    "https://www1.maine.gov/IFW/docs/lake-survey-maps/cumberland/long_lake.pdf"
+   ]
+  ],
+  "note": "town beach page has no history; facts from IFW Long Lake survey map",
+  "batch": "me-q32"
+ },
+ {
   "i": 1632,
   "n": "Skowhegan River Trail & DeBe Park",
   "t": "Skowhegan",
@@ -23796,6 +25702,258 @@
   "batch": "me-q15"
  },
  {
+  "i": 1637,
+  "n": "Biddeford Pool Beach (Gilbert R. Boucher Memorial Park)",
+  "t": "Biddeford",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "The Pool was once called Winter Harbor. English explorer Richard Vines toughed out a winter here with help from Native people, then kept coming back for nearly 29 years.",
+    "https://biddefordhistoricalsociety.org/History-Biddeford-Maine.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Richard Vines, the first Englishman to winter at the Pool, was a doctor from Bideford in Devon, England.",
+    "https://biddefordhistoricalsociety.org/History-Biddeford-Maine.html"
+   ],
+   [
+    "Vines once paddled up the Saco River in birch canoes, headed for the White Mountains to check out rumors of diamonds there.",
+    "https://biddefordhistoricalsociety.org/History-Biddeford-Maine.html"
+   ],
+   [
+    "After 29 years around Biddeford, Vines sold his land and sailed off to Barbados to grow sugar.",
+    "https://biddefordhistoricalsociety.org/History-Biddeford-Maine.html"
+   ]
+  ],
+  "note": "Biddeford Historical Society page; no source found on who Gilbert R. Boucher was",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1638,
+  "n": "Fortunes Rocks Beach",
+  "t": "Biddeford",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A tiny ocean bacterium too small to see makes up to 20 percent of the oxygen in the whole living world.",
+    "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Fortunes Rocks is named for Francis Fortune, who was shipwrecked nearby as a young man. Old deeds always spelled it Fortune, so the name stuck.",
+    "https://fra.wildapricot.org/page-18071"
+   ],
+   [
+    "Francis Fortune sailed as a privateer in the Revolution and was captured by the British in 1778. He was only about 15, so they let him go.",
+    "https://fra.wildapricot.org/page-18071"
+   ],
+   [
+    "Late in life the Fortunes gave their beachfront land to Biddeford in exchange for being cared for the rest of their days.",
+    "https://fra.wildapricot.org/page-18071"
+   ],
+   [
+    "The first summer cottage at Fortunes Rocks went up in 1874. It had two front doors but just one kitchen and one staircase.",
+    "https://fra.wildapricot.org/page-18071"
+   ],
+   [
+    "One early cottage arrived by sled. Warren Bryant slid a whole house down the Pool road during a snowy winter.",
+    "https://fra.wildapricot.org/page-18071"
+   ],
+   [
+    "An old bowling alley, hauled over from the Ferry, became the summer colony's dance hall and gathering spot.",
+    "https://fra.wildapricot.org/page-18071"
+   ]
+  ],
+  "note": "Fortunes Rocks Association history page",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1641,
+  "n": "Mother's Beach",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "An alligator snapping turtle can stay underwater for 40 to 50 minutes before coming up for air.",
+    "https://nationalzoo.si.edu/animals/alligator-snapping-turtle"
+   ]
+  ],
+  "facts": [
+   [
+    "Mother's Beach was first called Boothby's Beach, after Richard Boothby moved here in 1730. Later it was Wentworth's Beach, then Kennebunk Beach.",
+    "https://kporths.com/?p=20310"
+   ],
+   [
+    "Old postcards call this stretch Dipsy Beach, after the popular Dipsy Baths that once stood here.",
+    "https://kporths.com/?p=20310"
+   ],
+   [
+    "For a couple of decades in the mid-1800s people called it the Horace Beach, after the ship Horace wrecked here in 1838.",
+    "https://kporths.com/?p=20310"
+   ],
+   [
+    "The name Mother's Beach came along only after 1951. Locals asked that year insisted it was plain Kennebunk Beach.",
+    "https://kporths.com/?p=20310"
+   ]
+  ],
+  "note": "Kennebunkport Historical Society article on beach names",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1642,
+  "n": "Gooch's Beach",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Out at sea some waves stand as tall as six-story buildings. It's reaching the shallows that makes a wave curl over and break.",
+    "https://askdruniverse.wsu.edu/2017/08/07/water-ocean-move/"
+   ]
+  ],
+  "facts": [
+   [
+    "Gooch's Beach is the longest and farthest east of Kennebunk's three sandy crescents, running about 1.3 kilometers from Oaks Neck to Old Fort Point.",
+    "https://seagrant.umaine.edu/?p=3413"
+   ],
+   [
+    "Gooch's Beach has kept its name in every record a local historian checked, while the beaches next door went through a string of names.",
+    "https://kporths.com/?p=20310"
+   ],
+   [
+    "A wooden seawall runs behind about 90 percent of Gooch's Beach. Its only live sand dune is a small one by the jetty at the river mouth.",
+    "https://seagrant.umaine.edu/?p=3413"
+   ],
+   [
+    "Middle Beach, just west of Gooch's, was once a sandy stretch called Pebble Beach. Locals in 1951 knew it as Second Sands.",
+    "https://kporths.com/?p=20310"
+   ]
+  ],
+  "note": "Maine Sea Grant beach profile + Kennebunkport Historical Society",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1643,
+  "n": "Seapoint and Crescent Beaches",
+  "t": "Kittery",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sea foam looks like someone dumped soap, and in a way the sea did. Churned-up bits of seaweed and algae act just like soap and blow bubbles.",
+    "https://www.mass.gov/info-details/cz-tip-discover-fascinating-features-forms-and-even-fossils-at-the-beach"
+   ]
+  ],
+  "facts": [
+   [
+    "Seapoint sits on two islands at once, part on Cutts Island and part on Gerrish Island, with Chauncey Creek winding between them.",
+    "https://www.kitteryme.gov/sites/g/files/vyhlif10031/f/events/parks_management_plan_2017_draft.pdf"
+   ],
+   [
+    "The straight ditches in the marsh behind the beach were dug in the 1930s by the Civilian Conservation Corps, partly to put people to work and partly to cut down on mosquitoes.",
+    "https://www.kitteryme.gov/sites/g/files/vyhlif10031/f/events/parks_management_plan_2017_draft.pdf"
+   ],
+   [
+    "A ridge of sand and cobbles keeps the sea out of the marsh here. Beach grass and sea rocket grow on top, with beach roses on the marsh side.",
+    "https://www.kitteryme.gov/sites/g/files/vyhlif10031/f/events/parks_management_plan_2017_draft.pdf"
+   ],
+   [
+    "Eelgrass, a plant that lives fully underwater, turns up in the tide pools at Seapoint Beach.",
+    "https://www.kitteryme.gov/sites/g/files/vyhlif10031/f/events/parks_management_plan_2017_draft.pdf"
+   ]
+  ],
+  "note": "Kittery parks management plan 2017 (town PDF)",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1644,
+  "n": "Short Sand Beach and Ellis Park",
+  "t": "York",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Bison look too hefty to float, but they are agile, strong swimmers.",
+    "https://www.nps.gov/yell/learn/nature/bison.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "York Beach turned into a vacation spot soon after the Civil War. By the late 1800s so many summer folks came from Dover, New Hampshire, that a bluff at York Beach got called Dover Bluffs.",
+    "https://mainememory.net/record/73714"
+   ],
+   [
+    "Around 1915 one postcard view at Short Sands took in six inns, with names like the Wahnita, the Lafayette and the Kearsarge.",
+    "https://mainememory.net/record/73714"
+   ],
+   [
+    "Short Sands is a pocket beach only a quarter mile long, tucked between rocky cliffs right in York Beach village.",
+    "https://www.yorkparksandrec.org/beaches"
+   ]
+  ],
+  "note": "Old York Historical Society postcard record; no source on who Ellis was",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1645,
+  "n": "Long Sands Beach",
+  "t": "York",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A moose has long legs made for wading into rivers, and it is a good swimmer too.",
+    "https://www.nps.gov/yell/learn/nature/moose.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Long Sands went by Long Beach around 1920, when trolley tracks ran right along the sand past signs for ice cream and Moxie.",
+    "https://mainememory.net/record/25236"
+   ],
+   [
+    "On a summer day Long Sands can draw 3,000 to 5,000 visitors.",
+    "https://www.yorkparksandrec.org/beaches"
+   ]
+  ],
+  "note": "Maine Memory Network trolley postcard + York Parks page",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1646,
+  "n": "Harbor Beach and Fishermen's Walk",
+  "t": "York",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Purple streaks on a sand beach are often garnet. Winter storms sweep away the lighter grains and leave the heavy gemstone bits behind.",
+    "https://www.mass.gov/info-details/cz-tip-discover-fascinating-features-forms-and-even-fossils-at-the-beach"
+   ]
+  ],
+  "facts": [
+   [
+    "Fishermen's Walk has gone by other names, Riverside Path and Shore Path among them. It runs about two miles along the water from Sewall's Bridge.",
+    "https://www.yorkparksandrec.org/ellispark"
+   ],
+   [
+    "Sewall's Bridge, where the walk starts, was finished in 1761. It is the oldest pile-trestle bridge with a real construction record, and its builder's drawings still survive.",
+    "https://asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/sewalls-bridge"
+   ],
+   [
+    "The first Sewall's Bridge was built in pieces on land, floated out and sunk through the mud. It lasted 173 years before a look-alike replaced it in 1934.",
+    "https://asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/sewalls-bridge"
+   ]
+  ],
+  "note": "York Parks page + ASCE landmark page",
+  "batch": "me-q32"
+ },
+ {
   "i": 1648,
   "n": "Preble Avenue Fields winter ski and snowshoe trails",
   "t": "Madison",
@@ -23810,6 +25968,27 @@
   "facts": [],
   "note": "none: town page lists only fields and groomed trails",
   "batch": "me-q15"
+ },
+ {
+  "i": 1650,
+  "n": "Angevine Park",
+  "t": "Bethel",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A fin whale's lower jaw does not match: it is dark on the left side and white on the right.",
+    "https://www.fisheries.noaa.gov/species/fin-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "Angevine Pond is man-made, and the way to the swimming spot is a little footbridge over Chapman Brook.",
+    "https://bethelmaine.org/pages/bethel-public-parks"
+   ]
+  ],
+  "note": "town parks page; no source on namesake or founding",
+  "batch": "me-q32"
  },
  {
   "i": 1652,
@@ -25237,6 +27416,27 @@
   ],
   "note": "IIT preserves page (thin)",
   "batch": "me-q21"
+ },
+ {
+  "i": 1703,
+  "n": "Spragues Beach",
+  "t": "Islesboro",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some Alaskan kayaks had a split, upturned nose to help slice through waves.",
+    "https://alutiiqmuseum.org/alutiiq-people/subsistence/qayat/"
+   ]
+  ],
+  "facts": [
+   [
+    "Meadow Pond, up in Islesboro's north end near Spragues Beach, was dammed long ago to make it bigger for ice cutting. Its ice slid down a chute to a wharf and sailed to Boston, New York and the Caribbean.",
+    "https://www.mainememory.net/artifact/28627"
+   ]
+  ],
+  "note": "Islesboro Historical Society postcard via Maine Memory; beach in coastal access guide is on the north side near Meadow Pond Rd",
+  "batch": "me-q32"
  },
  {
   "i": 1704,
@@ -28898,6 +31098,245 @@
   "batch": "me-q01"
  },
  {
+  "i": 1851,
+  "n": "Blackwoods Campground (Acadia National Park)",
+  "t": "Otter Creek",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A raccoon can climb down a tree headfirst or tail-first, whichever it likes.",
+    "https://natureworks.nhpbs.org/species/raccoon/"
+   ]
+  ],
+  "facts": [
+   [
+    "Blackwoods began in the mid-1920s as a private campground at a spot called The Black Woods, paid for partly by park founder John D. Rockefeller Jr.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "Rockefeller gave Blackwoods to Acadia on one condition: the federal government had to pay to build part of the Park Loop Road. The money came through in 1936.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "Planners placed Blackwoods so it would stay hidden from the village of Seal Harbor next door.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "Blackwoods was drawn up with three loops and 400 campsites, but Loop C never got built.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "Wooden post markers from the original 1930s campsites still stand at a few of Blackwoods' road corners.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ]
+  ],
+  "note": "NPS Acadia historic campgrounds page",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1852,
+  "n": "Seawall Campground (Acadia National Park)",
+  "t": "Southwest Harbor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "When the tide comes in, a barnacle opens a little door on top and sweeps up food with feathery legs.",
+    "https://oceanservice.noaa.gov/facts/barnacles.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Seawall was first meant to go near Hulls Cove. It moved to the quiet west side of Mount Desert Island once New Deal money bought about 8,000 acres there.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "Work crews started building Seawall Campground in June 1936, and its first washhouse went up the next year.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "In 1958 Life magazine named Seawall one of America's 50 best camping areas.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "The Navy built a radio station at Seawall in 1942, just after the country entered World War II.",
+    "https://www.nps.gov/acad/learn/historyculture/historic-campgrounds.htm"
+   ],
+   [
+    "Seawall's 1941 ranger house is one of the few early National Park Service homes still standing in Acadia.",
+    "https://tclf.org/landscapes/blackwoods-and-seawall-campgrounds"
+   ]
+  ],
+  "note": "NPS Acadia historic campgrounds page + Cultural Landscape Foundation",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1854,
+  "n": "Hermit Island Campground",
+  "t": "Phippsburg",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "\"Whiskyjack,\" the nickname of the Canada jay, comes from an Indigenous name.",
+    "https://www.hww.ca/en/wildlife/birds/gray-jay.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Hermit Island got its name from a 10-year-old. In 1907 Sumner Sewall and his friends rowed over to spy on an odd old man who lived there alone with a few sheep.",
+    "https://www.boston.com/culture/new-england-travel/2013/05/05/hermit-island-sand-dollars-and-a-time-warp-along-maines-coast/"
+   ],
+   [
+    "That boy, Sumner Sewall, later became governor of Maine and bought the island with his two sons in 1948. Their first plan was to build a small dam and hold lobsters there until spring, when they had plumped up.",
+    "https://www.boston.com/culture/new-england-travel/2013/05/05/hermit-island-sand-dollars-and-a-time-warp-along-maines-coast/"
+   ],
+   [
+    "The campground started small, with just 14 sites along the ocean laid out to help pay the island's taxes.",
+    "https://www.boston.com/culture/new-england-travel/2013/05/05/hermit-island-sand-dollars-and-a-time-warp-along-maines-coast/"
+   ],
+   [
+    "Hermit Island Campground opened in 1952, and campers still reach it by driving across a sand causeway.",
+    "https://www.hermitisland.com/"
+   ],
+   [
+    "The Spring Beach trail follows an old wagon road to the spring that gave the beach its name.",
+    "https://www.hermitisland.com/"
+   ]
+  ],
+  "note": "Boston Globe/boston.com 2013 feature + own site",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1855,
+  "n": "Mount Desert Campground",
+  "t": "Mount Desert",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "In the Great Smoky Mountains lives a big population of fireflies that flash together in step.",
+    "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Mount Desert Campground was started in 1958 by Marie and Arnold Allen, who wanted a quiet, tidy tenting spot for families.",
+    "https://www.mountdesertcampground.com/about-us"
+   ],
+   [
+    "After 25 years the Allens sold the campground in 1984 to a family who had been camping there for almost 20 years.",
+    "https://www.mountdesertcampground.com/about-us"
+   ],
+   [
+    "Some of the campsites sit right on the saltwater shore of Somes Sound.",
+    "https://www.mountdesertcampground.com/about-us"
+   ]
+  ],
+  "note": "own About Us page",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1856,
+  "n": "Papoose Pond Family Campground and Cabins",
+  "t": "Waterford",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Wood doesn't burn as a solid. Heat first turns bits of it into an invisible gas, and that is what goes up in flames.",
+    "https://askdruniverse.wsu.edu/2016/02/22/fire-what-is-it/"
+   ]
+  ],
+  "facts": [
+   [
+    "The carousel at Papoose Pond is a Herschell built in 1919. Where it spent its early years is a mystery.",
+    "https://roadarch.com/carousels/me.html"
+   ],
+   [
+    "Papoose Pond's beach stretches a half mile, all of it sand.",
+    "https://www.papoosepondcamping.com/"
+   ]
+  ],
+  "note": "carousel from roadarch.com carousel census; beach from own site",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1857,
+  "n": "Searsport Shores Ocean Campground",
+  "t": "Searsport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A tide pool on a sunny day changes by the hour: it warms up, gets saltier and runs low on oxygen.",
+    "https://www.nps.gov/articles/acadia-tide-pool.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Searsport Shores keeps a spinner's flock of sheep and goats, plus a chicken coop and organic gardens.",
+    "https://maineoceancamping.com/about-us/"
+   ],
+   [
+    "The family that runs Searsport Shores first arrived on this beach on Memorial Day weekend in 1994.",
+    "https://maineoceancamping.com/about-us/"
+   ],
+   [
+    "The campground is home to the Makers Guild of Maine, a nonprofit for making art, food and music outdoors, and artists work in its studios through the summer.",
+    "https://www.maineoceancamping.com/"
+   ],
+   [
+    "The shore here is a jumble of gravel, cobblestones and rocks left by glaciers, along 40 wooded acres on Penobscot Bay.",
+    "https://www.maineoceancamping.com/"
+   ]
+  ],
+  "note": "own homepage and About page",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1859,
+  "n": "Wolfe's Neck Oceanfront Camping",
+  "t": "Freeport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Shown a photo of their own handler for the first time, sheep did a double take, then usually picked the familiar face.",
+    "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs"
+   ]
+  ],
+  "facts": [
+   [
+    "In 1718 Henry Wolfe and his wife, Rachel Shepherd, took back her family's land on the peninsula that came to be called Wolfe's Neck.",
+    "https://wolfesneck.org/our-history/"
+   ],
+   [
+    "The farm's saltbox house was built in Falmouth in the 1750s and moved here in 1787. It is the oldest building in Freeport.",
+    "https://wolfesneck.org/our-history/"
+   ],
+   [
+    "In 1890 E.B. Mallet put up a huge hay barn here and dreamed of turning the 'gem of Casco Bay' into a resort. The resort never happened, but the barn did.",
+    "https://wolfesneck.org/our-history/"
+   ],
+   [
+    "Lawrence and Eleanor Smith bought the land in 1948 and were early experimenters with organic farming, raising organic beef here.",
+    "https://wolfesneck.org/our-history/"
+   ],
+   [
+    "Eleanor Houston Smith helped start both The Nature Conservancy and the American Farmland Trust, and gave the farm to the University of Southern Maine in 1985.",
+    "https://wolfesneck.org/our-history/"
+   ],
+   [
+    "Over about 250 years this land passed through only seven families, which is a big reason it stayed so undeveloped.",
+    "https://wolfesneck.org/our-history/"
+   ]
+  ],
+  "note": "Wolfe's Neck Center history page",
+  "batch": "me-q32"
+ },
+ {
   "i": 1864,
   "n": "Carrabassett Valley Outdoor Center",
   "t": "Carrabassett Valley",
@@ -28954,6 +31393,93 @@
   ],
   "note": "AMC pages",
   "batch": "me-q24"
+ },
+ {
+  "i": 1866,
+  "n": "AMC Gorman Chairback Lodge & Cabins",
+  "t": "T7 R9 NWP (near Greenville)",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A striped skunk can spray almost 20 feet.",
+    "https://www.hww.ca/en/wildlife/mammals/striped-skunk.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Gorman Chairback was built as a private camp in 1867, and it has been taking in guests at the edge of Long Pond ever since.",
+    "https://www.outdoors.org/?p=1368"
+   ],
+   [
+    "Long Pond, right in front of the lodge, holds landlocked salmon and wild brook trout.",
+    "https://www.outdoors.org/?p=1368"
+   ],
+   [
+    "In winter the only ways in to Gorman Chairback are skis, snowshoes or a dogsled.",
+    "https://www.outdoors.org/?p=1368"
+   ]
+  ],
+  "note": "AMC lodge page",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1867,
+  "n": "AMC Little Lyford Lodge & Cabins",
+  "t": "Bowdoin College Grant East Twp (near Greenville)",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "\"Raccoon\" comes from an Algonquian word meaning \"he scratches with his hand.\"",
+    "https://www.hww.ca/en/wildlife/mammals/raccoon.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Little Lyford was already about 140 years old when the Appalachian Mountain Club bought it in 2003.",
+    "https://www.centralmaine.com/?p=742343"
+   ],
+   [
+    "Little Lyford sits in the KI Jo-Mary Forest, a big working woods owned by a group of landowners, so logging trucks get the right of way on its roads.",
+    "https://outdoors.org/lodging-camping/lodges/lyford"
+   ],
+   [
+    "Gulf Hagas, a short trip from Little Lyford, is nicknamed the Grand Canyon of Maine.",
+    "https://outdoors.org/lodging-camping/lodges/lyford"
+   ]
+  ],
+  "note": "AMC lodge page + Central Maine 2017 article",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1868,
+  "n": "AMC Medawisla Lodge & Cabins",
+  "t": "Shawtown Township (near Kokadjo)",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Earth isn't the only world with auroras; other planets get northern lights of their own.",
+    "https://spaceplace.nasa.gov/aurora/en/"
+   ]
+  ],
+  "facts": [
+   [
+    "Medawisla is the Abenaki word for loon, and loons are a common sight on the water by the lodge.",
+    "https://www.centralmaine.com/?p=742343"
+   ],
+   [
+    "The old Medawisla cabins were too far gone to fix, so AMC built a brand-new lodge, two bunkhouses and 10 cabins, which opened in summer 2017.",
+    "https://www.centralmaine.com/?p=745510"
+   ],
+   [
+    "Medawisla sits right where the Roach River meets Second Roach Pond.",
+    "https://oldprod.outdoors.org/?p=117045"
+   ]
+  ],
+  "note": "Central Maine 2017 articles + AMC page",
+  "batch": "me-q32"
  },
  {
   "i": 1869,
@@ -29034,6 +31560,22 @@
   "batch": "me-q25"
  },
  {
+  "i": 1875,
+  "n": "Frenchman's Hole",
+  "t": "Riley Township (near Bethel)",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "Waterfalls can walk. One on the Mississippi crept almost 10 miles upstream over thousands of years as the river wore away its ledge.",
+    "https://www.nps.gov/miss/learn/nature/twingeol.htm"
+   ]
+  ],
+  "facts": [],
+  "note": "state park pages and Mahoosuc guide give directions only; no story of its own found",
+  "batch": "me-q32"
+ },
+ {
   "i": 1876,
   "n": "Rocky Lake Public Land: Patrick Lake",
   "t": "Marion Township (near East Machias)",
@@ -29069,5 +31611,53 @@
   ],
   "note": "Maine Bureau of Parks and Lands Rocky Lake page",
   "batch": "me-q25"
+ },
+ {
+  "i": 1896,
+  "n": "Portland Porpoise Swim Club",
+  "t": "Portland",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "A porcupine's air-filled quills help keep it afloat when it goes for a swim.",
+    "https://www.hww.ca/en/wildlife/mammals/porcupine.html"
+   ]
+  ],
+  "facts": [],
+  "note": "swim club program; own site only says 37 years",
+  "batch": "me-q32"
+ },
+ {
+  "i": 1916,
+  "n": "Casco Bay Branch YMCA",
+  "t": "Freeport",
+  "verdict": "own",
+  "action": "add",
+  "current": [],
+  "facts": [
+   [
+    "The Casco Bay Y has an outdoor gym it calls the Airnasium, plus miles of nature trails out behind the building.",
+    "https://www.ymcaofsouthernmaine.org/locations/branches/casco-bay-branch/"
+   ]
+  ],
+  "note": "current facts empty; branch page",
+  "batch": "me-q32"
+ },
+ {
+  "i": 2002,
+  "n": "Sanford-Springvale YMCA",
+  "t": "Sanford",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "The first YMCA started in London in 1844, organized by a farm boy turned draper's shop assistant and his fellow drapers. Within seven years Britain had 24 Ys.",
+    "https://socialwelfare.library.vcu.edu/youth/young-mens-christian-association/"
+   ]
+  ],
+  "facts": [],
+  "note": "history page only says over 85 years; current sideways YMCA fact kept",
+  "batch": "me-q32"
  }
 ]
