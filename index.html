@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bdFIoyUzvRyhuKgg5tsyewRUfZNTnGskJLagNuNGEbg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VDZBBgpQpM6FlzQUywwdyQ/GBgBA8SRXR72Xk8ePDek=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2c7300abe8">
 <title>Free Afternoons</title>
@@ -1260,6 +1260,18 @@ dialog form{padding:20px}
  .tour.welcome .tx{top:6px;right:6px}
  .tour.welcome .btn{min-height:36px;padding:6px 16px}
 }
+/* small phones: the Filters sheet's two buttons share the row evenly ("Clear all" drops "filters") */
+@media(max-width:372px){.sfoot{gap:8px}.sfoot .btn,.sfoot .link{flex:1 1 0;padding:8px 10px;font-size:14px;white-space:nowrap}.sfw{display:none}}
+/* the × that clears the starting location, inside the box at its right end */
+.fclr{flex:none;align-self:center;width:30px;height:30px;margin:0 2px 0 -34px;padding:0;display:grid;place-items:center;border:0;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;z-index:1}
+.fclr[hidden]{display:none}.fclr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media(hover:hover){.fclr:hover{background:rgba(255,255,255,.3)}}
+.from:has(.fclr:not([hidden])) #fromIn{padding-right:38px}
+/* the dialog close X: small, round, line icon, pinned to the top corner while the dialog scrolls */
+.dlgx{position:sticky;top:10px;float:right;z-index:5;margin:10px 10px 4px 12px;width:34px;height:34px;display:grid;place-items:center;padding:0;border:1px solid var(--hair);border-radius:999px;background:color-mix(in srgb,var(--card) 88%,transparent);color:var(--ink);cursor:pointer;box-shadow:var(--sh1);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .15s var(--ease),border-color .15s var(--ease)}
+.dlgx svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#hsd>.dlgx{position:absolute;top:10px;right:10px;margin:0}#hsd .hsh{padding-right:44px}
+@media(hover:hover){.dlgx:hover{background:color-mix(in srgb,var(--sea2) 10%,var(--card));border-color:color-mix(in srgb,var(--sea2) 45%,var(--card))}}
 /* filter chip icons: line drawings in the site color, white on a picked chip */
 svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--sea2)}
 .gm svg.cpic{width:18px;height:18px;margin:-2px 7px -2px -3px}.ach svg.cpic{width:17px;height:17px;margin:-2px 0 -2px -4px}
@@ -1289,6 +1301,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <p class="hsub">We've checked the hours, the prices and the parking situation.</p></div>
     <div class="from"><label for="fromIn" class="floc" title="My location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="sr">My location</span></label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your starting location">
+      <button class="fclr" id="fromClr" type="button" aria-label="Clear starting location" title="Clear starting location" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></button>
       <button class="geo" id="geoBtn" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3L13.5 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
       <ul id="fromList" role="listbox" hidden></ul></div>
     <div class="dchips" id="dchips" role="group" aria-label="Drive time from your starting location" hidden></div>
@@ -1442,7 +1455,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><button class="btn" type="button" id="auSignOut">Sign out</button><span style="display:flex;gap:8px"><button class="btn" type="button" id="auClose">Close</button><button class="btn pri" type="submit" id="auSave">Save name</button></span></div>
   </form>
 </dialog>
-<dialog id="rangeDlg" aria-labelledby="rgT"><div class="rgw"><div class="rgh"><h2 id="rgT">Choose your dates</h2><button type="button" class="rgx" data-rgclose="1" aria-label="Close">×</button></div>
+<dialog id="rangeDlg" aria-labelledby="rgT"><div class="rgw"><div class="rgh"><h2 id="rgT">Choose your dates</h2></div>
   <p class="rgi">Tap a start day, then an end day. Tap one day twice for just that day.</p>
   <div class="rgm"><button type="button" data-rgmon="-1" aria-label="Previous month">‹</button><b id="rgMon" aria-live="polite"></b><button type="button" data-rgmon="1" aria-label="Next month">›</button></div>
   <div class="rgg" id="rgGrid" role="grid"></div>
@@ -1690,9 +1703,10 @@ const DEF={q:"",day:"",tod:"all",eve:false,s:12,e:17,maxMin:60,cost:"any",settin
 /* filters reset every visit; only the sort order and map toggle are remembered */
 const SAVED=store.get("fa.filters.v2",{});
 let F=Object.assign({},DEF,{sort:typeof SAVED.sort==="string"?SAVED.sort:DEF.sort,map:!!SAVED.map});
+const HOMEU={label:"",ll:[44.7,-69.4],unset:true};
 let HOME=store.get("fa.home.v2",null);
 /* no location until someone chooses one: HOME.unset means show all of Maine, without drive times or local weather */
-if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store.get("fa.home.v1",null);HOME=old&&TOWNS[old]?{label:old,ll:TOWNS[old]}:{label:"",ll:[44.7,-69.4],unset:true}}
+if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store.get("fa.home.v1",null);HOME=old&&TOWNS[old]?{label:old,ll:TOWNS[old]}:{...HOMEU}}
 /* on a desktop every filter section shows unfolded when Filters opens; phones keep the long ones folded */
 const FDESK=matchMedia("(min-width:1000px) and (pointer:fine)").matches;
 let DROW=null,DTOWN=-1,WX=null,FOPEN=false,SHOWN=[],STALL=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
@@ -2184,7 +2198,7 @@ function renderSheet(){const s=$("#sheet"),prev=shotSheet(s);
   /* each section folds open/closed; when folded, its heading says what's picked inside so nothing is hidden by surprise */
   const sec=(k,title,body,picked,wide,extra="")=>`<details class="fsec${wide?" wide":""}" data-sec="${k}"${FCOL[k]?"":" open"}><summary><h3>${title}${picked&&FCOL[k]?` <span class="picked">· ${esc(picked)}</span>`:""}${extra}</h3></summary>${body}</details>`;
   const nSel=n=>n?n+" selected":"";
-  const foot=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">${VIEW==="events"?"Show "+($("#count").textContent||"events"):`Show ${nDrop()} place${nDrop()===1?"":"s"}`}</button></div>`;
+  const foot=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all<span class="sfw"> filters</span></button><button type="button" class="btn pri" data-close="1">${VIEW==="events"?"Show "+($("#count").textContent||"events"):`Show ${nDrop()} place${nDrop()===1?"":"s"}`}</button></div>`;
   const kinds=cnt=>sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES).flatMap(e=>e[0]==="play"?[e,["pg","Playgrounds"]]:e[0]==="farm"&&PYN?[e,["pyo","Pick your own"]]:[e]),v=>F.types.includes(v),"type",cnt)}</div>`,FCOL.kind?nSel(F.types.length):"",true);
   if(VIEW==="events"){const E=evFacets(),n=E.hs();
     s.innerHTML=foot+`<div class="sgrid">${F.hs||n||LTON?`<div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',n,"chip hsm")}${LTON?sb('data-ltf="1"',F.lt,SPK,"Holiday lights",E.lt(),"chip gm"):""}</div></div>`:""}${kinds(E.ty)}</div>`;floatActive(s,prev);return}
@@ -2657,7 +2671,9 @@ const nowHM=()=>{const n=new Date();return String(n.getHours()).padStart(2,"0")+
 function evNext(e,from,days){for(let k=0;k<days;k++){const d=addDays(from,k);if(evOn(e,d))return d}return null}
 function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)return"";
   const parts=e.r.split(",").map(t=>t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/)).filter(Boolean);
-  if(parts.every(m=>!m[1]))return"Every "+parts.map(m=>DOWL[DOWS.indexOf(m[2])]).join(" and ");
+  if(parts.every(m=>!m[1])){const ds=[...new Set(parts.map(m=>DOWS.indexOf(m[2])))].sort((x,y)=>(x+6)%7-(y+6)%7),k=ds.join("");
+    if(ds.length===7)return"Every day";if(k==="12345")return"Every weekday";if(k==="60")return"Every weekend";
+    const w=ds.map(i=>DOWL[i]);return"Every "+(w.length>2?w.slice(0,-1).join(", ")+" and "+w[w.length-1]:w.join(" and "))}
   if(parts.length>1&&parts.every(m=>m[1]&&m[1]!=="-1"&&m[2]===parts[0][2]))return"Every "+parts.map(m=>NTH[+m[1]]).join(" and ")+" "+DOWL[DOWS.indexOf(parts[0][2])];
   return parts.map(m=>(m[1]==="-1"?"Last ":"Every "+NTH[+m[1]]+" ")+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
 const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):e.ad?"All day":"";
@@ -2789,7 +2805,7 @@ function openCard(id,scroll){const c=document.getElementById(id);if(!c)return fa
 /* Small place card, opened from a place named in listing, event or food text ([data-plink], see PLNK). "See full listing"
    goes to the place's own card in the list. Its text links too, so one place can lead to the next. */
 function openMini(id){id=SAMEAS[id]||id;const p=PLACES.find(x=>x.id===id),dl=$("#pmini");if(!p)return;const st=status(p);
-  $("#pmBody").innerHTML=`<div class="pmh"><h3 id="pmT" translate="no">${esc(p.n)}</h3><button class="pmx" value="x" aria-label="Close">×</button></div>
+  $("#pmBody").innerHTML=`<div class="pmh"><h3 id="pmT" translate="no">${esc(p.n)}</h3></div>
   <div class="pmst">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</div>
   <p class="meta">${[esc(p.t),esc(TYPES[p.ty]||""),HOME.unset?"":`<b>${fmtMin(p.min)}</b>`,esc(costLbl(p))].filter(Boolean).join(" · ")}</p>
   ${p.ed?`<p class="pmed">${lk(p.ed,p.id)}</p>`:""}
@@ -2801,7 +2817,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-plink],[da
 function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint"><span>Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}.</span><button type="button" data-hint="in">Show indoor places</button></div>`}
-  if(HOME.unset)h+=`<div class="hint"><span>Showing all of Maine.</span><button type="button" class="hloc" data-fromfocus="1">Choose your location</button></div>`;
+  if(HOME.unset)h+=`<div class="hint"><span>Showing all of Maine.</span><button type="button" class="hloc" data-fromfocus="1">Choose your starting location</button></div>`;
   $("#hints").innerHTML=h}
 
 /* ---------- map ----------
@@ -3060,7 +3076,7 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
   const icon=(d2)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d2}</svg>`;
   return`<div class="thd"><div class="k">${x.hidden?"Hidden · ":""}${x.vis==="all"?"Open trip":x.vis==="private"?"Just your family":x.vis==="invited"?"Invite-only trip":"Friends trip"} · ${agesText(x.ages)}</div><h2 id="tripTitle">${esc(p.n)}</h2>
     <div class="when2">${sub}</div><div class="host">${x.host?"Hosted by "+esc(x.host)+" · ":""}${esc(p.t)}</div>
-    <button class="x" type="button" data-tripclose="1" aria-label="Close">×</button></div>
+    </div>
   <div class="tacts top"><button class="btn sm" type="button" data-place="${p.id}">Place details</button><button class="btn sm" type="button" data-ics="${x.id}" aria-haspopup="menu" aria-expanded="false">Add to calendar</button>${dirLink(p,"btn sm")}${p.web?`<a class="btn sm" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>
   <div class="tbd">
     ${join?`<div class="tjoin">${join}</div>`:""}${!host&&!me&&x.myInv==="invited"?`<p class="tinvh">You're invited! If it doesn't work out, “Can't make it” takes it off your list. The families going just see a quiet “can't make it”.</p>`:""}
@@ -3379,7 +3395,7 @@ function openFriends(id,dm){if(!ME)return askSignIn("Sign in to see your friends
   if(dm&&id)openDM(id);else renderFriends();loadFriends()}
 function renderFriends(){if(!frdlg.open)return;const box=$("#frBody"),qf=document.activeElement&&document.activeElement.id==="frQ";
   if(!FR_OK||!ME){box.innerHTML=`<p class="note">Friends couldn't load. Try again later.</p><div class="frfoot"><span></span><button class="btn" value="ok">Close</button></div>`;return}
-  const head=(title,back,attr)=>`${back?`<button type="button" class="link frback" ${attr||'data-frlist="1"'}>‹ ${back}</button>`:""}<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="frTitle">${title}</h3><button class="btn" value="ok">Close</button></div>`;
+  const head=(title,back,attr)=>`${back?`<button type="button" class="link frback" ${attr||'data-frlist="1"'}>‹ ${back}</button>`:""}<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="frTitle">${title}</h3></div>`;
   const fl=()=>[...FR].filter(([,x])=>x.st==="friend").map(([id,x])=>({id,...x})).sort((a,b)=>a.name.localeCompare(b.name));
   /* a moderator's list of reported private messages */
   if(RPVIEW&&ORG){box.innerHTML=head("Reported messages","Friends")+(RPL===null?`<p class="note">Loading…</p>`:RPL==="err"?`<p class="note">These couldn't load. Try again later.</p>`:!RPL.length?`<p class="note">Nothing waiting. Thanks for keeping an eye out.</p>`:
@@ -3978,6 +3994,14 @@ function undoable(m,commit,restore){toast(m,restore);LATER=commit}
 addEventListener("pagehide",flushUndo);
 /* a tap anywhere else puts the toast away (what it said is done, as when it times out) */
 document.addEventListener("pointerdown",e=>{const t=$("#toast");if(!t.classList.contains("on")||t.contains(e.target))return;clearTimeout(toastT);t.classList.remove("on","u");toastU=null;flushUndo()},true);
+/* every dialog: one round X in its top corner, the same everywhere; it closes the dialog as a tap outside does.
+   Added on first open (so dialogs built later get it too); focus still lands where it did before, not on the X. */
+const DLGX='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>';
+const addX=d=>{let x=d.querySelector(":scope>.dlgx");if(x)return x;x=document.createElement("button");x.type="button";x.className="dlgx";
+  x.setAttribute("aria-label","Close");x.title="Close";x.innerHTML=DLGX;x.onclick=()=>d.close();d.prepend(x);return x};
+{const P=HTMLDialogElement.prototype,sm=P.showModal,sh=P.show;
+  const wrap=f=>function(){const x=addX(this),r=f.call(this);if(document.activeElement===x){const n=[...this.querySelectorAll("button,[href],input,select,textarea,[tabindex]:not([tabindex='-1'])")].find(e=>e!==x&&!e.disabled&&e.getClientRects().length);if(n)n.focus({preventScroll:true})}return r};
+  P.showModal=wrap(sm);P.show=wrap(sh)}
 /* a tap outside any dialog closes it, unless something was typed in it (so a stray tap can't lose it) */
 document.querySelectorAll("dialog").forEach(d=>{d.addEventListener("input",()=>{d.dataset.typed="1"});d.addEventListener("close",()=>{delete d.dataset.typed});
   d.addEventListener("click",e=>{if(e.target!==d||d.dataset.typed)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})});
@@ -4092,7 +4116,10 @@ function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<l
   ul.innerHTML=FOPTS.map((o,i)=>`<li role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${esc(o.label)}<span>${esc(o.sub)}</span></li>`).join("")+(FOPTS===MCOM?`<li class="none" role="presentation">Not listed? Type any Maine town or ZIP.</li>`:"");ul.hidden=false;
   $("#fromIn").setAttribute("aria-expanded","true");$("#fromIn").setAttribute("aria-activedescendant",FACT>=0?"fo"+FACT:"");
   const a=FACT>=0&&$("#fo"+FACT);if(a){if(a.offsetTop<ul.scrollTop)ul.scrollTop=a.offsetTop;else if(a.offsetTop+a.offsetHeight>ul.scrollTop+ul.clientHeight)ul.scrollTop=a.offsetTop+a.offsetHeight-ul.clientHeight}}
-function closeFrom(){$("#fromList").hidden=true;$("#fromIn").setAttribute("aria-expanded","false");$("#fromIn").value=HOME.label}
+function closeFrom(){$("#fromList").hidden=true;$("#fromIn").setAttribute("aria-expanded","false");$("#fromIn").value=HOME.label;syncClr()}
+/* the × inside the box shows while it holds text; clearing (× or emptying the box and leaving it) means no starting location, remembered */
+function syncClr(){$("#fromClr").hidden=!$("#fromIn").value.trim()}
+function clearHome(){const was=!HOME.unset;HOME={...HOMEU};store.set("fa.home.v2",HOME);$("#fromIn").value="";closeFrom();loadDrive();render();loadWx();if(was)toast("Starting location cleared")}
 /* road drive times: one small file per town, made by tools/build-drive.js from OpenStreetMap roads.
    Until it loads, and for any place it does not cover yet, the straight-line estimate stands in. */
 function loadDrive(){if(HOME.unset){DROW=null;DTOWN=-1;return}let bi=-1,bd=1e9;
@@ -4100,7 +4127,9 @@ function loadDrive(){if(HOME.unset){DROW=null;DTOWN=-1;return}let bi=-1,bd=1e9;
   if(bi<0||bi===DTOWN)return;DTOWN=bi;DROW=null;
   getJSON(drvURL(bi)).then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render()}}).catch(()=>{})}
 function pickFrom(o){HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();toast("Drive times now from "+HOME.label)}
-$("#fromIn").value=HOME.label;
+$("#fromIn").value=HOME.label;syncClr();
+$("#fromClr").addEventListener("mousedown",e=>e.preventDefault());
+$("#fromClr").addEventListener("click",()=>{clearHome();$("#fromIn").blur()});
 $("#geoBtn").hidden=!navigator.geolocation;
 /* snaps to the nearest Maine town, so only a town is ever saved or sent to the weather service */
 $("#geoBtn").addEventListener("click",()=>{const b=$("#geoBtn");b.disabled=true;
@@ -4114,7 +4143,7 @@ $("#geoBtn").addEventListener("click",()=>{const b=$("#geoBtn");b.disabled=true;
 $("#hints").addEventListener("click",e=>{if(e.target.closest("[data-fromfocus]")){window.scrollTo({top:0});$("#fromIn").focus()}});
 $("#fromIn").addEventListener("focus",e=>{e.target.select();FOPTS=fromMatches("");FACT=FOPTS.findIndex(o=>o.label===HOME.label);renderFrom();
   const ul=$("#fromList"),a=FACT>=0&&$("#fo"+FACT);if(a)ul.scrollTop=a.offsetTop-ul.clientHeight/2+a.offsetHeight/2});
-$("#fromIn").addEventListener("input",e=>{FOPTS=fromMatches(e.target.value);FACT=FOPTS.length?0:-1;renderFrom()});
+$("#fromIn").addEventListener("input",e=>{FOPTS=fromMatches(e.target.value);FACT=FOPTS.length?0:-1;renderFrom();syncClr()});
 /* Enter (or a phone keyboard's Go) picks the highlighted town, or the top match for what was typed */
 let FENT=0;
 function enterFrom(){const v=$("#fromIn").value.trim(),open=!$("#fromList").hidden;if(!v||Date.now()-FENT<400||(!open&&v===HOME.label))return;
@@ -4129,7 +4158,7 @@ $("#fromIn").addEventListener("keydown",e=>{if(e.key==="Enter"||e.keyCode===13){
   else if(e.key==="ArrowUp"){e.preventDefault();FACT=Math.max(0,FACT-1);renderFrom()}
   else if(e.key==="Escape"){closeFrom();e.target.blur()}});
 $("#fromList").addEventListener("mousedown",e=>{const li=e.target.closest("[data-fi]");if(li){e.preventDefault();pickFrom(FOPTS[+li.dataset.fi])}});
-$("#fromIn").addEventListener("blur",()=>setTimeout(closeFrom,120));
+$("#fromIn").addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement===$("#fromIn"))return;if(!$("#fromIn").value.trim()&&!HOME.unset)clearHome();else closeFrom()},120));
 
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
@@ -4280,7 +4309,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     RDIN=k=>{const i=k%seq.length,r=seq[i];return `<button type="button" class="rdin" data-rdk="${i}"><span class="rdth${r.art?"":" rdic"}">${th(r,k)}</span><span class="rdtt"><small>${esc(R.title)}</small><b>${esc(r.t)}</b></span><span class="rdgo" aria-hidden="true">›</span></button>`};
     const D=$("#rdDlg");if(D){
       document.addEventListener("click",e=>{const b=e.target.closest(".rdin[data-rdk]");if(!b)return;const r=seq[+b.dataset.rdk];
-        $("#rdBody").innerHTML=`<div class="rdbar"><span class="rdk">${esc(R.title)}</span><button class="btn" value="close" aria-label="Close" title="Close">✕</button></div>`+piece(r,300);D.showModal()});
+        $("#rdBody").innerHTML=`<div class="rdbar"><span class="rdk">${esc(R.title)}</span></div>`+piece(r,300);D.showModal()});
       D.addEventListener("click",e=>{if(e.target===D||e.target.closest("[data-plink]"))D.close()},true)}}
   /* stop where the place list ends (always keep the first piece) */
   const fit=()=>{if(C.classList.contains("off"))return;const end=$("#results").getBoundingClientRect().bottom;let first=true,cut=false;
@@ -4301,7 +4330,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   $("#authBtn").insertAdjacentHTML("beforebegin",`<button class="mybtn" id="hsBtn" type="button" aria-haspopup="dialog" aria-label="${esc(H.title)}"><span aria-hidden="true">${ICO}</span> ${esc(H.btn||"Homeschool")}</button>`);
   $(".hero .prow").insertAdjacentHTML("afterend",`<button type="button" class="hspill" data-hsopen="start">${ICO} ${esc(H.title)}</button>`);
   $(".vsw .helpl").insertAdjacentHTML("afterend",`<a class="helpl hsl" href="#homeschool" data-hsopen="start">${esc(H.title)}</a>`);
-  document.body.insertAdjacentHTML("beforeend",`<dialog id="hsd" aria-labelledby="hsdT"><div class="hstop"><div class="hsh"><h2 id="hsdT">${esc(H.title)}</h2><button type="button" class="hsx" data-hsclose="1" aria-label="Close">×</button></div><p class="hsi">${esc(H.intro)}</p>
+  document.body.insertAdjacentHTML("beforeend",`<dialog id="hsd" aria-labelledby="hsdT"><div class="hstop"><div class="hsh"><h2 id="hsdT">${esc(H.title)}</h2></div><p class="hsi">${esc(H.intro)}</p>
     <div class="hstabs" role="tablist" aria-label="${esc(H.title)}">${H.tabs.map(([k,l])=>`<button type="button" role="tab" id="hst-${k}" data-hstab="${k}" aria-controls="hsp" aria-selected="false" tabindex="-1">${esc(l)}</button>`).join("")}</div></div>
     <div id="hsp" role="tabpanel" tabindex="0"></div></dialog>`);
   const dl=$("#hsd"),pn=$("#hsp"),T=ymd(new Date()),HW=H.word||"homeschool";let TAB="start";const G={area:"",kind:""};
@@ -4427,7 +4456,7 @@ let LSEL=store.get("fa.lang",null);if(!LANGS.includes(LSEL))LSEL=null;
 const LDEV=(()=>{const k=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase().split("-")[0];return LANGS.includes(k)?k:null})();
 /* No English up top: language names in their own scripts, then the chosen one's steps (the phone's language first). */
 function renderLang(){const k=LSEL||LDEV||LANGS[0],L=LTXT[k];
-  $("#langBody").innerHTML=`<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px"><div class="lrow">${LANGS.map(c=>`<button type="button" class="chip" data-lang="${c}" aria-pressed="${c===k}" ${LA(c)}>${LTXT[c].nm}</button>`).join("")}</div><button class="btn lclose" value="close" aria-label="${L.x}" title="${L.x}" ${LA(k)}>✕</button></div>
+  $("#langBody").innerHTML=`<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px"><div class="lrow">${LANGS.map(c=>`<button type="button" class="chip" data-lang="${c}" aria-pressed="${c===k}" ${LA(c)}>${LTXT[c].nm}</button>`).join("")}</div></div>
     <div class="lhow" ${LA(k)}><h4 id="langTitle">${L.t}</h4><ul><li>${L.a}</li><li>${L.i}</li><li>${L.c}</li></ul><p>${L.n}</p></div>`}
 function openLang(k){if(k)LSEL=k;renderLang();if(ldlg.showModal)ldlg.showModal();else ldlg.setAttribute("open","")}
 $("#langBtn").setAttribute("aria-label","Language: "+LANGS.map(c=>LTXT[c].nm).join(", "));$("#langBtn").title="Language · "+LANGS.map(c=>LTXT[c].nm).join(" · ");
@@ -4453,7 +4482,7 @@ function renderMine(){
   const pRow=(p,l)=>`<li><button type="button" class="mt" data-place="${p.id}"><b translate="no">${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-unsave="p:${p.id}" aria-label="Remove ${esc(p.n)} from ${l}">Remove</button></li>`;
   const eRow=({e,d},l)=>`<li><button type="button" class="mt" data-place="${e.p.id}"><b>${esc(e.n)}</b><span>${d?esc(DOWS[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()):"No dates coming up"} · ${esc(e.at)}</span></button><button type="button" class="link rm" data-unsave="e:${e.id}" aria-label="Remove ${esc(e.n)} from ${l}">Remove</button></li>`;
   const sList=(ps,es,l,none)=>ps.length||es.length?`<ul class="mlist">${ps.map(p=>pRow(p,l)).join("")}${es.map(x=>eRow(x,l)).join("")}</ul>`:`<p class="note" style="margin:0">${none}</p>`;
-  $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><span style="display:flex;gap:8px">${ORG&&TEAM_OK?`<button type="button" class="btn" data-team="1">Team notes</button>`:""}<button class="btn" value="ok">Close</button></span></div>
+  $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><span style="display:flex;gap:8px">${ORG&&TEAM_OK?`<button type="button" class="btn" data-team="1">Team notes</button>`:""}</span></div>
     ${ME?mineCalHTML():""}
     <h4>Trips you're going on (${trips.length})</h4>
     ${trips.length?`<ul class="mlist">${trips.map(x=>{const p=placeOf(x.pid);return`<li><button type="button" class="mt" data-trip="${x.id}"><b translate="no">${esc(p.n)}</b><span>${esc(fmtDay(parseYmd(x.date)))}, ${fmtTT(x)} · ${x.n} going${x.host==="You"?" · you planned it":""}</span></button></li>`}).join("")}</ul>`:`<p class="note" style="margin:0">None yet. Choose <b>Plan a trip here</b> on any place, or <b>I'm in</b> on someone else's trip.</p>`}
@@ -4481,7 +4510,7 @@ $("#mineBtn").addEventListener("click",()=>{renderMine();if(mdlg.showModal)mdlg.
 const teamDlg=$("#team"),TMK={note:"Note",idea:"Idea",request:"Request",fix:"Fix"};
 let TEAM={list:null,err:false,kind:"note",view:"open",draft:""},TEAMSUB=null,TEAMSENDING=false;
 function teamHTML(){const l=TEAM.list||[],open=l.filter(n=>!n.done),done=l.filter(n=>n.done),show=TEAM.view==="open"?open:done;
-  return`<div class="tmh"><h3 id="teamTitle">Team notes</h3><button type="button" class="btn" data-teamclose="1">Close</button></div>
+  return`<div class="tmh"><h3 id="teamTitle">Team notes</h3></div>
   <p class="tmsub">Only the site's organizers can see this. Jot down ideas, things families ask for, and fixes.</p>
   <form id="teamForm"><div class="tmk" role="group" aria-label="Kind of note">${Object.entries(TMK).map(([k,v])=>`<button type="button" data-tmk="${k}" aria-pressed="${TEAM.kind===k}">${v}</button>`).join("")}</div>
   <div class="tmform"><textarea id="teamIn" maxlength="2000" aria-label="New team note" placeholder="Add a note for the team…">${esc(TEAM.draft)}</textarea><button class="btn pri" type="submit">Post</button></div></form>
