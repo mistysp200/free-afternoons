@@ -107,5 +107,6 @@ window.EATS=[
 {n:"SRTC Café (Sanford Regional Technical Center)",t:"Sanford",ll:[43.42041,-70.74882],k:"student restaurant",w:"Sanford tech-center culinary students cook and serve lunch: $10 entrées, Wed-Thu by reservation",m:"9-6",web:"sanford.org/o/sanford-regional-technical-center/article/2593003"},
 {n:"Reed Commons (Northern Maine Community College)",t:"Presque Isle",ll:[46.6964,-68.0356],k:"college dining hall",w:"NMCC's all-you-care-to-eat dining room welcomes the general public; breakfast, lunch and supper",m:"9-5",web:"nmcc.edu/student-life/life-nmcc/dining"},
 {n:"PMA Café (Portland Museum of Art)",t:"Portland",ll:[43.65389,-70.26261],k:"museum café",w:"Coffee, pastries and snacks inside the art museum; no ticket needed to stop in. Tue-Sun, closes an hour before the museum",m:"all",web:"portlandmuseum.org/visit"},
-{n:"The Café at Coastal Maine Botanical Gardens",t:"Boothbay",ll:[43.87202,-69.65947],k:"museum café",w:"Garden café by the Great Lawn with breakfast, lunch and grab-and-go; daily 9 am-4:30 pm, May to mid-October",m:"5-10",web:"mainegardens.org/visit/cafe"}
+{n:"The Café at Coastal Maine Botanical Gardens",t:"Boothbay",ll:[43.87202,-69.65947],k:"museum café",w:"Garden café by the Great Lawn with breakfast, lunch and grab-and-go; daily 9 am-4:30 pm, May to mid-October",m:"5-10",web:"mainegardens.org/visit/cafe"},
+{n:"D'Ellies Bakery & Deli",t:"Carrabassett Valley",ll:[45.0538,-70.3093],k:"bakery and deli",w:"A bakery and deli in Sugarloaf's village for a quick lunch or treat, eat in or take out",m:"all",web:"dellies.net"}
 ];
