@@ -2,7 +2,7 @@
    build-reddeer.js builds Alberta. Run from the project folder:  node tools/build-nnj.js  (check.js runs it).
    Every replacement must match exactly as many times as expected, or the build stops with an error.
    Data lives in nnj/places.js, nnj/towns.js, nnj/events.js and nnj/eats.js; images in nnj/.
-   North Jersey is for all families: no homeschool wording or homeschool filter.
+   North Jersey has the same homeschool focus as Maine (wording, the Homeschool programs chip, program lines on listings).
    Units, time zone and weather match Maine (US, Eastern). Places may sit in New York or Pennsylvania:
    give those a state, st:"NY" or st:"PA" (default NJ), so maps and calendars find the right town. */
 const fs = require("fs"), path = require("path");
@@ -30,7 +30,7 @@ rep(`Free Afternoons was built by a homeschooling father of twins who wanted a s
 /* privacy.html and terms.html here are this region's own pages (tools/build-legal.js) */
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
-  `content="${NP} places around North Jersey for family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
+  `content="${NP} places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta name="theme-color" content="#1f4d38"`, `<meta name="theme-color" content="#23446f"`);
 rep(`<meta name="theme-color" content="#143525"`, `<meta name="theme-color" content="#1a2b44"`);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
@@ -38,7 +38,7 @@ rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.or
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
 rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey"`);
 rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
-  `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties. Pick a day, time and drive time to see ${NP} places that are open, with cost and learning topics.`);
+  `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties, made for homeschool families. Pick a day, time and drive time to see ${NP} places that are open, with cost, learning topics and homeschool programs.`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
@@ -53,7 +53,7 @@ rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 34%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#24304a);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#13294f,#101e3a);--sea2:light-dark(#1d4384,#a9c3f0);--spruce:light-dark(#1d5596,#93c2f2);--buoy:light-dark(#8a6400,#f5cd4a);--buoyBg:light-dark(#fcf2cf,#2c240b);--gold:#f3c12e;--onGold:#1c1500;--mapb:#a9c3f0}`);
 
-/* ---- words on the page: all families, no homeschool focus ---- */
+/* ---- words on the page ---- */
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`,
   `Trails, ledges, fire towers, lakes and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the weather and any posted advisories,`);
 /* language help: the most common languages after English in Bergen and Passaic counties */
@@ -62,16 +62,6 @@ rep(`const LANGS=["pt","es","so","ar","fr"];`, `const LANGS=["es","ko","ar","pl"
 rep(`<span class="nplaces">${MENP}</span> places, <span class="nplaces">${MEFREE}</span> of them free</p>`, `<span class="nplaces">${NP}</span> places, <span class="nplaces">${NFREE}</span> of them free</p>`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span class="nplaces">${MEFREE}</span> of them free.`, `<span class="nplaces">${NP}</span> places for North Jersey adventures, <span class="nplaces">${NFREE}</span> of them free.`, 2);
 rep(`<h1>Plan your Maine adventures</h1>`, `<h1>Plan your North Jersey adventures</h1>`);
-rep(`all:"Meet other homeschool families.`, `all:"Meet other families.`);
-rep(`<span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span>`,
-  `<span class="vp">A swimming hole, a class or a fix to a listing.</span><span class="ve">A family festival, a class series or a fix to a listing.</span>`);
-rep(`A swimming hole, a homeschool class, a correction, or an idea for the site.`, `A swimming hole, a class, a correction, or an idea for the site.`);
-rep(`<label><input type="radio" name="kind" value="homeschool"> Homeschool program</label>\n`, ``);
-rep(`homeschool:"Homeschool program",`, ``);
-rep(`Know a homeschool program, class or family event that should be here?`, `Know a class or family event that should be here?`);
-rep(`just above the results, for indoors or out, kinds of places, topics or homeschool programs.`, `just above the results, for indoors or out, kinds of places or topics.`);
-/* no hsprog places, so the Homeschool programs chip hides itself (a choice with no places is left out); its labels turn neutral */
-rep(`Homeschool programs`, `Classes and programs`, 4);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
   ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Link preview photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);
@@ -124,12 +114,12 @@ rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of North J
 rep(switcherHTML("me", ["me", "ab"]), switcherHTML("nj", ["nj", "me", "ab"]));
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
 
-/* ---- check: nothing Maine-specific or homeschool left ---- */
+/* ---- check: nothing Maine-specific left ---- */
 {
   const t = box.s.replace(/>Maine<\/a>|aria-label="[^"]*Maine[^"]*"/g, "").replace(/\/\*[\s\S]*?\*\//g, "");
-  const hits = [/Maine/g, /homeschool|home-ed|home-educat/gi, /ME_TOWNS|ME_ZIPS/g,/hero-maine/g]
+  const hits = [/Maine/g, /ME_TOWNS|ME_ZIPS/g,/hero-maine/g]
     .flatMap(re => [...t.matchAll(re)].map(m => "  ..." + t.slice(Math.max(0, m.index - 70), m.index + 40).replace(/\n/g, " ") + "..."));
-  if (hits.length) throw new Error("Still Maine-specific or homeschool:\n" + hits.join("\n"));
+  if (hits.length) throw new Error("Still Maine-specific:\n" + hits.join("\n"));
 }
 new Function(box.s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/)[1]); // parse check
 

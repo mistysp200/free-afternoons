@@ -2,23 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-dVHxyrH8bPDKw590i2jl6SAJAsV+/5o+aEP+dvwMgC0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7kRDeSuAi1P/zFPjsiHTH9JGYZ4VWq1QweWhbVlRA3w=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="08a8bbb457">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="600+ places around North Jersey for family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta name="description" content="600+ places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">
 <meta property="og:title" content="Free Afternoons · North Jersey">
-<meta property="og:description" content="600+ places around North Jersey for family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta property="og:description" content="600+ places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <meta property="og:url" content="https://freeafternoons.org/nnj/">
 <meta property="og:image" content="https://freeafternoons.org/nnj/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Free Afternoons: a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties. Pick a day, time and drive time to see 600+ places that are open, with cost and learning topics. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
+<meta name="claude:search" content="Free Afternoons: a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties, made for homeschool families. Pick a day, time and drive time to see 600+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -1002,7 +1002,7 @@ body.giftopen{overflow:hidden}
     <section class="evrow" id="evrow" aria-label="Matching events" hidden></section>
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
-    <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a class or a fix to a listing.</span><span class="ve">A family festival, a class series or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
+    <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
   </main>
 
   <aside id="plans">
@@ -1157,11 +1157,12 @@ body.giftopen{overflow:hidden}
 <dialog id="sugg">
   <form id="suggForm">
     <h3 style="font-size:22px">Share an idea or place</h3>
-    <p class="note">A swimming hole, a class, a correction, or an idea for the site. Every suggestion gets checked before it goes up.</p>
+    <p class="note">A swimming hole, a homeschool class, a correction, or an idea for the site. Every suggestion gets checked before it goes up.</p>
     <div class="kinds" role="radiogroup" aria-label="What kind of suggestion">
       <label><input type="radio" name="kind" value="place" checked> New place</label>
       <label><input type="radio" name="kind" value="event"> Event</label>
-            <label><input type="radio" name="kind" value="correction"> Correction</label>
+      <label><input type="radio" name="kind" value="homeschool"> Homeschool program</label>
+      <label><input type="radio" name="kind" value="correction"> Correction</label>
       <label><input type="radio" name="kind" value="idea"> Idea for the site</label>
       <label><input type="radio" name="kind" value="other"> Other</label>
     </div>
@@ -1743,7 +1744,7 @@ const PICS=new Set(["ag","animals","art","arts","beach","bot","camp","civ","comp
 const PIC=k=>PICS.has(k)?`<img class="cpic" src="/img/chips/${k}.webp" alt="" width="22" height="22" loading="lazy" decoding="async">`:"";
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
-  if(F.hs)a.push(["hs","Classes and programs"]);if(F.deal)a.push(["deal","Family deals",PIC("deal")]);if(F.dog)a.push(["dog","Dog-friendly",PIC("dog")]);if(F.want)a.push(["want","Want to go",PIC("want")]);if(F.fav)a.push(["fav","Favorites",FAVI+" "]);
+  if(F.hs)a.push(["hs","Homeschool programs"]);if(F.deal)a.push(["deal","Family deals",PIC("deal")]);if(F.dog)a.push(["dog","Dog-friendly",PIC("dog")]);if(F.want)a.push(["want","Want to go",PIC("want")]);if(F.fav)a.push(["fav","Favorites",FAVI+" "]);
   if(F.setting!=="any")a.push(["setting",SET.find(c=>c[0]===F.setting)[1],PIC(F.setting)]);
   F.topics.forEach(t=>a.push(["top:"+t,TOPN[t],PIC(t)]));F.types.forEach(t=>a.push(["type:"+t,tyName(t),PIC(t)]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
   if(!F.incCheck)a.push(["inc","Listed hours only"]);if(F.showSeason)a.push(["season","Incl. out of season"]);
@@ -1770,7 +1771,7 @@ function renderSheet(){const s=$("#sheet");
   FFLOAT=true;s.hidden=false;s.classList.add("float");syncFbar();
   const FC=facets(),sb=(at,on,ico,label,n,cls="chip gm")=>on||n?`<button type="button" class="${cls}" ${at} aria-pressed="${on}">${ico}${label}<span class="n">${n}</span></button>`:"",
     setB=SET.map(([v,l])=>sb(`data-set="${v}"`,F.setting===v,PIC(v),l,FC.set(v))).join(""),
-    hsB=sb('data-hs="1"',F.hs,SPK,'<span class="mag">Classes and programs</span>',FC.and(p=>p.fl.includes("hsprog")),"chip hsm");
+    hsB=sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',FC.and(p=>p.fl.includes("hsprog")),"chip hsm");
   /* each section folds open/closed; when folded, its heading says what's picked inside so nothing is hidden by surprise */
   const sec=(k,title,body,picked,wide,extra="")=>`<details class="fsec${wide?" wide":""}" data-sec="${k}"${FCOL[k]?"":" open"}><summary><h3>${title}${picked&&FCOL[k]?` <span class="picked">· ${esc(picked)}</span>`:""}${extra}</h3></summary>${body}</details>`;
   const nSel=n=>n?n+" selected":"";
@@ -1894,7 +1895,7 @@ const costLbl=p=>p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids
 function cardHTML({p,st}){
   const cost=costLbl(p);
   const hs=p.fl.includes("hsprog"),wantT=(p.cs||[]).filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>F.topics.includes(t)),p.tp.filter(t=>!F.topics.includes(t)));
-  const tags=(hs?`<span class="tag hs">Classes and programs</span>`:"")+pyoTag(p)+wantT.slice(0,hs||p.fl.includes("pyo")?1:2).map(t=>`<span class="tag tp">${esc(TOPN[t])}</span>`).join("");
+  const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+pyoTag(p)+wantT.slice(0,hs||p.fl.includes("pyo")?1:2).map(t=>`<span class="tag tp">${esc(TOPN[t])}</span>`).join("");
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
   const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
@@ -2146,7 +2147,7 @@ function detHTML(p){
   <div><b>Cost</b>${lkMore(p.ct,p.id)}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${lendsHTML(p)}
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
   ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
-  ${p.hsp?`<div class="w hsp"><b>Classes and programs</b>${lk(p.hsp,p.id)}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}${trips}`;
+  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}${trips}`;
   const there=`<div class="w gt"><div class="gtm">${mprevHTML(p)}</div><div><b>Parking & access</b>${p.pk?lkMore(p.pk,p.id):esc("We\u2019ve checked, but nowhere official lists parking for this place.")}</div></div>
   ${p.dg&&DOGT[p.dg[0]]&&p.dg[1]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+". "+p.dg[1])}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}`;
   const chk=/^\d{4}-\d\d-\d\d$/.test(p.checked||"")?"Details last checked "+fmtChk(p.checked)+(p.fl.includes("verify")?"; a few are still being confirmed":""):p.fl.includes("verify")?"Details not fully confirmed yet.":"";
@@ -2268,7 +2269,7 @@ function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.fil
   $("#list").innerHTML=(onW.length?`<h3 class="evday">${esc(h1)}${nEv(onW.length)}</h3>`+onW.map(e=>evCard(e,from)).join(""):"")
     +(onX.length?`<h3 class="evday">${esc(onW.length?(F.tod==="now"?"Later today":"Also "+dn):cap(dn)+", other times")}${nEv(onX.length)}</h3>`+onX.map(e=>evCard(e,from)).join(""):"")
     +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Later on":"Next 60 days"}</h3>`+byDay.map(g=>`<h4 class="evday">${esc(dayH(g.d))}${nEv(g.l.length)}</h4>`+g.l.map(e=>evCard(e,g.d)).join("")).join(""):"")
-    +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
+    +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
 /* Places search: the next few matching events (soonest first, 3 at most) in a box above the places; each opens the Events tab.
    Not shown for sound-alike matches, which are too loose for a box of their own. */
 const EVROW_MAX=3;
@@ -3577,7 +3578,7 @@ async function cancelSeries(sid){if(!ME)return;const t0=ymd(today()),l=S.trips.f
   tdlg.close();await loadTrips();toast("All upcoming dates cancelled")}
 /* Invite now: the shared picker, for any trip that isn't just your family. Picking someone first chooses "Only people I invite". */
 const myFriends=()=>[...FR].filter(([id,f])=>f.st==="friend").map(([id])=>id);
-const PLVN={invited:"Only the families you pick can see it.",friends:"All your friends can see it and join.",all:"Meet other families. Members see the place and time; names stay private.",private:"Only you can see it. Open it up any time."};
+const PLVN={invited:"Only the families you pick can see it.",friends:"All your friends can see it and join.",all:"Meet other homeschool families. Members see the place and time; names stay private.",private:"Only you can see it. Open it up any time."};
 /* the picker shows only for "Invite only"; open, friends and family trips get their invite step after posting */
 function renderPlanWho(){const w=$("#plWho"),v=planVis();if(!w)return;$("#plVisN").textContent=PLVN[v]||"";
   if(!FR_OK||!INV_OK||!myFriends().length||v!=="invited"){w.hidden=true;w.innerHTML="";if(PK.box===w){PK.box=null;PK.on.clear()}return}
@@ -3743,7 +3744,7 @@ document.addEventListener("click",e=>{if(!$("#npanel").hidden&&(!e.target.closes
 /* ---------- suggestions: emailed to the organizer through Web3Forms (web3forms.com) ----------
    The access key only lets this form email the organizer's inbox; it is meant to sit in public page code. */
 const SUGG_KEY="6ddcec50-47f5-4bf9-905e-ab47c922ba3a";
-const KIND_LABEL={place:"New place",event:"Event",correction:"Correction",idea:"Idea for the site",other:"Other"};
+const KIND_LABEL={place:"New place",event:"Event",homeschool:"Homeschool program",correction:"Correction",idea:"Idea for the site",other:"Other"};
 const sdlg=$("#sugg");
 function openSugg(kind){$("#suggForm").hidden=false;$("#sgThanks").hidden=true;$("#suggForm").reset();const k=typeof kind==="string"?kind:VIEW==="events"?"event":"";if(k)$(`#suggForm input[value="${k}"]`).checked=true;
   $("#sgWhere").textContent=SUGG_KEY?"Your suggestion goes straight to the site's organizer. Your email is only used to reply to you.":"Suggestions aren't switched on yet, so this one will be saved in your browser only.";
@@ -3955,7 +3956,7 @@ const TOUR=[
   ["#fromIn","Start with your town","Tell us where you're starting from, and every drive time and forecast falls into place."],
   ["#sform","Search for anything","A place, a town, or just a whim: playground, horses, rainy day."],
   ["#mapBtn","See it on a map","Find what's close to home, or near wherever you're already headed. Tap a cluster to zoom in, then a dot to meet the place."],
-  ["#fbarBtn","Narrow it down","Set a price up top, then tap Filters, just above the results, for indoors or out, kinds of places or topics. Anything that costs nothing wears a FREE tag. Tap Family deals for places with free days, library passes or EBT discounts."],
+  ["#fbarBtn","Narrow it down","Set a price up top, then tap Filters, just above the results, for indoors or out, kinds of places, topics or homeschool programs. Anything that costs nothing wears a FREE tag. Tap Family deals for places with free days, library passes or EBT discounts."],
   ['[data-view="events"][aria-pressed]',"See what's on","Storytimes, festivals, nature walks and more, each one confirmed on the host's own calendar."],
   ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to Want to go, and tap again to make it a favorite. Sign in and your lists follow you to every device, with a heads-up when someone plans a trip to a place you've saved."],
   ["#plans","Plan a trip","Pick a place and a time, then keep it in the family or invite friends along. Signing in takes a moment, and there's no password to remember."]];
