@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-c7kRFlmx//VZjpwc4VV6pZmRbxjRabNRX7bcL2rdqec=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-iLtVpbOZmwh98EasD/9QeEB8vsi8PhlGRW8yVj48aFA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2c7300abe8">
 <title>Free Afternoons</title>
@@ -1039,6 +1039,8 @@ body.giftopen{overflow:hidden}
 .rdcol.off .rdhd{border-bottom:0}.rdcol.off #rdlist{display:none}
 .rd{padding:26px 0 30px;border-bottom:1px solid var(--line)}
 .rd:last-child{border-bottom:0}
+.rdin{display:none}
+@media(max-width:600px){.rdin{display:block;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:18px 16px 16px;margin:12px 0}.rdin .rdk{display:block;font:800 11px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}.rdin h3{font-size:22px}.rdin .art{border-radius:10px}}
 .rd .kk{display:block;font:800 12px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--buoy);margin-bottom:8px}
 .rd .kk::before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--gold);margin-bottom:12px}
 .rd h3{font-size:25px;line-height:1.12;margin:0 0 10px;text-wrap:balance}
@@ -2136,7 +2138,7 @@ document.addEventListener("click",e=>{const d=e.target;if(!(d instanceof HTMLDia
   if(!typed)d.close()});
 document.addEventListener("click",e=>{if(!e.target.closest("#pager [data-more]"))return;const from=LIMIT;LIMIT+=PAGE_SIZE;
   $("#list").insertAdjacentHTML("beforeend",cardsHTML(from,LIMIT));renderPager(SHOWN.length);
-  const c=$("#list").children[from];if(c)c.querySelector(".chead").focus({preventScroll:true})});
+  const c=$("#list").querySelectorAll("article.card")[from];if(c)c.querySelector(".chead").focus({preventScroll:true})});
 /* Searching covers the whole state, so it ranks differently from browsing: first by where the place matches (SRCH: name,
    then town, then its description, then its labels), then by drive time. Not being open counts as extra driving rather
    than a wall: out of season = an hour more, closed that day = half an hour. */
@@ -2160,8 +2162,11 @@ function mixKinds(rows){const n=rows.findIndex(r=>r.st.k==="sched"),m=n<0?rows.l
 function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p,wet,warm);
   return SRCH.browseRank(p,st.k,c,HOME.unset)}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
+/* Phones: a "Know your <region>" piece (reading.js, RDIN) after the 5th card, then after every 8th card, never as the last item; not in search or Sports & clubs. Hidden above 600px. */
+let RDIN=null;const RDGAP=8,RDFIRST=5;
+const rdAfter=i=>{const n=i+1-RDFIRST;return RDIN&&!F.q&&!inXC()&&n>=0&&n%RDGAP===0&&i+1<SHOWN.length?RDIN(n/RDGAP):""};
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(!inXC()&&r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)}).join("")}
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(!inXC()&&r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)+rdAfter(i)}).join("")}
 /* "Pick your own" on a card, with what's usually ready on the chosen day */
 function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ripe(p,chosenMon());
   return`<span class="tag pyo">Pick your own${r.length?": "+esc(r.join(", ").toLowerCase()):""}</span>`}
@@ -4131,6 +4136,9 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   const S=R.items.filter(r=>r.m&&inM(r.m)),B=R.items.filter(r=>!r.m&&r.b),Li=R.items.filter(r=>!r.m&&r.li),N=R.items.filter(r=>!r.m&&r.nums);
   const pick=[S.length?at(S,0):at(B,0),at(Li,0),at(N,0),at(B,S.length?0:1)].filter((r,i,a)=>r&&a.indexOf(r)===i);
   L.innerHTML=pick.map(piece).join("");C.hidden=false;
+  /* phones: the same pieces first, then the rest of the list in the same 3-day turn, dropped into the place list (cardsHTML) */
+  {const rest=R.items.filter(r=>!pick.includes(r)&&(!r.m||inM(r.m))),k0=rest.length?P%rest.length:0,seq=pick.concat(rest.slice(k0),rest.slice(0,k0));
+    RDIN=k=>{const r=seq[k%seq.length];return piece(r,100+k).replace('<article class="rd">',`<article class="rd rdin" aria-label="${esc(R.title)}"><span class="rdk">${esc(R.title)}</span>`)}}
   /* stop where the place list ends (always keep the first piece) */
   const fit=()=>{if(C.classList.contains("off"))return;const end=$("#results").getBoundingClientRect().bottom;let first=true,cut=false;
     for(const a of L.children){a.hidden=cut;if(!cut&&!first&&a.getBoundingClientRect().bottom>end+40)a.hidden=cut=true;first=false}};
