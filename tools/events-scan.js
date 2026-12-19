@@ -28,6 +28,8 @@
                     add &locations=CODE for one branch). Pair with "venues" to file branches under their listings.
      prl          https://prl.ab.ca/api/prl/eventcalendarapi/get (Parkland Regional Library, all member libraries; add
                     &audience=GUID to narrow). Each event's location is its library name, so pair with "venues".
+     webtrac      https://SITE.myvscloud.com plus "keywords" (WebTrac activity search has no feed and needs a keyword);
+                    when Cloudflare blocks scripts it says so and uses rows read in a browser (tools/webtrac.js)
    "venues": {"regex": "Place name", ...} files each event under the listed place its location (or title) matches, for one
    calendar that covers several places; events matching none stay under the feed's own "at", with their location shown.
    --probe also finds Google Calendar embeds (public .ics), Tockify and any .ics/webcal link; it prints each page title to confirm the domain.
@@ -275,7 +277,7 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
     // one calendar, several listed places: file each event under the place its location (or title) names
     const parts = [];
