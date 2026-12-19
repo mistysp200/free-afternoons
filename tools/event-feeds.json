@@ -577,6 +577,78 @@
         "url": "https://www.augustaciviccenter.org/events",
         "only": "circus|disney on ice|on ice|monster|paw patrol|family|kids|sesame|bluey|cirque|magic|dinosaur|globetrotters|marvel|ice show|puppet|shrine",
         "note": "Squarespace events: mostly conferences, trade shows and craft fairs, so only family shows pass."
+      },
+      {
+        "at": "Louis T. Graves Memorial Public Library",
+        "type": "ical",
+        "url": "https://graveslibrary.org/events/?ical=1"
+      },
+      {
+        "at": "Southwest Harbor Public Library",
+        "type": "ical",
+        "url": "https://swhplibrary.libcal.com/ical_subscribe.php?src=p&cid=14669"
+      },
+      {
+        "at": "Falmouth Memorial Library",
+        "type": "ical",
+        "url": "https://falmouth.librarycalendar.com/events/feed/ical"
+      },
+      {
+        "at": "Windham Public Library",
+        "type": "ical",
+        "url": "https://calendar.google.com/calendar/ical/windham.maine.library%40gmail.com/public/basic.ics",
+        "skip": "^OPEN|movie time|\\(teens\\)|teen |zoom"
+      },
+      {
+        "at": "William Fogg Library",
+        "type": "ical",
+        "url": "https://tockify.com/api/feeds/ics/williamfogg"
+      },
+      {
+        "at": "Rockland Public Library",
+        "type": "ical",
+        "url": "https://rocklandmaine.gov/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar"
+      },
+      {
+        "at": "Brewer Public Library",
+        "type": "ical",
+        "url": "https://brewermaine.gov/common/modules/iCalendar/iCalendar.aspx?catID=24&feed=calendar"
+      },
+      {
+        "at": "Orono Public Library",
+        "type": "ical",
+        "url": "https://orono.org/common/modules/iCalendar/iCalendar.aspx?catID=23&feed=calendar"
+      },
+      {
+        "at": "Brooksville Free Public Library",
+        "type": "squarespace",
+        "url": "https://brooksvillelibrary.org/events"
+      },
+      {
+        "at": "Monroe Community Library",
+        "type": "ical",
+        "url": "https://monroelibrarymaine.org/events/?ical=1"
+      },
+      {
+        "at": "Carver Memorial Library",
+        "type": "ical",
+        "url": "https://calendar.google.com/calendar/ical/carverlibrary.org_16vh7l7aamci88hbhp2u0mv024%40group.calendar.google.com/public/basic.ics",
+        "note": "mostly recurring entries, which events-scan does not expand"
+      },
+      {
+        "at": "New Gloucester Public Library",
+        "type": "ical",
+        "url": "https://calendar.google.com/calendar/ical/b5c72b2500b9fb756764e721f6f3f5b546009c299cf4a352f4ea7206589686a6%40group.calendar.google.com/public/basic.ics"
+      },
+      {
+        "at": "Rockport Public Library",
+        "type": "ical",
+        "url": "https://www.rockportlibrary.net/calendar/month/?ical=1"
+      },
+      {
+        "at": "Vinalhaven Public Library",
+        "type": "squarespace",
+        "url": "https://vinalhavenpubliclibrary.org/special-events-at-the-library"
       }
     ]
   },
