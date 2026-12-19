@@ -29,7 +29,7 @@
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&text=Filters&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,72,800&text=Filters&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday: a quick, friendly planner for families
    IDEA the harbour notice board: pick a day, see what's open, see who's going
@@ -284,17 +284,17 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 @media(hover:hover){.fbarb:hover{filter:brightness(1.12)}}
 .fbarb svg{width:22px;height:22px;flex:none;color:#ffd57a}
 .fbarc{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:rgba(255,255,255,.78)}
-.fbarc:not(:empty)::before{content:"\00b7";margin-right:.4em}
+.fbart{display:flex;align-items:baseline;gap:14px;min-width:0}
 .fbarf{flex:none;white-space:nowrap}
-.fbarf b{display:inline-block;padding:0 5px;font:700 27px/1.3 "Dancing Script",cursive;background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
+.fbarf b{display:inline-block;padding:0 5px;font:italic 800 36px/1.3 Fraunces,Georgia,serif;background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
 .fbarb[aria-expanded=true]{box-shadow:0 0 24px -4px rgba(217,107,189,.95),0 2px 0 rgba(0,0,0,.3)}
 #fbarClear{flex:none;font-size:14px}
 /* wide screens: a big centered button, Clear all off to the side. Phones: once stuck under the header it shrinks to a small shimmering tab (the bar keeps its height, so nothing jumps) */
-@media(min-width:701px){.fbar{justify-content:center;height:74px}.fbar:has(#fbarClear:not([hidden])) .fbarb{width:min(560px,100% - 160px)}.fbarb{width:min(560px,100%);justify-content:center;height:60px;font-size:17px}.fbarf b{font-size:34px}.fbarb svg{width:26px;height:26px}#fbarClear{position:absolute;right:0}}
+@media(min-width:701px){.fbar{justify-content:center;height:92px}.fbar:has(#fbarClear:not([hidden])) .fbarb{width:min(560px,100% - 160px)}.fbarb{width:min(560px,100%);justify-content:center;height:78px;font-size:18px}.fbarf b{font-size:50px;line-height:1.25}.fbarb svg{width:26px;height:26px}#fbarClear{position:absolute;right:0}}
 @media(max-width:700px){.fbar{justify-content:center}
 .fbar.stuck{background:none;border-color:transparent;pointer-events:none}
 .fbar.stuck .fbarb{pointer-events:auto;align-self:flex-start;height:32px;padding:0 16px;gap:6px;border-radius:0 0 12px 12px}
-.fbar.stuck .fbarb::before{padding:2px}.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:20px}
+.fbar.stuck .fbarb::before{padding:2px}.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:19px}
 .fbar.stuck .fbarc,.fbar.stuck #fbarClear{display:none}}
 #results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}
 .sheet.float{position:fixed;z-index:26;left:max(3vw,16px);right:max(3vw,16px);top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
@@ -363,8 +363,8 @@ body.fromvis .hint .hloc{display:none}
 .pager .ptot{flex-basis:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:2px}
 .card{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .vsw{display:flex;gap:4px;padding:5px;margin:0 0 14px;border:1px solid color-mix(in srgb,var(--sea2) 45%,transparent);border-radius:999px;background:var(--soft)}
-.vsw button{flex:1;border:0;background:none;color:var(--ink);font:700 17px Archivo,sans-serif;padding:13px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
-.vsw .helpl{flex:1.4;text-align:center;color:var(--spruce);font:700 16px Archivo,sans-serif;padding:13px 10px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.vsw button{flex:1 1 auto;border:0;background:none;color:var(--ink);font:700 clamp(14px,1.35vw,17px) Archivo,sans-serif;padding:13px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.vsw .helpl{flex:1 1 auto;text-align:center;color:var(--spruce);font:700 clamp(14px,1.3vw,16px) Archivo,sans-serif;padding:13px 10px;border-radius:999px;text-decoration:none;white-space:nowrap}
 #xcbar p{margin:0 0 8px;color:var(--mute);font-size:14px}#xcbar .row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}body[data-view=clubs] #hints{display:none}
 @media(hover:hover){.vsw button:hover,.vsw .helpl:hover{background:color-mix(in srgb,var(--sea2) 18%,transparent)}}
 .vsw button[aria-pressed=true]{background:var(--sea2);color:light-dark(#fff,#0f1a14);box-shadow:0 2px 8px rgba(0,0,0,.25)}
@@ -995,7 +995,7 @@ body.giftopen{overflow:hidden}
       <form class="qbox" id="sform" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Places, topics, activities" aria-label="Search places by name, topic or activity"><button class="qgo" type="submit">Search</button></form>
     </div>
     <div class="fbar" id="fbar">
-      <button class="fbarb" id="fbarBtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="fbarf"><b>Filters</b><span id="fbarN" hidden></span></span><span class="fbarc" id="fbarC"></span></button>
+      <button class="fbarb" id="fbarBtn" type="button" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="fbart"><span class="fbarf"><b>Filters</b><span id="fbarN" hidden></span></span><span class="fbarc" id="fbarC"></span></span></button>
       <button class="link" id="fbarClear" type="button" data-clearall="1" hidden>Clear all</button>
     </div>
     <div class="achips" id="achips"></div>
