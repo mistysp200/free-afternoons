@@ -71,7 +71,7 @@ rep(`homeschool:"Homeschool program",`, ``);
 rep(`Know a homeschool program, class or family event that should be here?`, `Know a class or family event that should be here?`);
 rep(`just above the results, for indoors or out, kinds of places, topics or homeschool programs.`, `just above the results, for indoors or out, kinds of places or topics.`);
 /* no hsprog places, so the Homeschool programs chip hides itself (a choice with no places is left out); its labels turn neutral */
-rep(`Homeschool programs`, `Classes and programs`, 5);
+rep(`Homeschool programs`, `Classes and programs`, 4);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
   ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>). Link preview photo: Ramapo Lake, by Famartin (<a href="https://commons.wikimedia.org/wiki/File:2013-05-12_10_25_37_View_west_across_Ramapo_Lake_from_the_Hoeferlin_Trail_atop_Ramapo_Lake_Dam_in_Ramapo_Mountain_State_Forest.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, cropped).</p>`);

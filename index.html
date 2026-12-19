@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-krgx4916uAlBljJA7fTn0K36F18+ZAI0HO2KUfSZgTY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Vg2wGdlLRa6yOuxjZyFP9YJgHx8dW+xR5RmPm928BN4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="f2e018bf73">
 <title>Free Afternoons</title>
@@ -466,6 +466,13 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .tchip.more{background:transparent;color:var(--spruce);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--spruce) 60%,transparent);font-weight:600}
 .det{border-top:1px solid var(--line);padding:12px 14px 14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-size:15px}
 .det div b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.det .sech{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin:8px 0 -2px;font:600 11px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.det .sech::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.det .why{font-size:16px;line-height:1.5}
+.gt{display:grid;gap:10px}@container (min-width:720px){.det .gt{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.det .gt:has(.mprev.big){grid-template-columns:minmax(0,1fr)}}
+.det .sea .mo{margin-top:8px}
+.more>summary{list-style:none;cursor:pointer}.more>summary::-webkit-details-marker{display:none}
+.more .mlink{color:var(--sea2);font-size:13px;font-weight:600;white-space:nowrap}.more[open] .mlink{display:none}
 .det .w{grid-column:1/-1}.det .dyk{border-left:3px solid var(--sea2);padding:7px 11px;background:color-mix(in srgb,var(--sea2) 7%,var(--card));border-radius:0 9px 9px 0}.dyk .dsrc{font-size:.85em;color:var(--mute)}
 /* Did you know? sits beside the buttons and chips where a listing is wide enough; narrower, it stays after Local tip */
 .det{container-type:inline-size}.dtop,.dtl{display:contents}.dtop .dyk{display:none}
@@ -483,7 +490,9 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .crop{display:flex;align-items:center;gap:10px;margin:2px 0}.crop>span{min-width:92px;font-size:14px}.crop .mo{margin:2px 0;flex:1;max-width:260px}.crop small{color:var(--mute);font-size:12px;white-space:nowrap}
 .crop:last-of-type{margin-bottom:6px}
 .cic{display:inline-flex;gap:5px;vertical-align:-3px;margin-left:8px;color:var(--mute)}.cic .ic{width:15px;height:15px}
-.hsp{background:var(--buoyBg);border-radius:10px;padding:8px 10px}
+/* programs on the open card: a light gold wash and hairline with a small sparkle, lighter than a filled block */
+.hsp{background:linear-gradient(120deg,color-mix(in srgb,var(--buoy) 8%,var(--card)) 0%,var(--card) 75%);border:1px solid color-mix(in srgb,var(--buoy) 26%,var(--line));border-radius:12px;padding:9px 12px}
+.det .hsp>b{color:var(--buoy)}.det .hsp>b::before{content:"\2726";margin-right:6px;font-size:.9em}
 .res{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.res ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.res a{font-weight:600}.res a::after{content:" ↗";font-weight:400;opacity:.6}
 .dogs .dsrc{font-size:.85em;color:var(--mute)}.deals ul{display:block}.lpass>summary{cursor:pointer;color:var(--sea2);font-weight:600}.lpass[open]>summary{margin-bottom:4px}.lpass ul{margin:2px 0 6px;padding-left:18px}.lpass small{display:block;color:var(--mute)}
 .lends{background:linear-gradient(135deg,var(--buoyBg) 55%,color-mix(in srgb,var(--gold) 22%,var(--buoyBg)));box-shadow:0 2px 10px color-mix(in srgb,var(--gold) 18%,transparent);border:1px solid color-mix(in srgb,var(--buoy) 30%,transparent);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px}
@@ -2085,6 +2094,7 @@ const ICP={in:'<path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path
   kid:'<circle cx="12" cy="5" r="2.2"/><path d="M7.5 21v-5.5a4.5 4.5 0 0 1 9 0V21"/>',
   clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
   path:'<path d="M7 21c1-4 9-4 9-8s-6-4-6-7c0-1.2.8-2 2-3"/>',
+  car:'<path d="M5 16V12l1.8-4.2A2 2 0 0 1 8.6 6.5h6.8a2 2 0 0 1 1.8 1.3L19 12v4"/><path d="M4 12h16v4H4z"/><circle class="f" cx="7.5" cy="18" r="1.6"/><circle class="f" cx="16.5" cy="18" r="1.6"/>',
   sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>'};
 ICP.nodog=ICP.dog+'<path d="M4 4l16 16"/>';
 const ic=(k,lbl)=>`<svg class="ic" viewBox="0 0 24 24"${lbl?` role="img" aria-label="${esc(lbl)}"><title>${esc(lbl)}</title>`:' aria-hidden="true">'}${ICP[k]}</svg>`;
@@ -2092,12 +2102,13 @@ const SURF={paved:"Paved path",gravel:"Packed gravel path",boardwalk:"Boardwalk"
 const SETT={in:["in","Indoors"],out:["out","Outdoors"],both:["in","Indoors & out"]};
 function glanceHTML(p){const g=[],add=(k,t,c)=>g.push(`<span class="gl${c?" "+c:""}">${ic(k)}${esc(t)}</span>`);
   if(SETT[p.s])add(SETT[p.s][0],SETT[p.s][1]);
-  ["bath","stroller","acc","picnic","freepark","libpass"].forEach(k=>{if(p.fl.includes(k)&&PRAC[k])add(k,PRAC[k].replace(" available",""))});
+  ["bath","stroller","acc","picnic","freepark","libpass"].forEach(k=>{if(p.fl.includes(k)&&PRAC[k]&&!(k==="libpass"&&hasDeal(p)))add(k,PRAC[k].replace(" available",""))});
   if(p.dg&&DOGT[p.dg[0]])add(p.dg[0]==="no"?"nodog":"dog",p.dg[0]==="leash"?"Leashed dogs":DOGT[p.dg[0]],p.dg[0]==="no"?"no":"");
   /* path surface from the official page (surf); says nothing about strollers on its own */
   if(p.surf&&SURF[p.surf]&&(p.s==="out"||p.s==="both"))add("path",SURF[p.surf]);
   if(p.ag)add("kid","Ages "+p.ag.replace("-","–"));
-  if(p.vt)add("clock","About "+fmtMin(Math.round(p.vt*60)));
+  {const v=p.vt||(VNOUN[p.ty]&&VISIT[p.ty]);if(v)add("clock","About "+fmtAllow(v))}
+  if(!HOME.unset&&p.min!=null)add("car",fmtMin(p.min)+" drive");
   {const lu=lightUntil(p,anyDay()?today():parseYmd(F.day));if(lu)add("sun",lu)}
   return g.length?`<div class="w glance">${g.join("")}</div>`:""}
 function cardIcons(p){const o=[];if(p.fl.includes("bath")&&PRAC.bath)o.push(ic("bath",PRAC.bath));if(p.fl.includes("acc"))o.push(ic("acc",PRAC.acc));if(p.fl.includes("stroller"))o.push(ic("stroller","Stroller friendly"));if(dogOK(p))o.push(ic("dog",DOGT[p.dg[0]]));
@@ -2133,20 +2144,27 @@ function lendsHTML(p){const L=(p.lends||[]).slice().sort((x,y)=>(x[0].nm||x[0].a
 function hyNote(p){if(!p.hy)return"";const t=today(),Y=t.getFullYear(),M=t.getMonth()+1;let ny=Y;
   if(p.m&&p.m!=="all"){const[x,y]=String(p.m).split("-").map(Number);if(x<=(y||x)&&M>(y||x))ny=Y+1}
   return p.hy<ny?`<p class="w vnote">Hours shown are from ${p.hy}. The ${ny} hours aren't posted yet.</p>`:""}
+/* the open card, in four quiet sections (Why go, Plan your visit, Getting there, then Explore nearby), each headed by a small label on a hairline */
+const sec=(t,h)=>h.trim()?`<div class="w sech">${t}</div>${h}`:"";
+/* long hours, cost or parking text: the first sentence shows, a quiet "more" opens the rest */
+function lkMore(t,id){t=String(t||"");const k=t.indexOf(". ",40);if(t.length<170||k<0||k>150)return lk(t,id);
+  return`<details class="more"><summary>${lk(t.slice(0,k+1),id)} <span class="mlink">more</span></summary>${lk(t.slice(k+2),id)}</details>`}
 function detHTML(p){
   const dy=dykHTML(p);
-  return`${dy?'<div class="dtop"><div class="dtl">':""}<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}${dy?`</div>${dy}</div>`:""}
-  ${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
-  ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lk(p.hs,p.id)}</div><div><b>Season</b>${p.m&&p.m!=="all"?monHTML(p.m):""}${esc(seasonText(p))}</div>
-  <div><b>Cost</b>${esc(p.ct)}</div>${allowHTML(p)}${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${lendsHTML(p)}${HOME.unset?"":`<div><b>Getting there</b>${fmtMin(p.min)} from ${esc(HOME.label)} (about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})</div>`}<div class="w">${mprevHTML(p)}</div>
-  ${(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})()}
-  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}
-  <div class="w"><b>Parking & access</b>${p.pk?lk(p.pk,p.id):esc("We\u2019ve checked, but nowhere official lists parking for this place.")}</div><div class="w"><b>Why go</b>${lk(p.ed,p.id)}</div>${p.tip?`<div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>`:""}${dy}
-  ${p.dg&&DOGT[p.dg[0]]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+(p.dg[1]?". "+p.dg[1]:""))}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}
-  ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
+  const trips=(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})();
+  const why=`<div class="w why">${lk(p.ed,p.id)}</div>${p.tip?`<div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>`:""}${dy}`;
+  const plan=`${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
+  ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lkMore(p.hs,p.id)}${p.m&&p.m!=="all"?`<span class="sea">${monHTML(p.m)}</span>`:""}</div>
+  <div><b>Cost</b>${lkMore(p.ct,p.id)}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${lendsHTML(p)}
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
-  <div class="w"><b>Topics</b>${esc(p.tp.map(t=>TOP[t]).concat(TYPES[p.ty]).concat(p.fl.includes("hsprog")&&!p.hsp?["Homeschool programs"]:[]).join(" · "))}</div>
-  ${hyNote(p)}${p.fl.includes("verify")?`<p class="w vnote">Details not fully confirmed yet.</p>`:""}${/^\d{4}-\d\d-\d\d$/.test(p.checked||"")?`<p class="w chkd">Details last checked ${esc(fmtChk(p.checked))}</p>`:""}
+  ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
+  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}${trips}`;
+  const there=`<div class="w gt"><div class="gtm">${mprevHTML(p)}</div><div><b>Parking & access</b>${p.pk?lkMore(p.pk,p.id):esc("We\u2019ve checked, but nowhere official lists parking for this place.")}</div></div>
+  ${p.dg&&DOGT[p.dg[0]]&&p.dg[1]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+". "+p.dg[1])}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}`;
+  const chk=/^\d{4}-\d\d-\d\d$/.test(p.checked||"")?"Details last checked "+fmtChk(p.checked)+(p.fl.includes("verify")?"; a few are still being confirmed":""):p.fl.includes("verify")?"Details not fully confirmed yet.":"";
+  return`${dy?'<div class="dtop"><div class="dtl">':""}<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}${dy?`</div>${dy}</div>`:""}
+  ${sec("Why go",why)}${sec("Plan your visit",plan)}${sec("Getting there",there)}
+  ${hyNote(p)}${chk?`<p class="w chkd">${esc(chk)}</p>`:""}
   ${ME?`<div class="w tips" data-tips="${p.id}" hidden></div>`:""}
   <div class="w nearby"><p class="dayof" data-dayof="${p.id}">${dayOfHTML(p,null)}</p><div class="nearh"><b>Explore nearby</b></div><div class="nrow" data-near="${p.id}">${nearHTML(p,null)}</div><div data-food="${p.id}">${foodHTML(p)}</div></div>`}
 /* Tips from families (supabase/012_place_tips.sql): signed-in only, dated, newest first; older than 60 days fold into "Earlier".
@@ -2316,7 +2334,6 @@ function dayOfHTML(p,row){
    Nothing for kinds that run on a schedule (classes, groups, volunteering, shows) or have no usual length. */
 const VNOUN={museum:"a museum",historic:"a historic site",trail:"a trail",beach:"a park and beach",swim:"a swimming spot",farm:"a farm",market:"a market",play:"a park or playground",skate:"a rink",game:"games and sports",rec:"an attraction",library:"a library"};
 function fmtAllow(h){if(h<1)return Math.round(h*60/5)*5+" minutes";const q=Math.round(h*4)/4,w=Math.floor(q),f=["","¼","½","¾"][Math.round((q-w)*4)];return w+f+(q===1?" hour":" hours")}
-function allowHTML(p){const v=p.vt||VISIT[p.ty];if(!v||!(p.vt||VNOUN[p.ty]))return"";return`<div><b>Time to allow</b>${esc("About "+fmtAllow(v)+(p.vt?"":", typical for "+VNOUN[p.ty]))}</div>`}
 const VISIT={museum:2,historic:1.5,trail:2,beach:2.5,swim:2.5,farm:1.5,market:1,play:1.25,skate:1.5,game:2.5,rec:1.5,library:1};
 function rowFor(p){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);return NEARROWS.get(i)||null}
 function hoursFit(q,d){if(!inSeason(q,d.getMonth()+1))return null;const h=hoursOn(q,d);if(h.unknown||(h.open&&!h.times))return{o:10,c:16,guess:true};if(!h.open)return null;return{o:h.times[0],c:h.times[1]}}

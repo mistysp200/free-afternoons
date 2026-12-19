@@ -128,7 +128,6 @@ rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (Central
 
 /* ---- units, time zone, tides ---- */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`);
-rep('(about ${Math.round(roadMiles(p))} road mile${Math.round(roadMiles(p))===1?"":"s"})', '(about ${Math.round(roadMiles(p)*1.609)} km by road)');
 rep(`&temperature_unit=fahrenheit&timezone=America%2FNew_York`, `&temperature_unit=celsius&timezone=America%2FEdmonton`, 2);
 rep(`+", Maine")`, `+", Alberta")`, 1);
 rep(`p.t+", Maine",details:`, `p.t+", Alberta",details:`);
