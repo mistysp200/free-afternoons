@@ -73,5 +73,9 @@ window.EATS=[
 {n:"Love at First Scoop (Calgary Farmers' Market West)",t:"Calgary",ll:[51.0884,-114.2218],k:"ice cream",w:"Family-run ice cream counter at the farmers' market, open Wednesday to Sunday",m:"all",web:"loveatfirstscoop.com/location/calgary-farmers-market-west/"},
 {n:"The Candy Store in Nanton",t:"Nanton",ll:[50.3466,-113.7766],k:"ice cream",w:"Candy shop with locally made Foothills Creamery ice cream",m:"all",web:"nantoncandy.com"},
 {n:"The Westwood",t:"Diamond Valley",ll:[50.6883,-114.2338],k:"restaurant",w:"Local spot serving breakfast, with a separate kids' section on the menu",m:"all",web:"thewestwood.ca"},
-{n:"Tom's House of Pizza",t:"Calgary",ll:[50.9006,-114.0948],k:"pizza",w:"Calgary pizza maker since 1963",m:"all",web:"tomshouseofpizza.com"}
+{n:"Tom's House of Pizza",t:"Calgary",ll:[50.9006,-114.0948],k:"pizza",w:"Calgary pizza maker since 1963",m:"all",web:"tomshouseofpizza.com"},
+{n:"Lee's Family Restaurant",t:"Calmar",ll:[53.2648,-113.80259],k:"family restaurant",w:"Chinese and Western food, served in town since 1996",m:"all",web:"facebook.com/profile.php?id=100057435138268"},
+{n:"The White Bull Cafe",t:"Drayton Valley",ll:[53.22277,-114.97766],k:"diner",w:"1950s-style diner serving breakfast, lunch and daily specials since 1956",m:"all",web:"thewhitebullcafe.com"},
+{n:"Prairie Whistle Food Co.",t:"Didsbury",ll:[51.66223,-114.13391],k:"family restaurant",w:"Approachable flavours with something familiar for everyone",m:"all",web:"prairiewhistlefoodco.ca"},
+{n:"York Restaurant",t:"Hanna",ll:[51.64362,-111.92819],k:"family restaurant",w:"Freshly made Chinese, Filipino and Western food",m:"all",web:"facebook.com/profile.php?id=61557893970795"}
 ];

@@ -121,5 +121,8 @@ window.EATS=[
 {n:"Antigoni's Pizza",t:"Turner",ll:[44.2345,-70.25687],k:"family restaurant",w:"Pizza to eat in, take out or have delivered",m:"all",web:"antigonispizza.com"},
 {n:"Boulangerie",t:"Kennebunk",ll:[43.38552,-70.53941],k:"bakery",w:"Village bakery with croissants and muffins and seats on a brick patio",m:"all",web:"aproperbakery.com"},
 {n:"Red Door Market & Deli",t:"Old Orchard Beach",ll:[43.51691,-70.37697],k:"family restaurant",w:"Sandwiches from a market and deli near the beach",m:"all",web:"reddoormarketanddeli.com"},
-{n:"Day's Store",t:"Belgrade Lakes",ll:[44.52916,-69.88854],k:"café",w:"Family-run lakeside store since 1958, with a deli and cafe",m:"6-9",web:"daysstore.com"}
+{n:"Day's Store",t:"Belgrade Lakes",ll:[44.52916,-69.88854],k:"café",w:"Family-run lakeside store since 1958, with a deli and cafe",m:"6-9",web:"daysstore.com"},
+{n:"Dolly's Restaurant",t:"Frenchville",ll:[47.35234,-68.36029],k:"diner",w:"Family diner serving homemade food",m:"all",web:"facebook.com/dollysrestaurant"},
+{n:"Unity House of Pizza",t:"Unity",ll:[44.61176,-69.33405],k:"pizza",w:"Pizza with homemade dough, to eat in or take out",m:"all",web:"facebook.com/profile.php?id=100050929641440"},
+{n:"Gorham House of Pizza",t:"Gorham",ll:[43.67939,-70.44307],k:"pizza",w:"Family restaurant serving pizza, calzones, subs and salads since 1981",m:"all",web:"ghop.me"}
 ];
