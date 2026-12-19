@@ -50,6 +50,9 @@ for (const dir of [".", "reddeer", "nnj"]) {
     return [a, b].every(s => /^(20\d\d-)?(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(s)) && a.length === b.length && a <= b; };
   const badCx = P.filter(p => p.cx && !(Array.isArray(p.cx) && p.cx.every(okCx)));
   if (badCx.length) fail(`${dir}/places.js: closed dates (cx) must be [from, to?, note?]: ` + badCx.map(p => p.n).join(", "));
+  /* lapsing text (xt): [[until "YYYY-MM-DD", field, exact text, replacement?], ...]; the text must really be in the field, so a reworded listing cannot leave a dead note */
+  const badXt = P.filter(p => p.xt && !(Array.isArray(p.xt) && p.xt.every(x => Array.isArray(x) && /^20\d\d-\d\d-\d\d$/.test(x[0]) && typeof p[x[1]] === "string" && x[2] && p[x[1]].includes(x[2]))));
+  if (badXt.length) fail(`${dir}/places.js: lapsing text (xt) must be [until, field, exact text in that field, replacement?]: ` + badXt.map(p => p.n).join(", "));
   try { const F = {}; new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F); ok(`${dir}: ${F.EATS.length} food spots`); }
   catch (e) { fail(`${dir}/eats.js: ` + e.message); }
 }

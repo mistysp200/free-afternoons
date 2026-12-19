@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KCyfHZmm7avWxt2oHzVDRGL7wrOtPxn0Atfx+6Phssw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Ubf1W2P2kVupEKEyFw3b8JyaFM4iOH/WmZ1051hVqtI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="d897cb5e0f">
 <title>Free Afternoons · North Jersey</title>
@@ -1236,9 +1236,9 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=d3c174f575"></script>
+<script src="places.js?v=ae77f65a05"></script>
 <script src="eats.js?v=06544cb468"></script>
-<script src="events.js?v=292f33b293"></script>
+<script src="events.js?v=9efedcfeb9"></script>
 <script src="towns.js?v=b47b8f18de"></script>
 <script>
 {
@@ -1274,6 +1274,8 @@ const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.3;
 const fmtMin=m=>m<60?m+" min":Math.floor(m/60)+" hr"+(m%60?" "+m%60+" min":"");
 const fmtTT=x=>fmtT(x.time)+(x.end?"–"+fmtT(x.end):"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
+/* dated text that lapses by itself (p.xt): [[until,field,find,replacement?],…]. After "until" (a date, shown through that day) the exact text "find" in that field is swapped for the replacement, or dropped. Use it for holiday hours, "next session Dec 18" and the like */
+{const T=ymd(new Date());PLACES.forEach(p=>{if(!p.xt)return;for(const[u,k,f,r]of p.xt)if(T>u&&typeof p[k]==="string"&&p[k].includes(f))p[k]=p[k].replace(f,r||"").replace(/\s+([.,;:])/g,"$1").replace(/\s{2,}/g," ").trim()})}
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
 const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(p.gone){PLACES.splice(i,1);continue}if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
 /* library passes (LPASS in places.js, from each library's own pass page): p.lp is the pass for a place; p.lends, on a listed library, the passes it lends */
@@ -1346,7 +1348,7 @@ let PLX=null;const lk=(t,self,ll)=>(PLX||(PLX=PLNK.make(PLACES.map(p=>[p.n,p.id,
 /* ---------- filter state ---------- */
 /* drive time: the slider and the map buttons share F.maxMin; ANYMIN (past 2 hr) means any distance */
 const ANYMIN=150,DMINS=[[30,"30 min"],[60,"1 hr"],[90,"1½ hr"],[120,"2 hr"],[ANYMIN,"Any"]];
-const DEF={q:"",day:"",tod:"all",eve:false,s:12,e:17,maxMin:60,cost:"any",setting:"any",topics:[],types:[],hs:false,deal:false,dog:false,pg:false,pyo:false,want:false,fav:false,prac:[],incCheck:true,showSeason:false,showClosed:false,sort:"suggested",map:false};
+const DEF={q:"",day:"",tod:"all",eve:false,s:12,e:17,maxMin:60,cost:"any",setting:"any",topics:[],types:[],hs:false,lt:false,deal:false,dog:false,pg:false,pyo:false,want:false,fav:false,prac:[],incCheck:true,showSeason:false,showClosed:false,sort:"suggested",map:false};
 /* filters reset every visit; only the sort order and map toggle are remembered */
 const SAVED=store.get("fa.filters.v2",{});
 let F=Object.assign({},DEF,{sort:typeof SAVED.sort==="string"?SAVED.sort:DEF.sort,map:!!SAVED.map});
@@ -1707,7 +1709,7 @@ const dogOK=p=>!!(p.dg&&(p.dg[0]==="yes"||p.dg[0]==="leash")),DOGT={yes:"Dogs we
 function passes(p,st,wide){
   if(F.eve&&!anyDay()&&st.k!=="open")return false;
   if(inXC()&&(!p.xc||XC&&p.xc!==XC))return false;
-  if(F.hs&&!p.fl.includes("hsprog"))return false;
+  if(F.hs&&!p.fl.includes("hsprog"))return false;if(F.lt&&LTON&&!LTP.has(p.n))return false;
   if(F.deal&&!hasDeal(p))return false;
   if(F.dog&&!dogOK(p))return false;
   /* Playgrounds: only ones open on the chosen day and time, even in a search (a school playground is closed on a school-day morning) */
@@ -1784,19 +1786,19 @@ function facets(){const all=STALL,cur=all.filter(r=>passes(r.p,r.st));
 /* on the Events tab only kind, homeschool, distance and search apply, so the sheet offers just those, counted in events on the chosen day */
 function evFacets(){const d=anyDay()?null:parseYmd(F.day),pool=EVENTS.filter(e=>!d||evOn(e,d));
   const n=(k,v)=>{const was=F[k];F[k]=v;const c=pool.filter(evMatch).length;F[k]=was;return c};
-  return{ty:t=>n("types",[t]),hs:()=>n("hs",true)}}
+  return{ty:t=>n("types",[t]),hs:()=>n("hs",true),lt:()=>n("lt",true)}}
 /* painted pictures on the filter chips (Microsoft Fluent Emoji, MIT; img/chips, 64px WebP), keyed by the chip value */
 const PICS=new Set(["ag","animals","art","arts","beach","bot","camp","civ","comp","deal","dog","early","eco","ela","eng","farm","fine","game","geo","geog","group","hist","historic","hlth","in","ind","lesson","library","libs","lit","marine","market","math","mest","museum","out","pe","perf","pg","phys","play","pyo","rec","sci","skate","soc","space","swim","trail","volunteer","want"]);
 const PIC=k=>PICS.has(k)?`<img class="cpic" src="/img/chips/${k}.webp" alt="" width="22" height="22" loading="lazy" decoding="async">`:"";
 /* every active filter, as a removable chip */
 function activeChips(){const a=[];
-  if(F.cost!=="any"&&VIEW!=="events")a.push(["cost",COST.find(c=>c[0]===F.cost)[1]]);if(F.eve&&!anyDay())a.push(["eve","Open evenings"]);if(F.hs)a.push(["hs","Homeschool programs"]);if(F.deal)a.push(["deal","Family deals",PIC("deal")]);if(F.dog)a.push(["dog","Dog-friendly",PIC("dog")]);if(F.want)a.push(["want","Want to go",PIC("want")]);if(F.fav)a.push(["fav","Favorites",FAVI+" "]);
+  if(F.cost!=="any"&&VIEW!=="events")a.push(["cost",COST.find(c=>c[0]===F.cost)[1]]);if(F.eve&&!anyDay())a.push(["eve","Open evenings"]);if(F.hs)a.push(["hs","Homeschool programs"]);if(F.lt&&LTON)a.push(["lt","Holiday lights"]);if(F.deal)a.push(["deal","Family deals",PIC("deal")]);if(F.dog)a.push(["dog","Dog-friendly",PIC("dog")]);if(F.want)a.push(["want","Want to go",PIC("want")]);if(F.fav)a.push(["fav","Favorites",FAVI+" "]);
   if(F.setting!=="any")a.push(["setting",SET.find(c=>c[0]===F.setting)[1],PIC(F.setting)]);
   F.topics.forEach(t=>a.push(["top:"+t,TOPN[t],PIC(t)]));F.types.forEach(t=>a.push(["type:"+t,tyName(t),PIC(t)]));F.prac.forEach(k=>a.push(["prac:"+k,PRAC[k]]));
   if(!F.incCheck)a.push(["inc","Listed hours only"]);if(F.showSeason)a.push(["season","Incl. out of season"]);
   if(F.q)a.push(["q","“"+F.q+"”"]);return a}
 function removeChip(k){const[a,b]=k.split(":");
-  if(a==="cost")F.cost="any";else if(a==="eve")F.eve=false;else if(a==="hs")F.hs=false;else if(a==="deal")F.deal=false;else if(a==="dog")F.dog=false;else if(a==="pg")F.pg=false;else if(a==="pyo")F.pyo=false;else if(a==="want")F.want=false;else if(a==="fav")F.fav=false;else if(a==="setting")F.setting="any";
+  if(a==="cost")F.cost="any";else if(a==="eve")F.eve=false;else if(a==="hs")F.hs=false;else if(a==="lt")F.lt=false;else if(a==="deal")F.deal=false;else if(a==="dog")F.dog=false;else if(a==="pg")F.pg=false;else if(a==="pyo")F.pyo=false;else if(a==="want")F.want=false;else if(a==="fav")F.fav=false;else if(a==="setting")F.setting="any";
   else if(a==="top")F.topics=F.topics.filter(x=>x!==b);else if(a==="type")F.types=F.types.filter(x=>x!==b);else if(a==="prac")F.prac=F.prac.filter(x=>x!==b);
   else if(a==="inc")F.incCheck=true;else if(a==="season")F.showSeason=false;else if(a==="q"){F.q="";$("#q").value=""}}
 function renderPlanner(){setTimes();
@@ -1819,11 +1821,11 @@ function renderSheet(){const s=$("#sheet");
   const foot=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">${VIEW==="events"?"Show "+($("#count").textContent||"events"):`Show ${nDrop()} place${nDrop()===1?"":"s"}`}</button></div>`;
   const kinds=cnt=>sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES).flatMap(e=>e[0]==="play"?[e,["pg","Playgrounds"]]:e[0]==="farm"&&PYN?[e,["pyo","Pick your own"]]:[e]),v=>F.types.includes(v),"type",cnt)}</div>`,FCOL.kind?nSel(F.types.length):"",true);
   if(VIEW==="events"){const E=evFacets(),n=E.hs();
-    s.innerHTML=foot+`<div class="sgrid">${F.hs||n?`<div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',n,"chip hsm")}</div></div>`:""}${kinds(E.ty)}</div>`;return}
+    s.innerHTML=foot+`<div class="sgrid">${F.hs||n||LTON?`<div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',n,"chip hsm")}${LTON?sb('data-ltf="1"',F.lt,SPK,"Holiday lights",E.lt(),"chip gm"):""}</div></div>`:""}${kinds(E.ty)}</div>`;return}
   s.innerHTML=foot+`
   <div class="sgrid">
     ${`<div class="fsec wide"><h3 id="fcostl">Price per child</h3><div class="row fcost" role="group" aria-labelledby="fcostl">${COST.filter(([v])=>v==="any"||F.cost===v||FC.cost(v)).map(([v,l])=>`<button type="button" class="chip" data-costf="${v}" aria-pressed="${F.cost===v}">${l}</button>`).join("")}</div></div>`}
-    <div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${anyDay()?"":`<button type="button" class="chip gm" data-evef="1" aria-pressed="${F.eve}">Open evenings</button>`}${setB}${HSLAST?"":hsB}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favorites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div></div>
+    <div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${anyDay()?"":`<button type="button" class="chip gm" data-evef="1" aria-pressed="${F.eve}">Open evenings</button>`}${setB}${HSLAST?"":hsB}${LTON?sb('data-ltf="1"',F.lt,SPK,"Holiday lights",FC.and(p=>LTP.has(p.n))):""}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favorites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div></div>
     ${kinds(FC.ty)}
     ${sec("topics","Educational Topics",(Object.keys(CORE_T).length>2?`<h4 class="fsub">School subjects</h4><div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}</div><h4 class="fsub">More topics</h4>`:"")+`<div class="row">${Object.keys(CORE_T).length>2?"":chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
     ${sec("prac","Amenities",`<div class="checks">${Object.entries(PRAC).filter(([k])=>F.prac.includes(k)||FC.and(p=>p.fl.includes(k))).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
@@ -1864,7 +1866,7 @@ function render(){setTimes();
     $("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   renderHints();
   /* 20 results, then Show more; any change to the search starts over, while a background refresh stays put. The map still shows every match. */
-  const psig=JSON.stringify([VIEW,XC,F.q,F.day,F.tod,F.s,F.e,F.eve,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
+  const psig=JSON.stringify([VIEW,XC,F.q,F.day,F.tod,F.s,F.e,F.eve,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.lt,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
   if(psig!==PAGESIG){PAGESIG=psig;LIMIT=PAGE_SIZE}
   renderPager(rows.length);
   $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favorites yet. Tap a saved <b>★</b> and choose Favorite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
@@ -2271,6 +2273,9 @@ const QEXM=(m=>QEX.map(x=>x.split(":")).filter(([,r])=>{if(!r)return true;const[
   const tick=()=>{if(!(VIEW!=="places"||document.hidden||qb.value||document.activeElement===qb)){qi=(qi+1)%(QEXM.length+1);qb.placeholder=qi?"Try \u201C"+QEXM[qi-1]+"\u201D":QPH}setTimeout(tick,qi?6000:20000)};setTimeout(tick,20000)}}
 const DOWS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],NTH=["","1st","2nd","3rd","4th"];
 const EVENTS=(window.EVENTS||[]).map((e,i)=>Object.assign({},e,{id:"e"+i,p:PLACES.find(q=>q.n===e.at)||null})).filter(e=>e.p&&e.p.ll);
+/* "Holiday lights" chip: events flagged lt:1 (light displays, zoo and garden lights, lantern walks). It shows only while one is still on and goes away by itself after LTEND */
+const LTEND="2027-01-03",LTNOW=ymd(new Date()),evLast=e=>e.d?e.d.reduce((a,b)=>a>b?a:b):e.until||"9999";
+const LTP=new Set(LTNOW<=LTEND?EVENTS.filter(e=>e.lt&&evLast(e)>=LTNOW).map(e=>e.p.n):[]),LTON=LTP.size>0;
 /* does event e happen on date d? r: "Thu" weekly, "Tue,Thu", "2Thu" nth weekday of the month, "-1Sat" last; d: explicit dates */
 function evOn(e,d){const y=ymd(d);if(e.from&&y<e.from)return false;if(e.until&&y>e.until)return false;if(e.skip&&e.skip.includes(y))return false;
   if(e.m&&e.m!=="all"&&!inRange(e.m,d.getMonth()+1))return false;if(e.d)return e.d.includes(y);if(!e.r)return false;
@@ -2291,7 +2296,7 @@ const evClock=e=>e.s?`<b>${fmtH(hNum(e.s))}</b>${e.e?`<span>to ${fmtH(hNum(e.e))
 const hNum=t=>{const[a,b]=t.split(":").map(Number);return a+(b||0)/60};
 /* games (pro and college teams) show only under the Games & sports chip, or when searched for by name */
 function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
-  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.types.length?!F.types.some(t=>tyIs(t,e.p)):e.p.ty==="game"&&!F.q)return false;return true}
+  if(!HOME.unset&&F.maxMin<ANYMIN&&e.p.min>F.maxMin)return false;if(F.hs&&!e.hs)return false;if(F.lt&&LTON&&!e.lt)return false;if(F.types.length?!F.types.some(t=>tyIs(t,e.p)):e.p.ty==="game"&&!F.q)return false;return true}
 /* plainly free events only: "Free", "Free admission", "Free; drop-in"; not "Free with admission", "Free for members", "Free before 5 pm" */
 const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone))/i.test(e.ct);
 function evCard(e,d){const p=e.p,fr=evFree(e);
@@ -3744,11 +3749,11 @@ $("#fromIn").addEventListener("blur",()=>setTimeout(closeFrom,120));
 
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-hs],[data-deal],[data-dogf],[data-pgf],[data-pyof],[data-favf],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-wantf],[data-evef],[data-costf],[data-rm],[data-clearall],[data-cleartopics]");
+  const el=e.target.closest("[data-hs],[data-ltf],[data-deal],[data-dogf],[data-pgf],[data-pyof],[data-favf],[data-day],[data-close],[data-set],[data-top],[data-type],[data-open],[data-plan],[data-place],[data-join],[data-dot],[data-hint],[data-cal],[data-calback],[data-findday],[data-tabbtn],[data-trip],[data-tripclose],[data-fin],[data-wantf],[data-evef],[data-costf],[data-rm],[data-clearall],[data-cleartopics]");
   if(!el){const cd=e.target.closest("article.card");if(cd&&!e.target.closest(".det,a,button,input,select,textarea,label")){openCard(cd.id);return}
     if(FOPEN&&!e.target.closest("#sheet,#fbar,.hero,#tour")){FOPEN=false;renderPlanner()}return}
   const d=el.dataset;
-  if(d.hs){F.hs=!F.hs;render()}
+  if(d.hs){F.hs=!F.hs;render()}if(d.ltf){F.lt=!F.lt;render()}
   else if(d.deal){F.deal=!F.deal;render()}
   else if(d.dogf){F.dog=!F.dog;render()}
   else if(d.evef){F.eve=!F.eve;render()}

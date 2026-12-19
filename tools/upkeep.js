@@ -37,10 +37,13 @@ for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"], ["No
 
   // places whose visible text names a date that has passed, e.g. "Dec 12", "Jan 4–8 2027", "fall 2026"
   const live = P.map((p, i) => ({ p, i })).filter(x => !x.p.same && !x.p.gone);
-  const past = [];
+  const past = [], tidy = [];
   const y0 = +today.slice(0, 4);
   for (const { p, i } of live) {
-    const txt = [p.hs, p.ct, p.hsp].filter(Boolean).join(" ");
+    /* text that a lapsing note (p.xt) already hides is not flagged; fields are joined with " | " so a date never runs into the next field */
+    const T = { hs: p.hs, ct: p.ct, hsp: p.hsp }; for (const [u, k, f] of p.xt || []) if (today > u && T[k]) T[k] = T[k].replace(f, "");
+    const txt = [T.hs, T.ct, T.hsp].filter(Boolean).join(" | ");
+    const lapsed = (p.xt || []).filter(x => today > x[0]).length; if (lapsed) tidy.push("  - " + p.n + " (p" + i + "): " + lapsed + " lapsed note(s) in xt, safe to delete from the data");
     /* every dated mention with a year; a range ("Nov 13, 2026 – Feb 12, 2027", "Dec 4–20, 2026") counts by its end.
        A place is flagged only when its latest date has passed, so a range still running isn't a false alarm. */
     const M = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\\.?";
@@ -51,10 +54,13 @@ for (const [label, dir] of [["Maine", "."], ["Central Alberta", "reddeer"], ["No
       const end = d2 ? new Date(y, MON[(m2 || m1).toLowerCase()], +d2) : new Date(y, MON[m1.toLowerCase()], +d1);
       const ymd = end.toLocaleDateString("en-CA"); if (!latest || ymd > latest) { latest = ymd; shown = m[0].trim(); }
     }
+    /* "closed Dec 14, 2026 to February 2027": a month and year with no day counts to the end of that month */
+    for (const m of txt.matchAll(new RegExp("\\b" + M + ",?\\s+(20\\d\\d)\\b", "g"))) { const e = new Date(+m[2], MON[m[1].toLowerCase()] + 1, 0).toLocaleDateString("en-CA"); if (!latest || e > latest) { latest = e; shown = m[0].trim(); } }
     if (latest && latest < today && !p.hy) past.push(`  - ${p.n} (p${i}): "${shown}"`);
     if (/\b(spring|summer|fall|autumn|winter)\s+(20\d\d)\b/i.test(txt)) { const yy = +RegExp.$2; if (yy < y0) past.push(`  - ${p.n} (p${i}): "${RegExp.lastMatch}"`); }
   }
   if (past.length) console.log(`\nPlaces naming a date that has passed: recheck these (${past.length}):\n` + past.join("\n"));
+  if (tidy.length) console.log("\nLapsed dated-text notes (xt), tidy when convenient (" + tidy.length + "):\n" + tidy.join("\n"));
   const oldP = live.filter(x => !x.p.checked || x.p.checked < old6);
   if (oldP.length) console.log(`\nPlaces not checked in 6+ months: ${oldP.length} (the monthly review works through these)`);
 

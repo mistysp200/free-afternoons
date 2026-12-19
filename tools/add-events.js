@@ -4,7 +4,7 @@ const fs=require('fs');const [F,PF,...J]=process.argv.slice(2);
 const P=new Function(fs.readFileSync(PF,'utf8')+';return PLACES')().filter(p=>!p.same&&!p.gone);
 const names=new Set(P.map(p=>p.n));
 let src=fs.readFileSync(F,'utf8');const W={};new Function('window',src)(W);const key=e=>e.n+'|'+e.at+'|'+(e.r||(e.d||[]).join(','));const have=new Set(W.EVENTS.map(key));
-const order=['n','at','r','d','s','e','ad','from','until','skip','m','ag','ct','hs','reg','ed','web','src','checked'];
+const order=['n','at','r','d','s','e','ad','from','until','skip','m','ag','ct','hs','lt','reg','ed','web','src','checked'];
 const fmt=o=>'{'+order.filter(k=>o[k]!==undefined&&o[k]!==''&&o[k]!==null&&!(Array.isArray(o[k])&&!o[k].length&&k!=='src')).map(k=>k+':'+JSON.stringify(o[k])).join(',')+'}';
 const bad=[],add=[];
 for(const f of J)for(const e of JSON.parse(fs.readFileSync(f,'utf8'))){
