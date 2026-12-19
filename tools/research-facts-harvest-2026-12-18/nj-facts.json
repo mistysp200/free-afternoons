@@ -2161,16 +2161,33 @@
   "n": "DreamWorks Water Park at American Dream",
   "t": "East Rutherford",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some leatherback turtles swim more than 10,000 miles in a year, commuting between their beaches and their dinner.",
     "https://www.fisheries.noaa.gov/species/leatherback-turtle"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-08"
+  "facts": [
+   [
+    "DreamWorks Water Park is the largest indoor water park in North America, with more than 40 water slides under one roof.",
+    "https://www.visithudson.org/things-to-do/attractions/dreamworks-water-park/"
+   ],
+   [
+    "The wave pool here covers 1.5 acres, billed as the biggest indoor wave pool in the world.",
+    "https://www.visithudson.org/things-to-do/attractions/dreamworks-water-park/"
+   ],
+   [
+    "The Jungle Jammer slide starts riders in trapdoor capsules 14 stories up, the tallest of their kind in the world.",
+    "https://www.visithudson.org/things-to-do/attractions/dreamworks-water-park/"
+   ],
+   [
+    "The park is split into DreamWorks worlds. The Shrek area has a giant bucket that tips over and drenches everyone underneath.",
+    "https://www.visithudson.org/things-to-do/attractions/dreamworks-water-park/"
+   ]
+  ],
+  "note": "Hudson County tourism page; own venue page is metadata only",
+  "batch": "nj-r1"
  },
  {
   "i": 122,
@@ -2289,22 +2306,39 @@
   "n": "The Connection Recreational Swim",
   "t": "Summit",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some humpback whales swim from Alaska to Hawaii, about 3,000 miles, in as few as 28 days.",
     "https://www.fisheries.noaa.gov/species/humpback-whale"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-08"
+  "facts": [
+   [
+    "The Connection started life as the YWCA of Summit in 1922. It left the national YWCA in 1998 and took a new name.",
+    "https://www.theconnectionnj.org/history/"
+   ],
+   [
+    "The first YWCA here was in a white house on this same property, until a fire destroyed it. The oldest part of today's building dates to the 1940s.",
+    "https://www.theconnectionnj.org/history/"
+   ],
+   [
+    "The pool and locker rooms were added in 1967, and swim lessons for every age and ability followed in the 1970s.",
+    "https://www.theconnectionnj.org/history/"
+   ],
+   [
+    "After World War II, The Connection began teaching English to people who had lost their homes in the war.",
+    "https://www.theconnectionnj.org/history/"
+   ]
+  ],
+  "note": "own Our History page",
+  "batch": "nj-r1"
  },
  {
   "i": 150,
   "n": "Kinnelon Public Library",
   "t": "Kinnelon",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -2313,14 +2347,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site About page has no history; searches not run)",
-  "batch": "nj-09"
+  "note": "own home and About pages have no history; library sideways fact kept",
+  "batch": "nj-r1"
  },
  {
   "i": 151,
   "n": "Butler Public Library",
   "t": "Butler",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -2329,14 +2363,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site About page (only 'Established 1928') has no history; searches not run)",
-  "batch": "nj-09"
+  "note": "own site: only 'established 1928'; flat",
+  "batch": "nj-r1"
  },
  {
   "i": 152,
   "n": "Riverdale Public Library",
   "t": "Riverdale",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -2345,8 +2379,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site About + Mission pages has no history; searches not run)",
-  "batch": "nj-09"
+  "note": "own About page: only 'over 70 years'",
+  "batch": "nj-r1"
  },
  {
   "i": 153,
@@ -2426,7 +2460,7 @@
   "i": 155,
   "n": "Lincoln Park Public Library",
   "t": "Lincoln Park",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -2435,14 +2469,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site About page has no history; searches not run)",
-  "batch": "nj-09"
+  "note": "own About page: address and 2023 renovation only",
+  "batch": "nj-r1"
  },
  {
   "i": 156,
   "n": "Wayne Public Library",
   "t": "Wayne",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -2451,14 +2485,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site About page has no history; searches not run)",
-  "batch": "nj-09"
+  "note": "own site: only founding date July 24, 1923; flat",
+  "batch": "nj-r1"
  },
  {
   "i": 157,
   "n": "West Milford Township Library",
   "t": "West Milford",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -2467,8 +2501,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site About page has no history; searches not run)",
-  "batch": "nj-09"
+  "note": "own site has no history",
+  "batch": "nj-r1"
  },
  {
   "i": 158,
@@ -2504,16 +2538,37 @@
   "n": "Rockaway Township Free Public Library",
   "t": "Rockaway",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The International Space Station has more room inside than a six-bedroom house, plus a gym and a big bay window.",
     "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site About page has no history; searches not run)",
-  "batch": "nj-09"
+  "facts": [
+   [
+    "The library got its start in 1954 in the cloakrooms of the Marcella Community Club, and a second little station soon opened at the White Meadow Lake Clubhouse.",
+    "https://www.rtlibrary.org/about/local-info/library-history/"
+   ],
+   [
+    "When the township made the library official in 1968, it had about 8,700 books and roughly 500 card holders.",
+    "https://www.rtlibrary.org/about/local-info/library-history/"
+   ],
+   [
+    "The Hibernia Branch lives in a Carpenter Gothic church built on donated land in 1868 and 1869. The local Lions Club bought it in 1969 so it could hold books instead.",
+    "https://www.morriscountynj.gov/files/sharedassets/public/v/4/departments/planning-amp-preservation-historic/funded-sites/rockaway-township-hibernia-library.pdf"
+   ],
+   [
+    "The old Hibernia church building is considered eligible for the National Register of Historic Places, and its restoration plans even cover its tin ceiling.",
+    "https://www.morriscountynj.gov/files/sharedassets/public/v/4/departments/planning-amp-preservation-historic/funded-sites/rockaway-township-hibernia-library.pdf"
+   ],
+   [
+    "The main library on Mount Hope Road opened in May 1981. Before that, books were spread across a school, a church and a lake clubhouse.",
+    "https://www.rtlibrary.org/about/local-info/library-history/"
+   ]
+  ],
+  "note": "rtlibrary.org library-history page; Morris County preservation PDF for Hibernia church (left denomination out: sources disagree)",
+  "batch": "nj-r2"
  },
  {
   "i": 160,
@@ -2590,16 +2645,33 @@
   "n": "Ridgewood Public Library",
   "t": "Ridgewood",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "As a teenager, the T. rex called Sue could gain as much as 4.5 pounds a day.",
     "https://www.fieldmuseum.org/blog/sue-t-rex"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site About page has no history; searches not run)",
-  "batch": "nj-09"
+  "facts": [
+   [
+    "Ridgewood's first library was started in 1897 by the Village Improvement Association, using donated books in rented rooms.",
+    "https://preservationnj.org/10-most/george-l-pease-memorial-library/"
+   ],
+   [
+    "Gertrude Pease left money to build the village library in memory of her father, George L. Pease, on the condition it stay a library forever.",
+    "https://preservationnj.org/10-most/george-l-pease-memorial-library/"
+   ],
+   [
+    "The George L. Pease Memorial Library opened on December 28, 1923, which makes the library's public service in Ridgewood more than a century old.",
+    "https://patch.com/new-jersey/ridgewood/ridgewood-library-celebrating-100-years-unique-events"
+   ],
+   [
+    "The old Pease library building, in Italian Renaissance style, served as the main library until 1962. Today most of the rent from it still flows back to the library that replaced it.",
+    "https://preservationnj.org/10-most/george-l-pease-memorial-library/"
+   ]
+  ],
+  "note": "Preservation NJ Pease Memorial page; Patch centennial article",
+  "batch": "nj-r2"
  },
  {
   "i": 163,
@@ -2684,16 +2756,37 @@
   "n": "Montclair Public Library",
   "t": "Montclair",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Getting one T. rex skeleton ready for display took 12 museum experts more than 30,000 hours.",
     "https://www.fieldmuseum.org/blog/sue-t-rex"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site children page menu has no history; searches not run)",
-  "batch": "nj-09"
+  "facts": [
+   [
+    "The Bellevue Avenue Branch opened in 1914, built with a $40,000 gift from Andrew Carnegie.",
+    "https://montclairlibrary.org/?p=17624"
+   ],
+   [
+    "The Bellevue Avenue Branch was designed by architect F.A. Nelson in brick and limestone, with tall arched windows and much of its original woodwork still inside.",
+    "https://montclairlibrary.org/?p=17624"
+   ],
+   [
+    "The library looks after a land deed from 1752 in which Azariah Crane gave land running to the top of the mountain to his son, for love, goodwill and ten shillings.",
+    "https://montclairlibrary.org/services/local-history/deed/"
+   ],
+   [
+    "The library is one of six partners in the Montclair Community Time Capsule, which gets sealed in 2026 and opened again in 2076.",
+    "https://montclairlibrary.org/services/local-history/"
+   ],
+   [
+    "The local history room holds The Montclair Times on microfilm going back to 1877, plus more than 13,000 digitized pictures of the town.",
+    "https://montclairlibrary.org/services/local-history/"
+   ]
+  ],
+  "note": "Montclair library pages: Carnegie article, local history, 1752 deed",
+  "batch": "nj-r2"
  },
  {
   "i": 166,
@@ -2729,8 +2822,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-09"
+  "note": "none: own site has no history page; 2 searches found only an undated photo record",
+  "batch": "nj-r2"
  },
  {
   "i": 168,
@@ -2745,40 +2838,82 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site museum-pass page menu has no history; searches not run)",
-  "batch": "nj-09"
+  "note": "none: About page has no history; searches found only photo captions (1978 Denville Memorial Library) too thin for a fact",
+  "batch": "nj-r2"
  },
  {
   "i": 169,
   "n": "Morristown & Morris Township Library",
   "t": "Morristown",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A coast redwood's roots go down only about 10 to 13 feet, then spread far out to the sides.",
     "https://www.nps.gov/redw/learn/nature/about-the-trees.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-09"
+  "facts": [
+   [
+    "Morristown's first lending library started in 1792 with 97 members sharing just 96 books.",
+    "https://mmtlibrary.org/about-us/"
+   ],
+   [
+    "A 1914 fire destroyed the old library on South Street and nearly everything in it. Retired textile merchant Grinnell Willis then offered to pay for a new fireproof building.",
+    "https://mmtlibrary.org/about-us/"
+   ],
+   [
+    "The big golden eagle in the Reference Room tower came from the Morristown Armory. The armory burned in 1920, but the eagle came through without a scratch.",
+    "https://mmtlibrary.org/about-us/"
+   ],
+   [
+    "The balcony railing has 25 brass panels by metalworker Samuel Yellin listing local World War I veterans, and his fire screen hides a W for Grinnell Willis on the fork handle.",
+    "https://mmtlibrary.org/about-us/"
+   ],
+   [
+    "The Circulation Room windows were made in 1930 for the children's room and show scenes from Hiawatha, Roland and King Arthur.",
+    "https://mmtlibrary.org/about-us/"
+   ],
+   [
+    "The media center displays an original Thomas Nast painting, Swinging Round the Circle, from a caricature show that toured the country in 1867.",
+    "https://mmtlibrary.org/about-us/"
+   ]
+  ],
+  "note": "mmtlibrary.org About Us history and architecture sections",
+  "batch": "nj-r2"
  },
  {
   "i": 170,
   "n": "Parsippany-Troy Hills Public Library",
   "t": "Parsippany",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Voyager 1 is humanity's farthest-flying spacecraft, so far off that its light-speed radio signals take about a day to cross the distance.",
     "https://science.nasa.gov/mission/voyager/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-09"
+  "facts": [
+   [
+    "The Mount Tabor branch began in 1873 as an eight-sided open-air prayer pavilion with canvas sides. It was walled in to become a library in 1901.",
+    "https://mounttabornj.org/tour-stop/site-5-mount-tabor-library/"
+   ],
+   [
+    "In 1877 the Mount Tabor pavilion was said to hold 300 people comfortably, though it usually squeezed in about 400.",
+    "https://mounttabornj.org/tour-stop/site-5-mount-tabor-library/"
+   ],
+   [
+    "Mount Tabor's library started as a private lending shelf in a drugstore. Over about 50 years it grew from a few hundred books to more than 5,500.",
+    "https://mounttabornj.org/tour-stop/site-5-mount-tabor-library/"
+   ],
+   [
+    "The Mount Tabor branch is the smallest of Parsippany's three libraries, and its four-columned front porch dates from 1901.",
+    "https://mounttabornj.org/tour-stop/site-5-mount-tabor-library/"
+   ]
+  ],
+  "note": "Mount Tabor Historical Society tour stop (branch of this library); donor name left out, page is inconsistent",
+  "batch": "nj-r2"
  },
  {
   "i": 171,
@@ -2793,24 +2928,41 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-09"
+  "note": "none: own site has no library history (archives page is about the area); 1 search found nothing",
+  "batch": "nj-r2"
  },
  {
   "i": 172,
   "n": "Oakland Public Library",
   "t": "Oakland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Even identical twins, who share the same DNA, have different fingerprints.",
     "https://medlineplus.gov/genetics/understanding/traits/fingerprints/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-09"
+  "facts": [
+   [
+    "The library's original building was Oakland's town hall, finished in 1936 and designed to echo the nearby Ponds Reformed Church.",
+    "https://www.washingtontimes.com/news/2018/feb/11/local-library-returns-after-19-year-renovation-pro/"
+   ],
+   [
+    "Before 1962, the library lived in the borough firehouse. It then moved onto the main floor of the old town hall.",
+    "https://www.washingtontimes.com/news/2018/feb/11/local-library-returns-after-19-year-renovation-pro/"
+   ],
+   [
+    "A New Deal-era mural by Russian-born artist Giorgi Manuilov in the old building shows Dutch businessmen buying 5,000 acres from the Minsi people.",
+    "https://www.washingtontimes.com/news/2018/feb/11/local-library-returns-after-19-year-renovation-pro/"
+   ],
+   [
+    "The renovation of the old library took more than 19 years and six directors before it reopened in 2018. Its bookshelves roll back to make room for seats in front of a stage.",
+    "https://www.washingtontimes.com/news/2018/feb/11/local-library-returns-after-19-year-renovation-pro/"
+   ]
+  ],
+  "note": "AP story via Washington Times, Feb 2018",
+  "batch": "nj-r2"
  },
  {
   "i": 173,
@@ -2978,6 +3130,35 @@
   "batch": "nj-03"
  },
  {
+  "i": 181,
+  "n": "Mountain Creek Resort",
+  "t": "Vernon",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Bonobos, close cousins of ours, laugh when they tickle each other or play together.",
+    "https://animals.sandiegozoo.org/animals/bonobo"
+   ]
+  ],
+  "facts": [
+   [
+    "Seven lakes up on the mountaintop feed Mountain Creek's snowmaking, and gravity does much of the work of moving the water downhill.",
+    "https://mountaincreek.com/snowmaking-announcement2024/"
+   ],
+   [
+    "The resort has more than 1,000 snowmaking machines. On a perfect cold night they can make enough snow in a day to cover 80 acres of trail.",
+    "https://mountaincreek.com/snowmaking-announcement2024/"
+   ],
+   [
+    "Snow guns on Vernon Peak can now be switched on and aimed from an app.",
+    "https://mountaincreek.com/snowmaking-announcement2024/"
+   ]
+  ],
+  "note": "mountaincreek.com snowmaking announcement; history pages found only on forums/letters, skipped",
+  "batch": "nj-11"
+ },
+ {
   "i": 182,
   "n": "Alstede Farms",
   "t": "Chester",
@@ -3005,6 +3186,43 @@
   ],
   "note": "Alstede Farms about page; founder not named (living)",
   "batch": "nj-06"
+ },
+ {
+  "i": 183,
+  "n": "Bergen County Zoo",
+  "t": "Paramus",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The giant anteater, one of the animals here, has a 2-foot tongue that it can flick in and out up to 150 times a minute.",
+    "https://nationalzoo.si.edu/animals/giant-anteater"
+   ]
+  ],
+  "facts": [
+   [
+    "An Andean condor chick that hatched at this zoo was later released into the Andes Mountains of Colombia.",
+    "https://bergencountynj.gov/?p=22278"
+   ],
+   [
+    "The zoo helps pay for radio transmitters and satellite tracking so researchers can follow condors once they are back in the wild.",
+    "https://bergencountynj.gov/?p=22278"
+   ],
+   [
+    "Plans for the condors' bigger home center on a 30-foot tree for perching and gliding, plus a structure that makes rising warm air to coax the birds into soaring.",
+    "https://bergencountynj.gov/?p=22278"
+   ],
+   [
+    "The zoo's residents run from a red wolf and a mountain lion to a Caribbean giant cockroach.",
+    "https://bergencountynj.gov/?p=1168"
+   ],
+   [
+    "When Bergen County asked residents what best represents the county, the zoo and Van Saun Park came in second.",
+    "https://archive.sebs.rutgers.edu/wp-content/uploads/9-8-BC-Zoological-Gardens.pdf"
+   ]
+  ],
+  "note": "county zoo pages (condor exhibit, Our Animals) and county Parks Master Plan appendix",
+  "batch": "nj-11"
  },
  {
   "i": 184,
@@ -3048,16 +3266,29 @@
   "n": "Great Wolf Lodge Poconos",
   "t": "Scotrun",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Gray wolves come in far more than gray: their coats can be almost pure white, cinnamon-brown, coal black, or anything between.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Gray-Wolf"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-08"
+  "facts": [
+   [
+    "The indoor water park here covers 120,000 square feet, and the water is kept at 84 degrees all year.",
+    "https://www.greatwolf.com/poconos/water-park"
+   ],
+   [
+    "Coyote Cannon, one of the lodge's slides, has a 40-foot drop.",
+    "https://www.greatwolf.com/poconos/water-park"
+   ],
+   [
+    "Mountain Edge Raceway lets riders race each other on mats, toboggan style.",
+    "https://www.greatwolf.com/poconos/water-park"
+   ]
+  ],
+  "note": "own water park page; no history found there",
+  "batch": "nj-r1"
  },
  {
   "i": 186,
@@ -3505,6 +3736,35 @@
   "batch": "nj-07"
  },
  {
+  "i": 253,
+  "n": "Mount Peter Ski Area",
+  "t": "Warwick",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "French writer Montaigne wondered, when he played with his cat, whether the cat was really playing with him.",
+    "https://www.museumofplay.org/blog/of-practical-jokes-and-silliness/"
+   ]
+  ],
+  "facts": [
+   [
+    "Mount Peter is the oldest ski area still running in New York State. It has been a winter spot since 1936.",
+    "https://mtpeter.com/mountain-info/"
+   ],
+   [
+    "Mount Peter is one of only a few family-run ski areas left in America.",
+    "https://mtpeter.com/mountain-info/"
+   ],
+   [
+    "The tubing run here stretches 600 feet, and riders ride a 500-foot moving carpet back to the top.",
+    "https://mtpeter.com/mountain-info/"
+   ]
+  ],
+  "note": "mtpeter.com mountain-info",
+  "batch": "nj-11"
+ },
+ {
   "i": 254,
   "n": "Franklin Mineral Museum",
   "t": "Franklin",
@@ -3536,6 +3796,22 @@
   ],
   "note": "Sussex County zinc mines page; museum's own history pages failed to load",
   "batch": "nj-01"
+ },
+ {
+  "i": 255,
+  "n": "Play Away",
+  "t": "Hackettstown",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "More than two billion of Fisher-Price's tiny Little People have been sold.",
+    "https://www.museumofplay.org/toys/fisher-price-little-people/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: play space, own site has no story beyond features",
+  "batch": "nj-11"
  },
  {
   "i": 259,
@@ -3600,48 +3876,83 @@
   "n": "Hillsborough Library (Somerset County Library System)",
   "t": "Hillsborough",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A bat star has an eyespot at the tip of every arm, to sense light.",
     "https://www.montereybayaquarium.org/animals/animals-a-to-z/bat-star"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "Hillsborough's library started in 1966 in a small one-story building on Route 206 that held the whole operation.",
+    "https://archive.centraljersey.com/?p=712051"
+   ],
+   [
+    "The library joined the Somerset County system in 1975, set up to serve Hillsborough, Millstone and part of Montgomery Township.",
+    "https://archive.centraljersey.com/?p=712051"
+   ],
+   [
+    "The library sits inside Hillsborough's municipal building, and a 2005 expansion added about 9,000 square feet of library space.",
+    "https://archive.centraljersey.com/?p=712051"
+   ],
+   [
+    "After Superstorm Sandy, the library filled to capacity with neighbors charging phones, checking storm news and letting kids play, while staff showed a movie in the program room.",
+    "https://archive.centraljersey.com/?p=712051"
+   ]
+  ],
+  "note": "Central Jersey archive 2016 50th-anniversary article",
+  "batch": "nj-r2"
  },
  {
   "i": 262,
   "n": "Manville Library (Somerset County Library System)",
   "t": "Manville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Some so-called eel-skin wallets are really made from hagfish.",
     "https://www.montereybayaquarium.org/animals/animals-a-to-z/pacific-hagfish"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "A county historic marker on the library grounds tells how two Pennsylvania brigades camped nearby during the army's winter at Middlebrook in 1778 and 1779.",
+    "https://patch.com/new-jersey/bridgewater/historical-marker-unveiled-manville-public-library"
+   ],
+   [
+    "George Washington's quartermaster general gave the Pennsylvania troops the best campsites left on the south side of the Raritan River, as the library's marker tells it.",
+    "https://patch.com/new-jersey/bridgewater/historical-marker-unveiled-manville-public-library"
+   ],
+   [
+    "Manville's borough library became a branch of the Somerset County system on July 1, 2012, while the borough kept owning the building.",
+    "https://archive.centraljersey.com/?p=535917"
+   ]
+  ],
+  "note": "Patch on the library's historic marker; Central Jersey archive on joining the county system",
+  "batch": "nj-r2"
  },
  {
   "i": 263,
   "n": "North Plainfield Memorial Library (Somerset County Library System)",
   "t": "North Plainfield",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Bat rays flap their wide fins in the sand to uncover clams, digging pits up to 13 feet long.",
     "https://www.montereybayaquarium.org/animals/animals-a-to-z/bat-ray"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "A World War II memorial on the library grounds, put up in 1998, honors every North Plainfield man and woman who served from 1941 to 1945.",
+    "https://www.hmdb.org/m.asp?m=77048"
+   ]
+  ],
+  "note": "hmdb marker transcription (on library property); no library history found on borough or SCLSNJ pages",
+  "batch": "nj-r2"
  },
  {
   "i": 264,
@@ -3673,80 +3984,149 @@
   "n": "Warren Township Library (Somerset County Library System)",
   "t": "Warren",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A cheetah can go from standing still to 45 miles an hour in just 2.5 seconds.",
     "https://nationalzoo.si.edu/animals/cheetah"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "Warren's library began in 1945 as one small bookcase in a hallway at Central School.",
+    "https://friendsofwarrenlibrary.blogspot.com/2015/09/historic-articles-detail-warren.html"
+   ],
+   [
+    "Ground was broken in November 1993 for a new library in the township's municipal complex, after a public vote and local fundraising to furnish it.",
+    "https://friendsofwarrenlibrary.blogspot.com/2015/09/historic-articles-detail-warren.html"
+   ],
+   [
+    "The current Warren Township branch marked 30 years since its opening with a party in April 2025.",
+    "https://sclsnj.org/programs-and-events/19019"
+   ]
+  ],
+  "note": "Friends of Warren Library blog (historic articles); SCLSNJ 30th anniversary event",
+  "batch": "nj-r2"
  },
  {
   "i": 266,
   "n": "Watchung Library (Somerset County Library System)",
   "t": "Watchung",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Each cheetah's spots and tail rings are one of a kind, like your fingerprints.",
     "https://nationalzoo.si.edu/animals/cheetah"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "Since 1975 the Watchung library has lived in the former Harlan Pratt house, a home built in the 1940s.",
+    "https://libraryjournal.com/story/watchung-nj-borough-council-votes-close-library"
+   ],
+   [
+    "The library's house on Stirling Road sits between two lakes, Watchung Lake and Best Lake.",
+    "https://libraryjournal.com/story/watchung-nj-borough-council-votes-close-library"
+   ],
+   [
+    "While the old house is being renovated, the branch runs out of a former furniture store just up Stirling Road.",
+    "https://watchungnj.gov/boards/library"
+   ]
+  ],
+  "note": "Library Journal 2018 story; Watchung borough library page",
+  "batch": "nj-r2"
  },
  {
   "i": 267,
   "n": "Clarence Dillon Public Library",
   "t": "Bedminster",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A kiwi's egg is enormous for a mother her size: about 15 percent of her own body weight. An ostrich's is only about 2 percent.",
     "https://nationalzoo.si.edu/animals/north-island-brown-kiwi"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "A 1976 bicentennial quilt showing Revolutionary War scenes from the Somerset Hills hangs in the library. Eighteen local women stitched it to raise money for the library.",
+    "https://somersethillshistoricalsociety.org/?p=7351"
+   ],
+   [
+    "The library was called the Crossroads Public Library until 1979, when it took the Dillon name after the Clarence and Anne Dillon Dunwalke Trust paid off its mortgage.",
+    "https://somersethillshistoricalsociety.org/?p=7351"
+   ]
+  ],
+  "note": "Historical Society of the Somerset Hills post on the library's quilt; own site has no history",
+  "batch": "nj-r2"
  },
  {
   "i": 268,
   "n": "Bernards Township Library",
   "t": "Basking Ridge",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Black-footed ferret babies weigh less than half an ounce when they are born.",
     "https://nationalzoo.si.edu/animals/black-footed-ferret"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The Basking Ridge Library Association was organized on July 8, 1889, and in 1898 it handed its 450 books to a brand-new free public library.",
+    "https://somersethillshistoricalsociety.org/?p=5136"
+   ],
+   [
+    "From 1893 to 1898 the library sat in the Barkalow House on South Finley Avenue, with sisters Mary and Elizabeth Barkalow as its librarians.",
+    "https://somersethillshistoricalsociety.org/?p=5136"
+   ],
+   [
+    "In 1907 the library was in the Ira Pruden house, where a bowling alley in the basement brought in money to pay the library's bills.",
+    "https://somersethillshistoricalsociety.org/?p=5136"
+   ],
+   [
+    "By 1907 the little Basking Ridge library had nearly 2,000 books and lent out almost 3,000 a year. It moved again in 1909, to the corner of North Finley and West Oak.",
+    "https://somersethillshistoricalsociety.org/?p=5136"
+   ]
+  ],
+  "note": "Historical Society of the Somerset Hills post with 1907 state report",
+  "batch": "nj-r2"
  },
  {
   "i": 269,
   "n": "Bernardsville Public Library",
   "t": "Bernardsville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One leg bone of the giant dinosaur Patagotitan was over 6 feet long, taller than most people.",
     "https://www.nhm.ac.uk/discover/what-is-the-biggest-dinosaur.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The library first opened on October 2, 1903, inside the old John Parker Tavern on Morristown Road, and the tavern's rooms became its reading rooms.",
+    "https://npgallery.nps.gov/GetAsset/5b767eaf-f903-417c-b65a-413b2186d1c2"
+   ],
+   [
+    "Two local women raised $12,000 in 1902 to buy and fix up the tavern for books, with enough left over for a fireproof stack room.",
+    "https://npgallery.nps.gov/GetAsset/5b767eaf-f903-417c-b65a-413b2186d1c2"
+   ],
+   [
+    "After nearly a century in the old tavern, the library moved to its new building on Anderson Hill Road in 2000.",
+    "https://mrlocalhistory.org/?p=57804"
+   ],
+   [
+    "The Local History Room keeps bound copies of the Bernardsville News back to 1932, along with old medicine bottles and crockery that turned up in local attics.",
+    "https://bernardsvillelibrary.org/local/"
+   ]
+  ],
+  "note": "NRHP nomination for John Parker Tavern (Bernardsville Library); Mr. Local History; library Local History page",
+  "batch": "nj-r2"
  },
  {
   "i": 270,
@@ -3761,136 +4141,256 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "note": "none: own site pages have no history (only a named Historical Room); 1 search found only Wikipedia/directories",
+  "batch": "nj-r2"
  },
  {
   "i": 271,
   "n": "Raritan Public Library",
   "t": "Raritan",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Rosetta spacecraft landed on a comet carrying a little disk of information about human languages.",
     "https://www.rosettaproject.org/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The library lives in the General John Frelinghuysen House. Its oldest part, a wooden wing from the early 1700s, once did duty as a tavern, a town meeting hall and a jail.",
+    "https://raritanlibrary.org/about/library-history/"
+   ],
+   [
+    "The house's first brick story can be dated by its glazed bricks from Holland, a favorite of wealthy builders between 1740 and 1780.",
+    "https://raritanlibrary.org/about/library-history/"
+   ],
+   [
+    "The four columns on the 1850 front porch were meant to stand for Equality, Liberty, Freedom and Law.",
+    "https://raritanlibrary.org/about/library-history/"
+   ],
+   [
+    "General John Frelinghuysen inherited the house in 1804 and added a second brick story in 1810, giving it the Federal look it has today.",
+    "https://raritanlibrary.org/about/library-history/"
+   ],
+   [
+    "Former Congressman Peter H.B. Frelinghuysen bought the family's old house for $30,000 in 1970 and gave it to Raritan to use as a library and museum.",
+    "https://raritanlibrary.org/about/library-history/"
+   ]
+  ],
+  "note": "raritanlibrary.org Library History page",
+  "batch": "nj-r2"
  },
  {
   "i": 272,
   "n": "Warren County Library, Catherine Dickson Hofman Branch",
   "t": "Blairstown",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A robot named Elektro wowed crowds at the 1939 World's Fair, moving to voice commands and cracking recorded jokes.",
     "https://www.computerhistory.org/timeline/ai-robotics/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "Blairstown's library began as one of the county bookmobile's stops in the 1930s and grew into a full library of its own.",
+    "https://warrenlib.com/node/2816"
+   ],
+   [
+    "The Blairstown Library was renamed the Catherine Dickson Hofman Library in 1970, and it opened as a county branch in its new home in January 1995.",
+    "https://warrenlib.com/node/2816"
+   ],
+   [
+    "The branch sits in a designated Appalachian Trail Community, and its walls are covered with custom murals of the area's landscape.",
+    "https://warrenlib.com/cdh"
+   ]
+  ],
+  "note": "Warren County Library history page; branch page",
+  "batch": "nj-r2"
  },
  {
   "i": 273,
   "n": "Warren County Library, Northeast Branch",
   "t": "Independence",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One of the first factory robot arms weighed 4,000 pounds and stacked hot pieces of metal.",
     "https://www.computerhistory.org/timeline/ai-robotics/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The Northeast Branch lives in a renovated barn that used to be Bests' Farm Market, and moved in there in 2011.",
+    "https://warrenlib.com/node/2816"
+   ],
+   [
+    "The Northeast Branch first opened in February 1993 in Independence Township.",
+    "https://warrenlib.com/node/2816"
+   ],
+   [
+    "In its first year, starting in 1930, the Warren County Library ran mostly by bookmobile and visited 51 stations and 45 schools.",
+    "https://warrenlib.com/node/2816"
+   ]
+  ],
+  "note": "Warren County Library history page",
+  "batch": "nj-r2"
  },
  {
   "i": 274,
   "n": "Warren County Library, Southwest Branch",
   "t": "Stewartsville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "An early robot squirrel named Squee hunted for \"nuts\" (really tennis balls) and dragged them back to its nest.",
     "https://www.computerhistory.org/timeline/ai-robotics/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The Southwest Branch started out in 1989 as the Franklin Branch, inside the county vocational school.",
+    "https://warrenlib.com/node/2816"
+   ],
+   [
+    "The Stewartsville building opened in August 2018 with about 14,000 square feet and the county library's very first makerspace.",
+    "https://warrenlib.com/node/2816"
+   ],
+   [
+    "During World War II, rubber and gas shortages cut back the county bookmobile, and in 1942 the library began lending Victrola records.",
+    "https://warrenlib.com/node/2816"
+   ],
+   [
+    "By 1968 the county library was so short on room that books were stored in the courthouse attic.",
+    "https://warrenlib.com/node/2816"
+   ]
+  ],
+  "note": "Warren County Library history page",
+  "batch": "nj-r2"
  },
  {
   "i": 277,
   "n": "Hunterdon County Library, North County Branch",
   "t": "Clinton",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "In 1947 engineers found a real moth stuck inside a computer, and wrote in their log that it was the first actual case of a bug being found.",
     "https://www.computerhistory.org/tdih/september/9/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "In 2019 the branch celebrated 20 years in its Clinton building and 40 years of county library service in town.",
+    "https://patch.com/new-jersey/flemington/north-branch-library-clinton-celebrates-20th-anniversary"
+   ],
+   [
+    "The North County Branch began opening on Sundays during the school year in 2019, a first in the branch's history.",
+    "https://patch.com/new-jersey/flemington/north-branch-library-clinton-celebrates-20th-anniversary"
+   ]
+  ],
+  "note": "Patch 2019 anniversary article; library pages have no history",
+  "batch": "nj-r2"
  },
  {
   "i": 278,
   "n": "Bunnvale Library (Hunterdon County Library)",
   "t": "Califon",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "People were calling mistakes in machines \"bugs\" as far back as Thomas Edison in the 1800s.",
     "https://www.computerhistory.org/tdih/september/9/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The library is in the old Bunnvale School No. 9, built in 1915 from a design by Peter C. Van Nuys.",
+    "https://hclibrary.us/about/Affiliates"
+   ],
+   [
+    "Bunnvale School closed its doors in 1954 but was still used now and then for about ten more years.",
+    "https://hclibrary.us/about/Affiliates"
+   ],
+   [
+    "The empty schoolhouse went up for sale in December 1977, and less than a year later, in November 1978, it reopened as a library.",
+    "https://hclibrary.us/about/Affiliates"
+   ]
+  ],
+  "note": "Hunterdon County Library affiliates page",
+  "batch": "nj-r2"
  },
  {
   "i": 279,
   "n": "Readington Township Library",
   "t": "Whitehouse Station",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "An early robot named Shakey found its own way around the halls of a research lab.",
     "https://www.computerhistory.org/timeline/ai-robotics/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The library is in Whitehouse Station's old train station, designed by Bradford Gilbert and built in 1892.",
+    "https://hclibrary.us/about/Affiliates"
+   ],
+   [
+    "The railroad stopped using the building as a station in the early 1970s, and the township worked out a deal with the Central Railroad of New Jersey to turn it into a library.",
+    "https://hclibrary.us/about/Affiliates"
+   ],
+   [
+    "Work on turning the station into a library began in May 1981, and the doors opened just seven months later.",
+    "https://hclibrary.us/about/Affiliates"
+   ]
+  ],
+  "note": "Hunterdon County Library affiliates page; readington.gov confirms station",
+  "batch": "nj-r2"
  },
  {
   "i": 280,
   "n": "Three Bridges Library",
   "t": "Three Bridges",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A scientist once built a robot arm that moved like an octopus.",
     "https://www.computerhistory.org/timeline/ai-robotics/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The Three Bridges Library opened on September 15, 1985, and has been part of village life on Main Street ever since.",
+    "https://hclibrary.us/about/Affiliates"
+   ],
+   [
+    "The library's deck was built in the mid-1990s as a local Eagle Scout project.",
+    "https://hclibrary.us/about/Affiliates"
+   ],
+   [
+    "The library's building dates to 1928 and has come through fires and decades of changing industry in the village.",
+    "https://wrnjradio.com/hunterdon-county-marks-40-years-of-community-service-by-three-bridges-library/"
+   ],
+   [
+    "The community room, where storytimes happen, was added in August 2004.",
+    "https://hclibrary.us/about/Affiliates"
+   ],
+   [
+    "This small village library holds more than 14,000 items, and plenty of its visitors get greeted by name.",
+    "https://wrnjradio.com/hunterdon-county-marks-40-years-of-community-service-by-three-bridges-library/"
+   ]
+  ],
+  "note": "hclibrary.us Affiliates page + WRNJ 40th anniversary article (Nov 2025)",
+  "batch": "nj-r3"
  },
  {
   "i": 281,
@@ -3975,16 +4475,41 @@
   "n": "Brooklyn Botanic Garden",
   "t": "Brooklyn",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Kwanzan cherries, a Japanese favorite, pack about 30 petals into a single blossom.",
     "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-07"
+  "facts": [
+   [
+    "New York State set aside 39 acres for a botanic garden back in 1897. The garden opened in 1911 and has since grown to 52 acres.",
+    "https://www.bbg.org/about/history"
+   ],
+   [
+    "The Japanese Hill-and-Pond Garden, finished in 1915 by designer Takeo Shiota, was one of the first public Japanese gardens anywhere in the United States.",
+    "https://www.bbg.org/about/history"
+   ],
+   [
+    "A stone Shogun lantern about 500 years old stands in the Japanese garden. The city of Tokyo gave it in 1980.",
+    "https://www.bbg.org/about/history"
+   ],
+   [
+    "The Children's Garden started in 1914 as a one-acre vegetable plot where city kids could grow their own food, one of the first programs of its kind.",
+    "https://www.bbg.org/about/history"
+   ],
+   [
+    "The bonsai collection began in 1925 with 32 little trees from a local plantsman, Ernest F. Coe.",
+    "https://www.bbg.org/about/history"
+   ],
+   [
+    "The first yellow magnolia, called 'Elizabeth', was bred here. The garden won a patent for it in 1977.",
+    "https://www.bbg.org/about/history"
+   ]
+  ],
+  "note": "bbg.org/about/history",
+  "batch": "nj-r1"
  },
  {
   "i": 288,
@@ -4061,16 +4586,33 @@
   "n": "Stoneyfield Orchard",
   "t": "Belvidere",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A crabapple is basically an apple in miniature, generally under 2 inches across.",
     "https://www.uvm.edu/extension/news/all-about-apples"
    ]
   ],
-  "facts": [],
-  "note": "own pick-your-own and about pages hold no history; search not done: limit",
-  "batch": "nj-07"
+  "facts": [
+   [
+    "Stoneyfield has been growing fruit since 1947, on 14 acres of peaches, apples, pears, cherries and plums right beside the Pequest River.",
+    "https://nj.gov/agriculture/ag_ed/lswa/stoneyfield.htm"
+   ],
+   [
+    "Some of the apple trees here are older than the orchard itself: they were already in the ground when its founder bought the land.",
+    "https://nj.gov/agriculture/ag_ed/lswa/stoneyfield.htm"
+   ],
+   [
+    "The orchard joined New Jersey's Farmland Preservation program in 2001, which keeps the land a farm for good.",
+    "https://nj.gov/agriculture/ag_ed/lswa/stoneyfield.htm"
+   ],
+   [
+    "The orchard's founder taught agriculture at Belvidere High School for more than 39 years, and school groups have come here to learn pruning and fruit grading since 1995.",
+    "https://nj.gov/agriculture/ag_ed/lswa/stoneyfield.htm"
+   ]
+  ],
+  "note": "NJ Dept of Agriculture farm-education page; own site has no history",
+  "batch": "nj-r1"
  },
  {
   "i": 291,
@@ -4229,7 +4771,7 @@
   "i": 296,
   "n": "Hilltop Greens",
   "t": "Lafayette",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -4238,8 +4780,8 @@
    ]
   ],
   "facts": [],
-  "note": "own site holds no history; search not done: limit",
-  "batch": "nj-07"
+  "note": "own site has no story; search found nothing",
+  "batch": "nj-r1"
  },
  {
   "i": 297,
@@ -4422,7 +4964,7 @@
   "i": 303,
   "n": "Kingfisher Farm",
   "t": "Hardwick",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -4431,8 +4973,8 @@
    ]
   ],
   "facts": [],
-  "note": "own site holds no history; search not done: limit",
-  "batch": "nj-07"
+  "note": "own site lists varieties and hours only; small choose-and-cut farm",
+  "batch": "nj-r1"
  },
  {
   "i": 305,
@@ -4459,7 +5001,7 @@
   "i": 306,
   "n": "Snyder's Farm",
   "t": "Somerset",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -4468,8 +5010,8 @@
    ]
   ],
   "facts": [],
-  "note": "own site holds no history; search not done: limit",
-  "batch": "nj-07"
+  "note": "own site has no history; 2 searches found nothing solid",
+  "batch": "nj-r1"
  },
  {
   "i": 307,
@@ -4518,16 +5060,29 @@
   "n": "The Evergreen Farm",
   "t": "Lebanon",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Skylab astronauts had a freezer, so their space menu included lobster and ice cream.",
     "https://www.nasa.gov/humans-in-space/space-station-20th-food-on-iss/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-07"
+  "facts": [
+   [
+    "The Evergreen Farm plants more trees each year than it cuts, so the fields keep filling back in.",
+    "https://theevergreenfarm.com/faqs"
+   ],
+   [
+    "The trees cut in the field here are grown without pesticides. The farm brings in some pre-cut trees from neighboring farms to widen the choice.",
+    "https://www.theevergreenfarm.com/how-we-work"
+   ],
+   [
+    "The farm will saw a thin slice off the bottom of your tree and engrave it with the year, so the tree leaves behind its own ornament.",
+    "https://www.theevergreenfarm.com/how-we-work"
+   ]
+  ],
+  "note": "own FAQ and How We Work pages",
+  "batch": "nj-r1"
  },
  {
   "i": 310,
@@ -5355,20 +5910,168 @@
   "batch": "nj-04"
  },
  {
+  "i": 343,
+  "n": "Twin Elephant Brewing Company",
+  "t": "Chatham",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Cocoa trees grow their flowers right on the trunk and lowest branches.",
+    "https://www.fs.usda.gov/wildflowers/pollinators/animals/flies.shtml"
+   ]
+  ],
+  "facts": [],
+  "note": "none: site has no story/about page; name origin not found on own pages",
+  "batch": "nj-11"
+ },
+ {
+  "i": 344,
+  "n": "Glenbrook Brewery",
+  "t": "Morristown",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "After a big fruit meal, toucans may playfully spar with each other while they digest.",
+    "https://animals.sandiegozoo.org/animals/toucan"
+   ]
+  ],
+  "facts": [],
+  "note": "none: homepage history section is about Morristown generally, not the brewery",
+  "batch": "nj-11"
+ },
+ {
+  "i": 346,
+  "n": "Fort Nonsense Brewing Company",
+  "t": "Randolph",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Monopoly began life in 1904 under a different name: The Landlord's Game.",
+    "https://www.museumofplay.org/toys/monopoly/"
+   ]
+  ],
+  "facts": [
+   [
+    "Fort Nonsense, the Morristown hilltop that shares this brewery's name, was built by Washington's army in 1777 as a lookout and a place to fall back to.",
+    "https://www.nps.gov/morr/learn/historyculture/fortnonsense.htm"
+   ],
+   [
+    "An old legend says Washington had Fort Nonsense built just to keep his soldiers busy. Park historians think that story is very unlikely.",
+    "https://www.nps.gov/morr/learn/historyculture/fortnonsense.htm"
+   ],
+   [
+    "The British never attacked Morristown, so the fort on the hill never saw a fight.",
+    "https://www.nps.gov/morr/learn/historyculture/fortnonsense.htm"
+   ],
+   [
+    "Fort Nonsense Brewing opened in Denville in January 2018 and moved to its bigger home in Randolph in 2021.",
+    "https://www.fortnonsensebrewing.com/about-us"
+   ]
+  ],
+  "note": "brewery about-us (name has local-history roots) + NPS Fort Nonsense page for the namesake",
+  "batch": "nj-11"
+ },
+ {
+  "i": 347,
+  "n": "Double Tap Brewing",
+  "t": "Whippany",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Root beer started out as root tea, a catchall name for hot drinks brewed from roots, bark and berries. The fizz came later.",
+    "https://philadelphiaencyclopedia.org/essays/root-beer/"
+   ]
+  ],
+  "facts": [
+   [
+    "Double Tap takes its cue from Ben Franklin, who described New Jersey as a keg tapped at both ends, with New York City drawing from one and Philadelphia from the other.",
+    "https://doubletapbeer.com/our-story"
+   ],
+   [
+    "The taproom here first opened its doors in September 2022.",
+    "https://doubletapbeer.com/our-story"
+   ]
+  ],
+  "note": "doubletapbeer.com our-story",
+  "batch": "nj-11"
+ },
+ {
+  "i": 349,
+  "n": "MiniGolf Safari",
+  "t": "West Orange",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A Komodo dragon can eat up to 80 percent of its own body weight in one meal.",
+    "https://nationalzoo.si.edu/animals/komodo-dragon"
+   ]
+  ],
+  "facts": [
+   [
+    "The course has 19 holes, one more than a standard round.",
+    "https://essexcountyparks.org/south-mountain/mini-golf-safari"
+   ],
+   [
+    "A life-size gorilla and a life-size hippo watch over the course, which is laid out as a trip from the Sahara to the Congo.",
+    "https://essexcountyparks.org/south-mountain/mini-golf-safari"
+   ]
+  ],
+  "note": "Essex County Parks page",
+  "batch": "nj-11"
+ },
+ {
+  "i": 350,
+  "n": "Closter Miniature Golf",
+  "t": "Closter",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "An Illinois funeral home has a 9-hole mini golf course in the basement, with a haunted theme and the obligatory windmill. The owner just really loved mini golf.",
+    "https://www.ahlgrimffs.com/golf-course"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own site has no history; course details only",
+  "batch": "nj-11"
+ },
+ {
   "i": 351,
   "n": "Laurelwood Arboretum",
   "t": "Wayne",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "On a white water lily's first day, visiting bugs often slip into a little pool of sweet liquid in the flower, which washes pollen off them.",
     "https://www.fs.usda.gov/wildflowers/plant-of-the-week/nymphaea_odorata.shtml"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-07"
+  "facts": [
+   [
+    "Laurelwood started as a commercial nursery called Laurelwood Gardens, growing rhododendrons and azaleas for sale.",
+    "https://laurelwoodarboretum.org/about-us/history/"
+   ],
+   [
+    "Dorothy and John Knippenberg bought these 30 acres, across from their Pines Lake home, in the 1940s and 1950s. They became known for breeding many new hybrid rhododendrons.",
+    "https://laurelwoodarboretum.org/about-us/history/"
+   ],
+   [
+    "Starting in the 1960s, the Knippenbergs slowly turned their nursery into an arboretum, hoping it would one day belong to Wayne as a public garden. It did.",
+    "https://laurelwoodarboretum.org/about-us/history/"
+   ],
+   [
+    "After John died, a small group of neighbors pitched in to help Dorothy keep up the gardens. In 2003 they became the Friends of Laurelwood Arboretum, who still run it with the township.",
+    "https://laurelwoodarboretum.org/about-us/history/"
+   ]
+  ],
+  "note": "own History page",
+  "batch": "nj-r1"
  },
  {
   "i": 353,
@@ -5433,6 +6136,242 @@
   "batch": "nj-01"
  },
  {
+  "i": 355,
+  "n": "Kiddie Dome",
+  "t": "Butler",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Buckminster Fuller, of dome fame, also designed a three-wheeled car that held eleven passengers.",
+    "https://lemelson.mit.edu/resources/buckminster-fuller"
+   ]
+  ],
+  "facts": [],
+  "note": "none: about page says only established 2023",
+  "batch": "nj-11"
+ },
+ {
+  "i": 356,
+  "n": "Huckleberry Play",
+  "t": "Morris Plains",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Germans in the 1800s used a game much like bingo to teach children spelling and the names of animals.",
+    "https://www.museumofplay.org/blog/bingos-in-the-hall-of-fame-o/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: play space, no story beyond features",
+  "batch": "nj-11"
+ },
+ {
+  "i": 357,
+  "n": "The Little Sandbox Club",
+  "t": "Wayne",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Polar bears have been seen sliding down hills or across ice again and again, apparently just for the fun of it.",
+    "https://animals.sandiegozoo.org/animals/polar-bear"
+   ]
+  ],
+  "facts": [
+   [
+    "The floor of this indoor seaside village is soft white sand, with an ice cream stand called Seaside Scoops and a café that has its own slide.",
+    "https://www.thelittlesandboxclub.com/open-play"
+   ]
+  ],
+  "note": "own open-play page",
+  "batch": "nj-11"
+ },
+ {
+  "i": 358,
+  "n": "Urban Air Adventure Park Parsippany",
+  "t": "Parsippany",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Bumper cars weren't always for bumping. The early ones were called Dodgems because riders were supposed to steer around one another.",
+    "https://www.audrainautomuseum.org/small-wonders-mini-micro-pedal-and-toy-cars/dodgem-bumper-car"
+   ]
+  ],
+  "facts": [],
+  "note": "none: chain location, no story",
+  "batch": "nj-11"
+ },
+ {
+  "i": 359,
+  "n": "Sky Zone Wayne",
+  "t": "Wayne",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Astronauts grow taller in space without any jumping at all. With gravity much weaker, their squished-down spines get to stretch out.",
+    "https://www.asc-csa.gc.ca/eng/youth-educators/activities/fun-experiments/astronauts-taller-in-space.asp"
+   ]
+  ],
+  "facts": [],
+  "note": "none: chain location, no story",
+  "batch": "nj-11"
+ },
+ {
+  "i": 360,
+  "n": "Xtreme Energy Rockaway",
+  "t": "Rockaway",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "The trampoline's inventor toured with two friends in an acrobatics act called the Three Leonardos.",
+    "https://lemelson.mit.edu/resources/george-nissen"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own site has no history",
+  "batch": "nj-11"
+ },
+ {
+  "i": 361,
+  "n": "New Jersey Rock Gym",
+  "t": "Fairfield",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Red pandas have a sort of extra thumb, really a wrist bone, for gripping bamboo.",
+    "https://nationalzoo.si.edu/animals/red-panda"
+   ]
+  ],
+  "facts": [
+   [
+    "NJ Rock Gym has been bringing indoor climbing to New Jersey since 1995.",
+    "https://njrockgym.com/"
+   ],
+   [
+    "The walls here add up to more than 13,000 square feet of climbing, including a giant overhanging roof and a bouldering cave with a padded ramp.",
+    "https://njrockgym.com/"
+   ]
+  ],
+  "note": "own homepage",
+  "batch": "nj-11"
+ },
+ {
+  "i": 362,
+  "n": "Gravity Vault Montclair",
+  "t": "Montclair",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Steller sea lions can climb, and are sometimes found on rocks or cliff faces high above the water.",
+    "https://www.fisheries.noaa.gov/species/steller-sea-lion"
+   ]
+  ],
+  "facts": [
+   [
+    "Montclair was the first Gravity Vault built just for bouldering, so nobody needs a rope. Its climbs top out at 16 feet.",
+    "https://www.gravityvault.com/locations/montclair-nj"
+   ],
+   [
+    "One wall here uses augmented reality, and two LED training boards can be tilted to change how steep they are.",
+    "https://www.gravityvault.com/locations/montclair-nj"
+   ]
+  ],
+  "note": "own location page",
+  "batch": "nj-11"
+ },
+ {
+  "i": 363,
+  "n": "Holiday Bowl",
+  "t": "Oakland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "In one ancient bowling game, a stone ball had to roll through a little marble archway on its way to nine stone pins.",
+    "https://bowl.com/about-us/history-of-bowling"
+   ]
+  ],
+  "facts": [
+   [
+    "Holiday Bowl has been knocking down pins in Oakland for more than 50 years, on 24 lanes.",
+    "http://www.holidaybowlnj.com/aboutholiday.htm"
+   ]
+  ],
+  "note": "own about page; thin",
+  "batch": "nj-11"
+ },
+ {
+  "i": 364,
+  "n": "Rockaway Lanes",
+  "t": "Rockaway",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Ancient Polynesians had their own bowling game, ula maika, played with stones rolled at targets.",
+    "https://bowl.com/about-us/history-of-bowling"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own site has no history",
+  "batch": "nj-11"
+ },
+ {
+  "i": 365,
+  "n": "T-Bowl",
+  "t": "Wayne",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Old European bowling used nine pins. Why and when Americans added a tenth is still a mystery.",
+    "https://bowl.com/about-us/history-of-bowling"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own site has no history",
+  "batch": "nj-11"
+ },
+ {
+  "i": 366,
+  "n": "Boonton Lanes",
+  "t": "Boonton",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Rip Van Winkle, of long nap fame, gives America its earliest known mention of bowling at pins.",
+    "https://bowl.com/about-us/history-of-bowling"
+   ]
+  ],
+  "facts": [],
+  "note": "none: location page has no history (only reviews)",
+  "batch": "nj-11"
+ },
+ {
+  "i": 367,
+  "n": "The Funplex East Hanover",
+  "t": "East Hanover",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Skee-Ball is a Jersey invention. Joseph Simpson of Vineland applied for the patent in 1907, with a little ski jump built in to launch the ball at the targets.",
+    "https://skeeball.com/our-story/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own page has no history",
+  "batch": "nj-11"
+ },
+ {
   "i": 377,
   "n": "Jackson Ave River Park",
   "t": "Rockaway",
@@ -5484,7 +6423,7 @@
   "i": 383,
   "n": "James W. Roe Memorial Family Aquatic Center",
   "t": "Wayne",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -5493,8 +6432,8 @@
    ]
   ],
   "facts": [],
-  "note": "township pages returned empty; no source found for who James W. Roe was; fetch limit reached",
-  "batch": "nj-08"
+  "note": "township pages give fees only; namesake not stated anywhere found (1 search)",
+  "batch": "nj-r1"
  },
  {
   "i": 384,
@@ -5702,7 +6641,7 @@
   "i": 400,
   "n": "Bubbling Springs Park and Lake",
   "t": "West Milford",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -5711,8 +6650,8 @@
    ]
   ],
   "facts": [],
-  "note": "own township page has no history; not researched further: limit",
-  "batch": "nj-08"
+  "note": "township page lists 40 acres and features only; 1 search found no solid history source",
+  "batch": "nj-r1"
  },
  {
   "i": 401,
@@ -5748,16 +6687,37 @@
   "n": "Reeves-Reed Arboretum",
   "t": "Summit",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The eastern prickly pear is a cactus with its own antifreeze: special chemicals in its cells get it through northern winters.",
     "https://www.fs.usda.gov/wildflowers/plant-of-the-week/opuntia_humifusa.shtml"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-07"
+  "facts": [
+   [
+    "The arboretum's first name was The Clearing, given by the Wisner family. Three families shaped the house and grounds from 1889 until it became an arboretum in 1974.",
+    "https://www.reeves-reedarboretum.org/about/"
+   ],
+   [
+    "The first design for the grounds came from Calvert Vaux, the partner of Frederick Law Olmsted. The two men also designed Central Park.",
+    "https://www.reeves-reedarboretum.org/about/"
+   ],
+   [
+    "The tallest tulip poplar in Summit grows in the arboretum's woods, which cover almost 6 acres with nearly a mile of trails.",
+    "https://www.reeves-reedarboretum.org/about/"
+   ],
+   [
+    "The Lenni Lenape crossed this land on a route running from the coast near Elizabeth to Schooley's Mountain.",
+    "https://www.reeves-reedarboretum.org/about/"
+   ],
+   [
+    "Goats from a farm in Rhinebeck, New York, come back to the arboretum every October.",
+    "https://www.reeves-reedarboretum.org/about/"
+   ]
+  ],
+  "note": "own About page (history and horticulture)",
+  "batch": "nj-r1"
  },
  {
   "i": 405,
@@ -6210,16 +7170,41 @@
   "n": "Greenwood Gardens",
   "t": "Short Hills",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Drippy household leaks in the United States can waste nearly a trillion gallons of water a year.",
     "https://www.epa.gov/watersense/fix-leak-week"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-07"
+  "facts": [
+   [
+    "Joseph P. Day, a famous New York City real estate auctioneer, bought this estate in 1906 and named it Pleasant Days.",
+    "https://greenwoodgardens.org/about-us-2/mission-history/"
+   ],
+   [
+    "A badly stoked furnace burned the original Victorian house down in 1911. Nobody was hurt, and a 28-room Italianate mansion went up in its place.",
+    "https://greenwoodgardens.org/about-us-2/mission-history/"
+   ],
+   [
+    "The garden holds the biggest collection of outdoor Rookwood tiles and pieces in the Northeast, many custom designed for the estate by its architect, William Whetten Renwick.",
+    "https://greenwoodgardens.org/about-us-2/mission-history/"
+   ],
+   [
+    "The Carriage House was once a stable for the Day family's Arabian horses.",
+    "https://greenwoodgardens.org/about-us-2/mission-history/"
+   ],
+   [
+    "In 1949 new owners renamed the place The Greenwoods, after a family country home near West Point whose foundry made cannons in the Civil War.",
+    "https://greenwoodgardens.org/about-us-2/mission-history/"
+   ],
+   [
+    "The D-shaped reflecting pool on the terrace was rebuilt in 2019 and 2020 to match the original pool from the 1920s.",
+    "https://greenwoodgardens.org/about-us-2/mission-history/"
+   ]
+  ],
+  "note": "own Mission & History page",
+  "batch": "nj-r1"
  },
  {
   "i": 424,
@@ -6854,7 +7839,7 @@
   "i": 491,
   "n": "Dingmans Campground",
   "t": "Dingmans Ferry",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -6863,8 +7848,8 @@
    ]
   ],
   "facts": [],
-  "note": "own home and About pages have no history; not researched further: limit",
-  "batch": "nj-08"
+  "note": "own site has no history; NPS Dingmans Ferry bulletins only in web archive and would not load",
+  "batch": "nj-r1"
  },
  {
   "i": 492,
@@ -6899,7 +7884,7 @@
   "i": 493,
   "n": "TripleBrook Camping Resort",
   "t": "Knowlton",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -6908,8 +7893,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site checked: no history or name story)",
-  "batch": "nj-09"
+  "note": "own site has no history or about page",
+  "batch": "nj-r1"
  },
  {
   "i": 494,
@@ -6957,22 +7942,68 @@
   "n": "Parsippany-Troy Hills Public Library – Lake Hiawatha Branch",
   "t": "Lake Hiawatha",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Your body's DNA is written in about 3 billion letters, and more than 99 percent of them match everyone else's.",
     "https://medlineplus.gov/genetics/understanding/basics/dna/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-10"
+  "facts": [
+   [
+    "The Lake Hiawatha branch got its start in 1937 and has been at its current spot since 1968.",
+    "https://parsippanyfocus.com/?p=63016"
+   ],
+   [
+    "The branch's inside was renovated and expanded in 1994 to make more room for the neighborhood it serves.",
+    "https://parsippanyfocus.com/?p=63016"
+   ]
+  ],
+  "note": "Parsippany Focus library board article; no history page on library site; lake-name origin only on Wikipedia, left out",
+  "batch": "nj-r3"
+ },
+ {
+  "i": 503,
+  "n": "Parsippany-Troy Hills Public Library – Mount Tabor Branch",
+  "t": "Mount Tabor",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Mount Tabor began with summer campers in tents. The cottages that replaced them squeezed onto the same tiny lots, just 25 by 16 feet.",
+    "https://mounttabornj.org/mount-tabor-history/"
+   ]
+  ],
+  "facts": [
+   [
+    "The library branch here lives in the old Ebenezer Pavilion, one of the buildings set around Trinity Park when it was laid out between 1873 and 1885.",
+    "https://mounttabornj.org/mount-tabor-history/"
+   ],
+   [
+    "Mount Tabor started in 1869 as a Methodist camp meeting, where worshippers came every summer for ten days of services.",
+    "https://mounttabornj.org/mount-tabor-history/"
+   ],
+   [
+    "By 1900 more than 200 private cottages crowded the hillside, and the old camp meeting had become a busy summer resort.",
+    "https://mounttabornj.org/mount-tabor-history/"
+   ],
+   [
+    "The fountain in Trinity Park is a copy of one that stood there in 1875.",
+    "https://mounttabornj.org/mount-tabor-history/"
+   ],
+   [
+    "Hard times during the Depression and World War II turned many of Mount Tabor's summer cottages into year-round homes.",
+    "https://mounttabornj.org/mount-tabor-history/"
+   ]
+  ],
+  "note": "mounttabornj.org history page; library is in former Ebenezer Pavilion",
+  "batch": "nj-11"
  },
  {
   "i": 504,
   "n": "Lakeland Hills Family YMCA",
   "t": "Mountain Lakes",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -6981,14 +8012,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-08"
+  "note": "own About page: only 'at 100 Fanny Road since 1972'; too flat to use",
+  "batch": "nj-r1"
  },
  {
   "i": 505,
   "n": "Greater Morristown YMCA",
   "t": "Cedar Knolls",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -6997,8 +8028,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-08"
+  "note": "own About page: only 'founded in 1874'; flat, could be used if wanted",
+  "batch": "nj-r1"
  },
  {
   "i": 523,
@@ -7015,6 +8046,30 @@
   ],
   "note": "no current facts; team site has no history; fact from news article on Kilroy Park",
   "batch": "nj-08"
+ },
+ {
+  "i": 560,
+  "n": "Montclair Public Library, Bellevue Avenue Branch",
+  "t": "Montclair",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [],
+  "facts": [
+   [
+    "The Bellevue Avenue branch went up in 1925, a small brick building with a copper-covered roof. A state survey of historic sites described it as temple-like.",
+    "https://npgallery.nps.gov/GetAsset/a773300c-337d-4fe3-8ea9-3bbfce848d71"
+   ],
+   [
+    "Look just under the roofline: the words Free Public Library are carved into the band that runs across the front.",
+    "https://npgallery.nps.gov/GetAsset/a773300c-337d-4fe3-8ea9-3bbfce848d71"
+   ],
+   [
+    "The library's architect also designed the Upper Montclair Women's Club and a post office in the area.",
+    "https://npgallery.nps.gov/GetAsset/a773300c-337d-4fe3-8ea9-3bbfce848d71"
+   ]
+  ],
+  "note": "no current facts; NJ Historic Sites Inventory survey form (Preservation Montclair) on npgallery",
+  "batch": "nj-11"
  },
  {
   "i": 561,
@@ -7056,11 +8111,20 @@
   "i": 562,
   "n": "Ridgewood YMCA",
   "t": "Ridgewood",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "replace",
   "current": [],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "nj-08"
+  "facts": [
+   [
+    "The Ridgewood Y has been running from downtown Ridgewood since 1902.",
+    "https://www.ridgewoodymca.org/about-us/"
+   ],
+   [
+    "The Ridgewood Y also runs Camp Bernie in Port Murray, an overnight summer camp since 1956.",
+    "https://www.ridgewoodymca.org/about-us/"
+   ]
+  ],
+  "note": "current was empty; own About page, thin",
+  "batch": "nj-r1"
  }
 ]

@@ -101,13 +101,30 @@
  {
   "i": 10,
   "n": "Coastal Children's Museum",
-  "t": "",
-  "verdict": "none",
-  "action": "keep",
+  "t": "Rockland",
+  "verdict": "generic",
+  "action": "replace",
   "current": [],
-  "facts": [],
-  "note": "listing marked gone (closed) in places.js; not researched",
-  "batch": "me-q73"
+  "facts": [
+   [
+    "The Coastal Children's Museum spent about a dozen years as a museum without walls, with two retired schoolteachers carrying hands-on lessons to Head Start programs before it ever had a building.",
+    "https://www.bangordailynews.com/2009/07/26/news/childrenrsquos-museum-opens-in-rockland/"
+   ],
+   [
+    "The museum found its first home in 2009 by the harbor, in the former base of Hurricane Island Outward Bound, offered by a sea captain who had space to spare.",
+    "https://www.bangordailynews.com/2009/07/26/news/childrenrsquos-museum-opens-in-rockland/"
+   ],
+   [
+    "When it opened in 2009, this was the only children's museum between Bangor and Portland.",
+    "https://www.bangordailynews.com/2009/07/26/news/childrenrsquos-museum-opens-in-rockland/"
+   ],
+   [
+    "The museum's boat is a full-sized Beetle Cat sailboat, and down the hall an Under the Sea room keeps tropical fish and seahorses.",
+    "https://visitmaine.com/organization/the-coastal-childrens-museum/4190/"
+   ]
+  ],
+  "note": "Bangor Daily News 2009 opening story + Visit Maine listing; own site has no history page and says temporarily closed, worth a check",
+  "batch": "me-q75"
  },
  {
   "i": 12,
