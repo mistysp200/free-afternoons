@@ -99,7 +99,7 @@ for (const [k, text, want, selfName, nearName] of CASES) {
   const got = D.L.find(text, self, ll).map(m => D.ids.get(m.id).n);
   if (JSON.stringify(got) !== JSON.stringify(want)) { bad++; console.log(`✗ ${k} "${text}": linked [${got.join(", ")}], expected [${want.join(", ")}]`); }
   const h = D.L.html(text, self, ll);
-  if (h.replace(/<button[^>]*>|<\/button>/g, "") !== text.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])))
+  if (h.replace(/<a class="plink"[^>]*>|<\/a>/g, "") !== text.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])))
     { bad++; console.log(`✗ ${k} "${text}": linked text doesn't match the original`); }
 }
 const counts = regs.map(k => { const D = loaded[k]; return k + " " + texts(D).reduce((a, [, t, s, ll]) => a + D.L.find(t, s, ll).length, 0); });

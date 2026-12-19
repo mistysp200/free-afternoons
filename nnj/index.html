@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Z88qS6YlS+fqB8VTml737BaL22cFa4viDpD2M0PsGyI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SjRDoNuizIJwcyBueXeeACbb7xFAVXWKR8x6ZWASwH8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="d897cb5e0f">
 <title>Free Afternoons · North Jersey</title>
@@ -123,7 +123,7 @@ a{color:var(--sea2)}
 .opt{font-weight:400;color:var(--mute)}
 .pmore{border-top:1px solid var(--line);padding-top:10px}.pmore>summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--sea2);list-style:none;display:flex;align-items:center;gap:6px;min-height:32px}.pmore>summary::-webkit-details-marker{display:none}
 .pmore>summary::before{content:"";flex:none;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s;margin-right:3px}.pmore[open]>summary::before{transform:rotate(45deg)}
-.pmh{font-weight:400;color:var(--mute)}.pmh:not(:empty)::before{content:"· "}.pmb{display:grid;gap:12px;padding-top:8px}
+summary .pmh{font-weight:400;color:var(--mute)}summary .pmh:not(:empty)::before{content:"· "}.pmb{display:grid;gap:12px;padding-top:8px}
 .pfoot{position:sticky;bottom:0;z-index:2;margin:0 -18px -18px;padding:10px 18px 14px;background:var(--bg);border-top:1px solid var(--line);display:grid;gap:8px}.pfoot .note{font-size:12px}
 .pbtns{display:flex;gap:8px;justify-content:flex-end}
 #plan{max-height:min(92vh,100dvh - 24px);overflow:auto}
@@ -138,6 +138,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .howto{font-size:14px;color:var(--mute);margin:0 0 10px}
 .privnote{margin:0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:13px;color:var(--mute)}
 .privnote ul{margin:4px 0 0;padding-left:18px}
+.chip .spk{display:inline-block;flex:none;width:15px;height:15px;margin-right:6px;vertical-align:-2px;color:var(--buoy)}
 .chip.hsm{display:inline-flex;align-items:center;max-width:100%;white-space:normal;text-align:left;line-height:1.25;padding-top:6px;padding-bottom:6px}
 .hsm .spk,.hsm .n{flex:none}
 .chip.gm{display:inline-flex;align-items:center}.gm .cpic{flex:none;width:22px;height:22px;margin:-4px 6px -4px -5px}.ach .cpic{width:20px;height:20px;margin:-3px 0 -3px -6px}
@@ -298,6 +299,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbar.stuck .fbarb::before{padding:2px}.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:14px}
 .fbar.stuck .fbarc,.fbar.stuck #fbarClear{display:none}}
 #results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}
+#results .ach{border-color:var(--edge);background:color-mix(in srgb,var(--sea2) 10%,var(--card));color:var(--ink)}#results .ach span{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}@media(hover:hover){#results .ach:hover{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}}
 .sheet.float{--fw:min(860px,100vw - 2*max(3vw,16px));position:fixed;z-index:26;box-sizing:border-box;width:var(--fw);left:clamp(max(3vw,16px),var(--fcx,50vw) - var(--fw)/2,100vw - var(--fw) - max(3vw,16px));top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
 .sheet.float .sfoot{top:0}
 .chip{border:1.5px solid var(--edge);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px;white-space:nowrap}
@@ -861,6 +863,7 @@ form[hidden]{display:none}
 .tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(400px,calc(100% - 24px));z-index:60;color:var(--ink);border:2px solid transparent;border-radius:18px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#e6b84f 0%,#ffc2ea 40%,#9cc7ff 70%,#e6b84f 100%) border-box;box-shadow:0 22px 50px -14px rgba(0,0,0,.4),0 0 24px -10px rgba(217,107,189,.5);padding:18px 20px 14px;animation:tourIn .25s ease-out}
 @media (min-width:1000px){.tour{bottom:clamp(16px,11vh,110px)}}
 .tour.welcome{bottom:50%;transform:translate(-50%,50%);padding:24px 22px 16px}
+body:has(#fbarBtn[aria-expanded=true]) .tour.welcome{display:none}
 @keyframes tourIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
 .tour.placed{position:absolute;transform:none;bottom:auto;width:min(360px,calc(100% - 24px))}.tour.placed.fx{position:fixed}
 .tour .tarw{position:absolute;width:52px;height:44px;color:#e0a52e;pointer-events:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25));animation:tbob 1.3s ease-in-out infinite}
@@ -1310,11 +1313,11 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=ae77f65a05"></script>
+<script src="places.js?v=c983255e6f"></script>
 <script src="eats.js?v=06544cb468"></script>
 <script src="events.js?v=9efedcfeb9"></script>
 <script src="towns.js?v=b47b8f18de"></script>
-<script src="reading.js?v=5ce82f12c6"></script>
+<script src="reading.js?v=a83a1c3a88"></script>
 <script>
 {
 /* ---------- helpers ---------- */
@@ -1382,7 +1385,7 @@ const PLNK=(()=>{
       for(const m of String(t).matchAll(re)){const k=key(m[0]),id=map.get(k);if(!id||seen.has(id))continue;
         if(isShort.has(k)&&!(ll&&pin.has(id)&&mi(ll,pin.get(id))<=15))continue;seen.add(id);out.push({id,at:m.index,s:m[0]})}return out}
     function html(t,self,ll){t=String(t??"");let o="",i=0;
-      for(const m of find(t,self,ll)){o+=E(t.slice(i,m.at))+`<button type="button" class="plink" translate="no" data-plink="${m.id}">${E(m.s)}</button>`;i=m.at+m.s.length}
+      for(const m of find(t,self,ll)){o+=E(t.slice(i,m.at))+`<a class="plink" translate="no" href="#${m.id}" data-plink="${m.id}">${E(m.s)}</a>`;i=m.at+m.s.length}
       return o+E(t.slice(i))}
     return{find,html,size:map.size}}
   return{make}})();
@@ -1902,7 +1905,7 @@ function renderSheet(){const s=$("#sheet");
     ${`<div class="fsec wide"><h3 id="fcostl">Price per child</h3><div class="row fcost" role="group" aria-labelledby="fcostl">${COST.filter(([v])=>v==="any"||F.cost===v||FC.cost(v)).map(([v,l])=>`<button type="button" class="chip" data-costf="${v}" aria-pressed="${F.cost===v}">${l}</button>`).join("")}</div></div>`}
     <div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${anyDay()?"":`<button type="button" class="chip gm" data-evef="1" aria-pressed="${F.eve}">Open evenings</button>`}${setB}${HSLAST?"":hsB}${LTON?sb('data-ltf="1"',F.lt,SPK,"Holiday lights",FC.and(p=>LTP.has(p.n))):""}${sb('data-deal="1"',F.deal,PIC("deal"),"Family deals",FC.and(hasDeal))}${sb('data-dogf="1"',F.dog,PIC("dog"),"Dog-friendly",FC.and(dogOK))}${sb('data-wantf="1"',F.want,PIC("want"),"My Want to go list",FC.and(p=>WANT.has(p.n)))}${sb('data-favf="1"',F.fav,FAVI,"My favorites",FC.and(p=>FAV.has(p.n)))}${HSLAST?hsB:""}</div></div>
     ${kinds(FC.ty)}
-    ${sec("topics","Educational Topics",(Object.keys(CORE_T).length>2?`<h4 class="fsub">School subjects</h4><div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}</div><h4 class="fsub">More topics</h4>`:"")+`<div class="row">${Object.keys(CORE_T).length>2?"":chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
+    ${sec("topics","Educational topics",(Object.keys(CORE_T).length>2?`<h4 class="fsub">School subjects</h4><div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}</div><h4 class="fsub">More topics</h4>`:"")+`<div class="row">${Object.keys(CORE_T).length>2?"":chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
     ${sec("prac","Amenities",`<div class="checks">${Object.entries(PRAC).filter(([k])=>F.prac.includes(k)||FC.and(p=>p.fl.includes(k))).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
     ${sec("also","Also show",`<div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div>`,[F.incCheck?"":"hiding places with no listed hours",F.showSeason?"showing out-of-season places":""].filter(Boolean).join(", "))}
   </div>`}
@@ -2243,7 +2246,7 @@ function lightUntil(p,d){if((p.s!=="out"&&p.s!=="both")||!p.ll)return"";const t=
 const fmtChk=s=>{const[y,m,d]=s.split("-").map(Number);return MN[m-1]+" "+d+", "+y};
 /* the library pass on a place: a tidy summary that opens to the lending libraries */
 const LPLAB={free:"Free with a library pass",reduced:"Reduced with a library pass",mixed:"Free or reduced with a library pass"};
-const lpName=(n,t)=>{const q=PLACES.find(x=>x.n===n);return(q?`<button type="button" class="plink" translate="no" data-plink="${q.id}">${esc(n)}</button>`:esc(n))+(t&&!n.includes(t)?" ("+esc(t)+")":"")};
+const lpName=(n,t)=>{const q=PLACES.find(x=>x.n===n);return(q?`<a class="plink" translate="no" href="#${q.id}" data-plink="${q.id}">${esc(n)}</a>`:esc(n))+(t&&!n.includes(t)?" ("+esc(t)+")":"")};
 function lpHTML(p){const a=p.lp;if(!a)return"";const n=a.libs.length;
   return`<li><details class="lpass lpon"><summary>${TICKET}${LPLAB[a.l]||"Passes to borrow from local libraries"}: ${n} ${n===1?"library lends one":"libraries lend them"}</summary><ul>${a.libs.map(l=>`<li>${lpName(l[0],l[1])}${l[3]?": "+esc(l[3]):""} <a class="dsrc" href="${esc(l[4])}" target="_blank" rel="noopener">pass page</a></li>`).join("")}</ul><small>Each library sets who can borrow and how to reserve, so check its pass page first.</small></details></li>`}
 /* a library that lends passes: the feature panel (ticket, a plain promise, three of the places named, then the full list) */
@@ -2376,7 +2379,7 @@ function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
 const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone))/i.test(e.ct);
 function evCard(e,d){const p=e.p,fr=evFree(e);
   return`<article class="card ev${fr?" fr":""}">${fr?`<span class="ftag" aria-hidden="true">FREE</span>`:""}<div class="evd evt">${evClock(e)}</div><div>
-  <h3>${esc(e.n)}</h3><div class="meta">${[`<button type="button" class="plink" translate="no" data-plink="${p.id}">${esc(e.at)}</button>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
+  <h3>${esc(e.n)}</h3><div class="meta">${[`<a class="plink" translate="no" href="#${p.id}" data-plink="${p.id}">${esc(e.at)}</a>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
   ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?(/^\d/.test(e.ag)?"Ages ":"")+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${evStar(e)}</div></div></article>`}
 function renderEvents(){const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
@@ -3911,7 +3914,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   $("#rdh").textContent=R.title;
   const host=u=>{try{return new URL(u).hostname.replace(/^www\d?\./,"")}catch(e){return u}};
   const src=l=>{l=(l||[]).filter((u,i,a)=>a.findIndex(v=>host(v)===host(u))===i);return l.length?`<span class="hssrc">${l.length>1?"Sources: ":"Source: "}${l.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>`:""};
-  const pl=n=>{const q=n&&PLACES.find(x=>x.n===n&&!x.gone&&!x.same);return q?`<button type="button" class="plink" translate="no" data-plink="${q.id}">${esc(n)}</button>`:""};
+  const pl=n=>{const q=n&&PLACES.find(x=>x.n===n&&!x.gone&&!x.same);return q?`<a class="plink" translate="no" href="#${q.id}" data-plink="${q.id}">${esc(n)}</a>`:""};
   const go=l=>{const a=(l||[]).map(pl).filter(Boolean);return a.length?`<div class="go"><b>Go see it</b>${a.join("")}</div>`:""};
   const mo=new Date().getMonth()+1,inM=m=>{if(!m)return false;const[a,b]=String(m).split("-").map(Number),z=b||a;return a<=z?mo>=a&&mo<=z:mo>=a||mo<=z};
   /* small drawn scenes (no photos to credit) */
@@ -3965,7 +3968,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     return lk(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}).join("");
   const url=k=>H.S[k]||k,host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(_){return"source"}};
   const src=l=>l&&l.length?` <span class="hssrc">${l.length>1?"Sources: ":"Source: "}${[...new Set(l.map(url))].map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>`:"";
-  const btn=(p,label)=>`<button type="button" class="plink" translate="no" data-plink="${p.id}">${esc(label||p.n)}</button>`;
+  const btn=(p,label)=>`<a class="plink" translate="no" href="#${p.id}" data-plink="${p.id}">${esc(label||p.n)}</a>`;
   const ctyOf=t=>{const r=MT.find(x=>x[0]===t);return r?r[1]:""},areaOf=c=>(H.areas.find(a=>a[1].split(" ").includes(c))||[""])[0];
   function groups(){const m=new Map();PLACES.forEach(p=>{const g=p.gp;if(!g||g.u&&T>g.u)return;const n=g.n||p.n;if(!m.has(n))m.set(n,[]);m.get(n).push(p)});
     return[...m].map(([n,ps])=>{const cs=[...new Set(ps.map(p=>ctyOf(p.t)).filter(Boolean))];return{n,ps,g:ps[0].gp,cs,areas:[...new Set(cs.map(areaOf))],min:Math.min(...ps.map(p=>p.min??1e9))}})}
