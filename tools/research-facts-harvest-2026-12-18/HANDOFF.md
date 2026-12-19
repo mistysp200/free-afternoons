@@ -23,9 +23,9 @@ The owner, Dec 18: places with their own story (example: Coffin Pond's ice-cutti
 ## Applying with tools/add-facts.js
 Main now has tools/add-facts.js, which reads these harvest files as they are (`node tools/add-facts.js . tools/research-facts-harvest-2026-12-18/me-facts.json --dry`, then without --dry, then `node tools/check.js`). It skips keep entries, refuses repeats across all three sites, and lists places whose live dy changed since research for a hand merge.
 
-## Status (Dec 19, 6:20 PM)
-- Maine: done. 1,512 places have new facts (1,448 replace, 64 add), 5,435 facts. One place was cut off by the cap (queue/maine-remaining.json).
-- North Jersey: batches 1-10 run; places cut off by the cap are in queue/nj-requeue.json. Batches 11-19 still to run (queue/nj-11..19.json).
+## Status (Dec 19, 7:20 PM)
+- Maine: done. 1,513 places have new facts (1,449 replace, 64 add), 5,439 facts.
+- North Jersey: batches 1-15 run. Places cut off by the cap are in queue/nj-requeue.json; batches 16-19 still to run (queue/nj-16..19.json).
 - Alberta (24 batches, 586 places): not started (queue/ab-*.json). Canadian spelling.
 
 ## Resuming (a cloud research session)
