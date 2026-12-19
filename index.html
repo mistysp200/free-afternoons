@@ -343,6 +343,7 @@ body.fromvis .hint .hloc{display:none}
 .map{height:340px;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden;isolation:isolate}
 #mapbox{position:absolute;inset:0;background:var(--soft);font:inherit}
 .fcost .chip{flex:1 1 0;min-height:52px;font:700 17px Archivo,sans-serif;white-space:nowrap}.fcost .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold)}@media(max-width:480px){.fcost .chip{flex:1 1 auto;font-size:14px;padding:6px 2px}}
+.hplace{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:.09em;text-underline-offset:.16em}
 .drow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.drow>#mapBtn{flex:none;min-height:46px;margin-left:auto}body[data-view=events] .drow>#mapBtn{display:none}@media(max-width:600px){.drow>#mapBtn{flex:1 1 100%;justify-content:center}}
 .lhead .rtools{width:auto}.lhead .rtools .sel{flex:none}
 .dchips{flex:1 1 320px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}.dchips[hidden]{display:none}.dchips .chip{flex:1 1 0;min-height:46px;padding:6px 8px;font:700 16px Archivo,sans-serif;white-space:nowrap}.dchips .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold)}.dchips .dl{font:700 16px Archivo,sans-serif;margin-right:4px}
@@ -957,7 +958,7 @@ body.giftopen{overflow:hidden}
 <section class="hero">
   <div class="hin">
     <div class="htext"><div class="mtop" id="mtop"><p class="mtag"><span class="nplaces">2100+</span> places for Maine adventures, <span class="nplaces">1300+</span> of them free.</p></div>
-    <h1>Plan your Maine adventures</h1>
+    <h1>Plan your <span class="hplace">Maine</span> adventures</h1>
     <p class="mtag mph"><span class="nplaces">2100+</span> places, <span class="nplaces">1300+</span> of them free</p>
     <p class="hsub">We've checked the hours, the prices and the parking situation.</p></div>
     <div class="from"><label for="fromIn" class="floc" title="My location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="sr">My location</span></label>
