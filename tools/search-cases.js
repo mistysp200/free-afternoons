@@ -56,8 +56,8 @@ module.exports = {
     ["libraries", 0, ["Skidompha Library"], 2],
     ["liberry", 0, ["Skidompha Library", "Patten Free Library"], 4],
     // pick your own: the pyo flag and crops (p.cr) are searchable; "pick out books" isn't u-pick
-    ["pick your own", 0, ["Boothby's Farm Market & Orchard", "Pumpkin Valley Farm", "Treworgy Family Orchards", "McDougal Orchards"], 18, { not: /Library/ }],
-    ["u-pick", 0, ["Boothby's Farm Market & Orchard", "McDougal Orchards"], 18],
+    ["pick your own", 0, ["Boothby's Farm Market & Orchard", "Pumpkin Valley Farm", "Treworgy Family Orchards", "McDougal Orchards"], 20, { not: /Library/ }],
+    ["u-pick", 0, ["Boothby's Farm Market & Orchard", "McDougal Orchards"], 20],
     ["you-pick", 0, ["Boothby's Farm Market & Orchard"], 8, { not: /Library/ }],
     ["apple picking", 0, ["Boothby's Farm Market & Orchard", "Treworgy Family Orchards", "McDougal Orchards"], 14],
     ["orchard", 0, ["Boothby's Farm Market & Orchard", "McDougal Orchards"], 22],

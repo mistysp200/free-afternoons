@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-624rPjQgYbWnVywT8AlEJpPJUDlAazkHRGlybovef38=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VAiamKEmuz1hEr9tOaL5x4SHap3/2lfZVxadijFNcJw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="9eb0c19386">
+<meta name="fa-data" content="be8429b2ff">
 <title>Free Afternoons · North Jersey</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="650+ places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
@@ -1420,10 +1420,11 @@ body.giftopen{overflow:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=24fbf68b68"></script>
+<script src="places.js?v=4185889ca3"></script>
 <script src="eats.js?v=06544cb468"></script>
 <script src="events.js?v=400c66fa95"></script>
 <script src="towns.js?v=b47b8f18de"></script>
+<script src="homeschool.js?v=fa7a1c5386"></script>
 <script src="reading.js?v=a83a1c3a88"></script>
 <script>
 {
@@ -4083,7 +4084,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a>${window.HSR?` · <a href="#homeschool">Homeschool resources</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a>${window.HSR?` · <a href="#homeschool">${esc(window.HSR.title[0]+window.HSR.title.slice(1).toLowerCase())}</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* ---------- Regional reading column ("Know your <region>"), words and sources from reading.js (READ = {title, items}).
    Desktop only (1000px and up), on Places, under the trips panel. Four pieces at a time, one of each kind where the region has
@@ -4136,13 +4137,13 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
    Anything not in gp comes from the listing (hs, ct, web). Place names in the text open their small cards. ---------- */
 {const H=window.HSR;if(H){
   const ICO=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 4l9 6.5M5.5 9v10.5h13V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M9.5 19.5v-5h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>`;
-  $("#authBtn").insertAdjacentHTML("beforebegin",`<button class="mybtn" id="hsBtn" type="button" aria-haspopup="dialog" aria-label="${esc(H.title)}"><span aria-hidden="true">${ICO}</span> Homeschool</button>`);
+  $("#authBtn").insertAdjacentHTML("beforebegin",`<button class="mybtn" id="hsBtn" type="button" aria-haspopup="dialog" aria-label="${esc(H.title)}"><span aria-hidden="true">${ICO}</span> ${esc(H.btn||"Homeschool")}</button>`);
   $(".hero .prow").insertAdjacentHTML("afterend",`<button type="button" class="hspill" data-hsopen="start">${ICO} ${esc(H.title)}</button>`);
   $(".vsw .helpl").insertAdjacentHTML("afterend",`<a class="helpl hsl" href="#homeschool" data-hsopen="start">${esc(H.title)}</a>`);
   document.body.insertAdjacentHTML("beforeend",`<dialog id="hsd" aria-labelledby="hsdT"><div class="hstop"><div class="hsh"><h2 id="hsdT">${esc(H.title)}</h2><button type="button" class="hsx" data-hsclose="1" aria-label="Close">×</button></div><p class="hsi">${esc(H.intro)}</p>
     <div class="hstabs" role="tablist" aria-label="${esc(H.title)}">${H.tabs.map(([k,l])=>`<button type="button" role="tab" id="hst-${k}" data-hstab="${k}" aria-controls="hsp" aria-selected="false" tabindex="-1">${esc(l)}</button>`).join("")}</div></div>
     <div id="hsp" role="tabpanel" tabindex="0"></div></dialog>`);
-  const dl=$("#hsd"),pn=$("#hsp"),T=ymd(new Date());let TAB="start";const G={area:"",kind:""};
+  const dl=$("#hsd"),pn=$("#hsp"),T=ymd(new Date()),HW=H.word||"homeschool";let TAB="start";const G={area:"",kind:""};
   /* text: **bold**, [label](url); listed place names become card links (full names only: the page has no location) */
   const fmt=t=>String(t).split(/(\[[^\]]+\]\([^)\s]+\))/).map(s=>{const m=s.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
     if(m)return`<a href="${esc(m[2])}"${/^https?:/.test(m[2])?' target="_blank" rel="noopener"':""}>${esc(m[1])}</a>`;
@@ -4150,15 +4151,17 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   const url=k=>H.S[k]||k,host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(_){return"source"}};
   const src=l=>l&&l.length?` <span class="hssrc">${l.length>1?"Sources: ":"Source: "}${[...new Set(l.map(url))].map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>`:"";
   const btn=(p,label)=>`<a class="plink" translate="no" href="#${p.id}" data-plink="${p.id}">${esc(label||p.n)}</a>`;
-  const ctyOf=t=>{const r=MT.find(x=>x[0]===t);return r?r[1]:""},areaOf=c=>(H.areas.find(a=>a[1].split(" ").includes(c))||[""])[0];
+  /* areas: [name, "County County"] (a town's county from the towns table) or [name, ["Town", …]] (whole town names, for a region without counties) */
+  const byTown=H.areas.some(a=>Array.isArray(a[1])),ctyOf=t=>{if(byTown)return t;const r=MT.find(x=>x[0]===t);return r?r[1]:""},
+    areaOf=c=>(H.areas.find(a=>Array.isArray(a[1])?a[1].includes(c):a[1].split(" ").includes(c))||[""])[0];
   function groups(){const m=new Map();PLACES.forEach(p=>{const g=p.gp;if(!g||g.u&&T>g.u)return;const n=g.n||p.n;if(!m.has(n))m.set(n,[]);m.get(n).push(p)});
     return[...m].map(([n,ps])=>{const cs=[...new Set(ps.map(p=>ctyOf(p.t)).filter(Boolean))];return{n,ps,g:ps[0].gp,cs,areas:[...new Set(cs.map(areaOf))],min:Math.min(...ps.map(p=>p.min??1e9))}})}
   const row=(k,v)=>v?`<dt>${k}</dt><dd>${fmt(v)}</dd>`:"";
   const facts=p=>{const g=p.gp;return row("Meets",g.me||p.hs)+row("Ages",g.ag)+row("Cost",g.ct||p.ct)};
   const web=(g,p)=>{const w=g.w||p.web;return w?`<p class="web"><a href="https://${esc(w.replace(/^https?:\/\//,""))}" target="_blank" rel="noopener">${/facebook\.com/.test(w)?"Facebook page":"Website"}</a></p>`:""};
-  function gcard(x){const{g,ps}=x,one=ps.length===1,p=ps[0],kind=g.k?g.k[0].toUpperCase()+g.k.slice(1):"";
+  function gcard(x){const{g,ps}=x,one=ps.length===1,p=ps[0],kind=g.k?(H.kname&&H.kname[g.k])||g.k[0].toUpperCase()+g.k.slice(1):"";
     const town=one?(g.t||p.t):[...new Set(ps.map(q=>q.gp.t||q.t))].join(", "),far=HOME.unset||x.min>=1e9?"":` · ${fmtMin(x.min)}`;
-    return`<article class="hscard"><h4>${one?btn(p,x.n):esc(x.n)}</h4><p class="meta">${esc([kind,town+(x.cs.length?` (${x.cs.join(" / ")} County)`:"")].filter(Boolean).join(" · "))}${far}</p>`
+    return`<article class="hscard"><h4>${one?btn(p,x.n):esc(x.n)}</h4><p class="meta">${esc([kind,town+(x.cs.length&&!byTown?` (${x.cs.join(" / ")} County)`:"")].filter(Boolean).join(" · "))}${far}</p>`
       +(one?`<dl>${facts(p)}${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`:ps.map(q=>`<div class="sub"><b>${btn(q)}</b><dl>${facts(q)}</dl></div>`).join("")+`<dl>${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`)
       +web(g,p)+`</article>`}
   const chip=(k,v,l,on)=>`<button type="button" class="chip" data-hsg="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}</button>`;
@@ -4176,14 +4179,14 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
         +`<div class="hschips" role="group" aria-label="Kind of group">${chip("kind","","All kinds",!G.kind)}${K.map(k=>chip("kind",k,H.kinds[k],G.kind===k)).join("")}</div>`
         +`<p class="hscount" aria-live="polite">${l.length} ${l.length===1?"group":"groups"}${HOME.unset?", A to Z":`, nearest to ${esc(HOME.label)} first`}</p>`+l.map(gcard).join("")
         +`<p>${fmt(H.groupsEnd)}</p>${fb?`<article class="hscard"><h4>${btn(fb)}</h4>${fb.ed?`<p>${lk(fb.ed,fb.id)}</p>`:""}</article>`:""}`
-        +`<p>Know a group that should be here? <button type="button" class="link" data-hssugg="1">Suggest a homeschool group</button></p>`},
+        +`<p>Know a group that should be here? <button type="button" class="link" data-hssugg="1">Suggest a ${HW} group</button></p>`},
     resources:()=>{const n=PLACES.filter(p=>p.fl.includes("hsprog")).length,hm=nowHM();
       const ev=EVENTS.filter(e=>e.hs).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===T&&evDoneToday(e,hm))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d)
         .sort((a,b)=>a.d-b.d||(HOME.unset?0:a.e.p.min-b.e.p.min));
       const libs=[...new Map(EVENTS.filter(e=>e.hs&&e.p.ty==="library"&&evNext(e,today(),75)).map(e=>[e.p.id,e])).values()].sort((a,b)=>HOME.unset?a.p.n.localeCompare(b.p.n):a.p.min-b.p.min);
-      return`<p class="lead">${fmt(H.resLead)}</p><h3>On Free Afternoons</h3><div class="hsgo"><button type="button" class="btn pri" data-hsgo="places">See ${n} places with homeschool programs</button><button type="button" class="btn" data-hsgo="events">See homeschool events</button></div>`
+      return`<p class="lead">${fmt(H.resLead)}</p><h3>On Free Afternoons</h3><div class="hsgo"><button type="button" class="btn pri" data-hsgo="places">See ${n} places with ${HW} programs</button><button type="button" class="btn" data-hsgo="events">See ${HW} events</button></div>`
         +(ev.length?`<h3>Coming up</h3>`+ev.slice(0,6).map(({e,d})=>`<div class="hsev"><span class="evd"><b>${DOWS[d.getDay()]}</b>${esc(MN[d.getMonth()])} ${d.getDate()}</span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),btn(e.p),esc(e.p.t),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></div>`).join(""):"")
-        +(libs.length?`<h3>Library homeschool meetups</h3><ul>${libs.map(e=>`<li>${btn(e.p)} (${esc(e.p.t)}): ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).toLowerCase()):""}</li>`).join("")}</ul>`:"")
+        +(libs.length?`<h3>Library ${HW} meetups</h3><ul>${libs.map(e=>`<li>${btn(e.p)} (${esc(e.p.t)}): ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).toLowerCase()):""}</li>`).join("")}</ul>`:"")
         +H.res.map(r=>`<h3>${esc(r.h)}</h3><dl class="hsres">${r.items.map(([b,t,s])=>`<dt>${fmt(b)}</dt><dd>${fmt(t)}${src(s)}</dd>`).join("")}</dl>`).join("")}};
   function show(t,focus){if(!V[t])t="start";TAB=t;dl.querySelectorAll("[data-hstab]").forEach(b=>{const on=b.dataset.hstab===t;b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1});
     pn.setAttribute("aria-labelledby","hst-"+t);pn.innerHTML=V[t]()+`<p class="hsfoot">${esc(H.foot)}</p>`;pn.scrollTop=0;
