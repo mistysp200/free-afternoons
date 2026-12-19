@@ -127,7 +127,7 @@ module.exports = {
     ["play area", 0, ["Bower Community Playground", "Parkland C.L.A.S.S. Playground"], 4],
     ["indoor play space", 0, ["Abbey Centre Indoor Play Space"], 1],
     ["pool", 0, ["Don Moore Recreation Centre (indoor pool)", "Don Moore Recreation Centre outdoor pool"], 2],
-    ["swimming", 0, ["Collicutt Centre", "Don Moore Recreation Centre (indoor pool)"], 5],
+    ["swimming", 0, ["Collicutt Centre", "Don Moore Recreation Centre (indoor pool)"], 6],
     ["wave pool", 0, ["Collicutt Centre"], 1],
     ["sledding", 0, ["Rotary Park Inclusive Playground & Toboggan Hill"], 2],
     ["sliding", 0, ["Rotary Park Inclusive Playground & Toboggan Hill"], 2],
