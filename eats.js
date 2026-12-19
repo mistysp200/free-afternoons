@@ -124,5 +124,14 @@ window.EATS=[
 {n:"Day's Store",t:"Belgrade Lakes",ll:[44.52916,-69.88854],k:"café",w:"Family-run lakeside store since 1958, with a deli and cafe",m:"6-9",web:"daysstore.com"},
 {n:"Dolly's Restaurant",t:"Frenchville",ll:[47.35234,-68.36029],k:"diner",w:"Family diner serving homemade food",m:"all",web:"facebook.com/dollysrestaurant"},
 {n:"Unity House of Pizza",t:"Unity",ll:[44.61176,-69.33405],k:"pizza",w:"Pizza with homemade dough, to eat in or take out",m:"all",web:"facebook.com/profile.php?id=100050929641440"},
-{n:"Gorham House of Pizza",t:"Gorham",ll:[43.67939,-70.44307],k:"pizza",w:"Family restaurant serving pizza, calzones, subs and salads since 1981",m:"all",web:"ghop.me"}
+{n:"Gorham House of Pizza",t:"Gorham",ll:[43.67939,-70.44307],k:"pizza",w:"Family restaurant serving pizza, calzones, subs and salads since 1981",m:"all",web:"ghop.me"},
+{n:"Fryeburg House of Pizza",t:"Fryeburg",ll:[44.01642,-70.98022],k:"pizza",w:"Pizza, calzones, Greek food and sandwiches; dine in or take out, breakfast too",m:"all",web:"fryeburghouseofpizza.com"},
+{n:"Calzolaio Pasta Co.",t:"Wilton",ll:[44.58647,-70.23255],k:"family restaurant",w:"Homemade pasta and sauces and brick-oven-style pizza, with takeout",m:undefined,web:"calzolaiopasta.com"},
+{n:"Monson General Store",t:"Monson",ll:[45.28667,-69.50124],k:"general store",w:"Deli sandwiches and soups to eat in or take out; summer tables on the lawn above Lake Hebron",m:"all",web:"pinelandfarms.org/monson-general-store"},
+{n:"Oquossoc Grocery",t:"Oquossoc",ll:[44.96629,-70.77341],k:"general store",w:"Family-owned village market with an all-day take-out menu: breakfast, soups, deli sandwiches, burgers and pizza",m:"all",web:"oquossocgrocery.com"},
+{n:"Looney Moose Cafe",t:"Stratton",ll:[45.13835,-70.43003],k:"cafe",w:"Breakfast, brunch and lunch with homemade donuts; online ordering for pickup",m:undefined,web:"thelooneymoosecafe.com"},
+{n:"44 North Coffee",t:"Deer Isle",ll:[44.22426,-68.67902],k:"cafe",w:"Island coffee roaster's café with locally made pastries and coffee to go",m:"all",web:"44northcoffee.com"},
+{n:"Johnson's Seafood & Steak",t:"North Berwick",ll:[43.30454,-70.73949],k:"family restaurant",w:"Family restaurant serving breakfast, lunch and dinner, with dine-in and take-out",m:undefined,web:"johnsonsseafoodandsteak.com"},
+{n:"Gillmor's Restaurant",t:"Lincoln",ll:[45.35711,-68.5249],k:"family restaurant",w:"Pizza, burgers and comfort food with a kids' menu and high chairs; takeout too",m:undefined,web:"gillmors.com"},
+{n:"Union Breakfast & Pizza",t:"Lebanon",ll:[43.40638,-70.87315],k:"cafe",w:"Breakfast and pizza made from scratch in an open kitchen you can watch",m:undefined,web:"unionbreakfast.com"}
 ];
