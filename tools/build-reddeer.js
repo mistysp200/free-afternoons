@@ -61,6 +61,8 @@ function repRe(re, b, n = 1) {
 /* ---- head ---- */
 /* example searches in the search box: only ones this region's data supports (no tide pools) */
 rep(`const QEX=["sledding:12-3","ice skating:12-3","cross country skiing:12-3","snowshoeing:12-3","Christmas trees:11-12","maple sugaring:3-4","waterfalls:4-11","bird watching:4-10","hiking:4-11","disc golf:4-11","sea kayaking:5-9","boat tours:5-10","tide pools:6-9","splash pads:6-8","beaches:6-9","pick your own:6-10","blueberries:7-8","apple picking:9-10","pumpkins:9-10","corn maze:9-10","lighthouses","planetarium","farm animals","trains","museums","story time"];`, `const QEX=["sledding:11-3","tobogganing:11-3","ice skating:11-3","cross country skiing:11-3","wave pool","dinosaurs","fossils","trains","trampoline","climbing","museums","story time","hiking:5-10","waterfalls:5-10","bison:5-10","horseback riding:5-9","canoe:5-9","disc golf:5-10","splash pads:6-8","strawberries:6-7","pick your own:7-9","pumpkins:9-10"];`);
+/* the Homeschool Resources page (homeschool.js) is Maine only until this region has its own homeschool.js */
+if (!fs.existsSync(path.join(ROOT, "reddeer/homeschool.js"))) repRe(/<script src="homeschool\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
 /* Maine-only banner treatment and photo credit */
 repRe(/\/\*MAINE-BANNER\*\/[\s\S]*?\/\*END-MAINE-BANNER\*\/\n/, "");
 rep(`  <span class="phcred by">by Ryan Knaus</span>\n`, "");

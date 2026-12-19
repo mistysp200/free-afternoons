@@ -15,6 +15,12 @@ for (const dir of ["", "reddeer", "nnj"]) {
     if ((s.match(re) || []).length !== 1) throw new Error(`${label}: expected one <script src="${d}"> tag`);
     s = s.replace(re, `<script src="${d}?v=${fp([fs.readFileSync(path.join(ROOT, dir, d))])}"></script>`);
   }
+  /* optional per-region page data (Homeschool Resources): stamped when the page loads it */
+  for (const d of ["homeschool.js"]) {
+    const re = new RegExp(`<script src="${d.replace(".", "\\.")}(\\?v=[0-9a-f]*)?"></script>`, "g"), n = (s.match(re) || []).length;
+    if (n > 1) throw new Error(`${label}: more than one <script src="${d}"> tag`);
+    if (n) s = s.replace(re, `<script src="${d}?v=${fp([fs.readFileSync(path.join(ROOT, dir, d))])}"></script>`);
+  }
   const dd = path.join(ROOT, dir, "drive");
   const files = fs.existsSync(dd) ? fs.readdirSync(dd).filter(n => n.endsWith(".json")).sort() : [];
   const dv = fp(files.flatMap(n => [Buffer.from(n), fs.readFileSync(path.join(dd, n))]));

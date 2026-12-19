@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-t/UfYpfDmKETU7Z88pz7l9ujrwYykIvdH7MMT2Po+ko=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-s/WS4jVSd4QDNw80thHaQpY79ayAOSblw6M8BmZgb2M=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="40f8a056fd">
 <title>Free Afternoons · Central Alberta</title>
@@ -943,6 +943,51 @@ body.giftopen{overflow:hidden}
 #gift.bye{opacity:0;transition:opacity .4s}
 @media (prefers-reduced-motion:reduce){#gift .gopen{animation:none}#gift.torn .gh.l,#gift.torn .gh.r,#gift.torn2 .gh.jl,#gift.torn2 .gh.jr{animation:gout .3s forwards}#gift .gfl{display:none}#gift .gcard{animation:gfade .3s both}}
 @keyframes gout{to{opacity:0}}
+/* Homeschool Resources page (homeschool.js): a header button (a pill in the hero up to 900px, where a signed-in header has no room) opens a tabbed dialog */
+.hspill{display:none}
+@media(min-width:901px){#hsBtn{margin-left:auto}#hsBtn~#authBtn{margin-left:0}}
+@media(max-width:900px){#hsBtn{display:none}.hero .hspill{display:flex;width:fit-content;align-items:center;gap:6px;margin:-4px auto 10px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(10,30,20,.45);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}.hero .hspill svg{width:16px;height:16px;color:#f5c04a}}
+#hsd{max-width:min(780px,calc(100vw - 16px));padding:0}
+#hsd[open]{display:flex;flex-direction:column;height:min(920px,calc(100dvh - 24px))}
+#hsd .hstop{flex:none;padding:16px 18px 0;border-bottom:1px solid var(--line)}
+#hsd .hsh{display:flex;align-items:flex-start;gap:8px}#hsd h2{flex:1;margin:0;font-size:24px;line-height:1.2}
+#hsd .hsx{flex:none;width:40px;height:40px;margin:-6px -8px 0 0;border:0;border-radius:10px;background:transparent;color:var(--mute);font-size:24px;cursor:pointer}
+#hsd .hsi{margin:6px 0 10px;color:var(--mute);font-size:15px}
+.hstabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 14px}.hstabs::-webkit-scrollbar{display:none}
+.hstabs button{flex:none;border:0;background:none;color:var(--ink);font:600 15px Inter,sans-serif;padding:10px 12px 9px;border-bottom:3px solid transparent;border-radius:8px 8px 0 0;cursor:pointer;white-space:nowrap}
+.hstabs button[aria-selected=true]{color:var(--sea2);border-bottom-color:var(--sea2)}
+@media(hover:hover){.hstabs button:hover{background:color-mix(in srgb,var(--sea2) 12%,transparent)}}
+.hstabs button:focus-visible,#hsd .hsx:focus-visible{outline:3px solid var(--buoy);outline-offset:-3px}
+#hsp{flex:1;overflow-y:auto;padding:16px 18px 20px;font-size:15.5px;line-height:1.5}
+#hsp:focus-visible{outline:none}
+#hsp h3{font-size:18px;margin:20px 0 6px}#hsp h3:first-child{margin-top:0}
+#hsp p{margin:0 0 8px}#hsp ul,#hsp ol{margin:4px 0 8px;padding-left:22px}#hsp li{margin:3px 0}
+#hsp .lead{font-size:16px;margin-bottom:14px}
+#hsp .hsfoot{margin:22px 0 0;padding-top:12px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+.hssrc{font-size:13px;color:var(--mute);white-space:nowrap}.hssrc a{color:var(--mute)}
+.hsq{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0 0 8px}
+.hsq>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:600}
+.hsq>summary::-webkit-details-marker{display:none}
+.hsq>summary::after{content:"";flex:none;margin-left:auto;width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .15s}
+.hsq[open]>summary::after{transform:rotate(-135deg)}
+.hsq>p{margin:0;padding:0 14px 12px}
+.hssteps{display:flex;align-items:stretch;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+#hsp .hssteps li{flex:1;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;padding:10px 6px;border-radius:12px;background:color-mix(in srgb,var(--sea2) 14%,var(--card));border:1.5px solid var(--edge);font-weight:600;font-size:14px;line-height:1.25}
+.hssteps li b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--sea);color:#fff;font-size:14px}
+.hssteps .ar{flex:none;align-self:center;color:var(--mute);font-size:18px}
+.hscard{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;margin:0 0 10px}
+#hsp .hscard h3,#hsp .hscard h4{margin:0 0 4px;font-size:17px}.hscard .meta{color:var(--mute);font-size:14px;margin:0 0 6px}
+.hscard dl{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:3px 10px;margin:6px 0;font-size:15px}.hscard dt{color:var(--mute);font-weight:600}.hscard dd{margin:0;overflow-wrap:anywhere}
+.hscard .sub{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+.hscard .web{font-size:14.5px}
+.hschips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.hschips .chip{min-height:34px;padding:5px 11px;font-size:13.5px}
+.hscount{color:var(--mute);font-size:14px;margin:4px 0 10px}
+.hsev{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:2px 10px;align-items:start;padding:8px 0;border-top:1px solid var(--line)}
+.hsev .evd{display:flex;flex-direction:column;align-items:center;line-height:1.15;font-size:13px;color:var(--mute)}.hsev .evd b{color:var(--ink);font-size:14px}
+.hsev small{display:block;color:var(--mute);font-size:13.5px}
+.hsgo{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.hsres dt{font-weight:700;margin-top:10px}.hsres dd{margin:2px 0 0}
+@media(max-width:600px){#hsd{max-width:calc(100vw - 12px)}#hsd[open]{height:calc(100dvh - 12px);max-height:none}#hsd .hstop{padding:14px 14px 0}.hstabs{margin:0 -14px;padding:0 6px;gap:0}.hstabs button{padding:10px 6px 9px;font-size:14px}#hsp{padding:14px 14px 18px}.hssteps{gap:4px}#hsp .hssteps li{font-size:13px;padding:8px 4px}.hssteps .ar{font-size:14px}}
 </style>
 </head>
 <body data-tab="places">
@@ -3813,8 +3858,82 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a> · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a>${window.HSR?` · <a href="#homeschool">Homeschool resources</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
+/* ---------- Homeschool Resources: a tabbed page in a dialog, words and sources from homeschool.js (HSR). A site without
+   that file shows no button. Opens from the header button (the hero pill on phones), the footer, or #homeschool[=tab].
+   The Groups tab is drawn from places.js: listings with gp {n group name (listings sharing it make one card), k kind,
+   t town shown, me meets, ag ages, ct cost, fa faith (only as the group states it), jn joining, w website, u last day}.
+   Anything not in gp comes from the listing (hs, ct, web). Place names in the text open their small cards. ---------- */
+{const H=window.HSR;if(H){
+  const ICO=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 4l9 6.5M5.5 9v10.5h13V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M9.5 19.5v-5h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>`;
+  $("#authBtn").insertAdjacentHTML("beforebegin",`<button class="mybtn" id="hsBtn" type="button" aria-haspopup="dialog" aria-label="${esc(H.title)}"><span aria-hidden="true">${ICO}</span> Homeschool</button>`);
+  $(".hero .mph").insertAdjacentHTML("afterend",`<button type="button" class="hspill" data-hsopen="start">${ICO} ${esc(H.title)}</button>`);
+  document.body.insertAdjacentHTML("beforeend",`<dialog id="hsd" aria-labelledby="hsdT"><div class="hstop"><div class="hsh"><h2 id="hsdT">${esc(H.title)}</h2><button type="button" class="hsx" data-hsclose="1" aria-label="Close">×</button></div><p class="hsi">${esc(H.intro)}</p>
+    <div class="hstabs" role="tablist" aria-label="${esc(H.title)}">${H.tabs.map(([k,l])=>`<button type="button" role="tab" id="hst-${k}" data-hstab="${k}" aria-controls="hsp" aria-selected="false" tabindex="-1">${esc(l)}</button>`).join("")}</div></div>
+    <div id="hsp" role="tabpanel" tabindex="0"></div></dialog>`);
+  const dl=$("#hsd"),pn=$("#hsp"),T=ymd(new Date());let TAB="start";const G={area:"",kind:""};
+  /* text: **bold**, [label](url); listed place names become card links (full names only: the page has no location) */
+  const fmt=t=>String(t).split(/(\[[^\]]+\]\([^)\s]+\))/).map(s=>{const m=s.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if(m)return`<a href="${esc(m[2])}"${/^https?:/.test(m[2])?' target="_blank" rel="noopener"':""}>${esc(m[1])}</a>`;
+    return lk(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}).join("");
+  const url=k=>H.S[k]||k,host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(_){return"source"}};
+  const src=l=>l&&l.length?` <span class="hssrc">${l.length>1?"Sources: ":"Source: "}${[...new Set(l.map(url))].map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>`:"";
+  const btn=(p,label)=>`<button type="button" class="plink" translate="no" data-plink="${p.id}">${esc(label||p.n)}</button>`;
+  const ctyOf=t=>{const r=MT.find(x=>x[0]===t);return r?r[1]:""},areaOf=c=>(H.areas.find(a=>a[1].split(" ").includes(c))||[""])[0];
+  function groups(){const m=new Map();PLACES.forEach(p=>{const g=p.gp;if(!g||g.u&&T>g.u)return;const n=g.n||p.n;if(!m.has(n))m.set(n,[]);m.get(n).push(p)});
+    return[...m].map(([n,ps])=>{const cs=[...new Set(ps.map(p=>ctyOf(p.t)).filter(Boolean))];return{n,ps,g:ps[0].gp,cs,areas:[...new Set(cs.map(areaOf))],min:Math.min(...ps.map(p=>p.min??1e9))}})}
+  const row=(k,v)=>v?`<dt>${k}</dt><dd>${fmt(v)}</dd>`:"";
+  const facts=p=>{const g=p.gp;return row("Meets",g.me||p.hs)+row("Ages",g.ag)+row("Cost",g.ct||p.ct)};
+  const web=(g,p)=>{const w=g.w||p.web;return w?`<p class="web"><a href="https://${esc(w.replace(/^https?:\/\//,""))}" target="_blank" rel="noopener">${/facebook\.com/.test(w)?"Facebook page":"Website"}</a></p>`:""};
+  function gcard(x){const{g,ps}=x,one=ps.length===1,p=ps[0],kind=g.k?g.k[0].toUpperCase()+g.k.slice(1):"";
+    const town=one?(g.t||p.t):[...new Set(ps.map(q=>q.gp.t||q.t))].join(", "),far=HOME.unset||x.min>=1e9?"":` · ${fmtMin(x.min)}`;
+    return`<article class="hscard"><h4>${one?btn(p,x.n):esc(x.n)}</h4><p class="meta">${esc([kind,town+(x.cs.length?` (${x.cs.join(" / ")} County)`:"")].filter(Boolean).join(" · "))}${far}</p>`
+      +(one?`<dl>${facts(p)}${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`:ps.map(q=>`<div class="sub"><b>${btn(q)}</b><dl>${facts(q)}</dl></div>`).join("")+`<dl>${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`)
+      +web(g,p)+`</article>`}
+  const chip=(k,v,l,on)=>`<button type="button" class="chip" data-hsg="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}</button>`;
+  const V={
+    start:()=>H.faq.map(([q,a,s])=>`<details class="hsq"><summary>${esc(q)}</summary><p>${fmt(a)}${src(s)}</p></details>`).join(""),
+    law:()=>`<p class="lead">${fmt(H.lawLead)}</p><ol class="hssteps" aria-label="The yearly steps">${H.steps.map((s,i)=>`${i?'<span class="ar" aria-hidden="true">→</span>':""}<li><b>${i+1}</b>${esc(s)}</li>`).join("")}</ol>`
+      +H.law.map((x,i)=>`<h3>${i+1}. ${esc(x.h)}</h3>${(x.p||[]).slice(0,1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ul?`<ul>${x.ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${(x.p||[]).slice(1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ol?`<ol>${x.ol.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol>`:""}<p>${src(x.s)}</p>`).join("")
+      +`<h3>Read it yourself</h3><ul>${H.lawLinks.map(([l,k])=>`<li><a href="${esc(url(k))}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("")}</ul>`,
+    advice:()=>`<p class="lead">${fmt(H.adviceLead)}</p>`+H.advice.map(a=>{let ul=a.ul||[];if(a.xt&&T>a.xt[0])ul=ul.map(t=>t===a.xt[1]?a.xt[2]:t);
+      return`<section class="hscard"><h3>${esc(a.h)}</h3><dl><dt>For</dt><dd>${fmt(a.f)}</dd><dt>How</dt><dd>${fmt(a.how)}</dd></dl>${ul.length?`<ul>${ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${a.s.length?`<p>${src(a.s)}</p>`:""}</section>`}).join(""),
+    groups:()=>{const all=groups(),A=H.areas.map(a=>a[0]).filter(a=>all.some(x=>x.areas.includes(a))),K=Object.keys(H.kinds).filter(k=>all.some(x=>x.g.k===k));
+      const l=all.filter(x=>(!G.area||x.areas.includes(G.area))&&(!G.kind||x.g.k===G.kind)).sort((a,b)=>HOME.unset?a.n.localeCompare(b.n):a.min-b.min||a.n.localeCompare(b.n));
+      const fb=PLACES.find(p=>p.n===H.fbPlace);
+      return`<p class="lead">${fmt(H.groupsLead)}</p><div class="hschips" role="group" aria-label="Area">${chip("area","","All areas",!G.area)}${A.map(a=>chip("area",a,a,G.area===a)).join("")}</div>`
+        +`<div class="hschips" role="group" aria-label="Kind of group">${chip("kind","","All kinds",!G.kind)}${K.map(k=>chip("kind",k,H.kinds[k],G.kind===k)).join("")}</div>`
+        +`<p class="hscount" aria-live="polite">${l.length} ${l.length===1?"group":"groups"}${HOME.unset?", A to Z":`, nearest to ${esc(HOME.label)} first`}</p>`+l.map(gcard).join("")
+        +`<p>${fmt(H.groupsEnd)}</p>${fb?`<article class="hscard"><h4>${btn(fb)}</h4>${fb.ed?`<p>${lk(fb.ed,fb.id)}</p>`:""}</article>`:""}`
+        +`<p>Know a group that should be here? <button type="button" class="link" data-hssugg="1">Suggest a homeschool group</button></p>`},
+    resources:()=>{const n=PLACES.filter(p=>p.fl.includes("hsprog")).length,hm=nowHM();
+      const ev=EVENTS.filter(e=>e.hs).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===T&&evDoneToday(e,hm))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d)
+        .sort((a,b)=>a.d-b.d||(HOME.unset?0:a.e.p.min-b.e.p.min));
+      const libs=[...new Map(EVENTS.filter(e=>e.hs&&e.p.ty==="library"&&evNext(e,today(),75)).map(e=>[e.p.id,e])).values()].sort((a,b)=>HOME.unset?a.p.n.localeCompare(b.p.n):a.p.min-b.p.min);
+      return`<p class="lead">${fmt(H.resLead)}</p><h3>On Free Afternoons</h3><div class="hsgo"><button type="button" class="btn pri" data-hsgo="places">See ${n} places with homeschool programs</button><button type="button" class="btn" data-hsgo="events">See homeschool events</button></div>`
+        +(ev.length?`<h3>Coming up</h3>`+ev.slice(0,6).map(({e,d})=>`<div class="hsev"><span class="evd"><b>${DOWS[d.getDay()]}</b>${esc(MN[d.getMonth()])} ${d.getDate()}</span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),btn(e.p),esc(e.p.t),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></div>`).join(""):"")
+        +(libs.length?`<h3>Library homeschool meetups</h3><ul>${libs.map(e=>`<li>${btn(e.p)} (${esc(e.p.t)}): ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).toLowerCase()):""}</li>`).join("")}</ul>`:"")
+        +H.res.map(r=>`<h3>${esc(r.h)}</h3><dl class="hsres">${r.items.map(([b,t,s])=>`<dt>${fmt(b)}</dt><dd>${fmt(t)}${src(s)}</dd>`).join("")}</dl>`).join("")}};
+  function show(t,focus){if(!V[t])t="start";TAB=t;dl.querySelectorAll("[data-hstab]").forEach(b=>{const on=b.dataset.hstab===t;b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1});
+    pn.setAttribute("aria-labelledby","hst-"+t);pn.innerHTML=V[t]()+`<p class="hsfoot">${esc(H.foot)}</p>`;pn.scrollTop=0;
+    const want="#homeschool"+(t==="start"?"":"="+t);if(location.hash!==want)history.replaceState(null,"",location.pathname+location.search+want);
+    if(focus)$("#hst-"+t).focus()}
+  function open(t){show(t||TAB);if(!dl.open)dl.showModal();$("#hst-"+TAB).focus()}
+  dl.addEventListener("close",()=>{if(/^#homeschool/.test(location.hash))history.replaceState(null,"",location.pathname+location.search)});
+  dl.addEventListener("keydown",e=>{const b=e.target.closest("[data-hstab]");if(!b)return;const ks=H.tabs.map(x=>x[0]),i=ks.indexOf(b.dataset.hstab);
+    const j=e.key==="ArrowRight"?(i+1)%ks.length:e.key==="ArrowLeft"?(i-1+ks.length)%ks.length:e.key==="Home"?0:e.key==="End"?ks.length-1:-1;if(j<0)return;e.preventDefault();show(ks[j],true)});
+  dl.addEventListener("click",e=>{const b=e.target.closest("[data-hstab],[data-hsclose],[data-hsg],[data-hsgo],[data-hssugg]");if(!b)return;const d=b.dataset;
+    if(d.hstab)return show(d.hstab);if(d.hsclose)return dl.close();
+    if(d.hsg){G[d.hsg]=d.v;const y=pn.scrollTop;show("groups");pn.scrollTop=y;return}
+    if(d.hssugg)return openSugg("homeschool");
+    if(d.hsgo){dl.close();setTab("places");Object.assign(F,{hs:true});if(VIEW!==d.hsgo)setView(d.hsgo);else render();setTimeout(()=>toResults(true))}});
+  document.addEventListener("click",e=>{const b=e.target.closest("[data-hsopen]");if(b){e.preventDefault();open(b.dataset.hsopen)}});
+  $("#hsBtn").addEventListener("click",()=>open("start"));
+  /* "See full listing" in a small card opened from this page goes to the listing, so the page steps aside */
+  document.addEventListener("click",e=>{if(dl.open&&e.target.closest("#pmini [data-pmfull]"))dl.close()},true);
+  const fromHash=()=>{const m=location.hash.match(/^#homeschool(?:=(\w+))?$/);if(m)open(m[1]||"start")};
+  window.addEventListener("hashchange",fromHash);setTimeout(fromHash)}}
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
 /* ---------- Language help: phones and browsers translate the page for free, so the site shows how, in each of its
    common languages (LANGS, set per site by the build), instead of loading a translation service. Place names, towns
