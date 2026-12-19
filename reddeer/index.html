@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-s/WS4jVSd4QDNw80thHaQpY79ayAOSblw6M8BmZgb2M=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1pT+P++1Jm9gNYV9fQInLx38OXogLL3eIDP0oglvn0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="40f8a056fd">
 <title>Free Afternoons · Central Alberta</title>
@@ -988,6 +988,34 @@ body.giftopen{overflow:hidden}
 .hsgo{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .hsres dt{font-weight:700;margin-top:10px}.hsres dd{margin:2px 0 0}
 @media(max-width:600px){#hsd{max-width:calc(100vw - 12px)}#hsd[open]{height:calc(100dvh - 12px);max-height:none}#hsd .hstop{padding:14px 14px 0}.hstabs{margin:0 -14px;padding:0 6px;gap:0}.hstabs button{padding:10px 6px 9px;font-size:14px}#hsp{padding:14px 14px 18px}.hssteps{gap:4px}#hsp .hssteps li{font-size:13px;padding:8px 4px}.hssteps .ar{font-size:14px}}
+/* Regional reading column (reading.js): desktop only, beside Places, under the trips panel */
+.rdcol{display:none}
+@media(min-width:1000px){body:not([data-view=events]):not([data-view=clubs]) .rdcol{display:block;margin-top:34px}}
+.rdhd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:6px}
+.rdhd h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--sea2)}
+.rdhd button{border:0;background:none;color:var(--mute);font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:2px;cursor:pointer;padding:4px 0}
+.rdhd button:focus-visible{outline:3px solid var(--buoy);outline-offset:2px;border-radius:4px}
+.rdcol.off .rdhd{border-bottom:0}.rdcol.off #rdlist{display:none}
+.rd{padding:26px 0 30px;border-bottom:1px solid var(--line)}
+.rd:last-child{border-bottom:0}
+.rd .kk{display:block;font:800 12px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--buoy);margin-bottom:8px}
+.rd .kk::before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--gold);margin-bottom:12px}
+.rd h3{font-size:25px;line-height:1.12;margin:0 0 10px;text-wrap:balance}
+.rd p{margin:0 0 10px;font-size:15px;line-height:1.6}
+.rd .go{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin:12px 0 6px;font-size:14px}
+.rd .go b{font:700 12px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.rd .hssrc{display:block;white-space:normal;font-size:12px;margin-top:8px;line-height:1.5}
+.rd ol{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:14px}
+.rd ol li{display:grid;grid-template-columns:30px 1fr;gap:0 10px;font-size:15px;line-height:1.55}
+.rd ol li>i{font:800 26px/1 Archivo,sans-serif;font-style:normal;color:var(--gold);padding-top:2px}
+.rd ol li strong{font-family:Archivo,sans-serif}
+.rd .nums{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin:8px 0 4px}
+.rd .nums div{border-top:2px solid var(--line);padding-top:8px}
+.rd .nums b{display:block;font:800 31px/1.05 Archivo,sans-serif;letter-spacing:-.03em;color:var(--sea2);overflow-wrap:anywhere}
+.rd .nums span{display:block;font-size:13px;line-height:1.4;color:var(--mute);margin-top:4px}
+.rd .art{display:block;width:100%;height:auto;margin:4px 0 12px;border-radius:12px}
+.rd .now{display:flex;gap:8px;align-items:center;background:var(--buoyBg);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 12px}
+.rd .now i{width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 30%,transparent)}
 </style>
 </head>
 <body data-tab="places">
@@ -1067,6 +1095,7 @@ body.giftopen{overflow:hidden}
       <p class="mleg" id="mleg" hidden><span><i class="y"></i>My trips</span><span><i></i>Other trips</span></p>
       <div class="dayv" id="dayv" hidden></div>
     </section>
+    <section class="rdcol" id="rdcol" aria-labelledby="rdh" hidden><div class="rdhd"><h2 id="rdh"></h2><button type="button" id="rdhide" aria-controls="rdlist">Hide</button></div><div id="rdlist"></div></section>
   </aside>
 </div>
 
@@ -3860,6 +3889,50 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
 
 $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a>${window.HSR?` · <a href="#homeschool">Homeschool resources</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
+/* ---------- Regional reading column ("Know your <region>"), words and sources from reading.js (READ = {title, items}).
+   Desktop only (1000px and up), on Places, under the trips panel. Four pieces at a time, one of each kind where the region has
+   them: a seasonal piece in its months (m "10-3"), else a story (b); a people list (li); a number grid (nums); another story.
+   The set changes every 3 days. Pieces stop where the place list ends (re-measured on resize, scroll and load), so a short list never leaves a long column.
+   "Hide" folds it to its heading (with Show). Place names in go and li open their small cards. ---------- */
+{const R=window.READ,C=$("#rdcol"),L=$("#rdlist");if(R&&R.items&&R.items.length&&C){
+  $("#rdh").textContent=R.title;
+  const host=u=>{try{return new URL(u).hostname.replace(/^www\d?\./,"")}catch(e){return u}};
+  const src=l=>{l=(l||[]).filter((u,i,a)=>a.findIndex(v=>host(v)===host(u))===i);return l.length?`<span class="hssrc">${l.length>1?"Sources: ":"Source: "}${l.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>`:""};
+  const pl=n=>{const q=n&&PLACES.find(x=>x.n===n&&!x.gone&&!x.same);return q?`<button type="button" class="plink" translate="no" data-plink="${q.id}">${esc(n)}</button>`:""};
+  const go=l=>{const a=(l||[]).map(pl).filter(Boolean);return a.length?`<div class="go"><b>Go see it</b>${a.join("")}</div>`:""};
+  const mo=new Date().getMonth()+1,inM=m=>{if(!m)return false;const[a,b]=String(m).split("-").map(Number),z=b||a;return a<=z?mo>=a&&mo<=z:mo>=a||mo<=z};
+  /* small drawn scenes (no photos to credit) */
+  const SC={sun:["#1c2f4a","#e98a4a","#f6c76a"],peak:["#2b4d73","#8fb4d4","#dbe7ef"],wave:["#1d4f6e","#4f93b0","#a9d3dc"],leaf:["#5a2a14","#c0602a","#f0b14a"],
+    snow:["#22324d","#5d7898","#c9d7e6"],stars:["#070d1f","#13264a","#1f6a5a"],bird:["#3d6f93","#9cc3d8","#e7eef0"],flower:["#4c7a9c","#a8cfe0","#e4efe0"]};
+  const art=(k,i)=>{const c=SC[k];if(!c)return"";const g="rdg"+i;let m="";
+    if(k==="sun")m=`<circle cx="160" cy="92" r="30" fill="#ffe6a3"/><g stroke="#ffe6a3" stroke-width="2.5" stroke-linecap="round" opacity=".8"><path d="M160 50v-14M128 60l-9-10M192 60l9-10M110 80l-14-5M210 80l14-5"/></g><path d="M0 110V88l40-14 26 9 38-24 30 18 26-6 36 12 30-16 40 15 54-10v38z" fill="#0f1a14"/>`;
+    if(k==="peak")m=`<path d="M0 110V80l60-34 34 20 62-52 44 34 30-14 90 46v30z" fill="#3c5a74"/><path d="M156 14l-20 17 10-2 8 8 9-9 13 6z" fill="#f4f8fb"/><path d="M0 110V92l70-16 60 12 70-18 60 14 60-8v34z" fill="#1d3527"/>`;
+    if(k==="wave")m=`<circle cx="250" cy="32" r="14" fill="#f8e7b0" opacity=".9"/><path d="M0 70q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0V110H0z" fill="#2c6f8e"/><path d="M0 84q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0V110H0z" fill="#1a4f68"/><path d="M0 98q20-8 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0V110H0z" fill="#0f3447"/>`;
+    if(k==="leaf")m=`<g fill="#ffd27a" opacity=".95"><ellipse cx="70" cy="50" rx="16" ry="9" transform="rotate(-30 70 50)"/><ellipse cx="160" cy="36" rx="18" ry="10" transform="rotate(20 160 36)" fill="#e2622b"/><ellipse cx="245" cy="60" rx="15" ry="8" transform="rotate(-50 245 60)" fill="#b8361c"/><ellipse cx="120" cy="80" rx="13" ry="7" transform="rotate(40 120 80)"/></g><path d="M0 110V96l80-8 80 6 80-10 80 6v20z" fill="#3a1d0f"/>`;
+    if(k==="snow")m=`<g fill="#fff" opacity=".85"><circle cx="40" cy="20" r="2"/><circle cx="90" cy="44" r="2.5"/><circle cx="150" cy="18" r="2"/><circle cx="200" cy="50" r="2.5"/><circle cx="260" cy="24" r="2"/><circle cx="300" cy="56" r="2"/><circle cx="120" cy="62" r="1.8"/><circle cx="230" cy="80" r="1.8"/></g><path d="M0 110V84q80-22 160 0t160-6v32z" fill="#eef3f8"/>`;
+    if(k==="stars")m=`<path d="M0 74q80-46 170-26t150-30v40q-80 26-160 10T0 92z" fill="#3fd49a" opacity=".35"/><g fill="#fff"><circle cx="30" cy="18" r="1.4"/><circle cx="80" cy="34" r="1"/><circle cx="130" cy="12" r="1.6"/><circle cx="190" cy="28" r="1"/><circle cx="240" cy="14" r="1.4"/><circle cx="290" cy="36" r="1.2"/><circle cx="60" cy="60" r="1"/><circle cx="270" cy="66" r="1"/></g><path d="M0 110V96l60-10 50 8 70-14 60 12 80-8v26z" fill="#050912"/>`;
+    if(k==="bird")m=`<g fill="none" stroke="#1f3340" stroke-width="2.4" stroke-linecap="round"><path d="M90 40q8-8 14 0q6-8 14 0"/><path d="M150 26q7-7 12 0q5-7 12 0"/><path d="M200 50q9-9 16 0q7-9 16 0"/><path d="M120 62q6-6 10 0q4-6 10 0"/></g><path d="M0 110V92q160-14 320 0v18z" fill="#4b7f63"/>`;
+    if(k==="flower")m=`<path d="M0 110V78q160-22 320 0v32z" fill="#4f8a4a"/><g><circle cx="60" cy="86" r="6" fill="#d8508a"/><circle cx="110" cy="94" r="5" fill="#f2c14a"/><circle cx="170" cy="84" r="6" fill="#e86b8f"/><circle cx="230" cy="96" r="5" fill="#f7e9f0"/><circle cx="280" cy="86" r="6" fill="#d8508a"/></g>`;
+    return `<svg class="art" viewBox="0 0 320 110" aria-hidden="true"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset=".62" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient></defs><rect width="320" height="110" fill="url(#${g})"/>${m}</svg>`};
+  const piece=(r,i)=>{let o=`<article class="rd"><span class="kk">${esc(r.k)}</span><h3>${esc(r.t)}</h3>`+art(r.art,i);
+    if(r.now&&inM(r.m))o+=`<p class="now"><i></i>${esc(r.now)}</p>`;
+    if(r.b)o+=r.b.map(p=>`<p>${esc(p)}</p>`).join("");
+    if(r.li)o+=`<ol>${r.li.map((x,j)=>`<li><i>${j+1}</i><div><strong>${esc(x[0])}</strong>${/^[,;.:]/.test(x[1])?"":" "}${esc(x[1])}${pl(x[2])?"<br>"+pl(x[2]):""}</div></li>`).join("")}</ol>`;
+    if(r.nums)o+=`<div class="nums">${r.nums.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>`;
+    return o+go(r.go)+src(r.src||(r.li||r.nums||[]).map(x=>x[x.length-1]))+"</article>"};
+  const P=Math.floor(Date.now()/864e5/3),at=(a,k)=>a.length?a[(P+k)%a.length]:null;
+  const S=R.items.filter(r=>r.m&&inM(r.m)),B=R.items.filter(r=>!r.m&&r.b),Li=R.items.filter(r=>!r.m&&r.li),N=R.items.filter(r=>!r.m&&r.nums);
+  const pick=[S.length?at(S,0):at(B,0),at(Li,0),at(N,0),at(B,S.length?0:1)].filter((r,i,a)=>r&&a.indexOf(r)===i);
+  L.innerHTML=pick.map(piece).join("");C.hidden=false;
+  /* stop where the place list ends (always keep the first piece) */
+  const fit=()=>{if(C.classList.contains("off"))return;const end=$("#results").getBoundingClientRect().bottom;let first=true,cut=false;
+    for(const a of L.children){a.hidden=cut;if(!cut&&!first&&a.getBoundingClientRect().bottom>end+40)a.hidden=cut=true;first=false}};
+  const hb=$("#rdhide"),setOff=v=>{C.classList.toggle("off",v);hb.textContent=v?"Show":"Hide";hb.setAttribute("aria-expanded",String(!v));if(!v)fit()};
+  setOff(!!store.get("fa.read.off",0));
+  hb.onclick=()=>{const v=!C.classList.contains("off");store.set("fa.read.off",v?1:0);setOff(v)};
+  if(window.ResizeObserver)new ResizeObserver(()=>fit()).observe($("#results"));
+  addEventListener("scroll",fit,{passive:true});addEventListener("load",fit);
+}}
 /* ---------- Homeschool Resources: a tabbed page in a dialog, words and sources from homeschool.js (HSR). A site without
    that file shows no button. Opens from the header button (the hero pill on phones), the footer, or #homeschool[=tab].
    The Groups tab is drawn from places.js: listings with gp {n group name (listings sharing it make one card), k kind,

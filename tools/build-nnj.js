@@ -30,6 +30,8 @@ rep(`Free Afternoons was built by a homeschooling father of twins who wanted a s
 /* privacy.html and terms.html here are this region's own pages (tools/build-legal.js) */
 /* the Homeschool Resources page (homeschool.js) is Maine only until this region has its own homeschool.js */
 if (!fs.existsSync(path.join(ROOT, "nnj/homeschool.js"))) repRe(/<script src="homeschool\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
+/* the reading column (reading.js) shows only where this region has its own reading.js */
+if (!fs.existsSync(path.join(ROOT, "nnj/reading.js"))) repRe(/<script src="reading\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
   `content="${NP} places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
