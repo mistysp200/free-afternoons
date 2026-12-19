@@ -2759,32 +2759,54 @@
   "n": "EVO Rock + Fitness",
   "t": "Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Orangutans are the biggest mammals that live in trees.",
     "https://nationalzoo.si.edu/animals/orangutan"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (home page had no history; About page fetch refused)",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "The climbing walls at EVO's Portland gym run from 24 to 42 feet tall, with about 17,000 square feet of surface to climb.",
+    "https://www.evorock.com/portland-me/info-membership/facility"
+   ],
+   [
+    "The gym's Kids' Fort rises from the lower floor to the second story and hides tunnels, rings, a slide and a castle-style climbing area inside.",
+    "https://www.evorock.com/portland-me/info-membership/facility"
+   ],
+   [
+    "Besides the fixed walls, the gym has a 24-foot portable climbing wall fitted with five automatic belays.",
+    "https://www.evorock.com/portland-me/info-membership/facility"
+   ]
+  ],
+  "note": "gym's own Facility page",
+  "batch": "me-q41"
  },
  {
   "i": 151,
   "n": "Salt Pump Climbing Co.",
   "t": "Scarborough",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The inventor of the popping push toy, the Corn Popper, sold the design for just 50 dollars.",
     "https://www.museumofplay.org/toys/fisher-price-corn-popper/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (home page had no history)",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "One of Salt Pump's partners, mountaineer Mark Richey, won climbing's Piolet d'Or in 2012 for the first ascent of Saser Kangri II, then the second-highest unclimbed mountain on Earth.",
+    "https://www.saltpumpclimbing.com/scarborough-maine/about-us/"
+   ],
+   [
+    "The same partner runs a woodworking firm and made the gym's custom shelving and its woodcut signs.",
+    "https://www.saltpumpclimbing.com/scarborough-maine/about-us/"
+   ]
+  ],
+  "note": "gym's own About Us page (partner bios; only a public-figure mountaineer named)",
+  "batch": "me-q41"
  },
  {
   "i": 152,
@@ -2952,32 +2974,66 @@
   "n": "Bath Area Family YMCA",
   "t": "Bath",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Fishing cats have been seen swimming underwater to grab ducks by the legs.",
     "https://animals.sandiegozoo.org/animals/fishing-cat"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "The Bath Y began with a meeting on May 30, 1856, in the vestry of Central Church, now known as the Chocolate Church, making it one of the oldest YMCAs in the country.",
+    "https://bathymca.org/history/"
+   ],
+   [
+    "Early Y meetings in Bath were mostly held in churches around the city and featured debates, lectures and essay readings.",
+    "https://bathymca.org/history/"
+   ],
+   [
+    "The Y got its own building on Summer Street in 1894, and over the years it even ran a hotel.",
+    "https://bathymca.org/history/"
+   ],
+   [
+    "Basketball was the Bath Y's main activity for many years, until the high schools built gyms of their own and town games moved there.",
+    "https://bathymca.org/history/"
+   ]
+  ],
+  "note": "Y's own Our History page",
+  "batch": "me-q41"
  },
  {
   "i": 159,
   "n": "Alfond Youth & Community Center",
   "t": "Waterville",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Harold Alfond was driving to the Skowhegan Fair in 1939 when a hitchhiker mentioned a shoe factory for sale. He skipped the fair, later sold his car, and bought the factory with his father.",
     "https://www.haroldalfondfoundation.org/about-the-foundation/harold-alfond/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "The Waterville Boys Club started on December 12, 1924, and the local YMCA in 1948. Since 1999 they have shared one building, which the club calls the only one in the nation to combine the two.",
+    "https://www.clubaycc.org/about-us/history/"
+   ],
+   [
+    "Colin Powell and Senator George Mitchell both came to the building's dedication in 1999.",
+    "https://www.clubaycc.org/about-us/history/"
+   ],
+   [
+    "The center's Camp Tracy on McGrath Pond has a two-thirds-size copy of Fenway Park, dedicated by Cal Ripken Jr. in 2007, and a two-thirds-size Wrigley Field added in 2017.",
+    "https://www.clubaycc.org/about-us/history/"
+   ],
+   [
+    "A 42-foot dome greenhouse went up at the center in 2018, along with gardens and a kitchen where kids help make meals.",
+    "https://www.clubaycc.org/about-us/history/"
+   ]
+  ],
+  "note": "center's own History page",
+  "batch": "me-q41"
  },
  {
   "i": 160,
@@ -3268,118 +3324,265 @@
   "n": "Lost Valley Ski Area",
   "t": "Auburn",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Bare ground soaks up four to six times more of the sun's energy than snow-covered ground.",
     "https://nsidc.org/learn/parts-cryosphere/snow/why-snow-matters"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "Lost Valley is named for the hidden valley on land owned by two of its founders. Building it meant rerouting Lapham Brook, and a later chairlift was built with its base right over the brook.",
+    "https://newenglandskihistory.com/Maine/lostvalley.php"
+   ],
+   [
+    "Co-founder Otto Wallingford started experimenting with making snow here in February 1962 and became known as the state's top snowmaking expert.",
+    "https://newenglandskihistory.com/Maine/lostvalley.php"
+   ],
+   [
+    "Wallingford patented a snow-grooming machine in 1968. His company was later bought by the maker of PistenBully groomers, which still has a facility in Auburn.",
+    "https://newenglandskihistory.com/Maine/lostvalley.php"
+   ],
+   [
+    "The chairlift that arrived in 1965 was only the fifth ever installed in Maine. The manager that season was Auburn native and Nordic Olympian John Bower.",
+    "https://newenglandskihistory.com/Maine/lostvalley.php"
+   ],
+   [
+    "When the area warned in 2014 that it might not reopen after ten losing seasons, local people raised tens of thousands of dollars to keep it going.",
+    "https://newenglandskihistory.com/Maine/lostvalley.php"
+   ]
+  ],
+  "note": "New England Ski History page; own About page only gives the opening",
+  "batch": "me-q41"
  },
  {
   "i": 170,
   "n": "Black Mountain of Maine",
   "t": "Rumford",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Otters play tag, chasing each other both in the water and on land.",
     "https://animals.sandiegozoo.org/animals/otter"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "Black Mountain was built by Rumford's Chisholm Ski Club, founded in 1917, which skied and jumped on Spruce Street and Scotty's Mountain before buying about 450 acres here around 1960.",
+    "https://newenglandskihistory.com/Maine/blackmtn.php"
+   ],
+   [
+    "A lift line to the summit was cut in the early 1960s, but the upper mountain did not open to skiers until about 40 years later, in the 2004-05 season.",
+    "https://newenglandskihistory.com/Maine/blackmtn.php"
+   ],
+   [
+    "When the owners announced it would close in 2013, skiers raised $125,000 in a few weeks and the mountain reopened that winter.",
+    "https://newenglandskihistory.com/Maine/blackmtn.php"
+   ],
+   [
+    "A volunteer crew called the Angry Beavers cut the glades that make Black Mountain one of the largest tree-skiing areas in New England.",
+    "https://newenglandskihistory.com/Maine/blackmtn.php"
+   ],
+   [
+    "Black Mountain's 1,380-foot vertical drop makes it the fourth-tallest ski area operating in Maine.",
+    "https://skiblackmountain.org/about-us"
+   ],
+   [
+    "In 1996 the Chisholm Ski Club hosted the first-ever U.S. and North American women's ski jumping championships.",
+    "https://chisholmskiclub.org/index.php/about-us/club-history"
+   ]
+  ],
+  "note": "New England Ski History page; own About Us page; Chisholm Ski Club history page",
+  "batch": "me-q41"
  },
  {
   "i": 172,
   "n": "Camden Snow Bowl",
   "t": "Camden",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A snowy owl is feathered right down to its toes and can stay toasty at 50 below zero.",
     "https://www.hww.ca/en/wildlife/birds/snowy-owl.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "The Snow Bowl opened in 1936, in the middle of the Great Depression, built and run entirely by volunteers with donated materials. Lumber had to be ferried across Hosmer Pond to reach the base.",
+    "https://camdensnowbowl.com/about/"
+   ],
+   [
+    "The 400-foot wooden toboggan chute, built in the fall of 1936, is the last original gravity-run chute of its kind in the country, and it hosts the U.S. National Toboggan Championships.",
+    "https://camdensnowbowl.com/about/"
+   ],
+   [
+    "The 1937 Winter Carnival here mixed toboggan rides and figure skating with trap shooting and wood-sawing contests.",
+    "https://camdensnowbowl.com/about/"
+   ],
+   [
+    "One January weekend in 1947 drew more than 10,000 visitors, with license plates from as far off as Florida, Texas and Washington.",
+    "https://camdensnowbowl.com/about/"
+   ],
+   [
+    "The volunteer-built lodge burned in 1967, and the A-frame lodge that replaced it went up the next year.",
+    "https://camdensnowbowl.com/about/"
+   ],
+   [
+    "The Snow Bowl sits on the east slope of Ragged Mountain and calls itself the only ski area on the East Coast with ocean views.",
+    "https://camdensnowbowl.com/about/"
+   ]
+  ],
+  "note": "Snow Bowl's own About page",
+  "batch": "me-q41"
  },
  {
   "i": 173,
   "n": "Titcomb Mountain",
   "t": "Farmington",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Your brain even has a timekeeper for giggles: the cerebellum helps coordinate the rhythm of laughter.",
     "https://www.gresham.ac.uk/node/16105"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "Titcomb is named for Captain John Abbott Titcomb, a local ski instructor and racer killed in the Philippines in 1945. His parents paid for the base lodge built in his memory in 1949.",
+    "https://www.titcombmountain.com/the-mountain/history"
+   ],
+   [
+    "The club behind the mountain started in 1939. Its skiers tried out Voter Hill first, then picked Morrison Hill for their slopes.",
+    "https://www.titcombmountain.com/the-mountain/history"
+   ],
+   [
+    "Back in the 1964-65 season, the hill had four trails, about 40 acres of terrain, night skiing and two ski jumps.",
+    "https://www.titcombmountain.com/the-mountain/history"
+   ],
+   [
+    "Snowmaking showed up here in 1974-75, after a string of winters that came up short on snow.",
+    "https://www.titcombmountain.com/the-mountain/history"
+   ],
+   [
+    "Titcomb bills itself as Maine's oldest club-run ski mountain, still operated by a nonprofit ski club and built by generations of volunteers.",
+    "https://www.titcombmountain.com/"
+   ]
+  ],
+  "note": "own history page + homepage",
+  "batch": "me-q42"
  },
  {
   "i": 175,
   "n": "Sunday River",
   "t": "Newry",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Otters like to throw and bounce things, twirl, and chase their own tails.",
     "https://animals.sandiegozoo.org/animals/otter"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "Governor Edmund Muskie bought the very first $10 share of stock in the new ski area in the summer of 1958, when Bethel folks were raising the money themselves.",
+    "https://newenglandskihistory.com/Maine/sundayriver.php"
+   ],
+   [
+    "Clearing for the first lift began in July 1958 with just five volunteers, cutting a strip 25 feet wide up the mountain.",
+    "https://newenglandskihistory.com/Maine/sundayriver.php"
+   ],
+   [
+    "The trails went without names until January 1961, when they became Cascade, Rocking Chair, Cross Bow and Sunday Punch.",
+    "https://newenglandskihistory.com/Maine/sundayriver.php"
+   ],
+   [
+    "After a January thaw in the mid-1960s, crews trucked in snow from a nearby farm to patch a bare lower slope.",
+    "https://newenglandskihistory.com/Maine/sundayriver.php"
+   ],
+   [
+    "Sunday River grew one peak at a time, from a single peak in 1958 to eight by 1995. The eighth is called Oz.",
+    "https://www.sundayriver.com/2030/timeline"
+   ],
+   [
+    "Eddy the Yeti became the mountain's mascot in 2010, and two years later he got his own children's book.",
+    "https://www.sundayriver.com/2030/timeline"
+   ]
+  ],
+  "note": "newenglandskihistory.com + resort's own timeline",
+  "batch": "me-q42"
  },
  {
   "i": 177,
   "n": "Quarry Road Trails",
   "t": "Waterville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A Frisbee golf tournament was already being played in California back in 1968.",
     "https://www.museumofplay.org/toys/frisbee/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "Skiers have used this hillside since the 1930s, when it opened with a rope tow. It shut during World War II, and returning veterans and the Colby Outing Club got it going again.",
+    "https://quarryroad.org/history"
+   ],
+   [
+    "Colby College once ran the slope as a lighted ski area. It later sat abandoned for years until a few volunteers started bringing it back in 2007.",
+    "https://quarryroad.org/history"
+   ],
+   [
+    "The trails were laid out by John Morton, a two-time Olympian and one of the world's best-known Nordic trail designers.",
+    "https://quarryroad.org/history"
+   ],
+   [
+    "One year here, dryland sled dog races drew about 250 dogs, and recycled Christmas trees became a tree maze.",
+    "https://quarryroad.org/history"
+   ]
+  ],
+  "note": "quarryroad.org/history",
+  "batch": "me-q42"
  },
  {
   "i": 179,
   "n": "Carter's XC Ski Center",
   "t": "Bethel",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Wright brothers sold their own brand of bicycle, and named one model after their great-grandmother.",
     "https://www.nps.gov/daav/learn/historyculture/wrightcyclecompany.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "Carter's began in Oxford in 1984. The founder's motto was that anyone who can walk can ski.",
+    "https://www.cartersxcski.com/about"
+   ],
+   [
+    "The Bethel trails run over land where the founder grew up, on fields his family once hayed and farmed.",
+    "https://www.cartersxcski.com/about"
+   ],
+   [
+    "The 55 kilometers of trails wind through woods and over fields above the Androscoggin River, with views out to the Presidential Range.",
+    "https://www.cartersxcski.com/"
+   ]
+  ],
+  "note": "own About page + homepage; living family not named",
+  "batch": "me-q42"
  },
  {
   "i": 180,
   "n": "Maine Warrior Gym",
   "t": "South Portland",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -3388,30 +3591,35 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "note": "none: business, own site has no story; no about page",
+  "batch": "me-q42"
  },
  {
   "i": 181,
   "n": "The Pitch Indoor Sports Center",
   "t": "Warren",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A soccer ball kicked with little or no spin can \"knuckle,\" wobbling unpredictably and fooling goalkeepers.",
     "https://www.nasa.gov/centers-and-facilities/ames/nasa-turns-world-cup-into-lesson-in-aerodynamics/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "The Pitch opened in 2013 as a local philanthropist's gift to the Midcoast community, an indoor turf field that can be split from full size down to quarter size.",
+    "https://www.mainepitch.com/"
+   ]
+  ],
+  "note": "own homepage; only one own fact; donor not named",
+  "batch": "me-q42"
  },
  {
   "i": 182,
   "n": "Sofive Saco",
   "t": "Saco",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -3420,8 +3628,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "note": "none: chain business location, own page has no history",
+  "batch": "me-q42"
  },
  {
   "i": 192,
@@ -3444,22 +3652,39 @@
   "n": "Big 20 Bowling Center",
   "t": "Scarborough",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first candlepins were made from broom handles. A man named John Mosey gets the credit for dreaming up the game.",
     "https://whenandwhereinboston.org/?p=40026"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "facts": [
+   [
+    "Big 20 opened in 1950 with 20 lanes on Route 1, and at the grand opening well-known public figures bowled on every single lane.",
+    "https://www.big20bowling.com/about"
+   ],
+   [
+    "Its first name was State O' Maine, picked in a public contest. Big 20 came in second, but the runner-up name stuck and took over within a few years.",
+    "https://www.big20bowling.com/about"
+   ],
+   [
+    "Before machines set the candlepins, pin boys reset them by hand. For decades that was the usual first job for Scarborough kids.",
+    "https://www.big20bowling.com/about"
+   ],
+   [
+    "These lanes have hosted three world championships, two junior world championships and a long list of Maine state title events, drawing bowlers from all over New England and Atlantic Canada.",
+    "https://www.big20bowling.com/about"
+   ]
+  ],
+  "note": "own About/Our History page",
+  "batch": "me-q42"
  },
  {
   "i": 194,
   "n": "Interstate Bowling Center",
   "t": "Hallowell",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -3468,8 +3693,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q38"
+  "note": "none: own About page has no history beyond 24 tenpin lanes",
+  "batch": "me-q42"
  },
  {
   "i": 196,
@@ -3546,16 +3771,29 @@
   "n": "York's Wild Kingdom",
   "t": "York",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A monarch chrysalis is seafoam green, dotted with tiny yellow spots, a surprisingly fancy sleeping bag.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Monarch-Butterfly"
    ]
   ],
-  "facts": [],
-  "note": "own FAQ page has no history; further research stopped: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "York's Wild Kingdom has run since 1980 as a privately owned zoo and amusement park, with no state or federal money behind it, a short walk from Short Sands Beach.",
+    "https://yorkswildkingdom.com/"
+   ],
+   [
+    "The Butterfly Kingdom opened in 2005 and fills 5,500 square feet with butterflies from South and Central America. Visitors can watch new ones climb out of their chrysalises.",
+    "https://yorkswildkingdom.com/attractions/"
+   ],
+   [
+    "The zoo keeps a flock of more than 300 parakeets.",
+    "https://yorkswildkingdom.com/"
+   ]
+  ],
+  "note": "own homepage + attractions page; history search found no solid source",
+  "batch": "me-q42"
  },
  {
   "i": 207,
@@ -3894,7 +4132,7 @@
   "i": 219,
   "n": "Lulu Lobster Boat Ride",
   "t": "Bar Harbor",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -3903,8 +4141,8 @@
    ]
   ],
   "facts": [],
-  "note": "own tour and FAQ pages hold no story; further research stopped: limit",
-  "batch": "me-q39"
+  "note": "none: tour business; own site has no boat history or captain story",
+  "batch": "me-q42"
  },
  {
   "i": 220,
@@ -5004,7 +5242,7 @@
   "i": 358,
   "n": "Urban Air Trampoline & Adventure Park",
   "t": "South Portland",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -5013,30 +5251,47 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "note": "none: chain franchise location, no story of its own",
+  "batch": "me-q42"
  },
  {
   "i": 359,
   "n": "Penobscot Bay YMCA",
   "t": "Rockport",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Pickleball's inventors started out with borrowed paddles and a whiffle-type ball, on a lowered badminton-style net.",
     "https://www.historylink.org/file/20195"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "This Y goes back to 1916, when the first one opened on Chestnut Street in Camden. It stayed in that building for more than 86 years.",
+    "https://www.penbayymca.org/about-us/our-history/"
+   ],
+   [
+    "Camden, Rockport and Rockland each once had a YMCA of their own.",
+    "https://www.penbayymca.org/about-us/our-history/"
+   ],
+   [
+    "The very first fundraising campaign for the old Camden Y raised $242,000, and it went toward building a swimming pool.",
+    "https://www.penbayymca.org/about-us/our-history/"
+   ],
+   [
+    "The Rockport building opened on November 11, 2002. At 62,000 square feet, it is more than twice the size of the old Camden Y.",
+    "https://www.penbayymca.org/about-us/our-history/"
+   ]
+  ],
+  "note": "own Our History page",
+  "batch": "me-q42"
  },
  {
   "i": 361,
   "n": "Skowhegan Community Center (Homeschool Meet & Greet)",
   "t": "Skowhegan",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -5045,8 +5300,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "note": "none: program listing; town facility pages give no building history",
+  "batch": "me-q42"
  },
  {
   "i": 362,
@@ -5068,7 +5323,7 @@
   "i": 364,
   "n": "Maine Academy of Gymnastics",
   "t": "Westbrook",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -5077,8 +5332,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "note": "none: own About page has no history (only 13,500 sq ft facility)",
+  "batch": "me-q42"
  },
  {
   "i": 365,
@@ -5583,16 +5838,33 @@
   "n": "Penobscot River Trails",
   "t": "Grindstone (near Medway)",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Bonobos play King of the Mountain, with one ape parading on top while others try to pull it down.",
     "https://animals.sandiegozoo.org/animals/bonobo"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "Penobscot River Trails is a private nature preserve paid for by one family's charitable foundation, and yet it is free for anyone to use.",
+    "https://penobscotrivertrails.org/"
+   ],
+   [
+    "The Riverside Trail hugs the bank of the Penobscot River for 6.7 miles, crossing side streams on sturdy built bridges.",
+    "https://www.mainetrailfinder.com/trails/trail/penobscot-river-trails-ski"
+   ],
+   [
+    "Two warming huts with wood stoves sit along the trails. The farther one, Long Meadow, is 8.5 miles out and has a view of Katahdin.",
+    "https://www.mainetrailfinder.com/trails/trail/penobscot-river-trails-ski"
+   ],
+   [
+    "Since 2012, the trails have doubled as a classroom for the Maine Outdoor Education Program for elementary school kids.",
+    "https://penobscotrivertrails.org/"
+   ]
+  ],
+  "note": "own homepage + Maine Trail Finder listing; no founding history found",
+  "batch": "me-q42"
  },
  {
   "i": 397,
@@ -5698,16 +5970,37 @@
   "n": "Rangeley Lakes Trails Center",
   "t": "Rangeley",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Twinkling isn't the star's doing. It's called scintillation, and it comes from our churning air jostling the light on its way down.",
     "https://askdruniverse.wsu.edu/2026/12/03/stars-sparkle-instead-just-glowing/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "More than 200 inches of snow fall here in a typical winter, at the foot of Saddleback Mountain.",
+    "https://www.rangeleylakestrailscenter.org/"
+   ],
+   [
+    "A gnome village hides a short way from the yurt, and kids can collect a stamp at each gnome home along the way.",
+    "https://www.rangeleylakestrailscenter.org/"
+   ],
+   [
+    "A board inside the yurt keeps a running list of the animal tracks, plants and wildlife visitors have spotted on the trails.",
+    "https://www.rangeleylakestrailscenter.org/"
+   ],
+   [
+    "The trails stretch about 25 miles, and parts of them wind through old-growth forest with mountain and lake views.",
+    "https://www.mainetrailfinder.com/trails/trail/rangeley-lakes-trails-center"
+   ],
+   [
+    "The center is one of 12 stops on the Rangeley Lakes Heritage Trust's Dark Sky Trail, picked for stargazing in a region with more than 120,000 acres of conserved land.",
+    "https://rlht.org/home-rangeley-lakes/programs/discovery-trails/dark-sky-trail/"
+   ]
+  ],
+  "note": "own homepage + Maine Trail Finder + RLHT Dark Sky Trail page",
+  "batch": "me-q42"
  },
  {
   "i": 403,
@@ -7602,16 +7895,33 @@
   "n": "Brunswick Rec Center & MARC",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Canada's National Film Board made a 1960s documentary about a skateboarding craze in Montreal. It was called \"The Devil's Toy.\"",
     "https://skateboardinghalloffame.org/skateboarding-history-timeline/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "The MARC sits on a 10-acre piece of Brunswick Landing that the U.S. Navy handed to the town in 2020, on the condition it be used only for recreation.",
+    "https://www.marcproject.org/about"
+   ],
+   [
+    "The MARC began with a grassroots group of Brunswick residents who noticed their town was missing sports spaces that other small towns had.",
+    "https://www.marcproject.org/about"
+   ],
+   [
+    "The first phase opened in June 2024 with eight pickleball courts, a skatepark and a walking loop around the edge.",
+    "https://www.marcproject.org/about"
+   ],
+   [
+    "New basketball courts opened in November 2026 along with sports lights, so the skatepark and pickleball courts now stay open into the evening.",
+    "https://www.marcproject.org/post/play-ball-brunswick-celebrates-the-opening-of-the-new-marc-basketball-courts"
+   ]
+  ],
+  "note": "marcproject.org About + court-opening post; town Rec Center page has no building history",
+  "batch": "me-q42"
  },
  {
   "i": 533,
@@ -8439,7 +8749,7 @@
   "i": 589,
   "n": "Buker Community Center",
   "t": "Augusta",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -8448,8 +8758,86 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "note": "none: city event page has only address; two searches found no history",
+  "batch": "me-q42"
+ },
+ {
+  "i": 590,
+  "n": "Portland Winter Farmers' Market",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sugaring season starts as winter is ending, usually in late February or early March.",
+    "https://www.massmaple.org/about-maple-syrup/"
+   ]
+  ],
+  "facts": [
+   [
+    "Portland's market goes back to 1768, when the town set up a public market under Town Hall for 136 families. Fresh meat could be sold nowhere else.",
+    "https://www.portlandmainefarmersmarket.org/history"
+   ],
+   [
+    "Before wagons caught on around 1815, farmers brought food into Portland on horseback in leather saddlebags.",
+    "https://www.portlandmainefarmersmarket.org/history"
+   ],
+   [
+    "The two-story Market House where vendors sold in the early 1800s went on to become Portland's first City Hall.",
+    "https://www.portlandmainefarmersmarket.org/history"
+   ],
+   [
+    "In 1922 the city voted to close the market. People objected so loudly that the order was taken back.",
+    "https://www.portlandmainefarmersmarket.org/history"
+   ],
+   [
+    "One early vendor, Stephen Chase, sold lobsters from a red wheelbarrow near the old City Hall.",
+    "https://www.portlandmainefarmersmarket.org/history"
+   ],
+   [
+    "The winter market started in 2011, and SNAP shoppers back then traded at the info booth for wooden tokens to spend with farmers.",
+    "https://www.portlandmainefarmersmarket.org/history"
+   ]
+  ],
+  "note": "own History page",
+  "batch": "me-q44"
+ },
+ {
+  "i": 591,
+  "n": "Brunswick Winter Market",
+  "t": "Brunswick",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Coin banks shaped like boars were saving people's money in Indonesia back in the 1100s, centuries before piggy banks showed up in the West.",
+    "https://www.bankofcanadamuseum.ca/2025/05/speculating-on-the-piggy-bank/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Fort Andross mill takes its name from a trading-post fort built on this spot in 1688. A stone fort, Fort George, replaced it in 1715.",
+    "https://theclio.com/tour/3015/17"
+   ],
+   [
+    "Cotton was spun on this site starting in 1809, when Brunswick Cotton Manufacturing opened beside the Androscoggin.",
+    "https://theclio.com/tour/3015/17"
+   ],
+   [
+    "By 1887 the Cabot Company had built more than 100 tenement homes for its mill workers, many of whom had moved from Quebec.",
+    "https://theclio.com/tour/3015/17"
+   ],
+   [
+    "In the 1960s the old mill held furniture stores, shoe and clothing factories, and a bowling alley.",
+    "https://theclio.com/tour/3015/17"
+   ],
+   [
+    "Pejepscot, the old name for this stretch of river, is a Wabanaki word glossed as long rocky rapids.",
+    "https://theclio.com/tour/3015/17"
+   ]
+  ],
+  "note": "Clio Brunswick tour entry for Fort Andross (market meets in the mill)",
+  "batch": "me-q44"
  },
  {
   "i": 651,
@@ -8774,16 +9162,37 @@
   "n": "Lonesome Pine Trails",
   "t": "Fort Kent",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Young bonobos have a game where they cover their eyes with their hands and run around chasing each other.",
     "https://animals.sandiegozoo.org/animals/bonobo"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "Lonesome Pine is the northernmost ski area in New England, on Stevens Hill just south of Fort Kent.",
+    "https://newenglandskihistory.com/Maine/lonesomepine.php"
+   ],
+   [
+    "Local skiers formed a nonprofit in 1964, bought a 20-acre tract for about $3,000, and opened with a single rope tow in January 1965.",
+    "https://newenglandskihistory.com/Maine/lonesomepine.php"
+   ],
+   [
+    "Volunteers built a 25-meter ski jump on the hill in the winter of 1972-73.",
+    "https://newenglandskihistory.com/Maine/lonesomepine.php"
+   ],
+   [
+    "In 1975, one local skier made the news by gliding down the slopes on skis under a hang glider.",
+    "https://newenglandskihistory.com/Maine/lonesomepine.php"
+   ],
+   [
+    "The T-bar came secondhand from a ski area in northern New York in 1985. A local farmer led the installation, with help from the town highway crew.",
+    "https://newenglandskihistory.com/Maine/lonesomepine.php"
+   ]
+  ],
+  "note": "newenglandskihistory.com; own History page is photos only; living locals not named",
+  "batch": "me-q42"
  },
  {
   "i": 723,
@@ -10580,16 +10989,37 @@
   "n": "Big Moose Mountain",
   "t": "Greenville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The word moose comes from an Algonquin term meaning \"eater of twigs.\"",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Moose"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "The mountain opened for skiing in December 1963 with one T-bar climbing 600 feet to four trails.",
+    "https://skibigmoose.com/history-of-the-ski-area"
+   ],
+   [
+    "A double chairlift added in 1967 stretched the vertical drop to 1,700 feet and made this, for a time, the second-largest ski area in Maine.",
+    "https://skibigmoose.com/history-of-the-ski-area"
+   ],
+   [
+    "The trails have barely changed since the 1960s.",
+    "https://skibigmoose.com/history-of-the-ski-area"
+   ],
+   [
+    "After the lifts sat idle for several years, a friends group brought the mountain back, and it has run as a community nonprofit since 2012.",
+    "https://skibigmoose.com/history-of-the-ski-area"
+   ],
+   [
+    "The ski area sits five miles north of Greenville, and its northeast-facing slopes look out over Moosehead Lake.",
+    "https://skibigmoose.com/"
+   ]
+  ],
+  "note": "own History of the Ski Area page + homepage",
+  "batch": "me-q42"
  },
  {
   "i": 788,
@@ -11276,38 +11706,68 @@
   "n": "Woodland Public Library",
   "t": "Baileyville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Sun spins faster at its middle than at its ends: once every 25 days at the equator, but every 36 at the poles.",
     "https://science.nasa.gov/sun/facts/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Woodland, the name on the library, comes from the thick forest around the village that grew up by a paper mill built in 1903. The spot used to be called Sprague's Falls.",
+    "https://www.bangordailynews.com/2023/04/18/aroostook/maine-towns-baileyville-woodland-name-change-joam40zk0w"
+   ],
+   [
+    "The town's legal name, Baileyville, is more than 70 years older than Woodland, yet the schools, post office and town offices all went by Woodland for most of the 1900s.",
+    "https://www.bangordailynews.com/2023/04/18/aroostook/maine-towns-baileyville-woodland-name-change-joam40zk0w"
+   ],
+   [
+    "For nearly a century Maine had two towns called Woodland. In 1998 the Postal Service made this one's post office switch to Baileyville, partly so 911 calls would not get crossed.",
+    "https://www.bangordailynews.com/2023/04/18/aroostook/maine-towns-baileyville-woodland-name-change-joam40zk0w"
+   ]
+  ],
+  "note": "BDN 2023 article on the Woodland/Baileyville name; library's own pages have no history",
+  "batch": "me-q41"
  },
  {
   "i": 815,
   "n": "Lincoln Memorial Library (Dennysville)",
   "t": "Dennysville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A day on Jupiter lasts less than 10 hours, the time it takes the giant planet to spin once.",
     "https://science.nasa.gov/jupiter/jupiter-facts/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Descendants of Theodore Lincoln paid for the library as a memorial to the town's first proprietors. It was finished in December 1912 with hollow tile walls and has barely changed since.",
+    "https://hub.catalogit.app/dennys-river-historical-society/folder/entry/a1b62bc0-f63a-11ed-b5f3-c5d3cd5e8d0a"
+   ],
+   [
+    "Theodore Lincoln, son of Revolutionary War general Benjamin Lincoln, came to the Dennysville area in 1786 to look after the family's land, later became a judge, and befriended the bird artist John James Audubon.",
+    "https://www.maine.gov/mhpc/did-you-know/lincoln-house-1787-dennysville-washington-county"
+   ],
+   [
+    "Before the library had a building, its books lived in the back room of Gardner's store and then in a church vestry.",
+    "https://hub.catalogit.app/dennys-river-historical-society/folder/entry/a1b62bc0-f63a-11ed-b5f3-c5d3cd5e8d0a"
+   ],
+   [
+    "The library's cement front walk was laid over five days in May 1914 by masons from St. Stephen, and it is still in nearly perfect shape.",
+    "https://hub.catalogit.app/dennys-river-historical-society/folder/entry/a1b62bc0-f63a-11ed-b5f3-c5d3cd5e8d0a"
+   ]
+  ],
+  "note": "Dennys River Historical Society catalog entry; Maine Historic Preservation Commission page on the Lincoln House",
+  "batch": "me-q41"
  },
  {
   "i": 818,
   "n": "Escape Augusta",
   "t": "Manchester",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -11316,24 +11776,45 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "note": "none: business; own About page has no history beyond living owners and a recent move",
+  "batch": "me-q42"
  },
  {
   "i": 819,
   "n": "Escape Room at the Franco Center",
   "t": "Lewiston",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One family finished a jigsaw billed as the world's most difficult, and then the mother threw it away, saying she never wanted to see it again.",
     "https://www.museumofplay.org/blog/the-worlds-most-difficult-jigsaw-puzzle/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q39"
+  "facts": [
+   [
+    "The Franco Center started life as St. Mary's Church. Work began in 1907 and took 20 years, and the first Mass was held on Christmas Day 1927.",
+    "https://francocenter.org/mission-history/"
+   ],
+   [
+    "In 1930, a Boston newspaper ran a photo of St. Mary's and named it the most beautiful church in New England.",
+    "https://francocenter.org/mission-history/"
+   ],
+   [
+    "Until it closed, St. Mary's held Masses in both French and English. An estimated three in four local Franco-Americans were baptized or married here or went to its school down the street.",
+    "https://francocenter.org/mission-history/"
+   ],
+   [
+    "When the church closed in 2000, a group led by a former Lewiston mayor bought it from the diocese for one dollar, saving it from the wrecking ball.",
+    "https://francocenter.org/mission-history/"
+   ],
+   [
+    "The escape room is set in the old church sanctuary upstairs, where the story goes that a mischievous ghost has been hiding clues and locking doors.",
+    "https://francocenter.org/escape-room-at-the-franco-center/"
+   ]
+  ],
+  "note": "Franco Center Mission & History page + escape room page",
+  "batch": "me-q42"
  },
  {
   "i": 820,
@@ -11414,22 +11895,31 @@
   "n": "Northern Lanes Bowling Alley",
   "t": "Presque Isle",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Bowling's story stretches back some 5,000 years.",
     "https://bowlingmuseum.com/About"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q40"
+  "facts": [
+   [
+    "Northern Lanes has 14 candlepin lanes on Main Street, and its walls are covered in hand-painted ads and signs.",
+    "https://wp.umpi.edu/utimes/2016/03/11/a-hidden-gem-on-main-street/"
+   ],
+   [
+    "A few pins here wear red stripes and go by pizza pins. In 2016, knocking one down in a strike earned a coupon for a free pizza from the shop across the street.",
+    "https://wp.umpi.edu/utimes/2016/03/11/a-hidden-gem-on-main-street/"
+   ]
+  ],
+  "note": "UMaine Presque Isle student paper (2016); own site is Facebook only; no founding history found",
+  "batch": "me-q42"
  },
  {
   "i": 825,
   "n": "Stars & Strikes Bowling Center",
   "t": "South Paris",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -11438,8 +11928,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q40"
+  "note": "none: Facebook-only; search and Sun Journal article gave no history",
+  "batch": "me-q42"
  },
  {
   "i": 826,
@@ -26456,16 +26946,29 @@
   "n": "Winslow Public Library",
   "t": "Winslow",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Naked mole-rats have lips that close behind their front teeth, so they can dig without getting a mouthful of dirt.",
     "https://nationalzoo.si.edu/animals/naked-mole-rat"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Winslow's first library building, on Lithgow Street, cost $3,000 to build in 1926-27 on land given by George Bassett. It still stands and now houses a genealogical society.",
+    "https://mainememory.net/record/66968"
+   ],
+   [
+    "Jennie Howard, the town's first librarian, served from 1905 to 1933, and at one point her pay was $52 a year.",
+    "https://mainememory.net/record/66968"
+   ],
+   [
+    "The library left its old Lithgow Street home after the Flood of 1987.",
+    "https://mainememory.net/record/66968"
+   ]
+  ],
+  "note": "Maine Memory Network record; library's own history PDF had no readable text",
+  "batch": "me-q41"
  },
  {
   "i": 1378,
@@ -26588,16 +27091,37 @@
   "n": "Mark & Emily Turner Memorial Library",
   "t": "Presque Isle",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A comet has two tails, one made of dust and one made of gas.",
     "https://science.nasa.gov/solar-system/comets/facts/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Before Presque Isle had a library building, its books moved from shop to shop, including a drugstore, the post office, a hat shop and a jewelry store, and each owner served as librarian.",
+    "https://thecounty.me/2008/04/09/uncategorized/history-of-presque-isles-library/"
+   ],
+   [
+    "Thomas Phair, known as the Starch King of Aroostook, bought the lot for $1,000 and gave it to the town so a Carnegie library could open here in May 1908.",
+    "https://thecounty.me/2008/04/09/uncategorized/history-of-presque-isles-library/"
+   ],
+   [
+    "The library's first official librarian, Lou Marston, ran it from opening day in 1908 until 1932.",
+    "https://thecounty.me/2008/04/09/uncategorized/history-of-presque-isles-library/"
+   ],
+   [
+    "Part of the 1908 Carnegie library is still visible at the back of the building, folded into the expansion dedicated in 1968 with $60,000 in matching money from Mark Turner.",
+    "https://thecounty.me/2008/04/09/uncategorized/history-of-presque-isles-library/"
+   ],
+   [
+    "Three paintings in the library's care, Potato Planting, Potato Harvest and Potato House by Richard V. Ellery, were commissioned by a local bank in 1946 and later given to the city.",
+    "https://pimainelibrary.org/index.php/about/faqs"
+   ]
+  ],
+  "note": "thecounty.me 2008 library history; library FAQ for artworks",
+  "batch": "me-q41"
  },
  {
   "i": 1383,
@@ -26710,7 +27234,7 @@
   "i": 1387,
   "n": "Fort Kent Public Library",
   "t": "Fort Kent",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -26719,24 +27243,37 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "note": "own site About page has no history; 2 searches found nothing on the library itself",
+  "batch": "me-q41"
  },
  {
   "i": 1388,
   "n": "Madawaska Public Library",
   "t": "Madawaska",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A giant panda eats 70 to 100 pounds of bamboo a day.",
     "https://nationalzoo.si.edu/animals/giant-panda"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "The library grew out of a Catholic reading club started in 1939, and it first lent books from a small room at St. Thomas School.",
+    "https://www.madawaskalibrary.com/about-us"
+   ],
+   [
+    "Donated books passed 3,000 so fast that the library outgrew two homes in about five years, becoming the Madawaska Public Library in 1944.",
+    "https://www.madawaskalibrary.com/about-us"
+   ],
+   [
+    "The library's local history and genealogy room draws researchers from around the world whose families came from the St. John Valley.",
+    "https://www.madawaskalibrary.com/about-us"
+   ]
+  ],
+  "note": "library's own About Us page",
+  "batch": "me-q41"
  },
  {
   "i": 1389,
@@ -26939,6 +27476,442 @@
   "facts": [],
   "note": "none: business/program site has no history; kept current",
   "batch": "me-q40"
+ },
+ {
+  "i": 1400,
+  "n": "Gorilla Tactics Outdoor Laser Tag",
+  "t": "Wiscasset",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sea lion pups gather in groups and spend their time resting, exploring and playing in tide pools.",
+    "https://nationalzoo.si.edu/animals/california-sea-lion"
+   ]
+  ],
+  "facts": [
+   [
+    "Gorilla Tactics bills itself as Maine's first outdoor tactical laser tag arena, with its game zones spread through the woods instead of a dark indoor room.",
+    "https://gorillatacticsmaine.com/"
+   ],
+   [
+    "Gorilla Tactics is a sister to Monkey C Monkey Do, the Wiscasset zip line park whose name sits on top of its sign.",
+    "https://gorillatacticsmaine.com/"
+   ]
+  ],
+  "note": "own site homepage (no About page)",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1401,
+  "n": "Schooner Mini Golf",
+  "t": "Saco",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Mini golf hazards have come a long way from windmills. One indoor course in San Jose, California, has a crashed UFO and a shark that eats golf balls.",
+    "https://www.urbanputt.com"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own home, course page and blog have no story beyond hours and partners",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1402,
+  "n": "Raptor Falls Mini Golf",
+  "t": "Arundel",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sand cats, little desert cats, can live without drinking water.",
+    "https://nationalzoo.si.edu/animals/sand-cat"
+   ]
+  ],
+  "facts": [
+   [
+    "Raptor Falls opened in the summer of 2019, an 18-hole course with life-like animatronic dinosaurs lurking along the way.",
+    "https://www.raptorfalls.com/about"
+   ],
+   [
+    "The dinosaurs at Raptor Falls include a T. rex, a triceratops and a pack of velociraptors, placed all around the park.",
+    "https://raptorfalls.com/"
+   ],
+   [
+    "The mining sluice at Raptor Falls turns up real treasure: shark teeth, fossils, geodes and amethyst.",
+    "https://raptorfalls.com/"
+   ],
+   [
+    "Raptor Rock, the park's outdoor climbing wall, stands 24 feet tall, and the bumper boats float on a pond named the Megalopond.",
+    "https://raptorfalls.com/"
+   ]
+  ],
+  "note": "own site home + About",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1403,
+  "n": "Pirate's Cove Adventure Golf, Old Orchard Beach",
+  "t": "Old Orchard Beach",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Even Yosemite Falls, one of the world's tallest, often shrinks to a trickle or goes completely dry by August.",
+    "https://www.nps.gov/yose/planyourvisit/waterfalls.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Pirate's Cove in Old Orchard Beach has two full 18-hole courses, the Captain's Course and Blackbeard's Challenge, so a 36-hole day is on the table.",
+    "https://www.piratescove.net/locations/maine/old-orchard-beach/"
+   ],
+   [
+    "The courses here wind past carved rockwork, mountain caves, footbridges and waterfalls, all dressed up as a pirate hideout from the 1700s.",
+    "https://www.piratescove.net/locations/maine/old-orchard-beach/"
+   ]
+  ],
+  "note": "own location page; history page has only general mini golf history",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1404,
+  "n": "Moose Mountain Adventure Park",
+  "t": "Richmond",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A newborn moose grunts softly, but within days it develops a wail that sounds almost human.",
+    "https://www.hww.ca/en/wildlife/mammals/moose.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Moose Mountain's two 18-hole courses are a tribute to the Maine woods, with a beaver dam, a campfire, a tree house and waterfalls among the obstacles.",
+    "https://moosemountainpark.com/"
+   ],
+   [
+    "Sculptures of Maine wildlife stand along the courses at Moose Mountain, keeping an eye on every putt.",
+    "https://moosemountainpark.com/"
+   ],
+   [
+    "The ice cream counter at Moose Mountain goes by the name Cloudy With a Chance of Sprinkles.",
+    "https://moosemountainpark.com/"
+   ]
+  ],
+  "note": "own site home; About has no history",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1405,
+  "n": "Steamboat Landing Miniature Golf",
+  "t": "Naples",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "An early secret to smooth mini golf greens was cottonseed. One inventor of Tom Thumb Golf patented a way to mix the crushed hulls into paint and coat concrete with it.",
+    "https://specialcollections.buncombenc.gov/2018/10/03/ashevilles-vanished-pastimes/"
+   ]
+  ],
+  "facts": [
+   [
+    "Steamboat Landing has been running its shady woodland course in Naples for more than four decades.",
+    "https://steamboatlandingminigolf.com/"
+   ],
+   [
+    "The holes at Steamboat Landing are built around Maine landmarks, including a covered bridge, a lighthouse and a model of historic Fort Western.",
+    "https://steamboatlandingminigolf.com/"
+   ],
+   [
+    "One obstacle at Steamboat Landing is a Maine black bear with a trout clamped in its teeth.",
+    "https://steamboatlandingminigolf.com/"
+   ],
+   [
+    "The grist mill on the course has real running water flowing through it.",
+    "https://steamboatlandingminigolf.com/"
+   ]
+  ],
+  "note": "own site homepage",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1406,
+  "n": "Take Flight Adventures",
+  "t": "Kittery",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The first official disc golf course opened at a park in Pasadena, California, in 1975.",
+    "https://www.pdga.com/history"
+   ]
+  ],
+  "facts": [
+   [
+    "Take Flight opened in Kittery in 2012 as a family-run ropes course and now calls itself Maine's largest aerial adventure course.",
+    "https://takeflightadv.com/pages/who-we-are"
+   ],
+   [
+    "The aerial course at Take Flight packs more than 65 challenges, including cat walks and wobbly Burma bridges, and a full run can take two hours.",
+    "https://takeflightadv.com/"
+   ],
+   [
+    "Take Flight's six ziplines run from 75 to 400 feet, and the park says it was the first adventure zipline tour on the Maine and New Hampshire seacoast.",
+    "https://takeflightadv.com/"
+   ],
+   [
+    "The Super Swing at Take Flight lifts riders about 40 feet into the air before letting them go.",
+    "https://takeflightadv.com/pages/who-we-are"
+   ]
+  ],
+  "note": "own site home + Who We Are",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1407,
+  "n": "Carousel Horse Farm",
+  "t": "Casco",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "An early horse called Sifrhippus weighed about ten pounds, not much more than a house cat, and had four toes on each foot. Trail rides would have been short.",
+    "https://askdruniverse.wsu.edu/2019/09/12/5419/"
+   ]
+  ],
+  "facts": [
+   [
+    "Horses from Carousel Horse Farm can reach more than 100 miles of trails, much of it on Jugtown Forest and Loon Echo Land Trust land.",
+    "https://chfmaine.com/maine-guided-trail-rides/"
+   ],
+   [
+    "The Jugtown trail drops to the foot of Fountain Hill, where a brook with little waterfalls keeps the air about 10 degrees cooler in summer.",
+    "https://chfmaine.com/maine-guided-trail-rides/"
+   ],
+   [
+    "One ride from the farm ends 12 miles north at Bolster's Mills Store, an old-fashioned country store, where riders eat lunch with their horses waiting outside.",
+    "https://chfmaine.com/maine-guided-trail-rides/"
+   ],
+   [
+    "Some evenings end with a tractor-pulled hayride out to watch the sunset over a picnic supper.",
+    "http://www.chfmaine.com"
+   ]
+  ],
+  "note": "own site home + trail rides page",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1409,
+  "n": "Martel's Ice Cream and Mini Golf",
+  "t": "Saco",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The frozen treat on a stick was born when a drink was left on a porch overnight with the stirring stick still in it.",
+    "https://lemelson.mit.edu/resources/frank-epperson"
+   ]
+  ],
+  "facts": [
+   [
+    "Martel's two 18-hole courses have names of their own, Serenity Falls and Maine Getaway, and the waffle cones next door are made right in the shop.",
+    "https://martelsicecream.com/"
+   ]
+  ],
+  "note": "own site homepage; no history page",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1410,
+  "n": "Monkey C Monkey Do",
+  "t": "Wiscasset",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Some cockatoos seem to clown just for fun, doing crazy air stunts or hanging upside down from their perches.",
+    "https://animals.sandiegozoo.org/animals/cockatoo"
+   ]
+  ],
+  "facts": [
+   [
+    "Monkey C Monkey Do has about 60 obstacles strung through the trees, from Tarzan-style hanging vines to climbing nets built like a pirate ship's rigging.",
+    "https://monkeycmonkeydo.com/faq/"
+   ],
+   [
+    "The park's giant swing starts 35 feet up and gives riders a 10-foot free fall before the pendulum kicks in.",
+    "https://monkeycmonkeydo.com/faq/"
+   ],
+   [
+    "Climbers at Monkey C Monkey Do have ranged from 3 years old to well into their 70s.",
+    "https://monkeycmonkeydo.com/faq/"
+   ],
+   [
+    "Monkey C Monkey Do has 17 seasons of tree-top climbing behind it.",
+    "https://monkeycmonkeydo.com/"
+   ]
+  ],
+  "note": "own site home + FAQ",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1411,
+  "n": "Seacoast Adventure Go-Karts and Mini Golf",
+  "t": "Windham",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Early go-karts had names that sound like cartoon characters. There were Bug Karts, Dart Karts and the Fox Go-Boy.",
+    "https://www.vintagekarts.com"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own home/About/FAQ have no history; one search found only listings and radio blurbs",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1412,
+  "n": "Palace Playland",
+  "t": "Old Orchard Beach",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "America's first amusement park roller coaster went six miles an hour and cost five cents. Riders sat facing sideways to admire the view. It was an instant hit.",
+    "https://www.asce.org/publications-and-news/civil-engineering-source/article/2021/06/16/civil-engineering-almanac--first-amusement-park-roller-coaster-in-the-us"
+   ]
+  ],
+  "facts": [
+   [
+    "Palace Playland's history on the Old Orchard Beach waterfront goes back to 1902.",
+    "https://mainememory.net/record/5988"
+   ],
+   [
+    "Palace Playland fits more than 28 rides onto five acres right on the sand.",
+    "https://www.palaceplayland.com/general-information/"
+   ],
+   [
+    "The arcade at Palace Playland covers 24,000 square feet and holds more than 250 games, from Skee-Ball to fortune tellers.",
+    "https://www.palaceplayland.com/general-information/"
+   ]
+  ],
+  "note": "Maine Memory Network record + own general info page",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1413,
+  "n": "Funtown Splashtown USA",
+  "t": "Saco",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "LaMarcus Thompson, the man behind America's first amusement park roller coaster, made his fortune in a far less thrilling line: machines for making stockings.",
+    "https://www.asce.org/publications-and-news/civil-engineering-source/article/2021/06/16/civil-engineering-almanac--first-amusement-park-roller-coaster-in-the-us"
+   ]
+  ],
+  "facts": [
+   [
+    "Funtown began in 1960 as the Marvel Drive-In, a hamburger stand on Route 1 that opened beside a mini golf course from the year before.",
+    "https://funtownsplashtownusa.com/?p=268692"
+   ],
+   [
+    "Rides turned out to earn more than hamburgers, so the stand kept adding batting cages, go-karts and more until Funtown USA was born in 1967.",
+    "https://www.themainemag.com/the-legacy-of-new-englands-tallest-wooden-roller-coaster/"
+   ],
+   [
+    "Excalibur, opened in 1998, was the first wooden roller coaster built in Maine in more than 50 years, and it is the tallest and longest in northern New England.",
+    "https://funtownsplashtownusa.com/?p=268692"
+   ],
+   [
+    "Excalibur's track runs 2,700 feet, and its cars are built so their panels rattle on purpose, for that old wooden-coaster feel.",
+    "https://www.themainemag.com/the-legacy-of-new-englands-tallest-wooden-roller-coaster/"
+   ],
+   [
+    "Thunder Falls, which opened in 1984, is New England's longest and tallest log flume.",
+    "https://funtownsplashtownusa.com/?p=268692"
+   ],
+   [
+    "The park's original merry-go-round came back to Funtown for its 50th season in 2016.",
+    "https://funtownsplashtownusa.com/?p=268692"
+   ]
+  ],
+  "note": "own history page + Maine Magazine article",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1414,
+  "n": "The Point Playscape",
+  "t": "South Portland",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Curious scientists in California built a tickle machine to find out how tickling works.",
+    "https://faculty.washington.edu/chudler/laugh.html"
+   ]
+  ],
+  "facts": [],
+  "note": "none: own playscape and About pages have no history; community center play area",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1415,
+  "n": "Spare Time Portland",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Some early bowling alleys were a single plank, a foot and a half wide and up to 90 feet long.",
+    "https://emke.uwm.edu/entry/bowling/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: chain bowling/arcade, own pages have no story",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1416,
+  "n": "Sunflower Playspace and Cafe",
+  "t": "Gorham",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Zookeepers once mounted car wash brushes on barrels so that a cow named Rose could scratch her own chin whenever she liked.",
+    "https://nationalzoo.si.edu/animals/news/whats-zoos-toy-box"
+   ]
+  ],
+  "facts": [
+   [
+    "Sunflower Playspace grew out of Seedlings to Sunflowers, a nonprofit child care and family center founded in 2018, and opened right next door to its second school.",
+    "https://sunflowerplayspaceandcafe.org/about/"
+   ]
+  ],
+  "note": "own About page",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1417,
+  "n": "The Escape Room Portland",
+  "t": "Portland",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "In Britain the board game Clue goes by \"Cluedo.\"",
+    "https://www.museumofplay.org/toys/clue/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: business with no story beyond its rooms; own site has no history",
+  "batch": "me-q43"
  },
  {
   "i": 1418,
@@ -27221,6 +28194,43 @@
   "batch": "me-q31"
  },
  {
+  "i": 1439,
+  "n": "Sargent Family Community Center Toddler Time",
+  "t": "Presque Isle",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "On a zoo snow day, two young giant pandas seeing their first big snowfall climbed, dived and somersaulted through it.",
+    "https://nationalzoo.si.edu/animals/news/see-how-pandas-and-other-animals-enjoyed-chilly-snow-day"
+   ]
+  ],
+  "facts": [
+   [
+    "The Sargent Family Community Center opened on Halloween 2016, a $7.5 million building with 30,000 square feet under one roof.",
+    "https://thecounty.me/2016/11/02/business-news/sargent-community-center-is-now-open/"
+   ],
+   [
+    "The center replaced the William V. Haskell Recreation Center, a gym more than 70 years old that had started life as a USO club.",
+    "https://thecounty.me/2016/11/02/business-news/sargent-community-center-is-now-open/"
+   ],
+   [
+    "The gym is named for Bill Haskell, the first full-time recreation director in Presque Isle and in all of Maine, who held the job from 1946 to 1981.",
+    "https://www.pirec.org/facilities-and-parks/sargent-family-community-center.html"
+   ],
+   [
+    "The building carries the name of a local trucking family who gave $1.5 million toward it.",
+    "https://thecounty.me/2016/11/02/business-news/sargent-community-center-is-now-open/"
+   ],
+   [
+    "The main gym can hold more than 1,700 people, and a three-lane walking track loops around it.",
+    "https://thecounty.me/2016/11/02/business-news/sargent-community-center-is-now-open/"
+   ]
+  ],
+  "note": "The County news article on opening + city rec page",
+  "batch": "me-q43"
+ },
+ {
   "i": 1440,
   "n": "Houlton Riverfront Park",
   "t": "Houlton",
@@ -27370,6 +28380,143 @@
   "batch": "me-q31"
  },
  {
+  "i": 1448,
+  "n": "Wonder Mountain Fun Park",
+  "t": "Wells",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "On many winter nights, frost builds up along the edges of Yosemite's waterfalls, like lace on a curtain.",
+    "https://www.nps.gov/yose/planyourvisit/waterfalls.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Wonder Mountain has been entertaining families in Wells for about 30 years.",
+    "https://wondermountainfunpark.com/"
+   ],
+   [
+    "The park's Treasure Trap claims the title of New England's largest human-built maze.",
+    "https://wondermountainfunpark.com/"
+   ],
+   [
+    "Wonder Mountain's two 18-hole courses climb to the top of the mountain past waterfalls and caves.",
+    "https://wondermountainfunpark.com/"
+   ],
+   [
+    "The go-kart track at Wonder Mountain is called the Snake Pit.",
+    "https://wondermountainfunpark.com/"
+   ]
+  ],
+  "note": "own site homepage",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1449,
+  "n": "Gifford's Ice Cream and Mini Golf, Waterville",
+  "t": "Waterville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Before it was called a Popsicle, its inventor named it the \"Eppsicle,\" after himself, Frank Epperson.",
+    "https://lemelson.mit.edu/resources/frank-epperson"
+   ]
+  ],
+  "facts": [
+   [
+    "The Waterville stand was once Rummel's Ice Cream, and Gifford's took it over, mini golf course and all, in 1991 as its fourth stand.",
+    "https://www.giffordsicecream.com/our-story/where-were-from/"
+   ],
+   [
+    "Gifford's family roots go back to the late 1800s, when Nathaniel Main delivered milk and ice cream around Connecticut by horse-drawn wagon.",
+    "https://www.giffordsicecream.com/our-story/where-were-from/"
+   ],
+   [
+    "The Gifford family moved to Maine in the 1970s and bought dairies in Farmington and Skowhegan, where the ice cream is still made.",
+    "https://www.giffordsicecream.com/our-story/where-were-from/"
+   ],
+   [
+    "L.L. Bean asked Gifford's for a flavor of its own for its 100th birthday in 2012, and got Muddy Bean Boots.",
+    "https://www.giffordsicecream.com/our-story/where-were-from/"
+   ],
+   [
+    "Gifford's has been named Ice Cream Grand Champion at the World Dairy Expo five years running.",
+    "https://www.giffordsicecream.com/our-story/where-were-from/"
+   ]
+  ],
+  "note": "Gifford's Our Story page (Waterville stand history included); same place also in me-50",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1451,
+  "n": "Jungle Adventure 3D Mini Golf",
+  "t": "Old Orchard Beach",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The first home video game system was not made by Atari but by Magnavox, and was called the Odyssey.",
+    "https://www.museumofplay.org/toys/atari-2600-game-system/"
+   ]
+  ],
+  "facts": [
+   [
+    "Jungle Adventure's 18 jungle-themed holes glow under blacklight, and every player gets ChromaDepth 3D glasses to see the scenery in depth.",
+    "https://jungleadventureminigolf.com/"
+   ]
+  ],
+  "note": "own site homepage; no history",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1452,
+  "n": "Tabers Miniature Golf and Driving Range",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A mini golf course built in Washington, D.C. in 1931 is still in play, the longest unbroken run of any in the United States.",
+    "https://www.nps.gov/places/000/east-potomac-park-mini-golf.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Tabers' course looks out over Lake Auburn and has an 18-foot waterfall among its fountains and streams.",
+    "https://tabersgolf.com/miniature-golf/"
+   ],
+   [
+    "Tabers has a 19th hole, where one last putt can win a free game.",
+    "https://tabersgolf.com/miniature-golf/"
+   ]
+  ],
+  "note": "own mini golf page; no history",
+  "batch": "me-q43"
+ },
+ {
+  "i": 1453,
+  "n": "Big Adventure Mini Golf",
+  "t": "Bethel",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "One of America's first notable mini golf courses, built in 1916 in Pinehurst, North Carolina, was called Thistle Dhu.",
+    "https://mimmsmuseum.org/2025/09/03/mini-golf-history/"
+   ]
+  ],
+  "facts": [
+   [
+    "Big Adventure's course in Bethel winds among trees and water features and crosses a covered bridge.",
+    "https://www.centralmaine.com/?p=2681420"
+   ]
+  ],
+  "note": "Central Maine news listing; Sunday River page has no details",
+  "batch": "me-q43"
+ },
+ {
   "i": 1454,
   "n": "Kenneth E. Stoddard Shell Museum",
   "t": "Boothbay",
@@ -27403,16 +28550,37 @@
   "n": "Wiscasset Public Library",
   "t": "Wiscasset",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Young flamingos gather in giant nursery groups of up to 300,000 birds, watched over by a grown-up that isn't their parent.",
     "https://nationalzoo.si.edu/animals/american-flamingo"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "The library's brick building was finished in 1805 as the Lincoln and Kennebec Bank.",
+    "https://wiscasset.lib.me.us/about-us/mission-statement-and-history/"
+   ],
+   [
+    "Under the floor, the bank kept its $100,000 coin reserve in a brick vault shaped something like a big bean pot, reached through a trap door.",
+    "https://wiscasset.lib.me.us/about-us/mission-statement-and-history/"
+   ],
+   [
+    "Upstairs once held the county's court clerk and its registries of probate and deeds, until 1862, when the building became a family home with a mansard roof added in 1870.",
+    "https://wiscasset.lib.me.us/about-us/mission-statement-and-history/"
+   ],
+   [
+    "Families lived in the old bank until 1929, when a group of donors bought it for the library.",
+    "https://wiscasset.lib.me.us/about-us/mission-statement-and-history/"
+   ],
+   [
+    "Wiscasset started a social library in 1799. The public library that followed first opened in the winter of 1921 inside the Methodist Church on Fort Hill.",
+    "https://wiscasset.lib.me.us/about-us/mission-statement-and-history/"
+   ]
+  ],
+  "note": "library's own Mission and History page",
+  "batch": "me-q41"
  },
  {
   "i": 1457,
@@ -27493,22 +28661,35 @@
   "n": "Waldoboro Public Library",
   "t": "Waldoboro",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Flamingos build mud nests shaped like little volcanoes.",
     "https://nationalzoo.si.edu/animals/american-flamingo"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Waldoboro's library was planned at a public meeting in a church vestry in February 1916 and opened that year in a single room of the Willett Block.",
+    "https://lcnme.com/currentnews/waldoboro-library-to-celebrate-centennial/"
+   ],
+   [
+    "From 1964 the library lived in an 1855 building that had been a U.S. customs house and post office, and volunteers helped get it ready.",
+    "https://lcnme.com/currentnews/waldoboro-library-to-celebrate-centennial/"
+   ],
+   [
+    "The library's current Main Street building, opened in 2007, is its third home since 1916.",
+    "https://lcnme.com/currentnews/waldoboro-library-to-celebrate-centennial/"
+   ]
+  ],
+  "note": "Lincoln County News centennial article",
+  "batch": "me-q41"
  },
  {
   "i": 1460,
   "n": "Bristol Area Library",
   "t": "Bristol",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -27517,40 +28698,82 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "note": "own site has no history; 2 searches found nothing on the library itself",
+  "batch": "me-q41"
  },
  {
   "i": 1461,
   "n": "Bowdoinham Public Library",
   "t": "Bowdoinham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Leatherback turtles can dive nearly 4,000 feet deep and stay down for up to 85 minutes.",
     "https://www.fisheries.noaa.gov/species/leatherback-turtle"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Bowdoinham's library started in 1910 in an office above a drugstore on Main Street.",
+    "https://bowdoinhamlibrary.org/library-history/"
+   ],
+   [
+    "In 1984, schoolchildren formed a book brigade and passed the library's books hand to hand from Main Street up the hill to School Street.",
+    "https://bowdoinhamlibrary.org/library-history/"
+   ],
+   [
+    "Ida Fowle Carras, the town's telephone agent in the 1930s, lived to 107 and gave books and money. Her estate paid for new shelves and children's room upgrades in 2010.",
+    "https://bowdoinhamlibrary.org/library-history/"
+   ],
+   [
+    "The library's first plant sale, in 1974, raised $131 for paint. By its 30th year it brought in nearly $10,000.",
+    "https://bowdoinhamlibrary.org/library-history/"
+   ]
+  ],
+  "note": "library's own Library History page",
+  "batch": "me-q41"
  },
  {
   "i": 1462,
   "n": "Southport Memorial Library",
   "t": "Southport",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The leatherback is the only sea turtle without scales or a hard shell. Its covering is tough and rubbery.",
     "https://www.fisheries.noaa.gov/species/leatherback-turtle"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "The library began before 1906 with two sisters from New York, Susan and Rebecca Zabriskie, who lent their big book collection to neighbors from their cottage on Bayberry Lane.",
+    "https://www.southportlibrary.org/copy-of-butterfly-collection"
+   ],
+   [
+    "In 1909 the sisters hired a 15-year-old neighbor, Edith Snowman, as librarian. She kept the job for about 50 years.",
+    "https://www.southportlibrary.org/copy-of-butterfly-collection"
+   ],
+   [
+    "The library moved into the island's empty one-room Newagen schoolhouse in 1947, and it doubles as the town's memorial to its veterans. It is the first stop of Southport's Memorial Day parade.",
+    "https://www.southportlibrary.org/copy-of-butterfly-collection"
+   ],
+   [
+    "A tropical butterfly collection was given to the library in 1959, and a room was built to hold it along with the reference books.",
+    "https://www.southportlibrary.org/copy-of-butterfly-collection"
+   ],
+   [
+    "Before the books were cataloged in the 1980s, they were shelved by subject and the librarian simply remembered where everything was.",
+    "https://www.southportlibrary.org/copy-of-butterfly-collection"
+   ],
+   [
+    "The library charges no fines. Instead, a jar marked Guilt Money sits on the circulation desk.",
+    "https://www.southportlibrary.org/copy-of-butterfly-collection"
+   ]
+  ],
+  "note": "library's own history page",
+  "batch": "me-q41"
  },
  {
   "i": 1464,
@@ -27685,16 +28908,37 @@
   "n": "McArthur Public Library",
   "t": "Biddeford",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Beluga whales can nod and turn their heads, because their neck bones are not locked together like those of other dolphins and whales.",
     "https://www.fisheries.noaa.gov/species/beluga-whale"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "The library is a converted church. The Pavilion Church was founded in 1855 by abolitionists upset that another Biddeford church had refused to let Frederick Douglass speak from its pulpit.",
+    "https://www.hmdb.org/m.asp?m=186181"
+   ],
+   [
+    "The Pavilion Church got its name because its first members met in a big tent put up for a state political convention.",
+    "https://www.hmdb.org/m.asp?m=186181"
+   ],
+   [
+    "Biddeford's first public library opened in October 1863 in a room of the City Building, and it was lost when that building burned in 1894.",
+    "https://mcarthurpubliclibrary.org/about.html"
+   ],
+   [
+    "Robert McArthur, who paid for the library, came to America as an immigrant, started working in a Rhode Island mill as a boy, taught himself, and rose to run the Pepperell mills in Biddeford.",
+    "https://mcarthurpubliclibrary.org/about.html"
+   ],
+   [
+    "The church's steeple was taken down after the building became a library, and it is the only building on its stretch of Main Street with a lawn out front.",
+    "https://www.hmdb.org/m.asp?m=186181"
+   ]
+  ],
+  "note": "library's own About page; hmdb transcription of the Museum in the Streets marker",
+  "batch": "me-q41"
  },
  {
   "i": 1469,
@@ -27882,16 +29126,41 @@
   "n": "Skowhegan Free Public Library",
   "t": "Skowhegan",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The giant manta ray, the biggest ray in the world, can measure up to 26 feet from wingtip to wingtip.",
     "https://www.fisheries.noaa.gov/species/giant-manta-ray"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "The library opened in 1889, paid for by a gift in the will of former Maine governor Abner Coburn.",
+    "https://mainememory.net/item/12602"
+   ],
+   [
+    "This was the first library building in all of Somerset County. The brick building has an octagonal corner turret whose windows step up along with the staircase inside.",
+    "https://npgallery.nps.gov/GetAsset/1f4a11c2-c236-49b3-8e72-93a1e594ff8f"
+   ],
+   [
+    "The main reading room is a memorial to Skowhegan's Civil War soldiers. A black tablet over the mantel lists their names, and a stained-glass window shows Columbia holding a flag, dated 1860-65.",
+    "https://npgallery.nps.gov/GetAsset/1f4a11c2-c236-49b3-8e72-93a1e594ff8f"
+   ],
+   [
+    "Over the windows, a terra-cotta half-circle spells out Memorial Hall in runic-style letters.",
+    "https://npgallery.nps.gov/GetAsset/1f4a11c2-c236-49b3-8e72-93a1e594ff8f"
+   ],
+   [
+    "The stained glass is made of tiny triangular panes fitted tightly together, and the woodwork is light pine stained to pass for hardwood.",
+    "https://npgallery.nps.gov/GetAsset/1f4a11c2-c236-49b3-8e72-93a1e594ff8f"
+   ],
+   [
+    "The children's reading room started out as a meeting hall for a local society, and one small office has bookcases for walls.",
+    "https://npgallery.nps.gov/GetAsset/1f4a11c2-c236-49b3-8e72-93a1e594ff8f"
+   ]
+  ],
+  "note": "Maine Memory Network item; NRHP nomination PDF",
+  "batch": "me-q41"
  },
  {
   "i": 1484,
@@ -27960,48 +29229,107 @@
   "n": "Louis B. Goodall Memorial Library",
   "t": "Sanford",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Hawaiian monk seals can hold their breath for up to 20 minutes.",
     "https://www.fisheries.noaa.gov/species/hawaiian-monk-seal"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Sanford's first public library opened in 1900 on School Street. That spot is now a parking lot.",
+    "https://lbgoodall.org/history/"
+   ],
+   [
+    "The 1937 Colonial Revival library was paid for by Lela Thornburg, daughter of Louis B. Goodall, and designed by Portland architect William Armitage.",
+    "https://lbgoodall.org/history/"
+   ],
+   [
+    "From 1950 the library ran an East Side branch out of the field house at Carpentier Park. It later moved to a storefront and closed in 1991.",
+    "https://lbgoodall.org/history/"
+   ],
+   [
+    "In 2011 the library swapped its original oil furnace for geothermal heating and cooling.",
+    "https://lbgoodall.org/history/"
+   ],
+   [
+    "The building joined the National Register of Historic Places in 2008, then reopened after a big renovation and expansion on July 7, 2025.",
+    "https://lbgoodall.org/history/"
+   ]
+  ],
+  "note": "library's own History page",
+  "batch": "me-q41"
  },
  {
   "i": 1488,
   "n": "York Public Library",
   "t": "York",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Nearly 2,500 baby moon jellies have been into space, riding along on the space shuttle Columbia.",
     "https://www.montereybayaquarium.org/animals/animals-a-to-z/moon-jelly"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "York's first library, the York Social Library of 1799, sold stock certificates as memberships. Before that, locals could borrow from Sir William Pepperrell's private collection of fine English books.",
+    "https://yorkpubliclibrary.org/about/our-history/"
+   ],
+   [
+    "In the 1870s a York Harbor woman ran a lending library from her own home, and summer visitors chipped in books to start the Harbor Library.",
+    "https://yorkpubliclibrary.org/about/our-history/"
+   ],
+   [
+    "From 1910 to 1914 the town library was sponsored by the Georgeana Grange and kept in upstairs rooms in town.",
+    "https://yorkpubliclibrary.org/about/our-history/"
+   ],
+   [
+    "The old stone library took four years to build, from 1922 to 1926, with fieldstone donated by Mr. and Mrs. Edward C. Moody. It served until the move to Long Sands Road in 2001.",
+    "https://yorkpubliclibrary.org/about/our-history/"
+   ]
+  ],
+  "note": "library's own Our History page",
+  "batch": "me-q41"
  },
  {
   "i": 1489,
   "n": "Kennebunk Free Library",
   "t": "Kennebunk",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A mother wolf-eel coils around her eggs and shapes them into a neat ball about the size of a grapefruit.",
     "https://www.montereybayaquarium.org/animals/animals-a-to-z/wolf-eel"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Kennebunk's library began in 1881 as a reading room in a store on Main Street.",
+    "https://kennebunklibrary.org/mission-and-history/"
+   ],
+   [
+    "In 1892 the town set aside $176 from its dog tax to pay for the library.",
+    "https://kennebunklibrary.org/mission-and-history/"
+   ],
+   [
+    "The 1907 library at Main and Fletcher Streets was a gift of George Parsons, whose portrait hangs in the Reading Room.",
+    "https://kennebunklibrary.org/mission-and-history/"
+   ],
+   [
+    "The library's first patron computer, bought in 1984, was a Commodore 64.",
+    "https://kennebunklibrary.org/mission-and-history/"
+   ],
+   [
+    "When a longtime staffer retired in 2014, the library began lending jigsaw puzzles in her honor, and in 2023 it started fostering adoptable cats with the Animal Welfare Society.",
+    "https://kennebunklibrary.org/mission-and-history/"
+   ]
+  ],
+  "note": "library's own Mission and History page",
+  "batch": "me-q41"
  },
  {
   "i": 1490,
@@ -28045,16 +29373,33 @@
   "n": "Wells Public Library",
   "t": "Wells",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Yellowstone has more than 10,000 hot features like springs, mudpots and steam vents, including more than 500 geysers.",
     "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Wells had no town library until the 1970s. The idea first came from the Lions Club in the 1950s, then sat dormant for more than a decade.",
+    "https://wellslibrary.org/history-of-the-library/"
+   ],
+   [
+    "The library opened its doors on December 4, 1978, before most of its furniture had even arrived.",
+    "https://wellslibrary.org/history-of-the-library/"
+   ],
+   [
+    "The library is dedicated to Ethel Weymouth, a Wells schoolteacher who pushed for it for over 20 years and left her estate to the library.",
+    "https://wellslibrary.org/history-of-the-library/"
+   ],
+   [
+    "The children's area has stained-glass windows designed by a stained-glass artist, and one of them was made together with library staff.",
+    "https://wellslibrary.org/history-of-the-library/"
+   ]
+  ],
+  "note": "library's own History of the Library page",
+  "batch": "me-q41"
  },
  {
   "i": 1492,
@@ -28193,16 +29538,41 @@
   "n": "Porter Memorial Library",
   "t": "Machias",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The tallest geyser in the world, Yellowstone's Steamboat, can blast water 300 to 400 feet high in a rare big eruption.",
     "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q37"
+  "facts": [
+   [
+    "Machias's library began in the early 1800s as a members-only society: to borrow a book, you first had to buy a share in the library.",
+    "https://www.porter.lib.me.us/w/?page_id=8"
+   ],
+   [
+    "For years the books lived in lawyer Rufus King Porter's law office on Cooper Street. The first printed catalog, in 1843, listed 600 titles.",
+    "https://www.porter.lib.me.us/w/?page_id=8"
+   ],
+   [
+    "Rufus King Porter's son Henry, a Chicago businessman, gave $10,000 in 1891 for a library named after his father. It opened on September 15, 1893.",
+    "https://www.porter.lib.me.us/w/?page_id=8"
+   ],
+   [
+    "The walls are granite from Marshfield, Maine, and the Reading Room mantel is a slab of rare black granite quarried in Addison.",
+    "https://www.porter.lib.me.us/w/?page_id=8"
+   ],
+   [
+    "Local legend says the fireplace base holds ballast stones from the Margaretta, the British warship captured near Machias in the first naval battle of the Revolutionary War.",
+    "https://www.porter.lib.me.us/w/?page_id=8"
+   ],
+   [
+    "The same architect, George Clough, designed the Buck Memorial Library in Bucksport, which this library calls its older architectural twin.",
+    "https://www.porter.lib.me.us/w/?page_id=8"
+   ]
+  ],
+  "note": "library's own About page",
+  "batch": "me-q41"
  },
  {
   "i": 1498,
@@ -29036,6 +30406,27 @@
   "batch": "me-q13"
  },
  {
+  "i": 1532,
+  "n": "Seacoast Adventure Snow Tubing",
+  "t": "Windham",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Not all springtails wait for summer: at least one kind is active in winter and can be seen on the snow.",
+    "https://extension.umn.edu/nuisance-insects/springtails"
+   ]
+  ],
+  "facts": [
+   [
+    "Seacoast Adventure's tubing hill opens up to 10 lanes, and riders ride a carpet lift, a kind of moving sidewalk, back to the top.",
+    "https://www.seacoastadventure.com/winter/snow-park-faqs/"
+   ]
+  ],
+  "note": "own snow park FAQ; no history found",
+  "batch": "me-q43"
+ },
+ {
   "i": 1534,
   "n": "Gardiner Waterfront Park",
   "t": "Gardiner",
@@ -29125,6 +30516,39 @@
   ],
   "note": "Museum in the Streets marker #30 (hmdb transcription) and Penobscot Bay Pilot article on the Harbor Walk opening",
   "batch": "me-q14"
+ },
+ {
+  "i": 1538,
+  "n": "Golf of Maine Mini Golf and Marine Adventures",
+  "t": "Southwest Harbor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "In 1867, women in St Andrews, Scotland, formed a ladies' putting club, at a time when golf was thought unladylike.",
+    "https://historicgeneva.org/?p=9945"
+   ]
+  ],
+  "facts": [
+   [
+    "Golf of Maine was dreamed up by a fishing family as a way to share fishing stories, and its 18 holes teach players about the Gulf of Maine and the people who fish it.",
+    "https://business.visitbarharbor.com/list/member/golf-of-maine-mini-golf-and-marine-adventures-2610"
+   ],
+   [
+    "Before the golf course, the Main Street lot spent a short spell as a vendors market during the pandemic.",
+    "https://business.visitbarharbor.com/list/member/golf-of-maine-mini-golf-and-marine-adventures-2610"
+   ],
+   [
+    "Each hole at Golf of Maine takes its idea from local sea creatures and fishing methods, with touch tanks for meeting live sea creatures up close.",
+    "https://wdea.am/18-hole-fishing-themed-mini-golf-course-coming-to-southwest-harbor/"
+   ],
+   [
+    "The family behind the course has fished for lobsters, scallops, shrimp and groundfish.",
+    "https://wdea.am/18-hole-fishing-themed-mini-golf-course-coming-to-southwest-harbor/"
+   ]
+  ],
+  "note": "Bar Harbor Chamber listing + WDEA news story; own site unreachable",
+  "batch": "me-q43"
  },
  {
   "i": 1540,
@@ -30235,6 +31659,35 @@
   "batch": "me-q31"
  },
  {
+  "i": 1594,
+  "n": "Maine Bound Gear Library (University of Maine)",
+  "t": "Orono",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "In the 1580s, an English explorer marveled at Native builders shaping massive logs into canoes using fire and shells.",
+    "https://www.america250.nc.gov/blog/2025/06/24/canoe-past-rises-nc"
+   ]
+  ],
+  "facts": [
+   [
+    "Maine Bound has been running outdoor trips, clinics, and gear rentals at the University of Maine for more than four decades.",
+    "https://umaine.edu/mainebound/about/"
+   ],
+   [
+    "Among the tents and skis, the gear library lends small boat anchors, pitched for fishing or even paddleboard yoga.",
+    "https://umaine.edu/mainebound/equipment-rentals/"
+   ],
+   [
+    "The Maine Bound Adventure Center behind the Memorial Union has a 32-foot climbing wall, a 12-foot bouldering wall, and a high and low ropes course outside.",
+    "https://umaine.edu/mainebound/about/"
+   ]
+  ],
+  "note": "own gear rental and About pages",
+  "batch": "me-q44"
+ },
+ {
   "i": 1595,
   "n": "Vaughan Woods & Historic Homestead",
   "t": "Hallowell",
@@ -30288,6 +31741,31 @@
   "batch": "me-q15"
  },
  {
+  "i": 1597,
+  "n": "Caribou Wellness and Recreation Center",
+  "t": "Caribou",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A caribou's wide hooves double as shovels for digging through snow to reach a meal.",
+    "https://www.hww.ca/en/wildlife/mammals/caribou.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The center opened in March 2008, and its elevated walking track was ready for walkers from the first day.",
+    "https://thecounty.me/?p=70757"
+   ],
+   [
+    "A wall in the center's busiest hallway tells Caribou's ski story. The city once had three ski tows and two ski jumps.",
+    "https://rebuild.observer-me.com/?p=87620"
+   ]
+  ],
+  "note": "Aroostook Republican articles on the 2008 opening and the ski history wall",
+  "batch": "me-q44"
+ },
+ {
   "i": 1599,
   "n": "Fort Kent Town Pool & Mini Golf",
   "t": "Fort Kent",
@@ -30332,6 +31810,113 @@
   ],
   "note": "IFW lake survey",
   "batch": "me-q31"
+ },
+ {
+  "i": 1601,
+  "n": "Volta Climbing",
+  "t": "Trenton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A baby prehensile-tailed porcupine can climb soon after it is born.",
+    "https://nationalzoo.si.edu/animals/prehensile-tailed-porcupine"
+   ]
+  ],
+  "facts": [
+   [
+    "Volta's rope walls rise 35 to 40 feet, and one section is a stepped rappel station built for search-and-rescue training.",
+    "https://www.voltaclimbing.com"
+   ],
+   [
+    "A 27-kilowatt solar array on Volta's roof covers at least 80 percent of the gym's energy use.",
+    "https://www.voltaclimbing.com"
+   ],
+   [
+    "People had dreamed of a climbing gym in Downeast Maine for decades, and two earlier tries fell through before Volta finally opened.",
+    "https://voltaclimbing.com/about"
+   ]
+  ],
+  "note": "own site home and about pages",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1602,
+  "n": "Escape Room Brunswick",
+  "t": "Brunswick",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "The spittlebug gets its name from the frothy, spit-like cover it can whip up to protect itself.",
+    "https://www.dal.ca/news/2008/11/19/spittlebug.html"
+   ]
+  ],
+  "facts": [],
+  "note": "own site has no story beyond its rooms; business with nothing of its own",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1603,
+  "n": "Roy's All Steak Hamburgers and Golf Center",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Every big-league baseball has exactly 108 stitches, and they're sewn by hand with long pieces of red thread.",
+    "https://askdruniverse.wsu.edu/2022/01/07/how-are-baseballs-made/"
+   ]
+  ],
+  "facts": [
+   [
+    "Roy's founder, Michael Roy, worked as a butcher in his family's New Auburn grocery and set out to make the perfect hamburger. The steak is still cut and ground right there.",
+    "https://lametromagazine.com/?p=3432"
+   ],
+   [
+    "The ponds and waterfalls on Roy's 18-hole mini golf course are kept clean by plants instead of chlorine.",
+    "https://lametromagazine.com/?p=3432"
+   ],
+   [
+    "Roy's old nine-hole golf course, Pine Acres, was turned into an 18-hole disc golf course in 2018.",
+    "https://lametromagazine.com/?p=3432"
+   ],
+   [
+    "Roy's got its start soon after the family bought a farmhouse and land past Lake Auburn around 1983, beginning as a small stand with a simple kitchen.",
+    "https://lametromagazine.com/?p=3432"
+   ]
+  ],
+  "note": "LA Metro Magazine 2023 profile (own site would not load)",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1604,
+  "n": "It at Portland Adventure Ropes Course (Jordan's Furniture)",
+  "t": "South Portland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Bumble bees seem to play: in experiments they rolled little wooden balls again and again, with no prize at all.",
+    "https://www.oulu.fi/en/news/first-ever-study-shows-bumble-bees-play"
+   ]
+  ],
+  "facts": [
+   [
+    "The ropes course lives inside a Jordan's Furniture store that opened in July 2020 in the old Filene's and Bon-Ton space at the Maine Mall.",
+    "https://nerej.com/jewett-const-celebrates-grand-opening-of-jordans-furniture-at-the-maine-mall"
+   ],
+   [
+    "Overhead hangs North America's largest indoor LED ceiling, which plays graphics and video while climbers make their way across.",
+    "https://nerej.com/jewett-const-celebrates-grand-opening-of-jordans-furniture-at-the-maine-mall"
+   ],
+   [
+    "It is Maine's largest indoor ropes course, with more than 40 challenges, a zip line, and a smaller kids' course called LittleIt.",
+    "https://it.jordans.com/portland"
+   ]
+  ],
+  "note": "own page plus NEREJ store-opening article",
+  "batch": "me-q44"
  },
  {
   "i": 1606,
@@ -30665,6 +32250,43 @@
   "batch": "me-q15"
  },
  {
+  "i": 1634,
+  "n": "Wicky Ralph's Ice Cream and Mini Golf",
+  "t": "Acton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The basenji is known as the barkless dog, which isn't the whole story. It can yodel.",
+    "https://www.akc.org/expert-advice/lifestyle/dog-facts/"
+   ]
+  ],
+  "facts": [
+   [
+    "Wicky Ralph was Ralph Edward Wentworth, born in 1899. His grandchildren gave him the nickname, and the ice cream stand and mini golf are named in his honor.",
+    "https://wickyralph.com/about/"
+   ],
+   [
+    "Ralph Wentworth served as a private in France in World War I and later ran a car dealership in Hartford, Connecticut.",
+    "https://wickyralph.com/about/"
+   ],
+   [
+    "Every scoop and every round of mini golf here pays for the Grammy Rose Dog Rescue next door, named for Ralph's wife, Rose Kessler Wentworth.",
+    "https://wickyralph.com/about/"
+   ],
+   [
+    "Ralph and Rose spent their summers in an 1800s farmhouse just up the road from where the stand and the dog rescue sit today.",
+    "https://wickyralph.com/about/"
+   ],
+   [
+    "The 18-hole course is all dog-themed, and a sign about a rescue dog named Sammie greets golfers.",
+    "https://wickyralph.com/about/"
+   ]
+  ],
+  "note": "own about page",
+  "batch": "me-q44"
+ },
+ {
   "i": 1637,
   "n": "Biddeford Pool Beach (Gilbert R. Boucher Memorial Park)",
   "t": "Biddeford",
@@ -30952,6 +32574,35 @@
   ],
   "note": "town parks page; no source on namesake or founding",
   "batch": "me-q32"
+ },
+ {
+  "i": 1651,
+  "n": "Anniversary Park kayak rental kiosk",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "When burning out a dugout canoe, builders dabbed wet clay on the parts they did not want to catch fire.",
+    "https://www.america250.nc.gov/blog/2025/06/24/canoe-past-rises-nc"
+   ]
+  ],
+  "facts": [
+   [
+    "Anniversary Park used to go by Little Andy Park. It sits where the Little Androscoggin River runs into the Androscoggin.",
+    "https://www.auburnmaine.gov/departments/parks/anniversary_park.php"
+   ],
+   [
+    "The bells of New Auburn's St. Louis Church were restored and moved to the park in October 2020. They hang in a new tower and ring on the hour.",
+    "https://www.auburnmaine.gov/departments/parks/anniversary_park.php"
+   ],
+   [
+    "The park was rebuilt in 2019 and 2020 as part of a plan to open up New Auburn's riverfront, and it now has two public artworks, The Fish and Beaute Francaise.",
+    "https://www.auburnmaine.gov/departments/parks/anniversary_park.php"
+   ]
+  ],
+  "note": "City of Auburn Anniversary Park page",
+  "batch": "me-q44"
  },
  {
   "i": 1652,
@@ -35744,6 +37395,75 @@
   "batch": "me-q24"
  },
  {
+  "i": 1823,
+  "n": "FunZ Trampoline Park",
+  "t": "Lewiston",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "Tag has gone professional. In World Chase Tag, one chaser gets 20 seconds to catch one evader in an arena packed with obstacles, and there are world championships.",
+    "https://www.worldchasetag.com"
+   ]
+  ],
+  "facts": [],
+  "note": "own site has no story; trampoline business",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1824,
+  "n": "Quoggy Jo Ski Center",
+  "t": "Presque Isle",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "January snow in Crested Butte, Colorado, is so fluffy it takes over 15 inches to make an inch of water. New England's Mount Washington needs just five and a half.",
+    "https://scied.ucar.edu/learning-zone/storms/snowflakes"
+   ]
+  ],
+  "facts": [
+   [
+    "Quoggy Jo's name is an old puzzle. Early mapmakers wrote it Quaggy Jo, and one local minister said it came from a Maliseet phrase meaning where are you going.",
+    "https://visitaroostook.com/blog/the-story-of-quoggy-jo"
+   ],
+   [
+    "Surveyors marking the Maine-New Brunswick border after the 1842 treaty used the top of Quoggy Jo Mountain as a lookout station.",
+    "https://visitaroostook.com/blog/the-story-of-quoggy-jo"
+   ],
+   [
+    "Skiers were on Quoggy Jo by about 1940, when a cable sled tow hauled 20 seated skiers at a time up the slope.",
+    "https://newenglandskihistory.com/Maine/quoggyjo.php"
+   ],
+   [
+    "The ski club moved to the current hill for the winter of 1957-58. A day ticket in 1969-70 cost three dollars.",
+    "https://newenglandskihistory.com/Maine/quoggyjo.php"
+   ],
+   [
+    "Quoggy Jo runs only on natural snow, so Mother Nature decides when the season starts.",
+    "https://newenglandskihistory.com/Maine/quoggyjo.php"
+   ]
+  ],
+  "note": "Visit Aroostook story page; New England Ski History page",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1827,
+  "n": "GoPlayland at The Maine Mall",
+  "t": "South Portland",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "During wartime metal shortages in the 1940s, Erector Sets were made of wood instead of steel.",
+    "https://www.museumofplay.org/toys/erector-set/"
+   ]
+  ],
+  "facts": [],
+  "note": "indoor playground business, no story on own pages",
+  "batch": "me-q44"
+ },
+ {
   "i": 1834,
   "n": "Rangeley Outdoor Heritage Museum",
   "t": "Oquossoc",
@@ -36061,6 +37781,43 @@
   "batch": "me-q01"
  },
  {
+  "i": 1850,
+  "n": "Belfast & Moosehead Lake Railroad",
+  "t": "Unity",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Thomas Edison's first job was running a newsstand on a railroad.",
+    "https://lemelson.mit.edu/resources/thomas-edison"
+   ]
+  ],
+  "facts": [
+   [
+    "The railroad was meant to run about 100 miles to Greenville on Moosehead Lake, but the tracks stopped at Burnham after 33 miles. It never reached the lake in its name.",
+    "https://www.american-rails.com/moosehead.html"
+   ],
+   [
+    "From 1925 the City of Belfast owned the line, making it the only publicly owned freight and passenger railroad in the country.",
+    "https://www.mainememory.net/artifact/98640/zoom"
+   ],
+   [
+    "Belfast's passenger station came down in 1960 and a grain elevator for the poultry business went up in its place.",
+    "https://www.mainememory.net/artifact/98640/zoom"
+   ],
+   [
+    "Chicken feed and poultry kept the line busy for decades. When the poultry plants left after 1980, freight dried up, and by 1988 there was none.",
+    "https://www.american-rails.com/moosehead.html"
+   ],
+   [
+    "The railroad only ever owned three diesel locomotives, 70-ton General Electric switchers bought in 1946 and 1951.",
+    "https://www.american-rails.com/moosehead.html"
+   ]
+  ],
+  "note": "American-Rails history page; Belfast Historical Society item on Maine Memory Network",
+  "batch": "me-q44"
+ },
+ {
   "i": 1851,
   "n": "Blackwoods Campground (Acadia National Park)",
   "t": "Otter Creek",
@@ -36298,6 +38055,72 @@
   ],
   "note": "Wolfe's Neck Center history page",
   "batch": "me-q32"
+ },
+ {
+  "i": 1862,
+  "n": "Saddleback Mountain Bike Park",
+  "t": "Rangeley",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The earliest bicycles were so bumpy and uncomfortable that people called them \"Boneshakers.\"",
+    "https://www.museumofplay.org/toys/bicycle/"
+   ]
+  ],
+  "facts": [
+   [
+    "Saddleback opened on New Year's Eve 1960 with a single T-bar on the Wheeler Slope.",
+    "https://www.saddlebackmaine.com/legacy/"
+   ],
+   [
+    "A 4,600-foot double chairlift, then the longest in Maine, went in for 1963-64. That winter's ski season lasted only five weeks.",
+    "https://www.saddlebackmaine.com/legacy/"
+   ],
+   [
+    "The Appalachian Trail crosses Saddleback, and after a long dispute with the National Park Service, the owners gave 570 acres along the trail corridor.",
+    "https://www.saddlebackmaine.com/legacy/"
+   ],
+   [
+    "Saddleback sat closed for several winters starting in 2015 until new owners bought it in January 2020 and planned its comeback.",
+    "https://www.saddlebackmaine.com/legacy/"
+   ]
+  ],
+  "note": "own Legacy page",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1863,
+  "n": "Sugarloaf Bike Park",
+  "t": "Carrabassett Valley",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A 1980s talking bear called Smarty Bear laughed when tickled and fell asleep when ignored.",
+    "https://www.museumofplay.org/blog/toys-that-talk-blathering-bears-of-the-1980s/"
+   ]
+  ],
+  "facts": [
+   [
+    "Sugarloaf's bike park opened for its first summer on July 4, 2025.",
+    "https://www.sugarloaf.com/press-releases/bike-park-officially-open"
+   ],
+   [
+    "Emerald, the park's first trail, is a machine-built flow trail about 3 miles long that drops more than 1,050 vertical feet from the Whiffletree lift.",
+    "https://www.sugarloaf.com/press-releases/bike-park-officially-open"
+   ],
+   [
+    "Some of the lift-served tracks, like Jackpot and Rookie River, have hosted Eastern States Cup and Enduro World Cup races.",
+    "https://www.sugarloaf.com/press-releases/bike-park-officially-open"
+   ],
+   [
+    "The park's trails were shaped with help from its manager, Adam Craig, a Maine native, Olympian, and national champion.",
+    "https://www.sugarloaf.com/press-releases/bike-park-officially-open"
+   ]
+  ],
+  "note": "Sugarloaf opening press release",
+  "batch": "me-q44"
  },
  {
   "i": 1864,
@@ -36737,6 +38560,155 @@
   "batch": "me-q33"
  },
  {
+  "i": 1880,
+  "n": "Northern Outdoors: Kennebec River Rafting and Float Trips",
+  "t": "The Forks",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Coney Island's 1884 Switchback Railway thrilled riders at a mere six miles an hour.",
+    "https://www.coneyislandhistory.org/node/1873"
+   ]
+  ],
+  "facts": [
+   [
+    "Northern Outdoors ran Maine's first commercial rafting trip on the Kennebec in 1976, in a 20-foot raft bought that May. A visiting rafting team had canceled, so the founders ran it themselves.",
+    "https://www.northernoutdoors.com/about/"
+   ],
+   [
+    "Rafting on the Kennebec started the same year as the last log drive in the continental U.S. That first spring, rafters spent six weeks dodging logs.",
+    "https://www.northernoutdoors.com/harris-station-dam-the-key-to-kennebec-river-rafting/"
+   ],
+   [
+    "Trips put in below Harris Station, built in 1952-54 and the largest hydroelectric dam in Maine. Its water releases keep the river runnable all summer.",
+    "https://www.northernoutdoors.com/harris-station-dam-the-key-to-kennebec-river-rafting/"
+   ],
+   [
+    "In the 1950s, more than 84,500 cords of wood a year slid through a log chute at Harris Station. Only softwood was driven, since it floats better.",
+    "https://www.northernoutdoors.com/harris-station-dam-the-key-to-kennebec-river-rafting/"
+   ],
+   [
+    "Northern Outdoors began in 1975 as a hunting and fishing guide service in Rockwood and went by Kennebec Whitewater Expeditions until 1983.",
+    "https://www.northernoutdoors.com/about/"
+   ]
+  ],
+  "note": "own About page and Harris Station Dam article",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1881,
+  "n": "Northeast Whitewater Moose Watching Tours",
+  "t": "Shirley",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A moose calf on a long swim sometimes rests its nose on its mother's back.",
+    "https://www.hww.ca/en/wildlife/mammals/moose.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Northeast Whitewater started in 2007 at Pittston Farm, where the North and South Branches of the Penobscot meet. Gas topped five dollars that summer, and the long dirt road sent the company looking for pavement.",
+    "https://northeastwhitewater.com/about/"
+   ],
+   [
+    "For a few years the company's base was Greenville's old McDonald's on Indian Hill, which hadn't served a burger since 1998. Locals took a while to stop calling it McDonald's.",
+    "https://northeastwhitewater.com/about/"
+   ],
+   [
+    "The company took over the Indian Hill Motel in 2012. It opened in the early 1960s as the first motel in the Moosehead Lake area.",
+    "https://northeastwhitewater.com/about/"
+   ]
+  ],
+  "note": "own About page",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1882,
+  "n": "Northwoods Outfitters Moose and Wildlife Tours",
+  "t": "Greenville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A big bull moose can move through thick woods almost as quietly as a cat.",
+    "https://www.hww.ca/en/wildlife/mammals/moose.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Northwoods Outfitters counts its outfitting tradition in Greenville back to 1857.",
+    "https://maineoutfitter.com/about/"
+   ],
+   [
+    "Maine guides led wealthy visitors into these woods in the late 1800s, and in 1889 the state began requiring guides to be certified.",
+    "https://maineoutfitter.com/about/"
+   ]
+  ],
+  "note": "own About page",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1883,
+  "n": "The Birches Resort Moose Cruises",
+  "t": "Rockwood",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Most moose wear a furry flap under the chin, about a foot long, called a bell.",
+    "https://www.hww.ca/en/wildlife/mammals/moose.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The Birches started out in the 1930s as a hunting and fishing lodge on Moosehead Lake.",
+    "https://www.birches.com/"
+   ],
+   [
+    "The resort sits on a private 11,000-acre preserve that takes in two lakes and a remote pond.",
+    "https://www.birches.com/resources/about-us/"
+   ],
+   [
+    "Guests can reach The Birches by boat, snowmobile, plane, ATV, or plain old car.",
+    "https://www.birches.com/"
+   ]
+  ],
+  "note": "own home and About pages",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1884,
+  "n": "Jack's Air Service Scenic Seaplane Tours",
+  "t": "Greenville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Glenn Curtiss was a motorcycle man first, with a shop in 1901. He went on to build one of the first flying machines that could land on water.",
+    "https://www.invent.org/inductees/glenn-hammond-curtiss"
+   ]
+  ],
+  "facts": [
+   [
+    "Jack's flies a Cessna 180 on floats from May to October, then switches to a Cessna 172 on wheels for winter.",
+    "https://www.jacksairservice.com/"
+   ],
+   [
+    "Greenville sits where the roads once ended. Reaching the Allagash River and the back ponds used to mean going by floatplane.",
+    "https://downeast.com/travel-outdoors/migration-moosehead"
+   ],
+   [
+    "Greenville has hosted the International Seaplane Fly-In since 1973. In one contest, pilots drop grapefruits on targets below.",
+    "https://downeast.com/travel-outdoors/migration-moosehead"
+   ]
+  ],
+  "note": "own site fleet section; Down East fly-in article (Greenville seaplane heritage)",
+  "batch": "me-q44"
+ },
+ {
   "i": 1885,
   "n": "Seboomook Wilderness Campground",
   "t": "Seboomook",
@@ -36880,6 +38852,46 @@
   "batch": "me-q32"
  },
  {
+  "i": 1920,
+  "n": "Mount Desert Island YMCA",
+  "t": "Bar Harbor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Group swim lessons took off at the YMCA thanks to George Corsan, a Canadian who also taught beginners the crawl instead of the much trickier breaststroke.",
+    "https://ishof.org/honoree/honoree-george-corsan-sr/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Mount Desert Island YMCA turned 125 in 2024, so it was already serving the island at the end of the 1800s.",
+    "https://barharborstory.com/2024/07/15/the-soul-of-bar-harbor-might-be-right-on-park-street/"
+   ],
+   [
+    "In March 1993, about a foot of snow caved in the roof over the pool at the old Y on Mount Desert Street. Ground was broken for the new building in 1996.",
+    "https://barharborstory.com/2024/07/15/the-soul-of-bar-harbor-might-be-right-on-park-street/"
+   ],
+   [
+    "The Y's swim team has been the Sharks since 1974, when a new coach named it and printed T-shirts to draw kids in. The team grew past 80 swimmers.",
+    "https://barharborstory.com/2024/07/15/the-soul-of-bar-harbor-might-be-right-on-park-street/"
+   ]
+  ],
+  "note": "Bar Harbor Story 125th anniversary article; own site",
+  "batch": "me-q44"
+ },
+ {
+  "i": 1970,
+  "n": "Sanford Parks & Recreation youth programs",
+  "t": "Sanford",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "program listing only; myrec pages have no story or venue history",
+  "batch": "me-q44"
+ },
+ {
   "i": 2002,
   "n": "Sanford-Springvale YMCA",
   "t": "Sanford",
@@ -36894,5 +38906,50 @@
   "facts": [],
   "note": "history page only says over 85 years; current sideways YMCA fact kept",
   "batch": "me-q32"
+ },
+ {
+  "i": 2020,
+  "n": "Harbor House (youth sports and the Underground)",
+  "t": "Southwest Harbor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [],
+  "facts": [
+   [
+    "Harbor House began in 1964, when a small group set out to start a youth program for Southwest Harbor and Tremont with no building, no money, and no volunteers.",
+    "https://www.harborhousemdi.org/about-us"
+   ],
+   [
+    "Letters to summer residents asking for help got a 90 percent response, and an anonymous gift in 1965 paid for a building and year-round programs.",
+    "https://www.harborhousemdi.org/about-us"
+   ]
+  ],
+  "note": "own About Us page (no current facts)",
+  "batch": "me-q44"
+ },
+ {
+  "i": 2025,
+  "n": "Old Town-Orono YMCA",
+  "t": "Old Town",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The YMCA crossed the Atlantic in 1851, seven years after it began in London. It reached Montreal on November 25 that year and Boston on December 29.",
+    "https://socialwelfare.library.vcu.edu/youth/young-mens-christian-association/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Y's therapeutic pool honors Herbert Sargent, who backed the Old Town-Orono Y for about 60 years, joined its board in the 1940s, and lived to 100.",
+    "https://otoymca.org/foundation/"
+   ],
+   [
+    "The Y's foundation started in December 1990 with a $15,000 gift from Herbert Sargent and has since grown past 8 million dollars.",
+    "https://otoymca.org/foundation/"
+   ]
+  ],
+  "note": "own Foundation page",
+  "batch": "me-q44"
  }
 ]
