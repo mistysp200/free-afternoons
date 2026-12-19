@@ -67,7 +67,7 @@ if (!fs.existsSync(path.join(ROOT, "reddeer/homeschool.js"))) repRe(/<script src
 if (!fs.existsSync(path.join(ROOT, "reddeer/reading.js"))) repRe(/<script src="reading\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
 /* Maine-only banner treatment and photo credit */
 repRe(/\/\*MAINE-BANNER\*\/[\s\S]*?\/\*END-MAINE-BANNER\*\/\n/, "");
-rep(`  <span class="phcred by">by Ryan Knaus</span>\n`, "");
+rep(`  <span class="phcred by">Photo: Ryan Knaus</span>\n`, "");
 // Food nearby distances in km
 rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";`, `const fdist=mi=>mi<0.25?"steps away":(mi*1.609<9.95?(mi*1.609).toFixed(1):Math.round(mi*1.609))+" km";`);
 // About dialog stays, with its own opening paragraph per region
