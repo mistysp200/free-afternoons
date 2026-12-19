@@ -1155,15 +1155,11 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
  .top .mybtn:active,.top .bell:active{background:rgba(255,255,255,.14)}
 }
 
-/* Filters: the site color, solid, a gold count; no rainbow and no glow */
-.fbarb{background:var(--sea);color:#fff;box-shadow:var(--sh2)}
-.fbarb::before{display:none}
-.fbarb svg{color:color-mix(in srgb,var(--gold) 80%,#fff)}
-.fbarf b,.prow .fbtn b{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#fff;-webkit-text-fill-color:#fff;animation:none;font-weight:700}
-.fbarc{color:rgba(255,255,255,.72)}
-.fbarb[aria-expanded=true]{box-shadow:0 0 0 3px color-mix(in srgb,var(--sea2) 35%,transparent),var(--sh2)}
-@media(hover:hover){.fbarb:hover{filter:none;background:color-mix(in srgb,var(--sea) 93%,#fff)}}
-@media(min-width:701px){.fbarf b{font-size:20px}.fbarb{height:48px;border-radius:14px}}
+/* Filters matches the search bar (owner, Dec 19): the same pill, the same 1.5px site-color outline and soft shadow; only the word "Filters" shimmers (rules near .fbarb above) */
+.fbarb,.qbox input{border:1.5px solid var(--sea2);box-shadow:var(--sh1)}
+.fbarb{border-radius:999px}
+.fbarb[aria-expanded=true]{box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 18%,transparent),var(--sh1)}
+.fbar.stuck .fbarb{box-shadow:var(--sh2)}
 .prow .fbtn{background:var(--sea);color:#fff}.prow .fbtn::before{display:none}
 
 /* Homeschool chip: still gold, but still */
@@ -1173,7 +1169,6 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .chip.hsm[aria-pressed=true] .mag{background:none;color:#fff}
 
 /* search, sort, map */
-.qbox input{border:1px solid var(--hair2);box-shadow:var(--sh1)}
 .qbox input:focus{border-color:var(--sea2);box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 18%,transparent)}
 .sel{border-width:1px;border-radius:12px}
 #mapBtn{background:var(--card);border:1px solid var(--hair2);color:var(--sea2);box-shadow:var(--sh1)}
