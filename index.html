@@ -1124,6 +1124,12 @@ body.giftopen{overflow:hidden}
  .hero .dchips .dl{flex:1 0 100%;font-size:13px;margin:0 0 -1px 2px}
  .hero .dchips .chip{flex:1 1 0;min-width:0;padding:4px 2px;font-size:13.5px;min-height:34px}
 }
+/* phones: the heading sits midway between the header and the location box (equal space above and below) */
+@media(max-width:600px){
+ .hero{padding-top:calc(var(--toph,56px) + 22px)}
+ .hero .hin{flex:1;display:flex;flex-direction:column}
+ .hero .htext{flex:1;display:flex;flex-direction:column;justify-content:center}
+}
 </style>
 </head>
 <body data-tab="places">
