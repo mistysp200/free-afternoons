@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yPBBGvqS9ofo+k3fX2ftnKufkswOJRByzvNGD0SnrKU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-L2jkKhcCzPRRMoapJvpTv//7MuKoilPBCBXCXMar2d8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="86bd1a21dc">
 <title>Free Afternoons · North Jersey</title>
@@ -294,7 +294,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbar.stuck .fbarb::before{padding:2px}.fbar.stuck .fbarb svg{width:16px;height:16px}.fbar.stuck .fbarf b{font-size:14px}
 .fbar.stuck .fbarc,.fbar.stuck #fbarClear{display:none}}
 #results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}
-.sheet.float{position:fixed;z-index:26;left:max(3vw,16px);right:max(3vw,16px);top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
+.sheet.float{--fw:min(860px,100vw - 2*max(3vw,16px));position:fixed;z-index:26;box-sizing:border-box;width:var(--fw);left:clamp(max(3vw,16px),var(--fcx,50vw) - var(--fw)/2,100vw - var(--fw) - max(3vw,16px));top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
 .sheet.float .sfoot{top:0}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px;white-space:nowrap}
 @media(hover:hover){.chip:hover{border-color:var(--sea2)}}
@@ -342,7 +342,7 @@ body.fromvis .hint .hloc{display:none}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .map{height:340px;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden;isolation:isolate}
 #mapbox{position:absolute;inset:0;background:var(--soft);font:inherit}
-.fcost .chip{flex:1 1 0;min-height:52px;font:700 17px Archivo,sans-serif;white-space:nowrap}.fcost .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold)}@media(max-width:480px){.fcost .chip{flex:1 1 auto;font-size:14px;padding:6px 2px}}
+.fcost .chip{flex:0 1 190px;min-height:44px;font:700 15px Archivo,sans-serif;white-space:nowrap}.fcost .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold)}@media(max-width:480px){.fcost .chip{flex:1 1 auto;font-size:14px;padding:6px 2px}}
 .hplace{position:relative;display:inline-block}.hplace::after{content:"";position:absolute;left:.03em;right:.03em;bottom:.04em;height:max(2px,.055em);border-radius:999px;background:var(--gold)}
 .drow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.drow>#mapBtn{flex:none;min-height:46px;margin-left:auto}body[data-view=events] .drow>#mapBtn{display:none}@media(max-width:600px){.drow>#mapBtn{flex:1 1 100%;justify-content:center}}
 .lhead .rtools{width:auto}.lhead .rtools .sel{flex:none}
@@ -1831,7 +1831,7 @@ function render(){setTimes();
 let FBT=-1;
 function fbarTop(){const tabs=$(".tabs");return $(".top").offsetHeight+(getComputedStyle(tabs).display==="none"?0:tabs.offsetHeight)}
 function syncFbar(){const t=fbarTop(),bar=$("#fbar");bar.classList.toggle("stuck",!FOPEN&&window.scrollY>0&&bar.getBoundingClientRect().top<=t+1);if(t!==FBT){FBT=t;document.documentElement.style.setProperty("--fbartop",t+"px")}
-  if(FOPEN&&FFLOAT)document.documentElement.style.setProperty("--fsheet",Math.round($("#fbar").getBoundingClientRect().bottom+6)+"px")}
+  if(FOPEN&&FFLOAT){const r=$("#fbar").getBoundingClientRect(),st=document.documentElement.style;st.setProperty("--fsheet",Math.round(r.bottom+6)+"px");st.setProperty("--fcx",Math.round(r.left+r.width/2)+"px")}}
 function updateFbar(){renderDchips();const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length,n=$("#fbarN");n.hidden=!nf;n.textContent=" ("+nf+")";$("#fbarC").textContent=$("#count").textContent;const sc=$("#sheet [data-close]");if(sc&&VIEW==="events")sc.textContent="Show "+($("#count").textContent||"events");$("#fbarClear").hidden=!ac.length;syncFbar()}
 /* scroll so the results heading sits just below the sticky bar */
 function toResults(smooth){const y=$("#rh").getBoundingClientRect().top+window.scrollY-fbarTop()-52-10;window.scrollTo({top:y,behavior:smooth?"smooth":"auto"})}
