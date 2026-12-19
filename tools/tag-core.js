@@ -1,5 +1,5 @@
 // node tools/tag-core.js [dir] [--write] [--show key] : tags places with subject areas in a "cs" field (the region's CORE in places.js).
-// Maine (dir "."): the core home-instruction subjects (20-A MRSA §5001-A(3)). North Jersey and Alberta (nnj, reddeer): Math and Health only.
+// Maine (dir "."): the core home-instruction subjects (20-A MRSA §5001-A(3)). North Jersey (nnj): the same general subjects without Maine Studies. Alberta (reddeer): Math and Health only.
 // Rules use the place's own topics, type, listing text and "sp" program lines only; nothing is guessed. Dry run unless --write. Idempotent.
 // Math counts chess clubs, LEGO, robotics, coding and STEM (the owner's call, Dec 16 2026). NOT lists names whose text trips a rule by accident.
 const fs = require("fs"), path = require("path");
@@ -22,7 +22,7 @@ const RULES = {
   mest: p => has(p, "ind") || (has(p, "hist", "geog") && /\b(Maine|Wabanaki|Penobscot|Passamaquoddy|Maliseet|Micmac|Abenaki|Acadian|lobster|shipbuilding|logging|lighthouses?)\b/i.test(txt(p))),
   comp: p => /\b(coding|programming|robotics|3D[- ]print\w*|makerspace|maker space|digital media|technology lab|computer (class|classes|lab|skills|science|programming|camp|basics))\b/i.test(txt(p)),
 };
-const ORDER = Object.keys(RULES).filter(k => dir === "." || k === "math" || k === "hlth"), counts = {}, tagged = new Map();
+const ORDER = Object.keys(RULES).filter(k => dir === "." || (dir === "nnj" ? k !== "mest" : k === "math" || k === "hlth")), counts = {}, tagged = new Map();
 for (const p of PLACES) { if (p.same || p.gone) continue; const cs = ORDER.filter(k => RULES[k](p)); if (cs.length) tagged.set(p.n, cs); for (const k of cs) counts[k] = (counts[k] || 0) + 1; }
 const show = process.argv.indexOf("--show") > -1 ? process.argv[process.argv.indexOf("--show") + 1] : null;
 if (show) for (const p of PLACES) if (!p.same && !p.gone && ORDER.includes(show) && RULES[show](p)) console.log(" -", p.n, "|", (p.tp || []).join(","), "|", p.ty);
