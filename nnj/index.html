@@ -171,12 +171,12 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
 #fromList li[aria-selected=true]{background:var(--soft)}@media(hover:hover){#fromList li:hover{background:var(--soft)}}
 #fromList li.none{color:var(--mute);font-weight:400;cursor:default}
-.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent)),url(hero.jpg) center 34%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
+.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 62%,transparent) 0,color-mix(in srgb,var(--sea) 42%,transparent) 30%,color-mix(in srgb,var(--sea) 18%,transparent) 55%,transparent 72%),url(hero.jpg) center 80%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
 .hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgb(0 0 0/.35)}
 /*MAINE-BANNER*/
 /* The banner photo (Fayson Lakes) has bright clouds behind the headline: a soft dark band sits behind the headline and subtitle only, plus a quiet photo credit. The Alberta build drops this block. */
 .hero{position:relative;overflow-x:clip}
-@media(min-width:901px){.hero{min-height:341px}}
+@media(min-width:601px){.hero{min-height:min(45.5vw,640px)}}
 .htext{position:relative;isolation:isolate}
 .htext::before{content:"";position:absolute;z-index:-1;left:calc(50% - 50vw);width:100vw;top:-12px;bottom:-24px;pointer-events:none;background:linear-gradient(to bottom,rgba(10,20,44,0) 0,rgba(10,20,44,.12) 14%,rgba(10,20,44,.3) 30%,rgba(10,20,44,.42) 46%,rgba(10,20,44,.42) 58%,rgba(10,20,44,.3) 74%,rgba(10,20,44,.12) 88%,rgba(10,20,44,0) 100%)}
 .hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgba(0,0,0,.5)}
@@ -802,7 +802,7 @@ form[hidden]{display:none}
  .sfoot .btn{flex:1}
 }
 @media(max-width:600px){
- .hero{padding:10px 14px 16px;background-position:center 62%}
+ .hero{padding:10px 14px 16px;min-height:270px;background-position:72% 100%}
  .hin{display:flex;flex-direction:column}
  .hin h1{font-size:clamp(18px,5.4vw,23px);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
  .hsub,.htext::before{display:none}

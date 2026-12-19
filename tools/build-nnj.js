@@ -52,10 +52,12 @@ repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 /* Alberta and North Jersey: a quiet email line at the bottom of About (no Contact-us footer link) */
 rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
-/* the top of the page lost its time and price rows on Dec 18, which made the banner about 37px shorter and cropped the dock: keep the old height on wide screens */
-rep(`.hero{position:relative;overflow-x:clip}`, `.hero{position:relative;overflow-x:clip}\n@media(min-width:901px){.hero{min-height:341px}}`);
+/* phones: a taller banner so the dock sits below the search and day controls, centred on the dock */
+rep(` .hero{padding:10px 14px 16px;background-position:center 62%}`, ` .hero{padding:10px 14px 16px;min-height:270px;background-position:72% 100%}`);
+/* wide screens: the banner is about 2.2:1 (capped at 640px, the photo is 2:1) so the whole dock, ladder, braces and reflection show; phones keep their own crop */
+rep(`.hero{position:relative;overflow-x:clip}`, `.hero{position:relative;overflow-x:clip}\n@media(min-width:601px){.hero{min-height:min(45.5vw,640px)}}`);
 /* hero: the dry dock at Fayson Lakes, Kinnelon (hero.jpg, 2400x1200, the owner's own photo; anchored near the top of the deck so wide screens show the deck top, treeline and sky) */
-rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 34%/cover`);
+rep(`linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent)),url(hero-maine.jpg) center 70%/cover`, `linear-gradient(color-mix(in srgb,var(--sea) 62%,transparent) 0,color-mix(in srgb,var(--sea) 42%,transparent) 30%,color-mix(in srgb,var(--sea) 18%,transparent) 55%,transparent 72%),url(hero.jpg) center 80%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#1b2a8a,#152068);--sea2:light-dark(#2438b0,#9db1ff);--spruce:light-dark(#1d5596,#93c2f2);--buoy:light-dark(#805d00,#ffd147);--buoyBg:light-dark(#fdf2c8,#2e250a);--gold:#ffc61a;--onGold:#1d1500;--mapb:#ffc61a}`);
 
