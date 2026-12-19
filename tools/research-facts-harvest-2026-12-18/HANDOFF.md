@@ -33,3 +33,6 @@ Main now has tools/add-facts.js, which reads these harvest files as they are (`n
 2. Take the next 25 places from queue/maine-remaining.json per researcher; when Maine is empty, run the nj then ab batch files. Each researcher writes its own output file with the same entry shape.
 3. Page reads are capped at about 400 an hour across all researchers: about 16 batches of 25 an hour at most. Run 4 at a time; when one reports "not researched: limit", put those places back at the front of the queue and wait about an hour.
 4. Merge outputs into me-facts.json / nj-facts.json / ab-facts.json with queue/assemble.js (rule: a "not researched" entry never overrides a researched one), commit and push here.
+
+## Listing issues spotted during research (check before applying)
+- Children's Museum of Aroostook County (Maine, listed in Caribou): a Bangor Daily News article from Oct 2024 places the museum in Presque Isle, at the Aroostook Centre Mall. Check the town, address and pin on the museum's own site before applying its facts.
