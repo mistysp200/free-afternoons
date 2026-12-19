@@ -158,7 +158,7 @@ module.exports = {
     ["sylvan lake", 0, ["Sylvan Lake Beachfront & Pier"], 3],
     ["theatre", 0, ["Culture Services Centre art & theatre classes"], 1],
     ["theater", 0, ["Culture Services Centre art & theatre classes"], 1],
-    ["art gallery", 0, ["Red Deer Museum + Art Gallery (MAG)"], 1],
+    ["art gallery", 0, ["Red Deer Museum + Art Gallery (MAG)"], 2],
     ["science centre", 0, ["TELUS Spark Science Centre"], 2],
     ["science center", 0, ["TELUS Spark Science Centre"], 2],
     ["washroom", 0, [], 10, { flag: "bath" }],
