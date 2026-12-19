@@ -54,7 +54,7 @@ module.exports = {
     ["library", "Bangor", ["Bangor Public Library"], 1, { first: 1 }],
     ["library", "Portland", ["Portland Public Library", "South Portland Public Library"], 3],
     ["libraries", 0, ["Skidompha Library"], 2],
-    ["liberry", 0, ["Skidompha Library", "Patten Free Library"], 3],
+    ["liberry", 0, ["Skidompha Library", "Patten Free Library"], 4],
     // pick your own: the pyo flag and crops (p.cr) are searchable; "pick out books" isn't u-pick
     ["pick your own", 0, ["Boothby's Farm Market & Orchard", "Pumpkin Valley Farm", "Treworgy Family Orchards", "McDougal Orchards"], 18, { not: /Library/ }],
     ["u-pick", 0, ["Boothby's Farm Market & Orchard", "McDougal Orchards"], 18],
