@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fDnd2hiiWsPiSM5SxLTzm5wM5JCN3cQL1FOQZTE3wp4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+ZNF3ufFRLaqGjzsetrI7Xc7GP5vcNpxRBqCDfOptOI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="9eb0c19386">
 <title>Free Afternoons · North Jersey</title>
@@ -1888,7 +1888,19 @@ function renderPlanner(){setTimes();
   if(document.activeElement!==$("#q"))$("#q").value=F.q;
   renderSheet()}
 const nDrop=()=>inXC()?SHOWN.length:SHOWN.filter(r=>r.st.k!=="sched").length||SHOWN.length;
-function renderSheet(){const s=$("#sheet");
+/* Filters panel: whatever is applied floats to the top, the sections that hold a pick first and, inside a section, the picked chips first.
+   The panel redraws on every tap, so each element's old position is kept and it glides (FLIP) to its new one; opening the panel just sets the order. */
+const SHKEY=el=>el.classList.contains("fsec")?"s:"+(el.dataset.sec||(el.querySelector("h3")||{}).id||""):"c:"+el.textContent.trim();
+const shotSheet=s=>{const m=new Map();if(s.hidden)return m;s.querySelectorAll(".fsec,.chip,.checks label").forEach(el=>m.set(SHKEY(el),el.getBoundingClientRect()));return m};
+function floatActive(s,prev){
+  const on=el=>el.matches('[aria-pressed="true"]:not([data-costf="any"])');
+  s.querySelectorAll(".row").forEach(r=>{const a=[...r.children].filter(on);if(a.length&&a.length<r.children.length)for(let i=a.length-1;i>=0;i--)r.prepend(a[i])});
+  s.querySelectorAll(".checks").forEach(r=>{const a=[...r.children].filter(l=>l.querySelector("input:checked"));if(a.length&&a.length<r.children.length&&r.closest('[data-sec="prac"]'))for(let i=a.length-1;i>=0;i--)r.prepend(a[i])});
+  const g=s.querySelector(".sgrid");
+  if(g){const secs=[...g.children],act=secs.filter(x=>x.dataset.sec!=="also"&&(x.querySelector('[aria-pressed="true"]:not([data-costf="any"])')||x.querySelector("input:checked")));
+    for(let i=act.length-1;i>=0;i--)g.prepend(act[i])}
+  if(prev&&prev.size&&!matchMedia("(prefers-reduced-motion: reduce)").matches)s.querySelectorAll(".fsec,.chip,.checks label").forEach(el=>{const o=prev.get(SHKEY(el));if(!o)return;const n=el.getBoundingClientRect(),dx=o.left-n.left,dy=o.top-n.top;if(Math.abs(dx)<1&&Math.abs(dy)<1)return;el.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:"none"}],{duration:240,easing:"cubic-bezier(.2,.7,.2,1)"})})}
+function renderSheet(){const s=$("#sheet"),prev=shotSheet(s);
   if(!FOPEN){const was=FFLOAT;FFLOAT=false;s.classList.remove("float");s.hidden=true;s.innerHTML="";syncFbar();if(was&&FLOATSIG!==PAGESIG)toResults(false);return}
   FFLOAT=true;s.hidden=false;s.classList.add("float");syncFbar();
   const FC=facets(),sb=(at,on,ico,label,n,cls="chip gm")=>on||n?`<button type="button" class="${cls}" ${at} aria-pressed="${on}">${ico}${label}<span class="n">${n}</span></button>`:"",
@@ -1900,7 +1912,7 @@ function renderSheet(){const s=$("#sheet");
   const foot=`<div class="sfoot"><button type="button" class="link" data-clearall="1">Clear all filters</button><button type="button" class="btn pri" data-close="1">${VIEW==="events"?"Show "+($("#count").textContent||"events"):`Show ${nDrop()} place${nDrop()===1?"":"s"}`}</button></div>`;
   const kinds=cnt=>sec("kind","Kind of place or activity",`<div class="row">${chips(Object.entries(TYPES).flatMap(e=>e[0]==="play"?[e,["pg","Playgrounds"]]:e[0]==="farm"&&PYN?[e,["pyo","Pick your own"]]:[e]),v=>F.types.includes(v),"type",cnt)}</div>`,FCOL.kind?nSel(F.types.length):"",true);
   if(VIEW==="events"){const E=evFacets(),n=E.hs();
-    s.innerHTML=foot+`<div class="sgrid">${F.hs||n||LTON?`<div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',n,"chip hsm")}${LTON?sb('data-ltf="1"',F.lt,SPK,"Holiday lights",E.lt(),"chip gm"):""}</div></div>`:""}${kinds(E.ty)}</div>`;return}
+    s.innerHTML=foot+`<div class="sgrid">${F.hs||n||LTON?`<div class="fsec wide"><h3 id="fshowl">Show only</h3><div class="row" role="group" aria-labelledby="fshowl">${sb('data-hs="1"',F.hs,SPK,'<span class="mag">Homeschool programs</span>',n,"chip hsm")}${LTON?sb('data-ltf="1"',F.lt,SPK,"Holiday lights",E.lt(),"chip gm"):""}</div></div>`:""}${kinds(E.ty)}</div>`;floatActive(s,prev);return}
   s.innerHTML=foot+`
   <div class="sgrid">
     ${`<div class="fsec wide"><h3 id="fcostl">Price per child</h3><div class="row fcost" role="group" aria-labelledby="fcostl">${COST.filter(([v])=>v==="any"||F.cost===v||FC.cost(v)).map(([v,l])=>`<button type="button" class="chip" data-costf="${v}" aria-pressed="${F.cost===v}">${l}</button>`).join("")}</div></div>`}
@@ -1909,7 +1921,7 @@ function renderSheet(){const s=$("#sheet");
     ${sec("topics","Educational topics",(Object.keys(CORE_T).length>2?`<h4 class="fsub">School subjects</h4><div class="row">${chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}</div><h4 class="fsub">More topics</h4>`:"")+`<div class="row">${Object.keys(CORE_T).length>2?"":chips(Object.entries(CORE_T),v=>F.topics.includes(v),"top",FC.top)}${chips(Object.entries(TOP),v=>F.topics.includes(v),"top",FC.top)}</div>`,FCOL.topics?nSel(F.topics.length):"",true,F.topics.length?` <button type="button" class="link inl" data-cleartopics="1">clear</button>`:"")}
     ${sec("prac","Amenities",`<div class="checks">${Object.entries(PRAC).filter(([k])=>F.prac.includes(k)||FC.and(p=>p.fl.includes(k))).map(([k,l])=>`<label><input type="checkbox" data-prac="${k}"${F.prac.includes(k)?" checked":""}> ${esc(l)}</label>`).join("")}</div>`,nSel(F.prac.length))}
     ${sec("also","Also show",`<div class="checks"><label><input type="checkbox" id="incCheck"${F.incCheck?" checked":""}> Places with no listed hours</label><label><input type="checkbox" id="showSeason"${F.showSeason?" checked":""}> Out-of-season places</label></div>`,[F.incCheck?"":"hiding places with no listed hours",F.showSeason?"showing out-of-season places":""].filter(Boolean).join(", "))}
-  </div>`}
+  </div>`;floatActive(s,prev)}
 
 /* ---------- results ---------- */
 function render(){setTimes();
