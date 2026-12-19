@@ -37,8 +37,8 @@ rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
 rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="Ramapo Lake in Ramapo Mountain State Forest, New Jersey"`);
-rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
-  `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties, made for homeschool families. Pick a day, time and drive time to see ${NP} places that are open, with cost, learning topics and homeschool programs.`);
+rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
+  `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties, made for homeschool families. Pick a day and drive time to see ${NP} places that are open, with cost, learning topics and homeschool programs.`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */

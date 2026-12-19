@@ -75,7 +75,7 @@ rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/reddeer/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/reddeer/preview.jpg"`);
 rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="Snow-capped Rockies above Abraham Lake, Alberta"`);
-rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day, time and drive time to see ${MENP} places`, `a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day, time and drive time to see ${NP} places`);
+rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day and drive time to see ${MENP} places`, `a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day and drive time to see ${NP} places`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
