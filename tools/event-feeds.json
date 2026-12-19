@@ -692,6 +692,38 @@
         },
         "skip": "\\b(bar|beer|wine|whisky|whiskey|comedy|cabaret|trade show|gala|bingo|poker|casino|19\\+|18\\+)\\b",
         "note": "Tourism Red Deer: a city-wide what's-on calendar (The Events Calendar). Leads only; confirm every event on the host's own page. Bars and adult shows skipped."
+      },
+      {
+        "at": "Leduc Public Library",
+        "type": "ical",
+        "url": "https://leduclibrary.libcal.com/ical_subscribe.php?src=p&cid=8086",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Spruce Grove Public Library",
+        "type": "ical",
+        "url": "https://sgpl.libcal.com/ical_subscribe.php?src=p&cid=8016",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "St. Albert Public Library",
+        "type": "ical",
+        "url": "https://sapl.libcal.com/ical_subscribe.php?src=p&cid=499",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Fort Saskatchewan Public Library",
+        "type": "ical",
+        "url": "https://fspl-ca.libcal.com/ical_subscribe.php?src=p&cid=7237",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Strathcona County Library",
+        "type": "bibliocommons",
+        "url": "https://gateway.bibliocommons.com/v2/libraries/scl/events/search?locations=SPS",
+        "only": "famil|kid|child|youth|baby|toddler|preschool|story|lego|stem|science|craft|all ages",
+        "skip": "\\b(adults?|seniors?|ESL|English|book club|resume|tax|job|career|newcomer)\\b",
+        "note": "Strathcona County Library, Sherwood Park branch"
       }
     ]
   },
@@ -911,6 +943,146 @@
           "Loantaka": "Loantaka Brook Reservation",
           "Central Park of Morris": "Central Park of Morris County"
         }
+      },
+      {
+        "at": "Louis Bay 2nd Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9534",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Glen Rock Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9536",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Maurice M. Pine Free Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10281",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Ramsey Free Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10323",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Westwood Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10342",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Midland Park Memorial Library",
+        "type": "squarespace",
+        "url": "https://www.midlandparklibrary.org/midland-park-events-calendar",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Johnson Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10288",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Upper Saddle River Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10335",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Little Falls Public Library",
+        "type": "ical",
+        "url": "https://littlefallslibrary.org/events/list/?ical=1",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Tenafly Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=9537",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Glen Ridge Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10286",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Millburn Free Public Library",
+        "type": "ical",
+        "url": "https://millburnlibrary.libcal.com/ical_subscribe.php?src=p&cid=6309",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "West Orange Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10341",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Greenwood Lake Public Library",
+        "type": "ical",
+        "url": "https://gwllibrary.org/events/?ical=1",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Suffern Free Library",
+        "type": "ical",
+        "url": "https://suffernfreelibrary.libcal.com/ical_subscribe.php?src=p&cid=19556",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Summit Free Public Library",
+        "type": "ical",
+        "url": "https://summitlibrary.libcal.com/ical_subscribe.php?src=p&cid=12857",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Albert Wisner Public Library",
+        "type": "ical",
+        "url": "https://albertwisnerlibrary.org/events.ics",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Verona Public Library",
+        "type": "ical",
+        "url": "https://www.veronalibrary.org/events/?ical=1",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Englewood Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10280",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Emerson Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10279",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Teaneck Public Library",
+        "type": "ical",
+        "url": "https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10334",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge"
+      },
+      {
+        "at": "Chester Public Library",
+        "type": "jsonld",
+        "url": "https://chesterlib.assabetinteractive.com/calendar/upcoming-events/",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge",
+        "months": 2
+      },
+      {
+        "at": "Florham Park Public Library",
+        "type": "jsonld",
+        "url": "https://florhamparklib.assabetinteractive.com/calendar/upcoming-events/",
+        "skip": "\\bteens?\\b|adult|senior|closed|board|book club|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|canasta|bridge",
+        "months": 2
       }
     ]
   }
