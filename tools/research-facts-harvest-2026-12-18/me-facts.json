@@ -1010,7 +1010,7 @@
   "n": "Fort Williams Park",
   "t": "Cape Elizabeth",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Seth Williams, the fort's namesake, came from a well-known Maine political family, went to West Point and wound up a Civil War general.",
@@ -1025,9 +1025,18 @@
     "https://www.maine.gov/mhpc/did-you-know/portland-head-light-1791-cape-elizabeth-cumberland-county"
    ]
   ],
-  "facts": [],
-  "note": "current facts own; more not researched: limit",
-  "batch": "me-q46"
+  "facts": [
+   [
+    "In its army days Fort Williams ran like a small town, with its own bakery, chapel, fire station, hospital, bowling alley, movie theater and swimming pool.",
+    "https://www.theclio.com/entry/15896"
+   ],
+   [
+    "Fort Williams served as a training and recruiting post through the Korean War. The army closed it on June 30, 1962.",
+    "https://www.theclio.com/entry/15896"
+   ]
+  ],
+  "note": "current facts own; Clio entry on the Fort Williams marker adds two",
+  "batch": "me-q49"
  },
  {
   "i": 58,
@@ -5611,7 +5620,7 @@
   "n": "Children's Museum of Aroostook County",
   "t": "Caribou",
   "verdict": "generic",
-  "action": "replace",
+  "action": "hold",
   "current": [
    [
     "People have been swinging for thousands of years: ancient Greek vases show people on swings.",
@@ -5632,8 +5641,9 @@
     "https://www.bangordailynews.com/2024/10/06/aroostook/presque-isle-childrens-museum-joam40zk0w/"
    ]
   ],
-  "note": "BDN Oct 2024; NOTE article places museum in Presque Isle (Aroostook Centre Mall), listing says Caribou: check town",
-  "batch": "me-q46"
+  "note": "BDN Oct 2024; NOTE article places museum in Presque Isle (Aroostook Centre Mall), listing says Caribou: check town | HELD: town unconfirmed (Caribou vs Presque Isle); add-facts skips action hold",
+  "batch": "me-q46",
+  "held_action": "replace"
  },
  {
   "i": 376,
@@ -8100,17 +8110,26 @@
   "i": 517,
   "n": "South Portland Skatepark",
   "t": "South Portland",
-  "verdict": "none",
-  "action": "keep",
+  "verdict": "generic",
+  "action": "replace",
   "current": [
    [
     "Some of the first skateboarders were surfers who bolted wheels to boards for days when the sea was flat.",
     "https://www.museumofplay.org/toys/skateboard/"
    ]
   ],
-  "facts": [],
-  "note": "city facility page has no history; search not done (limit)",
-  "batch": "me-q46"
+  "facts": [
+   [
+    "South Portland Skatepark is the city's first, about 10,000 square feet of concrete between the high school and the community center.",
+    "https://www.newscentermaine.com/article/sports/outdoors/south-portland-skate-park-opens-skateboard/97-8ef0c47f-cf6f-497d-9648-08f975551223"
+   ],
+   [
+    "Local skaters' committee raised $140,000 toward the park, more than a quarter of the bill. The city paid the rest.",
+    "https://www.newscentermaine.com/article/sports/outdoors/south-portland-skate-park-opens-skateboard/97-8ef0c47f-cf6f-497d-9648-08f975551223"
+   ]
+  ],
+  "note": "NEWS CENTER Maine opening story",
+  "batch": "me-q49"
  },
  {
   "i": 518,
@@ -8150,8 +8169,8 @@
    ]
   ],
   "facts": [],
-  "note": "current facts own; more not researched: limit",
-  "batch": "me-q46"
+  "note": "current facts own (Payson, lindens); Press Herald park history only gives acreage",
+  "batch": "me-q49"
  },
  {
   "i": 520,
@@ -8232,16 +8251,33 @@
   "n": "Knowlton Park splash pad & playground",
   "t": "Ellsworth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The inventor of the Super Soaker, Lonnie Johnson, also worked at NASA's Jet Propulsion Laboratory.",
     "https://lemelson.mit.edu/resources/lonnie-johnson"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Knowlton Park is named for Dr. Charles C. Knowlton, one of the leading doctors in Ellsworth and Hancock County from 1903 on.",
+    "https://www.ellsworthhistory.org/1-5"
+   ],
+   [
+    "The park's land once held the Cole Shoe Factory, built in 1889. It turned out 125 dozen pairs of shoes a day.",
+    "https://www.ellsworthhistory.org/1-5"
+   ],
+   [
+    "The Cole Shoe Factory burned on the night of March 8, 1957. Its land became Knowlton Elementary, Ellsworth's first modern grammar school, which opened in 1961 and closed in 2008.",
+    "https://www.ellsworthhistory.org/1-5"
+   ],
+   [
+    "The old shoe factory here was 165 feet long, three floors high, with cutting and stitching at the top and the sole leather down on the first floor.",
+    "https://www.ellsworthhistory.org/1-5"
+   ]
+  ],
+  "note": "Ellsworth Historical Society Museum in the Streets plaque 1",
+  "batch": "me-q49"
  },
  {
   "i": 523,
@@ -8269,16 +8305,25 @@
   "n": "Camden Skate Park",
   "t": "Camden",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Big Wheel was born when toy designers took apart a tricycle and put it back together upside down.",
     "https://www.museumofplay.org/toys/big-wheel/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Camden's skate park first went up around 2000, built by the credit card bank MBNA on its parking lot on Knowlton Street.",
+    "https://www.penbaypilot.com/article/camden-approves-temporary-skate-park-location-knowlton-street/141459"
+   ],
+   [
+    "In 2020 the park's ramps were set to leave town for South Thomaston. Volunteers and parents pushed back, and the town let them move across the street to the old MBNA lot instead.",
+    "https://www.penbaypilot.com/article/camden-approves-temporary-skate-park-location-knowlton-street/141459"
+   ]
+  ],
+  "note": "Pen Bay Pilot on the Knowlton Street site",
+  "batch": "me-q49"
  },
  {
   "i": 525,
@@ -8310,22 +8355,43 @@
   "n": "Kennedy Park skate park & splash pad",
   "t": "Lewiston",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Each American uses about 82 gallons of water a day at home.",
     "https://www.epa.gov/watersense/statistics-and-facts"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Kennedy Park began as land the company behind Lewiston's first textile mills set aside in the 1860s for its workers to relax. It went to the city in 1868 as City Park.",
+    "https://www.tclf.org/landscapes/kennedy-park-me"
+   ],
+   [
+    "City Park became Kennedy Park in 1963, named for John F. Kennedy, who spoke there before he was elected president.",
+    "https://www.tclf.org/landscapes/kennedy-park-me"
+   ],
+   [
+    "Kennedy Park's bandstand dates to 1925, a replacement for a fancier original, and has hosted concerts, festivals and political rallies ever since.",
+    "https://www.tclf.org/landscapes/kennedy-park-me"
+   ],
+   [
+    "Kennedy Park holds one of Maine's earliest Civil War monuments.",
+    "https://www.tclf.org/landscapes/kennedy-park-me"
+   ],
+   [
+    "Kennedy Park's paths once crossed it corner to corner and side to side under rows of elms. Disease took the elms in the 1960s.",
+    "https://www.tclf.org/landscapes/kennedy-park-me"
+   ]
+  ],
+  "note": "The Cultural Landscape Foundation page on Kennedy Park",
+  "batch": "me-q49"
  },
  {
   "i": 527,
   "n": "Williams Park & Skate Park",
   "t": "Augusta",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -8334,24 +8400,45 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "note": "city page has no history; 1 search found nothing on Augusta's Williams Park",
+  "batch": "me-q49"
  },
  {
   "i": 528,
   "n": "Bangor Skate Park (Hayford Park)",
   "t": "Bangor",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first contest ever held in a steep-walled skateboard bowl, in 1978, was won by a 15-year-old, Steve Alba.",
     "https://skateboardinghalloffame.org/skateboarding-history-timeline/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Bangor's skaters spent nearly ten years raising money and hunting for a site before this park opened at Hayford Park in 2021.",
+    "https://www.bangordailynews.com/2021/09/03/bangor/bangors-new-skate-park-opens-at-hayford-park-after-10-year-effort"
+   ],
+   [
+    "The plan for this skate park started at about 2,300 square feet. Local skaters raised money to nearly triple it, to just under 7,000.",
+    "https://www.bangordailynews.com/2021/09/03/bangor/bangors-new-skate-park-opens-at-hayford-park-after-10-year-effort"
+   ],
+   [
+    "Before this park, Bangor skated on handmade wooden ramps that had been in use for more than 20 years.",
+    "https://www.bangordailynews.com/2021/09/03/bangor/bangors-new-skate-park-opens-at-hayford-park-after-10-year-effort"
+   ],
+   [
+    "In 1988 more than 3,000 volunteers built a huge wooden playground at Hayford Park in five 12-hour days, complete with pirate ships, castles and drawbridges. It stood until 2000.",
+    "https://www.bangordailynews.com/2022/02/23/bangor/thousands-of-volunteers-and-donations-helped-give-a-generation-of-bangor-kids-a-creative-playground-joam40zk0w"
+   ],
+   [
+    "Hayford Park's old wooden playground was the work of Bob Leathers, a Bangor-born playground designer, and local kids helped shape it.",
+    "https://www.bangordailynews.com/2022/02/23/bangor/thousands-of-volunteers-and-donations-helped-give-a-generation-of-bangor-kids-a-creative-playground-joam40zk0w"
+   ]
+  ],
+  "note": "Bangor Daily News: 2021 skate park opening + 1988 Hayford playground",
+  "batch": "me-q49"
  },
  {
   "i": 529,
@@ -8738,16 +8825,25 @@
   "n": "Waterfront Park (Bangor)",
   "t": "Bangor",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first jungle gym idea came with math homework: a dad shouted out coordinates for his kids to climb to. They mostly just played.",
     "https://www.winnetkahistory.org/gazette/jungle-gym-turns-100/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Before the park, Bangor's riverfront held coal yards, leaking fuel tanks and mostly empty warehouses. The city spent about 20 years buying and cleaning up 36 acres along the river.",
+    "https://www.bangordailynews.com/2012/08/24/living/to-truly-appreciate-bangors-waterfront-remember-what-it-was/"
+   ],
+   [
+    "In 1972 a University of Maine study found the Penobscot at Bangor too polluted for most kinds of fish to live in.",
+    "https://www.bangordailynews.com/2012/08/24/living/to-truly-appreciate-bangors-waterfront-remember-what-it-was/"
+   ]
+  ],
+  "note": "Bangor Daily News on the waterfront's past",
+  "batch": "me-q49"
  },
  {
   "i": 544,
@@ -9556,16 +9652,21 @@
   "n": "Augusta Winter Farmers' Market",
   "t": "Augusta",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A group of maples tapped for syrup has a sweet name: a sugarbush.",
     "https://www.massmaple.org/about-maple-syrup/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site has no history; Mill Park history used on 614)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "Mill Park, the summer market's home, sits where the Edwards Manufacturing mill once stood. The empty mill burned in 1993, and the site became a riverside park with a pavilion for the market.",
+    "https://www.augustafarmersmarket.com/about"
+   ]
+  ],
+  "note": "market About page: Mill Park on Edwards mill site",
+  "batch": "me-q49"
  },
  {
   "i": 594,
@@ -9601,38 +9702,56 @@
   "n": "Rockport Farmers' Market",
   "t": "Rockport",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A healthy sugar maple can give sap every year for a hundred years or more.",
     "https://www.massmaple.org/about-maple-syrup/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own page returned empty)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "The Rockport greenhouses Guini Ridge Farm uses were once Hoboken Gardens on Route 1: seven greenhouses holding about 20,000 square feet of growing space for stretching the season.",
+    "https://www.penbaypilot.com/node/85232"
+   ],
+   [
+    "Guini Ridge Farm, the market's host, began in Union in 2001, growing vegetables on close to three acres and raising lamb.",
+    "https://www.penbaypilot.com/node/85232"
+   ]
+  ],
+  "note": "mainefarmersmarkets.org says market is at Guini Ridge greenhouses; Pen Bay Pilot on the Hoboken greenhouses",
+  "batch": "me-q49"
  },
  {
   "i": 596,
   "n": "Skowhegan Winter Farmers' Market",
   "t": "Skowhegan",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "It takes about ten gallons of sap to make roughly one quart of maple syrup.",
     "https://www.massmaple.org/about-maple-syrup/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site has no history)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "The market's summer home is Maine Grains, a gristmill in the old county jail. The jail's former laundry rooms now hold a cheesemaker, Crooked Face Creamery.",
+    "https://visitmaine.com/articles/skowhegans-maine-grains/"
+   ],
+   [
+    "Maine Grains sells beans grown in rotation with its grain crops, including old varieties called Marfax, Jacob's Cattle and Yellow Eye.",
+    "https://visitmaine.com/articles/skowhegans-maine-grains/"
+   ]
+  ],
+  "note": "winter market at Boynton's Greenhouse has no story; facts about the same market's summer home, Maine Grains (Visit Maine)",
+  "batch": "me-q49"
  },
  {
   "i": 597,
   "n": "Berwick Winter Farmers' Market",
   "t": "Berwick",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -9641,8 +9760,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (own site has no history)",
-  "batch": "me-q45"
+  "note": "own site has no history; Berwick Town Hall history not confirmed in 1 search",
+  "batch": "me-q49"
  },
  {
   "i": 598,
@@ -9703,16 +9822,25 @@
   "n": "Made: Maine Makers Market at Ticonic Gallery",
   "t": "Waterville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The inventor of the chocolate chip cookie expected her chopped-up chocolate to melt away in the oven. It didn't.",
     "https://lemelson.mit.edu/resources/ruth-wakefield"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (event page only)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "Ticonic Gallery used to be Common Street Arts, named for its first address. After several moves, it took a new name that points to one of Waterville's natural landmarks instead.",
+    "https://www.watervillecreates.org/2021/02/05/waterville-creates-announces-new-website-brand-identity/"
+   ],
+   [
+    "Made: Maine Makers Market used to go by a plainer name: the Holiday Bazaar.",
+    "https://www.watervillecreates.org/?p=36436"
+   ]
+  ],
+  "note": "Waterville Creates rebrand page + event page",
+  "batch": "me-q49"
  },
  {
   "i": 601,
@@ -9743,7 +9871,7 @@
   "i": 602,
   "n": "Gateway Holiday Market",
   "t": "York",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -9752,8 +9880,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (event page only)",
-  "batch": "me-q45"
+  "note": "holiday market page and chamber pages have no history; 1 search found nothing on the Stonewall Lane site",
+  "batch": "me-q49"
  },
  {
   "i": 603,
@@ -9930,16 +10058,33 @@
   "n": "Damariscotta Farmers' Market",
   "t": "Damariscotta",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One acre of potatoes can make 52,000 servings of French fries.",
     "https://oklahoma.agclassroom.org/resources_facts/agfacts_vegetables"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site no history; Round Top Farm page not reached)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "In 1924 the manager of Round Top Farm's dairy heard a talk urging small dairies to make ice cream. Round Top Ice Cream followed, with early batches up to a third butter cream.",
+    "https://lcnme.com/business/churning-back-time-round-top-ice-cream-celebrates-100-years/"
+   ],
+   [
+    "Round Top's farmhouse went up in 1888. Before its recent fix-up, its cracks and holes added up to an opening roughly the size of a truck.",
+    "https://lcnme.com/currentnews/coastal-rivers-conservation-trust-moves-into-1888-farmhouse-at-round-top/"
+   ],
+   [
+    "Darrows Barn, Round Top's old dairy barn, now stores and hands out food for a food bank farm, with a performance space upstairs.",
+    "https://lcnme.com/currentnews/coastal-rivers-conservation-trust-moves-into-1888-farmhouse-at-round-top/"
+   ],
+   [
+    "Bobolinks and Savannah sparrows nest in Round Top Farm's hayfields, and horseshoe crabs show up along its riverbank in spring and summer.",
+    "https://www.coastalrivers.org/trails/round-top-farm/"
+   ]
+  ],
+  "note": "market meets at Coastal Rivers' Round Top Farm; Lincoln County News + Coastal Rivers pages",
+  "batch": "me-q49"
  },
  {
   "i": 610,
@@ -10021,16 +10166,25 @@
   "n": "Skowhegan Farmers' Market",
   "t": "Skowhegan",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "People in the Americas had chili peppers and the makings of taco chips about 6,100 years ago.",
     "https://oklahoma.agclassroom.org/resources_facts/agfacts_vegetables"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site no history; Maine Grains page not reached)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "The market meets in the lot at Maine Grains, a gristmill inside the old Somerset County Jail. The jail went up in 1897; the mill moved in in 2012.",
+    "https://visitmaine.com/articles/skowhegans-maine-grains/"
+   ],
+   [
+    "Maine Grains stone-grinds about 100,000 pounds of local grain a month, and has milled more than 10 million pounds so far.",
+    "https://visitmaine.com/articles/skowhegans-maine-grains/"
+   ]
+  ],
+  "note": "Visit Maine article on Maine Grains, where the market is held",
+  "batch": "me-q49"
  },
  {
   "i": 614,
@@ -10066,48 +10220,75 @@
   "n": "Kittery Community Market",
   "t": "Kittery",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "On some Pacific islands, money was a coil made with tiny red feathers, and one coil took 50,000 to 60,000 of them.",
     "https://bankofcanadamuseum.ca/?p=10824"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site no history)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "The Kittery Community Market has run since 2012. It started as a way to bring fresh, healthy food to town and now draws more than 35 vendors to Post Office Square on Sundays.",
+    "https://grassrootsfund.org/node/48359"
+   ]
+  ],
+  "note": "Grassroots Fund page (since 2012) + own site (35+ vendors, Post Office Square)",
+  "batch": "me-q49"
  },
  {
   "i": 616,
   "n": "Eden Farmers' Market",
   "t": "Bar Harbor",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One giant pumpkin pie measured more than five feet across and weighed over 350 pounds.",
     "https://oklahoma.agclassroom.org/resources_facts/agfacts_vegetables"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (own site no history)",
-  "batch": "me-q45"
+  "facts": [
+   [
+    "Bar Harbor began as the Town of Eden. Its 1796 incorporation papers carry the signature of Samuel Adams, and the town kept the name Eden until 1918.",
+    "https://barharborhistorical.org/town-history/"
+   ],
+   [
+    "The first hotel on the island, the Agamont House, went up in Bar Harbor in 1855. By the 1880s the town rivaled Newport, Rhode Island, as a summer place to see and be seen.",
+    "https://barharborhistorical.org/town-history/"
+   ]
+  ],
+  "note": "Bar Harbor Historical Society town history (market named for the town's old name, Eden)",
+  "batch": "me-q49"
  },
  {
   "i": 617,
   "n": "Northeast Harbor Farmers' Market",
   "t": "Mount Desert",
-  "verdict": "none",
-  "action": "keep",
+  "verdict": "generic",
+  "action": "replace",
   "current": [
    [
     "Gold Rush miners in California carried sourdough starter with them to their remote camps.",
     "https://ag.purdue.edu/news/2026/04/the-science-behind-sourdough.html"
    ]
   ],
-  "facts": [],
-  "note": "own site has no history; search not done (fetch limit)",
-  "batch": "me-q46"
+  "facts": [
+   [
+    "Mount Desert Island's first known guidebook came out in 1867, written by Clara Barnes Martin. It went through six editions.",
+    "https://www.nps.gov/acad/learn/historyculture/rusticators-tourism.htm"
+   ],
+   [
+    "Early summer visitors to Mount Desert Island boarded with local fishing and farming families for a small fee. By 1880, thirty hotels were competing for them.",
+    "https://www.nps.gov/acad/learn/historyculture/rusticators-tourism.htm"
+   ],
+   [
+    "Plenty of early women visitors to Mount Desert Island scaled its rocky cliffs in bustle skirts and heeled shoes.",
+    "https://www.nps.gov/acad/learn/historyculture/rusticators-tourism.htm"
+   ]
+  ],
+  "note": "no village or market history found; island-level facts from NPS Acadia rusticators page",
+  "batch": "me-q49"
  },
  {
   "i": 618,
@@ -10258,16 +10439,37 @@
   "n": "Bath Farmers' Market",
   "t": "Bath",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Before there was maize, the corn that gives us popcorn, there was a plant called teosinte.",
     "https://askdruniverse.wsu.edu/2020/03/13/how-was-popcorn-discovered/"
    ]
   ],
-  "facts": [],
-  "note": "own site has no history; Freight Shed/Waterfront Park not researched: limit",
-  "batch": "me-q46"
+  "facts": [
+   [
+    "The winter market's Freight Shed was built in 1892 by the Maine Central Railroad to swap cargo between ships and trains. Commercial Street once had about fifty warehouses; this is the last one standing.",
+    "https://mfship.org/freight-shed-history/"
+   ],
+   [
+    "The Freight Shed once had 17 weighted lift doors on its river side and 7 cargo doors facing the street.",
+    "https://mfship.org/freight-shed-history/"
+   ],
+   [
+    "By 2010 the Freight Shed's roof leaked and parts of its floor were missing. The farmers market helped raise money to save it, and moved in for winter in 2013.",
+    "https://mfship.org/freight-shed-history/"
+   ],
+   [
+    "The Freight Shed is the permanent home of the pinnace Virginia. A couple thousand people watched her launch out front on June 4, 2022.",
+    "https://mfship.org/freight-shed-history/"
+   ],
+   [
+    "During World War II, railroad workers slept on the second floor of the Freight Shed's old office building.",
+    "https://mfship.org/freight-shed-history/"
+   ]
+  ],
+  "note": "Maine's First Ship freight shed history page (winter market venue)",
+  "batch": "me-q49"
  },
  {
   "i": 626,
@@ -10302,7 +10504,7 @@
   "i": 627,
   "n": "Sanford Farmers' Market",
   "t": "Sanford",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -10311,8 +10513,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (site robots unreachable, then fetch budget out)",
-  "batch": "me-q46"
+  "note": "own site has no history; directions page empty",
+  "batch": "me-q49"
  },
  {
   "i": 628,
@@ -10340,16 +10542,33 @@
   "n": "Portland Fine Craft Show",
   "t": "Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Old clay money pots often had a slot on top and no way out. To get your savings, you had to smash the pot.",
     "https://www.bankofcanadamuseum.ca/2025/05/speculating-on-the-piggy-bank/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q46"
+  "facts": [
+   [
+    "Lincoln Park, where the show sets up, is Portland's oldest public park. It was laid out after the Great Fire of 1866 to act as a firebreak.",
+    "https://portlandlandmarks.org/lincoln-park"
+   ],
+   [
+    "Lincoln Park lost its eastern third in the 1970s, when Franklin Street was turned into a big road linking I-295 with the waterfront.",
+    "https://portlandlandmarks.org/lincoln-park"
+   ],
+   [
+    "Lincoln Park's centerpiece is a historic French fountain, brought back to working order with money raised by the park's friends group.",
+    "https://portlandlandmarks.org/lincoln-park"
+   ],
+   [
+    "The Portland Fine Craft Show is one of the few juried craft shows in Maine that welcomes makers from out of state. It draws about 100 booths across fourteen crafts, from basketry to glass.",
+    "https://shopmainecraft.com/programs/portland-fine-craft-show/"
+   ]
+  ],
+  "note": "Greater Portland Landmarks Lincoln Park page + show page",
+  "batch": "me-q49"
  },
  {
   "i": 630,
@@ -10657,7 +10876,7 @@
   "i": 659,
   "n": "McIntyre Park & Playground",
   "t": "Portland",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -10666,14 +10885,14 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "note": "city page has no history; 1 search found no namesake",
+  "batch": "me-q49"
  },
  {
   "i": 660,
   "n": "East End School Playground",
   "t": "Portland",
-  "verdict": "generic",
+  "verdict": "none",
   "action": "keep",
   "current": [
    [
@@ -10682,56 +10901,91 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "note": "city page has no history; 1 search found nothing on the school or playground",
+  "batch": "me-q49"
  },
  {
   "i": 661,
   "n": "Lyseth School Playground",
   "t": "Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ancient Egyptians, Greeks and Romans all played marbles, some made from polished nuts.",
     "https://www.museumofplay.org/toys/marbles/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Lyseth Elementary, whose grounds hold this playground, went up in the 1950s and barely changed until Portland voters approved $64 million in 2017 to fix up four older schools. Lyseth went first.",
+    "https://www.harriman.com/?p=21441"
+   ],
+   [
+    "The renovated Lyseth school has cozy gathering spots for kids named the nest, the cave and the campfire.",
+    "https://www.harriman.com/?p=21441"
+   ]
+  ],
+  "note": "architect's project page (harriman.com); city page has no history",
+  "batch": "me-q50"
  },
  {
   "i": 662,
   "n": "Reiche School Playground",
   "t": "Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "America's first sand garden, the grandparent of the sandbox, was a pile of sand set out in Boston in 1885.",
     "https://www.museumofplay.org/toys/sand/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Reiche School is named for Howard C. Reiche, a former Portland High School principal, who was photographed in front of the brand-new building in 1974.",
+    "https://www.pressherald.com/?p=706573"
+   ],
+   [
+    "Reiche School took over from the Butler School, a West End schoolhouse built in 1879 that was later turned into apartments.",
+    "https://portlandlandmarks.org/portlands-historic-schools"
+   ]
+  ],
+  "note": "Press Herald archive photo caption + Portland Landmarks schools page",
+  "batch": "me-q50"
  },
  {
   "i": 663,
   "n": "Redbank Community Park",
   "t": "South Portland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Traveling salespeople once sold schools and cities playground gear with grand names, like \"miracle lifetime whirls.\"",
     "https://www.neh.gov/humanities/2018/spring/statement/death-defying-merry-go-rounds-and-knee-scraping-climbing-bars-are-playground-memories-many"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q47"
+  "facts": [
+   [
+    "Redbank Village was built during World War II by the federal government as housing for workers in the defense industry.",
+    "https://mainememory.net/record/21653"
+   ],
+   [
+    "The wartime village's streets and landscaping were planned in 1942 by Portland architect John Calvin Stevens II and his father, John Howard Stevens.",
+    "https://www.mainememory.net/artifact/4005"
+   ],
+   [
+    "Redbank got brand-new tennis courts in July 1944, and the Portland Evening Express sent a photographer to the grand opening.",
+    "https://mainememory.net/record/21653"
+   ],
+   [
+    "The park sits on an old school property that had grown over with weeds and litter. The city spent about a year clearing it and adding the pavilion and a new playground, unveiled in 2014.",
+    "https://huduser.gov/portal/node/5744"
+   ]
+  ],
+  "note": "Maine Memory records (MHS) + BDN article republished by HUD",
+  "batch": "me-q50"
  },
  {
   "i": 664,
@@ -10973,64 +11227,124 @@
   "n": "Longfellow Playground",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Henry Wadsworth Longfellow, the poet behind \"Paul Revere's Ride,\" was one of America's first celebrities.",
     "https://www.nps.gov/people/henry-wadsworth-longfellow.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "The brick Longfellow School next door opened in 1924 and taught nearly eight generations of Brunswick kids before closing in 2011.",
+    "https://www.pressherald.com/2010/12/29/a-longfellow-farewell_2010-12-29/"
+   ],
+   [
+    "Joshua Lawrence Chamberlain sold the school's land to the town for $1, on the condition that it be used as a school for at least 20 years.",
+    "https://www.pressherald.com/2010/12/29/a-longfellow-farewell_2010-12-29/"
+   ],
+   [
+    "One longtime Longfellow teacher got new boots from her husband every Christmas, to keep her feet warm on playground duty.",
+    "https://www.pressherald.com/2010/12/29/a-longfellow-farewell_2010-12-29/"
+   ],
+   [
+    "The old school is now Bowdoin's Edwards Center for Art and Dance, and its former gym became a two-story dance space.",
+    "https://www.bowdoin.edu/theater-dance/resources-and-opportunities/facilities/index.html"
+   ]
+  ],
+  "note": "Press Herald 2010 farewell article + Bowdoin facilities page",
+  "batch": "me-q50"
  },
  {
   "i": 676,
   "n": "Harriet Beecher Stowe Elementary School Playground",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Harriet Beecher Stowe published 30 books, plus many shorter works, over five decades of writing.",
     "https://www.nps.gov/people/harriet-beecher-stowe.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "The school stands on the site of Brunswick High School, built in 1935 with New Deal funds and torn down in 2009. An art deco carving and a light from its front entrance were saved.",
+    "https://livingnewdeal.org/sites/brunswick-high-school-demolished-brunswick/"
+   ],
+   [
+    "Granite steps and cast stone panels from the old high school were reused in this building, which opened in 2011.",
+    "https://bowdoinorient.com/bonus/article/5720"
+   ],
+   [
+    "Brunswick names its schools for writers with local ties. When this one was named, a public vote favored Joshua Chamberlain, but the board went with Harriet Beecher Stowe.",
+    "https://www.pressherald.com/?p=4994386"
+   ],
+   [
+    "Harriet Beecher Stowe lived on Federal Street in Brunswick from 1850 to 1852, and wrote Uncle Tom's Cabin there in a house full of six children.",
+    "https://www.bowdoin.edu/news/2016/09/harriet-beecher-stowe-her-house-her-novel-the-most-common-questions.html"
+   ],
+   [
+    "Writing in Brunswick, Stowe once listed a dozen interruptions in a single sitting, among them a fish delivery, barrels of apples, a book salesman and a baby.",
+    "https://www.bowdoin.edu/news/2016/09/harriet-beecher-stowe-her-house-her-novel-the-most-common-questions.html"
+   ]
+  ],
+  "note": "Living New Deal + Bowdoin Orient (school site); Bowdoin news (namesake; may overlap Stowe House listing)",
+  "batch": "me-q50"
  },
  {
   "i": 677,
   "n": "Jordan Acres School Playground",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A marble nicknamed an \"alley taw\" was made of alabaster and shot better than the cheap clay \"commoneys.\"",
     "https://www.museumofplay.org/toys/marbles/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "The old Jordan Acres school was closed in 2011 because of money troubles and a failing roof, and it never reopened.",
+    "https://www.pressherald.com/?p=4763290"
+   ],
+   [
+    "Kate Furbish Elementary opened on the old Jordan Acres site in September 2020. It is named for Kate Furbish, a Victorian-era botanist and painter who lived in Brunswick.",
+    "https://macconnell.a4le.org/2024/pdf/KateFurbishES.pdf"
+   ],
+   [
+    "Kate Furbish's paintings of plants are worked into the new school's walls, as teaching tools.",
+    "https://macconnell.a4le.org/2024/pdf/KateFurbishES.pdf"
+   ],
+   [
+    "When the new school went up, builders kept a stand of pine trees on the site that neighbors loved.",
+    "https://macconnell.a4le.org/2024/pdf/KateFurbishES.pdf"
+   ]
+  ],
+  "note": "Press Herald (2011 mothballing) + A4LE award PDF for Kate Furbish ES on the Jordan Acres site",
+  "batch": "me-q50"
  },
  {
   "i": 678,
   "n": "Coffin School Playground",
   "t": "Brunswick",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Hula Hoop was named for the Hawaiian dance that people seemed to be doing while they used it.",
     "https://www.museumofplay.org/toys/hula-hoop/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "The Pejepscot History Center keeps an old black-and-white photo of three Coffin School second graders on this playground, just about to jump rope.",
+    "https://hub.catalogit.app/pejepscot-history-center/folder/entry/coffin-school-playground-scene."
+   ]
+  ],
+  "note": "only the Pejepscot photo record turned up; namesake and build date not found",
+  "batch": "me-q50"
  },
  {
   "i": 679,
@@ -11045,8 +11359,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "note": "none: town page and Maine Trail Finder have no history; one search found nothing",
+  "batch": "me-q50"
  },
  {
   "i": 680,
@@ -11061,56 +11375,83 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "note": "none: city page has no namesake or history; search found nothing",
+  "batch": "me-q50"
  },
  {
   "i": 681,
   "n": "Nan Jones Kimball \"Shipyard\" Playground",
   "t": "Yarmouth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ancient Romans blew up a leather ball with air and passed it around in a three-person game called trigon.",
     "https://www.museumofplay.org/toys/ball/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "The Ship Yard was one of Maine's giant all-wood playgrounds, with tire swings, a swaying wooden bridge, balance beams and a fireman's pole.",
+    "https://wblm.com/do-you-remember-these-wooden-playgrounds-in-maine/"
+   ],
+   [
+    "The Shipyard playground was redesigned in 2004, with the little-kid equipment on its east side and the bigger-kid pieces toward the back and west.",
+    "https://www.yarmouthcommunityservices.org/playgrounds"
+   ]
+  ],
+  "note": "WBLM radio nostalgia piece + town playground page; Nan Jones Kimball not identified",
+  "batch": "me-q50"
  },
  {
   "i": 682,
   "n": "Rowe School Playground",
   "t": "Yarmouth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Gibbons travel monkey-bar style: swinging arm over arm is their main way of getting around the treetops.",
     "https://animaldiversity.org/accounts/Hylobates_lar/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "William H. Rowe, whose name is on this school, ran a pharmacy on Main Street, served on the school committee and was Yarmouth's town clerk for 39 years.",
+    "https://maine.gov/msl/maine/writdisplay.shtml?id=270219"
+   ],
+   [
+    "William H. Rowe also wrote the books on Yarmouth's seafaring past, including Shipbuilding Days in Casco Bay and The Maritime History of Maine.",
+    "https://maine.gov/msl/maine/writdisplay.shtml?id=270219"
+   ],
+   [
+    "Rowe School added a separate playground just for pre-K in 2023, plus an inclusive play piece on the kindergarten and first grade playground.",
+    "https://www.yarmouthcommunityservices.org/playgrounds"
+   ]
+  ],
+  "note": "Maine State Library writer record (namesake link via Wikipedia citing school site) + town page",
+  "batch": "me-q50"
  },
  {
   "i": 683,
   "n": "Yarmouth Elementary School Playground",
   "t": "Yarmouth",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first Twister mats were printed by a company that made shower curtains.",
     "https://www.museumofplay.org/toys/twister/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "Yarmouth Elementary got a second playground just for fifth graders in 2023, and musical play pieces were added to both.",
+    "https://www.yarmouthcommunityservices.org/playgrounds"
+   ]
+  ],
+  "note": "town playground page only; no school history found",
+  "batch": "me-q50"
  },
  {
   "i": 684,
@@ -11125,72 +11466,120 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "note": "none: school page empty, namesake obituary blocked from fetching",
+  "batch": "me-q50"
  },
  {
   "i": 685,
   "n": "Robie Park",
   "t": "Gorham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The doll Baby Nancy was such a hit that by Thanksgiving it was the best-selling Black doll in Los Angeles, and makers couldn't keep up before Christmas.",
     "https://www.museumofplay.org/toys/baby-nancy/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "When Gorham asked people what should happen to Robie Park's six acres, 358 answered and 87 percent wanted it to stay a park.",
+    "https://gorhamtimes.com/?p=11251"
+   ],
+   [
+    "Robie Park's layout dates to a 2000 town master plan. The old recreation office building in the park now houses a daycare.",
+    "https://gorhamtimes.com/?p=11251"
+   ]
+  ],
+  "note": "Gorham Times article on the park's planning; namesake not found",
+  "batch": "me-q50"
  },
  {
   "i": 686,
   "n": "Town Hall Park & Playground",
   "t": "Windham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first Nerf ball was advertised as safe indoors: you couldn't break windows or hurt babies or old people.",
     "https://www.museumofplay.org/toys/nerf-toys/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "Windham's first town hall was a sturdy brick building from 1833 on Windham Center Road. It was also a meetinghouse, a school and a high school, and the historical society has kept it since 1983.",
+    "https://windhamhistorical.org/other-old-houses-1"
+   ]
+  ],
+  "note": "Windham Historical Society page on the 1833 Old Town Hall (related; no history of this park found)",
+  "batch": "me-q50"
  },
  {
   "i": 687,
   "n": "Donnabeth Lippman Park",
   "t": "Windham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The very first rubber ducks didn't float: they were solid and made for chewing.",
     "https://www.museumofplay.org/toys/rubber-duck/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "Before it was a park, Windham leased the woods around Chaffin Pond from the Portland Water District for about ten years, just for walking trails.",
+    "https://www.pressherald.com/?p=250989"
+   ],
+   [
+    "The town bought the 123 acres, including a 10-acre pond, in May 2011, on the condition that the land become a community park.",
+    "https://www.windhammaine.us/Facilities/Facility/Details/Donnabeth-Lippman-Park-33"
+   ],
+   [
+    "The park's first master plan, drawn up from public meetings and a survey, laid out six phases over five years.",
+    "https://www.pressherald.com/?p=250989"
+   ]
+  ],
+  "note": "town facility page + Press Herald 2012; namesake is a private person, left unnamed",
+  "batch": "me-q50"
  },
  {
   "i": 688,
   "n": "Lowell Preserve Playground",
   "t": "Windham",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Sled dogs in Alaska don't quit for summer: at Denali National Park they show off by pulling a sled with wheels around a gravel track.",
     "https://www.nps.gov/dena/planyourvisit/kennels-history.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "facts": [
+   [
+    "Rocks are everywhere in Lowell Preserve, from bare ledge and granite outcrops to huge glacial erratic boulders.",
+    "https://prlt.org/lowell-preserve"
+   ],
+   [
+    "McIntosh Brook winds through the preserve's 308 acres, past stands of evergreen hemlock and patches of beech, maple and oak.",
+    "https://prlt.org/lowell-preserve"
+   ],
+   [
+    "More than 100 donors chipped in to protect Lowell Preserve forever with a conservation easement.",
+    "https://prlt.org/lowell-preserve"
+   ],
+   [
+    "Lowell Preserve and the East Windham Conservation Area next door add up to about 1,110 acres, bigger than most of Maine's state parks.",
+    "https://www.restore.org/maineenvironews/2026/1/16/land-trust-provides-update-on-windham-conservation-areas-suggests-renaming"
+   ],
+   [
+    "A hilltop on the preserve's trails looks out over Highland Lake.",
+    "https://www.windhammaine.us/Facilities/Facility/Details/x-34"
+   ]
+  ],
+  "note": "Presumpscot Regional Land Trust preserve page + town trailhead page + Maine Environmental News",
+  "batch": "me-q50"
  },
  {
   "i": 689,
@@ -11205,8 +11594,592 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "me-q48"
+  "note": "none: city page has no history; small neighborhood playground",
+  "batch": "me-q50"
+ },
+ {
+  "i": 690,
+  "n": "Mothers Park",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The little red Radio Flyer wagon was named partly for a famous invention: the radio.",
+    "https://www.museumofplay.org/toys/radio-flyer-wagon/"
+   ]
+  ],
+  "facts": [
+   [
+    "Mothers Park was plain Drummond Street Park until Mother's Day 2023, when it was renamed for the Auburn mothers, past and present, who raised the neighborhood.",
+    "https://www.auburnmaine.gov/departments/parks/mothers_park.php"
+   ]
+  ],
+  "note": "city park page (named honoree left out; may be a private person)",
+  "batch": "me-q50"
+ },
+ {
+  "i": 691,
+  "n": "Pettengill Park",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A female blue crab can carry millions of eggs in one batch.",
+    "https://www.fisheries.noaa.gov/species/blue-crab"
+   ]
+  ],
+  "facts": [
+   [
+    "Pettengill Park's two baseball fields were finished in 1935 by a Depression-era relief program. Workers moved about 27,500 cubic yards of dirt by hand.",
+    "https://livingnewdeal.org/sites/pettingill-park-baseball-fields-auburn/"
+   ],
+   [
+    "Pettengill Park covers nearly 20 acres in the middle of Auburn, with a fishing pond tucked among the ball fields.",
+    "https://www.auburnmaine.gov/departments/parks/pettengill_park.php"
+   ]
+  ],
+  "note": "Living New Deal (cites 1935 Lewiston Evening Journal) + city page; namesake not found",
+  "batch": "me-q50"
+ },
+ {
+  "i": 692,
+  "n": "Bonney Park",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The boy who grew up to make Radio Flyer wagons arrived in America after his parents sold the family mule.",
+    "https://www.museumofplay.org/toys/radio-flyer-wagon/"
+   ]
+  ],
+  "facts": [
+   [
+    "Bonney Park honors Auburn police officer Rodney \"Rocky\" Bonney, who died in April 1981 after diving into the icy Androscoggin River to try to save a teenage boy.",
+    "https://auburnmaine.gov/departments/police/in_memoriam.php"
+   ],
+   [
+    "Bonney Park was built where Florian's Market once stood on Main Street, close to the spot of Officer Bonney's rescue attempt.",
+    "https://auburnmaine.gov/departments/police/in_memoriam.php"
+   ],
+   [
+    "The park is a hub of Auburn's Riverwalk, which crosses the Androscoggin to Lewiston on the John T. Jenkins Memorial footbridge.",
+    "https://www.auburnmaine.gov/departments/parks/bonney_park.php"
+   ]
+  ],
+  "note": "Auburn Police In Memoriam page + city park page",
+  "batch": "me-q50"
+ },
+ {
+  "i": 693,
+  "n": "Raymond Park",
+  "t": "Auburn",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Joseph Merlin, an inventor, introduced roller skates at a formal dinner party in 1760.",
+    "https://www.museumofplay.org/toys/roller-skates/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page has no history; one search found nothing",
+  "batch": "me-q50"
+ },
+ {
+  "i": 694,
+  "n": "Youth Memorial Park",
+  "t": "Augusta",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "A painting from 1560, Bruegel's \"Children's Games,\" shows kids playing marbles.",
+    "https://www.museumofplay.org/blog/playing-for-keepsies-marble-play/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page has no history; the CARA Youth Memorial Field article seems to be a different field and concerns youths who died",
+  "batch": "me-q50"
+ },
+ {
+  "i": 695,
+  "n": "Cunningham Park",
+  "t": "Augusta",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The woman behind American Girl dolls compared mixing doll play with history lessons to chocolate cake with vitamins in it.",
+    "https://www.museumofplay.org/toys/american-girl-dolls/"
+   ]
+  ],
+  "facts": [
+   [
+    "Cunningham Park is named for Jack Cunningham, a West Side city councilor from 1971 to 1982 who pushed for a green space for neighborhood kids. He later worked as a Maine House doorman.",
+    "https://www.centralmaine.com/?p=428630"
+   ],
+   [
+    "The park opened in 1983 after neighbors, fed up with abandoned buildings on the corner, got the city to tear them down. A neighborhood grocery, Albison's Market, once stood here.",
+    "https://www.centralmaine.com/?p=428630"
+   ],
+   [
+    "Cunningham Park started as a pocket park and has grown twice, most recently when the city took down an empty house next door and added its lot.",
+    "https://www.centralmaine.com/?p=428630"
+   ],
+   [
+    "The park's mushroom-shaped water sprayer took the place of an older sprinkler.",
+    "https://www.centralmaine.com/?p=428630"
+   ]
+  ],
+  "note": "Kennebec Journal articles (2015 rededication)",
+  "batch": "me-q50"
+ },
+ {
+  "i": 696,
+  "n": "McCalls Park",
+  "t": "Augusta",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "African penguins can swim up to 15 miles an hour when they're hunting.",
+    "https://animals.sandiegozoo.org/animals/african-penguin"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page has no history; search found nothing",
+  "batch": "me-q50"
+ },
+ {
+  "i": 697,
+  "n": "Calumet Park",
+  "t": "Augusta",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Game of Life descends from a game Milton Bradley himself printed in 1860.",
+    "https://www.museumofplay.org/toys/the-game-of-life/"
+   ]
+  ],
+  "facts": [
+   [
+    "Calumet Park's playground and pool owe a lot to Le Club Calumet, an Augusta club that gave land and donations toward them. The club was started in 1922 to keep the French language going.",
+    "https://www.centralmaine.com/?p=199115"
+   ],
+   [
+    "Calumet means peace pipe. Augusta's French community chose the word in 1922 as the name for their new club, as a symbol of the ideals they shared.",
+    "https://www.centralmaine.com/?p=199115"
+   ],
+   [
+    "Le Club Calumet, the club behind the park's name, began with 24 men meeting at Morin's Shoe Store on Water Street in September 1922.",
+    "https://www.centralmaine.com/?p=199115"
+   ]
+  ],
+  "note": "Kennebec Journal column on Le Club Calumet history (2012), which names the Calumet Playground and Pool on Northern Avenue",
+  "batch": "me-q51"
+ },
+ {
+  "i": 698,
+  "n": "North Street Playground",
+  "t": "Waterville",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "The man who made yo-yos a craze was also the father of the Good Humor ice cream bar.",
+    "https://www.museumofplay.org/toys/duncan-yo-yo/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city project page covers 2024 construction only; no history found",
+  "batch": "me-q51"
+ },
+ {
+  "i": 699,
+  "n": "Green Street Playground",
+  "t": "Waterville",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Before Bingo had its name, it was played as \"beano,\" with dried kidney beans on printed cards.",
+    "https://www.museumofplay.org/toys/bingo/"
+   ]
+  ],
+  "facts": [
+   [
+    "Green Street Park in Waterville's South End used to go by another name: Sherwin Street Park.",
+    "https://www.centralmaine.com/?p=2694554"
+   ],
+   [
+    "Green Street Park's first skatepark wore out and was taken away in 2015. In 2022 the city hired a ramp builder from Joplin, Missouri, to put in a new one.",
+    "https://www.centralmaine.com/?p=2694554"
+   ],
+   [
+    "The newer Green Street skatepark was to be named for Dave Dutil Jr., a Waterville resident who pushed for it for years and died in 2016.",
+    "https://www.centralmaine.com/?p=2694554"
+   ]
+  ],
+  "note": "Morning Sentinel article (2022) on the Green Street Park skatepark",
+  "batch": "me-q51"
+ },
+ {
+  "i": 700,
+  "n": "Pepperell Park",
+  "t": "Saco",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Hula Hoop idea came to America after a traveler saw people in Australia swiveling wooden hoops at their waists.",
+    "https://www.museumofplay.org/toys/hula-hoop/"
+   ]
+  ],
+  "facts": [
+   [
+    "Pepperell Park was laid out on paper in 1884 by Ernest W. Bowditch, a Boston landscape gardener whose map was drawn at 30 feet to the inch.",
+    "https://mainememory.net/record/52214"
+   ],
+   [
+    "A water tower went up by the park in 1887, sitting over a well more than 250 feet deep that once watered the park and the land around it.",
+    "https://mainememory.net/item/25400"
+   ],
+   [
+    "The old water tower was designed by Horace Wadlin, the architect behind Thornton Academy and the old Dyer Library. It still stands near Gov. Fairfield School, though it no longer works.",
+    "https://mainememory.net/item/25400"
+   ]
+  ],
+  "note": "Maine Memory Network records (1884 park map, water tower); city page blocks fetching",
+  "batch": "me-q51"
+ },
+ {
+  "i": 701,
+  "n": "Diamond Riverside Park",
+  "t": "Saco",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "View-Master traces back to one camera buff spotting another, William Gruber, with two cameras strapped together.",
+    "https://www.museumofplay.org/toys/view-master/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page blocks fetching; searches found nothing on this park (only Biddeford's Diamond Match Park)",
+  "batch": "me-q51"
+ },
+ {
+  "i": 702,
+  "n": "Memorial Park (Mayfield)",
+  "t": "Biddeford",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Chinese Checkers was not invented in China: it came out of Germany, based on an American game.",
+    "https://www.museumofplay.org/blog/playing-for-keepsies-marble-play/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: searches found nothing on this park's history",
+  "batch": "me-q51"
+ },
+ {
+  "i": 703,
+  "n": "Lloyd G. Nedeau Memorial Park",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Yo-yos have flown in space: astronauts took one aboard a space shuttle to experiment with it in weightlessness.",
+    "https://www.museumofplay.org/blog/out-of-this-world-a-brief-history-of-the-yo-yo/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: town page lists features only; no source found for the namesake (a 1974 fire chief tribute names Linwood Nedeau, not Lloyd)",
+  "batch": "me-q51"
+ },
+ {
+  "i": 704,
+  "n": "West Kennebunk Recreation Field",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Mexico's picture version of bingo, lotería, has callers who sometimes introduce each card with a bit of poetry.",
+    "https://www.museumofplay.org/toys/bingo/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: town page lists features only",
+  "batch": "me-q51"
+ },
+ {
+  "i": 705,
+  "n": "Parsons Field",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "In 2000, Play-Doh fans voted on names for new colors, including Purple Paradise and Blue Lagoon.",
+    "https://www.museumofplay.org/toys/play-doh/"
+   ]
+  ],
+  "facts": [
+   [
+    "Parsons Field hosted a homemade circus in August 1915, staged to raise money for better playground equipment on Park Street. Local businessmen and their wives played the clowns, strongmen and acrobats.",
+    "https://mainememory.net/record/102213"
+   ],
+   [
+    "More than 200 people performed in that 1915 Society Circus at Parsons Field, with bronco riding and juggling, and visitors came from as far off as New York and Missouri.",
+    "https://mainememory.net/record/102213"
+   ],
+   [
+    "The 1915 circus at Parsons Field was expected to clear about $1,100 for the playground, a hefty sum at the time.",
+    "https://mainememory.net/record/102213"
+   ],
+   [
+    "Parsons Field has hosted a game of 1860s-style base ball put on by the Brick Store Museum, with teams called Dirigo and Mudville. Foul balls have been known to sail toward Park Street.",
+    "https://www.brickstoremuseum.org/?p=8780"
+   ]
+  ],
+  "note": "Maine Memory Network (Brick Store Museum) 1915 circus record; Brick Store Museum event page",
+  "batch": "me-q51"
+ },
+ {
+  "i": 706,
+  "n": "Stillwater Park",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "The robots that became Transformers started out as shape-changing toys from Japan.",
+    "https://www.museumofplay.org/toys/transformers/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city and bangorinfo pages list features only; no history found",
+  "batch": "me-q51"
+ },
+ {
+  "i": 707,
+  "n": "Broadway Park",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Muscle cells are shaped like long hot dogs, and one in a grown-up's thigh can be 14 inches long.",
+    "https://askdruniverse.wsu.edu/2024/09/26/how-do-we-get-muscles/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city and bangorinfo pages list features only; search found nothing on the park itself",
+  "batch": "me-q51"
+ },
+ {
+  "i": 708,
+  "n": "Coe Park",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "A well-kept asparagus patch can keep sending up spears for 15 to 20 years.",
+    "https://extension.illinois.edu/gardening/asparagus"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page lists features only; search found nothing solid on namesake",
+  "batch": "me-q51"
+ },
+ {
+  "i": 709,
+  "n": "Little City Park",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Care Bears began life on greeting cards.",
+    "https://www.museumofplay.org/toys/care-bears/"
+   ]
+  ],
+  "facts": [
+   [
+    "The name Little City comes from an 1890s planning idea: a new neighborhood could be a small, self-contained city inside a bigger one.",
+    "https://www.bangordailynews.com/2023/07/25/bangor/how-these-bangor-area-neighborhoods-got-their-names-joam40zk0w"
+   ],
+   [
+    "Bangor's Little City neighborhood was built in the 1890s by the real estate firm Louis Kirstein & Sons, for a growing middle class.",
+    "https://www.bangordailynews.com/2023/07/25/bangor/how-these-bangor-area-neighborhoods-got-their-names-joam40zk0w"
+   ],
+   [
+    "By the early 1900s, Little City was home to Jewish, Eastern European and Italian families living side by side.",
+    "https://www.bangordailynews.com/2023/07/25/bangor/how-these-bangor-area-neighborhoods-got-their-names-joam40zk0w"
+   ]
+  ],
+  "note": "Bangor Daily News neighborhood names article (2023); facts about the neighborhood the park is named for",
+  "batch": "me-q51"
+ },
+ {
+  "i": 710,
+  "n": "Chapin Park",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "The first Mr. Potato Head face parts were prizes promoted with cereal boxes.",
+    "https://www.museumofplay.org/toys/mr-potato-head/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city and bangorinfo pages list features only; no history found",
+  "batch": "me-q51"
+ },
+ {
+  "i": 711,
+  "n": "Fairmount Park",
+  "t": "Bangor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "English speakers once called the yo-yo a \"bandalore,\" and English royalty made it their favorite toy.",
+    "https://www.museumofplay.org/blog/out-of-this-world-a-brief-history-of-the-yo-yo/"
+   ]
+  ],
+  "facts": [
+   [
+    "Fairmount Park was dedicated on August 6, 1909, the same day the new Fairmount neighborhood opened. Thousands turned out, and Russell's Band played for two hours.",
+    "https://www.bangordailynews.com/2009/08/08/living/fairmount-helped-serve-an-expanding-city-of-bangor/"
+   ],
+   [
+    "Opening-day crowds rode out to Fairmount on free round-trip trolley tickets, packing the cars right out to the running boards.",
+    "https://www.bangordailynews.com/2009/08/08/living/fairmount-helped-serve-an-expanding-city-of-bangor/"
+   ],
+   [
+    "The Fairmount neighborhood around the park was built on the old Hadlock Farm and was laid out with the widest streets in Bangor.",
+    "https://www.bangordailynews.com/2009/08/08/living/fairmount-helped-serve-an-expanding-city-of-bangor/"
+   ],
+   [
+    "Fairmount's planners meant to dig an artesian well for residents, so they could skip the city's water, which came from the Penobscot River and was not popular.",
+    "https://www.bangordailynews.com/2009/08/08/living/fairmount-helped-serve-an-expanding-city-of-bangor/"
+   ]
+  ],
+  "note": "Bangor Daily News history column on Fairmount (2009)",
+  "batch": "me-q51"
+ },
+ {
+  "i": 712,
+  "n": "Brewer Community Playground",
+  "t": "Brewer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The inventor of Scrabble first called his game Lexiko, then Criss Cross Words.",
+    "https://www.museumofplay.org/toys/scrabble/"
+   ]
+  ],
+  "facts": [
+   [
+    "Brewer Community Playground went in in June 2001 and was built to hold as many as 100 kids playing at once.",
+    "https://www.brewermaine.gov/253/Parks-Cemeteries"
+   ]
+  ],
+  "note": "city parks page; only one solid detail",
+  "batch": "me-q51"
+ },
+ {
+  "i": 713,
+  "n": "Eastern Park",
+  "t": "Brewer",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Mr. Potato Head was the first toy ever to star in its own television commercial.",
+    "https://www.museumofplay.org/toys/mr-potato-head/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page lists features only",
+  "batch": "me-q51"
+ },
+ {
+  "i": 714,
+  "n": "MacDougal Inclusive Playground",
+  "t": "Rockland",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "In the Little House books, Laura and Mary played ball with an inflated pig's bladder.",
+    "https://www.museumofplay.org/toys/ball/"
+   ]
+  ],
+  "facts": [
+   [
+    "MacDougal Park is the grounds of the old MacDougal School. Rockland's city council voted unanimously in 2017 to make it a city park.",
+    "https://www.penbaypilot.com/index.php/node/85934"
+   ],
+   [
+    "The inclusive playground at MacDougal Park was the first of its kind in the Midcoast, built with rubber surfacing so wheelchairs can roll right in.",
+    "https://penbaypilot.com/node/184853"
+   ],
+   [
+    "Rockland Rotary raised the money for the playground through a campaign called All Aboard, timed to the club's 100th year in 2024.",
+    "https://penbaypilot.com/node/184853"
+   ],
+   [
+    "MacDougal Park also holds Rockland's public community garden, an orchard, a walking track and the Eliza Steele Memorial Garden.",
+    "https://www.rocklandmaine.gov/263/Parks-Playgrounds-and-Trails"
+   ]
+  ],
+  "note": "Penobscot Bay Pilot articles; city parks page",
+  "batch": "me-q51"
+ },
+ {
+  "i": 715,
+  "n": "Rockland Community Playground",
+  "t": "Rockland",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Jacks goes by many names around the world, including Cinco Marias and Huripapa.",
+    "https://www.museumofplay.org/toys/jacks/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page lists features only; search found nothing official",
+  "batch": "me-q51"
+ },
+ {
+  "i": 716,
+  "n": "Warren Street Playground (Kiwanis Park)",
+  "t": "Rockland",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Barbie's creator got the idea from watching her daughter play with paper dolls.",
+    "https://www.museumofplay.org/toys/barbie/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: city page lists features only; search found nothing official",
+  "batch": "me-q51"
  },
  {
   "i": 717,
@@ -11575,6 +12548,35 @@
   ],
   "note": "Town of Portage attractions page",
   "batch": "me-q25"
+ },
+ {
+  "i": 732,
+  "n": "Portage Lake Recreational Area",
+  "t": "Portage Lake",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Brand-new big league baseballs get rubbed with special mud before games, to take off the shine and help pitchers grip.",
+    "https://baseballhall.org/discover/lena-blackburne-rubbing-mud-a-secret-of-the-game"
+   ]
+  ],
+  "facts": [
+   [
+    "Portage's Centennial Pavilion went up in 2008 for the town's 100th birthday, on a stretch once called The Flats, where mill workers lived from 1910 to 1920.",
+    "https://townofportage.org/recreation/attractions/"
+   ],
+   [
+    "Portage's seaplane base was once a busy hub where pilots flew supplies and sportsmen into the North Maine Woods. The town owns it now.",
+    "https://townofportage.org/recreation/attractions/"
+   ],
+   [
+    "Every August, canoers in the Portage Historical Society's Canoe Carry come ashore at the town's old seaplane base.",
+    "https://townofportage.org/recreation/attractions/"
+   ]
+  ],
+  "note": "Town of Portage attractions page",
+  "batch": "me-q51"
  },
  {
   "i": 733,
@@ -13389,6 +14391,43 @@
   ],
   "note": "Society's own Millinocket history timeline; current Fendler fact is local, kept",
   "batch": "me-03"
+ },
+ {
+  "i": 795,
+  "n": "Millinocket Town Pool, Playground and Sliding Hill (Katahdin Pride Park)",
+  "t": "Millinocket",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A serval, a small African wild cat, can jump more than 9 feet straight up to grab a bird from the air.",
+    "https://animals.sandiegozoo.org/animals/serval"
+   ]
+  ],
+  "facts": [
+   [
+    "The deck of the Millinocket town pool is set with round, colorful stones from Millinocket Stream and Turtle's Pit, a nod to the town's first swimming hole.",
+    "https://millinocket.org/community/recreationpool/"
+   ],
+   [
+    "The Millinocket pool was designed to look like it was built from wood, a tip of the hat to the town's forest products industry.",
+    "https://millinocket.org/community/recreationpool/"
+   ],
+   [
+    "The Millinocket pool won an Honor Award from a council of the Society of American Registered Architects in 2008, unusual praise for a small-town swimming pool.",
+    "https://millinocket.org/community/recreationpool/"
+   ],
+   [
+    "Katahdin Pride Creative Playground, built all of wood, opened near the high school in 1989. Schoolchildren helped pay for it by collecting more than $3,600 in pennies.",
+    "https://www.millinockethistoricalsociety.org/post/millinocket-recreation-areas"
+   ],
+   [
+    "Millinocket's first town pool opened on July 4, 1954. Before that, swimmers used a beach at The Pines on Millinocket Stream, where bathhouses stood by 1926.",
+    "https://www.millinockethistoricalsociety.org/post/millinocket-recreation-areas"
+   ]
+  ],
+  "note": "Town of Millinocket pool page; Millinocket Historical Society recreation history post",
+  "batch": "me-q51"
  },
  {
   "i": 796,
@@ -17527,6 +18566,38 @@
   "batch": "me-q05"
  },
  {
+  "i": 941,
+  "n": "Windham Community Park and Skatepark",
+  "t": "Windham",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "In old France the yo-yo had fancy names like \"incroyable\" and \"jou-jou.\"",
+    "https://www.museumofplay.org/blog/out-of-this-world-a-brief-history-of-the-yo-yo/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: town page has only a 2024 court dedication to a person of unknown status; news pages blocked",
+  "batch": "me-q51"
+ },
+ {
+  "i": 942,
+  "n": "Windham Town Hall Park",
+  "t": "Windham",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "Raggedy Ann began when a father drew a face on an old rag doll his daughter Marcella brought him.",
+    "https://www.museumofplay.org/toys/raggedy-ann-and-andy/"
+   ]
+  ],
+  "facts": [],
+  "note": "none: town page lists rental details only",
+  "batch": "me-q51"
+ },
+ {
   "i": 943,
   "n": "Deer Hollow Sanctuary",
   "t": "Windham",
@@ -17775,6 +18846,38 @@
   "batch": "me-q05"
  },
  {
+  "i": 951,
+  "n": "Johnson Field",
+  "t": "Standish",
+  "verdict": "generic",
+  "action": "keep",
+  "current": [
+   [
+    "The smooth modern skateboard wheel was born when a skater spotted experimental roller skate wheels in a friend's backyard in 1970.",
+    "https://annex.exploratorium.edu/skateboarding/skatedesignwheel.html"
+   ]
+  ],
+  "facts": [],
+  "note": "none: facility page lists features only; search found nothing on namesake",
+  "batch": "me-q51"
+ },
+ {
+  "i": 953,
+  "n": "Standish Memorial Park",
+  "t": "Standish",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "One famously difficult jigsaw puzzle shows an abstract painting by Jackson Pollock called Convergence.",
+    "https://www.museumofplay.org/blog/the-worlds-most-difficult-jigsaw-puzzle/"
+   ]
+  ],
+  "facts": [],
+  "note": "own page lists fields and dog park only; searches found no history or namesake",
+  "batch": "me-q52"
+ },
+ {
   "i": 954,
   "n": "Raymond Beach",
   "t": "Raymond",
@@ -17834,6 +18937,22 @@
   ],
   "note": "Maine Memory photo record + trailfinder",
   "batch": "me-q05"
+ },
+ {
+  "i": 957,
+  "n": "Casco Village Park",
+  "t": "Casco",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "In 1842, Charles Darwin had a carpenter install a wooden slide over part of a staircase.",
+    "https://www.museumofplay.org/blog/sliding-into-the-national-toy-hall-of-fame/"
+   ]
+  ],
+  "facts": [],
+  "note": "town pages give no history; one search found nothing on the park",
+  "batch": "me-q52"
  },
  {
   "i": 958,
@@ -21980,6 +23099,113 @@
   "batch": "me-q29"
  },
  {
+  "i": 1108,
+  "n": "Ocean Street Playground",
+  "t": "Rockland",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "Marbles has its own world championship, and even a few of America's founding fathers were skilled shooters.",
+    "https://www.museumofplay.org/toys/marbles/"
+   ]
+  ],
+  "facts": [],
+  "note": "city page gives no history; one search found nothing",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1109,
+  "n": "Payson Park",
+  "t": "Warren",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Flying disc pioneers Fred and Lu were once offered 25 cents for a cake pan that cost them 5 cents.",
+    "https://www.museumofplay.org/blog/a-flick-of-the-wrist-flying-discs-and-frisbees/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Georges River Canal, with locks built near Payson Park in the mid-1800s, is one of the oldest canals in the country. Boats barely ever used it.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?context=mcp_coastal_public_access_guide&article=1555"
+   ],
+   [
+    "Payson Park sits at the head of tide on the St. George River, the spot where the ocean's daily rise and fall gives out.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?context=mcp_coastal_public_access_guide&article=1555"
+   ],
+   [
+    "Salters, brown trout that spend part of their lives at sea, bring winter anglers to the stretch of river just below Payson Park.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?context=mcp_coastal_public_access_guide&article=1555"
+   ]
+  ],
+  "note": "Maine Coastal Public Access Guide entry",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1110,
+  "n": "Port Clyde Public Landing",
+  "t": "St. George",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Lobsters smell their dinner with little feelers on their heads and tiny hairs all over their bodies.",
+    "https://umaine.edu/lobsterinstitute/educational-resources/"
+   ]
+  ],
+  "facts": [
+   [
+    "Port Clyde's dragger fleet was once among the largest in New England.",
+    "https://newenglandboating.com/port-clyde-story/"
+   ],
+   [
+    "Boats taking puffin watchers out toward Monhegan Island leave from the Port Clyde Town Landing.",
+    "https://newenglandboating.com/port-clyde-story/"
+   ],
+   [
+    "Marshall Point Light's first lantern, in 1832, burned seven lard oil lamps. The granite and brick tower standing today replaced the original in 1857.",
+    "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1962190"
+   ],
+   [
+    "Lightning destroyed Marshall Point's first keeper's house in 1895. The house built that same year is still standing.",
+    "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1962190"
+   ]
+  ],
+  "note": "New England Boating Port Clyde story; USCG history page on Marshall Point Light",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1111,
+  "n": "South Thomaston Public Landing",
+  "t": "South Thomaston",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "When one inventor built an early outboard boat motor, his wife said it looked like a coffee grinder.",
+    "https://lemelson.mit.edu/resources/ole-evinrude"
+   ]
+  ],
+  "facts": [
+   [
+    "Early settlers shortened the Weskeag River's name to Keag, and by 1882 plenty of locals had worn it down further, to Gig.",
+    "https://genealogy.bio/reference/Maine/521.html"
+   ],
+   [
+    "South Thomaston village grew up around the first settler's sawmill on the Weskeag, and a dam there gave the town its main water power.",
+    "https://genealogy.bio/reference/Maine/521.html"
+   ],
+   [
+    "In 1882 South Thomaston had eight different outfits quarrying granite and three machines just for polishing it.",
+    "https://genealogy.bio/reference/Maine/521.html"
+   ]
+  ],
+  "note": "1882 Gazetteer of the State of Maine (transcribed)",
+  "batch": "me-q52"
+ },
+ {
   "i": 1112,
   "n": "Appleton Preserve and Magog Falls Trail",
   "t": "Appleton",
@@ -22172,6 +23398,35 @@
   ],
   "note": "Bangor Daily News 2015 article; GRLT page",
   "batch": "me-q06"
+ },
+ {
+  "i": 1118,
+  "n": "Owls Head Harbor Park (Carver Park)",
+  "t": "Owls Head",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A great horned owl can swoop in on its dinner without making a sound, thanks to special flight feathers.",
+    "https://www.hww.ca/en/wildlife/birds/great-horned-owl.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Owls Head Harbor was once a shipbuilding spot. The Adams and Brown yard nearby employed more than 150 workers at its peak in the 1850s.",
+    "https://owlshead.maine.gov/our_community/history.php"
+   ],
+   [
+    "Before the Adams and Brown yard, a blacksmith named John Adams ran a small shipyard in almost the same place near Owls Head Harbor.",
+    "https://owlshead.maine.gov/our_community/history.php"
+   ],
+   [
+    "Harbor Park's pier is the only public pier in Owls Head.",
+    "https://mainebyfoot.com/richard-carver-harbor-park-owls-head/"
+   ]
+  ],
+  "note": "Owls Head town history page; Maine by Foot; Carver namesake not found",
+  "batch": "me-q52"
  },
  {
   "i": 1119,
@@ -22591,6 +23846,35 @@
   "batch": "me-r4"
  },
  {
+  "i": 1133,
+  "n": "Grimes Park",
+  "t": "Vinalhaven",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Matchbox cars exist because a school only let children bring toys that would fit inside a matchbox.",
+    "https://www.museumofplay.org/toys/matchbox-cars/"
+   ]
+  ],
+  "facts": [
+   [
+    "Grimes Park started as a gift: Fred Grimes handed the whole peninsula to Vinalhaven's American Legion post in the early 1900s.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ],
+   [
+    "Grimes Park used to be much bigger. When the state built the ferry terminal, the Legion had to give most of it up, and about two and a half acres remain open to all.",
+    "https://vinalhavenlandtrust.org/town-parks"
+   ],
+   [
+    "Grimes Park holds a public sandy beach right in the village, and it sits in plain view of every ferry passenger pulling into the harbor.",
+    "https://vinalhavenlandtrust.org/grimes"
+   ]
+  ],
+  "note": "Vinalhaven Land Trust town-parks and grimes pages",
+  "batch": "me-q52"
+ },
+ {
   "i": 1134,
   "n": "Boy Scout Point Town Park",
   "t": "Vinalhaven",
@@ -22867,6 +24151,35 @@
   "batch": "me-r4"
  },
  {
+  "i": 1144,
+  "n": "Walker Park",
+  "t": "Rockport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Tonka trucks are named after Lake Minnetonka in Minnesota.",
+    "https://www.museumofplay.org/toys/tonka-trucks/"
+   ]
+  ],
+  "facts": [
+   [
+    "Arthur Walker, honored by a plaque meant for Walker Park, served as Rockport's First Selectman for 26 years.",
+    "https://www.penbaypilot.com/node/133883"
+   ],
+   [
+    "Arthur Walker was born in Appleton in 1872 and lived on Richards Hill in Rockport from 1909 until 1955.",
+    "https://www.penbaypilot.com/node/133883"
+   ],
+   [
+    "The town ordered a plaque honoring Arthur Walker in the early 1980s, then never picked it up. It sat in a monument shop on Route 90 until it was finally rescued for Walker Park.",
+    "https://www.penbaypilot.com/node/133883"
+   ]
+  ],
+  "note": "Penobscot Bay Pilot article on the lost Walker plaque",
+  "batch": "me-q52"
+ },
+ {
   "i": 1145,
   "n": "Goodie's Beach",
   "t": "Rockport",
@@ -22985,6 +24298,72 @@
   ],
   "note": "Wiscasset Newspaper article on the island's donation",
   "batch": "me-q07"
+ },
+ {
+  "i": 1149,
+  "n": "Grimes Cove",
+  "t": "Boothbay",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Barnacles stick themselves down with one of the most powerful natural glues known.",
+    "https://oceanservice.noaa.gov/facts/barnacles.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Ocean Point grew into a summer colony between the 1870s and 1920s. Most of its first summer people came from Augusta and arrived by steamboat.",
+    "https://mainememory.net/record/105903"
+   ],
+   [
+    "The cottages along Grimes Cove, a few with Queen Anne turrets, went up between 1887 and 1900 and were among the first in the Ocean Point colony.",
+    "https://mainememory.net/record/105903"
+   ],
+   [
+    "Every Grimes Cove cottage in a photo taken before World War I was still standing in 2013. The road running in front of them came later.",
+    "https://mainememory.net/record/98692"
+   ]
+  ],
+  "note": "Maine Memory Network photo records (Penobscot Marine Museum)",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1150,
+  "n": "Boothbay Harbor Footbridge and Town Landing",
+  "t": "Boothbay Harbor",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Alutiiq kayakers in Alaska wore waterproof jackets made from animal intestines, sewn with special stitches.",
+    "https://alutiiqmuseum.org/alutiiq-people/subsistence/qayat/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Boothbay Harbor footbridge went up in 1901 for $1,500, and sardine cannery workers did the building.",
+    "https://boothbayregister.com/node/172759"
+   ],
+   [
+    "Before the footbridge, crossing the harbor meant a long walk around its head or a ferry ride for about a nickel. Boys sometimes rowed people over for a few pennies when the ferry was busy.",
+    "https://boothbayregister.com/node/172759"
+   ],
+   [
+    "The original footbridge stretched 885 feet but was only seven feet wide, with a 75-foot draw that a bridgetender opened to let boats through.",
+    "https://boothbayregister.com/node/172759"
+   ],
+   [
+    "Ice battered the footbridge so badly in the winters of 1918 and 1928 that it had to be rebuilt both times. The 2023 makeover raised it, partly to keep it clear of ice.",
+    "https://www.boothbayregister.com/article/new-footbridge-piece-town-history/182738"
+   ],
+   [
+    "The footbridge's 2023 redesign added an A-frame that recalls the bridge's long-gone swing section, plus LED lights that can be programmed to change.",
+    "https://www.boothbayregister.com/article/new-footbridge-piece-town-history/182738"
+   ]
+  ],
+  "note": "Boothbay Register history articles (footbridge parts I and 2023 renovation)",
+  "batch": "me-q52"
  },
  {
   "i": 1151,
@@ -25126,6 +26505,31 @@
   "batch": "me-20"
  },
  {
+  "i": 1223,
+  "n": "Mosman Park",
+  "t": "Searsport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Tonka's founders set out to make garden tools, in the basement of a schoolhouse.",
+    "https://www.museumofplay.org/toys/tonka-trucks/"
+   ]
+  ],
+  "facts": [
+   [
+    "Searsport was famous around the world in the 1800s for its sea captains. More than 200 men from the town commanded ships on the world's oceans.",
+    "https://www.bangordailynews.com/2025/11/03/midcoast/midcoast-culture/sea-captain-statue-searsport-seafaring-tribute"
+   ],
+   [
+    "Searsport's bronze statue honoring its sea captains was cast by a sculpting firm all the way over in Hong Kong.",
+    "https://www.bangordailynews.com/2025/11/03/midcoast/midcoast-culture/sea-captain-statue-searsport-seafaring-tribute"
+   ]
+  ],
+  "note": "town-level facts (BDN on Searsport's sea captains); nothing found on Mosman Park itself or its namesake",
+  "batch": "me-q52"
+ },
+ {
   "i": 1224,
   "n": "Sandy Point Beach Park",
   "t": "Stockton Springs",
@@ -25405,6 +26809,35 @@
   ],
   "note": "SRLT Connor Mill page; namesake not stated",
   "batch": "me-20"
+ },
+ {
+  "i": 1234,
+  "n": "Field of Dreams Loop and Playground",
+  "t": "Unity",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Teddy bears get their name from President Theodore Roosevelt, who refused to shoot a captured bear while hunting.",
+    "https://www.museumofplay.org/toys/teddy-bear/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Field of Dreams used to be a hayfield. A local family foundation turned it into ball fields and a walking loop in the early 1990s.",
+    "https://www.bangordailynews.com/2010/08/18/outdoors/field-of-dreams-in-unity/"
+   ],
+   [
+    "Purple martins have nested in a birdhouse just off left field of the Field of Dreams baseball diamond.",
+    "https://www.bangordailynews.com/2010/08/18/outdoors/field-of-dreams-in-unity/"
+   ],
+   [
+    "Bald eagles and ospreys sometimes fish over Unity Pond, which the Field of Dreams touches with a small stretch of shoreline.",
+    "https://www.bangordailynews.com/2010/08/18/outdoors/field-of-dreams-in-unity/"
+   ]
+  ],
+  "note": "Bangor Daily News 2010 feature on the park",
+  "batch": "me-q52"
  },
  {
   "i": 1235,
@@ -25854,6 +27287,35 @@
   ],
   "note": "City of Calais page + Maine Trail Finder",
   "batch": "me-q08"
+ },
+ {
+  "i": 1252,
+  "n": "Stockford Park",
+  "t": "Lubec",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A diving harbor seal can slow its heart from around 100 beats a minute to just three or four.",
+    "https://nationalzoo.si.edu/animals/harbor-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "Stockford Park is the biggest of Lubec's town recreation spots, with a covered stage right on the shore.",
+    "https://www.maine.gov/dacf/municipalplanning/comp_plans/Lubec_2024.pdf"
+   ],
+   [
+    "Stockford Park's stage is home to a summer concert series run by the Lubec Area Musicians Philanthropic Society, which usually starts up in June.",
+    "https://visitlubecmaine.com/about/details.php/LAMPS-Lubec-Area-Musicians-Philanthropic-Society-29"
+   ],
+   [
+    "Seals often gather in Lubec Narrows, right in front of Stockford Park, especially at mid-tide when the fish are thick.",
+    "https://digitalmaine.com/cgi/viewcontent.cgi?article=1156&context=mcp_coastal_public_access_guide"
+   ]
+  ],
+  "note": "Lubec comp plan; Visit Lubec LAMPS page; coastal access guide; namesake not found",
+  "batch": "me-q52"
  },
  {
   "i": 1253,
@@ -26658,6 +28120,39 @@
   "batch": "me-q09"
  },
  {
+  "i": 1280,
+  "n": "Cony Park",
+  "t": "Eastport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "On his glass instrument, Benjamin Franklin painted each bowl a different color so he could tell the notes apart.",
+    "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica"
+   ]
+  ],
+  "facts": [
+   [
+    "In the early 1900s, five ships that served in the Civil War, among them the USS Minnesota and the USS Wabash, were burned at Cony Beach so their brass and iron could be salvaged.",
+    "https://www.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/shackfordheadguide.pdf"
+   ],
+   [
+    "Shackford Head, right next to Cony Park, is named for Capt. John Shackford, a Revolutionary War soldier who settled in Eastport around 1783.",
+    "https://www.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/shackfordheadguide.pdf"
+   ],
+   [
+    "Ornithologists have counted 28 different kinds of birds nesting on Shackford Head, the headland beside Cony Park.",
+    "https://www.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/shackfordheadguide.pdf"
+   ],
+   [
+    "Tides off Shackford Head can rise and fall more than 20 feet, and they come in quickly.",
+    "https://www.maine.gov/dacf/parksearch/PropertyGuides/PDF_GUIDE/shackfordheadguide.pdf"
+   ]
+  ],
+  "note": "Shackford Head State Park guide (Cony Beach and the headland next to the park); Cony namesake not found",
+  "batch": "me-q52"
+ },
+ {
   "i": 1281,
   "n": "Calais Waterfront Walkway",
   "t": "Calais",
@@ -27084,6 +28579,89 @@
   "batch": "me-q30"
  },
  {
+  "i": 1296,
+  "n": "Park in the Pines at Hills Beach",
+  "t": "Biddeford",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Mussels tie themselves to rocks with tough threads, and by spinning new ones and snipping old ones, they can inch along.",
+    "https://www.mass.gov/info-details/cz-tip-learn-what-lurks-in-a-massachusetts-tide-pool"
+   ]
+  ],
+  "facts": [
+   [
+    "Biddeford was a shipbuilding center from the late 1600s right through World War I, and more than 200 fishermen once worked the nearby waters.",
+    "https://sites.une.edu/unepast/wp-json/wp/v2/posts/344"
+   ],
+   [
+    "Congress paid for a lighthouse on nearby Wood Island in 1806, and it was shining by the next year.",
+    "https://sites.une.edu/unepast/wp-json/wp/v2/posts/344"
+   ],
+   [
+    "Park in the Pines opens onto the tide pools and mudflats of Biddeford Pool, with a salt marsh close by, which is why birders turn up with binoculars.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%204Biddeford%20-%20Old%20Orchard%20Beach_May2026.pdf"
+   ]
+  ],
+  "note": "area facts from UNE history class post; coastal access guide; nothing on the park's own history",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1297,
+  "n": "Vines Landing",
+  "t": "Biddeford",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "At North Carolina's Cape Lookout, keepers hauled two 45-pound cans of lamp fuel up 216 steps at least once a day.",
+    "https://www.nps.gov/calo/learn/historyculture/lh-keeper.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Richard Vines and his men spent the winter of 1616 to 1617 near Biddeford Pool, the first time Europeans are known to have wintered on the shores of what became Biddeford.",
+    "https://www.maine.gov/mhpc/programs/national-register-of-historic-places/recent-listings/richard-vines-monument"
+   ],
+   [
+    "Biddeford Pool, the tidal pool Vines Landing looks out on, was once called Winter Harbor. Richard Vines's ship sat out the winter of 1616 there, in sight of the crew's camp.",
+    "https://www.maine.gov/mhpc/programs/national-register-of-historic-places/recent-listings/richard-vines-monument"
+   ],
+   [
+    "The path down to Vines Landing's little rocky beach is lined with beach roses and other wildflowers, and the Biddeford Pool Conservation Trust looks after it.",
+    "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Maine%20Coastal%20Public%20Access%20Guide%20-%204Biddeford%20-%20Old%20Orchard%20Beach_May2026.pdf"
+   ]
+  ],
+  "note": "MHPC Richard Vines Monument listing (no source ties the landing's name to Vines, so not claimed); coastal access guide",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1298,
+  "n": "Mechanics Park at White's Wharf",
+  "t": "Biddeford",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Soap bubbles are math whizzes: they take the shape with the least surface that can still hold the air inside.",
+    "https://www.museumofplay.org/toys/bubbles/"
+   ]
+  ],
+  "facts": [
+   [
+    "White's Wharf takes its name from Samuel White, a ship master who owned the wharf and the buildings on it in the 1840s.",
+    "https://vintagemaineimages.com/record/33695/cart"
+   ],
+   [
+    "White's Wharf once had a marine railway for hauling boats out of the Saco River. An 1840s map of the district is the only known record of it.",
+    "https://vintagemaineimages.com/record/33695/cart"
+   ]
+  ],
+  "note": "Maine Memory / Vintage Maine Images record of 1840s White's Wharf plan",
+  "batch": "me-q52"
+ },
+ {
   "i": 1299,
   "n": "Salmon Falls Reserve",
   "t": "Lebanon",
@@ -27103,6 +28681,64 @@
   ],
   "note": "Maine Trail Finder page only (thin); search found no official history page",
   "batch": "me-q10"
+ },
+ {
+  "i": 1301,
+  "n": "Lower Village Park",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "If you could jump like a spittlebug, scientists say, you could clear an office tower.",
+    "https://www.dal.ca/news/2008/11/19/spittlebug.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Kennebunk's ships were first built upriver at Kennebunk Landing. By 1874 ships had grown too big for it, so the building moved down to Lower Village, where the river runs deeper.",
+    "https://www.hmdb.org/m.asp?m=186344"
+   ],
+   [
+    "Shipbuilding was Kennebunk's main industry for more than 160 years, from 1755 to 1918.",
+    "https://www.hmdb.org/m.asp?m=186306"
+   ]
+  ],
+  "note": "Museum in the Streets marker texts (hmdb transcriptions)",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1302,
+  "n": "Rotary Park (Kennebunk)",
+  "t": "Kennebunk",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Painters have been showing children blowing bubbles since the 1600s.",
+    "https://www.museumofplay.org/toys/bubbles/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Mousam River's name comes from a Native word whose meaning has been lost. One guess is that it meant moose.",
+    "https://www.hmdb.org/m.asp?m=186302"
+   ],
+   [
+    "The small gambrel-roofed house at 7 Water Street, near the riverside park, is one of Kennebunk's oldest buildings. Old deeds point to a date before 1790.",
+    "https://www.hmdb.org/m.asp?m=186302"
+   ],
+   [
+    "The house at 28 Water Street has moved twice. It was built around 1770 on upper Main Street, hauled to Summer Street in 1777, then brought to Water Street in 1885.",
+    "https://www.hmdb.org/m.asp?m=186302"
+   ],
+   [
+    "Kennebunk takes its name from a Native word meaning long cut bank, probably for Great Hill at the mouth of the Mousam River.",
+    "https://www.hmdb.org/m.asp?m=186306"
+   ]
+  ],
+  "note": "Museum in the Streets marker texts on Water St and Main St (hmdb transcriptions)",
+  "batch": "me-q52"
  },
  {
   "i": 1303,
@@ -27196,6 +28832,60 @@
   "batch": "me-q10"
  },
  {
+  "i": 1306,
+  "n": "Silas Perkins Park",
+  "t": "Kennebunkport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "One of the first paint books for children was printed in New York in the 1880s, with drawings by Kate Greenaway.",
+    "https://www.museumofplay.org/toys/coloring-book/"
+   ]
+  ],
+  "facts": [
+   [
+    "Martin Pring explored the mouth of the Kennebunk River in 1603, a year after Bartholomew Gosnold reached the Maine coast.",
+    "https://www.hmdb.org/m.asp?m=186306"
+   ],
+   [
+    "Shipbuilding on the Kennebunk River started upstream in 1790. When ships grew bigger, the yards moved down toward the river mouth, where the water is deeper.",
+    "https://www.hmdb.org/m.asp?m=186344"
+   ]
+  ],
+  "note": "Museum in the Streets markers; Silas Perkins namesake not found (only an 1840 census name), so not claimed",
+  "batch": "me-q52"
+ },
+ {
+  "i": 1307,
+  "n": "Cape Porpoise Firefighter's Park",
+  "t": "Kennebunkport",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The first dollhouses weren't for children: they were cabinets where wealthy grown-ups showed off miniatures.",
+    "https://www.museumofplay.org/toys/dollhouse/"
+   ]
+  ],
+  "facts": [
+   [
+    "Cape Porpoise's own fire company was called the Atlantic Hose Co., and for years it ran out of Atlantic Hall in the village.",
+    "https://www.kennebunkportme.gov/node/3466"
+   ],
+   [
+    "In 1934 the Cape Porpoise firefighters were given a 1931 Reo pumper truck, a gift from the Village Company.",
+    "https://www.kennebunkportme.gov/node/3466"
+   ],
+   [
+    "Samuel de Champlain visited Cape Porpoise in 1604.",
+    "https://www.hmdb.org/m.asp?m=186306"
+   ]
+  ],
+  "note": "Kennebunkport town historical photo page; Museum in the Streets marker",
+  "batch": "me-q52"
+ },
+ {
   "i": 1308,
   "n": "Grist Mill Property",
   "t": "Kennebunkport",
@@ -27235,6 +28925,35 @@
   ],
   "note": "Kennebunkport Conservation Trust page; NRHP nomination; DMR access guide",
   "batch": "me-q10"
+ },
+ {
+  "i": 1309,
+  "n": "Eliot Boat Basin Park and Playground",
+  "t": "Eliot",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Scientists have even taught bumble bees to score goals, rolling a ball to a target for a sugary reward.",
+    "https://www.oulu.fi/en/news/first-ever-study-shows-bumble-bees-play"
+   ]
+  ],
+  "facts": [
+   [
+    "The Eliot Boat Basin also goes by the Dead Duck boat launch, a nickname that comes from an inn that once stood there.",
+    "https://mainebyfoot.com/piscataqua-river-boat-basin-eliot"
+   ],
+   [
+    "A trail at the Eliot Boat Basin passes an old gravesite holding at least one soldier from the Revolutionary War.",
+    "https://mainebyfoot.com/piscataqua-river-boat-basin-eliot"
+   ],
+   [
+    "The sandy bank along the Eliot Boat Basin erodes so fast that whole trees have tipped over and now lie flat on the beach below.",
+    "https://www.seacoastnh.com/eliot-boat-basin/?showall=1"
+   ]
+  ],
+  "note": "Maine by Foot; Seacoast NH scenic walks",
+  "batch": "me-q52"
  },
  {
   "i": 1310,
@@ -29398,6 +31117,22 @@
   "batch": "me-03"
  },
  {
+  "i": 1386,
+  "n": "Dionne Park",
+  "t": "Madawaska",
+  "verdict": "none",
+  "action": "keep",
+  "current": [
+   [
+    "The most efficient way to walk is to let your legs swing at their own natural rate, like pendulums.",
+    "https://www.teachengineering.org/lessons/view/cub_pend_lesson01"
+   ]
+  ],
+  "facts": [],
+  "note": "town page gives no history or namesake; one search found nothing",
+  "batch": "me-q52"
+ },
+ {
   "i": 1387,
   "n": "Fort Kent Public Library",
   "t": "Fort Kent",
@@ -30219,6 +31954,35 @@
   ],
   "note": "town facility page + Friends of Merrymeeting Bay bridge history page",
   "batch": "me-q12"
+ },
+ {
+  "i": 1422,
+  "n": "Lishness Park",
+  "t": "Brunswick",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A traditional soccer ball has 32 panels. The ball for the 2014 World Cup had only 6.",
+    "https://www.nasa.gov/centers-and-facilities/ames/nasa-turns-world-cup-into-lesson-in-aerodynamics/"
+   ]
+  ],
+  "facts": [
+   [
+    "Lishness Park's ball fields and soccer fields sit on land the town borrows, on a long lease, from the Brunswick Sewer District.",
+    "https://www.brunswickme.gov/Facilities/Facility/Details/Lishness-Park-4"
+   ],
+   [
+    "The Pejepscot History Center keeps a photo of Lishness Park taken during the April 1987 flood.",
+    "https://hub.catalogit.app/pejepscot-history-center/folder/entry/lishness-park"
+   ],
+   [
+    "Lishness Park's hockey rink runs on natural ice, so it opens only when winter cooperates.",
+    "https://www.brunswickme.gov/Facilities/Facility/Details/Lishness-Park-4"
+   ]
+  ],
+  "note": "Brunswick facility page; Pejepscot History Center catalog; namesake not found",
+  "batch": "me-q52"
  },
  {
   "i": 1423,
