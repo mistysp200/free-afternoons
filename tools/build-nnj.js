@@ -55,7 +55,7 @@ rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="b
 /* phones: a taller banner so the dock sits below the search and day controls, centred on the dock; the reflection is mostly cut */
 rep(` .hero{padding:10px 14px 16px;background-position:center 62%}`, ` .hero{padding:10px 14px 16px;min-height:245px;background-size:auto,auto 130%;background-position:0 0,68% 35%}`);
 /* wide screens: the photo fills the width (it is 2:1) and the banner shows its top 8% down to just below the braces: hill tops, the whole dock and its posts, a strip of water; most of the reflection and some sky are cut */
-rep(`.hero{position:relative;overflow-x:clip}`, `.hero{position:relative;overflow-x:clip}\n@media(min-width:601px){.hero{min-height:23vw;background-size:auto,auto max(100%,50vw);background-position:0 0,center -13.8vw}}`);
+rep(`.hero{position:relative;overflow-x:clip}`, `.hero{position:relative;overflow-x:clip}\n@media(min-width:601px){.hero{background-size:auto,auto max(100%,50vw);background-position:0 0,center -13.8vw}}`);
 /* hero: the dry dock at Fayson Lakes, Kinnelon (hero.jpg, 2400x1200, the owner's own photo; anchored near the top of the deck so wide screens show the deck top, treeline and sky) */
 rep(`linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent)),url(hero-maine.jpg) center 70%/cover`, `linear-gradient(color-mix(in srgb,var(--sea) 62%,transparent) 0,color-mix(in srgb,var(--sea) 42%,transparent) 30%,color-mix(in srgb,var(--sea) 18%,transparent) 55%,transparent 72%),url(hero.jpg) center 80%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */

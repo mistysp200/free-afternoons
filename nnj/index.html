@@ -176,7 +176,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 /*MAINE-BANNER*/
 /* The banner photo (Fayson Lakes) has bright clouds behind the headline: a soft dark band sits behind the headline and subtitle only, plus a quiet photo credit. The Alberta build drops this block. */
 .hero{position:relative;overflow-x:clip}
-@media(min-width:601px){.hero{min-height:23vw;background-size:auto,auto max(100%,50vw);background-position:0 0,center -13.8vw}}
+@media(min-width:601px){.hero{background-size:auto,auto max(100%,50vw);background-position:0 0,center -13.8vw}}
 .htext{position:relative;isolation:isolate}
 .htext::before{content:"";position:absolute;z-index:-1;left:calc(50% - 50vw);width:100vw;top:-12px;bottom:-24px;pointer-events:none;background:linear-gradient(to bottom,rgba(10,20,44,0) 0,rgba(10,20,44,.12) 14%,rgba(10,20,44,.3) 30%,rgba(10,20,44,.42) 46%,rgba(10,20,44,.42) 58%,rgba(10,20,44,.3) 74%,rgba(10,20,44,.12) 88%,rgba(10,20,44,0) 100%)}
 .hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgba(0,0,0,.5)}
@@ -184,6 +184,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .phcred.by{font-size:12px;color:rgba(255,255,255,.82)}
 /*END-MAINE-BANNER*/
 .hin{max-width:1400px;margin:0 auto}
+@media(min-width:601px){.hero{min-height:max(322px,min(23vw,520px))}}
 .hin h1{font-size:clamp(28px,3.4vw,40px)}
 .faiths{margin-left:auto;display:flex;flex:none;gap:9px;opacity:.55;color:var(--mute)}
 .faiths svg{width:20px;height:20px;overflow:visible}
