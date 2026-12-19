@@ -31,8 +31,8 @@ rep(`Free Afternoons was built by a homeschooling father of twins who wanted a s
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
   `content="${NP} places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
-rep(`<meta name="theme-color" content="#1f4d38"`, `<meta name="theme-color" content="#23446f"`);
-rep(`<meta name="theme-color" content="#143525"`, `<meta name="theme-color" content="#1a2b44"`);
+rep(`<meta name="theme-color" content="#0f5c3f"`, `<meta name="theme-color" content="#1b2a8a"`);
+rep(`<meta name="theme-color" content="#0b4330"`, `<meta name="theme-color" content="#152068"`);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
@@ -51,7 +51,7 @@ rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="b
 /* hero: the dry dock at Fayson Lakes, Kinnelon (hero.jpg, 2400x1200, the owner's own photo; anchored near the top of the deck so wide screens show the deck top, treeline and sky) */
 rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 34%/cover`);
 /* Jersey blue and buff (the state flag's colours), light and dark */
-repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#13294f,#101e3a);--sea2:light-dark(#1d4384,#a9c3f0);--spruce:light-dark(#1d5596,#93c2f2);--buoy:light-dark(#8a6400,#f5cd4a);--buoyBg:light-dark(#fcf2cf,#2c240b);--gold:#f3c12e;--onGold:#1c1500;--mapb:#a9c3f0}`);
+repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--card:light-dark(#ffffff,#111a2d);--sea:light-dark(#1b2a8a,#152068);--sea2:light-dark(#2438b0,#9db1ff);--spruce:light-dark(#1d5596,#93c2f2);--buoy:light-dark(#805d00,#ffd147);--buoyBg:light-dark(#fdf2c8,#2e250a);--gold:#ffc61a;--onGold:#1d1500;--mapb:#ffc61a}`);
 
 /* ---- words on the page ---- */
 rep(`Trails, ledges, tidal bars, fire towers and swimming spots carry real risks, and most have no lifeguard or staff. Decide what suits your family, watch the tide and weather,`,

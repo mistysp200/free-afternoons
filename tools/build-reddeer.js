@@ -93,7 +93,9 @@ repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 /* Alberta and North Jersey: a quiet email line at the bottom of About (no Contact-us footer link) */
 rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
 /* pink-lilac palette, light and dark */
-repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#111826);--ink:light-dark(#22263a,#eef0f8);--mute:light-dark(#5f6680,#aab3c9);--line:light-dark(#ecdcea,#3a4a6e);--soft:light-dark(#fbf0f7,#19223a);--card:light-dark(#ffffff,#151d30);--sea:light-dark(#3d6894,#1a2c48);--sea2:light-dark(#b0407f,#f5a6d2);--spruce:light-dark(#2a68a3,#9dcdf5);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230;--mapb:#9dcdf5;--c2:light-dark(#1f7a6b,#7fd6c2)}`);
+rep(`<meta name="theme-color" content="#0f5c3f"`, `<meta name="theme-color" content="#7a3b8f"`);
+rep(`<meta name="theme-color" content="#0b4330"`, `<meta name="theme-color" content="#3d2049"`);
+repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fdfafe,#171220);--ink:light-dark(#2b2233,#f2edf6);--mute:light-dark(#685a72,#bdafc8);--line:light-dark(#e9dcee,#4a3759);--soft:light-dark(#f7eefa,#221a2e);--card:light-dark(#ffffff,#1d1628);--sea:light-dark(#7a3b8f,#3d2049);--sea2:light-dark(#8b3fa3,#cf93de);--spruce:light-dark(#2a68a3,#a9cdf5);--buoy:light-dark(#446e2c,#b2dc9e);--buoyBg:light-dark(#eef7e8,#1d2a18);--gold:#a9d693;--onGold:#152a0b;--mapb:#cf93de;--c2:light-dark(#4f7f35,#8fbf70)}`);
 
 /* ---- words on the page ---- */
 rep(`<p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p>`, `<p class="maplegend">Pink: open then · Outline: call ahead<span id="mltrips"></span></p>`);

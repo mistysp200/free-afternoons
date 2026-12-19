@@ -22,8 +22,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Free Afternoons">
-<meta name="theme-color" content="#1f4d38" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#143525" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#7a3b8f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#3d2049" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
    COLOUR "Twilight": indigo-violet band, white ground, spruce green support, goldenrod accent (--gold fills with dark --onGold text; --buoy is the text-safe gold)
    TYPE Archivo 800 display + Inter text
    LAYOUT laptop: planner band, then results | plan-together column; under 1000px: two tabs */
-:root{color-scheme:light dark;--bg:light-dark(#fffbfd,#111826);--ink:light-dark(#22263a,#eef0f8);--mute:light-dark(#5f6680,#aab3c9);--line:light-dark(#ecdcea,#3a4a6e);--soft:light-dark(#fbf0f7,#19223a);--card:light-dark(#ffffff,#151d30);--sea:light-dark(#3d6894,#1a2c48);--sea2:light-dark(#b0407f,#f5a6d2);--spruce:light-dark(#2a68a3,#9dcdf5);--buoy:light-dark(#8a3a75,#f0b3dc);--buoyBg:light-dark(#fbe8f3,#2e1726);--gold:#f5aed3;--onGold:#3b1230;--mapb:#9dcdf5;--c2:light-dark(#1f7a6b,#7fd6c2)}
+:root{color-scheme:light dark;--bg:light-dark(#fdfafe,#171220);--ink:light-dark(#2b2233,#f2edf6);--mute:light-dark(#685a72,#bdafc8);--line:light-dark(#e9dcee,#4a3759);--soft:light-dark(#f7eefa,#221a2e);--card:light-dark(#ffffff,#1d1628);--sea:light-dark(#7a3b8f,#3d2049);--sea2:light-dark(#8b3fa3,#cf93de);--spruce:light-dark(#2a68a3,#a9cdf5);--buoy:light-dark(#446e2c,#b2dc9e);--buoyBg:light-dark(#eef7e8,#1d2a18);--gold:#a9d693;--onGold:#152a0b;--mapb:#cf93de;--c2:light-dark(#4f7f35,#8fbf70)}
 /* outlines: the site color and two complements, so controls read clearly in dark mode too */
 :root{--edge:color-mix(in srgb,var(--sea2) 62%,var(--card));--edge2:color-mix(in srgb,var(--c2,var(--gold)) 72%,var(--card));--edge3:color-mix(in srgb,var(--spruce) 68%,var(--card))}
 :root[data-theme=light]{color-scheme:light}
@@ -231,7 +231,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbtn .cnt{background:var(--onGold);color:#ffd57a;border-radius:999px;font:700 13px Inter,sans-serif;padding:1px 8px;margin-left:6px}
 .fbtn[aria-expanded=true]{outline:3px solid #fff;outline-offset:2px}
 /* the hero Filters button: brushed silver with a faint sheen that drifts across now and then */
-.prow .fbtn{position:relative;overflow:hidden;isolation:isolate;color:#ffd57a;background:linear-gradient(160deg,#0c1f17 0%,#143526 60%,#0e2419 100%);box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
+.prow .fbtn{position:relative;overflow:hidden;isolation:isolate;color:#ffd57a;background:linear-gradient(160deg,color-mix(in srgb,var(--sea) 60%,#000) 0%,color-mix(in srgb,var(--sea) 90%,#000) 60%,color-mix(in srgb,var(--sea) 68%,#000) 100%);box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
 .prow .fbtn::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;pointer-events:none;background:linear-gradient(100deg,#e6b84f 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#e6b84f 100%);background-size:200% 100%;animation:magic 12s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .prow .fbtn b{background:linear-gradient(100deg,#ffd57a 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#ffd57a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:magic 12s linear infinite}
 
@@ -266,7 +266,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .sfoot .link{text-decoration:none;color:light-dark(#b3261e,#ff9c93);border:1.5px solid currentColor;background:light-dark(#fdeceb,#2c1716)}
 .sfoot .btn.pri{background:var(--sea2);border-color:var(--sea2);color:light-dark(#fff,#0b1d12)}
 .fbar{position:sticky;top:var(--fbartop,60px);z-index:24;display:flex;align-items:center;gap:12px;height:66px;margin:0 0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
-.fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px 0 18px;border:0;border-radius:14px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(160deg,#0c1f17 0%,#143526 60%,#0e2419 100%);color:#ffd57a;cursor:pointer;font:600 16px Inter,sans-serif;box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
+.fbarb{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px 0 18px;border:0;border-radius:14px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(160deg,color-mix(in srgb,var(--sea) 60%,#000) 0%,color-mix(in srgb,var(--sea) 90%,#000) 60%,color-mix(in srgb,var(--sea) 68%,#000) 100%);color:#ffd57a;cursor:pointer;font:600 16px Inter,sans-serif;box-shadow:0 0 18px -6px rgba(217,107,189,.75),0 2px 0 rgba(0,0,0,.3)}
 /* the Filters button: an animated rainbow border (3px), no gold outline */
 .fbarb::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:3px;pointer-events:none;background:linear-gradient(100deg,#e6b84f 0%,#8fd3a8 25%,#ffc2ea 50%,#9cc7ff 75%,#e6b84f 100%);background-size:200% 100%;animation:magic 12s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .fbarb:focus-visible{outline:3px solid #fff;outline-offset:2px}
@@ -316,7 +316,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 @media(hover:hover){.qbox .qgo:hover{filter:brightness(1.08)}}
 .qbox .qgo:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
 .rtools .sel,.rtools #mapBtn{min-height:48px}
-#mapBtn{background:var(--mapb,#8fd3a8);border-color:var(--mapb,#8fd3a8);color:#0f1a14;font-weight:700}@media(hover:hover){#mapBtn:hover{filter:brightness(1.06)}}
+#mapBtn{background:var(--mapb,#4fd39a);border-color:var(--mapb,#4fd39a);color:#0f1a14;font-weight:700}@media(hover:hover){#mapBtn:hover{filter:brightness(1.06)}}
 .qbox input:focus{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 30%,transparent)}
 .sel{border:1.5px solid var(--edge3);border-radius:10px;padding:7px 8px;background:var(--card);font-size:15px;min-height:40px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--edge);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;color:var(--ink);font-size:15px}
@@ -582,7 +582,7 @@ dialog::backdrop{background:rgba(5,20,30,.55)}
 .mprev .mppin{position:absolute;left:50%;top:50%;width:26px;height:36px;transform:translate(-50%,-100%);filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));pointer-events:none}
 .mprev .mpgo{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;padding:8px;font:inherit}
 .mprev .mpgo span{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;box-shadow:0 2px 6px rgba(0,0,0,.2)}
-.mprev .mpgo:focus-visible span{background:var(--mapb,#8fd3a8);color:#0f1a14;border-color:var(--mapb,#8fd3a8)}@media(hover:hover){.mprev .mpgo:hover span{background:var(--mapb,#8fd3a8);color:#0f1a14;border-color:var(--mapb,#8fd3a8)}}
+.mprev .mpgo:focus-visible span{background:var(--mapb,#4fd39a);color:#0f1a14;border-color:var(--mapb,#4fd39a)}@media(hover:hover){.mprev .mpgo:hover span{background:var(--mapb,#4fd39a);color:#0f1a14;border-color:var(--mapb,#4fd39a)}}
 .mprev .mpap{position:absolute;left:0;top:0;z-index:1;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:2px 7px;border-radius:0 0 8px 0;pointer-events:none}
 .mprev .mplive{position:absolute;inset:0;z-index:0}.mprev.live .mpt,.mprev.live .mppin,.mprev.live .mpcr{display:none}
 .mprev.live .mpgo{inset:auto;left:0;bottom:0;width:auto;z-index:1000}.mprev.live .mpap{z-index:1000}.mplpin{background:none;border:0}.mplpin svg{display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
