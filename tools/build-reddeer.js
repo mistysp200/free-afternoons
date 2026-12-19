@@ -109,7 +109,7 @@ rep('const FAVSHAPE="M6.1 23.0L5.2 21.6L4.7 11.8L6.3 11.1L6.0 10.7L7.2 9.6L8.6 4
 rep(`const LANGS=["pt","es","so","ar","fr"];`, `const LANGS=["fr","tl","es"];`);
 rep(`<span class="nplaces">${MENP}</span> places, <span class="nplaces">${MEFREE}</span> of them free</p>`, `<span class="nplaces">${NP}</span> places, <span class="nplaces">${NFREE}</span> of them free</p>`);
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span class="nplaces">${MEFREE}</span> of them free.`, `<span class="nplaces">${NP}</span> places for central Alberta adventures, <span class="nplaces">${NFREE}</span> of them free.`, 2);
-rep(`<h1>Plan your <span class="hplace">Maine</span> adventures</h1>`, `<h1>Plan your <span class="hplace">Alberta</span> adventures</h1>`);
+rep(`<h1>Plan your<br class="hbr"> <span class="hplace">Maine</span> adventures</h1>`, `<h1>Plan your<br class="hbr"> <span class="hplace">Alberta</span> adventures</h1>`);
 /* the Homeschool programs chip goes last in Show only */
 rep(`const HSLAST=false;`, `const HSLAST=true;`);
 rep(`all:"Meet other homeschool families.`, `all:"Meet other home-ed families.`);
