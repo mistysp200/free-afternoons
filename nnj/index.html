@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/W3pCoGzZEKV8htfhx0EbIoGpLUZ3XVCkVz/uN2MOPE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-kV0eU8QT84dx4+9umk0/Mr8w6jiyrOrKKLz6qWPpGdg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="86bd1a21dc">
 <title>Free Afternoons · North Jersey</title>
@@ -576,7 +576,7 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .sample{font-size:13px;color:var(--mute);margin:0}
 dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:min(480px,calc(100vw - 32px));width:100%;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(5,20,30,.55)}
-.plink{display:inline;border:0;padding:0;margin:0;background:none;font:inherit;color:var(--sea2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;cursor:pointer;text-align:inherit}
+.plink{display:inline;border:0;padding:0;margin:0;background:none;font:inherit;color:var(--sea2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;cursor:pointer;text-align:inherit}.rlink{color:var(--sea2);text-decoration:underline;text-underline-offset:2px}
 @media(hover:hover){.plink:hover{text-decoration-thickness:2px}}.plink:focus-visible{outline:2px solid var(--buoy);outline-offset:2px;border-radius:3px}
 .mprev{position:relative;height:130px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--soft);isolation:isolate}
 .mprev.sm{height:110px}.mprev.big{height:min(340px,62vh)}.mprev.big.sm{height:min(300px,55vh)}
@@ -1298,6 +1298,27 @@ const PLNK=(()=>{
       return o+E(t.slice(i))}
     return{find,html,size:map.size}}
   return{make}})();
+/* "See the rates page" and the like become a link to that page. Pure, so tools/link-tests.js can test it: RLNK.html(html,p,field)
+   takes already-escaped text (place links and tags are left alone) and links the first such phrase to the best official page
+   on file: one on the place's own site whose address matches what the phrase is about (rates, hours, events, programs),
+   otherwise the website. */
+const RLNK=(()=>{
+  const W="(?!(?:the|its|each|a|an|on|through|from|at)\\s)(?:[\\p{L}\\p{N}&-]|&amp;)+(?:(?:’|&#39;)s)?";
+  const RE=new RegExp("(?<![\\p{L}\\p{N}])((?:the|their|its|each|a|an|[\\p{L}]+(?:’|&#39;)s)\\s+(?:"+W+"\\s+){0,5}?(?:web ?site|web page|pages?|calendar|(?:registration|booking|ticket) site))(?![\\p{L}\\p{N}])(?!\\s+through)","iu");
+  const CUE=/\b(check|see|on|at|watch|visit|from|via|use|through|online|has|have|lists?)\b/i;
+  const CAT=[[/rate|price|pricing|fee|cost|tuition|ticket|admission|pass/i,/rate|pric|fee|tuition|ticket|admission|pass|cost/i],[/event|calendar|show/i,/event|calendar|show|schedule/i],
+    [/hour|open|season/i,/hour|visit|plan/i],[/program|class|lesson|camp|registr|book/i,/program|class|lesson|camp|regist|book/i]];
+  const base=u=>u.replace(/^https?:\/\//,"").split(/[/?#]/)[0].split(".").slice(-2).join(".").toLowerCase(),path=u=>u.replace(/^https?:\/\/[^/]*/,"");
+  function url(p,phrase,sentence,field){const web=p.web?"https://"+p.web.split(" ")[0]:"";
+    const all=[web,...(p.src||[]),...(p.res||[]).map(r=>r[1])].filter(u=>/^https?:\/\//.test(u||""));const own=web?all.filter(u=>base(u)===base(web)):all;
+    const hint=[phrase,sentence,field==="ct"?"price":field==="hs"?"hours":""];
+    for(const h of hint){const c=CAT.find(x=>x[0].test(h));if(!c)continue;const m=own.filter(u=>c[1].test(path(u))&&!/20(1\d|2[0-5])/.test(u)).sort((a,b)=>a.length-b.length)[0];if(m)return m}
+    return web||own[0]||""}
+  function html(h,p,field){let done=false,skip=0;return String(h).split(/(<[^>]+>)/).map(t=>{if(t[0]==="<"){if(/^<(a|button)\b/i.test(t))skip++;else if(/^<\/(a|button)>/i.test(t))skip--;return t}
+      if(done||skip)return t;const m=t.match(RE);if(!m)return t;const before=t.slice(0,m.index).split(/[.;!?]\s/).pop(),after=t.slice(m.index+m[0].length).split(/[.;!?](\s|$)/)[0];
+      if(!CUE.test(before+" "+after))return t;const u=url(p,m[0],before+" "+after,field);if(!u)return t;done=true;
+      return t.slice(0,m.index)+'<a class="rlink" href="'+u.replace(/&/g,"&amp;").replace(/"/g,"&quot;")+'" target="_blank" rel="noopener">'+m[0]+"</a>"+t.slice(m.index+m[0].length)}).join("")}
+  return{html,url}})();
 /* "Did you know?": one fact per open listing, from p.dy [["Fact.","https://source"],…]. A new one every 3 days, each place on its own day and
    place in its list, so neighbours don't change together. This browser remembers what it has shown (fa.dyk, on the device only) and rests a fact
    for six months or more: facts it has never shown come first, then the one shown longest ago (so a place with few facts cycles oldest first). Tested by tools/dyk-tests.js. */
@@ -2150,19 +2171,19 @@ function hyNote(p){if(!p.hy)return"";const t=today(),Y=t.getFullYear(),M=t.getMo
 /* the open card, in four quiet sections (Why go, Plan your visit, Getting there, then Explore nearby), each headed by a small label on a hairline */
 const sec=(t,h)=>h.trim()?`<div class="w sech">${t}</div>${h}`:"";
 /* long hours, cost or parking text: the first sentence shows, a quiet "more" opens the rest */
-function lkMore(t,id){t=String(t||"");const k=t.indexOf(". ",40);if(t.length<170||k<0||k>150)return lk(t,id);
-  return`<details class="more"><summary>${lk(t.slice(0,k+1),id)} <span class="mlink">more</span></summary>${lk(t.slice(k+2),id)}</details>`}
+function lkMore(t,p,field){t=String(t||"");const id=p.id,k=t.indexOf(". ",40),ref=h=>RLNK.html(h,p,field);if(t.length<170||k<0||k>150)return ref(lk(t,id));
+  return`<details class="more"><summary>${ref(lk(t.slice(0,k+1),id))} <span class="mlink">more</span></summary>${ref(lk(t.slice(k+2),id))}</details>`}
 function detHTML(p){
   const dy=dykHTML(p);
   const trips=(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})();
-  const why=`<div class="w why">${lk(p.ed,p.id)}</div>${p.tip?`<div class="w"><b>Local tip</b>${lk(p.tip,p.id)}</div>`:""}${dy}`;
+  const why=`<div class="w why">${RLNK.html(lk(p.ed,p.id),p,"ed")}</div>${p.tip?`<div class="w"><b>Local tip</b>${RLNK.html(lk(p.tip,p.id),p,"tip")}</div>`:""}${dy}`;
   const plan=`${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
-  ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lkMore(p.hs,p.id)}${p.m&&p.m!=="all"?`<span class="sea">${monHTML(p.m)}</span>`:""}</div>
-  <div><b>Cost</b>${lkMore(p.ct,p.id)}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${lendsHTML(p)}
+  ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lkMore(p.hs,p,"hs")}${p.m&&p.m!=="all"?`<span class="sea">${monHTML(p.m)}</span>`:""}</div>
+  <div><b>Cost</b>${lkMore(p.ct,p,"ct")}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${lendsHTML(p)}
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
   ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
-  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${lk(p.hsp,p.id)}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}${trips}`;
-  const there=`<div class="w gt"><div class="gtm">${mprevHTML(p)}</div>${p.pk?`<div><b>Parking & access</b>${lkMore(p.pk,p.id)}</div>`:""}</div>
+  ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${RLNK.html(lk(p.hsp,p.id),p,"hsp")}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}${trips}`;
+  const there=`<div class="w gt"><div class="gtm">${mprevHTML(p)}</div>${p.pk?`<div><b>Parking & access</b>${lkMore(p.pk,p,"pk")}</div>`:""}</div>
   ${p.dg&&DOGT[p.dg[0]]&&p.dg[1]?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+". "+p.dg[1])}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}`;
   const chk=/^\d{4}-\d\d-\d\d$/.test(p.checked||"")?"Details last checked "+fmtChk(p.checked)+(p.fl.includes("verify")?"; a few are still being confirmed":""):p.fl.includes("verify")?"Details not fully confirmed yet.":"";
   return`${dy?'<div class="dtop"><div class="dtl">':""}<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}${dy?`</div>${dy}</div>`:""}
@@ -2635,7 +2656,7 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
     <p class="sample tsafe">Meet at the listed place, tell someone where you're going, and report anything that feels off.</p>
     <ul class="tinfo">
       <li id="tripWx" class="twx2" hidden></li>
-      <li>${icon(`<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${esc(hrs)} · ${esc(p.ct)}${HOME.unset?"":" · "+fmtMin(p.min)+" away"}</span></li>
+      <li>${icon(`<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${esc(hrs)} · ${RLNK.html(esc(p.ct),p,"ct")}${HOME.unset?"":" · "+fmtMin(p.min)+" away"}</span></li>
       ${lu?`<li>${icon('<circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>')}<span>${esc(lu)}</span></li>`:""}
       ${tfl||lt?`<li>${icon(`<path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${lt?esc(tfl?lt:"Tides: "+lt.charAt(0).toLowerCase()+lt.slice(1)):"Low tide matters here. Check a tide table."}</span></li>`:""}
     </ul>

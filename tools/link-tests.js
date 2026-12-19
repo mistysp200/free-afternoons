@@ -64,6 +64,21 @@ function texts(D) {
   return out;
 }
 
+/* "see the rates page" phrases (RLNK): each built page links them to the matching official page */
+for (const dir of Object.values(REG)) {
+  const page = fs.readFileSync(path.join(ROOT, dir, "index.html"), "utf8").replace(/\r\n/g, "\n");
+  const a = page.indexOf("const RLNK=(()=>{"), b = page.indexOf('/* "Did you know?": one fact', a);
+  if (a < 0 || b < 0) throw new Error(dir + "/index.html: rates-page link block (const RLNK) not found");
+  const R = new Function(page.slice(a, b) + "\nreturn RLNK")();
+  const p = { web: "studio.org/", src: ["https://studio.org/", "https://studio.org/class-rates", "https://other.com/rates"] };
+  const is = (text, field, phrase, url) => { const m = R.html(text, p, field).match(/<a class="rlink" href="([^"]*)"[^>]*>([^<]*)<\/a>/);
+    if ((m ? m[2] + " " + m[1] : "") !== (phrase ? phrase + " " + url : "")) throw new Error(dir + " rates-page link: " + JSON.stringify(text) + " gave " + (m ? m[2] + " " + m[1] : "no link")); };
+  is("Class rates are on the studio&#39;s rates page.", "ct", "the studio&#39;s rates page", "https://studio.org/class-rates");
+  is("Contact the studio through its website for dates.", "hsp", "its website", "https://studio.org/");
+  is("A library with a full calendar of kids' programs.", "ed", "");
+  is("The original logs you can page through.", "tip", "");
+}
+
 const regs = Object.keys(REG), show = process.argv.indexOf("--show");
 if (show >= 0) {
   const k = process.argv[show + 1] || "me", D = load(k);
