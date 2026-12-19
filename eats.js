@@ -133,5 +133,15 @@ window.EATS=[
 {n:"44 North Coffee",t:"Deer Isle",ll:[44.22426,-68.67902],k:"cafe",w:"Island coffee roaster's café with locally made pastries and coffee to go",m:"all",web:"44northcoffee.com"},
 {n:"Johnson's Seafood & Steak",t:"North Berwick",ll:[43.30454,-70.73949],k:"family restaurant",w:"Family restaurant serving breakfast, lunch and dinner, with dine-in and take-out",m:undefined,web:"johnsonsseafoodandsteak.com"},
 {n:"Gillmor's Restaurant",t:"Lincoln",ll:[45.35711,-68.5249],k:"family restaurant",w:"Pizza, burgers and comfort food with a kids' menu and high chairs; takeout too",m:undefined,web:"gillmors.com"},
-{n:"Union Breakfast & Pizza",t:"Lebanon",ll:[43.40638,-70.87315],k:"cafe",w:"Breakfast and pizza made from scratch in an open kitchen you can watch",m:undefined,web:"unionbreakfast.com"}
+{n:"Union Breakfast & Pizza",t:"Lebanon",ll:[43.40638,-70.87315],k:"cafe",w:"Breakfast and pizza made from scratch in an open kitchen you can watch",m:undefined,web:"unionbreakfast.com"},
+{n:"Vazquez Mexican Takeout",t:"Milbridge",ll:[44.53674,-67.88049],k:"takeout",w:"Family-owned Mexican takeout, made to order, with outdoor seating",m:undefined,web:"facebook.com/vazquezmex"},
+{n:"Scapes Cafe & Bakery",t:"Mount Vernon",ll:[44.50032,-69.98801],k:"cafe",w:"Café and bakery on Minnehonk Lake serving breakfast and lunch, with takeout",m:undefined,web:"facebook.com/p/Scapes-Cafe-Bakery-100094564279019"},
+{n:"Waco Diner",t:"Eastport",ll:[44.90399,-66.98413],k:"diner",w:"Billed as the oldest diner in Maine: breakfast and lunch every day, dinner some evenings",m:undefined,web:"facebook.com/WacoDiner"},
+{n:"Vittles Restaurant",t:"Pittsfield",ll:[44.78392,-69.38186],k:"family restaurant",w:"Sit-down restaurant on Main Street serving breakfast, lunch and supper",m:undefined,web:"facebook.com/p/Vittles-Restaurant-100083273564035"},
+{n:"Good & Plenty Diner 2",t:"Madison",ll:[44.79078,-69.73938],k:"diner",w:"Diner open seven days with breakfast all day and lunch; dine in or take out",m:undefined,web:"facebook.com/p/Good-Plenty-Diner-2-100063457576098"},
+{n:"The Island Market",t:"Islesboro",ll:[44.29044,-68.90769],k:"general store",w:"Full-service island grocery with sandwiches and pizza to take out",m:undefined,web:"islesborofood.com/islandmarket"},
+{n:"Newport Diner",t:"Newport",ll:[44.83011,-69.26524],k:"diner",w:"Hometown diner with breakfast all day and lunch, open Tuesday to Sunday",m:undefined,web:"facebook.com/NewportDinerME"},
+{n:"Debbie's Deli & Pizza",t:"Patten",ll:[45.9968,-68.44704],k:"family restaurant",w:"Home-cooked meals and oven-fresh pizza, including a 28-inch pie",m:undefined,web:"facebook.com/p/Debbies-Deli-Pizza-100063472364095"},
+{n:"Al's Diner",t:"Mars Hill",ll:[46.51552,-67.86655],k:"diner",w:"Main Street diner with dine-in and outdoor seating",m:undefined,web:"facebook.com/alsdinermarshill"},
+{n:"Timberwolves BBQ",t:"Mars Hill",ll:[46.51445,-67.86648],k:"family restaurant",w:"Slow-smoked barbecue with sides and scratch-made desserts; dine in, take out or delivery",m:undefined,web:"facebook.com/timberwolvesbbq"}
 ];
