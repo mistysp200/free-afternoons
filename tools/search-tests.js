@@ -63,7 +63,7 @@ const WANTQ = { me: ["playground", "library", "beach"], ab: ["playground", "libr
 const fmt = h => { let H = Math.floor(h), M = Math.round((h - H) * 60); return (H % 12 || 12) + (M ? ":" + String(M).padStart(2, "0") : "") + (H >= 12 ? "pm" : "am"); };
 const LABELS = [ // [opens, closes, window start, window end, extra, kind, label]
   [10, 16, 12, 17, {}, "open", "Closes at 4pm"], [14, 20, 12, 17, {}, "open", "Opens at 2pm"], [9, 17, 12, 17, {}, "open", "Open 9am–5pm"],
-  [13, 15, 12, 17, {}, "open", "Open 1pm–3pm"], [10, 16, 15.5, 18.5, {}, "closed", "Closes at 4pm"], [16.5, 20, 12, 17, {}, "closed", "Opens at 4:30pm"],
+  [13, 15, 12, 17, {}, "open", "Open 1pm–3pm"], [10, 16, 15.5, 18.5, {}, "open", "Closes at 4pm"], [16.5, 20, 12, 17, {}, "closed", "Opens at 4:30pm"],
   [18, 21, 12, 17, {}, "closed", "Opens at 6pm"], [9, 11, 12, 17, {}, "closed", "Closed then · open 9am–11am"], [6, 16.1, 12, 17, { dawn: 1, dusk: 1 }, "open", "Open until dusk"],
   [6, 19, 12, 17, { dawn: 1, dusk: 1 }, "open", "Open dawn–dusk"], [10, 16, 9, 12, {}, "open", "Opens at 10am"], [9, 12, 9, 17, {}, "open", "Closes at 12pm"]];
 const SEASON = [ // [place, month, SRCH.season]

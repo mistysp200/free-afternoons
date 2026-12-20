@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KFx8B3RchlYhKn8z+ndK6pZDiZhiqe32nYFXOXGOOUA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cSnB2ays4r5z4jfMuUGjZ9PtluysrqLolDOTPOuUriw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="3189d4fb81">
 <title>Free Afternoons</title>
@@ -1409,7 +1409,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
       <div class="dchips" id="dchips" role="group" aria-label="Drive time from your starting location" hidden></div>
       <button class="btn" id="mapBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span id="mapBtnT">Map</span></button></div>
     <div id="mapwrap" hidden><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div><button type="button" class="mgrip" id="mgrip" aria-label="Drag to resize the map, or use the up and down arrow keys" title="Drag to resize the map"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M3 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-      <p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p></div>
+      <p class="maplegend">Gold: open then · Outline: hours not posted, check first · Grey: closed then<span id="mltrips"></span></p></div>
     <div id="hints"></div>
     <div class="lhead"><h2 id="rh">Places</h2><p id="count" hidden></p>
       <div class="rtools">
@@ -1670,7 +1670,9 @@ const pad=n=>String(n).padStart(2,"0");
 const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 const parseYmd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
-const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+/* the site keeps its own clock (each region's time zone), so a visitor elsewhere sees the same open and closed as a local */
+const CAL_TZ="America/New_York",SUN_TZ=CAL_TZ;let RNF=null;
+const today=()=>regionNow().d;
 function fmtH(h){let H=Math.floor(h),M=Math.round((h-H)*60);if(M===60){H++;M=0}if(H>=24)return"midnight";return(H%12||12)+(M?":"+pad(M):"")+(H>=12?"pm":"am")}
 function fmtDay(d){const diff=Math.round((d-today())/864e5);if(diff===0)return"Today";if(diff===1)return"Tomorrow";return DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate()}
 const relDay=d=>{const f=fmtDay(d);return f==="Today"||f==="Tomorrow"?f.toLowerCase():f};
@@ -1800,13 +1802,13 @@ FAV.forEach(n=>WANT.delete(n));
 const saveWant=()=>{store.set("fa.want.v1",[...WANT]);store.set("fa.fav.v1",[...FAV]);store.set("fa.evsave.v1",[...EVS])};
 const savedOf=p=>FAV.has(p.n)?"fav":WANT.has(p.n)?"want":"",isSaved=p=>WANT.has(p.n)||FAV.has(p.n),evKey=e=>e.n+" @ "+e.at;
 /* The hours looked at follow the day: today is from now on, any other day is the whole day, "Open evenings" is 5 to 9 */
-function setTimes(){const now=new Date(),h=Math.round((now.getHours()+now.getMinutes()/60)*2)/2,isNow=F.day===ymd(today());
+function setTimes(){const[hh,mm]=regionNow().hm.split(":").map(Number),h=Math.round((hh+mm/60)*2)/2,isNow=F.day===ymd(today());
   if(F.eve){F.tod="eve";F.s=isNow?Math.max(17,Math.min(20,h)):17;F.e=21}
   else if(isNow){F.tod="now";F.s=Math.max(6,Math.min(21,h));F.e=22}
   else{F.tod="all";F.s=6;F.e=22}}
 /* open on Today/Now from 6am to 4:30pm (it's for day trips); otherwise on the next afternoon (today's before 6am, tomorrow's from 4:30pm) */
 let LATE=false;
-{const n=new Date(),hr=n.getHours()+n.getMinutes()/60;LATE=hr>=16.5;F.day=ymd(LATE?addDays(today(),1):today());setTimes()}
+{const[hh,mm]=regionNow().hm.split(":").map(Number),hr=hh+mm/60;LATE=hr>=16.5;F.day=ymd(LATE?addDays(today(),1):today());setTimes()}
 const anyDay=()=>F.day==="any";
 /* a chosen date range (Choose a date range card): {a,b} as YYYY-MM-DD with a<b, at most 31 days; F.day holds its first day.
    Places count as open if they're open on any day in it; events show for every day in it. */
@@ -2139,6 +2141,8 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
      or "Closes at 3pm" / "Opens at 2pm" when it shuts or opens partway through. Open less than an hour of it (or none): it
      counts as closed, and the label says when it opens, that it closes soon, or what its hours are. h.dawn / h.dusk: sun times, named as such. */
   function hoursLabel(o,c,s,e,h,fmt){h=h||{};const O=h.dawn?"dawn":fmt(o),C=h.dusk?"dusk":fmt(c),ov=Math.min(e,c)-Math.max(s,o),eps=1e-9;
+    /* open right at the start of the window counts as open, even if it closes soon (a trail at 3:30 in December is open until dusk) */
+    if(o<=s+eps&&c>s+eps&&c<e-eps)return{k:"open",label:h.dusk?"Open until dusk":"Closes at "+C};
     if(ov>=Math.min(1,e-s)-eps){if(o>s+eps&&c<e-eps)return{k:"open",label:"Open "+O+"–"+C};if(o>s+eps)return{k:"open",label:"Opens at "+O};
       if(c<e-eps)return{k:"open",label:h.dusk?"Open until dusk":"Closes at "+C};return{k:"open",label:"Open "+O+"–"+C}}
     if(o>s+eps)return{k:"closed",label:"Opens at "+O};if(c>s+eps)return{k:"closed",label:"Closes at "+C};return{k:"closed",label:"Closed then · open "+O+"–"+C}}
@@ -2745,7 +2749,7 @@ function evOn(e,d){const y=ymd(d);if(e.from&&y<e.from)return false;if(e.until&&y
     const n=+m[1];if(n>0)return Math.ceil(d.getDate()/7)===n;return d.getDate()+7>new Date(d.getFullYear(),d.getMonth()+1,0).getDate()})}
 /* an event is over today once its end time has passed on the visitor's own clock (no end time: an hour after it starts; no times at all: it lasts to the end of the day) */
 function evDoneToday(e,hm){if(!e.s&&!e.e)return false;const end=e.e||(()=>{const[a,b]=e.s.split(":").map(Number);return String(Math.min(a+1,23)).padStart(2,"0")+":"+String(a>=23?59:b||0).padStart(2,"0")})();return end<hm}
-const nowHM=()=>{const n=new Date();return String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")};
+const nowHM=()=>regionNow().hm;
 function evNext(e,from,days){for(let k=0;k<days;k++){const d=addDays(from,k);if(evOn(e,d))return d}return null}
 function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)return"";
   const parts=e.r.split(",").map(t=>t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/)).filter(Boolean);
@@ -2770,7 +2774,7 @@ function evCard(e,d){const p=e.p,fr=evFree(e);
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${evStar(e)}</div></div></article>`}
 /* "This weekend" chip on Events: Saturday and Sunday of the current or coming weekend (just Sunday on a Sunday), by the site's own clock (SUN_TZ), whatever the visitor's device says. Picking a day turns it off. */
 let WKND=false;
-function regionNow(){try{const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:SUN_TZ,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:parseYmd(p.year+"-"+p.month+"-"+p.day),hm:p.hour+":"+p.minute}}catch(_){const n=new Date();return{d:today(),hm:String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")}}}
+function regionNow(){try{const p=Object.fromEntries((RNF||(RNF=new Intl.DateTimeFormat("en-CA",{timeZone:SUN_TZ,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}))).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:parseYmd(p.year+"-"+p.month+"-"+p.day),hm:p.hour+":"+p.minute}}catch(_){const n=new Date(),d=new Date(n);d.setHours(0,0,0,0);return{d,hm:String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")}}}
 function weekendDays(t){const w=t.getDay();if(w===0)return[t];const sat=addDays(t,6-w);return[sat,addDays(sat,1)]}
 const wkChip=()=>`<div class="evq"><button type="button" class="chip" data-wknd="1" aria-pressed="${WKND}">This weekend</button></div>`;
 function renderWeekend(){const now=regionNow();renderDaysEv(weekendDays(now.d),"Events this weekend","No events match this weekend. Try a longer drive or fewer filters.","this weekend")}
@@ -2783,7 +2787,7 @@ function renderDaysEv(days,title,none,when){const L=EVENTS.filter(evMatch),now=r
   $("#list").innerHTML=wkChip()+(n?g.filter(x=>x.l.length).map(x=>`<h3 class="evday">${esc(DOWL[x.d.getDay()]+", "+MN[x.d.getMonth()]+" "+x.d.getDate())}${nEv(x.l.length)}</h3>`+x.l.map(e=>evCard(e,x.d)).join("")).join("")
     :`<div class="empty">${F.q?`No events ${when} match “${esc(F.q)}”.`:none}</div>`)}
 function renderEvents(){if(WKND)return renderWeekend();if(RANGE)return renderRange();const from=anyDay()?today():parseYmd(F.day),L=EVENTS.filter(evMatch);
-  const isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
+  const isToday=ymd(from)===ymd(today()),hm=regionNow().hm;
   /* an event that has already finished today drops out of the list (its next date shows under Coming up) */
   const on=anyDay()?[]:L.filter(e=>evOn(e,from)&&!(isToday&&evDoneToday(e,hm))).sort((a,b)=>(a.s||"").localeCompare(b.s||""));
   const later=L.filter(e=>!on.includes(e)).map(e=>({e,d:evNext(e,addDays(from,anyDay()?0:1),60)})).filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
@@ -2804,7 +2808,7 @@ function renderEvents(){if(WKND)return renderWeekend();if(RANGE)return renderRan
 const EVROW_MAX=3;
 function renderEvRow(){const box=$("#evrow");
   if(VIEW!=="places"||!F.q||SRCH.events(F.q,EVENTS,TOP).sounds){box.hidden=true;box.innerHTML="";return}
-  const from=anyDay()?today():parseYmd(F.day),isToday=ymd(from)===ymd(today()),nd=new Date(),hm=String(nd.getHours()).padStart(2,"0")+":"+String(nd.getMinutes()).padStart(2,"0");
+  const from=anyDay()?today():parseYmd(F.day),isToday=ymd(from)===ymd(today()),hm=regionNow().hm;
   const l=EVENTS.filter(evMatch).map(e=>{let d=evNext(e,from,60);if(d&&isToday&&ymd(d)===ymd(from)&&evDoneToday(e,hm))d=evNext(e,addDays(from,1),59);return{e,d}})
     .filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
   if(!l.length){box.hidden=true;box.innerHTML="";return}
@@ -3005,8 +3009,9 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   const spruce=cssColor("--spruce"),TR={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
     const t=TR[x.pid]||(TR[x.pid]={me:null,fr:null});if(mine){if(!t.me||x.date<t.me)t.me=x.date}else if(!t.fr||x.date<t.fr)t.fr=x.date});
   const MK={};const tday=d=>new Date(d+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
-  const dot=(r,top)=>{const op=r.st.k==="open"||r.st.k==="any",t=TR[r.p.id];if(!!t!==top)return;
-    const o=!t?{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}:t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
+  const dot=(r,top)=>{const k=r.st.k,op=k==="open"||k==="any"||k==="likely",shut=k==="closed"||k==="season",t=TR[r.p.id];if(!!t!==top)return;
+    /* gold: open then; white with an outline: no posted hours or runs by schedule (check first); small grey: closed then or out of season */
+    const o=!t?(shut?{radius:5,color:card,weight:1.5,fillColor:"#9aa29c"}:{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}):t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
     const tip=`<b translate="no">${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${t.me?"You're going "+tday(t.me):"Trip planned "+tday(t.fr)}</span>`:""}<span class="pt-go" data-pt="${r.p.id}">${touchDevice()?"Tap":"Click"} for details ›</span>`;
     MK[r.p.id]=hoverKeep(L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1,interactive:true}).on("click",e=>{L.DomEvent.stop(e);pinTap(r.p.id,e.target,e.latlng)}))};
   ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll,id:r.p.id,n:r.p.n,keep:!!TR[r.p.id]}));
@@ -3185,7 +3190,6 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
     ${host?`<details class="thost"><summary>Host tools</summary>${hostCtl(x)}<div class="row2"><button type="button" class="btn sm" data-canceltrip="${x.id}">Cancel ${x.series?"this date":"this trip"}</button>${x.series?`<button type="button" class="btn sm" data-cancelseries="${x.series}">Cancel all dates</button>`:""}</div></details>`:""}${ORG?`<details class="thost"><summary>Organizer tools</summary>${orgCtl(x)}</details>`:""}
   </div>`}
 /* Add to calendar: pick Google, Outlook, or Apple/other (a 2-hour event file). Nothing is sent anywhere until you pick one. */
-const CAL_TZ="America/New_York",SUN_TZ=CAL_TZ;
 function calParts(x){const p=placeOf(x.pid),[hh,mm]=x.time.split(":").map(Number),end=x.end?(([eh,em])=>eh*60+em)(x.end.split(":").map(Number)):Math.min(hh*60+mm+120,23*60+59),two=n=>String(n).padStart(2,"0"),d=x.date.replace(/-/g,"");
   return{title:p.n+" (Free Afternoons trip)",where:p.n+", "+p.t+", Maine",details:(x.note?x.note+"\n\n":"")+siteURL()+"#trip="+x.id,
     s:d+"T"+two(hh)+two(mm)+"00",e:d+"T"+two(Math.floor(end/60))+two(end%60)+"00",
