@@ -11,9 +11,9 @@ const fs = require("fs"), path = require("path"), http = require("http"), crypto
 const ROOT = path.join(__dirname, "..");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const REGIONS = [
-  { key: "me", dir: "", area: "Maine", around: "around Maine", lang: "en" },
-  { key: "ab", dir: "reddeer/", area: "Central Alberta", around: "around central Alberta", lang: "en-CA" },
-  { key: "nj", dir: "nnj/", area: "North Jersey", around: "around North Jersey", lang: "en" },
+  { key: "me", dir: "", focus: [.5, .7], area: "Maine", around: "around Maine", lang: "en" },
+  { key: "ab", dir: "reddeer/", focus: [.21, 0], area: "Central Alberta", around: "around central Alberta", lang: "en-CA" },
+  { key: "nj", dir: "nnj/", focus: [.5, .3], area: "North Jersey", around: "around North Jersey", lang: "en" },
 ];
 const counts = r => [...fs.readFileSync(path.join(ROOT, r.dir, "index.html"), "utf8").matchAll(/class="nplaces">([^<]+)</g)].map(m => m[1]);
 const SCRIPT = `location.replace("../"+location.hash);`;
@@ -78,7 +78,8 @@ async function drawImages() {
 ${code[1]}
 (async()=>{await Promise.all(["800 60px Archivo","700 30px Archivo","500 24px Inter","600 18px Inter","800 40px 'FA Wordmark'","italic 700 40px 'FA Wordmark'"].map(f=>document.fonts.load(f)));
 const logo=await new Promise(res=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>res(null);i.src="/${r.dir}${r.dir ? "logo.jpg" : "logo.svg"}"});
-const c=await friendCardDraw({W:1200,H:630,square:true,name:"",area:${JSON.stringify(r.area)},region:"${r.key}",month:6,logo,places:${JSON.stringify(places)},free:${JSON.stringify(free)},host:"freeafternoons.org${r.dir ? "/" + r.dir.slice(0, -1) : ""}"});
+const ph=await new Promise(res=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>res(null);i.src="/${r.dir}${r.dir ? "hero.jpg" : "hero-maine.jpg"}"});
+const c=await friendCardDraw({photo:ph,focus:${JSON.stringify(r.focus)},W:1200,H:630,square:true,name:"",area:${JSON.stringify(r.area)},region:"${r.key}",month:6,logo,places:${JSON.stringify(places)},free:${JSON.stringify(free)},host:"freeafternoons.org${r.dir ? "/" + r.dir.slice(0, -1) : ""}"});
 c.toBlob(b=>fetch("/__save/${r.key}",{method:"POST",body:b}),"image/jpeg",.9)})();
 </script></body></html>`; };
   const want = new Set(REGIONS.map(r => r.key));
