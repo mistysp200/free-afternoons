@@ -72,7 +72,7 @@ rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span cla
 rep(`<h1>Plan your<br class="hbr"> <span class="hplace">Maine</span> adventures</h1>`, `<h1>Plan your<br class="hbr"> <span class="hplace">North Jersey</span> adventures</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Jersey town.`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
-  ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>. Logo: an American goldfinch, New Jersey's state bird, photographed by Courtney Celley for the U.S. Fish and Wildlife Service (<a href="https://commons.wikimedia.org/wiki/File:American_goldfinch_(48298666401).jpg" rel="noopener">public domain</a>).</p>`);
+  ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>.</p>`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
 rep(`Showing all of Maine.`, `Showing all of North Jersey.`);
 rep(`HOME.unset?"in Maine":`, `HOME.unset?"in North Jersey":`);
