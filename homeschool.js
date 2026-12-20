@@ -57,7 +57,7 @@ window.HSR = {
         "**Confirmation:** if you give an email address, you get an acknowledgment.",
         "**No assessment** is due with a first notice."], s: ["REQ"] },
     { h: "What to teach", p: ["At least 175 days a year, covering:"], ul: ["English and language arts", "Math", "Science", "Social studies", "Physical education", "Health education", "Library skills", "Fine arts", "Maine studies, in at least one grade from 6 to 12", "Computer proficiency, shown at one grade from 7 to 12"], s: ["REQ", "A"] },
-    { h: "Every year after", p: ["By **September 1**, send a letter saying you're continuing, with the result of one assessment from the year before. The school year runs July 1 to June 30.", "The five assessment choices:"], ol: [
+    { h: "Every year after", p: ["By **September 1**, send a letter saying you're continuing, with the result of **just one** assessment from the year before. You pick which one; you don't need to do more than one. The school year runs July 1 to June 30.", "**Choose any one** of these five:"], ol: [
         "A standardized achievement test, given through your school district or another way the commissioner approves.",
         "A test written by your local school officials, agreed on before you file.",
         "A review of progress by a person with a current Maine teacher's certificate.",

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8a1muwGkkjWbTN73ahY/yCUggOFizWmS4xvSrpLdaIE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tls2VHpXjdstscW4nCC5WcnHB6O2FtpvQVSvie0hd+I=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="1adbf2202d">
 <title>Free Afternoons</title>
@@ -1121,6 +1121,7 @@ body[data-page=homeschool]{padding-bottom:0}
 .rd .nums b{display:block;font:800 31px/1.05 Archivo,sans-serif;letter-spacing:-.03em;color:var(--sea2);overflow-wrap:anywhere}
 .rd .nums span{display:block;font-size:13px;line-height:1.4;color:var(--mute);margin-top:4px}
 .rd .art{display:block;width:100%;height:auto;margin:4px 0 12px;border-radius:12px}
+.rd .rdimg{margin:4px 0 12px}.rd .rdimg img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--soft)}.rd .rdimg figcaption{margin-top:5px;font-size:11.5px;line-height:1.35;color:var(--mute)}.rd .rdimg figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}.rdth img{width:100%;height:100%;object-fit:cover;display:block}
 .rd .now{display:flex;gap:8px;align-items:center;background:var(--buoyBg);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 12px}
 .rd .now i{width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 30%,transparent)}
 /* Phones: the photo is a cover (the header floats over it; title, location and day sit at its foot) and the tabs sit in a bar at the bottom, near thumbs. Each site's photo and colors say which one you're on. */
@@ -1667,7 +1668,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <script src="eats.js?v=f4ddd34575"></script>
 <script src="events.js?v=ad3eece650"></script>
 <script src="towns.js?v=cb69dd2523"></script>
-<script src="homeschool.js?v=d702c67fc2"></script>
+<script src="homeschool.js?v=c9744b190e"></script>
 <script src="reading.js?v=c1caf85bc5"></script>
 <script>
 {
@@ -4459,7 +4460,10 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     if(k==="bird")m=`<g fill="none" stroke="#1f3340" stroke-width="2.4" stroke-linecap="round"><path d="M90 40q8-8 14 0q6-8 14 0"/><path d="M150 26q7-7 12 0q5-7 12 0"/><path d="M200 50q9-9 16 0q7-9 16 0"/><path d="M120 62q6-6 10 0q4-6 10 0"/></g><path d="M0 110V92q160-14 320 0v18z" fill="#4b7f63"/>`;
     if(k==="flower")m=`<path d="M0 110V78q160-22 320 0v32z" fill="#4f8a4a"/><g><circle cx="60" cy="86" r="6" fill="#d8508a"/><circle cx="110" cy="94" r="5" fill="#f2c14a"/><circle cx="170" cy="84" r="6" fill="#e86b8f"/><circle cx="230" cy="96" r="5" fill="#f7e9f0"/><circle cx="280" cy="86" r="6" fill="#d8508a"/></g>`;
     return `<svg class="art" viewBox="0 0 320 110" aria-hidden="true"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset=".62" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient></defs><rect width="320" height="110" fill="url(#${g})"/>${m}</svg>`};
-  const piece=(r,i)=>{let o=`<article class="rd"><span class="kk">${esc(r.k)}</span><h3>${esc(r.t)}</h3>`+art(r.art,i);
+  /* a real photograph (open license, credited) when the piece has one, else the small drawn scene */
+  const pic=(r,i)=>{const m=r.img;if(!m)return art(r.art,i);const pd=/^public domain|^cc0|^pd/i.test(m.l);
+    return `<figure class="rdimg"><img src="${esc(m.f)}" alt="${esc(m.a||"")}" loading="lazy" decoding="async" style="object-position:${Math.round((m.x==null?.5:m.x)*100)}% ${Math.round((m.y==null?.5:m.y)*100)}%"><figcaption>Photo: ${esc(m.c)}${pd?", public domain":" · <a href=\""+esc(m.lu||m.p)+"\" target=\"_blank\" rel=\"noopener\">"+esc(m.l)+"</a>"} · <a href="${esc(m.p)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`};
+  const piece=(r,i)=>{let o=`<article class="rd"><span class="kk">${esc(r.k)}</span><h3>${esc(r.t)}</h3>`+pic(r,i);
     if(r.now&&inM(r.m))o+=`<p class="now"><i></i>${esc(r.now)}</p>`;
     if(r.b)o+=r.b.map(p=>`<p>${esc(p)}</p>`).join("");
     if(r.li)o+=`<ol>${r.li.map((x,j)=>`<li><i>${j+1}</i><div><strong>${esc(x[0])}</strong>${/^[,;.:]/.test(x[1])?"":" "}${esc(x[1])}${pl(x[2])?"<br>"+pl(x[2]):""}</div></li>`).join("")}</ol>`;
@@ -4471,8 +4475,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   L.innerHTML=pick.map(piece).join("");C.hidden=false;
   /* phones: the same pieces first, then the rest of the list in the same 3-day turn, dropped into the place list (cardsHTML) */
   {const rest=R.items.filter(r=>!pick.includes(r)&&(!r.m||inM(r.m))),k0=rest.length?P%rest.length:0,seq=pick.concat(rest.slice(k0),rest.slice(0,k0));
-    const th=(r,k)=>r.art?art(r.art,200+k).replace('viewBox="0 0 320 110"','viewBox="90 0 140 110" preserveAspectRatio="xMidYMid slice"'):`<svg class="cpic" viewBox="0 0 24 24" aria-hidden="true">${ICN[r.nums?"math":r.li?"group":"lit"]}</svg>`;
-    RDIN=k=>{const i=k%seq.length,r=seq[i];return `<button type="button" class="rdin" data-rdk="${i}"><span class="rdth${r.art?"":" rdic"}">${th(r,k)}</span><span class="rdtt"><small>${esc(R.title)}</small><b>${esc(r.t)}</b></span><span class="rdgo" aria-hidden="true">›</span></button>`};
+    const th=(r,k)=>r.img?`<img src="${esc(r.img.f)}" alt="" loading="lazy" style="object-position:${Math.round((r.img.x==null?.5:r.img.x)*100)}% ${Math.round((r.img.y==null?.5:r.img.y)*100)}%">`:r.art?art(r.art,200+k).replace('viewBox="0 0 320 110"','viewBox="90 0 140 110" preserveAspectRatio="xMidYMid slice"'):`<svg class="cpic" viewBox="0 0 24 24" aria-hidden="true">${ICN[r.nums?"math":r.li?"group":"lit"]}</svg>`;
+    RDIN=k=>{const i=k%seq.length,r=seq[i];return `<button type="button" class="rdin" data-rdk="${i}"><span class="rdth${r.art||r.img?"":" rdic"}">${th(r,k)}</span><span class="rdtt"><small>${esc(R.title)}</small><b>${esc(r.t)}</b></span><span class="rdgo" aria-hidden="true">›</span></button>`};
     const D=$("#rdDlg");if(D){
       document.addEventListener("click",e=>{const b=e.target.closest(".rdin[data-rdk]");if(!b)return;const r=seq[+b.dataset.rdk];
         $("#rdBody").innerHTML=`<div class="rdbar"><span class="rdk">${esc(R.title)}</span></div>`+piece(r,300);D.showModal()});
