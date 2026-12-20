@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yyRCx61I9efFV+BZZSWFrpwETm9EXw8ayy7CN6KWb48=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-L/Nq9C9qgNYbf6gObvPqfNKvSVt/PdH1Vj8Nm0ZXl+g=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2f653eb7e0">
 <title>Home Education Resources · Free Afternoons · Central Alberta</title>
@@ -1061,7 +1061,7 @@ body.giftopen{overflow:hidden}
 .hsev .evd{display:flex;flex-direction:column;align-items:center;line-height:1.15;font-size:13px;color:var(--mute)}.hsev .evd b{color:var(--ink);font-size:14px}
 .hsev small{display:block;color:var(--mute);font-size:13.5px}
 .hsgo{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-.hsres dt{font-weight:700;margin-top:10px}.hsres dd{margin:2px 0 0}
+.hsrl dt{font-weight:700;margin-top:10px}.hsrl dd{margin:2px 0 0}
 @media(max-width:600px){.hspage .hstabs{margin:0 -14px;padding:0 6px;gap:0}.hstabs button{padding:10px 6px 9px;font-size:14px}.hspage #hsp{padding-top:14px}.hssteps{gap:4px}#hsp .hssteps li{font-size:13px;padding:8px 4px}.hssteps .ar{font-size:14px}}
 /* the Homeschool Resources page itself (homeschool.html on each site): the normal header and footer, the page in the middle, the planner hidden */
 body[data-page=homeschool] .hero,body[data-page=homeschool] nav.tabs,body[data-page=homeschool] .cols,body[data-page=homeschool] #hsBtn,body[data-page=homeschool] .hspill{display:none!important}
@@ -4531,7 +4531,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
       return`<p class="lead">${fmt(H.resLead)}</p><h3>On Free Afternoons</h3><div class="hsgo"><button type="button" class="btn pri" data-hsgo="places">See ${n} places with ${HW} programs</button><button type="button" class="btn" data-hsgo="events">See ${HW} events</button></div>`
         +(ev.length?`<h3>Coming up</h3>`+ev.slice(0,6).map(({e,d})=>`<div class="hsev"><span class="evd"><b>${DOWS[d.getDay()]}</b>${esc(MN[d.getMonth()])} ${d.getDate()}</span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),btn(e.p),esc(e.p.t),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></div>`).join(""):"")
         +(libs.length?`<h3 id="hs-resources-meetups">Library ${HW} meetups</h3><ul>${libs.map(e=>`<li>${btn(e.p)} (${esc(e.p.t)}): ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).toLowerCase()):""}</li>`).join("")}</ul>`:"")
-        +H.res.map((r,i)=>`<h3 id="hs-resources-${i+1}">${esc(r.h)}</h3><dl class="hsres">${r.items.map(([b,t,s])=>`<dt>${fmt(b)}</dt><dd>${fmt(t)}${src(s)}</dd>`).join("")}</dl>`).join("")}};
+        +H.res.map((r,i)=>`<h3 id="hs-resources-${i+1}">${esc(r.h)}</h3><dl class="hsrl">${r.items.map(([b,t,s])=>`<dt>${fmt(b)}</dt><dd>${fmt(t)}${src(s)}</dd>`).join("")}</dl>`).join("")}};
   const hh=()=>document.documentElement.style.setProperty("--hh",(($(".top")||{}).offsetHeight||56)+"px");hh();addEventListener("resize",hh);
   const hash=(t,k)=>{const want=t==="start"&&!k?"":"#"+t+(k?":"+k:"");if(location.hash!==want)history.replaceState(null,"",location.pathname+location.search+want)};
   /* a tab change brings the top of the tab's text back under the sticky tab row (only when the reader has scrolled past it) */
