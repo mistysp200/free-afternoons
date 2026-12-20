@@ -20,6 +20,10 @@ The owner, Dec 18: places with their own story (example: Coffin Pond's ice-cutti
 4. Rotation already cycles through `dy` (every two weeks per tools/did-you-know.md). With 4-6 facts a place now, check that the cycle period still makes sense (Ryan wants them rotated; a shorter cycle may suit better, ask him).
 5. Spot-check about 10 facts against their sources before publishing.
 
+## Generic facts to take off (rule from Dec 20)
+New rule: only facts from each place's own official pages, about that place; a place with nothing good gets no fact. From Alberta batch 3 on, researchers mark such places action "clear" (facts []); add-facts.js skips empty entries, so clear those by hand (set dy to []).
+For places researched earlier, `me-generic-left.json` and `nj-generic-left.json` list places where nothing of their own was found and the old fact was kept (Maine 260, North Jersey 98). These are candidates: some may already be among the 118 stray facts removed from the live sites on Dec 20, and a few "none" entries kept a fact that was already about the place. Clear only those whose live fact is still a subject-bank fact.
+
 ## Applying with tools/add-facts.js
 Main now has tools/add-facts.js, which reads these harvest files as they are (`node tools/add-facts.js . tools/research-facts-harvest-2026-12-18/me-facts.json --dry`, then without --dry, then `node tools/check.js`). It skips keep entries, refuses repeats across all three sites, and lists places whose live dy changed since research for a hand merge.
 
