@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wyeOVY80y17dk8oyapX3KLSNXM7cwzOdpurWnGLT1gA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VIqbQ4ptgOrHRPCP1xZeULhBdk+qpnFVz+iZVI4/pm8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="36dd5d6cc6">
 <title>Free Afternoons · Central Alberta</title>
@@ -2153,7 +2153,8 @@ function passes(p,st,wide){
   if(F.prac.length&&!F.prac.every(k=>p.fl.includes(k)))return false;
   if(inXC())return true; /* programs run by season, so the day and hours don't apply */
   if(st.k==="closed"&&!F.q&&!wide&&!F.showClosed)return false;
-  if(st.k==="season"&&!F.showSeason&&!F.q)return false;
+  /* a garden or farm that is out of season but has a light show running still belongs under Holiday lights */
+  if(st.k==="season"&&!F.showSeason&&!F.q&&!(F.lt&&LTON&&LTP.has(p.n)))return false;
   if((st.k==="check"||st.k==="likely")&&!F.incCheck)return false;
   return true}
 
