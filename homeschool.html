@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tls2VHpXjdstscW4nCC5WcnHB6O2FtpvQVSvie0hd+I=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-jOVGRmJvY0L/Eyp/+RcpLMOOrfZe7owu3VFOFE/ueCk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="1adbf2202d">
+<meta name="fa-data" content="064b11166a">
 <title>Homeschool Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -485,6 +485,7 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--mute)}
 .tag.tp{color:var(--sea2);background:color-mix(in srgb,var(--sea2) 10%,transparent)}
 .tag.hs{color:var(--buoy);background:var(--buoyBg)}
+.tag.cm{color:light-dark(#7a4a00,#f0c27a);background:light-dark(#fff1d9,#35260f)}.cmps li{margin:5px 0}.cmps .cmw{color:var(--mute);font-size:.9em}
 .tag.pyo{color:light-dark(#8a3b12,#f3b48c);background:light-dark(#fdeee2,#3a2417)}
 .wbtn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;cursor:pointer;color:var(--mute);white-space:nowrap;min-height:30px}
 @media(hover:hover){.wbtn:hover{border-color:var(--buoy);color:var(--buoy)}}
@@ -1665,7 +1666,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=25fa419025"></script>
+<script src="places.js?v=bf28c2a1a2"></script>
 <script src="eats.js?v=f4ddd34575"></script>
 <script src="events.js?v=ad3eece650"></script>
 <script src="towns.js?v=cb69dd2523"></script>
@@ -1705,6 +1706,8 @@ const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.3;
 const fmtMin=m=>m<60?m+" min":Math.floor(m/60)+" hr"+(m%60?" "+m%60+" min":"");
 const fmtTT=x=>fmtT(x.time)+(x.end?"–"+fmtT(x.end):"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
+/* summer camps (p.cm): [[name,ages,when,cost,url,until],…]; a camp row drops the day after its optional until date */
+{const T=ymd(new Date());PLACES.forEach(p=>{if(p.cm){p.cm=p.cm.filter(c=>!c[5]||T<=c[5]);if(!p.cm.length)delete p.cm}})}
 /* dated text that lapses by itself (p.xt): [[until,field,find,replacement?],…]. After "until" (a date, shown through that day) the exact text "find" in that field is swapped for the replacement, or dropped. Use it for holiday hours, "next session Dec 18" and the like */
 {const T=ymd(new Date());PLACES.forEach(p=>{if(!p.xt)return;for(const[u,k,f,r]of p.xt)if(T>u&&typeof p[k]==="string"&&p[k].includes(f))p[k]=p[k].replace(f,r||"").replace(/\s+([.,;:])/g,"$1").replace(/\s{2,}/g," ").trim()})}
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
@@ -2047,7 +2050,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const cropWords=n=>[n,/apple/i.test(n)?"apple picking":"",/pumpkin/i.test(n)?"pumpkin patch":"",/berr/i.test(n)?"berries berry picking":""].join(" ");
   const facts=p=>[p.kc===0&&p.ac===0?"#free":"",p.s==="in"||p.s==="both"?"#in":"",p.s==="out"||p.s==="both"?"#out":"",(p.fl||[]).includes("dogs")?"#dog":"",(p.fl||[]).includes("playground")?"#pg":""].filter(Boolean);
   /* name, town, description, kind of place, other labels (and facts, kept with the description) */
-  const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,...(p.sp||[]).map(x=>x[1]),p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0]),...(p.cr||[]).map(c=>cropWords(c[0]))].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
+  const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,...(p.sp||[]).map(x=>x[1]),p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0]),...(p.cm||[]).map(c=>c[0]+" summer camp day camp"),...(p.cr||[]).map(c=>cropWords(c[0]))].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
   const eventF=(e,TOP)=>[e.n+" "+e.at,e.p?e.p.t:"",[e.ed,e.ct].filter(Boolean).join(" "),e.p?KIND[e.p.ty]||"":"",e.p?labels(e.p,TOP):"",e.p?facts(e.p):[]];
   const W=[4,3,2,2,1],IX=new WeakMap(),VX=new WeakMap();
   const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&v[0].has("~"+PGG))v[0].add("#pg");v.nm=fold(a[0]);IX.set(x,v)}return v};
@@ -2411,7 +2414,7 @@ const costLbl=p=>p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids
 function cardHTML({p,st}){
   const cost=costLbl(p);
   const hs=p.fl.includes("hsprog"),wantT=(p.cs||[]).filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>F.topics.includes(t)),p.tp.filter(t=>!F.topics.includes(t)));
-  const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+pyoTag(p)+wantT.slice(0,hs||p.fl.includes("pyo")?1:2).map(t=>`<span class="tag tp">${esc(TOPN[t])}</span>`).join("");
+  const tags=(hs?`<span class="tag hs">Homeschool programs</span>`:"")+(p.cm&&p.cm.length?`<span class="tag cm">Summer camps</span>`:"")+pyoTag(p)+wantT.slice(0,hs||p.fl.includes("pyo")?1:2).map(t=>`<span class="tag tp">${esc(TOPN[t])}</span>`).join("");
   const trips=upTrips().filter(x=>x.pid===p.id&&inView(x));
   const days=groupTrips(trips).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time)).slice(0,1),shown=new Set(days.flat()),more=trips.length-shown.size,mineMore=trips.some(t=>!shown.has(t)&&t.going.includes("You"));
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
@@ -2660,7 +2663,7 @@ function detHTML(p){
   const why=`<div class="w why">${RLNK.html(lk(p.ed,p.id),p,"ed")}</div>${p.tip?`<div class="w"><b>Local tip</b>${RLNK.html(lk(p.tip,p.id),p,"tip")}</div>`:""}${dy}`;
   const plan=`${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lkMore(p.hs,p,"hs")}${p.m&&p.m!=="all"?`<span class="sea">${monHTML(p.m)}</span>`:""}</div>
-  <div><b>Cost</b>${lkMore(p.ct,p,"ct")}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${lendsHTML(p)}
+  <div><b>Cost</b>${lkMore(p.ct,p,"ct")}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${p.cm&&p.cm.length?`<div class="w res cmps"><b>Summer camps</b><ul>${p.cm.map(c=>`<li>${/^https:\/\//.test(c[4]||"")?`<a href="${esc(c[4])}" target="_blank" rel="noopener">${esc(c[0])}</a>`:esc(c[0])}${[c[1],c[2],c[3]].filter(Boolean).length?` <span class="cmw">· ${[c[1],c[2],c[3]].filter(Boolean).map(esc).join(" · ")}</span>`:""}</li>`).join("")}</ul></div>`:""}${lendsHTML(p)}
   ${p.hu&&p.hu.length?`<div class="w hu"><b>Heads up</b>${lk(p.hu.join(" · "),p.id)}</div>`:""}
   ${p.fl.includes("pyo")?`<div class="w pyo"><b>Pick your own</b>${p.cr&&p.cr.length?p.cr.map(x=>`<div class="crop"><span>${esc(x[0])}</span>${monHTML(x[1])}<small>${esc(monSpan(x[1]))}</small></div>`).join("")+"Usual times; ripe dates shift with the weather, so check the farm's picking updates before you go.":"Check the farm's picking updates before you go."}</div>`:""}
   ${p.hsp?`<div class="w hsp"><b>Homeschool programs</b>${RLNK.html(lk(p.hsp,p.id),p,"hsp")}</div>`:""}${(p.sp||[]).map(x=>`<div class="w hsp"><b>${x[0]==="math"?"Math and STEM":"Health"}</b>${lk(x[1],p.id)}${/^https:\/\//.test(x[2]||"")?` <a class="dsrc" href="${esc(x[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`).join("")}${evHere(p)}${trips}`;
