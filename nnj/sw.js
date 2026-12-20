@@ -48,7 +48,7 @@ self.addEventListener("push", e => {
   e.waitUntil(self.registration.showNotification(d.title || "Free Afternoons", {
     body: d.body || "",
     icon: base + "icon-192.png",
-    badge: base + "icon-192.png",
+    badge: "/icon-mono.png",
     tag: d.tag || undefined,
     data: { hash: d.hash || "" }
   }));

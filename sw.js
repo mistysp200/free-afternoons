@@ -22,7 +22,7 @@ self.addEventListener("fetch", e => {
   if (own) {
     if (!url.pathname.startsWith(PATH) && !url.pathname.startsWith("/fonts/")) return; /* the shared wordmark font */
     /* the Maine worker leaves the other regions' pages to their own workers */
-    if (PATH === "/" && /^\/(reddeer|nnj)\//.test(url.pathname)) return;
+    if (PATH === "/" && /^\/(reddeer|nnj|nh)\//.test(url.pathname)) return;
   } else if (!LIBS.some(p => req.url.startsWith(p))) return; /* weather, tides, maps and accounts always go live */
   const nav = req.mode === "navigate";
   /* the main page is saved once, whatever its address (?n=…, index.html) */
@@ -48,7 +48,7 @@ self.addEventListener("push", e => {
   e.waitUntil(self.registration.showNotification(d.title || "Free Afternoons", {
     body: d.body || "",
     icon: base + "icon-192.png",
-    badge: base + "icon-192.png",
+    badge: "/icon-mono.png",
     tag: d.tag || undefined,
     data: { hash: d.hash || "" }
   }));
@@ -60,7 +60,7 @@ self.addEventListener("notificationclick", e => {
   const url = self.registration.scope + hash;
   e.waitUntil((async () => {
     const wins = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
-    const sc = self.registration.scope, w = wins.find(c => c.url.startsWith(sc) && (sc.endsWith("/reddeer/") || sc.endsWith("/nnj/") || !c.url.includes("/reddeer/") && !c.url.includes("/nnj/")));
+    const sc = self.registration.scope, other = /\/(reddeer|nnj|nh)\//, w = wins.find(c => c.url.startsWith(sc) && (other.test(new URL(sc).pathname) || !other.test(new URL(c.url).pathname)));
     if (w) { await w.focus(); if (hash) w.postMessage({ hash }); return; }
     await self.clients.openWindow(url);
   })());

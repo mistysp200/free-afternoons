@@ -8,3 +8,15 @@ AGENDA.md
 research/
 # private database SQL; never public
 supabase/
+# Android app: the signing key and its passwords never go in the repo; build output stays local
+android/signing/
+android/release/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/**/*.keystore
+android/**/*.jks
+android/**/*.aab
+android/**/*.apk
+android/**/*.idsig

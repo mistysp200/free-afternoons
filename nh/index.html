@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j8hqtKJRHQMr2Gx9KlK4p40848hgVjtVfp+4BGRBXT0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Y/R7j7NGi/zHC5aWVikaYvgIIxmG4OLVMnrZjrEwHYw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="b68ff715a5">
 <title>Free Afternoons · New Hampshire</title>
@@ -1130,7 +1130,7 @@ body[data-page=homeschool]{padding-bottom:0}
  body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
  .top{transition:background-color .25s,border-color .25s}
  body.ontop .top{background:transparent;border-bottom-color:transparent}
- .lbar[hidden]+.hero{margin-top:calc(-1*var(--toph,56px))}
+ .lbar[hidden]+.xbar[hidden]+.hero{margin-top:calc(-1*var(--toph,56px))}
  .hero{position:relative;min-height:max(440px,72svh);display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;padding:calc(var(--toph,56px) + 18px) 20px 30px}
  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,rgba(0,0,0,.38) 0,rgba(0,0,0,0) calc(var(--toph,56px) + 36px),rgba(0,0,0,0) 34%,rgba(0,0,0,.42) 70%,rgba(0,0,0,.62) 100%)}
  .hin{position:relative;width:100%;margin:0}
@@ -2472,6 +2472,8 @@ const VAPID="BFpGPio5EVQm_hcYQVmyEjUrYZGWgbmGaqrqErRojC1jkuWwOR62IFkJGTl-DDLJacr
 const PUSHOK="serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
 let PUSHST="unsupported";   /* on, off, blocked, ios (needs the home-screen app first), unsupported */
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{});/* sw.js also keeps an offline copy */
+/* in the Android app (start.html, or opened from the app), remember this region so the app opens here next time */
+try{if(document.referrer.startsWith("android-app://"))sessionStorage.setItem("faApp","1");if(sessionStorage.getItem("faApp")||installed())localStorage.setItem("faSite",location.pathname.replace(/[^/]*$/,""))}catch(_){}
 if("serviceWorker" in navigator)navigator.serviceWorker.addEventListener("message",e=>{const h=e.data&&e.data.hash;if(!h)return;if(location.hash===h)window.dispatchEvent(new HashChangeEvent("hashchange"));else location.hash=h});
 const pushSub=async()=>{const reg=await navigator.serviceWorker.getRegistration();return reg?reg.pushManager.getSubscription():null};
 async function refreshPush(){

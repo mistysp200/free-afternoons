@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f5c3f">
+<title>Free Afternoons</title>
+<style>html{background:#f8eaad}</style>
+<!-- The Android app opens here: it goes straight on to the region the family last used in the app
+     (each region page records itself as "faSite" while in the app), or to Maine, whose menu has the rest. -->
+<script>
+(function () {
+  var to = "/";
+  try {
+    sessionStorage.setItem("faApp", "1");
+    var s = localStorage.getItem("faSite");
+    if (s && /^\/[a-z]{2,12}\/$/.test(s)) to = s;
+  } catch (e) {}
+  location.replace(to + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/"></noscript>
+</head>
+<body></body>
+</html>
