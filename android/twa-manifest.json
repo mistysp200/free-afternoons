@@ -1,0 +1,51 @@
+{
+  "packageId": "org.freeafternoons.app",
+  "host": "freeafternoons.org",
+  "name": "Free Afternoons",
+  "launcherName": "Free Afternoons",
+  "display": "standalone",
+  "themeColor": "#0F5C3F",
+  "themeColorDark": "#0B4330",
+  "navigationColor": "#0F5C3F",
+  "navigationColorDark": "#0B4330",
+  "navigationDividerColor": "#0F5C3F",
+  "navigationDividerColorDark": "#0B4330",
+  "backgroundColor": "#F8EAAD",
+  "enableNotifications": true,
+  "startUrl": "/start.html",
+  "iconUrl": "https://freeafternoons.org/icon-512.png",
+  "maskableIconUrl": "https://freeafternoons.org/icon-maskable.png",
+  "monochromeIconUrl": "https://freeafternoons.org/icon-mono.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./signing/free-afternoons-upload.keystore",
+    "alias": "upload"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {"name": "Maine", "shortName": "Maine", "url": "https://freeafternoons.org/", "chosenIconUrl": "https://freeafternoons.org/icon-192.png"},
+    {"name": "Central Alberta", "shortName": "Alberta", "url": "https://freeafternoons.org/reddeer/", "chosenIconUrl": "https://freeafternoons.org/reddeer/icon-192.png"},
+    {"name": "North Jersey", "shortName": "North Jersey", "url": "https://freeafternoons.org/nnj/", "chosenIconUrl": "https://freeafternoons.org/nnj/icon-192.png"},
+    {"name": "New Hampshire", "shortName": "New Hampshire", "url": "https://freeafternoons.org/nh/", "chosenIconUrl": "https://freeafternoons.org/nh/icon-192.png"}
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://freeafternoons.org/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {"enabled": true}
+  },
+  "alphaDependencies": {"enabled": false},
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://freeafternoons.org/",
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "appVersion": "1.0.0"
+}
