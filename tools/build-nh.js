@@ -52,8 +52,8 @@ repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 /* Alberta and New Hampshire: a quiet email line at the bottom of About (no Contact-us footer link) */
 rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
 
-/* no banner photo yet: a granite-slate gradient stands in (put hero.jpg in nh/ and switch this to url(hero.jpg) center 70%/cover) */
-rep(`url(hero-maine.jpg) center 70%/cover`, `linear-gradient(165deg,var(--sea2),var(--sea) 70%)`);
+/* hero: White Mountains ridges from a summit, Sept 2026 (hero.jpg, 2400x1200, the owner's own photo, cropped to leave out the hikers) */
+rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 55%/cover`);
 /* Granite slate, light and dark (New Hampshire is the Granite State) */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#f8f9f9,#0e1418);--ink:light-dark(#1b2a33,#e8eef2);--mute:light-dark(#566670,#a6b4bd);--line:light-dark(#dfe4e6,#33434d);--soft:light-dark(#eef1f2,#141d23);--card:light-dark(#ffffff,#111a20);--sea:light-dark(#34526b,#223646);--sea2:light-dark(#3f6a8c,#a9cbe6);--spruce:var(--sea2);--buoy:var(--sea2);--buoyBg:light-dark(#e6eef4,#16262f);--gold:light-dark(#3f6a8c,#46708f);--onGold:#fff;--mapb:var(--gold);--onMap:#fff;--hlB:#cfe3f3;--cntc:var(--gold)}`);
 
@@ -81,8 +81,6 @@ rep(`subject:"Free Afternoons suggestion: "`, `subject:"Free Afternoons (New Ham
 
 /* example searches in the search box: only ones this region's data supports (no tide pools) */
 rep(`const QEX=["sledding:12-3","ice skating:12-3","cross country skiing:12-3","snowshoeing:12-3","Christmas trees:11-12","maple sugaring:3-4","waterfalls:4-11","bird watching:4-10","hiking:4-11","disc golf:4-11","sea kayaking:5-9","boat tours:5-10","tide pools:6-9","splash pads:6-8","beaches:6-9","pick your own:6-10","blueberries:7-8","apple picking:9-10","pumpkins:9-10","corn maze:9-10","lighthouses","planetarium","farm animals","trains","museums","story time"];`, `const QEX=["sledding:12-3","ice skating:12-3","cross country skiing:12-3","snowshoeing:12-3","snow tubing:12-3","Christmas trees:11-12","maple sugaring:3-4","waterfalls:4-11","hiking:4-11","bird watching:4-10","kayaking:5-9","boat tours:5-10","splash pads:6-8","beaches:6-9","pick your own:6-10","apple picking:9-10","pumpkins:9-10","corn maze:9-10","fire tower","covered bridge","museums","zoo","fossils","story time"];`);
-/* no banner photo yet, so no photo credit */
-rep(`  <span class="phcred by">Photo: Ryan Knaus</span>\n`, "");
 /* banner treatment: kept, with the band behind the headline in navy instead of Maine's green */
 rep(`rgba(10,26,20,`, `rgba(10,20,44,`, 8);
 rep(`Maine's banner photo (Cathedral Trail) has bright clouds behind the headline`, `The banner has bright clouds behind the headline`);
