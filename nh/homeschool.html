@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Y/R7j7NGi/zHC5aWVikaYvgIIxmG4OLVMnrZjrEwHYw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wOZpIu1JLVdl81z8qN9hqhv5Hiva8Diyu0ExgrjQJwE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="b68ff715a5">
 <title>Homeschool Resources · Free Afternoons · New Hampshire</title>
@@ -577,7 +577,8 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .go .av{width:26px;height:26px;font-size:11px;margin-right:-10px;border:2px solid var(--soft)}
 .go .cnt{margin-left:12px;font-size:13px;color:var(--mute)}
 .pempty{font-size:14px;color:var(--mute);margin:6px 0}
-.inst{display:none}body.caninst .inst{display:inline}body.caninst p.inst{display:block}.instl{padding-left:20px;line-height:1.7}
+.inst{display:none}
+body.inapp .kofi{display:none}/* Google Play: no tip links inside the Android app */body.caninst .inst{display:inline}body.caninst p.inst{display:block}.instl{padding-left:20px;line-height:1.7}
 .tvsw{display:flex;gap:2px;width:max-content;margin:0 0 12px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
 .tvsw[hidden]{display:none}
 .tvsw button{border:0;background:transparent;color:var(--mute);font:600 13px Inter,sans-serif;padding:5px 12px;border-radius:999px;cursor:pointer}
@@ -1536,7 +1537,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <h3 style="font-size:22px" id="aboutTitle">About Free Afternoons</h3>
     <p>Free Afternoons was made as a gift, a simple way for families to find new places and explore New Hampshire with friends, without digging through Facebook and Yelp to get there.</p>
     <p>Free Afternoons doesn't cost anything to use. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
-    <p class="note"><a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></p>
+    <p class="note kofi"><a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></p>
     <p class="note">We check listings against each place's own website and mark any we're still confirming. Hours and prices change, so check before you go. Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
     <p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>
     <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">Get in touch</button><button class="btn pri" value="ok">Close</button></div>
@@ -2473,8 +2474,8 @@ const VAPID="BFpGPio5EVQm_hcYQVmyEjUrYZGWgbmGaqrqErRojC1jkuWwOR62IFkJGTl-DDLJacr
 const PUSHOK="serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
 let PUSHST="unsupported";   /* on, off, blocked, ios (needs the home-screen app first), unsupported */
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{});/* sw.js also keeps an offline copy */
-/* in the Android app (start.html, or opened from the app), remember this region so the app opens here next time */
-try{if(document.referrer.startsWith("android-app://"))sessionStorage.setItem("faApp","1");if(sessionStorage.getItem("faApp")||installed())localStorage.setItem("faSite",location.pathname.replace(/[^/]*$/,""))}catch(_){}
+/* in the Android app (start.html, or opened from the app): remember this region so the app opens here next time, and hide the Ko-fi link (Play policy) */
+try{if(document.referrer.startsWith("android-app://"))sessionStorage.setItem("faApp","1");if(sessionStorage.getItem("faApp"))document.body.classList.add("inapp");if(sessionStorage.getItem("faApp")||installed())localStorage.setItem("faSite",location.pathname.replace(/[^/]*$/,""))}catch(_){}
 if("serviceWorker" in navigator)navigator.serviceWorker.addEventListener("message",e=>{const h=e.data&&e.data.hash;if(!h)return;if(location.hash===h)window.dispatchEvent(new HashChangeEvent("hashchange"));else location.hash=h});
 const pushSub=async()=>{const reg=await navigator.serviceWorker.getRegistration();return reg?reg.pushManager.getSubscription():null};
 async function refreshPush(){
@@ -4427,7 +4428,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a>${window.HSR?` · <a href="homeschool" data-hsopen="start">${esc(window.HSR.title[0]+window.HSR.title.slice(1).toLowerCase())}</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a>${window.HSR?` · <a href="homeschool" data-hsopen="start">${esc(window.HSR.title[0]+window.HSR.title.slice(1).toLowerCase())}</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a><span class="kofi"> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></span><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* ---------- Regional reading column ("Know your <region>"), words and sources from reading.js (READ = {title, items}).
    Desktop only (1000px and up), on Places, under the trips panel. Four pieces at a time, one of each kind where the region has

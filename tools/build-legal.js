@@ -173,7 +173,7 @@ ${acct ? `
   <li><b>Backups.</b> The database doesn't keep backup copies today. If that changes, backups will be kept for no more than 7 days, so anything you delete is gone from them within a week.</li>
 </ul>
 
-<h2>Your choices</h2>
+<h2 id="choices">Your choices</h2>
 <ul>
   <li>Change your family name, turn Find friends by name on or off, or make a new friend link, in Account.</li>
   <li>Delete your own chat messages, messages to friends and tips, or leave a trip, at any time.</li>
