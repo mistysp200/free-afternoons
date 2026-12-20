@@ -20,6 +20,8 @@ try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" 
 catch (e) { fail("build-nnj failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
 catch (e) { fail("stamp-assets failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inherit" }); ok("Homeschool Resources pages built"); }
+catch (e) { fail("build-hspage failed (see above)"); }
 
 /* Place order: a place's id is its position in the list ("p"+index), and saved trips, tips, stars and drive times hang on it.
    tools/place-order.json holds every place's name by position. Appending is fine (the file grows); anything that moves,
