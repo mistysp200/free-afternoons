@@ -27,10 +27,10 @@ For places researched earlier, `me-generic-left.json` and `nj-generic-left.json`
 ## Applying with tools/add-facts.js
 Main now has tools/add-facts.js, which reads these harvest files as they are (`node tools/add-facts.js . tools/research-facts-harvest-2026-12-18/me-facts.json --dry`, then without --dry, then `node tools/check.js`). It skips keep entries, refuses repeats across all three sites, and lists places whose live dy changed since research for a hand merge.
 
-## Status (Dec 19, 7:20 PM)
+## Status (Dec 19, 8:45 PM)
 - Maine: done. 1,513 places have new facts (1,449 replace, 64 add), 5,439 facts.
-- North Jersey: batches 1-15 run. Places cut off by the cap are in queue/nj-requeue.json; batches 16-19 still to run (queue/nj-16..19.json).
-- Alberta (24 batches, 586 places): not started (queue/ab-*.json). Canadian spelling.
+- North Jersey: done. 339 places have new facts (304 replace, 35 add), 1,255 facts.
+- Alberta: batches 1-6 run. Places cut off by the cap are in queue/ab-requeue.json; batches 7-24 still to run (queue/ab-07..24.json). Canadian spelling.
 
 ## Resuming (a cloud research session)
 1. Read RESEARCH-BRIEF.md (the researcher brief) and tools/did-you-know.md.
@@ -42,3 +42,4 @@ Main now has tools/add-facts.js, which reads these harvest files as they are (`n
 - Children's Museum of Aroostook County (Maine, listed in Caribou): a Bangor Daily News article from Oct 2024 places the museum in Presque Isle, at the Aroostook Centre Mall. Check the town, address and pin on the museum's own site before applying its facts. Its entry in me-facts.json has action "hold" (add-facts.js skips it); set it back to held_action once the town is confirmed.
 - Coastal Children's Museum (Maine): its own site says it is temporarily closed (seen Dec 19). Check its listing status.
 - Essex Park (North Jersey): the researcher tied the arena to the park only through the township page. Check that link before applying.
+- Sandy Point (Alberta): its facts come from a local newspaper (Rimbey Review), not an official page. Under the own-official-pages rule, check or drop them.

@@ -7,6 +7,7 @@
   "add": 64,
   "keep": 307,
   "hold": 1,
+  "clear": 0,
   "new_facts": 5439
  },
  "nj": {
@@ -17,16 +18,18 @@
   "add": 35,
   "keep": 129,
   "hold": 0,
+  "clear": 0,
   "new_facts": 1255
  },
  "ab": {
-  "batches_done": 2,
+  "batches_done": 6,
   "batches_total": 24,
-  "places": 50,
-  "replace": 9,
-  "add": 39,
-  "keep": 2,
+  "places": 150,
+  "replace": 40,
+  "add": 51,
+  "keep": 48,
   "hold": 0,
-  "new_facts": 174
+  "clear": 11,
+  "new_facts": 307
  }
 }
