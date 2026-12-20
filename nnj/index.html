@@ -906,7 +906,7 @@ form[hidden]{display:none}
 }
 @media(max-width:560px){.npanel{position:fixed;left:12px;right:12px;top:62px;width:auto}}
 @media(max-width:400px){.top{gap:4px}.brand{gap:5px}.logo{width:33px;height:22px}.bn{font-size:17px}.mybtn{width:44px;font-size:10px}.bell{width:40px;height:40px}}
-@media(max-width:480px){.dchips .dl{display:none}.dchips .chip{padding:6px 4px;font-size:15px}}
+@media(max-width:480px){.dchips{gap:6px}.dchips .dl{flex:1 0 100%;font:600 13px Inter,sans-serif;opacity:.85;margin:0 0 -2px 2px}.dchips .chip{min-width:0;padding:6px 2px;font-size:15px;min-height:42px}}
 @media(max-width:372px){.bn{white-space:normal;line-height:1.02}.bn .w1,.bn .w2{display:block}}
 @media(max-width:345px){.top{gap:4px;padding-left:10px;padding-right:10px}.logo{width:27px;height:18px}.bn{font-size:15.5px}.mybtn{width:42px;font-size:9.5px}.bell{width:40px;height:40px}.tabs{padding:0 8px}.tabs button{font-size:14px;padding-left:2px;padding-right:2px}.tabs .helpl{font-size:14px;padding-left:2px;padding-right:2px}.tabs .n{min-width:16px;padding:0 4px;margin-left:3px}}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
@@ -1177,23 +1177,9 @@ body[data-page=homeschool]{padding-bottom:0}
  .tour{bottom:calc(80px + env(safe-area-inset-bottom,0px))}
  .tour.welcome{top:auto;bottom:calc(80px + env(safe-area-inset-bottom,0px));transform:translateX(-50%)}
 }
-/* drive-time chips sit right under the location box, in the banner */
-.hero .dchips{flex:none;align-content:flex-start;max-width:560px;margin:10px auto 0;display:flex;flex-wrap:nowrap;justify-content:center;gap:6px}
-.hero .dchips[hidden]{display:none}
-.hero .dchips .dl{display:inline;font:600 14px Inter,sans-serif;color:#fff;opacity:.9;margin-right:4px;white-space:nowrap}
-.hero .dchips .chip{flex:0 1 auto;min-height:32px;padding:4px 12px;font:600 14px Inter,sans-serif;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px)}
-.hero .dchips .chip:hover{background:rgba(255,255,255,.2)}
-.hero .dchips .chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onGold)}
-/* desktop: with the chips showing, tighter spacing keeps the banner at its usual height */
-@media(min-width:601px){.hero:has(.dchips:not([hidden])){padding-top:18px;padding-bottom:12px}.hero:has(.dchips:not([hidden])) .from{margin-top:10px}.hero .dchips{margin-top:8px}.hero .dchips .chip{min-height:28px;padding:3px 12px}.hero:has(.dchips:not([hidden])) .days{padding-top:6px}}
 /* the longer placeholder fits on narrow phones (typed text stays 16px, so iPhones don't zoom) */
 @media(max-width:400px){#fromIn::placeholder{font-size:15px}}
 @media(max-width:340px){.hero #fromIn{padding-left:38px;padding-right:6px}#fromIn::placeholder{font-size:13.5px}.hero .from .floc{left:9px}}
-@media(max-width:600px){
- .hero .dchips{flex-wrap:wrap;max-width:none;width:100%;margin:10px 0 0;gap:6px}
- .hero .dchips .dl{flex:1 0 100%;font-size:13px;margin:0 0 -1px 2px}
- .hero .dchips .chip{flex:1 1 0;min-width:0;padding:4px 2px;font-size:13.5px;min-height:34px}
-}
 /* phones: the heading sits midway between the header and the location box (equal space above and below) */
 @media(max-width:600px){
  .hero{padding-top:calc(var(--toph,56px) + 22px)}
@@ -1387,7 +1373,6 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
       <button class="fclr" id="fromClr" type="button" aria-label="Clear starting location" title="Clear starting location" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></button>
       <button class="geo" id="geoBtn" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3L13.5 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
       <ul id="fromList" role="listbox" hidden></ul></div>
-    <div class="dchips" id="dchips" role="group" aria-label="Drive time from your starting location" hidden></div>
     <div class="dayswrap" id="dayswrap"><button type="button" class="dnav l off" id="dPrev" aria-label="Earlier dates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="days" id="days" aria-label="Day"></div><button type="button" class="dnav r" id="dNext" aria-label="Later dates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
     <div class="prow"><div class="pctl"><button type="button" class="daybtn" id="dayBtn" aria-expanded="false" aria-controls="dayswrap"></button>
 </div>
@@ -1419,6 +1404,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     </div>
     <div class="achips" id="achips"></div>
     <div class="drow">
+      <div class="dchips" id="dchips" role="group" aria-label="Drive time from your starting location" hidden></div>
       <button class="btn" id="mapBtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span id="mapBtnT">Map</span></button></div>
     <div id="mapwrap" hidden><div class="map fig" id="mapfig"><div id="mapbox" aria-label="Map of matching places"></div><div class="mapmsg" id="mapmsg" role="status" hidden></div><button type="button" class="mgrip" id="mgrip" aria-label="Drag to resize the map, or use the up and down arrow keys" title="Drag to resize the map"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M3 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
       <p class="maplegend">Gold: open then · Outline: call ahead<span id="mltrips"></span></p></div>
@@ -1655,12 +1641,12 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=94df53750b"></script>
+<script src="places.js?v=158c54bbc9"></script>
 <script src="eats.js?v=06544cb468"></script>
 <script src="events.js?v=400c66fa95"></script>
 <script src="towns.js?v=b47b8f18de"></script>
 <script src="homeschool.js?v=52395cd01f"></script>
-<script src="reading.js?v=2979d9a86e"></script>
+<script src="reading.js?v=7b955d523d"></script>
 <script>
 {
 /* ---------- helpers ---------- */
