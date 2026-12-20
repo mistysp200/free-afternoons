@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pEC60tqzJH/PL9K05mUGi3NyZxrTQJMG6XsDNoFzqVg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DcnOvlK3cOgWoWOG8D5gfNmHRj4bWlYyXPRfNRO6tkU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="b68ff715a5">
 <title>Homeschool Resources · Free Afternoons · New Hampshire</title>
@@ -390,7 +390,6 @@ input,select,textarea{border-radius:10px}
 .leaflet-container .leaflet-bar a:hover{background:color-mix(in srgb,var(--gold) 45%,var(--card))}
 .leaflet-container .leaflet-control-attribution{font-size:10px;line-height:1.3;padding:1px 5px}
 .leaflet-marker-icon.pclu{display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--onGold);border:2px solid #fff;font:700 12px/1 Inter,sans-serif;box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 28%,transparent),0 2px 6px rgba(0,0,0,.3);cursor:pointer}
-.pclu.shut{background:#fff;color:var(--sea2);border-color:var(--sea2);box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 18%,transparent),0 2px 6px rgba(0,0,0,.25)}
 .clpop .leaflet-popup-content-wrapper{border-radius:12px}.clpop .leaflet-popup-content{margin:10px 14px;font:13px/1.4 Inter,sans-serif}.clpop .clh{margin:0 0 4px;font-weight:700}.clpop ul{margin:0;padding:0;list-style:none;max-height:220px;overflow:auto}.clpop li{padding:3px 0}.clpop .link{text-align:left}
 .homepin{background:none;border:0;filter:drop-shadow(0 2px 2px rgba(0,0,0,.45))}.homepin svg{display:block;width:30px;height:40px}.homepin{cursor:pointer}.homepin:focus-visible{outline:3px solid var(--buoy);outline-offset:2px;border-radius:50%}#pmenu{min-width:140px}#pmenu .mlk{margin:0}
 .mlk.you{background:#d6452b;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:9px;height:9px;margin-left:2px}
@@ -2969,8 +2968,8 @@ function clusterPins(){if(!LMAP||!CLAY)return;CLAY.clearLayers();if(!SPR.length)
   const ht=HOME.unset?null:LMAP.project(HOME.ll,z),clear=(p,r)=>{if(!ht)return p;const y=Math.max(ht.y-27,Math.min(ht.y-4,p.y)),c=L.point(ht.x,y),v=p.subtract(c),d=Math.hypot(v.x,v.y),R=(y<ht.y-14?13:8)+r;
     return d>=R?p:c.add(d>.5?v.multiplyBy(R/d):L.point(R,0))};
   for(const g of out){if(!g.length)continue;if(g.length===1){const x=SPR[g[0]],p=clear(pts[g[0]],8);x.m.setLatLng(p===pts[g[0]]?x.ll:LMAP.unproject(p,z));CLAY.addLayer(x.m);continue}
-    const n=g.length,sz=n<10?28:n<100?32:36,c=clear(g.reduce((a,i)=>a.add(pts[i]),L.point(0,0)).divideBy(n),sz/2),op=g.some(i=>SPR[i].op);
-    const mk=L.marker(LMAP.unproject(c,z),{icon:L.divIcon({className:"pclu"+(op?"":" shut"),html:n,iconSize:[sz,sz]}),title:n+" places here",keyboard:true,riseOnHover:true})
+    const n=g.length,sz=n<10?28:n<100?32:36,c=clear(g.reduce((a,i)=>a.add(pts[i]),L.point(0,0)).divideBy(n),sz/2);
+    const mk=L.marker(LMAP.unproject(c,z),{icon:L.divIcon({className:"pclu",html:n,iconSize:[sz,sz]}),title:n+" places here",keyboard:true,riseOnHover:true})
       .on("click",e=>{L.DomEvent.stop(e);cluOpen(g.map(i=>SPR[i]),mk)});
     if(!touchDevice()&&z<CLZ)mk.bindTooltip(`<b>${n} places</b><span class="pt-m">Click to zoom in</span>`,{className:"ptip",direction:"top",offset:[0,-sz/2]});
     CLAY.addLayer(mk)}
@@ -2998,7 +2997,7 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
     const o=!t?{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}:t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
     const tip=`<b translate="no">${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${t.me?"You're going "+tday(t.me):"Trip planned "+tday(t.fr)}</span>`:""}<span class="pt-go" data-pt="${r.p.id}">${touchDevice()?"Tap":"Click"} for details ›</span>`;
     MK[r.p.id]=hoverKeep(L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1,interactive:true}).on("click",e=>{L.DomEvent.stop(e);pinTap(r.p.id,e.target,e.latlng)}))};
-  ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll,id:r.p.id,n:r.p.n,op:r.st.k==="open"||r.st.k==="any",keep:!!TR[r.p.id]}));
+  ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll,id:r.p.id,n:r.p.n,keep:!!TR[r.p.id]}));
   const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
   if(lg)lg.innerHTML=(HOME.unset?"":` · ${hpinDot(curPin()).replace("<i ",'<i id="mlyou" ')}Your town`)+(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
   HMK=null;if(!HOME.unset){HMK=L.marker(home,{pane:"homepane",title:"Your pin: tap to change it",alt:"Your pin",icon:homeIcon()}).bindTooltip(`<b translate="no">${esc(HOME.label)}</b>${touchDevice()?`<span class="pt-m">Tap again to change your pin</span>`:""}`,{direction:"top",className:"ptip"}).on("click",e=>{L.DomEvent.stop(e);const m=$("#pmenu");if(m&&!m.hidden){closePinMenu();return}
