@@ -6,7 +6,7 @@ const ROOT = path.join(__dirname, "..");
 const browser = ["C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "/usr/bin/chromium", "/usr/bin/google-chrome"].find(p => fs.existsSync(p));
 if (!browser) throw new Error("No Chrome or Edge found");
 const font = "file:///" + path.join(ROOT, "fonts", "fraunces-wordmark.woff2").replace(/\\/g, "/");
-const SITES = [{ dir: "nnj", text: "NJ", bg: "#1b2a8a", fg: "#f5c04a", big: 1.2 }, { dir: "reddeer", text: "AB", bg: "#7a3b8f", fg: "#a9d693" }];
+const SITES = [{ dir: "nnj", text: "NJ", bg: "#1b2a8a", fg: "#f5c04a", big: 1.2 }, { dir: "nh", text: "NH", bg: "#34526b", fg: "#f2c14e", big: 1.2 }, { dir: "reddeer", text: "AB", bg: "#7a3b8f", fg: "#a9d693" }];
 /* name, width, height, letter height as a share of the height, radius */
 const FILES = [["logo.jpg", 324, 216, .52], ["icon.png", 96, 96, .36], ["icon-192.png", 192, 192, .36], ["icon-512.png", 512, 512, .36],
   ["icon-maskable.png", 512, 512, .28], ["apple-touch-icon.png", 180, 180, .36]];

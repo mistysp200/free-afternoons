@@ -18,6 +18,7 @@ const REGIONS = {
   me: { label: "Maine", dir: "", logo: "logo.svg" },
   ab: { label: "Central Alberta", dir: "reddeer/", logo: "reddeer/logo.jpg" },
   nj: { label: "North Jersey", dir: "nnj/", logo: "nnj/logo.jpg" },
+  nh: { label: "New Hampshire", dir: "nh/", logo: "nh/logo.jpg" },
 };
 /* the menu under the logo on region `here`, listing `list` (region keys, in order) */
 function switcherHTML(here, list) {

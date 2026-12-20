@@ -30,6 +30,11 @@ const REGIONS = {
     db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-17",
     tides: true, shared: true, emergency: "911",
   },
+  nh: {
+    dir: "nh/", place: "New Hampshire", where: "across New Hampshire", ca: false, accounts: true, noindex: true,
+    db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-17",
+    tides: true, shared: true, emergency: "911",
+  },
 };
 
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];

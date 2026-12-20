@@ -18,6 +18,8 @@ try { execFileSync(process.execPath, ["tools/build-reddeer.js"], { stdio: "inher
 catch (e) { fail("build-reddeer failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" }); ok("North Jersey page built"); }
 catch (e) { fail("build-nnj failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-nh.js"], { stdio: "inherit" }); ok("New Hampshire page built (unpublished)"); }
+catch (e) { fail("build-nh failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
 catch (e) { fail("stamp-assets failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inherit" }); ok("Homeschool Resources pages built"); }

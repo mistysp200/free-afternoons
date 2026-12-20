@@ -7,7 +7,7 @@ const ROOT = path.join(__dirname, "..");
 const fp = bufs => { const h = crypto.createHash("sha256"); bufs.forEach(b => h.update(b.toString("utf8").replace(/\r\n?/g, "\n"))); return h.digest("hex").slice(0, 10); };
 const DATA = ["places.js", "eats.js", "events.js", "towns.js"];
 let changed = 0;
-for (const dir of ["", "reddeer", "nnj"]) {
+for (const dir of ["", "reddeer", "nnj", "nh"]) {
   const f = path.join(ROOT, dir, "index.html"), label = path.join(dir, "index.html");
   let s = fs.readFileSync(f, "utf8"); const before = s;
   for (const d of DATA) {

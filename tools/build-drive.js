@@ -13,12 +13,14 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const ALL = process.argv.includes("--all");
-const only = process.argv.find(a => a === "me" || a === "rd" || a === "nj");
+const only = process.argv.find(a => a === "me" || a === "rd" || a === "nj" || a === "nh");
 const REGIONS = [
   { key: "me", dir: ROOT, towns: "ME_TOWNS" },
   { key: "rd", dir: path.join(ROOT, "reddeer"), towns: "AB_TOWNS" },
   { key: "nj", dir: path.join(ROOT, "nnj"), towns: "NJ_TOWNS" },
-].filter(r => !only || r.key === only);
+  // New Hampshire: only when nh/places.js exists (the site is unpublished); run `node tools/build-drive.js nh`
+  { key: "nh", dir: path.join(ROOT, "nh"), towns: "NH_TOWNS" },
+].filter(r => only ? r.key === only : (r.key !== "nh" || fs.existsSync(path.join(r.dir, "places.js"))));
 const OSRM = "https://router.project-osrm.org/table/v1/driving/";
 const PER = 10, CHUNK = 150; // towns and places per request (very long URLs fail)
 const sleep = ms => new Promise(r => setTimeout(r, ms));
