@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/v/yn263eMDRgOowzmzYCLGxA8H1PxTjQmVF7xdW8pg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-S6G0OZEwJAdqV7o1SjO1YcmmwzOdJdVbp5yieKQHehE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="fb1b88f9f2">
 <title>Homeschool Resources · Free Afternoons · North Jersey</title>
@@ -2166,7 +2166,8 @@ function passes(p,st,wide){
   if(F.prac.length&&!F.prac.every(k=>p.fl.includes(k)))return false;
   if(inXC())return true; /* programs run by season, so the day and hours don't apply */
   if(st.k==="closed"&&!F.q&&!wide&&!F.showClosed)return false;
-  if(st.k==="season"&&!F.showSeason&&!F.q)return false;
+  /* a garden or farm that is out of season but has a light show running still belongs under Holiday lights */
+  if(st.k==="season"&&!F.showSeason&&!F.q&&!(F.lt&&LTON&&LTP.has(p.n)))return false;
   if((st.k==="check"||st.k==="likely")&&!F.incCheck)return false;
   return true}
 
@@ -4566,6 +4567,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   function show(t,focus,keep){hsMins();if(!V[t])t="start";TAB=t;dl.querySelectorAll("[data-hstab]").forEach(b=>{const on=b.dataset.hstab===t;b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1});
     pn.setAttribute("aria-labelledby","hst-"+t);pn.innerHTML=V[t]()+`<p class="hsfoot">${fmt(H.foot)}</p><p class="hsbk"><a class="btn" href="./">Back to places and events</a></p>`;
     hash(t);
+    /* on narrow phones the tab row scrolls sideways: bring the chosen tab fully into view */
+    {const row=dl.querySelector(".hstabs"),b=$("#hst-"+t);if(row&&b){const l=b.offsetLeft-row.offsetLeft,r=l+b.offsetWidth;if(l<row.scrollLeft)row.scrollLeft=l-8;else if(r>row.scrollLeft+row.clientWidth)row.scrollLeft=r-row.clientWidth+8}}
     if(!keep){const y=pn.getBoundingClientRect().top+scrollY-(($(".top")||{}).offsetHeight||56)-dl.querySelector(".hstabs").offsetHeight-8;if(scrollY>y)scrollTo(0,Math.max(0,y))}
     if(focus)$("#hst-"+t).focus()}
   dl.addEventListener("keydown",e=>{const b=e.target.closest("[data-hstab]");if(!b)return;const ks=H.tabs.map(x=>x[0]),i=ks.indexOf(b.dataset.hstab);
