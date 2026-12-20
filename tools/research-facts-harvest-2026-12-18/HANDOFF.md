@@ -37,3 +37,4 @@ Main now has tools/add-facts.js, which reads these harvest files as they are (`n
 ## Listing issues spotted during research (check before applying)
 - Children's Museum of Aroostook County (Maine, listed in Caribou): a Bangor Daily News article from Oct 2024 places the museum in Presque Isle, at the Aroostook Centre Mall. Check the town, address and pin on the museum's own site before applying its facts. Its entry in me-facts.json has action "hold" (add-facts.js skips it); set it back to held_action once the town is confirmed.
 - Coastal Children's Museum (Maine): its own site says it is temporarily closed (seen Dec 19). Check its listing status.
+- Essex Park (North Jersey): the researcher tied the arena to the park only through the township page. Check that link before applying.
