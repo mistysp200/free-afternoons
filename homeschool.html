@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QOUKq9AekiEcvgcbQqCItKxt8ykM3yM2QijPdxBG53c=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8NPCf/URjxQAXChEF+GuEqrXXmGiXnAFYLvl5Pfd178=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="2c7300abe8">
 <title>Homeschool Resources · Free Afternoons</title>
@@ -4680,7 +4680,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&TI>=0){TI=-1;tourSh
 if(!store.get("fa.tour.v1",0)&&HOME.unset&&!location.hash&&!document.body.dataset.page)setTimeout(()=>{if(TI<0&&!document.querySelector("dialog[open]")){TI=0;tourShow()}},900);
 /* ---------- gift link: #gift=Name shows wrapping paper that tears open to a note, once per device. The name lives only in the link. ---------- */
 {const gm=location.hash.match(/^#gift(?:=([^&]*))?$/);
-if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||"").replace(/[+_]/g," ").trim().slice(0,40)}catch(e){}
+if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||"").replace(/[+_]/g," ").trim().slice(0,40).replace(/(^|[\s-])(\p{L})/gu,(m,p,c)=>p+c.toUpperCase())}catch(e){}
   const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
   /* a fine, wandering tear down the middle, shared by both halves so they fit together */
   const P=a=>a.map(([x,y])=>x.toFixed(1)+"% "+y+"%").join(",");
