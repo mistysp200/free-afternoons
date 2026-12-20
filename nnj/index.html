@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8elj7KtEfmtGa00iL010eM/nw5c3g59zQjpkFrQHgnU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3vNWQiA/8Kl7Y2fmBcXY4fHlguZHvtwui80fDRfBpvg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="be8429b2ff">
 <title>Free Afternoons · North Jersey</title>
@@ -635,6 +635,25 @@ dialog.xtra{max-width:min(920px,100vw);width:100%;max-height:100dvh;height:100%;
 .x-plist button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:none;border:1px solid var(--line);border-radius:10px;padding:7px 10px;color:var(--ink);font:14px Inter,sans-serif;cursor:pointer}
 .x-plist button>span:not(.x-sw){flex:1}.x-plist small{color:var(--mute)}
 .xtra section{margin-top:22px}.xtra h3{font-size:19px;margin:0 0 8px}.xtra h4{margin:14px 0 6px}
+/* sliding glass panes (video carousel) */
+.x-car{position:relative;margin:12px 0 6px;padding:18px 0 14px;border-radius:22px;border:1px solid var(--line);overflow:hidden;background:radial-gradient(120% 100% at 15% 0%,color-mix(in srgb,var(--buoyBg) 55%,#8fc7e3),var(--buoyBg) 65%)}
+.x-track{--w:min(78%,520px);display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;padding:8px calc((100% - var(--w))/2) 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab;outline:none}
+.x-track::-webkit-scrollbar{display:none}
+.x-track.drag{scroll-snap-type:none;scroll-behavior:auto;cursor:grabbing;user-select:none}
+.x-slide{position:relative;flex:0 0 var(--w);scroll-snap-align:center;border-radius:20px;overflow:hidden;background:color-mix(in srgb,var(--card) 58%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border:1px solid color-mix(in srgb,#fff 70%,transparent);box-shadow:0 10px 30px rgba(20,60,80,.18),inset 0 1px 0 rgba(255,255,255,.7);transform:scale(var(--s,1));opacity:var(--o,1);transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s ease}
+.x-slide:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent calc(30% + var(--p,0%)*.6),rgba(255,255,255,.26) calc(46% + var(--p,0%)*.6),transparent calc(62% + var(--p,0%)*.6))}
+.x-play{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#0b1a22;cursor:pointer;overflow:hidden}
+.x-play img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease;-webkit-user-drag:none}
+.x-slide:hover .x-play img{transform:scale(1.04)}
+.x-pb{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,255,255,.84);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 4px 18px rgba(0,0,0,.3)}
+.x-pb:after{content:"";position:absolute;left:23px;top:18px;border-left:18px solid #1b2b34;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.x-dur{position:absolute;right:10px;bottom:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:2px 8px;border-radius:999px}
+.x-frame{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+.x-cap{padding:10px 14px 13px}.x-cap b{display:block;font-size:15px;line-height:1.25}.x-cap span{color:var(--mute);font-size:13px}
+.x-ar{position:absolute;top:calc(50% - 30px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 82%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:26px;line-height:1;cursor:pointer;box-shadow:var(--sh1,0 2px 8px rgba(0,0,0,.15));z-index:2;color:var(--ink);padding:0 0 3px}
+.x-prev{left:10px}.x-next{right:10px}
+@media(max-width:600px){.x-ar{display:none}.x-track{--w:82%;gap:14px}}
+@media(prefers-reduced-motion:reduce){.x-track{scroll-behavior:auto}.x-slide{transition:none}.x-slide:after{display:none}}
 .x-mut{color:var(--mute);font-size:13px}
 .x-now{background:var(--soft);border-radius:12px;padding:10px 12px}.x-now ul{margin:4px 0 0;padding-left:20px}
 .x-tab{width:100%;border-collapse:collapse;font-size:14px}.x-tab th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:34%;font-weight:600}
@@ -3973,7 +3992,7 @@ function openXtra(){if(!XTRA)return;const X=XTRA,M=X.map,C=X.cards;XSEL.clear();
   const t=ymd(today()),body=$("#xtBody");
   body.querySelectorAll("[data-r]").forEach(e=>{const on=e.dataset.r.split(",").some(r=>{const[a,b]=r.split(":");return t>=a&&t<=b});e.classList.toggle("x-on",on);if(e.closest("[data-now]"))e.hidden=!on});
   body.querySelectorAll("[data-now]").forEach(n=>{const none=n.querySelector("[data-none]");if(none)none.hidden=!!n.querySelector("li[data-r]:not([hidden])")});
-  XFI=Math.floor(Math.random()*((X.facts||[]).length||1));xFact(0);
+  xCarousels(body);XFI=Math.floor(Math.random()*((X.facts||[]).length||1));xFact(0);
   if(!xdlg.open){if(xdlg.showModal)xdlg.showModal();else xdlg.setAttribute("open","")}$("#xtBody").scrollTop=0;xdlg.scrollTop=0;
   drawXmap()}
 async function drawXmap(){const box=$("#xmapbox");if(!box)return;box.textContent="Loading the map…";if(!await needLeaflet()){box.textContent="The map couldn't load right now.";return}
@@ -3998,9 +4017,29 @@ function xCard(i){const c=XTRA.cards[i],el=$("#xcard");if(!c||!el)return;
   el.innerHTML=`<div class="x-ch">${xsw(c.s)}<div><b>${esc(c.n)}</b><span>${esc(c.sub||"")}</span></div><button type="button" class="link" data-xcx="1">Close</button></div><dl>${c.rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")}</dl>`;
   el.hidden=false;el.scrollIntoView({block:"nearest",behavior:"smooth"})}
 $("#xbar").addEventListener("click",e=>{if(e.target.closest("[data-xopen]"))openXtra()});
-xdlg.addEventListener("close",()=>{clearInterval(XFT);XFT=null});
+const xUnplay=(root)=>root.querySelectorAll(".x-frame").forEach(f=>f._btn?f.replaceWith(f._btn):f.remove());
+xdlg.addEventListener("close",()=>{clearInterval(XFT);XFT=null;xUnplay(xdlg)});
+function xCarousels(root){root.querySelectorAll("[data-car]").forEach(car=>{const tr=car.querySelector(".x-track"),sl=[...tr.children];if(!tr||!sl.length)return;let raf=0;
+  const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const upd=()=>{raf=0;const r=tr.getBoundingClientRect(),c=r.left+r.width/2;sl.forEach(s=>{const q=s.getBoundingClientRect(),d=(q.left+q.width/2-c)/r.width,a=Math.min(Math.abs(d)*1.7,1);
+    s.style.setProperty("--s",(1-.1*a).toFixed(3));s.style.setProperty("--o",(1-.5*a).toFixed(3));s.style.setProperty("--p",(d*100).toFixed(1)+"%")})};
+  const sched=()=>{if(!raf)raf=requestAnimationFrame(upd)};
+  const near=()=>{const c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;sl.forEach((s,i)=>{const d=Math.abs(s.offsetLeft+s.offsetWidth/2-c);if(d<bd){bd=d;b=i}});return b};
+  const go=i=>{i=Math.max(0,Math.min(sl.length-1,i));const s=sl[i];tr.scrollTo({left:s.offsetLeft-(tr.clientWidth-s.offsetWidth)/2,behavior:calm?"auto":"smooth"})};
+  tr.addEventListener("scroll",sched,{passive:true});addEventListener("resize",sched);
+  car.addEventListener("click",e=>{const b=e.target.closest("[data-xcar]");if(b)go(near()+ +b.dataset.xcar)});
+  tr.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go(near()+(e.key==="ArrowRight"?1:-1))}});
+  /* mouse drag with a little momentum; touch uses the browser's own flick */
+  let down=null,moved=0,lx=0,lt=0,vx=0;
+  tr.addEventListener("pointerdown",e=>{if(e.pointerType==="touch"||e.button||e.target.closest(".x-frame"))return;down=e.clientX;lx=down;lt=performance.now();vx=0;moved=0;tr.classList.add("drag")});
+  addEventListener("pointermove",e=>{if(down==null)return;const dx=e.clientX-lx,now=performance.now();tr.scrollLeft-=dx;moved+=Math.abs(dx);vx=dx/Math.max(1,now-lt);lx=e.clientX;lt=now});
+  addEventListener("pointerup",()=>{if(down==null)return;down=null;tr.classList.remove("drag");const i=near(),pr=Math.round(-vx*3);go(i+Math.max(-2,Math.min(2,pr)))});
+  tr.addEventListener("click",e=>{if(moved>6){e.stopPropagation();e.preventDefault();moved=0}},true);
+  upd();setTimeout(upd,300)})}
 xdlg.addEventListener("click",e=>{const t=e.target,b=t.closest("button,a");if(!b)return;const d=b.dataset;
   if(d.xclose){xdlg.close();return}if(d.xfact){xFact(1);return}if(d.xcx){$("#xcard").hidden=true;return}
+  if(d.yt){const car=b.closest("[data-car]");if(car)xUnplay(car);const f=document.createElement("iframe");f.className="x-frame";f.title=b.getAttribute("aria-label")||"Video";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(d.yt)+"?autoplay=1&rel=0&playsinline=1";f._btn=b;b.replaceWith(f);return}
+  if(d.xcar)return;
   if(d.xgo){const s=document.getElementById(d.xgo);if(s)s.scrollIntoView({behavior:"smooth"});return}
   if(d.xf){XSEL.has(d.xf)?XSEL.delete(d.xf):XSEL.add(d.xf);b.setAttribute("aria-pressed",String(XSEL.has(d.xf)));xFilter();return}
   if(d.xc){const i=+d.xc,c=XTRA.cards[i];xCard(i);if(XMAP&&c.ll){XMAP.flyTo(c.ll,12.5,{duration:.6});$("#x-map").scrollIntoView({behavior:"smooth"})}return}
