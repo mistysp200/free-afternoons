@@ -26,23 +26,28 @@ window.HSR = {
 
   /* Start here: [question, answer, sources] */
   faq: [
+    "Getting started",
     ["Is homeschooling legal in Maine?", "Yes. Maine law calls it home instruction, and it's one of the recognized alternatives to attending public school.", ["A"]],
     ["Which kids does the law cover?", "Children from age 6 until their 17th birthday. A 5-year-old has to attend only if enrolled in public school and not withdrawn, so a 5-year-old who isn't enrolled needs no paperwork.", ["A"]],
-    ["How do I start?", "Send a notice of intent within 10 calendar days of starting home instruction, or by September 1 if you start in the fall. File online through the Maine DOE's [Home Instruction Portal](https://www.maine.gov/doe/schools/schoolops/homeinstruction/requirements), or on paper to your local superintendent's office.", ["REQ"]],
+    ["How do I start?", "Send a notice of intent within 10 calendar days of starting home instruction (or of taking your child out of school), or by September 1 if you start in the fall. File online through the Maine DOE's [Home Instruction Portal](https://www.maine.gov/doe/schools/schoolops/homeinstruction/requirements), or on paper to your local superintendent's office.", ["REQ"]],
     ["What goes in the notice?", "Your name, signature and address, your child's name and age, the start date, and your promise of at least 175 days of instruction a year and an annual assessment.", ["REQ", "A"]],
     ["Do I need a teaching degree or certificate?", "No. The law lists what the notice must include, and a teaching credential isn't on the list.", ["A"]],
+    ["Is an online public school the same as homeschooling?", "No. [Maine Connections Academy](https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs), for example, is a virtual public charter school, and its own FAQ says it is not homeschooling.", ["https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs"]],
+    "Teaching and testing",
     ["What subjects do I have to cover?", "English and language arts, math, science, social studies, physical education, health, library skills and fine arts. Maine studies once between grades 6 and 12, and computer proficiency shown once between grades 7 and 12. You choose how to teach them.", ["REQ", "A"]],
     ["Who picks the curriculum? Does the state pay for it?", "You do, and no. The DOE says parents choose the curriculum and take full responsibility for their child's education, and that home instruction is funded by the parent.", ["HI"]],
     ["Is there testing?", "Not in your first year homeschooling in Maine. Each year after that, you choose one of five ways to show progress and send the result with your September 1 letter. [The law](#law:4) lists all five.", ["REQ"]],
+    ["What records should I keep?", "Copies of everything you file, until home instruction ends. The state can ask to see them. What you file is confidential.", ["A"]],
+    "Public school classes, sports and services",
     ["Can my child still take a class or play a sport at our public school?", "Yes. Apply in writing (to the superintendent for a class, to the principal for an activity), and your child follows the same rules and eligibility standards as enrolled students. The law says approval may not be unreasonably withheld. More in [The law, section 6](#law:6).", ["B"]],
     ["What vaccination records does the school need?", "For sports and other extracurricular activities, the same immunization records (and physical exam) as enrolled students. Maine allows only medical exemptions, signed by a doctor, nurse practitioner or physician associate. For a class on its own, check with your school.", ["B", "CDCFAQ", "IMM"], "vaccines"],
     ["What about special education?", "Homeschooled students are eligible for special education services under state and federal rules. Start with your local school district's special education office.", ["B"]],
+    "High school and after",
     ["Can my teen take college classes?", "Yes. Homeschooled Maine high schoolers who filed a notice of intent are eligible for the state's [Aspirations program](https://www.maine.gov/doe/learning/highered/earlycollege/eligibility), which covers tuition for college courses at Maine community colleges and University of Maine campuses.", ["EC"]],
-    ["Is an online public school the same as homeschooling?", "No. [Maine Connections Academy](https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs), for example, is a virtual public charter school, and its own FAQ says it is not homeschooling.", ["https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs"]],
     ["Who gives the high school diploma?", "Maine has no state homeschool diploma. [Homeschoolers of Maine](https://www.homeschoolersofmaine.org/start-homeschooling/high-school-and-beyond/) explains that parents decide when high school is finished and issue the diploma and transcript themselves.", ["HS"]],
     ["What if we go back to school later?", "A school-age child who stops home instruction has to enroll in a public school or another approved alternative. The school decides grade placement, and in high school the principal decides how earlier work counts.", ["A"]],
-    ["What records should I keep?", "Copies of everything you file, until home instruction ends. The state can ask to see them. What you file is confidential.", ["A"]],
-    ["Where do I find other homeschool families?", "See the [Groups tab](#groups), and the [library homeschool meetups](#resources:meetups) on the Resources tab.", []]
+    "Other families",
+    ["Where do I find other homeschool families?", "See the [Groups tab](#groups), and the [library homeschool programs](#resources:meetups) on the Resources tab.", []]
   ],
 
   /* The law */
@@ -96,8 +101,8 @@ window.HSR = {
       s: ["HOME", "https://www.homeschoolersofmaine.org/find-support/home-regional-contacts/", "PORT", "https://www.homeschoolersofmaine.org/events-services/annual-convention/"],
       xt: ["2027-03-20", "Plain-language law pages, and an annual convention (next: March 18–20, 2027, at the Samoset Resort in Rockport).", "Plain-language law pages, and an annual convention each spring."] },
     { h: "A Maine-certified teacher", f: "The yearly progress review ([assessment choice 3](#law:4)).", how: "Any person with a current Maine teacher's certificate can do it.", s: ["REQ"] },
-    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "The Legislature's statute pages don't give legal advice; a Maine attorney can.", s: ["B"] },
-    { h: "Other homeschool families", f: "Everything else.", how: "See the [Groups tab](#groups), and the [library homeschool meetups](#resources:meetups) on the Resources tab.", s: [] }
+    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "The Maine State Bar Association's [Lawyer Referral Service](https://www.mainebar.org/page/LawyerReferralService): a $35 fee buys a 30-minute consultation with a lawyer in your area.", s: ["https://www.maine.gov/ag/consumer-protection/consumer-help-topics/consumer-complaints/attorneys"] },
+    { h: "Other homeschool families", f: "Everything else.", how: "See the [Groups tab](#groups), and the [library homeschool programs](#resources:meetups) on the Resources tab.", s: [] }
   ],
 
   /* Groups (cards come from places.js listings with gp) */
@@ -136,6 +141,7 @@ window.HSR = {
         ["Public school sports and activities", "See [The law, section 6](#law:6).", []]] },
     { h: "High school and beyond", items: [
         ["[Aspirations](https://www.maine.gov/doe/learning/highered/earlycollege/eligibility) (early college)", "Tuition-free college courses for homeschooled high schoolers.", ["EC"]],
+        ["AP exams", "Homeschoolers take [AP exams](https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam) at a local school that gives them; the College Board says to contact schools early in the school year.", ["https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam"]],
         ["Portfolio reviews", "[Homeschoolers of Maine](https://www.homeschoolersofmaine.org/events-services/home-portfolio-evaluations/) offers reviews by certified teachers.", ["PORT"]]] }
   ]
 };

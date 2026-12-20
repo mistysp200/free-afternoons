@@ -27,21 +27,26 @@ window.HSR = {
 
   /* Start here: [question, answer, sources] */
   faq: [
+    "Getting started",
     ["Is homeschooling legal in New Jersey?", "Yes. State law lets a child receive \"equivalent instruction elsewhere than at school,\" and the [New Jersey Department of Education](https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml) says that covers teaching your child at home.", ["FAQ"]],
     ["Which kids does the law cover?", "Children between 6 and 16.", ["FAQ"]],
     ["Do I have to tell anyone?", "Usually not. The state encourages you to let your local board of education know, so no questions come up later. If you take a child out of high school, you fill out the district's transfer form, which asks about your plan to teach elsewhere than at school.", ["FAQ"]],
     ["Can the school district ask for paperwork?", "Only if it has credible evidence that a child isn't being educated. Then it may ask for a letter of intent. The state says withdrawing a child to homeschool is not, by itself, that kind of evidence.", ["FAQ"]],
     ["Do I need a teaching certificate?", "No. Whoever teaches your child at home doesn't need a New Jersey teaching certificate.", ["FAQ"]],
+    ["Is \"home instruction\" the same thing?", "No. In New Jersey, home instruction means teaching a district provides at home, for example during a health condition. Teaching your own child is called homeschooling.", ["NT"]],
+    "Teaching and testing",
     ["What do I have to teach?", "Instruction that's equivalent to what the public schools give children of the same grade. The district doesn't review or approve your curriculum, and you're responsible for how your child does. The state's [learning standards](https://www.nj.gov/education/standards/) show what public schools cover at each grade, if you'd like a guide.", ["FAQ", "STD"]],
     ["Is there testing?", "No. Homeschooled children don't have to take state or district standardized tests, and the district isn't required or allowed to test them.", ["FAQ"]],
+    ["Can I use an online program or a tutor?", "Yes. You choose the program, and you're responsible for it. The state and the district don't approve it.", ["FAQ"]],
+    "Public school classes, sports and services",
     ["Can my child join a class or a sport at our public school?", "It's up to your local board of education. A board may allow it, and may lend textbooks, but isn't required to. Ask your district. More in [The law, section 4](#law:4).", ["FAQ"]],
     ["What vaccination records does the school need?", "If your board says yes, your child meets the same requirements as enrolled students. Schools enforce the state's immunization requirements for children attending school, with medical or religious exemptions only. High school sports also need a sports physical within 365 days before the first practice. What a single class or activity needs varies, so check with your school.", ["FAQ", "IMM", "ATH", "SIAA"], "vaccines"],
     ["What about special education?", "Districts must find and evaluate children with disabilities, including homeschooled children. Send your district a written request, and the child study team meets with you to decide whether to evaluate. Services come with enrolling, or with a plan the district chooses to offer if you don't enroll.", ["FAQ"]],
-    ["Can I use an online program or a tutor?", "Yes. You choose the program, and you're responsible for it. The state and the district don't approve it.", ["FAQ"]],
+    "High school and after",
     ["Who gives the high school diploma?", "The local district doesn't give homeschoolers a diploma. A homeschooled teen can earn a New Jersey state-issued diploma by passing the [GED test](https://www.nj.gov/education/adulted/pathways/ged/), or later by completing [30 college credits](https://www.nj.gov/education/adulted/pathways/tccp/).", ["FAQ", "PATH", "TCCP"]],
     ["What if we go back to school later?", "Your child is placed like any new student, using the same assessment the school gives everyone for that subject or grade, and isn't held to a higher standard.", ["FAQ"]],
-    ["Is \"home instruction\" the same thing?", "No. In New Jersey, home instruction means teaching a district provides at home, for example during a health condition. Teaching your own child is called homeschooling.", ["NT"]],
-    ["Where do I find other homeschool families?", "See the [Groups tab](#groups), and the [library homeschool meetups](#resources:meetups) on the Resources tab.", []]
+    "Other families",
+    ["Where do I find other homeschool families?", "See the [Groups tab](#groups), and the [library homeschool programs](#resources:meetups) on the Resources tab.", []]
   ],
 
   /* The law */
@@ -86,8 +91,8 @@ window.HSR = {
         "Academic, athletic, music, fine arts and social clubs, field days, a Travelers Club for field trips, and 8th and 12th grade graduations.",
         "Membership; programs are for members."],
       how: "Start on the [NJHSA website](https://www.njhsa.net/).", s: ["NJHSA", "NJHSAP"] },
-    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "The Department of Education says its FAQ is general guidance, not legal advice; a New Jersey attorney can advise you.", s: ["FAQ"] },
-    { h: "Other homeschool families", f: "Everything else.", how: "See the [Groups tab](#groups), and the [library homeschool meetups](#resources:meetups) on the Resources tab.", s: [] }
+    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "Your county bar association's lawyer referral service, open to county residents; the New Jersey State Bar Association [lists them by county](https://njsba.com/county-bar-associations-for-the-public/).", s: ["https://njsba.com/county-bar-associations-for-the-public/"] },
+    { h: "Other homeschool families", f: "Everything else.", how: "See the [Groups tab](#groups), and the [library homeschool programs](#resources:meetups) on the Resources tab.", s: [] }
   ],
 
   /* Groups (cards come from places.js listings with gp) */
@@ -105,15 +110,14 @@ window.HSR = {
         ["[JerseyClicks](https://www.njstatelib.org/services_for_libraries/statewide_services/jerseyclicks/)", "Online databases from the New Jersey State Library, free for every New Jersey resident, including EBSCO databases for K–12 students.", ["https://www.njstatelib.org/services_for_libraries/statewide_services/jerseyclicks/"]],
         ["[Pillar Libraries](https://pillarlibraries.org/who-we-are/)", "More than 60 member libraries in Essex, Hunterdon, Morris, Somerset, Sussex, Union and Warren counties form one library network (it was called MAIN until 2026).", ["https://pillarlibraries.org/who-we-are/"]],
         ["[BCCLS](https://bccls.org/about/)", "A group of 79 public libraries, mostly in Bergen County, with some in Essex, Hudson and Passaic, with a shared catalog and reciprocal borrowing.", ["https://bccls.org/about/"]],
-        ["Museum passes", "Many libraries lend them free; ask yours. Here, the Family deals filter shows places with library passes.", []],
-        ["Homeschool meetups", "Some libraries hold them, like Montclair Public Library's monthly [Homeschool Open House](https://bccls.libcal.com/event/16340132) and Mendham Township Library's [Home School Social Hour](https://engagedpatrons.org/EventsExtended.cfm?SiteID=5471&EventID=606981). Search \"homeschool\" on the Events tab.", ["https://bccls.libcal.com/event/16340132", "https://engagedpatrons.org/EventsExtended.cfm?SiteID=5471&EventID=606981"]]] },
+        ["Museum passes", "Many libraries lend them free; ask yours. Here, the Family deals filter shows places with library passes.", []]], },
     { h: "Parks, zoo and nature", items: [
         ["[Morris County parks homeschool days](https://njmorris.myvscloud.com/webtrac/web/search.html?Module=AR&Display=Detail&Keyword=homeschool)", "Hands-on classes for homeschoolers at Great Swamp Outdoor Education Center, Pyramid Mountain Natural Historic Area, Fosterfields Living Historical Farm and Frelinghuysen Arboretum. Dates are on the Events tab.", ["https://njmorris.myvscloud.com/webtrac/web/search.html?Module=AR&Display=Detail&Keyword=homeschool"]],
         ["[Turtle Back Zoo Homeschool Days](https://www.turtlebackzoo.com/learn/homeschool/)", "A drop-off science class for ages 6–12, about once a month, in the zoo or nearby South Mountain Reservation.", ["https://www.turtlebackzoo.com/learn/homeschool/"]],
         ["[Junior Rangers](https://www.nps.gov/morr/learn/kidsyouth/index.htm)", "Pick up the Junior Ranger handbook at Morristown National Historical Park, then show it to a ranger at Jockey Hollow or Washington's Headquarters for a badge.", ["https://www.nps.gov/morr/learn/kidsyouth/index.htm"]]] },
     { h: "Museums", items: [
         ["[Liberty Science Center](https://lsc.org/education/families/home-school)", "Welcomes homeschool co-ops to its STEM programs; call or email to plan a visit.", ["https://lsc.org/education/families/home-school"]],
-        ["[Liberty Hall Museum](https://libertyhall.kean.edu/homeschool-and-multi-level-programs/)", "Homeschool and multi-level programs in history; see its website for dates and booking.", ["https://libertyhall.kean.edu/homeschool-and-multi-level-programs/"]],
+        ["[Liberty Hall Museum](https://libertyhall.kean.edu/homeschool-and-multi-level-programs/)", "Homeschool and multi-level history programs, booked through the museum.", ["https://libertyhall.kean.edu/homeschool-and-multi-level-programs/"]],
         ["[Museums for All](https://museums4all.org/for-visitors/)", "$5 or less per person, for up to four people, with an EBT card at participating museums.", ["https://museums4all.org/for-visitors/"]]] },
     { h: "Planning and lessons", items: [
         ["[New Jersey Student Learning Standards](https://www.nj.gov/education/standards/)", "What public schools teach in nine content areas, grade by grade. Handy for planning.", ["STD"]],
@@ -125,6 +129,7 @@ window.HSR = {
     { h: "High school and beyond", items: [
         ["College courses", "[County College of Morris's Challenger Program](https://www.ccm.edu/admissions/high-school-dual-enrollment/) lets homeschooled high schoolers take college courses, online or on campus.", ["CCM"]],
         ["County vocational schools", "Homeschooled teens in the county may apply each year for shared-time programs; see [The law, section 4](#law:4).", ["FAQ"]],
+        ["AP exams", "Homeschoolers take [AP exams](https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam) at a local school that gives them; the College Board says to contact schools early in the school year.", ["https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam"]],
         ["A state-issued diploma", "By passing the [GED](https://www.nj.gov/education/adulted/pathways/ged/), or by completing [30 college credits](https://www.nj.gov/education/adulted/pathways/tccp/).", ["GED", "TCCP"]]] }
   ]
 };

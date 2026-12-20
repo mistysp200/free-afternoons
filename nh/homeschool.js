@@ -32,25 +32,31 @@ window.HSR = {
 
   /* Start here: [question, answer, sources] */
   faq: [
-    ["Is homeschooling legal in New Hampshire?", "Yes. State law says a parent may educate their own child at home, and calls it a natural right. The rules are in [RSA 193-A](https://gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm), which changed on July 1, 2026 to give families more freedom.", ["A", "TA"]],
+    "Getting started",
+    ["Is homeschooling legal in New Hampshire?", "Yes. State law says a parent may educate their own child at home, and calls it a natural right. The rules are in [RSA 193-A](https://gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm), which was rewritten on July 1, 2026.", ["A", "TA"]],
     ["Which kids does the law cover?", "Children who are at least 6 and under 18. A child who turns 6 after September 30 doesn't have to start until the next school year.", ["A", "C1"]],
     ["Do I have to tell anyone?", "Not for a child who has never been in public school and isn't using any public school programs. The state says you only need to give notice when you take a child out of a public school, or when you want your child to join public school courses or activities. A declaration of home education is optional otherwise.", ["A", "TA"]],
+    ["Is homeschooling with an Education Freedom Account the same thing?", "No. The state treats it as a separate path. A student who joins the EFA program is not home educated under RSA 193-A, and the home education program ends.", ["A", "HE", "TA"]],
+    "Teaching and records",
     ["What do I have to teach?", "The law no longer lists required subjects, and it doesn't ask you to submit a plan. A home educated student is one whose education is provided, coordinated or directed by a parent. Your district superintendent must work with you if you ask for help.", ["A"]],
     ["Do I need a portfolio, records or a yearly evaluation?", "No. The state's 2026 advisory says the new law eliminated required portfolios, evaluations and recordkeeping. Keeping your own records is up to you.", ["TA"]],
+    "Public school classes, sports and services",
     ["Can my child join a class or a sport at our public school?", "Yes. Home educated students may take part in a district's courses and co-curricular programs, such as clubs, athletics and performing groups. The district's rules for you can't be stricter than its rules for its own students. More in [The law, section 4](#law:4).", ["C1C", "TA"]],
     ["What if the school district has its own rules for homeschoolers?", "The law says no school board, principal, superintendent or state official may adopt or enforce policies governing home educated students, except the policies for the courses and programs in [section 4](#law:4).", ["A"]],
+    ["What about special education?", "The state says its Child Find process applies to home educated children, too. If your child may have a disability, you can ask your district about an evaluation. Call Child Find at [(603) 628-6257](tel:+16036286257).", ["HE"]],
+    "Your rights",
     ["Is my information kept private?", "Yes. Anything you give a state agency, school district or other government body about your home education program is confidential, and can't be shared with other agencies or anyone else without your written consent.", ["A"]],
     ["Can homeschooling on its own count as neglect?", "No. The law presumes home education counts as the education required by law, and a child can't be considered neglected only for being in a home education program.", ["A", "TA"]],
-    ["What about special education?", "The state says its Child Find process applies to home educated children, too. If your child may have a disability, you can ask your district about an evaluation. Call Child Find at [(603) 628-6257](tel:+16036286257).", ["HE"]],
+    "High school and after",
     ["Who gives a high school diploma?", "New Hampshire's home education law neither requires nor provides a completion credential for home educated students. A parent may sign an optional certificate of completion, and the state will issue its own certificate that the student finished a home education program. More in [The law, section 6](#law:6).", ["A", "HE"]],
     ["What if we go back to school later?", "The principal evaluates your child's earlier learning to decide where to place them and how far along they are toward the required competencies. Ask your school about its credit policies for high school.", ["HE"]],
-    ["Is homeschooling with an Education Freedom Account the same thing?", "No. The state treats it as a separate path. A student who joins the EFA program is not home educated under RSA 193-A, and the home education program ends.", ["A", "HE", "TA"]],
-    ["Where do I find other homeschool families?", "See the [Groups tab](#groups), the statewide groups on the [Advice tab](#advice), and the [library resources](#resources:1) on the Resources tab.", []]
+    "Other families",
+    ["Where do I find other homeschool families?", "See the [Groups tab](#groups), the statewide groups on the [Advice tab](#advice), and the [library homeschool programs](#resources:meetups) on the Resources tab.", []]
   ],
 
   /* The law */
   lawLead: "New Hampshire's homeschool law became much shorter on July 1, 2026. Here's what it says, and what it leaves to you.",
-  steps: ["Teach your child at home", "Notify only if you leave public school or want its programs", "No required evaluations"],
+  steps: ["Teach your child at home", "No notice, unless leaving or using public school", "No required evaluations"],
   law: [
     { h: "Who", p: ["Every parent of a child who is at least 6 and under 18 must see that the child attends the public school they're assigned to, unless an exception applies. Home education under RSA 193-A is one of those exceptions. A child who turns 6 after September 30 isn't required to attend until the next school year.", "A home educated student is a student whose education is provided, coordinated or directed by a parent for their own child. \"Parent\" includes a guardian or someone with legal custody. A home education program is open to a child \"regardless of ability, disability, developmental status, or educational needs.\""], s: ["A", "C1"] },
     { h: "Telling anyone", ul: [
@@ -90,7 +96,7 @@ window.HSR = {
   adviceLead: "New Hampshire doesn't ask you to submit a plan or results, so these are the people who can help with everything else.",
   advice: [
     { h: "NH Department of Education: Home Education", w: "HE", f: "Questions about the home education law, the optional certificate of completion and the state's guidance.", how: "Email [homeeducation@doe.nh.gov](mailto:homeeducation@doe.nh.gov) or call [(603) 805-9581](tel:+16038059581).", s: ["HE"] },
-    { h: "Your district superintendent", f: "Help meeting the goals of your program, if you ask for it. The law says the superintendent must work with you on request.", how: "Your district's website lists its central office.", s: ["A"] },
+    { h: "Your district superintendent", f: "Help meeting the goals of your program. The law says the superintendent must work with you if you ask.", how: "Your district's website lists its central office.", s: ["A"] },
     { h: "Your school board or principal", f: "How to take part in courses, clubs, sports and the statewide assessment, and the district's participation policy ([The law, section 4](#law:4)). Also placement, if your child enrolls later.", how: "Ask the school your child would attend.", s: ["C1C", "HE"] },
     { h: "Child Find", f: "Questions about an evaluation for a child who may have a disability.", how: "Call [(603) 628-6257](tel:+16036286257).", s: ["HE"] },
     { h: "Parent Information Center of New Hampshire", w: "PIC", f: "The Department of Education lists it with its Child Find resources, for families of children who may need special education.", how: "Call [(603) 224-7005](tel:+16032247005).", s: ["HE", "PIC"] },
@@ -104,8 +110,8 @@ window.HSR = {
         "Membership is free and open to New Hampshire parents who agree with its purpose and are homeschooling, intend to, or have done so.",
         "Keeps members up to date on homeschool bills and changes in the law."],
       how: "Start on the [CUHE-NH website](https://cuhenh.org/).", s: ["CUHE"] },
-    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "This page and the state's advice are general information, not legal advice; a New Hampshire attorney can advise you.", s: ["TA"] },
-    { h: "Other homeschool families", f: "Everything else.", how: "See the [Groups tab](#groups) and the [library resources](#resources:1) on the Resources tab.", s: [] }
+    { h: "A lawyer", f: "A legal question about your own family's situation.", how: "The New Hampshire Bar Association's [Lawyer Referral Service](https://www.nhbar.org/lawyer-referral-service/): call [603-229-0002](tel:+16032290002), weekdays 9–3:30. It charges a $25 administrative fee.", s: ["https://www.nhbar.org/lawyer-referral-service/"] },
+    { h: "Other homeschool families", f: "Everything else.", how: "See the [Groups tab](#groups), and the [library homeschool programs](#resources:meetups) on the Resources tab.", s: [] }
   ],
 
   /* Groups (cards come from places.js listings with gp) */
@@ -134,6 +140,6 @@ window.HSR = {
         ["Career and technical education", "A homeschooled student can attend one of the state's 28 regional CTE centers, after completing the equivalent of one year of high school. The student's home district provides transportation or reimburses it, and pays the cost of attending.", ["CTE"]],
         ["College and financial aid", "The Department of Education says home educated students meet federal student aid requirements by self-certifying that they completed secondary school through home education.", ["HE"]],
         ["Education Tax Credit scholarships", "New Hampshire families with a home education student age 5 to 20 and household income up to 300% of the federal poverty level may qualify; the New Hampshire Children's Scholarship Fund manages them. Homeschooling with an Education Freedom Account is a separate program, not home education under RSA 193-A. Details on the [Department of Education's page](https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education).", ["HE"]],
-        ["AP exams", "The Department of Education links to the College Board's page for homeschooled students.", ["LNK"]]] }
+        ["AP exams", "Homeschoolers take [AP exams](https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam) at a local school that gives them; the College Board says to contact schools early in the school year.", ["https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam", "LNK"]]] }
   ]
 };
