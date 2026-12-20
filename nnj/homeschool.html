@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DZrPjqZfle/hR4TaVEvfd8J2jVKds0DDBqY+upvg710=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8elj7KtEfmtGa00iL010eM/nw5c3g59zQjpkFrQHgnU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="be8429b2ff">
 <title>Homeschool Resources · Free Afternoons · North Jersey</title>
@@ -610,6 +610,42 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .acts2 .link{font-size:13px}
 .more{margin-top:10px;font-size:14px}
 .sample{font-size:13px;color:var(--mute);margin:0}
+/* Extras page (only for accounts the database unlocks; all its text comes from there) */
+.xbar{background:var(--sea);border-top:1px solid rgba(255,255,255,.12)}
+.xbar button{display:flex;align-items:center;gap:10px;width:100%;max-width:1100px;margin:0 auto;padding:10px 18px;border:0;background:none;color:#fff;font:15px Inter,sans-serif;cursor:pointer;text-align:left}
+.xbar b{font:700 17px Inter,sans-serif;color:var(--gold)}.xbar span{opacity:.85;flex:1;min-width:0}.xbar i{font-style:normal;font-size:22px;color:var(--gold)}
+dialog.xtra{max-width:min(920px,100vw);width:100%;max-height:100dvh;height:100%;border-radius:0;border:0}
+@media(min-width:700px){dialog.xtra{height:auto;max-height:calc(100dvh - 32px);border-radius:16px;border:1px solid var(--line)}}
+#xtBody{padding:0 18px 24px;font:15px/1.5 Inter,sans-serif}
+.xt-h{position:sticky;top:0;z-index:500;display:flex;align-items:center;gap:10px;justify-content:space-between;background:var(--bg);padding:14px 0 10px;border-bottom:1px solid var(--line)}
+.xt-h h2{margin:0;font-size:22px}
+.x-nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.x-fact{display:flex;gap:10px;align-items:flex-start;background:var(--buoyBg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}
+.x-fact b{color:var(--buoy);white-space:nowrap}.x-fact p{margin:0;flex:1;animation:xfade .5s}.x-fact button{flex:none}
+@keyframes xfade{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){.x-fact p{animation:none}}
+.x-mapbox{height:min(62vh,520px);border-radius:12px;border:1px solid var(--line);overflow:hidden;background:var(--soft)}
+.x-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin:8px 0}
+.x-leg span{display:inline-flex;align-items:center;gap:6px}
+.x-sw{display:inline-block;width:14px;height:14px;border-radius:3px;border:2px solid;flex:none}.x-sw.x-ln{height:0;border-width:2px 0 0;border-style:dashed;border-radius:0}.x-sw.x-pt{border-radius:50%;width:10px;height:10px}
+.x-zl{background:none;border:0;color:#6a1b9a;font:700 12px Inter,sans-serif;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff}
+.x-card{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;margin:10px 0}
+.x-ch{display:flex;gap:10px;align-items:flex-start}.x-ch div{flex:1}.x-ch span:not(.x-sw){display:block;color:var(--mute);font-size:13px}
+.x-card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:10px 0 0}.x-card dt{font-weight:600;color:var(--mute);font-size:13px}.x-card dd{margin:0}
+@media(max-width:520px){.x-card dl{grid-template-columns:1fr}.x-card dd{margin-bottom:4px}}
+.x-plist{list-style:none;padding:0;margin:6px 0;display:grid;gap:4px}
+.x-plist button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:none;border:1px solid var(--line);border-radius:10px;padding:7px 10px;color:var(--ink);font:14px Inter,sans-serif;cursor:pointer}
+.x-plist button>span:not(.x-sw){flex:1}.x-plist small{color:var(--mute)}
+.xtra section{margin-top:22px}.xtra h3{font-size:19px;margin:0 0 8px}.xtra h4{margin:14px 0 6px}
+.x-mut{color:var(--mute);font-size:13px}
+.x-now{background:var(--soft);border-radius:12px;padding:10px 12px}.x-now ul{margin:4px 0 0;padding-left:20px}
+.x-tab{width:100%;border-collapse:collapse;font-size:14px}.x-tab th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:34%;font-weight:600}
+.x-tab td{padding:6px 0}.x-tab tr{border-top:1px solid var(--line)}.x-tab tr.x-on{background:var(--buoyBg)}.x-tab tr.x-on th::after{content:" · open today";color:var(--buoy);font-weight:700}
+.x-dt{display:block;font-weight:600}.x-bag{display:block;color:var(--mute)}
+.x-callout{border-left:4px solid var(--gold);padding:6px 10px;background:var(--soft);border-radius:0 8px 8px 0}
+.x-steps li,.x-rules li{margin-bottom:8px}.x-list{padding-left:20px}.x-list li{margin-bottom:5px}
+.x-bars{display:grid;gap:6px;margin:8px 0}.x-bar{display:grid;grid-template-columns:120px 1fr 40px;gap:8px;align-items:center;font-size:14px}
+.x-bar i{color:var(--mute);font-style:normal;font-size:12px}.x-bt{height:14px;background:var(--soft);border-radius:7px;overflow:hidden}.x-bt span{display:block;height:100%;background:var(--sea2)}.x-bv{text-align:right;font-weight:600}
+.x-foot{margin-top:24px;border-top:1px solid var(--line);padding-top:10px}
 dialog{border:1px solid var(--line);border-radius:16px;padding:0;max-width:min(480px,calc(100vw - 32px));width:100%;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(5,20,30,.55)}
 .plink{display:inline;border:0;padding:0;margin:0;background:none;font:inherit;color:var(--sea2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;cursor:pointer;text-align:inherit}.rlink{color:var(--sea2);text-decoration:underline;text-underline-offset:2px}
@@ -1318,6 +1354,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <div class="npanel" id="npanel" hidden></div></div>
 </header>
 <div class="lbar" id="lbar" hidden></div>
+<div class="xbar" id="xbar" hidden></div>
 
 <section class="hero">
   <div class="hin">
@@ -1585,6 +1622,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <div style="display:flex;justify-content:flex-end"><button class="btn" value="ok">Close</button></div>
   </form>
 </dialog>
+<dialog id="xtra" class="xtra" aria-labelledby="xtT"><div id="xtBody"></div></dialog>
 <dialog id="tcard" class="tcdlg" aria-labelledby="tcTitle">
   <form method="dialog">
     <h3 style="font-size:22px" id="tcTitle">Your trip card</h3>
@@ -3910,13 +3948,71 @@ $("#auBlk").addEventListener("click",async e=>{const b=e.target.closest("[data-u
   const{error}=await sb.from("member_blocks").delete().eq("blocked_id",b.dataset.unblock);b.disabled=false;
   if(error)return toast(sbError(error,"Couldn't unblock them. Try again."));
   BLOCKS.delete(b.dataset.unblock);toast(b.dataset.nm+" is unblocked");renderBlocked();if(TRIP)loadChat(TRIP)});
+/* Extras: an optional page that some accounts unlock. Its label, wording and map data all come from the
+   database (my_extras returns nothing for everyone else), so this code only knows how to draw what it's given. */
+const xdlg=$("#xtra");let XTRA=null,XMAP=null,XLAY=[],XSEL=new Set(),XFT=null,XFI=0;
+async function loadExtras(){const me=ME&&ME.id;XTRA=null;renderXbar();if(!sb||!me)return;
+  const{data,error}=await sb.rpc("my_extras",regArgs({}));if(error||!data||!ME||ME.id!==me)return;XTRA=data;renderXbar()}
+function renderXbar(){const b=$("#xbar");if(!XTRA){b.hidden=true;b.innerHTML="";if(xdlg.open)xdlg.close();return}
+  b.innerHTML=`<button type="button" data-xopen="1"><b>${esc(XTRA.btn)}</b><span>${esc(XTRA.bsub||"")}</span><i aria-hidden="true">›</i></button>`;b.hidden=false}
+function needLeaflet(){return new Promise(res=>{if(LSTATE==="ok"&&window.L)return res(true);if(!LSTATE)loadLeaflet(0);
+  const t=setInterval(()=>{if(LSTATE==="ok"||LSTATE==="fail"){clearInterval(t);res(LSTATE==="ok")}},150)})}
+const xsw=st=>{const o=XTRA.map.styles[st]||{};return`<span class="x-sw${o.radius?" x-pt":""}${!o.fillColor&&!o.radius?" x-ln":""}" style="border-color:${o.radius?o.fillColor:o.color};background:${o.fillColor||"transparent"}"></span>`};
+function xFact(step){const f=XTRA&&XTRA.facts,p=$("#xfact");if(!f||!f.length||!p)return;XFI=(XFI+step+f.length)%f.length;
+  const n=p.cloneNode(false);n.textContent=f[XFI];p.replaceWith(n);clearInterval(XFT);XFT=setInterval(()=>xFact(1),9000)}
+function openXtra(){if(!XTRA)return;const X=XTRA,M=X.map,C=X.cards;XSEL.clear();
+  const open=C.map((c,i)=>[c,i]).filter(([c])=>c.s!=="c"&&c.s!=="ag").sort((a,b)=>a[0].mi-b[0].mi);
+  $("#xtBody").innerHTML=`<div class="xt-h"><h2 id="xtT">${esc(X.title)}</h2></div>
+    ${X.intro||""}${X.facts&&X.facts.length?`<div class="x-fact"><b>${esc(X.factsH||"")}</b><p id="xfact"></p><button type="button" class="link" data-xfact="1">Another</button></div>`:""}
+    <nav class="x-nav">${(X.nav||[]).map(([id,l])=>`<button type="button" class="chip" data-xgo="${esc(id)}">${esc(l)}</button>`).join("")}</nav>
+    <section id="x-map"><div class="x-leg">${M.legend.map(([st,l])=>`<span>${xsw(st)}${esc(l)}</span>`).join("")}</div>
+    <div class="x-nav">${M.filters.map(([k,l])=>`<button type="button" class="chip" data-xf="${esc(k)}" aria-pressed="false">${esc(l)}</button>`).join("")}</div>
+    <div class="x-mapbox" id="xmapbox"></div><div class="x-card" id="xcard" hidden></div>
+    <h4>${esc(M.listOpen)}</h4><ul class="x-plist" id="xplist">${open.map(([c,i])=>`<li data-xi="${i}"><button type="button" data-xc="${i}">${xsw(c.s)}<span>${esc(c.n)}<br><small>${esc(c.sub||"")}</small></span><small>${c.mi<99?c.mi+" mi":""}</small></button></li>`).join("")}</ul>
+    <details><summary>${esc(M.listOff)}</summary><ul class="x-plist">${(M.off||[]).map(i=>`<li><button type="button" data-xc="${i}">${xsw("c")}<span>${esc(C[i].n)}<br><small>${esc(C[i].sub||"")}</small></span></button></li>`).join("")}</ul></details></section>
+    ${X.sections.map(s=>`<section id="${esc(s.id)}"><h3>${esc(s.h)}</h3>${s.html}</section>`).join("")}<div class="x-foot x-mut">${X.foot||""}</div>`;
+  const t=ymd(today()),body=$("#xtBody");
+  body.querySelectorAll("[data-r]").forEach(e=>{const on=e.dataset.r.split(",").some(r=>{const[a,b]=r.split(":");return t>=a&&t<=b});e.classList.toggle("x-on",on);if(e.closest("[data-now]"))e.hidden=!on});
+  body.querySelectorAll("[data-now]").forEach(n=>{const none=n.querySelector("[data-none]");if(none)none.hidden=!!n.querySelector("li[data-r]:not([hidden])")});
+  XFI=Math.floor(Math.random()*((X.facts||[]).length||1));xFact(0);
+  if(!xdlg.open){if(xdlg.showModal)xdlg.showModal();else xdlg.setAttribute("open","")}$("#xtBody").scrollTop=0;xdlg.scrollTop=0;
+  drawXmap()}
+async function drawXmap(){const box=$("#xmapbox");if(!box)return;box.textContent="Loading the map…";if(!await needLeaflet()){box.textContent="The map couldn't load right now.";return}
+  if(!xdlg.open||!box.isConnected)return;box.textContent="";if(XMAP){XMAP.remove();XMAP=null}
+  const M=XTRA.map,q=M.q,S=M.styles,dec=a=>{const o=[];let y=0,x=0;for(let i=0;i<a.length;i+=2){y+=a[i];x+=a[i+1];o.push([y/q,x/q])}return o};
+  XMAP=L.map(box,{scrollWheelZoom:false,preferCanvas:true,zoomSnap:.5}).fitBounds(M.box);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(XMAP);
+  XLAY=[];
+  M.shapes.forEach(sh=>{const st=S[sh.s],g=L.layerGroup();
+    if(sh.f.length)L.polygon(sh.f.map(dec),Object.assign({},st,{stroke:false,fillRule:"nonzero"})).on("click",()=>xCard(sh.c)).addTo(g);
+    if(sh.l.length)L.polyline(sh.l.map(dec),Object.assign({},st,{fill:false,interactive:false})).addTo(g);
+    g.addTo(XMAP);XLAY.push([sh.c,g])});
+  M.lines.forEach(ln=>L.polyline(ln.l.map(dec),Object.assign({},S[ln.s],{fill:false,interactive:false})).addTo(XMAP));
+  M.labels.forEach(([a,b,tx])=>L.marker([a,b],{interactive:false,keyboard:false,icon:L.divIcon({className:"x-zl",html:esc(tx),iconSize:null})}).addTo(XMAP));
+  M.pins.forEach(p=>{const m=L.circleMarker(p.ll,Object.assign({},S[p.s])).bindTooltip(esc(p.t),{direction:"top"}).on("click",()=>xCard(p.c)).addTo(XMAP);XLAY.push([p.c,m])});
+  L.circleMarker(M.home.ll,S.home).bindTooltip(esc(M.home.t),{direction:"top",permanent:true}).addTo(XMAP);
+  xFilter()}
+function xFilter(){if(!XTRA)return;const C=XTRA.cards,ok=i=>{const c=C[i];return c.s==="c"||c.s==="ag"||[...XSEL].every(k=>c.tags.includes(k))};
+  XLAY.forEach(([i,l])=>{if(!XMAP)return;if(ok(i))l.addTo(XMAP);else l.remove()});
+  document.querySelectorAll("#xplist [data-xi]").forEach(li=>li.hidden=!ok(+li.dataset.xi))}
+function xCard(i){const c=XTRA.cards[i],el=$("#xcard");if(!c||!el)return;
+  el.innerHTML=`<div class="x-ch">${xsw(c.s)}<div><b>${esc(c.n)}</b><span>${esc(c.sub||"")}</span></div><button type="button" class="link" data-xcx="1">Close</button></div><dl>${c.rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")}</dl>`;
+  el.hidden=false;el.scrollIntoView({block:"nearest",behavior:"smooth"})}
+$("#xbar").addEventListener("click",e=>{if(e.target.closest("[data-xopen]"))openXtra()});
+xdlg.addEventListener("close",()=>{clearInterval(XFT);XFT=null});
+xdlg.addEventListener("click",e=>{const t=e.target,b=t.closest("button,a");if(!b)return;const d=b.dataset;
+  if(d.xclose){xdlg.close();return}if(d.xfact){xFact(1);return}if(d.xcx){$("#xcard").hidden=true;return}
+  if(d.xgo){const s=document.getElementById(d.xgo);if(s)s.scrollIntoView({behavior:"smooth"});return}
+  if(d.xf){XSEL.has(d.xf)?XSEL.delete(d.xf):XSEL.add(d.xf);b.setAttribute("aria-pressed",String(XSEL.has(d.xf)));xFilter();return}
+  if(d.xc){const i=+d.xc,c=XTRA.cards[i];xCard(i);if(XMAP&&c.ll){XMAP.flyTo(c.ll,12.5,{duration:.6});$("#x-map").scrollIntoView({behavior:"smooth"})}return}
+  const h=b.getAttribute("href");if(b.tagName==="A"&&h&&h[0]==="#"){e.preventDefault();const s=document.getElementById(h.slice(1));if(s)s.scrollIntoView({behavior:"smooth"})}});
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
   if(AUTH_READY&&uid===(ME&&ME.id))return;
-  if(!uid){if(store.get("fa.saved.owner",null)){WANT.clear();FAV.clear();EVS.clear();saveWant();store.set("fa.saved.owner",null)}SAVED_OK=false;ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();DMREP.clear();MATES=[];TINV={};MYINV=new Map();if(frdlg.open)frdlg.close();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
+  if(!uid){if(store.get("fa.saved.owner",null)){WANT.clear();FAV.clear();EVS.clear();saveWant();store.set("fa.saved.owner",null)}SAVED_OK=false;ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();DMREP.clear();MATES=[];TINV={};MYINV=new Map();if(frdlg.open)frdlg.close();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();XTRA=null;renderXbar();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
   const{data}=await sb.from("profiles").select("display_name").eq("id",uid).maybeSingle();
   ME={id:uid,email:session.user.email,name:data&&data.display_name||"New family",terms:(session.user.user_metadata||{}).terms||""};AUTH_READY=true;renderAuthBtn();
   if(adlg.open)adlg.close();
-  await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait(),loadSaved()]);loadNotifs();subNotifs();
+  await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait(),loadSaved()]);loadNotifs();subNotifs();loadExtras();
   const fromG=takeGoogle();if(fromG){sb.auth.updateUser({data:{adult_confirmed:true}}).catch(()=>{});
     if(/^#(trip|friend|chat)=/.test(fromG.hash)&&!location.hash)history.replaceState(null,"",fromG.hash);
     if(ME.name!=="New family")toast("You're signed in")}
