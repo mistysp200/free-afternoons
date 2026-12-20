@@ -7,7 +7,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const { setCsp, switcherHTML, placeCount } = require("./build-lib");
 /* regions in the logo menu on the Maine and Alberta pages; add "nj" when North Jersey launches */
-const MENU = ["me", "ab"];
+const MENU = ["me", "ab", "nj"];
 
 /* ---- Red Deer settings ---- */
 const RD = {
@@ -41,7 +41,10 @@ const ME_COUNT = [/(content="|see |<span class="nplaces">|Free Afternoons: )\d+\
   if (fh !== ME_FREE[1]) throw new Error(`index.html: expected ${ME_FREE[1]} Maine free counts, found ${fh}`);
   const was = orig.replace(ME_COUNT[0], `$1${MENP}$2`).replace(ME_FREE[0], `$1${MEFREE}$2`);
   if (was !== orig) console.log(`index.html: Maine counts set to ${MENP} (${meN} places), ${MEFREE} free (${meNF})`);
-  const now = setCsp(was, "index.html");
+  /* Maine's logo menu follows MENU, so switching a region on never means hand-editing index.html */
+  const menuRe = /<button type="button" class="logob" id="siteSw"[\s\S]*?<div class="sitem" id="siteMenu" hidden>[\s\S]*?<\/div>/g;
+  if ((was.match(menuRe) || []).length !== 1) throw new Error("index.html: expected one logo menu");
+  const now = setCsp(was.replace(menuRe, () => switcherHTML("me", MENU)), "index.html");
   if (now !== orig) fs.writeFileSync(f, now);
   if (now !== was) console.log("index.html: script fingerprint refreshed");
 }

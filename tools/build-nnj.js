@@ -16,7 +16,7 @@ const NJ = {
   sbUrl: "https://villxtnwlhzvkhsgepbm.supabase.co",
   sbKey: "sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf",
   /* true once the site is announced: lets search engines list it, and puts it in the other sites' logo menus */
-  launched: false,
+  launched: true,
 };
 
 const { n: nPlaces, label: NP, free: NFREE } = placeCount(fs.readFileSync(path.join(ROOT, "nnj/places.js"), "utf8"), 50);
@@ -119,7 +119,7 @@ rep(`if(!best||bd>50){toast("That looks outside Maine. Type a Maine town or ZIP 
 rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of North Jersey,`);
 
 /* ---- region switcher: tap the logo (this page lists every region; the others add North Jersey at launch) ---- */
-rep(switcherHTML("me", ["me", "ab"]), switcherHTML("nj", ["nj", "me", "ab"]));
+rep(switcherHTML("me", ["me", "ab", "nj"]), switcherHTML("nj", ["me", "ab", "nj"]));
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
 
 /* ---- check: nothing Maine-specific left ---- */

@@ -26,7 +26,7 @@ const REGIONS = {
     tides: false, emergency: "911",
   },
   nj: {
-    dir: "nnj/", place: "North Jersey", where: "across North Jersey", ca: false, accounts: true, noindex: true,
+    dir: "nnj/", place: "North Jersey", where: "across North Jersey", ca: false, accounts: true, noindex: false,
     db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-17",
     tides: true, shared: true, emergency: "911",
   },
