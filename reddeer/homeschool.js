@@ -23,7 +23,8 @@ window.HSR = {
     AB: "https://www.aheaonline.com/home-education-info/home-education-associate-boards-or-associate-private-independent-schools/",
     CUR: "https://www.alberta.ca/curriculum",
     SSA: "https://schoolsportalberta.ca/system/files/2025-06/asaa-2025-26-policy-handbook_1.pdf",
-    IMM: "https://myhealth.alberta.ca/Topic/Immunization/Pages/school.aspx"
+    IMM: "https://myhealth.alberta.ca/Topic/Immunization/Pages/school.aspx",
+    MEAS: "https://myhealth.alberta.ca/Topic/Immunization/Documents/measles-faq.pdf"
   },
   tabs: [["start", "Start here"], ["law", "The law"], ["advice", "Advice"], ["groups", "Groups"], ["resources", "Resources"]],
 
@@ -40,7 +41,7 @@ window.HSR = {
     ["Is there testing?", "In a supervised program, a teacher from your supervising school evaluates your child's progress at least twice a year. Your child can write the Grade 6 and Grade 9 Provincial Achievement Tests, and you decide which subjects, if any. Nothing is required. Children in programs that aren't supervised can't write these tests.", ["REG", "HB"]],
     ["Can my child take some classes from a school?", "Yes, with a supervising school. In a [shared responsibility program](https://www.alberta.ca/shared-responsibility-program), a school teaches 20% to 80% of the program and you do the rest. Supervised high schoolers can also take one online or distance course a year (up to 5 credits). More in [The law, section 9](#law:9).", ["SR", "HB"]],
     ["Can my child play on a school sports team?", "Sometimes, at high school. [School Sport Alberta](https://schoolsportalberta.ca/) lets a home-ed student play for a member school's team if you live in that school's attendance area, your program is registered through a member school, your school division has a policy that allows it, and both principals support it. Check with your school board.", ["SSA"], "sports"],
-    ["What vaccination records does the school need?", "Alberta Health Services' school immunization program reviews immunization records in Grades 1, 6 and 9, and gives vaccines at school only with your consent. For a class or a team, check with your school.", ["IMM"], "vaccines"],
+    ["What vaccination records does the school need?", "Alberta Health Services' school immunization program reviews immunization records in Grades 1, 6 and 9, and gives vaccines at school only with your consent. If a child who isn't immune is exposed to measles, Alberta's Public Health Act has them stay home from 5 days after the first exposure through 21 days after the last. For a class or a team, check with your school.", ["IMM", "MEAS"], "vaccines"],
     ["What about special needs?", "The province funds the [Association of Independent Schools and Colleges of Alberta (AISCA)](https://aisca.ab.ca/) to help home education families who ask: resources, workshops, virtual consultations, and an assessment when needed.", ["HE"]],
     ["Is an online school the same as home education?", "No. In [online learning](https://www.alberta.ca/online-learning), certificated teachers employed by a school authority teach and supervise your child, and families don't get home education funding. In home education, you direct the learning.", ["OL", "HE"]],
     ["How does high school work?", "In a supervised program, your child can earn credits through course challenges, one online or distance course a year, or shared responsibility, and can write diploma exams. That can lead to an Alberta High School Diploma. Without supervision, credits and a diploma are only possible as a mature student. More in [The law, section 10](#law:10).", ["HB"]],
