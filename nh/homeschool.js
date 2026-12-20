@@ -115,7 +115,7 @@ window.HSR = {
   ],
 
   /* Groups (cards come from places.js listings with gp) */
-  groupsLead: "Nature centers, museums and learning programs around New Hampshire that run programs for homeschoolers, with the plain facts. Each sets its own rules, so ask before you go.",
+  groupsLead: "Co-ops, nature groups and learning programs around New Hampshire, with the plain facts. Each group sets its own rules, so ask before you go.",
   groupsEnd: "Don't see your area? Many local homeschool groups run on Facebook, and the [NHHC](#advice) has a representative in every area of the state.",
   fbPlace: "",
   kinds: { "co-op": "Co-ops", "nature group": "Nature groups", "learning center": "Learning centers", "enrichment program": "Enrichment", "4-H club": "4-H" },
