@@ -14,6 +14,7 @@ const REGIONS = [
   { key: "me", dir: "", focus: [.5, .7], area: "Maine", around: "around Maine", lang: "en" },
   { key: "ab", dir: "reddeer/", focus: [.21, 0], area: "Central Alberta", around: "around central Alberta", lang: "en-CA" },
   { key: "nj", dir: "nnj/", focus: [.5, .3], area: "North Jersey", around: "around North Jersey", lang: "en" },
+  { key: "nh", dir: "nh/", focus: [.5, .5], area: "New Hampshire", around: "around New Hampshire", lang: "en" },
 ];
 const counts = r => [...fs.readFileSync(path.join(ROOT, r.dir, "index.html"), "utf8").matchAll(/class="nplaces">([^<]+)</g)].map(m => m[1]);
 const SCRIPT = `location.replace("../"+location.hash);`;
@@ -62,7 +63,7 @@ for (const r of REGIONS) {
   if (old !== html) fs.writeFileSync(f, html);
   if (!process.argv.includes("--images") && !fs.existsSync(path.join(dir, "card.jpg"))) throw new Error(r.dir + "invite/card.jpg is missing: run node tools/build-invite.js --images");
 }
-console.log("Invite pages built for 3 regions.");
+console.log("Invite pages built for 4 regions.");
 
 if (process.argv.includes("--images")) drawImages().catch(e => { console.error(e.message); process.exit(1); });
 

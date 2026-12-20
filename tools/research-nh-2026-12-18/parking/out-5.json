@@ -1,0 +1,207 @@
+[
+ {
+  "i": 460,
+  "n": "Gilsum Public Library",
+  "pkAddr": "650 Route 10, Gilsum, NH 03448",
+  "url": "https://gilsum-nh.gov/gilsum-public-library/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 332,
+  "n": "Gorham Public Library",
+  "addr": "35 Railroad St, Gorham, NH 03581",
+  "url": "https://gorhamlibrary.org/",
+  "status": "ok",
+  "why": "address only; no coords"
+ },
+ {
+  "i": 485,
+  "n": "Olive G. Pettis Memorial Library",
+  "pk": "Park in the lot closest to the library.",
+  "url": "https://www.goshenlibrary.org/",
+  "status": "ok",
+  "why": "page mentions parking lot areas closest to the library; no street address found"
+ },
+ {
+  "i": 504,
+  "n": "Grafton Public Library",
+  "status": "retry",
+  "why": "no web listed; town site guesses all failed to fetch"
+ },
+ {
+  "i": 486,
+  "n": "Dunbar Free Library",
+  "pkAddr": "401 Route 10 South, Grantham, NH 03753",
+  "addr": "401 Route 10 South, Grantham, NH 03753",
+  "url": "https://dunbarlibrary.org/directions/",
+  "status": "ok",
+  "why": "directions page: library on the left, 0.7 mile from exit 13; no parking text"
+ },
+ {
+  "i": 441,
+  "n": "Stephenson Memorial Library",
+  "addr": "761 Forest Road, Greenfield, NH 03047",
+  "url": "https://stephenson.biblionix.com/catalog/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 389,
+  "n": "Weeks Public Library",
+  "addr": "36 Post Rd, Greenland, NH",
+  "url": "https://www.weekspubliclibrary.org/hours-contact-directions",
+  "status": "ok",
+  "why": "directions: on the right off Route 151 past the triangle"
+ },
+ {
+  "i": 403,
+  "n": "Chamberlin Free Public Library",
+  "pkAddr": "46 Main Street, Greenville, NH 03048",
+  "addr": "46 Main Street, Greenville, NH 03048",
+  "url": "https://www.chamberlinlibrary.org/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 419,
+  "n": "Hancock Town Library",
+  "pk": "Park in the back lot or on the street in front of the library.",
+  "addr": "25 Main Street, Hancock, NH 03449",
+  "url": "https://hancocktownlibrarynh.wordpress.com/",
+  "status": "ok",
+  "why": "wifi note names back parking lot and street in front"
+ },
+ {
+  "i": 461,
+  "n": "Harrisville Public Library",
+  "url": "https://harrisvillenh.org/library/",
+  "status": "none",
+  "why": "read harrisvillenh.org/library; only a PO Box and trustee meeting at 7 Canal Street (not confirmed as library address)"
+ },
+ {
+  "i": 506,
+  "n": "Haverhill Library Association",
+  "pkAddr": "67 Court Street, Haverhill, NH 03765",
+  "addr": "67 Court Street, Haverhill, NH 03765",
+  "url": "https://haverhilllibrarynh.org/contact/",
+  "status": "ok",
+  "why": "address only; old blogspot site points to haverhilllibrarynh.org"
+ },
+ {
+  "i": 507,
+  "n": "Hebron Public Library",
+  "pkAddr": "8 Church Lane, Hebron, NH 03241",
+  "addr": "8 Church Lane, Hebron, NH 03241",
+  "url": "https://www.hebronnhlibrary.org/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 420,
+  "n": "Hill Public Library",
+  "addr": "30 Crescent St, Suite 6, Hill, NH 03243",
+  "url": "https://hillpubliclibrary.com/contact/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 462,
+  "n": "Hinsdale Public Library",
+  "pkAddr": "122 Brattleboro Road, Hinsdale, NH 03451",
+  "addr": "122 Brattleboro Road, Hinsdale, NH 03451",
+  "url": "https://hinsdalenh.gov/library",
+  "status": "ok",
+  "why": "town library page lists Address: 122 Brattleboro Road; no parking text"
+ },
+ {
+  "i": 508,
+  "n": "Holderness Free Library",
+  "url": "https://www.holdernessfreelibrary.org/contact-us.html",
+  "status": "none",
+  "why": "read home, contact-us and about-us pages; only PO Box L, no street address or parking"
+ },
+ {
+  "i": 415,
+  "n": "Rodgers Memorial Library",
+  "pkAddr": "194 Derry Rd (Rt 102), Hudson, NH",
+  "addr": "194 Derry Rd (Rt 102), Hudson, NH",
+  "url": "https://rodgerslibrary.org/directions",
+  "status": "ok",
+  "why": "between Alvirne and Hills Garrison schools; turn at Hills Garrison sign, library is first right"
+ },
+ {
+  "i": 463,
+  "n": "Jaffrey Public Library",
+  "pkAddr": "38 Main Street, Jaffrey, NH 03452",
+  "addr": "38 Main Street, Jaffrey, NH 03452",
+  "url": "https://townofjaffrey.com/183/Library",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 464,
+  "n": "Keene Public Library",
+  "url": "https://keenenh.gov/keene-public-library/",
+  "status": "none",
+  "why": "read library page, about-library and parking-services pages; no street address or parking text for library (only a Winter Street entrance for curbside holds)"
+ },
+ {
+  "i": 307,
+  "n": "Laconia Public Library",
+  "pkAddr": "695 Main Street, Laconia, NH 03246",
+  "addr": "695 Main Street, Laconia, NH 03246",
+  "url": "https://laconianh.gov/723/Contact",
+  "status": "ok",
+  "why": "Gale Memorial Library Building address"
+ },
+ {
+  "i": 509,
+  "n": "Lebanon Public Library",
+  "pkAddr": "9 East Park St, Lebanon, NH 03766",
+  "addr": "9 East Park St, Lebanon, NH 03766",
+  "url": "https://leblibrary.com/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 487,
+  "n": "Miner Memorial Library",
+  "url": "https://lempsternh.org/departments/miner-memorial-library/",
+  "status": "none",
+  "why": "read library and contacts pages; only PO Box 131, no street address"
+ },
+ {
+  "i": 511,
+  "n": "Lincoln Public Library",
+  "pkAddr": "22 Church St, Lincoln, NH 03251",
+  "addr": "22 Church St, Lincoln, NH 03251",
+  "url": "https://www.lincoln.lib.nh.us/contact-us/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 512,
+  "n": "Lisbon Public Library",
+  "pkAddr": "45 School St, Lisbon, NH 03585",
+  "addr": "45 School St, Lisbon, NH 03585",
+  "url": "https://lisbonpubliclibrary.org/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 393,
+  "n": "Aaron Cutler Memorial Library",
+  "pkAddr": "269 Charles Bancroft Highway, Litchfield, NH 03052",
+  "addr": "269 Charles Bancroft Highway, Litchfield, NH 03052",
+  "url": "https://litchfieldnh.gov/222/Aaron-Cutler-Memorial-Library",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 513,
+  "n": "Littleton Public Library",
+  "status": "retry",
+  "why": "littletonpubliclibrary.org fetch failed (www and non-www, http and https)"
+ }
+]

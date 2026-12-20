@@ -7,7 +7,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const { setCsp, switcherHTML, placeCount } = require("./build-lib");
 /* regions in the logo menu on the Maine and Alberta pages; add "nj" when North Jersey launches */
-const MENU = ["me", "ab", "nj"];
+const MENU = ["me", "ab", "nj", "nh"];
 
 /* ---- Red Deer settings ---- */
 const RD = {

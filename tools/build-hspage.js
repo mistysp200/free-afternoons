@@ -9,7 +9,7 @@ const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 let made = 0;
-for (const dir of ["", "reddeer/", "nnj/"]) {
+for (const dir of ["", "reddeer/", "nnj/", "nh/"]) {
   const hsFile = path.join(ROOT, dir, "homeschool.js"), src = path.join(ROOT, dir, "index.html"), out = path.join(ROOT, dir, "homeschool.html");
   if (!fs.existsSync(hsFile)) { if (fs.existsSync(out)) fs.unlinkSync(out); continue; }
   const win = {}; vm.runInNewContext(fs.readFileSync(hsFile, "utf8"), { window: win });

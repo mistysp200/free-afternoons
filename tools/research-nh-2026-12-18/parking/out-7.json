@@ -1,0 +1,209 @@
+[
+ {
+  "i": 521,
+  "n": "Byron G. Merrill Library",
+  "pkAddr": "10 Buffalo Road, Rumney",
+  "addr": "10 Buffalo Road, Rumney NH 03266",
+  "url": "https://www.rumneylibrary.org",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 310,
+  "n": "Sanbornton Public Library",
+  "pkAddr": "27 Meetinghouse Hill Rd, Sanbornton",
+  "addr": "27 Meetinghouse Hill Rd, Sanbornton NH 03269",
+  "url": "https://www.splnh.com/about-us/",
+  "status": "ok",
+  "why": "address; page mentions free WiFi in the parking area"
+ },
+ {
+  "i": 383,
+  "n": "Sandown Public Library",
+  "addr": "305 Main Street, Sandown NH 03873",
+  "url": "https://sandownlibrary.us/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 384,
+  "n": "Seabrook Library",
+  "url": "https://sealib.org/",
+  "status": "retry",
+  "why": "fetch failed on sealib.org; state library directory lists no address"
+ },
+ {
+  "i": 386,
+  "n": "Somersworth Public Library",
+  "url": "https://www.somersworthnh.gov/somersworth-public-library",
+  "status": "retry",
+  "why": "403 Cloudflare on all somersworthnh.gov pages"
+ },
+ {
+  "i": 491,
+  "n": "Libbie Cass Memorial Library",
+  "pkAddr": "2748 Main St, Springfield",
+  "addr": "2748 Main St, Springfield NH 03284",
+  "url": "http://libbiecass.weebly.com/contact.html",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 470,
+  "n": "Davis Public Library",
+  "pkAddr": "1391 Route 123 North, Stoddard",
+  "addr": "1391 Route 123 North, Stoddard NH 03464",
+  "url": "https://stoddardnh.org/1205/Library",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 522,
+  "n": "Richardson Memorial Library",
+  "pkAddr": "1411 Route 117, Sugar Hill",
+  "addr": "1411 Route 117, Sugar Hill NH 03586",
+  "url": "https://www.richardson-memorial-library.org/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 471,
+  "n": "Sullivan Public Library",
+  "url": "https://townofsullivannh.com/library",
+  "status": "none",
+  "why": "library page shows only PO Box 92; 452 Centre St is the town office address, not confirmed as library"
+ },
+ {
+  "i": 492,
+  "n": "Abbott Library",
+  "pkAddr": "11 Soonipi Circle, Sunapee",
+  "addr": "11 Soonipi Circle, Sunapee NH 03782",
+  "url": "https://www.abbottlibrary.org/history/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 472,
+  "n": "Surry Reed Free Library",
+  "pkAddr": "8 Village Rd, Surry",
+  "addr": "8 Village Rd, Surry NH 03431",
+  "url": "https://surry.nh.gov/library-2/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 442,
+  "n": "Sutton Free Library",
+  "addr": "5 Corporation Hill Road, Sutton NH 03260",
+  "url": "https://www.suttonfreelibrary.com/hours-directions",
+  "status": "ok",
+  "why": "address; existing parking line matches page"
+ },
+ {
+  "i": 473,
+  "n": "Mt. Caesar Union Library",
+  "pkAddr": "628 Old Homestead Hwy, Swanzey",
+  "addr": "628 Old Homestead Hwy, Swanzey NH 03446",
+  "url": "https://mtcaesarunionlibrary.weebly.com",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 523,
+  "n": "Thornton Public Library",
+  "pkAddr": "1884 NH Route 175, Thornton",
+  "addr": "1884 NH Route 175, Thornton NH 03285",
+  "url": "https://thorntonpubliclibrary.org/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 475,
+  "n": "Gay-Kimball Library",
+  "pkAddr": "10 South Main St, Troy",
+  "addr": "10 South Main St, Troy NH 03465",
+  "url": "https://www.troylibrary.us/about-us/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 327,
+  "n": "Twin Mountain Public Library",
+  "url": "https://carrollnh.org/departments/library/",
+  "status": "none",
+  "why": "page shows only PO Box 149; 92 School Street already on file, no coordinates"
+ },
+ {
+  "i": 493,
+  "n": "Unity Free Public Library",
+  "url": "https://townofunitynh.org/",
+  "status": "none",
+  "why": "home and contact pages read; no library address or parking found"
+ },
+ {
+  "i": 476,
+  "n": "Walpole Town Library (Bridge Memorial)",
+  "pkAddr": "48 Main Street, Walpole",
+  "addr": "48 Main Street, Walpole NH 03608",
+  "url": "https://walpoletownlibrary.org/hours-contact-information-2/",
+  "status": "ok",
+  "why": "address only (North Walpole branch is 70 Church Street, next to fire station)"
+ },
+ {
+  "i": 524,
+  "n": "Joseph Patch Library",
+  "url": "https://www.warren-nh.com/departments/library",
+  "status": "none",
+  "why": "page has Get Directions link but no street address in text"
+ },
+ {
+  "i": 494,
+  "n": "Shedd Free Library",
+  "pkAddr": "46 N Main Street, Washington",
+  "addr": "46 N Main Street, Washington NH 03280",
+  "url": "https://www.sheddfreelibrary.org/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 525,
+  "n": "Osceola Library",
+  "url": "https://www.watervillevalleynh.gov/osceola-library",
+  "status": "retry",
+  "why": "403 Cloudflare"
+ },
+ {
+  "i": 447,
+  "n": "Webster Free Public Library",
+  "url": "https://www.webster-nh.gov/departments/library/children_teens.php",
+  "status": "none",
+  "why": "address 947 Battle Street already on file; no parking or coordinates on pages read"
+ },
+ {
+  "i": 526,
+  "n": "Webster Memorial Library",
+  "pkAddr": "20 Wentworth Village Road, Wentworth",
+  "addr": "20 Wentworth Village Road, Wentworth NH 03282",
+  "url": "https://wentworth-nh.org/departments/library/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 510,
+  "n": "Kilton Public Library",
+  "pkAddr": "80 Main St, West Lebanon",
+  "addr": "80 Main St, West Lebanon NH 03784",
+  "url": "https://leblibrary.com/",
+  "status": "ok",
+  "why": "address only"
+ },
+ {
+  "i": 474,
+  "n": "Stratton Free Library",
+  "pkAddr": "9 Main Street, West Swanzey",
+  "addr": "9 Main Street, West Swanzey NH",
+  "url": "https://www.swanzeynh.gov/government/boards_committees/stratton_free_library.php",
+  "status": "ok",
+  "why": "address only"
+ }
+]

@@ -11,11 +11,11 @@ const { setCsp, switcherHTML, placeCount, replacer } = require("./build-lib");
 
 /* ---- New Hampshire settings ---- */
 const NH = {
-  /* Accounts and trips are off until the shared Maine database knows region "nh" (SQL in supabase/). Empty: the page runs without them. */
-  sbUrl: "",
-  sbKey: "",
+  /* the shared Maine database (region "nh" since supabase/031_new_hampshire.sql) */
+  sbUrl: "https://villxtnwlhzvkhsgepbm.supabase.co",
+  sbKey: "sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf",
   /* true once the site is announced: lets search engines list it, and puts it in the other sites' logo menus */
-  launched: false,
+  launched: true,
 };
 
 const { n: nPlaces, label: NP, free: NFREE } = placeCount(fs.readFileSync(path.join(ROOT, "nh/places.js"), "utf8"), 50);
@@ -34,8 +34,8 @@ if (!fs.existsSync(path.join(ROOT, "nh/reading.js"))) repRe(/<script src="readin
 rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · New Hampshire</title>` + (NH.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
   `content="${NP} places around New Hampshire for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
-rep(`<meta name="theme-color" content="#0f5c3f"`, `<meta name="theme-color" content="#1b2a8a"`);
-rep(`<meta name="theme-color" content="#0b4330"`, `<meta name="theme-color" content="#152068"`);
+rep(`<meta name="theme-color" content="#0f5c3f"`, `<meta name="theme-color" content="#34526b"`);
+rep(`<meta name="theme-color" content="#0b4330"`, `<meta name="theme-color" content="#223646"`);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · New Hampshire">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nh/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nh/preview.jpg"`);
@@ -117,7 +117,7 @@ rep(`if(!best||bd>50){toast("That looks outside Maine. Type a Maine town or ZIP 
 rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of New Hampshire,`);
 
 /* ---- region switcher: tap the logo (this page lists every region; the others add New Hampshire at launch) ---- */
-rep(switcherHTML("me", ["me", "ab", "nj"]), switcherHTML("nh", ["me", "ab", "nj", "nh"]));
+rep(switcherHTML("me", ["me", "ab", "nj", "nh"]), switcherHTML("nh", ["me", "ab", "nj", "nh"]));
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
 
 /* ---- check: nothing Maine-specific left ---- */

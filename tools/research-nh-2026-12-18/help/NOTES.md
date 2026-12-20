@@ -1,0 +1,4 @@
+# NH help notes (Dec 20)
+- 34 entries; short of 35-50. Not added because no official page or number was confirmed: Granite Advantage page, NH Poison/other lines, sexual assault hotline 1-800-277-5570 (seen only in a search summary; the DV helpline covers both per DHHS), Head Start phone, 603 Legal Aid alt number 1-800-639-5290 (NHLA page), child care resource and referral, Granite United Way, holiday meal help (no dated official page found, so no holiday entries).
+- Many DHHS pages carry no phone; those use "1-844-275-3447" (DHHS Customer Service) only where DHHS pages state it for that service (SNAP ABAWD text, contact directory). Child Care Scholarship, TANF and Medicaid use it as the general DHHS line: worth a recheck.
+- CAA rows cover only one main number per agency; Strafford/Manchester numbers from energy.nh.gov list.

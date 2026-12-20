@@ -9,11 +9,11 @@
        token (supabase.com/dashboard/account/tokens) in supabase/access-token.txt or SUPABASE_ACCESS_TOKEN.   */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const REGIONS = { root: "places.js", reddeer: "reddeer/places.js", nnj: "nnj/places.js" };
+const REGIONS = { root: "places.js", reddeer: "reddeer/places.js", nnj: "nnj/places.js", nh: "nh/places.js" };
 /* All three regions share Maine's database (supabase/025_kinnelon.sql, 026_alberta.sql): each file replaces only its own region's rows. */
-const REGION = { root: "me", nnj: "nj", reddeer: "ab" }, LABEL = { root: "Maine", nnj: "North Jersey", reddeer: "Alberta" };
+const REGION = { root: "me", nnj: "nj", reddeer: "ab", nh: "nh" }, LABEL = { root: "Maine", nnj: "North Jersey", reddeer: "Alberta", nh: "New Hampshire" };
 const ARGS = process.argv.slice(2), APPLY = ARGS.includes("--apply"), arg = ARGS.find(a => !a.startsWith("--"));
-const want = arg ? [arg] : ["root", "nnj", "reddeer"], written = [];
+const want = arg ? [arg] : ["root", "nnj", "reddeer", "nh"], written = [];
 fs.mkdirSync(path.join(ROOT, "supabase"), { recursive: true });
 for (const r of want) {
   if (!REGIONS[r]) { console.error("Unknown region " + r); process.exit(1); }

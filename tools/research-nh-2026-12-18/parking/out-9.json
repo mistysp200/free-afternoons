@@ -1,0 +1,218 @@
+[
+ {
+  "i": 551,
+  "n": "Mount Washington Observatory Weather Discovery Center",
+  "pkAddr": "2779 White Mountain Highway, North Conway",
+  "addr": "2779 White Mountain Highway, North Conway, NH 03860",
+  "url": "https://mountwashington.org/about-us/visit-us/",
+  "status": "ok",
+  "why": "Visit page gives North Conway address (also admin offices); no parking text; Weather Discovery Center page 404"
+ },
+ {
+  "i": 224,
+  "n": "Monadnock Center for History and Culture",
+  "url": "https://monadnockcenter.org/planning-a-visit/",
+  "status": "retry",
+  "why": "fetch failed on monadnockcenter.org (all variants)"
+ },
+ {
+  "i": 253,
+  "n": "Museum of the White Mountains",
+  "url": "https://www.plymouth.edu/mwm/about-us/plan-your-visit",
+  "status": "retry",
+  "why": "403 access denied; /mwm/ home has no address"
+ },
+ {
+  "i": 391,
+  "n": "Portsmouth Athenaeum",
+  "addr": "6-9 Market Square, Portsmouth, NH",
+  "url": "https://portsmouthathenaeum.org/",
+  "status": "ok",
+  "why": "Home page says 6-9 Market Square (current pk says 6 to 8); no coordinates"
+ },
+ {
+  "i": 227,
+  "n": "Seacoast Science Center",
+  "url": "https://www.seacoastsciencecenter.org/visit/admission-hours/",
+  "status": "retry",
+  "why": "fetch failed on seacoastsciencecenter.org (all variants)"
+ },
+ {
+  "i": 255,
+  "n": "Extreme Mount Washington Museum",
+  "pkAddr": "1598 Mt Washington Auto Road, Sargent's Purchase, NH 03589",
+  "addr": "1598 Mt Washington Auto Road, Sargent's Purchase, NH 03589",
+  "url": "https://www.nhstateparks.org/find-parks-trails/mt-washington-state-park",
+  "status": "ok",
+  "why": "State park page address; museum is inside Sherman Adams Summit Building (closed for season, reopens May 2027); no parking text"
+ },
+ {
+  "i": 587,
+  "n": "Clark Museum Complex",
+  "pkAddr": "233 S. Main Street, Wolfeboro",
+  "addr": "233 S. Main Street, Wolfeboro, NH 03894",
+  "url": "https://www.wolfeborohistoricalsociety.org/",
+  "status": "ok",
+  "why": "Home and contact pages give address only"
+ },
+ {
+  "i": 198,
+  "n": "TimberTown Playground",
+  "pkAddr": "20 County Road, Bedford",
+  "addr": "20 County Road, Bedford, NH 03110",
+  "url": "https://bedfordnh.myrec.com/info/facilities/details.aspx?FacilityID=9978",
+  "status": "ok",
+  "why": "Facility page: Ann DeNicola Memorial Playground (aka TimberTown), address only"
+ },
+ {
+  "i": 199,
+  "n": "Legacy Park Skatepark",
+  "pkAddr": "200 New Boston Road, Bedford",
+  "addr": "200 New Boston Road, Bedford, NH 03110",
+  "url": "https://bedfordnh.myrec.com/info/facilities/default.aspx",
+  "status": "ok",
+  "why": "Earl G. Legacy Park - Legacy Skatepark address; no parking text"
+ },
+ {
+  "i": 161,
+  "n": "Sarah B.H. Smith Riverside Park and Beswick Skate Park",
+  "pkAddr": "43 Washington Street, Claremont",
+  "addr": "43 Washington Street, Claremont, NH 03743",
+  "url": "https://sites.google.com/view/claremont-parks-rec/parks/sarah-b-h-smith-riverside-park",
+  "status": "ok",
+  "why": "Park page location only"
+ },
+ {
+  "i": 163,
+  "n": "Barnes Park",
+  "pkAddr": "9 Bernard Way, Claremont",
+  "addr": "9 Bernard Way, Claremont, NH 03743",
+  "url": "https://sites.google.com/view/claremont-parks-rec/parks/barnes-park",
+  "status": "ok",
+  "why": "Park page location only"
+ },
+ {
+  "i": 164,
+  "n": "Moody Park",
+  "pkAddr": "152 Maple Avenue, Claremont",
+  "addr": "152 Maple Avenue, Claremont, NH 03743",
+  "url": "https://sites.google.com/view/claremont-parks-rec/parks/moody-park",
+  "status": "ok",
+  "why": "Park page location; mentions seasonal portable toilet at park entrance, no parking text"
+ },
+ {
+  "i": 176,
+  "n": "Keach Park",
+  "pk": "Parking lot at 7 Newton Avenue.",
+  "addr": "2 Newton Avenue, Concord, NH 03301",
+  "url": "https://concordnh.gov/1269/Community-Pools",
+  "status": "ok",
+  "why": "City pool page says lot is at 7 Newton Ave; facility page lists 2 Newton Ave"
+ },
+ {
+  "i": 177,
+  "n": "Merrill Park",
+  "pkAddr": "27 Eastman Street, Concord",
+  "addr": "27 Eastman Street, Concord, NH 03301",
+  "url": "https://www.concordnh.gov/Facilities/Facility/Details/-16",
+  "status": "ok",
+  "why": "Facility page address only"
+ },
+ {
+  "i": 178,
+  "n": "Garrison Park",
+  "pkAddr": "31 Hutchins Street, Concord",
+  "addr": "31 Hutchins Street, Concord, NH 03301",
+  "url": "https://www.concordnh.gov/Facilities/Facility/Details/-18",
+  "status": "ok",
+  "why": "Facility page address only"
+ },
+ {
+  "i": 180,
+  "n": "Kiwanis Waterfront Park and Skate Park",
+  "pkAddr": "15 Loudon Road, Concord",
+  "addr": "15 Loudon Road, Concord, NH 03301",
+  "url": "https://www.concordnh.gov/Facilities/Facility/Details/-23",
+  "status": "ok",
+  "why": "Park is behind Everett Arena; address only, no public parking statement"
+ },
+ {
+  "i": 191,
+  "n": "Alexander-Carr Park",
+  "pkAddr": "28 Pierce Ave, Derry (behind Parkland Medical Center)",
+  "addr": "28 Pierce Ave, Derry, NH 03038",
+  "url": "https://www.derrynh.gov/Facilities/Facility/Details/-1",
+  "status": "ok",
+  "why": "Facility page address only"
+ },
+ {
+  "i": 192,
+  "n": "Don Ball Park and Splash Pad",
+  "pkAddr": "14 Humphrey Road, Derry (off By Pass 28)",
+  "addr": "14 Humphrey Road, Derry, NH 03038",
+  "url": "https://www.derrynh.gov/Facilities/Facility/Details/-5",
+  "status": "ok",
+  "why": "Facility pages address; playground rules PDF mentions designated bus parking area only"
+ },
+ {
+  "i": 193,
+  "n": "Hood Park",
+  "pkAddr": "4 Rollins Street, Derry",
+  "addr": "4 Rollins Street, Derry, NH 03038",
+  "url": "https://www.derrynh.gov/Facilities/Facility/Details/-8",
+  "status": "ok",
+  "why": "Facility page address only"
+ },
+ {
+  "i": 208,
+  "n": "Henry Law Park Adventure Playground and Splash Pad",
+  "url": "https://www.dover.nh.gov/services/online-services/news-events/news-2026/splash-pad-open-for-season.html",
+  "status": "none",
+  "why": "Read splash pad news and Parks and Playgrounds page; only says next to Indoor Pool and Children's Museum, no address or parking; henry-law-park page 404"
+ },
+ {
+  "i": 196,
+  "n": "Hudson Greeley Park",
+  "pkAddr": "Greeley Street at the intersection with Central Street/Route 111, Hudson",
+  "addr": "Greeley Street at Central Street (Route 111), Hudson, NH",
+  "url": "https://nh-hudson.civicplus.com/1210/Hudson-Parks-and-Trails",
+  "status": "ok",
+  "why": "Town page location only, no parking text"
+ },
+ {
+  "i": 197,
+  "n": "Merrifield Park",
+  "pkAddr": "2B Burnham Road, Hudson",
+  "addr": "2B Burnham Road, Hudson, NH",
+  "url": "https://nh-hudson.civicplus.com/1210/Hudson-Parks-and-Trails",
+  "status": "ok",
+  "why": "Town page address only"
+ },
+ {
+  "i": 166,
+  "n": "Humiston Park",
+  "pkAddr": "31 Howard Hill Road, Jaffrey",
+  "addr": "31 Howard Hill Road, Jaffrey, NH",
+  "url": "https://www.townofjaffrey.com/428/Parks-Facilities",
+  "status": "ok",
+  "why": "Town parks page address only"
+ },
+ {
+  "i": 159,
+  "n": "Wheelock Park",
+  "pkAddr": "Park Ave, Keene",
+  "addr": "Park Ave, Keene, NH 03431",
+  "url": "https://keenenh.gov/wp-content/uploads/2026/08/2026-SUMMER-POOL-GUIDE-2.pdf",
+  "status": "ok",
+  "why": "Pool guide: Wheelock Pool, Park Ave, located in Wheelock Park; no parking text"
+ },
+ {
+  "i": 160,
+  "n": "Robin Hood Park",
+  "pk": "Parking is available at the park, 55 Reservoir St.",
+  "addr": "55 Reservoir St, Keene, NH 03431",
+  "url": "https://keeneparks.recdesk.com/Community/Facility/Detail?facilityId=67",
+  "status": "ok",
+  "why": "Facility page lists Parking among amenities and the address"
+ }
+]

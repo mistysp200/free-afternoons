@@ -16,6 +16,7 @@ const REGIONS = [
   { key: "me", dir: "", place: "Maine", lang: "en" },
   { key: "ab", dir: "reddeer/", place: "Central Alberta", lang: "en-CA" },
   { key: "nj", dir: "nnj/", place: "North Jersey", lang: "en" },
+  { key: "nh", dir: "nh/", place: "New Hampshire", lang: "en" },
 ];
 /* every phone number in the text becomes its own link */
 const tel = t => `<span class="tel">${esc(t).replace(/(?<![-\d])(?:(?:1[-. ])?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}|310[-. ]\d{4}|[2-9]11|988)(?![-\d])/g, m => `<a href="tel:${m.replace(/\D/g, "")}">${m}</a>`)}</span>`;

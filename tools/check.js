@@ -18,7 +18,7 @@ try { execFileSync(process.execPath, ["tools/build-reddeer.js"], { stdio: "inher
 catch (e) { fail("build-reddeer failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" }); ok("North Jersey page built"); }
 catch (e) { fail("build-nnj failed (see above)"); }
-try { execFileSync(process.execPath, ["tools/build-nh.js"], { stdio: "inherit" }); ok("New Hampshire page built (unpublished)"); }
+try { execFileSync(process.execPath, ["tools/build-nh.js"], { stdio: "inherit" }); ok("New Hampshire page built"); }
 catch (e) { fail("build-nh failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
 catch (e) { fail("stamp-assets failed (see above)"); }
@@ -29,19 +29,19 @@ catch (e) { fail("build-hspage failed (see above)"); }
    tools/place-order.json holds every place's name by position. Appending is fine (the file grows); anything that moves,
    removes or renames an existing position fails. A deliberate rename: node tools/check.js --accept-order. */
 { const f = "tools/place-order.json", old = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}, next = {}, accept = process.argv.includes("--accept-order"); let moved = 0;
-  for (const dir of [".", "reddeer", "nnj"]) {
+  for (const dir of [".", "reddeer", "nnj", "nh"]) {
     const names = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")().map(p => p.n), was = old[dir] || [];
     next[dir] = names;
     if (!accept) for (let i = 0; i < was.length; i++) if (names[i] !== was[i]) { moved++; fail(`${dir}/places.js: position ${i} (id p${i}) was "${was[i]}", now "${names[i] === undefined ? "(missing)" : names[i]}". Places must only be added at the end; to merge use {n,same}, to drop use {n,gone:1}`); if (moved > 5) break; }
   }
   if (!moved) { fs.writeFileSync(f, JSON.stringify(next)); ok("place order intact (" + Object.values(next).map(a => a.length).join(" / ") + " places)"); } }
 
-for (const f of ["index.html", "reddeer/index.html", "nnj/index.html"]) {
+for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index.html"]) {
   const s = fs.readFileSync(f, "utf8"), m = s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
   try { new Function(m[1]); ok(f + " script parses"); } catch (e) { fail(f + ": " + e.message); }
 }
 
-for (const dir of [".", "reddeer", "nnj"]) {
+for (const dir of [".", "reddeer", "nnj", "nh"]) {
   const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")();
   const live = new Set(P.filter(p => !p.same && !p.gone).map(p => p.n));
   const W = {}; new Function("window", fs.readFileSync(path.join(dir, "events.js"), "utf8"))(W);
@@ -63,7 +63,7 @@ for (const dir of [".", "reddeer", "nnj"]) {
 
 /* "Did you know?": no repeats. One fact belongs to one listing, across all three sites (tools/did-you-know.md). */
 { const seen = new Map(), twice = [];
-  for (const dir of [".", "reddeer", "nnj"]) for (const p of new Function(fs.readFileSync(`${dir}/places.js`, "utf8") + ";return PLACES")()) {
+  for (const dir of [".", "reddeer", "nnj", "nh"]) for (const p of new Function(fs.readFileSync(`${dir}/places.js`, "utf8") + ";return PLACES")()) {
     if (p.same || p.gone || !p.dy) continue;
     for (const [text] of p.dy) { const k = text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       if (seen.has(k)) twice.push(`${seen.get(k)} and ${p.n}`); else seen.set(k, p.n); } }
@@ -81,13 +81,13 @@ for (const dir of [".", "reddeer", "nnj"]) {
   const norm = s => s.toLowerCase().replace(/’/g, "'").replace(/'s\b/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
   const re = new RegExp("((?:[A-Z][\\w'’-]*\\s+(?:of\\s+)?){2,6}(?:" + KIND + "))\\b", "g");
   const list = process.argv.includes("--gaps");
-  for (const dir of [".", "reddeer", "nnj"]) {
+  for (const dir of [".", "reddeer", "nnj", "nh"]) {
     const src = fs.readFileSync(path.join(dir, "places.js"), "utf8").replace(/ll:\[\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\]/g, 'll:["$1","$2"]');
     const { P, T } = new Function(src + ";return{P:PLACES,T:typeof TOWNS==='object'?TOWNS:{}}")();
     const live = P.filter(p => !p.same && !p.gone);
     const rough = live.filter(p => Array.isArray(p.ll) && p.ll.some(v => (String(v).split(".")[1] || "").length < 4));
     /* (a2) out-of-town pins: more than FAR km from the nearest centre of the listing's town (towns.js); towns not in the table are skipped */
-    const TW = new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + { ".": "ME_TOWNS", reddeer: "AB_TOWNS", nnj: "NJ_TOWNS" }[dir])();
+    const TW = new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + { ".": "ME_TOWNS", reddeer: "AB_TOWNS", nnj: "NJ_TOWNS", nh: "NH_TOWNS" }[dir])();
     const FAR = dir === "nnj" ? 10 : 15, kmTo = (a, b) => { const R = Math.PI / 180, x = Math.sin((b[0] - a[0]) * R / 2) ** 2 + Math.cos(a[0] * R) * Math.cos(b[0] * R) * Math.sin((b[1] - a[1]) * R / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
     const far = live.filter(p => Array.isArray(p.ll) && !p.st).map(p => { const ll = p.ll.map(Number), ts = TW.filter(t => t[0] === p.t); return ts.length ? [p, Math.min(...ts.map(t => kmTo(ll, [t[t.length - 2], t[t.length - 1]])))] : null; }).filter(x => x && x[1] > FAR);
     const known = [...P.map(p => p.n), ...Object.keys(T), ...live.map(p => p.t || "")].map(norm).filter(Boolean);
@@ -111,14 +111,14 @@ for (const dir of [".", "reddeer", "nnj"]) {
      and within 8 miles (beyond that the card says "No picks close by yet"). Counted per county (Maine, North Jersey;
      NY/PA places by state) or per town (Alberta, whose town list has no counties). --gaps lists the worst areas. */
   const mi = (a, b) => { const r = Math.PI / 180, dl = (b[0] - a[0]) * r, dg = (b[1] - a[1]) * r, x = Math.sin(dl / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dg / 2) ** 2; return 7917.6 * Math.asin(Math.sqrt(x)); };
-  for (const [dir, tv] of [[".", "ME_TOWNS"], ["nnj", "NJ_TOWNS"], ["reddeer", null]]) {
+  for (const [dir, tv] of [[".", "ME_TOWNS"], ["nnj", "NJ_TOWNS"], ["nh", "NH_TOWNS"], ["reddeer", null]]) {
     const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")().filter(p => !p.same && !p.gone && Array.isArray(p.ll));
     const F = {}; new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F);
     const E = F.EATS.filter(e => e.ll);
     const TW = tv ? new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + tv)() : [];
     const area = p => {
       if (!tv) return p.t || "?";
-      if (p.st && p.st !== (tv === "NJ_TOWNS" ? "NJ" : "ME")) return p.st;
+      if (p.st && p.st !== ({ NJ_TOWNS: "NJ", NH_TOWNS: "NH" }[tv] || "ME")) return p.st;
       const byName = TW.find(t => t[0] === p.t); if (byName) return byName[1];
       let best = null, bd = 1e9; for (const t of TW) { const d = mi(p.ll, [t[2], t[3]]); if (d < bd) { bd = d; best = t[1]; } } return best || "?";
     };
@@ -137,14 +137,14 @@ for (const dir of [".", "reddeer", "nnj"]) {
 {
   const L = require("./filter-lib.js"), prints = new Set();
   const real = [];                                   // every real name on the three sites: places, towns, events, food spots
-  for (const dir of [".", "reddeer", "nnj"]) {
+  for (const dir of [".", "reddeer", "nnj", "nh"]) {
     const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")();
     const W = {}, F = {}; new Function("window", fs.readFileSync(path.join(dir, "events.js"), "utf8"))(W);
     new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F);
     real.push(...P.flatMap(p => [p.n, p.t]), ...W.EVENTS.map(e => e.n), ...F.EATS.map(e => e.n));
   }
   const names = [...new Set(real.filter(s => typeof s === "string" && s))];
-  for (const f of ["index.html", "reddeer/index.html", "nnj/index.html"]) {
+  for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index.html"]) {
     try {
       const T = L.load(f), miss = [];
       for (const s of [...L.PASS, ...names]) if (T.problem(s)) miss.push(`"${s}" refused (${T.problem(s)})`);
@@ -177,7 +177,7 @@ try { ok(execFileSync(process.execPath, ["tools/dyk-tests.js"], { encoding: "utf
 catch (e) { fail(String(e.stderr || e.stdout || e.message).trim()); }
 
 /* listed-places SQL: each file may delete only its own region's rows, never the whole table, never TRUNCATE (the database refuses cross-region deletes) */
-{ const want = { maine: "me", nnj: "nj", reddeer: "ab" };
+{ const want = { maine: "me", nnj: "nj", reddeer: "ab", nh: "nh" };
   for (const [f, rg] of Object.entries(want)) {
     const file = `supabase/listed-places-${f}.sql`;
     if (!fs.existsSync(file)) { console.log(`! ${file} missing: node tools/listed-places-sql.js`); continue; }
