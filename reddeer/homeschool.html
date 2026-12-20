@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-F7XISgBR9HlbMByTmsyY7fAJspubJGndPV74qqwn5vA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+1AxIIONU7sXmJgPfjAZ6HCbFkxK/TDu0chdcaUw7O4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="36dd5d6cc6">
 <title>Home Education Resources · Free Afternoons · Central Alberta</title>
@@ -379,6 +379,9 @@ input,select,textarea{border-radius:10px}
 .leaflet-container .leaflet-bar a,.leaflet-container .leaflet-bar a:hover{width:34px;height:34px;line-height:34px;border-radius:0;background:color-mix(in srgb,var(--gold) 26%,var(--card));color:var(--ink);border-bottom-color:var(--edge2)}
 .leaflet-container .leaflet-bar a:hover{background:color-mix(in srgb,var(--gold) 45%,var(--card))}
 .leaflet-container .leaflet-control-attribution{font-size:10px;line-height:1.3;padding:1px 5px}
+.leaflet-marker-icon.pclu{display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--onGold);border:2px solid #fff;font:700 12px/1 Inter,sans-serif;box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 28%,transparent),0 2px 6px rgba(0,0,0,.3);cursor:pointer}
+.pclu.shut{background:#fff;color:var(--sea2);border-color:var(--sea2);box-shadow:0 0 0 4px color-mix(in srgb,var(--sea2) 18%,transparent),0 2px 6px rgba(0,0,0,.25)}
+.clpop .leaflet-popup-content-wrapper{border-radius:12px}.clpop .leaflet-popup-content{margin:10px 14px;font:13px/1.4 Inter,sans-serif}.clpop .clh{margin:0 0 4px;font-weight:700}.clpop ul{margin:0;padding:0;list-style:none;max-height:220px;overflow:auto}.clpop li{padding:3px 0}.clpop .link{text-align:left}
 .homepin{background:none;border:0;filter:drop-shadow(0 2px 2px rgba(0,0,0,.45))}.homepin svg{display:block;width:30px;height:40px}.homepin{cursor:pointer}.homepin:focus-visible{outline:3px solid var(--buoy);outline-offset:2px;border-radius:50%}#pmenu{min-width:140px}#pmenu .mlk{margin:0}
 .mlk.you{background:#d6452b;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:9px;height:9px;margin-left:2px}
 .mlk.you.pr{width:10px;height:10px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 32%,rgba(255,255,255,.3) 55%,rgba(255,255,255,0) 75%),linear-gradient(225deg,#e40303 0 18%,#ff8c00 0 34%,#ffed00 0 50%,#008026 0 66%,#004dff 0 82%,#750787 0);box-shadow:0 0 0 1px rgba(0,0,0,.18)}
@@ -2918,53 +2921,62 @@ function mapZoom(d,e){const z0=LMAP.getZoom(),z=Math.max(LMAP.getMinZoom(),Math.
   if(HOME.unset||!LMAP.getBounds().contains(HOME.ll))return LMAP.setZoom(z);
   const half=LMAP.getSize().divideBy(2),hp=LMAP.latLngToContainerPoint(HOME.ll),to=d>0?hp.add(half.subtract(hp).multiplyBy(.5)):hp;
   LMAP.setView(LMAP.unproject(LMAP.project(HOME.ll,z).subtract(to).add(half),z),z)}
-/* pins closer than a fingertip fan out in a small ring around their middle, and none sits under the town pin; worked out again at
-   each zoom from the true spots. Big clumps (zoomed far out) are left as they are: zooming in opens them up. */
-let SPR=[];
+/* zoomed out, pins that would sit on top of each other join into one round count ("12") at their middle; zooming in splits them,
+   and from zoom 14 only pins on practically the same spot stay together (their count opens a list). Worked out again at each zoom from
+   the true spots, so nothing is ever moved off its real place, except a lone pin or count hidden under your town pin, which steps aside. */
+let SPR=[],CLAY=null;const CLZ=14;
 /* a map pin: on a phone the first tap shows its label and the second (pin or label) opens the small card over the map; with a mouse, hovering shows the label and a click opens the card. The list stays where it was. */
 let PTAP=null,PTM=null;
 /* a pin's label stays up for a moment after the mouse leaves the pin, and while the mouse is on the label, so "Click for details" can be reached */
 let HVM=null,HVT=null,HVIN=false;
-/* with a mouse, a pin in a crowd (where a click zooms in) shows no label until the map is zoomed in far enough, so the labels never cover the spot you want to click */
-function hoverKeep(m){m.off("mouseout",m.closeTooltip,m);if(!touchDevice())m.off("mouseover",m._openTooltip,m);m.on("mouseover",()=>{clearTimeout(HVT);if(HVM&&HVM!==m&&HVM!==PTM)HVM.closeTooltip();HVM=m;if(!touchDevice()&&!m.isTooltipOpen()&&!crowdN(m.getLatLng()))m.openTooltip()});
+/* hovering a pin shows its label; one label at a time */
+function hoverKeep(m){m.off("mouseout",m.closeTooltip,m);if(!touchDevice())m.off("mouseover",m._openTooltip,m);m.on("mouseover",()=>{clearTimeout(HVT);if(HVM&&HVM!==m&&HVM!==PTM)HVM.closeTooltip();HVM=m;if(!touchDevice()&&!m.isTooltipOpen())m.openTooltip()});
   m.on("mouseout",()=>{clearTimeout(HVT);HVT=setTimeout(()=>{if(!HVIN&&HVM===m&&m!==PTM)m.closeTooltip()},350)});return m}
 document.addEventListener("mouseover",e=>{if(e.target.closest&&e.target.closest(".ptip")){HVIN=true;clearTimeout(HVT)}});
 document.addEventListener("mouseout",e=>{const t=e.target.closest&&e.target.closest(".ptip");if(t&&!t.contains(e.relatedTarget)){HVIN=false;clearTimeout(HVT);HVT=setTimeout(()=>{if(!HVIN&&HVM&&HVM!==PTM)HVM.closeTooltip()},350)}});
 /* fingers are blunt: a second tap close to the pin you just tapped counts as that pin, even if it lands on a neighbor or on bare map */
 const nearPend=ll=>{if(!PTM||!LMAP)return false;const a=LMAP.latLngToContainerPoint(PTM.getLatLng()),b=LMAP.latLngToContainerPoint(ll);return a.distanceTo(b)<26};
-/* a tap into a crowd of pins (too many under one finger) zooms in around that spot, like a pinch, instead of guessing */
 let CZT=0,CLK=null;
-/* how many pins sit under the pointer at this zoom (0 when zoomed in to 13 or more, or fewer than 3: not a crowd) */
-const crowdN=ll=>{if(!LMAP||!ll||LMAP.getZoom()>=13)return 0;const R=touchDevice()?26:16,p=LMAP.latLngToContainerPoint(ll);
-  const n=SPR.filter(x=>x.m&&p.distanceTo(LMAP.latLngToContainerPoint(x.m.getLatLng()))<R).length;return n<3?0:n};
-const crowdZoom=ll=>{if(!LMAP||!ll)return false;const z=LMAP.getZoom();const n=crowdN(ll);if(!n)return false;
-  if(PTM&&PTM.closeTooltip)PTM.closeTooltip();PTAP=null;PTM=null;CZT=Date.now();LMAP.setZoomAround(ll,Math.min(z+(n>=8?3:2),13),{animate:true});return true};
-function pinTap(id,m,ll){if(Date.now()-CZT<350)return;if((!PTAP||!nearPend(ll))&&crowdZoom(ll)){if(m&&m.closeTooltip)m.closeTooltip();return}if(touchDevice()&&PTAP&&PTAP!==id&&PTAP!=="home"&&m&&ll&&nearPend(ll)){const p=LMAP.latLngToContainerPoint(ll);if(p.distanceTo(LMAP.latLngToContainerPoint(PTM.getLatLng()))<p.distanceTo(LMAP.latLngToContainerPoint(m.getLatLng()))){id=PTAP;m=PTM}}
+function pinTap(id,m,ll){if(Date.now()-CZT<350)return;if(touchDevice()&&PTAP&&PTAP!==id&&PTAP!=="home"&&m&&ll&&nearPend(ll)){const p=LMAP.latLngToContainerPoint(ll);if(p.distanceTo(LMAP.latLngToContainerPoint(PTM.getLatLng()))<p.distanceTo(LMAP.latLngToContainerPoint(m.getLatLng()))){id=PTAP;m=PTM}}
   if(!touchDevice()){clearTimeout(CLK);CLK=setTimeout(()=>{if(m&&m.closeTooltip)m.closeTooltip();openMini(id)},260);return}
   if(PTAP===id){PTAP=null;PTM=null;if(m&&m.closeTooltip)m.closeTooltip();openMini(id);return}
   if(PTM&&PTM!==m&&PTM.closeTooltip)PTM.closeTooltip();PTAP=id;PTM=m;if(m&&m.openTooltip)m.openTooltip()}
 document.addEventListener("click",e=>{const t=e.target.closest(".ptip");if(!t)return;const g=t.querySelector("[data-pt]");if(!g)return;e.preventDefault();e.stopPropagation();PTAP=null;openMini(g.dataset.pt)},true);
-function spreadPins(){if(!LMAP||!SPR.length)return;const z=LMAP.getZoom(),G=16,pts=SPR.map(x=>LMAP.project(x.ll,z)),pos=pts.slice();
-  const cell=new Map(),key=(x,y)=>x+","+y,par=pts.map((_,i)=>i),f=i=>{while(par[i]!==i)i=par[i]=par[par[i]];return i};
+function clusterPins(){if(!LMAP||!CLAY)return;CLAY.clearLayers();if(!SPR.length)return;const z=LMAP.getZoom(),G=z<CLZ?(touchDevice()?50:42):5,
+  pts=SPR.map(x=>LMAP.project(x.ll,z)),cell=new Map(),key=(x,y)=>x+","+y,used=new Uint8Array(pts.length),out=[];
   pts.forEach((p,i)=>{const k=key(Math.floor(p.x/G),Math.floor(p.y/G));if(!cell.has(k))cell.set(k,[]);cell.get(k).push(i)});
-  pts.forEach((p,i)=>{const cx=Math.floor(p.x/G),cy=Math.floor(p.y/G);for(let dx=-1;dx<2;dx++)for(let dy=-1;dy<2;dy++)for(const j of cell.get(key(cx+dx,cy+dy))||[])if(j>i&&p.distanceTo(pts[j])<G)par[f(i)]=f(j)});
-  const grp=new Map();pts.forEach((_,i)=>{const r=f(i);if(!grp.has(r))grp.set(r,[]);grp.get(r).push(i)});
-  for(const ix of grp.values()){if(ix.length<2||ix.length>12)continue;
-    const c=ix.reduce((a,i)=>a.add(pts[i]),L.point(0,0)).divideBy(ix.length);if(ix.some(i=>pts[i].distanceTo(c)>2*G))continue;
-    const R=Math.max(G*.75,ix.length*G/(2*Math.PI)),ang=i=>Math.atan2(pts[i].y-c.y,pts[i].x-c.x);
-    ix.sort((a,b)=>ang(a)-ang(b)).forEach((i,k)=>{const a=-Math.PI/2+2*Math.PI*k/ix.length;pos[i]=c.add(L.point(Math.cos(a)*R,Math.sin(a)*R))})}
-  if(!HOME.unset){const hc=LMAP.project(HOME.ll,z).subtract(L.point(0,18)),R=29;
-    pos.forEach((p,i)=>{const v=p.subtract(hc),d=Math.hypot(v.x,v.y);if(d>=R)return;const a=d>.5?Math.atan2(v.y,v.x):Math.PI*(.15+.7*((i*.618)%1));pos[i]=hc.add(L.point(Math.cos(a)*R,Math.sin(a)*R))})}
-  SPR.forEach((x,i)=>x.m.setLatLng(pos[i]===pts[i]?x.ll:LMAP.unproject(pos[i],z)))}
+  /* pins with a trip stay single and on top; the rest join the first pin within reach, nearest your town first, so counts hold still while you pan */
+  const ord=pts.map((_,i)=>i).filter(i=>!SPR[i].keep);if(!HOME.unset){const h=LMAP.project(HOME.ll,z);ord.sort((a,b)=>pts[a].distanceTo(h)-pts[b].distanceTo(h))}
+  for(const i of ord){if(used[i])continue;used[i]=1;const g=[i],cx=Math.floor(pts[i].x/G),cy=Math.floor(pts[i].y/G);
+    for(let dx=-1;dx<2;dx++)for(let dy=-1;dy<2;dy++)for(const j of cell.get(key(cx+dx,cy+dy))||[])if(!used[j]&&!SPR[j].keep&&pts[i].distanceTo(pts[j])<G){used[j]=1;g.push(j)}
+    out.push(g)}
+  /* a lone pin that would sit under a count joins it, so every pin you can see answers */
+  const cen=g=>g.reduce((a,i)=>a.add(pts[i]),L.point(0,0)).divideBy(g.length),big=out.filter(g=>g.length>1).map(g=>[g,cen(g)]);
+  out.forEach(g=>{if(g.length!==1)return;const p=pts[g[0]],h=big.find(([b,c])=>p.distanceTo(c)<(b.length<10?14:b.length<100?16:18)+10);if(h){h[0].push(g[0]);g.length=0}});
+  /* your town pin covers a stroke from its tip up to its head: anything under it moves just clear, sideways */
+  const ht=HOME.unset?null:LMAP.project(HOME.ll,z),clear=(p,r)=>{if(!ht)return p;const y=Math.max(ht.y-27,Math.min(ht.y-4,p.y)),c=L.point(ht.x,y),v=p.subtract(c),d=Math.hypot(v.x,v.y),R=(y<ht.y-14?13:8)+r;
+    return d>=R?p:c.add(d>.5?v.multiplyBy(R/d):L.point(R,0))};
+  for(const g of out){if(!g.length)continue;if(g.length===1){const x=SPR[g[0]],p=clear(pts[g[0]],8);x.m.setLatLng(p===pts[g[0]]?x.ll:LMAP.unproject(p,z));CLAY.addLayer(x.m);continue}
+    const n=g.length,sz=n<10?28:n<100?32:36,c=clear(g.reduce((a,i)=>a.add(pts[i]),L.point(0,0)).divideBy(n),sz/2),op=g.some(i=>SPR[i].op);
+    const mk=L.marker(LMAP.unproject(c,z),{icon:L.divIcon({className:"pclu"+(op?"":" shut"),html:n,iconSize:[sz,sz]}),title:n+" places here",keyboard:true,riseOnHover:true})
+      .on("click",e=>{L.DomEvent.stop(e);cluOpen(g.map(i=>SPR[i]),mk)});
+    if(!touchDevice()&&z<CLZ)mk.bindTooltip(`<b>${n} places</b><span class="pt-m">Click to zoom in</span>`,{className:"ptip",direction:"top",offset:[0,-sz/2]});
+    CLAY.addLayer(mk)}
+  SPR.forEach(x=>{if(x.keep){x.m.setLatLng(x.ll);CLAY.addLayer(x.m)}})}
+/* a count: zoom in until it splits; once zoomed in (or its pins share one spot), a short list of the places instead */
+function cluOpen(l,mk){if(PTM&&PTM.closeTooltip)PTM.closeTooltip();PTAP=null;PTM=null;if(mk.closeTooltip)mk.closeTooltip();const z=LMAP.getZoom(),b=L.latLngBounds(l.map(x=>x.ll));
+  if(z<CLZ&&b.getNorthEast().distanceTo(b.getSouthWest())>40){CZT=Date.now();const t=Math.min(CLZ,Math.max(z+1,LMAP.getBoundsZoom(b.pad(.3))));return LMAP.setView(b.getCenter(),t,{animate:true})}
+  L.popup({className:"clpop",offset:[0,-10],maxWidth:260,autoPanPadding:[12,12]}).setLatLng(mk.getLatLng()).setContent(`<p class="clh">${l.length} places here</p><ul>${l.map(x=>`<li><button type="button" class="link" data-clp="${x.id}">${esc(x.n)}</button></li>`).join("")}</ul>`).openOn(LMAP)}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clp]");if(!b)return;e.preventDefault();if(LMAP)LMAP.closePopup();openMini(b.dataset.clp)});
 function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
-  if(!LMAP){LMAP=L.map(box,{scrollWheelZoom:false,preferCanvas:true,renderer:L.canvas({tolerance:touchDevice()?7:0}),zoomSnap:.5,zoomControl:false});LMAP.on("dblclick",()=>clearTimeout(CLK));LMAP.on("click",e=>{if(Date.now()-CZT<350)return;mapGrow();if((!PTAP||!nearPend(e.latlng))&&crowdZoom(e.latlng))return;if(touchDevice()&&PTAP&&PTAP!=="home"&&nearPend(e.latlng)){const id=PTAP;if(PTM)PTM.closeTooltip();PTAP=null;PTM=null;openMini(id);return}PTAP=null;PTM=null});
-    new(L.Control.Zoom.extend({_zoomIn(e){mapZoom(1,e)},_zoomOut(e){mapZoom(-1,e)}}))().addTo(LMAP);LMAP.on("zoomend",spreadPins);
+  if(!LMAP){LMAP=L.map(box,{scrollWheelZoom:false,preferCanvas:true,renderer:L.canvas({tolerance:touchDevice()?7:0}),zoomSnap:.5,zoomControl:false});LMAP.on("dblclick",()=>clearTimeout(CLK));LMAP.on("click",e=>{if(Date.now()-CZT<350)return;mapGrow();if(touchDevice()&&PTAP&&PTAP!=="home"&&nearPend(e.latlng)){const id=PTAP;if(PTM)PTM.closeTooltip();PTAP=null;PTM=null;openMini(id);return}PTAP=null;PTM=null});
+    new(L.Control.Zoom.extend({_zoomIn(e){mapZoom(1,e)},_zoomOut(e){mapZoom(-1,e)}}))().addTo(LMAP);LMAP.on("zoomend",clusterPins);
     LTILES=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'})
       .on("tileload",()=>{if(!TOK){TOK=true;mapMsg("")}})
       .on("tileerror",()=>{if(!TOK)mapMsg(MAPFAIL("The street map couldn't load right now."))}).addTo(LMAP);
-    LMAP.createPane("homepane").style.zIndex=640;LLAYER=L.layerGroup().addTo(LMAP)}
+    LMAP.createPane("homepane").style.zIndex=640;LLAYER=L.layerGroup().addTo(LMAP);CLAY=L.layerGroup().addTo(LMAP)}
   if(TOK)mapMsg("");
-  LMAP.invalidateSize();LLAYER.clearLayers();
+  LMAP.invalidateSize();LLAYER.clearLayers();CLAY.clearLayers();
   const home=HOME.ll,buoy=cssColor("--gold"),sea2=cssColor("--sea2"),card="#ffffff";
   const ONMAP=inXC()?SHOWN.slice():SHOWN.filter(r=>r.st.k!=="sched");
   const spruce=cssColor("--spruce"),TR={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
@@ -2973,17 +2985,17 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   const dot=(r,top)=>{const op=r.st.k==="open"||r.st.k==="any",t=TR[r.p.id];if(!!t!==top)return;
     const o=!t?{radius:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card}:t.me?{radius:8,color:card,weight:2,fillColor:spruce}:{radius:8,color:spruce,weight:3,fillColor:op?buoy:card};
     const tip=`<b translate="no">${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${t.me?"You're going "+tday(t.me):"Trip planned "+tday(t.fr)}</span>`:""}<span class="pt-go" data-pt="${r.p.id}">${touchDevice()?"Tap":"Click"} for details ›</span>`;
-    MK[r.p.id]=hoverKeep(L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1,interactive:true}).on("click",e=>{L.DomEvent.stop(e);pinTap(r.p.id,e.target,e.latlng)}).addTo(LLAYER))};
-  ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll}));
+    MK[r.p.id]=hoverKeep(L.circleMarker(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1,interactive:true}).on("click",e=>{L.DomEvent.stop(e);pinTap(r.p.id,e.target,e.latlng)}))};
+  ONMAP.forEach(r=>dot(r,false));ONMAP.forEach(r=>dot(r,true));SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll,id:r.p.id,n:r.p.n,op:r.st.k==="open"||r.st.k==="any",keep:!!TR[r.p.id]}));
   const tk=ONMAP.map(r=>TR[r.p.id]).filter(Boolean),lg=$("#mltrips");
   if(lg)lg.innerHTML=(HOME.unset?"":` · ${hpinDot(curPin()).replace("<i ",'<i id="mlyou" ')}Your town`)+(tk.some(t=>t.me)?` · <i class="mlk me"></i>Your trips`:"")+(tk.some(t=>!t.me)?` · <i class="mlk fr"></i>Other trips`:"");
   HMK=null;if(!HOME.unset){HMK=L.marker(home,{pane:"homepane",title:"Your pin: tap to change it",alt:"Your pin",icon:homeIcon()}).bindTooltip(`<b translate="no">${esc(HOME.label)}</b>${touchDevice()?`<span class="pt-m">Tap again to change your pin</span>`:""}`,{direction:"top",className:"ptip"}).on("click",e=>{L.DomEvent.stop(e);const m=$("#pmenu");if(m&&!m.hidden){closePinMenu();return}
     /* on a phone the first tap only shows the label (the pin sits over nearby places), the second opens the menu */
     if(touchDevice()&&PTAP!=="home"){if(PTM&&PTM.closeTooltip)PTM.closeTooltip();PTAP="home";PTM=null;HMK.openTooltip();return}PTAP=null;HMK.closeTooltip();openPinMenu()}).addTo(LLAYER)}
-  const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,40],maxZoom:12,animate:false});spreadPins();
+  const b=L.latLngBounds((HOME.unset&&ONMAP.length?[]:[home]).concat(ONMAP.map(r=>r.p.ll)));LMAP.fitBounds(b.pad(.05),{padding:[20,40],maxZoom:12,animate:false});clusterPins();
   const fo=MFOCUS&&MFOCUS.sig===mfSig()&&PLACES.find(x=>x.id===MFOCUS.id);if(!fo){MFOCUS=null;return}
   const m=MK[fo.id]||L.circleMarker(fo.ll,{radius:8,color:"#0f1a14",weight:2,fillColor:buoy,fillOpacity:1}).bindTooltip(`<b translate="no">${esc(fo.n)}</b><span class="pt-m">${esc(fo.t)}</span>`,{className:"ptip",direction:"top",offset:[0,-9],opacity:1}).on("click",e=>{L.DomEvent.stop(e);pinTap(fo.id,e.target,e.latlng)}).addTo(LLAYER);
-  LMAP.setView(fo.ll,14);m.bringToFront();m.openTooltip()}
+  const sp=SPR.find(x=>x.id===fo.id);if(sp)sp.keep=true;LMAP.setView(fo.ll,14);clusterPins();if(!LMAP.hasLayer(m))m.addTo(LLAYER);m.bringToFront();m.openTooltip()}
 $("#mapmsg").addEventListener("click",e=>{if(!e.target.closest("[data-mapretry]"))return;
   if(LSTATE==="ok"){TOK=false;mapMsg("Loading the map…");LTILES.redraw()}else{LSTATE="";drawMap()}});
 /* map height: a click on the map grows it one step; the corner grip drags it between the normal size and most of the screen. A height change keeps the view; only a width change redraws. */
