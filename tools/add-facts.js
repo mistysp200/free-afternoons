@@ -15,6 +15,8 @@ const P=load(dir),J=x=>JSON.stringify(x||[]);
 /* Near-repeat test: content words (4+ letters, crude plural fold); a match is the same words or most of the shorter fact's words. */
 const words=s=>new Set(s.toLowerCase().replace(/[’']/g,'').match(/[a-z0-9]+/g).filter(w=>w.length>3||/\d/.test(w)).map(w=>w.replace(/(ies|es|s)$/,'')));
 const close=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;const small=Math.min(a.size,b.size);return small>=4&&(n/small>=0.8||n/(a.size+b.size-n)>=0.6)};
+/* facts taken off because they didn't connect to their place (Dec 19): never add them again */
+const BANNED=new Set((JSON.parse(fs.readFileSync(path.join(__dirname,'dy-dropped.json'),'utf8')).facts||[]).map(f=>f.t));
 const seen=[];/* [words, text, where] for every fact live on any site */
 for(const d of['.','nnj','reddeer'])load(d).forEach(p=>{if(p.same||p.gone)return;(p.dy||[]).forEach(f=>seen.push([words(f[0]),f[0],d+': '+p.n]))});
 const rows=JSON.parse(fs.readFileSync(file,'utf8')),out=[],rep={places:0,facts:0,dropped:[],handMerge:[],skipped:[],missing:[]};
@@ -29,6 +31,7 @@ for(const e of rows){const mode=e.mode||(e.action==='replace'?'replace':e.action
   const keep=mode==='replace'?[]:live.slice(),gone=new Set(mode==='replace'?live.map(f=>f[0]):[]),add=[];
   for(const f of e.facts){
     if(!Array.isArray(f)||typeof f[0]!=='string'||!/^https:\/\/\S+$/.test(f[1]||'')){rep.dropped.push(e.n+': no https source: '+String(f[0]).slice(0,60));continue}
+    if(BANNED.has(f[0])){rep.dropped.push(e.n+': "'+f[0].slice(0,70)+'…" was taken off on purpose (tools/dy-dropped.json)');continue}
     const w=words(f[0]),hit=seen.find(s=>!gone.has(s[1])&&(s[1]===f[0]||close(w,s[0])));
     if(hit){rep.dropped.push(e.n+': "'+f[0].slice(0,70)+'…" repeats '+hit[2]+': "'+hit[1].slice(0,70)+'…"');continue}
     add.push(f);seen.push([w,f[0],dir+': '+p.n])}
