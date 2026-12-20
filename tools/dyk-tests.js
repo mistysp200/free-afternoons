@@ -31,6 +31,13 @@ for(const n of[1,2,3,4,5,6,8,12])for(const every of[1,2,3,7,30,45]){const s=run(
     ok(ch>0.2&&ch<0.5,`day ${d}: ${Math.round(ch*100)}% of places changed`);if(show)console.log(`day ${d}: ${Math.round(ch*100)}% of places change`)}}
 /* One fact, or none stored yet: always that fact, nothing remembered. */
 {const m={};ok(dykPick(facts(1),'Solo',start,m)[0].startsWith('Fact number 0')&&!m.f,'single fact')}
+/* Own facts lead: a fact marked "g" (general, about the kind of place) waits until every own fact has been shown; then all rotate. */
+{const a=facts(5).map((f,i)=>i<2?f:[f[0],f[1],"g"]);let m={};const seen=[];
+  for(let k=0;k<7;k++)seen.push(a.indexOf(dykPick(a,"Lead Place",start+k*3*D,m)));
+  ok(new Set(seen.slice(0,2)).size===2&&seen[0]<2&&seen[1]<2,"own facts should come first, got "+seen.slice(0,2));
+  ok(seen.slice(2,5).every(i=>i>=2)||new Set(seen.slice(0,5)).size===5,"after the own facts, general ones follow: "+seen.join(","));
+  ok(new Set(seen.slice(0,5)).size===5,"every fact shown once before any repeat: "+seen.join(","));
+  const one=[["Own.","https://example.org/o"],["General.","https://example.org/g","g"]];ok(dykPick(one,"Two",start,{})[0]==="Own.","own fact leads a pair")}
 /* Storage stays small: a heavy user opening 2,000 places once a week for a year. */
 {let m={};const a=facts(5);for(let d=0;d<366;d+=7)for(let k=0;k<2000;k++)dykPick(a,'P'+k,start+d*D,m);const kb=JSON.stringify(m).length/1024;
   ok(kb<400,'storage grew to '+kb.toFixed(0)+' KB');if(show)console.log('heavy user storage: '+kb.toFixed(0)+' KB')}
