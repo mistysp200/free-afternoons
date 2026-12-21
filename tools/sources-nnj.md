@@ -32,6 +32,11 @@ Library storytime, LEGO and craft series: one entry per series (a `w` weekly or 
 - **Sterling Hill Mining Museum** Squarespace JSON works (type `squarespace`).
 - **Randolph Township library is broken** (the site now answers scripts with an empty bot-check page): manual until it changes.
 
+## Dec 21, 2026: Bloomingdale, Denville, Montville
+- **Bloomingdale** has a public Google Calendar (bloomingdalelibrarynj@gmail.com), now a feed. Kids' sign-ups are on SignUpGenius (links on /kids).
+- **Denville** kids' events are on Eventbrite organizer 31509949391 (posted Fridays, a week ahead); storytimes are a poster on the children's page. The ical feed is adults only, so it stays out.
+- **Montville** was already a feed.
+
 ## Worth building next
 Scanner types for **Engaged Patrons** (Pequannock, Lincoln Park, Rockaway Township, Madison: the richest kids' calendars near Kinnelon),
 **LibCal JSON** (honors the audience filter, unlike the BCCLS ics), **NY State Parks RSS** (Bear Mountain, Harriman, Sterling Forest;
