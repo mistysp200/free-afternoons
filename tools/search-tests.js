@@ -163,8 +163,9 @@ function run(only) {
       n++; const got = search(D, q, 0, want, true).map(r => r.p.n), errs = [];
       if (!far.every(m => got.slice(0, 2).includes(m))) errs.push("starred matches not first: " + got.slice(0, 3).join("; "));
       if (got.length !== plain.length) errs.push("star changed what matches");
-      n++; const out2 = search(D, q, 0, want, false).map(r => r.p.n);
-      if (far.some(m => out2.indexOf(m) < plain.length - 6)) errs.push("signed out, a star jumped the list");
+      n++; const res2 = search(D, q, 0, want, false), out2 = res2.map(r => r.p.n);
+      /* (the small bonus is capped at 10 minutes, so it may never pass a place that much closer) */
+      if (far.some(m => { const i = out2.indexOf(m); return res2.slice(i + 1).some(r => r.p.min < res2[i].p.min - 10); })) errs.push("signed out, a star jumped the list");
       if (errs.length) { bad++; out.push(`  ${k} want to go "${q}": ${errs.join(", ")}`); }
     }
     /* Want to go, browsing (Suggested): a starred place that fits the view (open, in range, not outdoors in the rain) is lifted
