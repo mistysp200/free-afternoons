@@ -35,3 +35,7 @@ Final message: ONE line only, e.g. "me-01: 25 places, 18 replace (61 facts), 2 a
 
 ## Saving searches
 Searches are scarce (a shared cap). Open the place's own web/src pages first and harvest from them before any search; search only when those pages have no story.
+
+## Tone notes from the owner (Dec 20)
+- Readers are locals. Never state the self-evident about their own region (no "way up north", "in the heart of", "nestled"); it reads as talking down to them.
+- Every fact must be squarely about this place. A fact that reads as barely related is a tangent: leave it out.

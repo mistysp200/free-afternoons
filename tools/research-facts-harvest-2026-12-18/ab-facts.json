@@ -193,16 +193,25 @@
   "n": "Discovery Canyon",
   "t": "Red Deer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Red Deer River is named after the wrong animal. Its Cree name means Elk River, but British traders took the local elk for European red deer.",
     "https://visitreddeer.com/explore-red-deer/our-story"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "Discovery Canyon's bubbling pools and lazy river are fed with water from the Red Deer River, which runs right alongside.",
+    "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/outdoor-water-fun/discovery-canyon/"
+   ],
+   [
+    "The canyon stayed shut for the whole 2016 season while its lazy river got a brand-new stream bed and stronger pumps.",
+    "https://www.reddeerexpress.com/news/discovery-canyon-opening-this-saturday"
+   ]
+  ],
+  "note": "City of Red Deer page and Red Deer Express on the 2016 rebuild; current fact is about the river's name, not the canyon",
+  "batch": "ab-r2"
  },
  {
   "i": 15,
@@ -234,16 +243,29 @@
   "n": "Maskepetoon Park",
   "t": "Red Deer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Newborn flying squirrels weigh about as much as six paper clips.",
     "https://mdc.mo.gov/discover-nature/field-guide/southern-flying-squirrel"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Maskepetoon Park honours Chief Maskepetoon, a Cree leader of the 1800s who was a famed warrior as a young man and later worked to keep the peace among central Alberta's peoples.",
+    "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/multi-use-trails-and-parks/maskepetoon-park/"
+   ],
+   [
+    "The park was named in 1957. Two years later the Highway 2 bypass was cut straight through what had been an untouched river valley.",
+    "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/multi-use-trails-and-parks/maskepetoon-park/"
+   ],
+   [
+    "Maskepetoon is one of the City's pollinator parks: no spraying for weeds or bugs, longer grass, and ragged forest edges left that way on purpose for bees, moths and hummingbirds.",
+    "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/multi-use-trails-and-parks/maskepetoon-park/"
+   ]
+  ],
+  "note": "City of Red Deer park page",
+  "batch": "ab-r1"
  },
  {
   "i": 20,
@@ -333,16 +355,141 @@
   "n": "Collicutt Centre",
   "t": "Red Deer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Leatherback turtles have been swimming in much the same shape since the age of the dinosaurs.",
     "https://www.fisheries.noaa.gov/species/leatherback-turtle"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "The blue and green tiles winding along the walls were moulded and painted by hand by 6,500 Red Deer students in 2005. Together they form a river that echoes the Red Deer River.",
+    "https://reddeer.ca/recreation-and-culture/arts-and-culture/public-art/public-art-at-the-collicutt-centre/cul---tile-works---public-art.html"
+   ],
+   [
+    "The Collicutt Centre opened in 2001, and 2026 marked its 25th year.",
+    "https://reddeer.ca/whats-happening/news-room/news-archive/2026-news-archive/june-2026-news-archive/celebrate-25-years-of-community-at-the-collicutt-centre.html"
+   ],
+   [
+    "The building packs 23,226 square metres, about 250,000 square feet, of pools, courts, field house and climbing wall under one roof.",
+    "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/collicutt-centre/"
+   ]
+  ],
+  "note": "City of Red Deer public art page (Tile Works) and facility page; opening year from city's 25th-anniversary release; namesake not found",
+  "batch": "ab-r2"
+ },
+ {
+  "i": 30,
+  "n": "G.H. Dawe Community Centre",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A Pacific bluefin tuna can swim clear across the Pacific Ocean in as little as 55 days.",
+    "https://www.fisheries.noaa.gov/species/pacific-bluefin-tuna"
+   ]
+  ],
+  "facts": [
+   [
+    "The G.H. Dawe Community Centre shares one roof with a branch of the Red Deer Public Library and two schools, one public and one Catholic.",
+    "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/gh-dawe-community-centre/"
+   ],
+   [
+    "A $42 million expansion that wrapped up in March 2023 gave the Dawe two NHL-sized rinks and a 230-metre indoor running track.",
+    "https://reddeer.ca/whats-happening/news-room/news-archive/2023-news-archive/march-2023-news-archive/jointly-funded-gh-dawe-expansion-project-complete-opening-today.html"
+   ],
+   [
+    "Don Moore, the city's longtime recreation boss, was one of the loudest voices pushing to get the Dawe Centre built.",
+    "https://www.albertasportshallmembers.ca/home/profiles/425"
+   ]
+  ],
+  "note": "City of Red Deer facility page and 2023 release; Alberta Sports Hall of Fame profile of Don Moore. Namesake G.H. Dawe not found on an official page.",
+  "batch": "ab-07"
+ },
+ {
+  "i": 32,
+  "n": "Don Moore Recreation Centre (indoor pool)",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The humpback whale's scientific name means big-winged New Englander. The wings are its enormous flippers.",
+    "https://www.fisheries.noaa.gov/species/humpback-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "The Recreation Centre took Don Moore's name in November 2025. He spent 33 years running recreation for the City of Red Deer.",
+    "https://reddeer.ca/whats-happening/news-room/news-archive/2025-news-archive/november-2025-news-archive/recreation-centre-renamed-in-honour-of-don-moore--.html"
+   ],
+   [
+    "A 2009 makeover turned a worn-out pool building into the city's recreation hub, with painting and pottery studios down the hall from the pool.",
+    "https://www.athleticbusiness.com/project-galleries/architectural-showcase/YXkCAbcPEd/red-deer-recreation-centre-renovation-red-deer-alb"
+   ],
+   [
+    "The indoor pool is built full of windows, so lane swimmers can look out over the outdoor pool and the park beyond it.",
+    "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/recreation-centre/recreation-centre-amenities/recreation-centre-indoor-pool/"
+   ]
+  ],
+  "note": "City renaming release (Nov 2025), city indoor pool page, Athletic Business architectural showcase of the 2009 renovation",
+  "batch": "ab-07"
+ },
+ {
+  "i": 33,
+  "n": "Don Moore Recreation Centre outdoor pool",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Blue whales usually cruise at about 8 km an hour, but in a short burst they can top 32.",
+    "https://www.fisheries.noaa.gov/species/blue-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "The outdoor pool runs a full 50 metres, and its deep end drops to 4 metres under the 3-metre diving board.",
+    "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/outdoor-water-fun/recreation-centre-outdoor-pool/"
+   ],
+   [
+    "Don Moore, the pool's namesake, coached hockey, football, swimming and skiing as a volunteer, and entered the Alberta Sports Hall of Fame in 2010.",
+    "https://www.albertasportshallmembers.ca/home/profiles/425"
+   ],
+   [
+    "Don Moore also helped dream up and build the Waskasoo Park system, the trail network that runs past this pool.",
+    "https://www.albertasportshallmembers.ca/home/profiles/425"
+   ]
+  ],
+  "note": "City outdoor pool page; Alberta Sports Hall of Fame profile",
+  "batch": "ab-07"
+ },
+ {
+  "i": 34,
+  "n": "Michener Aquatic Centre",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Hooded seal pups stop drinking milk after only three to five days, the shortest nursing period of any mammal.",
+    "https://www.fisheries.noaa.gov/species/hooded-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "The City doesn't own the Michener Aquatic Centre. It leases the building from the Province of Alberta.",
+    "https://www.reddeer.ca/media/reddeerca/city-government/plans-and-projects/recreation-current-plans/Red-Deer-Multi-Use-Aquatic-Centre-Business-Plan.pdf"
+   ],
+   [
+    "Divers here get a tank all to themselves, separate from the lane pool, with boards at one and three metres.",
+    "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/michener-aquatic-centre/"
+   ]
+  ],
+  "note": "City facility page and Multi-Use Aquatic Centre business plan; avoided Michener Centre institutional history",
+  "batch": "ab-07"
  },
  {
   "i": 50,
@@ -411,6 +558,22 @@
   "batch": "ab-01"
  },
  {
+  "i": 53,
+  "n": "Kinsmen Aquatic Centre",
+  "t": "Lacombe",
+  "verdict": "none",
+  "action": "clear",
+  "current": [
+   [
+    "Polar bears have a third eyelid that works like swim goggles.",
+    "https://animals.sandiegozoo.org/animals/polar-bear"
+   ]
+  ],
+  "facts": [],
+  "note": "City page gives only build year (1996) and a 2013 splash park redo; nothing worth a fact",
+  "batch": "ab-07"
+ },
+ {
   "i": 55,
   "n": "Ellis Nature Centre (Ellis Bird Farm)",
   "t": "Lacombe County",
@@ -465,6 +628,31 @@
   "batch": "ab-01"
  },
  {
+  "i": 60,
+  "n": "Ponoka Aquaplex",
+  "t": "Ponoka",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Narwhals can dive about 1,200 metres down to find supper, and be gone for up to 25 minutes.",
+    "https://www.fisheries.noaa.gov/species/narwhal"
+   ]
+  ],
+  "facts": [
+   [
+    "The Aquaplex has a separate diving tank 12 feet deep, and it comes with its own 10-foot slide.",
+    "https://ponoka.ca/p/aquaplex"
+   ],
+   [
+    "Two swim clubs train at the Aquaplex: the Ponoka Pool Sharks and the Ponoka Gators.",
+    "https://ponoka.ca/p/aquaplex"
+   ]
+  ],
+  "note": "Town of Ponoka Aquaplex page; no history online",
+  "batch": "ab-07"
+ },
+ {
   "i": 63,
   "n": "Wetaskiwin & District Heritage Museum",
   "t": "Wetaskiwin",
@@ -488,6 +676,39 @@
   ],
   "note": "centralmuseumsab.ca page; own site has little history",
   "batch": "ab-02"
+ },
+ {
+  "i": 64,
+  "n": "Manluk Centre",
+  "t": "Wetaskiwin",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Moose would have no trouble with a deep end. They sometimes dive 5.5 metres or more just to grab plants from the bottom of a lake.",
+    "https://www.hww.ca/en/wildlife/mammals/moose.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The Manluk Centre's surf machine, the Board Rider, was billed as the first of its kind in Canada when the pool opened in 2014.",
+    "https://www.pipestoneflyer.ca/community/manluk-centre-officially-opens/"
+   ],
+   [
+    "The centre is named for Manluk, a Wetaskiwin manufacturer that bought the naming rights, and its lap pool is named for the local Co-op.",
+    "https://www.pipestoneflyer.ca/community/manluk-centre-officially-opens/"
+   ],
+   [
+    "A slow lazy river, 1.3 metres deep, circles a round jet pool, and it doubles as a place for gentle rehab exercise.",
+    "https://www.pipestoneflyer.ca/community/manluk-centre-officially-opens/"
+   ],
+   [
+    "Tipping buckets, geysers, two body slides and a tot slide all share the leisure pool.",
+    "https://watertechnologyinc.com/projects/manluk-centre"
+   ]
+  ],
+  "note": "Pipestone Flyer opening story (2014); Water Technology Inc. project page",
+  "batch": "ab-07"
  },
  {
   "i": 66,
@@ -527,16 +748,45 @@
   "n": "Mirror Lake Park & Bill Fowler Centre",
   "t": "Camrose",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Swans used to be the stars of Mirror Lake. Once Camrose stopped boarding them for the winter in 2019 and they moved out, paddlers got a turn on the water.",
     "https://www.tourismcamrose.com/history-heritage"
    ]
   ],
+  "facts": [
+   [
+    "Mirror Lake owes its existence to a dam the Canadian Pacific Railway built across Stoney Creek in the early 1900s.",
+    "https://storyland.coplacdigital.org/augustana/?p=16"
+   ],
+   [
+    "When the dam was rebuilt farther south in the 1930s, houses in the way were torn down and their foundations left under the rising water. Nobody seems to know if they were ever cleared out.",
+    "https://storyland.coplacdigital.org/augustana/?p=16"
+   ],
+   [
+    "Camrose folks once fished the lake from a small ladder propped in the water, known as the fish ladder. Photos show it in place in 1913 and again in 1930.",
+    "https://storyland.coplacdigital.org/augustana/?p=16"
+   ]
+  ],
+  "note": "Augustana (U of A) Storyland page on the lake's history; Bill Fowler not identified anywhere",
+  "batch": "ab-r1"
+ },
+ {
+  "i": 70,
+  "n": "Mayer Aquatic Centre",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "A hippo's eyes, ears and nose sit on top of its head, so it can look around and breathe while the rest stays underwater.",
+    "https://animals.sandiegozoo.org/animals/hippo"
+   ]
+  ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "note": "City of Camrose pool page lists features only; name is a sponsor naming right; no history found",
+  "batch": "ab-07"
  },
  {
   "i": 72,
@@ -613,20 +863,70 @@
   "batch": "ab-06"
  },
  {
+  "i": 80,
+  "n": "NexSource Centre (pool & arenas)",
+  "t": "Sylvan Lake",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Sylvan Lake is officially a hockey town as well as a beach town. In 2014 it was named Kraft Hockeyville, beating 15 other communities.",
+    "https://www.hdrinc.com/ca/node/2405"
+   ]
+  ],
+  "facts": [
+   [
+    "The NexSource Centre was built after the roof of one of Sylvan Lake's ice arenas caved in, which pushed the town to rebuild in a hurry.",
+    "https://hdrinc.com/ca/portfolio/nexsource-centre"
+   ],
+   [
+    "The town's $100,000 Hockeyville prize went toward building the NexSource Centre.",
+    "https://hdrinc.com/ca/portfolio/nexsource-centre"
+   ],
+   [
+    "The indoor running track has three lanes, and each one is a different length: 174, 181 and 187 metres a lap.",
+    "https://www.sylvanlake.ca/explore-sylvan/nexsource-centre"
+   ],
+   [
+    "Winning Hockeyville brought the Calgary Flames to Sylvan Lake for a pre-season game against the Phoenix Coyotes.",
+    "https://news.kraftheinzcompany.com/press-releases-details/2014/Thanks-Canada-Sylvan-Lake-Named-Kraft-Hockeyville-2014/default.aspx"
+   ]
+  ],
+  "note": "Current Hockeyville fact is own; added from HDR architects' project page, Town of Sylvan Lake page, Kraft Heinz 2014 release",
+  "batch": "ab-07"
+ },
+ {
   "i": 82,
   "n": "Jarvis Bay Provincial Park",
   "t": "Sylvan Lake",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Fresh, fluffy snow soaks up sound, which is why the world goes quiet after a snowfall. Once it melts and refreezes into a hard crust, sound bounces along it.",
     "https://nsidc.org/learn/parts-cryosphere/snow/science-snow"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Jarvis Bay is named for Dick and Marion Jarvis and their family. In 1904 Dick bought 300 acres at the lake's southeast end, put up two log cabins and started a small farm.",
+    "https://www.reddeerexpress.com/columns/local-pioneer-william-m-jarvis-left-a-lasting-legacy"
+   ],
+   [
+    "Marion Jarvis didn't care for tent camping, which is why the family built a cabin here instead.",
+    "https://www.reddeerexpress.com/columns/local-pioneer-william-m-jarvis-left-a-lasting-legacy"
+   ],
+   [
+    "Dick Jarvis laid wooden planks along the beach so his wife and daughters wouldn't have to step on garter snakes.",
+    "https://www.reddeerexpress.com/columns/local-pioneer-william-m-jarvis-left-a-lasting-legacy"
+   ],
+   [
+    "Dick Jarvis joined the North West Mounted Police at 17, then later moved to Red Deer and opened a lumberyard on Gaetz Avenue in 1899.",
+    "https://www.reddeerexpress.com/columns/local-pioneer-william-m-jarvis-left-a-lasting-legacy"
+   ]
+  ],
+  "note": "Red Deer Express local-history column on William M. 'Dick' Jarvis; park page has no history",
+  "batch": "ab-r1"
  },
  {
   "i": 83,
@@ -740,20 +1040,58 @@
   "batch": "ab-02"
  },
  {
+  "i": 94,
+  "n": "Co-operative Aquatic Centre",
+  "t": "Rocky Mountain House",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A frightened tapir can hide underwater with just its long nose poking up like a snorkel.",
+    "https://animals.sandiegozoo.org/animals/tapir"
+   ]
+  ],
+  "facts": [
+   [
+    "Rocky's pool ran the biggest Swim for Life lesson program of any Alberta or N.W.T. community under 7,500 people, earning the 2021 Anne Resek Award.",
+    "https://www.rockymtnhouse.com/p/aquatic-centre"
+   ],
+   [
+    "The pool won the Lifesaving Society's Jordan Neave Award in 2023 and again in 2025, for the largest Swim to Survive program in any community under 15,000 people.",
+    "https://www.rockymtnhouse.com/p/aquatic-centre"
+   ]
+  ],
+  "note": "Town of Rocky Mountain House pool page (awards)",
+  "batch": "ab-07"
+ },
+ {
   "i": 98,
   "n": "Rocky Mountain House multi-use trail & Helen Hunley Park",
   "t": "Rocky Mountain House",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One prairie ground squirrel whistles so clearly and musically that people mistake it for a bird.",
     "https://mdc.mo.gov/discover-nature/field-guide/franklins-ground-squirrel"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Helen Hunley, the park's namesake, was mayor of Rocky Mountain House for five years and later became Alberta's first woman lieutenant-governor, serving from 1985 to 1991.",
+    "https://centralmuseumsab.ca/view/148/helen-hunley"
+   ],
+   [
+    "Before politics, Helen Hunley ran the town's International Harvester dealership and earned her journeyman's ticket as a partsman, one of very few women in the farm implement trade in the 1960s.",
+    "https://centralmuseumsab.ca/view/148/helen-hunley"
+   ],
+   [
+    "Helen Hunley served overseas with the Canadian Women's Army Corps in the Second World War, and in 1973 she became Alberta's first solicitor general.",
+    "https://centralmuseumsab.ca/view/148/helen-hunley"
+   ]
+  ],
+  "note": "Central Alberta Museums biography of Helen Hunley; town page has no history",
+  "batch": "ab-r1"
  },
  {
   "i": 99,
@@ -818,11 +1156,36 @@
   "batch": "ab-02"
  },
  {
+  "i": 103,
+  "n": "Sundre Aquaplex",
+  "t": "Sundre",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Baby lobsters start life as swimmers and shed their shells four times before they look like lobsters and settle to the bottom.",
+    "https://www.fisheries.noaa.gov/species/american-lobster"
+   ]
+  ],
+  "facts": [
+   [
+    "The Sundre Aquaplex is run by a not-for-profit society, and its gym stays open around the clock for members with a key fob.",
+    "https://www.sundreaquaplex.com/"
+   ],
+   [
+    "The indoor waterslide was paid for almost entirely by a $100,000 gift from Federated Co-operatives.",
+    "https://thealbertan.com/sundre-news/new-water-slide-officially-unveiled-1821539"
+   ]
+  ],
+  "note": "Aquaplex's own site; The Albertan story on the slide unveiling",
+  "batch": "ab-07"
+ },
+ {
   "i": 106,
   "n": "Snake Hill Nature Recreation Area",
   "t": "Sundre",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "One common slime mould looks so much like dog vomit or scrambled eggs that it is named for them.",
@@ -830,8 +1193,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "note": "Town trails page has no story; two searches found nothing official on the hill's history or name",
+  "batch": "ab-r1"
  },
  {
   "i": 108,
@@ -871,32 +1234,58 @@
   "n": "Midland Provincial Park",
   "t": "Drumheller",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "A mine company's president gave the province 595 hectares of mine land in 1974. That's how you get a park out of a coal mine.",
     "https://wayback.archive-it.org/2217/20101208160322/http:/www.coalking.ca/people/geographical/drumheller_midlandvale.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Midland Provincial Park was set up in 1979 to save a chapter of Alberta's coal mining story, and the old mining company office still stands in the day-use area.",
+    "https://www.albertaparks.ca/parks/central/midland-pp/"
+   ],
+   [
+    "The Royal Tyrrell Museum sits inside the west end of Midland Provincial Park.",
+    "https://www.albertaparks.ca/parks/central/midland-pp/"
+   ]
+  ],
+  "note": "Alberta Parks park page",
+  "batch": "ab-r1"
  },
  {
   "i": 112,
   "n": "Horseshoe Canyon",
   "t": "Drumheller",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Fossils can hold on to more than bones: in Alberta they have kept impressions of dinosaur skin.",
     "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "First Nations people were the first to find fossils in this canyon, and they took the bones for those of giant ancestors of the bison.",
+    "https://natureconservancy.ca/en/where-we-work/alberta/featured-projects/nodwell.html"
+   ],
+   [
+    "The bands of rock in the canyon walls were laid down about 70 million years ago, when dinosaurs lived in the forests and swamps of this region.",
+    "https://natureconservancy.ca/en/where-we-work/alberta/featured-projects/nodwell.html"
+   ],
+   [
+    "Part of the canyon is protected in memory of Leila Nodwell, an interpreter here. Her family bought 130 hectares after her death in 2000 and sold them to the Nature Conservancy of Canada at a deep discount.",
+    "https://natureconservancy.ca/en/where-we-work/alberta/featured-projects/nodwell.html"
+   ],
+   [
+    "Seven kinds of sage grow in the canyon, along with cactus and prairie crocus, while white spruce and saskatoon bushes keep to the shady north-facing slopes.",
+    "https://natureconservancy.ca/en/where-we-work/alberta/featured-projects/nodwell.html"
+   ]
+  ],
+  "note": "Nature Conservancy of Canada Nodwell property page; county page has no story",
+  "batch": "ab-r1"
  },
  {
   "i": 113,
@@ -932,16 +1321,29 @@
   "n": "Dry Island Buffalo Jump Provincial Park",
   "t": "Trochu",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "The Albertosaurus quarry here holds the record for the largest tyrannosaur bonebed, with at least 12 individuals, from teenagers to full adults.",
     "https://www.guinnessworldrecords.com/world-records/640744-largest-tyrannosaur-bonebed"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "The buffalo jump here is a 50-metre drop, the highest in Alberta. Its exact spot is left unmarked so it stays undisturbed.",
+    "https://www.albertaparks.ca/parks/central/dry-island-buffalo-jump-pp/"
+   ],
+   [
+    "The dry island is a flat-topped stretch of native prairie left standing on its own after ancient streams carved ravines all around it.",
+    "https://www.albertaparks.ca/parks/central/dry-island-buffalo-jump-pp/"
+   ],
+   [
+    "More than 150 kinds of birds have been recorded in the park.",
+    "https://www.albertaparks.ca/parks/central/dry-island-buffalo-jump-pp/"
+   ]
+  ],
+  "note": "Alberta Parks park page",
+  "batch": "ab-r1"
  },
  {
   "i": 116,
@@ -967,6 +1369,22 @@
   ],
   "note": "own buildings page",
   "batch": "ab-02"
+ },
+ {
+  "i": 117,
+  "n": "Three Hills Aquatic Centre",
+  "t": "Three Hills",
+  "verdict": "none",
+  "action": "clear",
+  "current": [
+   [
+    "Hippos make their own sunscreen. It oozes out of their skin, thick and red.",
+    "https://animals.sandiegozoo.org/animals/hippo"
+   ]
+  ],
+  "facts": [],
+  "note": "Town pool and splash park pages give no history; Rob Naylor not explained anywhere found",
+  "batch": "ab-07"
  },
  {
   "i": 120,
@@ -1039,6 +1457,31 @@
   "batch": "ab-01"
  },
  {
+  "i": 123,
+  "n": "Innisfail Aquatic Centre",
+  "t": "Innisfail",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A platypus swims with its eyes and ears shut and finds dinner by sensing the tiny electrical signals of living things.",
+    "https://animals.sandiegozoo.org/animals/platypus"
+   ]
+  ],
+  "facts": [
+   [
+    "The Innisfail pool has a rope swing and a climbing wall, plus a beach-style entry that wades gently into the main tank.",
+    "https://innisfail.ca/aquatic-centre-spray-park/"
+   ],
+   [
+    "The pool reopened in April 2026 after nine months closed for its first big mechanical and structural overhaul since it was built, a project budgeted at nearly $15 million.",
+    "https://www.mymountainviewnow.com/31661/news/municipal-news/town-of-innisfail/making-a-big-splash-community-members-eager-to-dive-back-in-at-modernized-aquatic-centre/"
+   ]
+  ],
+  "note": "Town of Innisfail pool page; mymountainviewnow April 2026 reopening story",
+  "batch": "ab-07"
+ },
+ {
   "i": 129,
   "n": "Red Lodge Provincial Park",
   "t": "Bowden",
@@ -1058,6 +1501,22 @@
   ],
   "note": "Town of Bowden page; tear sheet PDF would not load",
   "batch": "ab-06"
+ },
+ {
+  "i": 132,
+  "n": "Olds Aquatic Centre",
+  "t": "Olds",
+  "verdict": "none",
+  "action": "clear",
+  "current": [
+   [
+    "Baby tapirs can swim when they're only a few days old.",
+    "https://animals.sandiegozoo.org/animals/tapir"
+   ]
+  ],
+  "facts": [],
+  "note": "Town page lists features only (WIBIT, slide); no history found",
+  "batch": "ab-07"
  },
  {
   "i": 138,
@@ -1095,6 +1554,27 @@
   ],
   "note": "own about and exhibits pages",
   "batch": "ab-02"
+ },
+ {
+  "i": 139,
+  "n": "Didsbury Aquatic Centre",
+  "t": "Didsbury",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A platypus can paddle for hours and the soft fur next to its skin stays dry.",
+    "https://animals.sandiegozoo.org/animals/platypus"
+   ]
+  ],
+  "facts": [
+   [
+    "The waterslide here is 150 metres long, six times the length of the 25-metre lap pool.",
+    "https://didsbury.ca/p/Didsbury-Aquatic-Centre"
+   ]
+  ],
+  "note": "Town of Didsbury pool page; no history online",
+  "batch": "ab-07"
  },
  {
   "i": 148,
@@ -1307,16 +1787,37 @@
   "n": "J.J. Collett Natural Area",
   "t": "Lacombe County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A dragonfly folds its legs into a basket to scoop up other insects in mid-air.",
     "https://www.nps.gov/bibe/learn/nature/insects.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "J.J. Collett Natural Area is named for John Joseph Collett, who loved this land as a boy. By age nine he was camping here whole weekends with just his dog, or a brave friend.",
+    "https://jjcollett.ca/about"
+   ],
+   [
+    "John Joseph Collett mapped the area's original trails and studied its plants and animals, and the trails he laid out are still the ones in use.",
+    "https://jjcollett.ca/about"
+   ],
+   [
+    "This was Collett family ranch land, with up to 120 cattle, until 1974. Jack Collett turned down offers from developers so it could be kept for teaching about nature.",
+    "https://jjcollett.ca/blog/the-history-of-jj-collett"
+   ],
+   [
+    "Chinese workers building the Canadian Pacific Railway once camped on this land, and a sawmill ran here too.",
+    "https://jjcollett.ca/blog/the-history-of-jj-collett"
+   ],
+   [
+    "Glaciers left this land full of steep little hills called knobs, with round wetlands called kettles tucked between them. There are sand dunes here too.",
+    "https://jjcollett.ca/"
+   ]
+  ],
+  "note": "jjcollett.ca home, About and history blog; left out how J.J. died",
+  "batch": "ab-r1"
  },
  {
   "i": 187,
@@ -1513,16 +2014,25 @@
   "n": "Strathcona Wilderness Centre",
   "t": "Strathcona County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The thirteen-lined ground squirrel shows up above ground for only three or four months a year.",
     "https://mdc.mo.gov/discover-nature/field-guide/thirteen-lined-ground-squirrel"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "The Strathcona Wilderness Centre has 12 km of trails built wide enough for sit-skis and for visitors who are blind or partially sighted.",
+    "https://strathcona.ca/recreation-events/recreation-centres/strathcona-wilderness-centre"
+   ],
+   [
+    "The centre's spruce bog grows Labrador tea, and the forest around it mixes black spruce, birch and poplar.",
+    "https://strathcona.ca/recreation-events/recreation-centres/strathcona-wilderness-centre"
+   ]
+  ],
+  "note": "County centre page only; no history found in two searches",
+  "batch": "ab-r1"
  },
  {
   "i": 197,
@@ -1562,55 +2072,90 @@
   "n": "Lois Hole Centennial Provincial Park (Big Lake)",
   "t": "St. Albert",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Named for Lois Hole, who bought a St. Albert farm with her husband in 1952 and grew it into one of western Canada's biggest greenhouse businesses. She later became Alberta's lieutenant governor.",
     "https://lieutenantgovernor.ab.ca/history/biographies/lois-hole-15th-lieutenant-governor-of-alberta"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Big Lake is 8 km long and 3 km across at its widest, and it takes up about 59 per cent of the park.",
+    "https://albertaparks.ca/parks/central/lois-hole-centennial-pp/"
+   ],
+   [
+    "The park is a globally significant Important Bird Area, especially for waterfowl and shorebirds, and it protects one of the largest wetlands in Alberta's Central Parkland.",
+    "https://albertaparks.ca/parks/central/lois-hole-centennial-pp/"
+   ]
+  ],
+  "note": "Alberta Parks park page",
+  "batch": "ab-r1"
  },
  {
   "i": 205,
   "n": "Fish Creek Provincial Park – Bow Valley Ranch",
   "t": "Calgary",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Patrick Burns, one of the four men who founded the Calgary Stampede, bought the ranch's 1896 brick house in 1902.",
     "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=5111"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "William Roper Hull had the ranch's brick house built in 1896, after the original log ranch house burned down.",
+    "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=5111"
+   ],
+   [
+    "The province bought the ranch in 1973 and folded it into Fish Creek Provincial Park.",
+    "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=5111"
+   ]
+  ],
+  "note": "Canadian Register of Historic Places entry (same as current fact)",
+  "batch": "ab-r1"
  },
  {
   "i": 206,
   "n": "Ann & Sandy Cross Conservation Area",
   "t": "Foothills County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Elk, like cows, have stomachs with four chambers.",
     "https://mdc.mo.gov/discover-nature/field-guide/elk"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Ann and Sandy Cross gave nearly 2,000 acres to Alberta in 1987, then the largest private land donation in Canadian history. In 1996 they added 2,800 acres more.",
+    "https://www.crossconservation.org/about/our-history/"
+   ],
+   [
+    "Sandy Cross's father, A.E. Cross, was a rancher and brewer and one of the Big Four who founded the Calgary Stampede.",
+    "https://www.crossconservation.org/about/our-history/"
+   ],
+   [
+    "Sandy Cross began buying land south of Calgary in 1945 and called it Rothney Farm, after his mother, Helen Rothney Macleod.",
+    "https://www.crossconservation.org/about/our-history/"
+   ],
+   [
+    "A 100-acre piece of Rothney Farm went to the University of Calgary, which built its Rothney Observatory there in 1972.",
+    "https://www.crossconservation.org/about/our-history/"
+   ]
+  ],
+  "note": "crossconservation.org Our History page",
+  "batch": "ab-r1"
  },
  {
   "i": 207,
   "n": "Glenbow Ranch Provincial Park",
   "t": "Cochrane",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Sandstone from the Glenbow quarry went into Alberta's Legislature building, plus Calgary's courthouse and land titles building.",
@@ -1621,25 +2166,55 @@
     "https://alberta.preserve.ucalgary.ca/?p=776"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Glenbow was once a real town, with somewhere between 115 and 500 people at its peak around 1910 to 1912. After the brickworks closed in 1914, about 50 were left.",
+    "https://alberta.preserve.ucalgary.ca/?p=776"
+   ],
+   [
+    "The old general store is the only building still standing from the town of Glenbow. After the store closed in 1918 it was used as a granary, until the grain's weight broke through the floor.",
+    "https://alberta.preserve.ucalgary.ca/?p=776"
+   ],
+   [
+    "Glenbow's general store started out as a farmhouse that was moved over from across the rail line, and the move made the front page of the Cochrane Advocate.",
+    "https://alberta.preserve.ucalgary.ca/?p=776"
+   ],
+   [
+    "The Harvie family owned this land for over 70 years. In 2006 Eric Harvie's grandchildren sold 1,314 hectares to the province at half their market value, and the park opened that August.",
+    "https://alberta.preserve.ucalgary.ca/?p=776"
+   ]
+  ],
+  "note": "University of Calgary Alberta preserve page on Glenbow (same as current facts)",
+  "batch": "ab-r1"
  },
  {
   "i": 211,
   "n": "Canmore Nordic Centre Provincial Park",
   "t": "Canmore",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Biathletes race with their hearts near 90 per cent of maximum, then lie down and try to hit a target 4.5 centimetres wide from 50 metres.",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6234024/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Every cross-country ski and biathlon race of the 1988 Calgary Winter Olympics was held here.",
+    "https://www.albertaparks.ca/parks/kananaskis/canmore-nordic-centre-pp/park-facilities/background/"
+   ],
+   [
+    "Canada's national biathlon and cross-country ski teams call the Nordic Centre home.",
+    "https://www.albertaparks.ca/parks/kananaskis/canmore-nordic-centre-pp/park-facilities/background/"
+   ],
+   [
+    "By the 2000s the Olympic courses had fallen behind international standards, so the province rebuilt them in a renewal that wrapped up in January 2008.",
+    "https://www.albertaparks.ca/parks/kananaskis/canmore-nordic-centre-pp/park-facilities/background/"
+   ]
+  ],
+  "note": "Alberta Parks background page",
+  "batch": "ab-r1"
  },
  {
   "i": 212,
@@ -1679,7 +2254,7 @@
   "n": "Crescent Falls & Bighorn Canyon",
   "t": "Nordegg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "An older bighorn ram's curled horns can grow more than 90 centimetres long.",
@@ -1687,40 +2262,70 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "note": "Alberta Parks pages hold only safety and facility info; search found only Wikipedia/blogs",
+  "batch": "ab-r1"
  },
  {
   "i": 214,
   "n": "Siffleur Falls Trail (Kootenay Plains Ecological Reserve)",
   "t": "Clearwater County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The hoary marmot of the western mountains has a musical nickname: the whistler. It's a close cousin of the woodchuck.",
     "https://www.hww.ca/en/wildlife/mammals/woodchuck.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "Explorer David Thompson came through the Kootenay Plains in the early 1800s.",
+    "https://albertaparks.ca/parks/central/kootenay-plains-er/"
+   ],
+   [
+    "The Kootenay Plains have long been important to Indigenous peoples, and several sundance lodges stand on the plains.",
+    "https://albertaparks.ca/parks/central/kootenay-plains-er/"
+   ],
+   [
+    "Mountain bluebirds, western meadowlarks and great horned owls are among the birds that nest in the reserve.",
+    "https://albertaparks.ca/parks/central/kootenay-plains-er/"
+   ],
+   [
+    "Siffleur Falls is more than one waterfall: past the first falls, the trail carries on up the gorge to a second and a third.",
+    "https://albertaparks.ca/parks/central/kootenay-plains-er/information-facilities/trails/siffleur-falls"
+   ]
+  ],
+  "note": "Alberta Parks reserve page and trail page",
+  "batch": "ab-r1"
  },
  {
   "i": 216,
   "n": "Ram Falls Provincial Park",
   "t": "Clearwater County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A bighorn ram's horns can weigh as much as all the other bones in his body put together.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Bighorn-Sheep"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-03"
+  "facts": [
+   [
+    "The Ram River drops 20 metres here, spilling over a thin ledge of hard sandstone in a canyon of softer, eroded shale.",
+    "https://cms.albertaparks.ca/media/6496783/ram-falls-brochure.pdf"
+   ],
+   [
+    "Bighorn sheep live year-round on the slopes of the 2,850-metre Ram Range and often turn up near the falls.",
+    "https://cms.albertaparks.ca/media/6496783/ram-falls-brochure.pdf"
+   ],
+   [
+    "American dippers, small dark birds, hunt insects right in the canyon's rushing water, while golden eagles ride the air currents overhead.",
+    "https://cms.albertaparks.ca/media/6496783/ram-falls-brochure.pdf"
+   ]
+  ],
+  "note": "Alberta Parks Ram Falls brochure",
+  "batch": "ab-r1"
  },
  {
   "i": 219,
@@ -2121,6 +2726,487 @@
   "batch": "ab-04"
  },
  {
+  "i": 288,
+  "n": "World Waterpark",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Instead of teeth, a fin whale has hundreds of long plates made of the same stuff as your fingernails.",
+    "https://www.fisheries.noaa.gov/species/fin-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "World Waterpark's wave pool is billed as the largest indoor wave pool in the world.",
+    "https://www.wem.ca/things-to-do/attractions/world-waterpark/"
+   ],
+   [
+    "The waterpark opened in 1985 as part of the mall's third phase, a beach day you can have in January.",
+    "https://exploreedmonton.com/articles/west-edmonton-mall-fun-facts-and-history"
+   ],
+   [
+    "The waterpark is kept at a steady 31°C, every day of the year.",
+    "https://www.wem.ca/things-to-do/attractions/world-waterpark/"
+   ]
+  ],
+  "note": "West Edmonton Mall's own waterpark page; Explore Edmonton history article",
+  "batch": "ab-07"
+ },
+ {
+  "i": 289,
+  "n": "Terwillegar Community Recreation Centre",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A bearded seal can make its own breathing hole in thin ice with its head or claws.",
+    "https://www.fisheries.noaa.gov/species/bearded-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "Terwillegar's overlapping roof shapes were meant to look like plates of ice on the frozen North Saskatchewan, and its copper, green and blue colours borrow from the river valley.",
+    "https://www.athleticbusiness.com/project-galleries/architectural-showcase/oRkp94ANLh/terwillegar-community-recreation-centre-edmonton-alta"
+   ],
+   [
+    "The competition pool has eight lanes, each 53 metres long, and it runs on salt water, as do the wave pool and the lazy river.",
+    "https://www.edmonton.ca/terwillegarrec"
+   ],
+   [
+    "Divers here can climb past the 1- and 3-metre boards to a 5-metre platform.",
+    "https://www.edmonton.ca/terwillegarrec"
+   ],
+   [
+    "The flex hall can be opened into one room the size of an indoor soccer field.",
+    "https://www.athleticbusiness.com/project-galleries/architectural-showcase/oRkp94ANLh/terwillegar-community-recreation-centre-edmonton-alta"
+   ]
+  ],
+  "note": "City of Edmonton facility page; Athletic Business architectural showcase (opened 2011)",
+  "batch": "ab-07"
+ },
+ {
+  "i": 290,
+  "n": "Mill Woods Recreation Centre",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Pacific halibut can grow longer than a grown-up is tall. The biggest ones get called barn doors.",
+    "https://www.fisheries.noaa.gov/species/pacific-halibut"
+   ]
+  ],
+  "facts": [
+   [
+    "The main pool at Mill Woods is 45 metres long and makes waves, and next to it sits a dive tank 3.8 metres deep.",
+    "https://www.edmonton.ca/activities_parks_recreation/mill-woods"
+   ]
+  ],
+  "note": "City of Edmonton facility page; no history found",
+  "batch": "ab-07"
+ },
+ {
+  "i": 291,
+  "n": "Clareview Community Recreation Centre",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Grey whales swim about 16,000 km round trip each year, one of the longest commutes of any mammal.",
+    "https://www.fisheries.noaa.gov/species/gray-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "Clareview has a public library built right into it, and the library has its own freshwater aquarium and a fireplace.",
+    "https://www.edmonton.ca/activities_parks_recreation/clareview"
+   ],
+   [
+    "Clareview has two kinds of ice under one roof: an Olympic-sized sheet and an NHL-sized one.",
+    "https://www.edmonton.ca/activities_parks_recreation/clareview"
+   ]
+  ],
+  "note": "City of Edmonton facility page",
+  "batch": "ab-07"
+ },
+ {
+  "i": 292,
+  "n": "The Meadows Community Recreation Centre",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Chinook salmon have dark gums, which earned them the nickname blackmouth.",
+    "https://www.fisheries.noaa.gov/species/chinook-salmon"
+   ]
+  ],
+  "facts": [
+   [
+    "The Meadows is a LEED Silver green building, and its 25-metre salt-water pool is 10 lanes wide.",
+    "https://www.edmonton.ca/meadowsrec"
+   ],
+   [
+    "The gym at The Meadows has a ceiling 11 metres high, and the arena ice can stay in through the summer.",
+    "https://www.edmonton.ca/meadowsrec"
+   ]
+  ],
+  "note": "City of Edmonton facility page",
+  "batch": "ab-07"
+ },
+ {
+  "i": 293,
+  "n": "Commonwealth Community Recreation Centre",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Harp seals are named for the dark patch on their backs, shaped like the musical instrument.",
+    "https://www.fisheries.noaa.gov/species/harp-seal"
+   ]
+  ],
+  "facts": [
+   [
+    "The Commonwealth centre sits between two stadiums: Clarke Stadium from 1938 and Commonwealth Stadium from 1978.",
+    "https://www.oaa.on.ca/whats-on/bloaag/bloaag-detail/Commonwealth-Community-Recreation-Centre-2012"
+   ],
+   [
+    "The centre was designed to be shared with Edmonton's CFL team, which trains in its pool, track and gym, and it took over the 1978 stadium's old fitness centre.",
+    "https://www.oaa.on.ca/whats-on/bloaag/bloaag-detail/Commonwealth-Community-Recreation-Centre-2012"
+   ],
+   [
+    "The pool has a climbing wall built over the water, and the field house has a batting cage that drops down from above.",
+    "https://www.edmonton.ca/commonwealthrec"
+   ]
+  ],
+  "note": "City of Edmonton facility page; Ontario Association of Architects award page (2012 project)",
+  "batch": "ab-07"
+ },
+ {
+  "i": 294,
+  "n": "Servus Place (Bright Dental Aquatic Centre)",
+  "t": "St. Albert",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Most cats steer clear of water, but tigers go looking for a swim.",
+    "https://animals.sandiegozoo.org/animals/tiger"
+   ]
+  ],
+  "facts": [
+   [
+    "Servus Place opened in 2006, built onto St. Albert's twin rinks from the 1990s, which gave the city a third sheet of ice.",
+    "https://www.athleticbusiness.com/project-galleries/architectural-showcase/lhbmdWvoqY/servus-place-renovation-and-addition-st-albert-ab"
+   ],
+   [
+    "The leisure pool packs in more than 25 spray and water features, plus a lazy river and two waterslides.",
+    "https://stalbert.ca/rec/facilities/servus/amenities/aquatics/"
+   ]
+  ],
+  "note": "City of St. Albert aquatics page; Athletic Business architectural showcase",
+  "batch": "ab-07"
+ },
+ {
+  "i": 295,
+  "n": "TransAlta Tri Leisure Centre",
+  "t": "Spruce Grove",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Alaska Native whalers have reported bowhead whales surfacing right through ice 60 cm thick.",
+    "https://www.fisheries.noaa.gov/species/bowhead-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "The Tri Leisure Centre is owned by three municipalities together, and it has served Spruce Grove, Stony Plain and Parkland County since 2002.",
+    "https://www.trileisure.com/we/"
+   ],
+   [
+    "The leisure pool's waterslide is two storeys tall, and it's indoors.",
+    "https://www.trileisure.com/facility/"
+   ]
+  ],
+  "note": "Tri Leisure Centre's own Who We Are and Facility pages",
+  "batch": "ab-07"
+ },
+ {
+  "i": 296,
+  "n": "Beaumont Sport and Recreation Centre",
+  "t": "Beaumont",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Cape Cod is named after a fish: early explorers found the water there full of cod.",
+    "https://www.fisheries.noaa.gov/species/atlantic-cod"
+   ]
+  ],
+  "facts": [
+   [
+    "The pool here is Beaumont's older Aqua-Fit pool, rebuilt and tied into a two-storey addition with an NHL-sized rink, a turf field house and a climbing wall.",
+    "https://www.clarkbuilders.com/beaumontsportscentre"
+   ]
+  ],
+  "note": "Clark Builders project page; city page has no history",
+  "batch": "ab-07"
+ },
+ {
+  "i": 297,
+  "n": "Leduc Recreation Centre (Woodbend Dental Aquatic Centre)",
+  "t": "Leduc",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Flamingos have webbed feet: the three front toes are joined, and the back toe is tiny or missing altogether.",
+    "https://nationalzoo.si.edu/animals/american-flamingo"
+   ]
+  ],
+  "facts": [
+   [
+    "At 309,000 square feet, the Leduc Recreation Centre is one of the largest rec centres in Alberta.",
+    "https://www.athleticbusiness.com/project-galleries/architectural-showcase/PnUXLDjLgf/leduc-recreation-centre-renovation-and-addition-leduc-alta"
+   ],
+   [
+    "Leftover heat from the rink ice plant gets reused to warm the floors, the hot water and even the front walks, which keeps ice off them.",
+    "https://www.athleticbusiness.com/project-galleries/architectural-showcase/PnUXLDjLgf/leduc-recreation-centre-renovation-and-addition-leduc-alta"
+   ],
+   [
+    "A 2009 expansion wrapped the older pool, rink and curling rink into one building, with a running track on a third floor of its own.",
+    "https://www.athleticbusiness.com/project-galleries/architectural-showcase/PnUXLDjLgf/leduc-recreation-centre-renovation-and-addition-leduc-alta"
+   ],
+   [
+    "The main pool has a rope swing, and lifeguards lend out baby boats on deck for free.",
+    "https://www.leduc.ca/node/442"
+   ]
+  ],
+  "note": "City of Leduc aquatics page; Athletic Business architectural showcase (2009 expansion)",
+  "batch": "ab-07"
+ },
+ {
+  "i": 298,
+  "n": "Harbour Pool",
+  "t": "Fort Saskatchewan",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "On some islands near India, elephants swim across the sea from one island to the next.",
+    "https://animals.sandiegozoo.org/animals/elephant"
+   ]
+  ],
+  "facts": [
+   [
+    "Harbour Pool opened in 1982. Its replacement, a 10-lane pool with a lazy river and a suspended obstacle course, is being built onto the Dow Centennial Centre for a 2029 opening.",
+    "https://www.fortsask.ca/residents/construction-projects/new-aquatics-facility-project/"
+   ]
+  ],
+  "note": "City of Fort Saskatchewan new aquatics facility project page; only one own fact",
+  "batch": "ab-08"
+ },
+ {
+  "i": 299,
+  "n": "Southland Leisure Centre",
+  "t": "Calgary",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A bowhead whale is about one third head: its skull can stretch longer than two grown-ups lying end to end.",
+    "https://www.fisheries.noaa.gov/species/bowhead-whale"
+   ]
+  ],
+  "facts": [
+   [
+    "Southland's wave pool holds 225,000 gallons of water and room for 589 swimmers at a time.",
+    "https://www.calgary.ca/csps/recreation/leisure-centres/southland/indoor-water-park-and-wave-pool-southland-leisure-centre.html"
+   ],
+   [
+    "Four machines make Southland's waves. They run for ten minutes, rest for twelve, and keep that rhythm all day.",
+    "https://www.calgary.ca/csps/recreation/leisure-centres/southland/indoor-water-park-and-wave-pool-southland-leisure-centre.html"
+   ],
+   [
+    "Southland's orange slide runs 212 feet and the blue one 178, so orange wins by 34 feet.",
+    "https://www.calgary.ca/csps/recreation/leisure-centres/southland/indoor-water-park-and-wave-pool-southland-leisure-centre.html"
+   ],
+   [
+    "The hot tub at Southland was placed to overlook the wave pool, so grown-ups can soak and keep an eye on the swimmers.",
+    "https://www.calgary.ca/rec-locations/pools/southland-features.html"
+   ]
+  ],
+  "note": "City of Calgary Southland wave pool and features pages",
+  "batch": "ab-08"
+ },
+ {
+  "i": 300,
+  "n": "Shane Homes YMCA at Rocky Ridge",
+  "t": "Calgary",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Sablefish, fish of the deep Pacific, can live to be more than 90.",
+    "https://www.fisheries.noaa.gov/species/sablefish"
+   ]
+  ],
+  "facts": [
+   [
+    "The curving roof over the Rocky Ridge YMCA is the largest freeform timber roof in North America, held up mainly by glulam beams.",
+    "https://cwc.ca/publication/shane-homes-ymca-at-rocky-ridge-calgary-ab/"
+   ],
+   [
+    "The Rocky Ridge YMCA was built in the middle of a reconstructed wetland, with views of both the city and the mountains.",
+    "https://www.ymcacalgary.org/node/42"
+   ],
+   [
+    "Opened in January 2018, the Rocky Ridge building packs a wave pool, a lazy river, NHL-size rinks, a theatre and a public library into 284,000 square feet.",
+    "https://cwc.ca/publication/shane-homes-ymca-at-rocky-ridge-calgary-ab/"
+   ]
+  ],
+  "note": "Canadian Wood Council case study; YMCA Calgary facility page",
+  "batch": "ab-08"
+ },
+ {
+  "i": 301,
+  "n": "Brookfield Residential YMCA at Seton",
+  "t": "Calgary",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A red king crab can be 1.5 metres from leg tip to leg tip.",
+    "https://www.fisheries.noaa.gov/species/red-king-crab"
+   ]
+  ],
+  "facts": [
+   [
+    "The Seton YMCA calls itself the biggest YMCA facility on earth, at 330,000 square feet.",
+    "https://newsroom.calgary.ca/the-city-of-calgary-ymca-calgary-and-the-calgary-public-library-celebrate-the-opening-of-a-new-community-hub-in-calgarys-southeast/"
+   ],
+   [
+    "Calgary's first FlowRider surf simulator is here, so kids can try surfing without leaving the city.",
+    "https://newsroom.calgary.ca/the-city-of-calgary-ymca-calgary-and-the-calgary-public-library-celebrate-the-opening-of-a-new-community-hub-in-calgarys-southeast/"
+   ],
+   [
+    "The Nest, the Seton building's public artwork by Donald Lipski, shows birds Calgarians picked themselves: a great blue heron, a Swainson's hawk and a great horned owl.",
+    "https://newsroom.calgary.ca/the-city-of-calgary-ymca-calgary-and-the-calgary-public-library-celebrate-the-opening-of-a-new-community-hub-in-calgarys-southeast/"
+   ],
+   [
+    "The library inside the Seton YMCA was the 21st branch of the Calgary Public Library when it opened in January 2019.",
+    "https://newsroom.calgary.ca/the-city-of-calgary-ymca-calgary-and-the-calgary-public-library-celebrate-the-opening-of-a-new-community-hub-in-calgarys-southeast/"
+   ]
+  ],
+  "note": "City of Calgary newsroom opening release",
+  "batch": "ab-08"
+ },
+ {
+  "i": 302,
+  "n": "SLS Centre (Jayman Built Aquatic Centre)",
+  "t": "Cochrane",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A green anaconda's eyes and nostrils sit on top of its head, so it can swim almost completely hidden.",
+    "https://nationalzoo.si.edu/animals/green-anaconda"
+   ]
+  ],
+  "facts": [
+   [
+    "The SLS Centre started in 2001 as a single hockey arena, Totem 1, built thanks to community volunteers, the town, the county and donors.",
+    "https://www.slscentre.com/history"
+   ],
+   [
+    "The pools came 16 years after the first arena: the aquatic centre and a curling centre were added in 2017.",
+    "https://www.slscentre.com/history"
+   ],
+   [
+    "Spray Lake Sawmills, the company the centre is named for, has been in Cochrane since 1969 and is the town's largest long-term employer.",
+    "https://www.slscentre.com/history"
+   ]
+  ],
+  "note": "SLS Centre history page",
+  "batch": "ab-08"
+ },
+ {
+  "i": 303,
+  "n": "Okotoks Recreation Centre",
+  "t": "Okotoks",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Green turtles are the only sea turtles that grow up to be vegetarians.",
+    "https://www.fisheries.noaa.gov/species/green-turtle"
+   ]
+  ],
+  "facts": [
+   [
+    "The lap pool here is the Riley Minue Pool, named for an Okotoks Stingrays swimmer of the 1990s who won more than 80 medals and held two provincial butterfly records.",
+    "https://www.okotokstoday.ca/local-sports/okotoks-honours-legendary-stingray-1525288"
+   ]
+  ],
+  "note": "Okotoks Today article on the pool's naming (death omitted); no town history page found",
+  "batch": "ab-08"
+ },
+ {
+  "i": 304,
+  "n": "Stettler Aquatic Centre (Stettler Recreation Centre)",
+  "t": "Stettler",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Not every cat hates water: the fishing cat of Asia has partly webbed front toes.",
+    "https://nationalzoo.si.edu/animals/fishing-cat"
+   ]
+  ],
+  "facts": [],
+  "note": "Town aquatics page has no history; nothing own found",
+  "batch": "ab-08"
+ },
+ {
+  "i": 305,
+  "n": "Drumheller Aquaplex",
+  "t": "Drumheller",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "More than 300 top-quality dinosaur skeletons have come out of one 27-kilometre stretch along the Red Deer River.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
+   ]
+  ],
+  "facts": [
+   [
+    "Drumheller has had a pool on this spot since 1928, when the Rotary Club built one for $40,000. Only Banff and Edmonton had outdoor pools in Alberta before it.",
+    "https://drumhellermail.com/featured/9846-80-years-of-swimming-thanks-to-service-clubs"
+   ],
+   [
+    "The Kinsmen Club got the Aquaplex going in the early 1970s; the other idea they weighed was putting lights in John Anderson Park. The pool won, and it opened on December 6, 1975.",
+    "https://drumhellermail.com/featured/9846-80-years-of-swimming-thanks-to-service-clubs"
+   ],
+   [
+    "The swim club that trains here goes by the Aquadinnies. Rotary bought the pool a bulkhead in 2005 so the club could hold its own meets.",
+    "https://drumhellermail.com/featured/9846-80-years-of-swimming-thanks-to-service-clubs"
+   ],
+   [
+    "For the Aquaplex's 50th birthday, the town gathered swim stories, photos and memories from past swimmers and staff to share in the front vestibule.",
+    "https://www.drumheller.ca/play/events/drumheller-aquaplex-turns-50"
+   ]
+  ],
+  "note": "DrumhellerMail service-club history; Town 50th anniversary page. Current fact was about badlands dinosaurs, not the pool",
+  "batch": "ab-08"
+ },
+ {
   "i": 331,
   "n": "Little White School",
   "t": "St. Albert",
@@ -2154,48 +3240,103 @@
   "n": "Kraay Family Farm (Lacombe Corn Maze)",
   "t": "Lacombe County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "All of today's farm cattle trace back to one wild ancestor with a great name: the aurochs.",
     "https://nationalzoo.si.edu/animals/cow"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "The family behind this farm started out raising hogs west of Lacombe in the early 1980s. The corn maze opened in 2000 and grew into everything else here.",
+    "https://www.kraayfamilyfarm.com/come-and-see-us/about-the-farmers/"
+   ],
+   [
+    "In its 13th year the maze was cut as a working QR code covering nearly 29,000 square metres. Guinness certified it as the world's largest, after someone scanned it from a helicopter.",
+    "https://edmonton.ctvnews.ca/lacombe-corn-maze-qr-code-is-world-s-largest-guinness-1.948692"
+   ],
+   [
+    "The maze covers about 15 acres of corn that stands roughly nine feet tall, and it's split into three phases.",
+    "https://www.kraayfamilyfarm.com/"
+   ],
+   [
+    "The maze gets a new design every year, each one built around a cause. The 2026 maze was cut in support of Make-A-Wish, with the charity's logo in the corn.",
+    "https://www.kraayfamilyfarm.com/"
+   ]
+  ],
+  "note": "farm's own About the Farmers page and home page; CTV Edmonton on the Guinness QR-code maze",
+  "batch": "ab-r2"
  },
  {
   "i": 335,
   "n": "The Jungle Farm",
   "t": "Red Deer County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The Narragansett people had a wonderful name for the strawberry: wuttahimneash, the heart berry.",
     "https://botanicgardens.uw.edu/?p=41601"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "The Jungle Farm is named for a brown bear that once lived in the area.",
+    "https://thejunglefarm.com/about-us/"
+   ],
+   [
+    "A family that came west from Ontario bought and named this farm in 1897, and the same family has worked it ever since. The kids growing up here now are the sixth generation.",
+    "https://thejunglefarm.com/about-us/"
+   ],
+   [
+    "One of the 1897 founders had a veterinary science degree from the University of Guelph.",
+    "https://thejunglefarm.com/about-us/"
+   ],
+   [
+    "A brass plaque by the farm store door marks 1997, the family's 100th year farming this land without a break.",
+    "https://thejunglefarm.com/about-us/"
+   ]
+  ],
+  "note": "farm's own About Us page",
+  "batch": "ab-r2"
  },
  {
   "i": 336,
   "n": "Bowden SunMaze",
   "t": "Red Deer County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first person to eat in space squeezed beef and liver paste out of a metal tube, with chocolate sauce for dessert.",
     "https://www.nasa.gov/humans-in-space/space-station-20th-food-on-iss/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "The farm here takes its name from Eagle Creek, the old name of the stream through the property. Hardly any map still uses it, and most people now call it Bowden Creek.",
+    "https://sunmaze.ca/about/"
+   ],
+   [
+    "The land's first owner hoped a small hill on the property held minerals. None ever turned up, and the hill proved to be a heap of sediment the glaciers left behind.",
+    "https://sunmaze.ca/about/"
+   ],
+   [
+    "The same family has farmed this land since 1921, growing it from 160 acres to more than 2,000 owned and rented acres by the 1980s.",
+    "https://sunmaze.ca/about/"
+   ],
+   [
+    "SunMaze is one of only a few sunflower mazes in Canada. The sunflowers are never harvested; they stay standing in the field to feed the birds.",
+    "https://sunmaze.ca/about/"
+   ],
+   [
+    "Alongside the sunflowers and a small corn maze, the farm has started a maze grown from willow, lilac and cotoneaster.",
+    "https://sunmaze.ca/about/"
+   ]
+  ],
+  "note": "farm's own About page",
+  "batch": "ab-r2"
  },
  {
   "i": 396,
@@ -2409,6 +3550,68 @@
   "batch": "ab-02"
  },
  {
+  "i": 405,
+  "n": "Coronation Outdoor Swimming Pool",
+  "t": "Coronation",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Pelicans come with built-in floaties: air pockets in their bones and under their wings.",
+    "https://animals.sandiegozoo.org/animals/pelican"
+   ]
+  ],
+  "facts": [
+   [
+    "Coronation's outdoor pool is brand new: it opened to the public on July 23, 2026, with a Vortex lazy river and a 103-foot open-flume waterslide.",
+    "https://coronation.ca/play/recreation"
+   ]
+  ],
+  "note": "Town recreation page",
+  "batch": "ab-08"
+ },
+ {
+  "i": 407,
+  "n": "Killam Agriplex Pool",
+  "t": "Killam",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Manatees look like the slowest swimmers around, but in a short burst they can hit 24 km an hour.",
+    "https://www.fws.gov/species/west-indian-manatee-trichechus-manatus"
+   ]
+  ],
+  "facts": [
+   [
+    "Killam's pool is a walk-in pool with handrails all the way around, and a special aquatic wheelchair lets swimmers roll straight into the water.",
+    "https://thecommunitypress.com/2025/07/09/flagstaff-featured-business-killam-recreation"
+   ],
+   [
+    "Some families spend whole summers in Killam just so their kids can take swimming lessons here that they can't get in bigger centres.",
+    "https://thecommunitypress.com/2025/07/09/flagstaff-featured-business-killam-recreation"
+   ]
+  ],
+  "note": "Community Press feature on Killam Recreation; no county history page",
+  "batch": "ab-08"
+ },
+ {
+  "i": 409,
+  "n": "Bassano Outdoor Pool",
+  "t": "Bassano",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "The arapaima, a giant river fish of South America, comes up to gulp air into an organ that works like a lung.",
+    "https://nationalzoo.si.edu/animals/arapaima"
+   ]
+  ],
+  "facts": [],
+  "note": "Town pool pages and search found no history",
+  "batch": "ab-08"
+ },
+ {
   "i": 413,
   "n": "Onoway Museum and Heritage Centre",
   "t": "Onoway",
@@ -2475,6 +3678,22 @@
   "batch": "ab-02"
  },
  {
+  "i": 416,
+  "n": "Carbon Centennial Swimming Pool",
+  "t": "Carbon",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Some pelicans fish as a team, swimming side by side in a curve to herd fish toward shore.",
+    "https://animals.sandiegozoo.org/animals/pelican"
+   ]
+  ],
+  "facts": [],
+  "note": "Village and Travel Alberta pages have no history; nothing own found",
+  "batch": "ab-08"
+ },
+ {
   "i": 419,
   "n": "Nose Creek Regional Park",
   "t": "Airdrie",
@@ -2508,39 +3727,61 @@
   "n": "Pinky's Organic",
   "t": "Red Deer County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "King Louis XIV loved strawberries so much he wanted as many kinds as possible growing in his garden.",
     "https://hgic.clemson.edu/?p=35810"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "Pinky's began in 2020 on the family's old horse pastures. The horses went to new homes, the barns came down, and the paddocks became gardens.",
+    "https://www.pinkysorganic.com/home/about-us"
+   ],
+   [
+    "The first garden here was a single row. It became ten, then twenty, and the farm has since tripled in size.",
+    "https://www.pinkysorganic.com/home/about-us"
+   ],
+   [
+    "Alongside the strawberry gardens and raspberry patches, this farm grows a kiwi patch and a patch of haskaps.",
+    "https://www.pinkysorganic.com/"
+   ],
+   [
+    "The peonies planted around the farm are usually the first flowers to open each season.",
+    "https://www.pinkysorganic.com/"
+   ]
+  ],
+  "note": "farm's own About Us and home pages",
+  "batch": "ab-r2"
  },
  {
   "i": 428,
   "n": "Saskaberry Ranch",
   "t": "Mountain View County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A single bramble flower has 70 to 125 tiny female parts in its middle, which is why the berry comes out as a bumpy cluster.",
     "https://extension.umd.edu/node/2064"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "Saskaberry Ranch started in 1998, and its first saskatoon and raspberry plants went into the ground the following spring.",
+    "https://www.saskaberryranch.com/about-us/"
+   ]
+  ],
+  "note": "ranch's own About page; little else of its own online",
+  "batch": "ab-r2"
  },
  {
   "i": 429,
   "n": "Fir Ever Green Tree Farm",
   "t": "Falun",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "The first decorated Christmas tree on record stood in Riga, Latvia, in 1510.",
@@ -2548,40 +3789,70 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "note": "farm site has no history or story; its Christmas trees page also carries unrelated injected German spam text (site may be compromised)",
+  "batch": "ab-r2"
  },
  {
   "i": 430,
   "n": "Horse Hill Berry Farm",
   "t": "Edmonton",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Pick a raspberry and its core stays on the plant, leaving a little cup. A blackberry takes its core along.",
     "https://extension.psu.edu/programs/master-gardener/counties/tioga/news/what-is-the-difference-between-a-raspberry-and-a-blackberry"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "The raspberries here started in spring 2007 with 3,500 canes. The u-pick opened in 2010, and by 2021 the patch had grown to 15 acres.",
+    "https://www.horsehillberryfarm.ca/our-history.html"
+   ],
+   [
+    "The owners never set out to grow food. A neighbour pointed out that the rich black soil here would be perfect for raspberries.",
+    "https://www.horsehillberryfarm.ca/our-history.html"
+   ],
+   [
+    "The farmhouse is a 1920s craftsman-style home, built by an earlier generation of the family who began grain and animal farming on this land in 1920.",
+    "https://www.horsehillberryfarm.ca/our-history.html"
+   ],
+   [
+    "The family's story here goes back to an ancestor who came from Scotland in 1861. By 1891 they were farming near Fort Saskatchewan.",
+    "https://www.horsehillberryfarm.ca/our-history.html"
+   ]
+  ],
+  "note": "farm's own Our History page",
+  "batch": "ab-r2"
  },
  {
   "i": 431,
   "n": "Prairie Gardens",
   "t": "Bon Accord",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The name strawberry may really mean \"strewn berry,\" for the way the plants scatter across the ground.",
     "https://ipm.missouri.edu/meg/2012/5/strawberry-a-brief-history"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-06"
+  "facts": [
+   [
+    "This land was homesteaded in 1898 beside the Athabasca Landing Trail, and travellers on the trail often bedded down on the farmhouse hearth.",
+    "https://prairiegardens.org/about-us/"
+   ],
+   [
+    "Prairie Gardens itself dates to 1956, when new owners bought the farm and started a tree nursery. Some of the trees planted then still stand here.",
+    "https://prairiegardens.org/about-us/"
+   ],
+   [
+    "The farm grows 35 acres of heirloom and specialty vegetables.",
+    "https://prairiegardens.org/about-us/"
+   ]
+  ],
+  "note": "farm's own About page",
+  "batch": "ab-r2"
  },
  {
   "i": 432,
@@ -2748,8 +4019,8 @@
   "i": 438,
   "n": "Hasse Lake Recreation Area",
   "t": "Parkland County",
-  "verdict": "own",
-  "action": "keep",
+  "verdict": "generic",
+  "action": "clear",
   "current": [
    [
     "The biggest game of duck, duck, goose had 2,135 players in Missouri. It lasted under 16 minutes, so plenty of them stayed ducks.",
@@ -2757,8 +4028,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-04"
+  "note": "County page has no story; name origin not found; ACA restoration page is fish-kill detail, not family fare",
+  "batch": "ab-r1"
  },
  {
   "i": 439,
@@ -2794,7 +4065,7 @@
   "n": "Goldeye Lake Provincial Recreation Area",
   "t": "Nordegg",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "A goldeye, the fish this lake shares its name with, is a serious commuter. A grown one's yearly migration can top 1,000 kilometres.",
@@ -2802,8 +4073,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-04"
+  "note": "Current fact is about the goldeye fish, not the lake; Alberta Parks page and search found no history",
+  "batch": "ab-r1"
  },
  {
   "i": 441,
@@ -2856,16 +4127,29 @@
   "n": "Grey Nuns White Spruce Park",
   "t": "St. Albert",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "On a river bend the water runs faster on the outside, chewing the bank there and dropping sand on the inside.",
     "https://www.nps.gov/articles/meandering-stream.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-04"
+  "facts": [
+   [
+    "Many of the white spruce here are well over 100 years old. Since 2014 more than 24,700 seedlings, grown from this forest's own seeds, have been planted to keep it going.",
+    "https://stalbert.ca/rec/parks/places/parks/grey-nuns/"
+   ],
+   [
+    "After windstorms in 2017, horses helped haul fallen trees out of the forest in early 2018, while the ground was frozen.",
+    "https://stalbert.ca/rec/parks/places/parks/grey-nuns/"
+   ],
+   [
+    "The outdoor classroom in the middle of the park is built to look like a bird's nest, and the river lookout is shaped like a beaver's tail.",
+    "https://stalbert.ca/rec/parks/places/parks/grey-nuns/"
+   ]
+  ],
+  "note": "City of St. Albert park page; Grey Nuns name origin not on it",
+  "batch": "ab-r1"
  },
  {
   "i": 446,
@@ -2884,15 +4168,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-04"
+  "note": "Alberta Parks interpretive trail page adds nothing solid beyond current Grassi facts",
+  "batch": "ab-r1"
  },
  {
   "i": 447,
   "n": "Elbow Falls (Elbow Falls Provincial Recreation Area)",
   "t": "Bragg Creek",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Pacific lampreys, eel-shaped fish with no jaws, have round mouths that work like suction cups.",
@@ -2900,24 +4184,33 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-04"
+  "note": "Alberta Parks pages hold only facility info; flood-damage page not family fare",
+  "batch": "ab-r1"
  },
  {
   "i": 448,
   "n": "Bragg Creek Provincial Park: Alder Loop and Elbow River",
   "t": "Bragg Creek",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Bragg Creek is named for Albert Bragg and his brother John, the area's first settlers. They gave up after a couple of years, because wet ground and early frosts made raising cattle too hard.",
     "https://braggcreek.ca/braggcreek/bragg-creek-history-index/heritage-festival-2016/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-04"
+  "facts": [
+   [
+    "Surveyor A.O. Wheeler came across the Bragg brothers here in 1894, when John was 12 and Albert was 17.",
+    "https://braggcreek.ca/braggcreek/bragg-creek-history-index/heritage-festival-2016/"
+   ],
+   [
+    "Most of the grown forest around Bragg Creek is only about 100 years old. Wildfires had left much of the land bare before it.",
+    "https://braggcreek.ca/braggcreek/bragg-creek-history-index/heritage-festival-2016/"
+   ]
+  ],
+  "note": "braggcreek.ca heritage page (same as current fact)",
+  "batch": "ab-r1"
  },
  {
   "i": 450,
@@ -3191,6 +4484,27 @@
   "batch": "ab-05"
  },
  {
+  "i": 460,
+  "n": "Quarry Lake Park",
+  "t": "Canmore",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Until the mid-1970s, Quarry Lake was an open-pit coal mine. Now it's where people swim and picnic.",
+    "https://www.explorecanmore.ca/listings/quarry-lake-park/"
+   ]
+  ],
+  "facts": [
+   [
+    "Elk often wander past Quarry Lake in the early morning and evening.",
+    "https://www.explorecanmore.ca/listings/quarry-lake-park/"
+   ]
+  ],
+  "note": "Explore Canmore listing (same page as current fact)",
+  "batch": "ab-08"
+ },
+ {
   "i": 485,
   "n": "Old Hospital Rotary Park",
   "t": "Ponoka",
@@ -3322,71 +4636,119 @@
   "n": "Cooking Lake–Blackfoot Provincial Recreation Area: Waskehegan Staging Area",
   "t": "Strathcona County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Bull moose start growing a fresh set of antlers every spring, in time to show off in fall.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Moose"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "Trumpeter swans, the largest swans in the world, have nested in this recreation area since 2012.",
+    "https://albertaparks.ca/media/lelhzlhd/cooking-lake-blackfoot-summer-trails-brochure.pdf"
+   ],
+   [
+    "The Spruce Hollow trail runs through some of the few spruce stands that escaped the forest fires of the early 1900s.",
+    "https://albertaparks.ca/media/lelhzlhd/cooking-lake-blackfoot-summer-trails-brochure.pdf"
+   ],
+   [
+    "Several trails are named for who lives along them: Flattail for the beavers, Porcupine for the porcupines, and Moose Link for some unusual moose antlers found on the route.",
+    "https://albertaparks.ca/media/lelhzlhd/cooking-lake-blackfoot-summer-trails-brochure.pdf"
+   ],
+   [
+    "A heron colony nests on Blackfoot Lake.",
+    "https://albertaparks.ca/media/lelhzlhd/cooking-lake-blackfoot-summer-trails-brochure.pdf"
+   ]
+  ],
+  "note": "Alberta Parks summer trails brochure",
+  "batch": "ab-r1"
  },
  {
   "i": 515,
   "n": "Troll Falls Trail (Evan-Thomas Provincial Recreation Area)",
   "t": "Kananaskis",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "You can tell a grizzly's age from layers in its teeth, a bit like counting tree rings.",
     "https://www.hww.ca/en/wildlife/mammals/grizzly-bear.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "Mount Evan-Thomas, which shares this area's name, honours Rear Admiral Sir Hugh Evan-Thomas, who commanded a battle group of Britain's Grand Fleet at the Battle of Jutland.",
+    "https://albertashistoricplaces.com/2016/06/22/the-battle-of-jutland-first-world-war-commemoration-and-alberta-place-names/"
+   ],
+   [
+    "The mountain's name was first approved with a stray letter, as Mount Evans-Thomas. Nobody fixed the spelling until 1972.",
+    "https://albertashistoricplaces.com/2016/06/22/the-battle-of-jutland-first-world-war-commemoration-and-alberta-place-names/"
+   ],
+   [
+    "At least 26 Alberta mountains carry Battle of Jutland names, honouring Royal Navy ships and the admirals, captains and sailors aboard them. Evan-Thomas is one of the admirals.",
+    "https://albertashistoricplaces.com/2016/06/22/the-battle-of-jutland-first-world-war-commemoration-and-alberta-place-names/"
+   ]
+  ],
+  "note": "Alberta Parks trailhead page has no story; namesake from Alberta Culture's RETROactive blog (Jutland names)",
+  "batch": "ab-r2"
  },
  {
   "i": 516,
   "n": "Many Springs Interpretive Trail (Bow Valley Provincial Park)",
   "t": "Kananaskis",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Half a hectare of aspen, less than a soccer field's worth, is enough groceries to keep one beaver going for a whole year.",
     "https://hww.ca/en/wildlife/mammals/beaver.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "The yellow lady's slipper is this trail's signature flower, and it blooms right off the parking lot. Around six kinds of orchid turn up along the loop.",
+    "https://amp.cbc.ca/news/canada/calgary/wild-flower-tour-many-springs-trail-1.4723670"
+   ],
+   [
+    "Bracted bog orchids grow right beside the lady's slippers near the parking lot. Their flowers are green, so they're easy to walk past.",
+    "https://amp.cbc.ca/news/canada/calgary/wild-flower-tour-many-springs-trail-1.4723670"
+   ],
+   [
+    "Beavers have raised the water in this spring-fed basin so much that the boardwalk and dock tend to sink a little into the pond.",
+    "https://www.albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/trail-reports/bow-valley/many-springs-interpretive"
+   ]
+  ],
+  "note": "CBC Calgary wildflower tour of the trail; Alberta Parks trail report",
+  "batch": "ab-r2"
  },
  {
   "i": 517,
   "n": "Heart Creek Trail (Heart Creek Provincial Recreation Area)",
   "t": "Lac des Arcs",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Dippers sometimes tuck their mossy nests behind waterfalls.",
     "https://www.nps.gov/romo/learn/nature/american_dipper.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "Heart Creek's trail crosses the creek on seven bridges as it winds up a narrow canyon to a waterfall tucked out of sight.",
+    "https://albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/trail-reports/bow-valley/heart-creek-interpretive/"
+   ]
+  ],
+  "note": "Alberta Parks trail report; nearby bunker sources don't tie it to this trail, left out",
+  "batch": "ab-r2"
  },
  {
   "i": 518,
   "n": "Grotto Canyon Trail (Bow Valley Wildland Provincial Park)",
   "t": "Exshaw",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "The red figures on the canyon wall were mostly painted with fingertips. Some of the animals have a lattice pattern drawn right through their bodies.",
@@ -3397,80 +4759,170 @@
     "https://albertashistoricplaces.com/2022/09/21/a-protected-place-the-grotto-creek-canyon-pictographs-and-respectful-visitation-on-sacred-landscapes/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "The red paint on Grotto Canyon's wall came from hematite, an iron mineral. The Stoney Nakoda know who made the figures and why, and keep those stories within their community.",
+    "https://albertashistoricplaces.com/2022/09/21/a-protected-place-the-grotto-creek-canyon-pictographs-and-respectful-visitation-on-sacred-landscapes/"
+   ],
+   [
+    "The painters chose the smoothest stretch of limestone at the canyon's tightest pinch, just before it opens out to the west.",
+    "https://albertashistoricplaces.com/2022/09/21/a-protected-place-the-grotto-creek-canyon-pictographs-and-respectful-visitation-on-sacred-landscapes/"
+   ],
+   [
+    "In winter Grotto Creek freezes solid and fills the narrow canyon floor with ice.",
+    "https://albertashistoricplaces.com/2022/09/21/a-protected-place-the-grotto-creek-canyon-pictographs-and-respectful-visitation-on-sacred-landscapes/"
+   ]
+  ],
+  "note": "same Alberta Culture RETROactive article as current facts",
+  "batch": "ab-r2"
  },
  {
   "i": 520,
   "n": "Wyndham-Carseland Provincial Park",
   "t": "Carseland",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "All that summer fluff adds up. A single cottonwood tree can make 25 million seeds, each with its own bit of fuzz.",
     "https://mdc.mo.gov/node/256131"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "This stretch of the Bow is rated Blue Ribbon water, with about 2,500 brown and rainbow trout per mile. Most catches run 15 to 22 inches.",
+    "https://albertaparks.ca/media/yx1db0av/wyndham-carseland-tear-sheet.pdf"
+   ],
+   [
+    "The park's cottonwood forest is a rare kind of habitat on the prairie. Swainson's hawks, red-tailed hawks and bald eagles all turn up along this part of the river.",
+    "https://albertaparks.ca/media/yx1db0av/wyndham-carseland-tear-sheet.pdf"
+   ]
+  ],
+  "note": "Alberta Parks park tear sheet; no name origin found on official pages",
+  "batch": "ab-r2"
  },
  {
   "i": 523,
   "n": "Policeman's Creek Boardwalk Loop",
   "t": "Canmore",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Buttonbush makes prickly-looking balls that break apart into as many as 400 seeds.",
     "https://www.nps.gov/keaq/learn/nature/freshwaterplants.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "The North West Mounted Police barracks built in 1893 still stands on the creek's west bank. Its one- or two-man detachment patrolled town and searched trains for smuggled liquor until 1929.",
+    "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=4999"
+   ]
+  ],
+  "note": "Canada's Historic Places register entry for the NWMP Barracks (on the creek's west bank); creek name origin not confirmed, left out",
+  "batch": "ab-r2"
  },
  {
   "i": 545,
   "n": "Rotary Lighthouse and Lakefront Parks",
   "t": "Sylvan Lake",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "This lighthouse has no sea to watch. The original was built in 1988 for the town's 75th birthday, modelled on the famous one at Peggy's Cove.",
     "https://visitsylvanlake.ca/things-to-do/attractions/meet-you-at-the-lighthouse/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "The first lighthouse was one of the only inland lighthouses in Western Canada. Building problems eventually got it torn down.",
+    "https://experiencesylvanlake.ca/things-to-do/attractions/meet-you-at-the-lighthouse/"
+   ],
+   [
+    "As the town's 100th birthday approached, the Rotary Club, the sailing club and the tourism committee led the drive to bring the lighthouse back.",
+    "https://experiencesylvanlake.ca/things-to-do/attractions/meet-you-at-the-lighthouse/"
+   ],
+   [
+    "The engraved stones at the lighthouse's base started as a fundraiser and kept growing into Lighthouse Path, a walkway lined with stones for local families and businesses.",
+    "https://experiencesylvanlake.ca/things-to-do/attractions/meet-you-at-the-lighthouse/"
+   ]
+  ],
+  "note": "Experience Sylvan Lake (town tourism) lighthouse story; current fact's visitsylvanlake.ca link now redirects to experiencesylvanlake.ca",
+  "batch": "ab-r2"
+ },
+ {
+  "i": 555,
+  "n": "Dodds Lake",
+  "t": "Innisfail",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Dodds Lake used to be dry land with a racetrack and picnic grounds on it. The lake only began forming in the early 20th century.",
+    "https://tctrail.ca/?p=109137"
+   ]
+  ],
+  "facts": [
+   [
+    "Dodds Lake was once a swampy slough. Locals cleaned it up decades ago.",
+    "https://www.mountainviewtoday.ca/innisfail-news/innisfail-welcomes-rainbow-trout-to-dodds-lake-3809877"
+   ],
+   [
+    "The Innisfail Lions Club spent two years planning and testing the water before releasing about 330 rainbow trout into Dodds Lake.",
+    "https://www.mountainviewtoday.ca/innisfail-news/innisfail-welcomes-rainbow-trout-to-dodds-lake-3809877"
+   ],
+   [
+    "Water skiers raced on Dodds Lake for big titles: the 1983 western championships and the 1985 Canadian championship were held here.",
+    "https://thealbertan.com/opinion/from-a-swamp-to-a-glittering-jewel-1818442"
+   ]
+  ],
+  "note": "Mountain View Today trout article; The Albertan local history column",
+  "batch": "ab-08"
  },
  {
   "i": 556,
   "n": "Olds Rocks Highway 27 Sculpture Pathway",
   "t": "Olds",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Those plain white statues from ancient Greece weren't meant to be plain. Many were painted in bright colours, and centuries of weather and scrubbing wore the paint away.",
     "https://edu.rsc.org/resources/were-ancient-greek-statues-white-or-coloured/1639.article"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "The ten sculptures on this path were carved at summer sculpture gatherings on a farm near Bergen from 2008 to 2010, by artists from Ireland, Kenya, Vietnam, Cuba, Thailand, China and Canada.",
+    "https://www.olds.ca/recreation-culture-events/arts-culture-and-heritage/olds-rocks-highway-27-sculpture-pathway/"
+   ],
+   [
+    "Yin and Yang is the only granite piece ever made at the Bergen gatherings. Its stone was salvaged from a Vancouver building that had been torn down.",
+    "https://www.olds.ca/recreation-culture-events/arts-culture-and-heritage/olds-rocks-highway-27-sculpture-pathway/"
+   ],
+   [
+    "Ancient Cultures pairs a Celtic cross with a feather, and the marks near its base spell Canada in Ogham, an old Irish alphabet.",
+    "https://www.olds.ca/recreation-culture-events/arts-culture-and-heritage/olds-rocks-highway-27-sculpture-pathway/"
+   ],
+   [
+    "Rising Sun's Thai sculptor came to Bergen twice. The piece grew out of the sunrises the sculptor watched from a bedroom window on the first trip, in 2008.",
+    "https://www.olds.ca/recreation-culture-events/arts-culture-and-heritage/olds-rocks-highway-27-sculpture-pathway/"
+   ],
+   [
+    "Thierry's Spirit is a marble buffalo, chosen because the animal matters to many Indigenous Peoples in Canada.",
+    "https://www.olds.ca/recreation-culture-events/arts-culture-and-heritage/olds-rocks-highway-27-sculpture-pathway/"
+   ]
+  ],
+  "note": "Town of Olds pathway page (piece-by-piece notes)",
+  "batch": "ab-r2"
  },
  {
   "i": 559,
   "n": "Cold Lake Bird Sanctuary",
   "t": "Stettler",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Trumpeter swans' white head feathers often get stained orange from feeding where the water is rich in iron.",
@@ -3478,24 +4930,29 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "note": "Town page gives only location and waterfowl; 2 searches found no history of its own",
+  "batch": "ab-r2"
  },
  {
   "i": 560,
   "n": "Rotary Millennium Tree Park",
   "t": "Stettler",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Prairie cherries can be awfully romantic. The University of Saskatchewan bred a tough series of little cherry trees with names like Romeo, Juliet, Cupid and Valentine.",
     "https://research-groups.usask.ca/fruit/our-varieties/sour-cherry-varieties.php"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "The trees here went in for the year 2000. Plenty of seedlings were simply left to grow wild, and paths were cut through them over time. By midsummer there are cherries to pick.",
+    "https://www.stettler.net/play/parks-playgrounds"
+   ]
+  ],
+  "note": "Town of Stettler parks page; current cherry-breeding fact is generic",
+  "batch": "ab-r2"
  },
  {
   "i": 613,
@@ -3721,20 +5178,228 @@
   "batch": "ab-01"
  },
  {
+  "i": 629,
+  "n": "Dinosaur Campground (Dinosaur Provincial Park)",
+  "t": "County of Newell",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Seventy-five million years ago these badlands were a subtropical coastal plain, with a climate much like northern Florida's today.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
+   ],
+   [
+    "Skeletons dug from the Red Deer River badlands, more than 150 of them complete, are on display in about 30 museums worldwide.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
+   ]
+  ],
+  "facts": [
+   [
+    "About 35 species of dinosaur have been found in these badlands, along with fossil fish, reptiles, birds and early mammals.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
+   ],
+   [
+    "The badlands here are young by rock standards: meltwater at the end of the last Ice Age carved them only about 13,000 years ago.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
+   ],
+   [
+    "Dinosaur Provincial Park was named a UNESCO World Heritage Site in 1979.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
+   ]
+  ],
+  "note": "Parks Canada World Heritage page (same as current facts)",
+  "batch": "ab-08"
+ },
+ {
+  "i": 630,
+  "n": "Writing-on-Stone Campground",
+  "t": "County of Warner",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A hoodoo is a rock pillar wearing a hat: a harder rock on top protects the softer stuff underneath.",
+    "https://www.nps.gov/thro/learn/kidsyouth/whatarebadlands.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "More than 200 panels of rock art cover the cliffs at Writing-on-Stone, holding thousands of carved and painted images. Most are around 3,000 years old.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02t"
+   ],
+   [
+    "The Blackfoot never meant the rock art to last forever. Their tradition holds that the Spirits make new images as the old ones fade.",
+    "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/park-research-management/rock-art-preservation/"
+   ],
+   [
+    "Writing-on-Stone, Áísínai'pi in Blackfoot, became a UNESCO World Heritage Site in 2019, along with Haffner Coulee and Poverty Rock about 10 km away.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02t"
+   ],
+   [
+    "Laser scanners make detailed records of the rock art here and measure how fast it is wearing away.",
+    "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/park-research-management/rock-art-preservation/"
+   ],
+   [
+    "The North-West Mounted Police post in the park was rebuilt in 1973 to 1975, and its barracks were furnished in 1989 to look just as they would have in 1897.",
+    "https://www.albertaparks.ca/parks/south/writing-on-stone-pp/park-research-management/rock-art-preservation/"
+   ]
+  ],
+  "note": "Parks Canada World Heritage page; Alberta Parks rock art preservation page",
+  "batch": "ab-08"
+ },
+ {
+  "i": 631,
+  "n": "Kinbrook Island Provincial Park Campground",
+  "t": "Brooks",
+  "verdict": "own",
+  "action": "keep",
+  "current": [
+   [
+    "Lake Newell is named for Frederick H. Newell, a director of the U.S. Bureau of Reclamation Service.",
+    "https://www.eid.ca/documents/other/Water_and_Ag_Tour.pdf"
+   ]
+  ],
+  "facts": [],
+  "note": "Current fact is own; campground page holds nothing more",
+  "batch": "ab-08"
+ },
+ {
+  "i": 633,
+  "n": "Red Deer Lions Campground",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The real Smokey Bear, the American fire-safety bear, got so much mail that he was given his very own zip code: 20252.",
+    "https://smokeybear.com/en/smokeys-history/story-of-smokey"
+   ]
+  ],
+  "facts": [
+   [
+    "The Lions Campground has its own private gate onto the Trans Canada Trail, which runs along the Red Deer River right beside the sites.",
+    "https://red-deer-lions-campground.webnode.page/"
+   ],
+   [
+    "The campground's amphitheatre hosts nature programs run by the Kerry Wood Nature Centre.",
+    "https://reddeer.ca/recreation-and-culture/outdoor-recreation/warm-weather-activities/camping/"
+   ]
+  ],
+  "note": "Campground site; City of Red Deer camping page; no history found",
+  "batch": "ab-08"
+ },
+ {
+  "i": 635,
+  "n": "Tunnel Mountain Village I Campground (Banff National Park)",
+  "t": "Banff",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Tunnel Mountain has no tunnel. Early Canadian Pacific Railway surveyors thought they'd have to bore through it, but the tracks went around instead.",
+    "https://maps.banff.ca/CommonwealthWalkway/7.htm"
+   ]
+  ],
+  "facts": [
+   [
+    "Tunnel Mountain has another name, Sleeping Buffalo Guardian Mountain. In Stoney Nakoda it is Eyarhey Tatanga Woweyahgey Wakân.",
+    "https://maps.banff.ca/CommonwealthWalkway/7.htm"
+   ]
+  ],
+  "note": "Town of Banff Commonwealth Walkway marker 7 (same page as current fact)",
+  "batch": "ab-08"
+ },
+ {
+  "i": 636,
+  "n": "Two Jack Lakeside Campground (Banff National Park)",
+  "t": "Banff",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Smokey Bear's fans didn't just write. They also sent the little bear gifts of honey.",
+    "https://smokeybear.com/en/smokeys-history/story-of-smokey"
+   ]
+  ],
+  "facts": [
+   [
+    "Two Jack Lake is a reservoir, and it is one of only two places in Banff National Park where scuba diving is allowed, ice diving included. The other is Lake Minnewanka.",
+    "https://parks.canada.ca/pn-np/ab/banff/activ/nautiques-sports/plonge-diving"
+   ]
+  ],
+  "note": "Parks Canada Banff scuba diving page; no name history found",
+  "batch": "ab-08"
+ },
+ {
+  "i": 637,
+  "n": "Fox Lake Park & Campground",
+  "t": "Hanna",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A red fox buries leftovers to eat later, though other animals often find them first.",
+    "https://www.hww.ca/en/wildlife/mammals/red-fox.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Helmer Dam, the second day-use spot at Fox Lake Park, is stocked with rainbow trout every year.",
+    "https://travelspecialareas.com/?p=579"
+   ]
+  ],
+  "note": "Travel Special Areas page; town park pages have no history",
+  "batch": "ab-08"
+ },
+ {
+  "i": 638,
+  "n": "Hanna Pool & Spray Park",
+  "t": "Hanna",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The dribble glass, a classic prank cup, has tiny holes that let the drink spill out on whoever tips it.",
+    "https://www.museumofplay.org/blog/of-practical-jokes-and-silliness/"
+   ]
+  ],
+  "facts": [
+   [
+    "Hanna's spray park was built by a committee of resident volunteers working with the town, Special Areas No. 2 and a provincial grant program.",
+    "https://hanna.ca/pool/"
+   ],
+   [
+    "The big bucket at Hanna's spray park fills up and tips over about every two minutes, sending down a roaring waterfall.",
+    "https://hanna.ca/pool/"
+   ]
+  ],
+  "note": "Town of Hanna pool page",
+  "batch": "ab-08"
+ },
+ {
   "i": 645,
   "n": "Lake Louise Lakeshore Trail (Banff National Park)",
   "t": "Lake Louise",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "Lake Louise was first called Emerald Lake. In 1884 it was renamed for Princess Louise Caroline Alberta, Queen Victoria's daughter, who also gave her name to the province.",
     "https://thecanadianencyclopedia.ca/en/article/lake-louise"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-05"
+  "facts": [
+   [
+    "The Stoney name for the lake is Ho-run-num-nay, lake of the little fishes. A Stoney guide brought railway worker Tom Wilson here in 1882.",
+    "https://thecanadianencyclopedia.ca/en/article/lake-louise"
+   ],
+   [
+    "Chateau Lake Louise is built on top of the huge glacial moraine that dams the lake and holds the water in.",
+    "https://thecanadianencyclopedia.ca/en/article/lake-louise"
+   ]
+  ],
+  "note": "Canadian Encyclopedia (same source as current fact); Parks Canada page has nothing on the lake's story",
+  "batch": "ab-r2"
  },
  {
   "i": 646,
@@ -3785,5 +5450,76 @@
   ],
   "note": "City of Red Deer park page; only one own fact available",
   "batch": "ab-06"
+ },
+ {
+  "i": 663,
+  "n": "Red Deer Catalina Swim Club",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Japan was the first country to organize swimming nationally: a decree in 1603 made it part of schooling.",
+    "https://thecanadianencyclopedia.ca/en/article/swimming-speed"
+   ]
+  ],
+  "facts": [
+   [
+    "The Red Deer Catalina Swim Club has been coaching swimmers since 1952.",
+    "https://rdcsc.poolq.net/pages/learn-to-swim"
+   ]
+  ],
+  "note": "Club learn-to-swim page gives founding year only; no history page",
+  "batch": "ab-08"
+ },
+ {
+  "i": 667,
+  "n": "Red Deer Silhouettes Artistic Swim Club",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Artistic swimming owes a lot to Montreal's Peg Seller. She won a 1924 title in the art of graceful and scientific swimming, then helped bring the sport to the 1952 Olympics as an exhibition.",
+    "https://www.ishof.org/honoree/honoree-peg-seller/"
+   ],
+   [
+    "The sport was called synchronized swimming until 2017, when the world governing body renamed it artistic swimming.",
+    "https://www.britishswimming.org/browse-sport/artistic-swimming/learn-more-about-artistic-swimming/history-artistic-swimming/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Silhouettes began in 1987 as the Red Deer Synchronized Swim Club. When the sport was renamed artistic swimming in 2017, members voted on the new name.",
+    "https://www.gomotionapp.com/team/canrds/page/about/history"
+   ],
+   [
+    "The Silhouettes are the only artistic swim club in central Alberta.",
+    "https://www.gomotionapp.com/team/canrds/page/about/history"
+   ]
+  ],
+  "note": "Club history page; current facts were about the sport in general",
+  "batch": "ab-08"
+ },
+ {
+  "i": 692,
+  "n": "Camrose Sea Serpents Swim Club",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Marilyn Bell was 16 when she swam across Lake Ontario in 1954. Course changes stretched the planned 51.5 km to about 72 km, and lampreys came along for the ride.",
+    "https://thecanadianencyclopedia.ca/en/article/marilyn-bell"
+   ]
+  ],
+  "facts": [
+   [
+    "The Camrose Sea Serpents won the club's first provincial championship for medium-sized teams in 2025, the same summer they took the Region C banner.",
+    "https://www.gomotionapp.com/team/abcss/page/about/the-club"
+   ]
+  ],
+  "note": "Club 'The Club' page; current fact was Marilyn Bell, not this club",
+  "batch": "ab-08"
  }
 ]
