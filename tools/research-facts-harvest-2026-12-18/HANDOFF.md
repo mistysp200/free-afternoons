@@ -27,12 +27,13 @@ For places researched earlier, `me-generic-left.json` and `nj-generic-left.json`
 ## Applying with tools/add-facts.js
 Main now has tools/add-facts.js, which reads these harvest files as they are (`node tools/add-facts.js . tools/research-facts-harvest-2026-12-18/me-facts.json --dry`, then without --dry, then `node tools/check.js`). It skips keep entries, refuses repeats across all three sites, and lists places whose live dy changed since research for a hand merge.
 
-## Status (Dec 21, 3:10 AM)
-- Maine: done. 1,513 places have new facts (1,449 replace, 64 add), 5,439 facts.
-- North Jersey: done. 339 places have new facts (304 replace, 35 add), 1,255 facts.
-- Alberta: batches 1-20 run; places cut off by the cap are in queue/ab-requeue.json; batches 21-24 still to run (queue/ab-21..24.json). Canadian spelling. From batch 3 on, places with nothing of their own are action "clear".
+## Status (Dec 21, 4:40 AM): research complete
+- Maine: 1,513 places have new facts (1,449 replace, 64 add), 5,439 facts; 1 more on hold (Children's Museum of Aroostook County). Generic-fact candidates to clear: me-generic-left.json.
+- North Jersey: 339 places have new facts (304 replace, 35 add), 1,255 facts. Generic-fact candidates to clear: nj-generic-left.json.
+- Alberta: 362 places have new facts (287 replace, 75 add), 1,098 facts; 190 places marked "clear" (generic fact comes off, no fact of their own found).
+- Total: 2,214 places, 7,792 facts. Two playgrounds were never reached (Hambleton Avenue Playground in Maine, Davit Street Playground in North Jersey); they keep their current fact.
 
-## Resuming (a cloud research session)
+## Resuming (only if new places need research)
 1. Read RESEARCH-BRIEF.md (the researcher brief) and tools/did-you-know.md.
 2. Take the next 25 places from queue/maine-remaining.json per researcher; when Maine is empty, run the nj then ab batch files. Each researcher writes its own output file with the same entry shape.
 3. Page reads are capped at about 400 an hour across all researchers: about 16 batches of 25 an hour at most. Run 4 at a time; when one reports "not researched: limit", put those places back at the front of the queue and wait about an hour.
