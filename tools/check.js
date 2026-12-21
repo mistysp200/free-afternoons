@@ -210,5 +210,9 @@ out.length ? console.log("! wording to look at:\n" + out.join("\n")) : ok("wordi
 /* the privacy page names who runs the site; warn (without blocking) while that is still a placeholder */
 if (fs.existsSync("privacy.html") && fs.readFileSync("privacy.html", "utf8").includes("[Owner's name or business]")) console.log("! privacy.html still has the owner placeholder: fill it in before publishing that page.");
 
+/* AGENDA.md is git-ignored, so a bad edit can't be undone from git: stop if it shrank (AGENDA_CUT_OK=1 for a cut you meant); otherwise keep a backup */
+{ const A = require("./agenda-backup.js"), s = A.shrunk();
+  if (s && !process.env.AGENDA_CUT_OK) fail(`AGENDA.md is ${s.by} lines shorter than its newest backup (${path.relative(".", s.backup)}): restore it, or set AGENDA_CUT_OK=1 if the cut was meant`);
+  else { A.backup(); ok("AGENDA.md backup"); } }
 console.log(bad ? `\n${bad} problem(s): fix before publishing.` : "\nAll clear. Preview, then publish.");
 process.exit(bad ? 1 : 0);
