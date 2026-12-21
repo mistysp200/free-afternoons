@@ -32,8 +32,8 @@
   "i": 1,
   "n": "miniMAG preschool art drop-in",
   "t": "Red Deer",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "Ultramarine blue, made from a gemstone, was so costly that painters often saved it for the most important robes in a picture.",
@@ -41,8 +41,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "program at the MAG; museum's own history facts already on the MAG listing (ab-01); program page has no story",
+  "batch": "ab-r5"
  },
  {
   "i": 2,
@@ -180,32 +180,74 @@
   "n": "Bower Ponds skating pond",
   "t": "Red Deer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "For several winters, horses raced on the ice of Ottawa's Rideau Canal Skateway.",
     "https://ncc-ccn.gc.ca/places/history-rideau-canal-skateway"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "Bower Ponds is named for Hugh Bower, whose large donation in 1975 finally got the long-stalled pond project moving.",
+    "https://www.reddeerexpress.com/opinion/a-look-at-red-deers-bower-ponds-and-canada-day"
+   ],
+   [
+    "The pond started out in 1906 as a millpond, dredged from the riverside flat by the Great West Lumber Company for its sawmill.",
+    "https://www.reddeerexpress.com/opinion/a-look-at-red-deers-bower-ponds-and-canada-day"
+   ],
+   [
+    "Between the sawmill days and the park, the site did time as a village garbage dump and then a gravel pit that supplied the rebuild of Gaetz Avenue.",
+    "https://www.reddeerexpress.com/opinion/a-look-at-red-deers-bower-ponds-and-canada-day"
+   ],
+   [
+    "Cronquist House, the big farmhouse beside the pond, was built in 1911 and 1912 and moved across the Red Deer River in 1976 to save it from demolition.",
+    "https://www.reddeer.ca/about-red-deer/history/heritage/community-heritage-planning/red-deers-inventory-of-heritage-sites/bower-ponds-heritage-sites-gallery/cul---cronquist-house-heritage-site.html"
+   ],
+   [
+    "In 1983, Cronquist House became the first building in Alberta designated a Municipal Historic Resource.",
+    "https://www.reddeer.ca/about-red-deer/history/heritage/community-heritage-planning/red-deers-inventory-of-heritage-sites/bower-ponds-heritage-sites-gallery/cul---cronquist-house-heritage-site.html"
+   ],
+   [
+    "The pond used to be stocked with rainbow trout. After the 2005 flood let pike in, the trout couldn't compete and the stocking stopped.",
+    "https://bowerponds.ca/park/"
+   ]
+  ],
+  "note": "Red Deer Express history column (Michael Dawe), City heritage page, Bower Ponds park page",
+  "batch": "ab-r6"
  },
  {
   "i": 10,
   "n": "Setters Place Ice Oval (Great Chief Park)",
   "t": "Red Deer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A frozen lake works like a giant drum. When the ice cracks or gets struck, the whole surface can vibrate and sing.",
     "https://seagrant.umn.edu/news-info/featured-stories/sounds-ice"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "The 400-metre speed skating oval is natural ice laid right on top of the football and soccer turf each winter.",
+    "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/setters-place-at-great-chief-park/"
+   ],
+   [
+    "Long track speed skaters raced here at the 2019 Canada Winter Games, with the opening day forecast at -17°C.",
+    "https://www.canadagames.ca/news/speedskaters-set-to-burn-up-cwg-oval"
+   ],
+   [
+    "Setters Place takes its name from J.T. Setters and Sons, a construction company a Red Deer family started in the 1950s.",
+    "https://lacombeonline.com/local/new-name-for-great-chief-park-upgrades"
+   ],
+   [
+    "Great Chief Park opened in 1964 on land just west of an old sawmill pond, which later became Bower Ponds.",
+    "https://www.reddeerexpress.com/opinion/a-look-at-red-deers-bower-ponds-and-canada-day"
+   ]
+  ],
+  "note": "City page, Canada Games news, LacombeOnline naming story, Red Deer Express history column",
+  "batch": "ab-r6"
  },
  {
   "i": 12,
@@ -705,16 +747,29 @@
   "n": "Servus Arena free skate",
   "t": "Red Deer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Black ice on a pond is actually see-through. It looks black because you're looking into the dark water underneath.",
     "https://northernwoodlands.org/outside_story/article/ice-magic"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "Servus Arena stands where the old Red Deer Arena stood for 64 years, and it kept a few pieces: the old sign, the refurbished score clocks and guard rails made from the old bleachers.",
+    "https://www.reddeerexpress.com/news/servus-credit-union-arena-officially-opens-to-public"
+   ],
+   [
+    "Men's and women's hockey at the 2019 Canada Winter Games was played here.",
+    "https://www.reddeerexpress.com/news/servus-credit-union-arena-officially-opens-to-public"
+   ],
+   [
+    "The arena was finished six months ahead of schedule, which let Red Deer host games in the 2018 Ivan Hlinka hockey tournament.",
+    "https://www.reddeerexpress.com/news/servus-credit-union-arena-officially-opens-to-public"
+   ]
+  ],
+  "note": "Red Deer Express opening story",
+  "batch": "ab-r6"
  },
  {
   "i": 37,
@@ -752,33 +807,59 @@
   "i": 42,
   "n": "Red Deer Symphony Orchestra",
   "t": "Red Deer",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "Top music hall stars sometimes dashed across London by carriage to perform at several halls in one night.",
     "https://www.vam.ac.uk/articles/music-hall-and-variety-theatre"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The orchestra was launched in 1987 with a $165,000 grant from Royal Canadian Legion Branch #35.",
+    "https://rdso.ca/red-deer-orchestra/about-rdso/"
+   ],
+   [
+    "The orchestra's first season ran on a $71,000 budget. These days it's a $500,000-plus operation that hires union musicians.",
+    "https://rdso.ca/red-deer-orchestra/about-rdso/"
+   ],
+   [
+    "The orchestra started out semi-professional and grew into a fully professional one, and its season grew from four main concerts a year to six.",
+    "https://rdso.ca/red-deer-orchestra/about-rdso/"
+   ]
+  ],
+  "note": "generic music-hall fact replaced; rdso.ca About page",
+  "batch": "ab-r5"
  },
  {
   "i": 43,
   "n": "Red Deer Memorial Centre",
   "t": "Red Deer",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "The army camp that once stood here was built to turn out 1,000 freshly trained recruits every four weeks.",
     "https://reddeer.ca/about-red-deer/history/heritage/community-heritage-planning/red-deers-inventory-of-heritage-sites/downtown-heritage-sites-gallery/cul---a20-army-camp---heritage-site.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The Memorial Centre started life as a drill hall at the A-20 Army Camp and was turned into a theatre in 1951.",
+    "https://reddeer.ca/about-red-deer/history/heritage/community-heritage-planning/red-deers-inventory-of-heritage-sites/downtown-heritage-sites-gallery/cul---a20-army-camp---heritage-site.html"
+   ],
+   [
+    "After the war the community made the old drill hall an auditorium to honour those who served, and photos from that time label it the War Memorial Auditorium.",
+    "https://reddeermemorialcentre.ca/about/"
+   ],
+   [
+    "Other buildings from the same army camp became the Red Deer Armouries and three schools: River Glen, Red Deer Composite High and Sacred Heart.",
+    "https://reddeer.ca/about-red-deer/history/heritage/community-heritage-planning/red-deers-inventory-of-heritage-sites/downtown-heritage-sites-gallery/cul---a20-army-camp---heritage-site.html"
+   ]
+  ],
+  "note": "current army-camp fact is own; added from city heritage page and venue About page",
+  "batch": "ab-r5"
  },
  {
   "i": 44,
@@ -1023,7 +1104,7 @@
   "n": "Lacombe Public Skating (Gary Moe Auto Group Sportsplex)",
   "t": "Lacombe",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "On smooth black ice, every stroke of a skate draws a white line, so you can see exactly where you've been.",
@@ -1031,8 +1112,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "city arena and skating pages have no history",
+  "batch": "ab-r6"
  },
  {
   "i": 55,
@@ -1072,16 +1153,41 @@
   "n": "Ellis Nature Centre Volunteers",
   "t": "Lacombe County",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The very first Christmas Bird Count, in 1900, had just 27 birders. Now tens of thousands of volunteers join in.",
     "https://www.audubon.org/conservation/history-christmas-bird-count"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "Charlie Ellis built his first nest box in 1955 from a plan in a farm magazine. Within a few years he was looking after a trail of about 300 boxes around the farm.",
+    "https://ellisnaturecentre.ca/about/history/"
+   ],
+   [
+    "Charlie walked his nest box trail every morning starting at 5 a.m., carrying white feathers to offer the tree swallows for their nests.",
+    "https://ellisnaturecentre.ca/about/history/"
+   ],
+   [
+    "The farm's bluebirds grew from a single pair in 1956 to more than 60 pairs by the late 1970s, the highest bluebird nesting density ever recorded.",
+    "https://ellisnaturecentre.ca/about/history/"
+   ],
+   [
+    "Red Deer naturalist Kerry Wood gave Charlie Ellis a nickname that stuck: Mr. Bluebird.",
+    "https://ellisnaturecentre.ca/about/history/"
+   ],
+   [
+    "Charlie and Winnie Ellis put out up to two tons of sunflower seeds a winter for flocks of evening grosbeaks and other birds.",
+    "https://ellisnaturecentre.ca/about/history/"
+   ],
+   [
+    "When a chemical company bought the Ellis land for a plant in the 1980s, it signed a legally binding promise to keep caring for the birds, and set up Ellis Bird Farm to do it.",
+    "https://ellisnaturecentre.ca/about/history/"
+   ]
+  ],
+  "note": "Ellis Nature Centre history page",
+  "batch": "ab-r6"
  },
  {
   "i": 58,
@@ -1291,16 +1397,25 @@
   "n": "Mirror Lake Outdoor Skating",
   "t": "Camrose",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "When speed skaters switched to hinged clap skates, nine of the 10 world records fell in a single season.",
     "https://www.isu-skating.com/news/speed-skating-and-the-clap-skate-revolution"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "For years, swans spent their summers on Mirror Lake and raised their young there. The city stopped keeping them over the winter in 2019.",
+    "https://www.tourismcamrose.com/history-heritage"
+   ],
+   [
+    "Mirror Lake is the starting point for the 100th Anniversary Legacy Story Markers set out along the Camrose trails.",
+    "https://www.camrose.ca/recreation-culture/parks/mirror-lake-park/"
+   ]
+  ],
+  "note": "Tourism Camrose history page, City Mirror Lake Park page",
+  "batch": "ab-r6"
  },
  {
   "i": 69,
@@ -1447,16 +1562,33 @@
   "n": "Skating on Sylvan Lake",
   "t": "Sylvan Lake",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Before the ice resurfacing machine, five people needed an hour and a half to redo a rink by hand. The first prototype did it in 15 minutes.",
     "https://www.invent.org/blog/inventors/who-invented-zamboni"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "The Cree and Stoney-Nakoda called this lake Snake. Explorers in the 1800s knew it as Methy or Swan.",
+    "https://thecanadianencyclopedia.ca/en/article/sylvan-lake"
+   ],
+   [
+    "Sylvan comes from the Latin sylva, for forest, since the shores were once thickly wooded. A 1909 petition gave the lake its current name.",
+    "https://thecanadianencyclopedia.ca/en/article/sylvan-lake"
+   ],
+   [
+    "For night skating, the lights are set right under the ice.",
+    "https://experiencesylvanlake.ca/?p=28986&p=28986"
+   ],
+   [
+    "The biggest of the cleared rinks on the lake is about the size of a football field, and more than 30,000 lights line the shore beside it.",
+    "https://experiencesylvanlake.ca/?p=28986&p=28986"
+   ]
+  ],
+  "note": "Canadian Encyclopedia, Experience Sylvan Lake skating page",
+  "batch": "ab-r6"
  },
  {
   "i": 80,
@@ -1760,7 +1892,7 @@
   "n": "Rocky Regional Recreation Centre (public skating)",
   "t": "Rocky Mountain House",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "The famous BeaverTails pastry of Ottawa's skating canal used to be called the Elephant Ear. The new name was meant to sound more Canadian.",
@@ -1768,15 +1900,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "town page has rates and hours only; one search found nothing on its history or arena names",
+  "batch": "ab-r6"
  },
  {
   "i": 96,
   "n": "Rocky Mountain House outdoor oval & rink",
   "t": "Rocky Mountain House",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "On Ottawa's canal skateway, people who can't skate can ride along in little red sleighs pushed or pulled across the ice.",
@@ -1784,8 +1916,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "town page has rules only",
+  "batch": "ab-r6"
  },
  {
   "i": 97,
@@ -1949,7 +2081,7 @@
   "n": "Sundre Arena (public skating)",
   "t": "Sundre",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Ottawa's famous canal skateway has more ice than 140 NHL rinks.",
@@ -1957,8 +2089,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "town arena page has no history",
+  "batch": "ab-r6"
  },
  {
   "i": 105,
@@ -2203,17 +2335,42 @@
   "i": 115,
   "n": "Rosebud Theatre",
   "t": "Rosebud",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "British pantomimes, the noisy holiday kind, could once run up to five hours long.",
     "https://www.vam.ac.uk/articles/the-story-of-pantomime"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "Rosebud Theatre grew out of a summer arts camp for Calgary kids that started here in 1973.",
+    "https://www.rosebudtheatre.com/our-history"
+   ],
+   [
+    "The arts high school that came next opened in 1977 with five students.",
+    "https://www.rosebudtheatre.com/our-history"
+   ],
+   [
+    "The theatre itself began with a 1983 musical play for Rosebud's 100th birthday, written and performed by staff and students on an outdoor stage.",
+    "https://www.rosebudtheatre.com/our-history"
+   ],
+   [
+    "Rosebud has fewer than 100 residents and no gas station, yet more than 35,000 people visit every year.",
+    "https://www.rosebudtheatre.com/our-history"
+   ],
+   [
+    "Rosebud's name comes from Akokiniskway, an Indigenous name meaning valley of roses.",
+    "https://www.rosebudtheatre.com/our-history"
+   ],
+   [
+    "The Opera House stage sits inside the old Haskayne-Kenney Mercantile.",
+    "https://www.rosebudtheatre.com/our-history"
+   ]
+  ],
+  "note": "generic pantomime fact replaced; rosebudtheatre.com/our-history",
+  "batch": "ab-r5"
  },
  {
   "i": 116,
@@ -2389,7 +2546,7 @@
   "n": "Innisfail Twin Arena – Public Skating",
   "t": "Innisfail",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "The first ice skates were bones, and bones were good at it. The fat in them left an oily surface that slid along the ice with less friction.",
@@ -2397,15 +2554,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "town arena page has no history",
+  "batch": "ab-r6"
  },
  {
   "i": 125,
   "n": "Innisfail Outdoor Rinks",
   "t": "Innisfail",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "A figure skater spinning at about 300 turns a minute only has to leap a little over 43 centimetres to fit in a triple jump.",
@@ -2413,8 +2570,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "town page lists rink locations only",
+  "batch": "ab-r6"
  },
  {
   "i": 126,
@@ -2902,17 +3059,38 @@
   "i": 158,
   "n": "Art Gallery of Alberta",
   "t": "Edmonton",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "A famous ancient purple dye came from the slime of sea snails, and in Roman times it was said to be worth three times its weight in gold.",
     "https://www.nationalgallery.org.uk/podcast/colour-stories-purple"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The gallery got its start in 1924 in rooms at the Hotel Macdonald, and later moved into an old mansion called Secord House.",
+    "https://www.youraga.ca/sites/default/files/file/2017-06/AGA_History.pdf"
+   ],
+   [
+    "The gallery's 1969 building had a leaky roof and ice building up inside its walls, which helped push the move to rebuild.",
+    "https://www.youraga.ca/sites/default/files/file/2017-06/AGA_History.pdf"
+   ],
+   [
+    "A steel ribbon about 190 metres long swoops through the building, a nod to the North Saskatchewan River and the northern lights.",
+    "https://youraga.ca/about-aga/building"
+   ],
+   [
+    "The architect, Randall Stout, spent more than seven years designing under Frank Gehry before this building, which opened in 2010.",
+    "https://youraga.ca/about-aga/building"
+   ],
+   [
+    "The collection includes photographs by Ansel Adams and Walker Evans.",
+    "https://www.youraga.ca/sites/default/files/file/2017-06/AGA_History.pdf"
+   ]
+  ],
+  "note": "generic dye fact replaced; AGA history PDF and building page",
+  "batch": "ab-r5"
  },
  {
   "i": 159,
@@ -2959,8 +3137,8 @@
   "i": 162,
   "n": "Red Deer Catholic Traditional Home Education",
   "t": "Red Deer",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "One nerve cell can be about a metre long, reaching from your spinal cord all the way down to a muscle in your foot.",
@@ -2968,15 +3146,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "generic current fact; school-board home education program",
+  "batch": "ab-r5"
  },
  {
   "i": 163,
   "n": "ACA At-Home Red Deer (Airdrie Christian Academy)",
   "t": "Red Deer",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "A German shepherd has about 2 billion smell sensors in its nose. You have about 40 million.",
@@ -2984,15 +3162,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "generic current fact; homeschool program",
+  "batch": "ab-r5"
  },
  {
   "i": 164,
   "n": "WISDOM Home Schooling – Red Deer & Area",
   "t": "Red Deer",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "Natural gas has no smell of its own. Gas companies add the rotten egg stink on purpose so people notice a leak.",
@@ -3000,15 +3178,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "generic current fact; homeschool support org; only a plain 1995 founding line",
+  "batch": "ab-r5"
  },
  {
   "i": 165,
   "n": "WISDOM Home Schooling – Camrose & Area",
   "t": "Camrose",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "In one study, young kids got better at tricky pattern puzzles by explaining their answers to their moms. All the moms had to do was listen.",
@@ -3016,15 +3194,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "generic current fact; homeschool events; only a plain 1995 founding line, same org as 164",
+  "batch": "ab-r5"
  },
  {
   "i": 168,
   "n": "Homeschool Programs at Innisfail Public Library",
   "t": "Innisfail",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "A chameleon can shoot its tongue out to twice the length of its own body.",
@@ -3032,15 +3210,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "generic current fact; library homeschool program; library facts belong to the library listing",
+  "batch": "ab-r5"
  },
  {
   "i": 170,
   "n": "Homeschool Facebook groups around central Alberta",
   "t": "Central Alberta",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "There are about 1 quadrillion connections between nerve cells in the human brain. That's a 1 with 15 zeros.",
@@ -3048,8 +3226,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "generic current fact; list of Facebook groups",
+  "batch": "ab-r5"
  },
  {
   "i": 181,
@@ -3071,8 +3249,8 @@
   "i": 182,
   "n": "Homeschool Co-op at Blackfalds Public Library",
   "t": "Blackfalds",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "Komodo dragons sniff out the world by sampling the air with their forked tongues.",
@@ -3080,8 +3258,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "generic current fact; library program; no story",
+  "batch": "ab-r5"
  },
  {
   "i": 183,
@@ -3802,23 +3980,36 @@
   "n": "Central Alberta Christmas Bird Count",
   "t": "Red Deer",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "One wild American robin was recorded at 14 years old, about seven times the usual age.",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Birds/American-Robin"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "The Red Deer River Naturalists, who run this count, trace their roots to an insect-collecting society that first met in Blackfalds on March 10, 1898.",
+    "https://rdrn.ca/about-us/history/"
+   ],
+   [
+    "A rare bird gets a little leeway: one spotted within three days of count day still goes in the books, marked as a Count Week bird.",
+    "https://rdrn.ca/programs/christmas-bird-count/"
+   ],
+   [
+    "The naturalists keep this count's tallies on file all the way back to 1986.",
+    "https://rdrn.ca/programs/christmas-bird-count/"
+   ]
+  ],
+  "note": "RDRN CBC page and history page; no local records found in searches",
+  "batch": "ab-r6"
  },
  {
   "i": 223,
   "n": "Camrose Christmas Bird Count (Battle River Watershed Alliance)",
   "t": "Camrose",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "A black-capped chickadee can lay up to 13 eggs in a single nest.",
@@ -3826,46 +4017,80 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "BRWA events and citizen-science pages give only the date and meeting place; one search found no local count history",
+  "batch": "ab-r6"
  },
  {
   "i": 224,
   "n": "Battle River Lake & River Observation Program",
   "t": "Camrose",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "In ancient times, people cleaned their water by letting it trickle down through tall columns of sand.",
     "https://askdruniverse.wsu.edu/2018/08/31/dr-universe-people-ancient-times-filter-water/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "The Battle River starts at Battle Lake and runs about 800 kilometres east before it joins the North Saskatchewan River at Battleford, Saskatchewan.",
+    "https://www.battleriverwatershed.ca/our-watersheds/"
+   ],
+   [
+    "The Battle River valley is far too big for the river in it. Meltwater pouring south from prehistoric Lake Edmonton carved it out.",
+    "https://www.battleriverwatershed.ca/our-watersheds/"
+   ],
+   [
+    "Water in Sounding Creek, the program's other watershed, never reaches the sea. It ends up in Manitou Lake in Saskatchewan, which has no outlet, so it leaves only by evaporating.",
+    "https://www.battleriverwatershed.ca/our-watersheds/"
+   ],
+   [
+    "The Battle River's hunting grounds were once contested between the Cree to the north and the Blackfoot to the south.",
+    "https://www.battleriverwatershed.ca/our-watersheds/"
+   ]
+  ],
+  "note": "BRWA Our Watersheds page",
+  "batch": "ab-r6"
  },
  {
   "i": 225,
   "n": "Pigeon Lake Watershed Association cleanup days",
   "t": "Ma-Me-O Beach",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Shoreline cleanups turn up more than bottles. Volunteers on Prince Edward Island once found a Santa Claus outfit, a pillow and a $10 bill.",
     "https://amp.cbc.ca/news/canada/prince-edward-island/pei-rope-found-on-island-shoreline-1.4547408"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "Pigeon Lake was once called Woodpecker Lake. It was renamed for the passenger pigeons that nested by the tens of thousands in the woods around it.",
+    "https://www.plwa.ca/about-the-lake-watershed"
+   ],
+   [
+    "Ma-Me-O, the beach where the cleanup meets, takes its name from the Cree for white pigeon.",
+    "https://www.plwa.ca/about-the-lake-watershed"
+   ],
+   [
+    "Water stays in Pigeon Lake for more than 100 years on average before it is replaced, so whatever lands in it tends to stick around.",
+    "https://www.plwa.ca/about-the-lake-watershed"
+   ],
+   [
+    "For one of Alberta's biggest lakes, Pigeon Lake is shallow: about 6 metres deep on average and just over 9 metres at its deepest.",
+    "https://www.plwa.ca/about-the-lake-watershed"
+   ]
+  ],
+  "note": "PLWA About the Lake & Watershed page",
+  "batch": "ab-r6"
  },
  {
   "i": 226,
   "n": "Sylvan Lake Pitch-in Week",
   "t": "Sylvan Lake",
-  "verdict": "generic",
+  "verdict": "own",
   "action": "keep",
   "current": [
    [
@@ -3874,15 +4099,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "current fact is about Pitch-In Week itself; town page has no history",
+  "batch": "ab-r6"
  },
  {
   "i": 227,
   "n": "Lacombe Pitch In Week",
   "t": "Lacombe",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Meerkats raise their young with help from babysitters: grown-ups without pups of their own pitch in.",
@@ -3890,15 +4115,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "city page has dates only; nothing of its own",
+  "batch": "ab-r6"
  },
  {
   "i": 228,
   "n": "Strathcona County Pitch-In",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Litter pickers never know what's next. Cleanup crews in Toronto have found a transit seat, a hockey helmet, a boomerang and a toy foam lobster.",
@@ -3906,15 +4131,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "county page has dates and how-to only",
+  "batch": "ab-r6"
  },
  {
   "i": 229,
   "n": "Calgary TLC litter cleanup kits",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Sweden turned litter picking into a sport called plogging. The name mashes jogging together with plocka upp, Swedish for pick up.",
@@ -3922,24 +4147,45 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "program page has kit contents only; nothing of its own",
+  "batch": "ab-r6"
  },
  {
   "i": 230,
   "n": "Calgary Food Bank volunteer shifts",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Canada's first food bank started right here in Alberta. The Edmonton Gleaners Association set it up in 1981, when perfectly good food was going to waste.",
     "https://www.edmontonsfoodbank.com/about"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "facts": [
+   [
+    "The Calgary Food Bank started in 1982 in a church basement with four volunteers, after local faith leaders who were already collecting food decided to pool their efforts.",
+    "https://calgaryfoodbank.com/2021/aglanceback"
+   ],
+   [
+    "In 2008, Calgary's food drive set a Guinness World Record by collecting 509,000 pounds of food in a single day.",
+    "https://calgaryfoodbank.com/2021/aglanceback"
+   ],
+   [
+    "The food bank schedules about 163 volunteer shifts every day.",
+    "https://www.calgaryfoodbank.com/about/"
+   ],
+   [
+    "Much of its food is perfectly good stuff that stores turned away, like items in outdated packaging or past their best-before date. It began taking those in the 1980s.",
+    "https://www.calgaryfoodbank.com/about/"
+   ],
+   [
+    "The drive-through pickup it set up during the pandemic in 2020 worked well enough that it stayed.",
+    "https://www.calgaryfoodbank.com/about/"
+   ]
+  ],
+  "note": "Calgary Food Bank about page and 2021 history post; old fact was about Edmonton's food bank",
+  "batch": "ab-r6"
  },
  {
   "i": 231,
@@ -4656,113 +4902,228 @@
   "i": 267,
   "n": "Red Deer Polytechnic Arts Centre",
   "t": "Red Deer",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "The biggest orchestra ever assembled had 8,573 musicians, some as young as 12. They played a march by Tchaikovsky, the composer who wrote The Nutcracker.",
     "https://www.guinnessworldrecords.com/world-records/largest-orchestra"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The Arts Centre was designed by the noted Canadian architect Arthur Erickson and officially opened in October 1986.",
+    "https://www.reddeerexpress.com/news/rdc-arts-centre-celebrates-25-years"
+   ],
+   [
+    "In its first 25 years the building trained more than 40,000 actors, technicians, musicians, filmmakers and dancers.",
+    "https://www.reddeerexpress.com/news/rdc-arts-centre-celebrates-25-years"
+   ]
+  ],
+  "note": "generic orchestra-record fact replaced; Red Deer Express 25th-anniversary article",
+  "batch": "ab-r5"
  },
  {
   "i": 268,
   "n": "Jeanne & Peter Lougheed Performing Arts Centre",
   "t": "Camrose",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "The tall tower over the stage doubles as a power plant. It's clad in 488 solar panels.",
     "https://www.clarkbuilders.com/jeanne-peter-lougheed-performing-arts-centre"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The centre is named for Peter Lougheed, Alberta's 10th premier, and his wife Jeanne, whose love of the arts first took root in Camrose.",
+    "https://www.ualberta.ca/en/folio/2014/11/performing-arts-centre-named-for-albertas-first-family-of-the-arts.html"
+   ],
+   [
+    "Of three Alberta projects named to honour Peter Lougheed, this is the only one that carries Jeanne's name too.",
+    "https://www.ualberta.ca/en/folio/2014/11/performing-arts-centre-named-for-albertas-first-family-of-the-arts.html"
+   ],
+   [
+    "Every house and stage light here is an LED, which was believed to be a first in North America when the centre opened in 2014.",
+    "https://www.ualberta.ca/en/folio/2014/11/performing-arts-centre-named-for-albertas-first-family-of-the-arts.html"
+   ]
+  ],
+  "note": "current solar-tower fact is own; added from U of A Folio opening article",
+  "batch": "ab-r5"
  },
  {
   "i": 269,
   "n": "Southern Alberta Jubilee Auditorium",
   "t": "Calgary",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "Snowball, a famous dancing cockatoo, has a move scientists call the Vogue: he shifts his head from one side of a lifted foot to the other.",
     "https://news.harvard.edu/gazette/story/2019/07/study-of-snowball-the-cockatoo-suggests-humans-arent-the-only-ones-who-can-dance/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The Calgary auditorium has an identical twin in Edmonton. Both opened on April 28, 1957, as a memorial to Alberta's pioneers.",
+    "https://thecanadianencyclopedia.ca/en/article/alberta-jubilee-auditoriums-emc"
+   ],
+   [
+    "The fan-shaped main hall seats 2,731, and the orchestra pit can rise to add 81 square metres to the stage.",
+    "https://thecanadianencyclopedia.ca/en/article/alberta-jubilee-auditoriums-emc"
+   ],
+   [
+    "The auditorium was the main venue for the 1988 Olympic Arts Festival.",
+    "https://thecanadianencyclopedia.ca/en/article/alberta-jubilee-auditoriums-emc"
+   ],
+   [
+    "Once the Calgary Phil moved out in 1985, the hall could take long touring runs of shows like Cats and The Phantom of the Opera.",
+    "https://thecanadianencyclopedia.ca/en/article/alberta-jubilee-auditoriums-emc"
+   ]
+  ],
+  "note": "generic cockatoo fact replaced; Canadian Encyclopedia (venue's own About page has little)",
+  "batch": "ab-r5"
  },
  {
   "i": 271,
   "n": "Jack Singer Concert Hall (Werklund Centre)",
   "t": "Calgary",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "Ronan, a beat-keeping sea lion, was rescued after being spotted walking down a California highway.",
     "https://news.ucsc.edu/2025/05/ronan-sea-lion-beats-humans/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "A wooden canopy weighing 56 tons hangs over the stage and can be moved to tune the hall's sound.",
+    "https://werklundcentre.ca/visit/venues/jack-singer-concert-hall"
+   ],
+   [
+    "The hall opened in September 1985 with Mahler's Eighth Symphony, played by about 500 musicians, its first performance in Western Canada.",
+    "https://calgaryphil.com/four-decades-of-sonic-perfection/"
+   ],
+   [
+    "In opening week a leaking sprinkler hose in the canopy drenched musicians mid-rehearsal, opera star Maureen Forrester among them.",
+    "https://calgaryphil.com/four-decades-of-sonic-perfection/"
+   ],
+   [
+    "A year before it was finished, the hall hosted a Hard Hat Concert on a bare concrete floor.",
+    "https://calgaryphil.com/four-decades-of-sonic-perfection/"
+   ],
+   [
+    "The building's concrete sections are split by a two-inch gap so vibrations can't sneak into the hall.",
+    "https://calgaryphil.com/four-decades-of-sonic-perfection/"
+   ]
+  ],
+  "note": "generic sea lion fact replaced; Werklund venue page and Calgary Phil history article",
+  "batch": "ab-r5"
  },
  {
   "i": 272,
   "n": "Winspear Centre",
   "t": "Edmonton",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "Benjamin Franklin played the guitar, the harp and a cello-like instrument called the viola da gamba.",
     "https://fi.edu/en/many-musical-talents-benjamin-franklin"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The centre is named for Francis Winspear, an accountant born in Birmingham, England, who came to Alberta at eight and later ran Edmonton's biggest accounting firm.",
+    "https://www.winspearcentre.com/more/about/history/dr-francis-g-winspear-1903-1997/"
+   ],
+   [
+    "Winspear's $6 million gift was the largest private donation ever made to a performing arts building in Canada at the time.",
+    "https://www.winspearcentre.com/more/about/history/dr-francis-g-winspear-1903-1997/"
+   ],
+   [
+    "The hall stands where the old police station was, on land the city leased out for 90 years at one dollar a year.",
+    "https://www.winspearcentre.com/more/about/history/"
+   ],
+   [
+    "More than 60,000 people came through during the hall's 10-day opening festival in September 1997.",
+    "https://www.winspearcentre.com/more/about/history/"
+   ],
+   [
+    "The Davis Concert Organ has 6,551 pipes. It was built in St-Hyacinthe, Quebec, and first played at a sold-out gala in 2002.",
+    "https://www.winspearcentre.com/more/about/davis-concert-organ/"
+   ]
+  ],
+  "note": "generic Franklin fact replaced; winspearcentre.com history, namesake and organ pages",
+  "batch": "ab-r5"
  },
  {
   "i": 274,
   "n": "StoryBook Theatre (Beddington Theatre Arts Centre)",
   "t": "Calgary",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "The biggest kazoo ensemble on record was an audience. In 2011, 5,190 classical music fans at London's Royal Albert Hall hummed Wagner with a real orchestra.",
     "https://www.guinnessworldrecords.com/world-records/largest-kazoo-ensemble"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "StoryBook began in 1977 when a Calgary schoolteacher and her teacher friends, who had been writing plays at her dining room table, decided to stage them.",
+    "https://www.storybooktheatre.org/history"
+   ],
+   [
+    "The company's very first show was Buckskin and Chapperos, part of a six-show first season.",
+    "https://www.storybooktheatre.org/history"
+   ],
+   [
+    "Before landing in Beddington in 2012, StoryBook spent about a decade in a former junior officers' mess hall at Currie Barracks.",
+    "https://www.storybooktheatre.org/history"
+   ],
+   [
+    "The Beddington Heights Theatre Arts Centre was an old community centre that StoryBook renovated into its permanent home.",
+    "https://www.storybooktheatre.org/history"
+   ]
+  ],
+  "note": "generic kazoo-record fact replaced; storybooktheatre.org/history",
+  "batch": "ab-r5"
  },
  {
   "i": 275,
   "n": "Art Gallery of St. Albert",
   "t": "St. Albert",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "A student trying to make a malaria medicine in 1856 ended up with a purple dye instead, and purple became the height of fashion.",
     "https://www.nationalgallery.org.uk/podcast/colour-stories-purple"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The gallery's building went up in 1920 as a branch of the Banque d'Hochelaga, using bricks from the Royal Hotel that had stood on the same corner.",
+    "https://www.artsandheritage.ca/products/4-downtown-st-albert"
+   ],
+   [
+    "One of the gallery's rooms is the building's old bank vault.",
+    "https://www.artsandheritage.ca/pages/art-gallery-of-st-albert"
+   ],
+   [
+    "Before it became an art gallery, the old bank building held a restaurant, a Bank of Montreal and shops.",
+    "https://www.artsandheritage.ca/products/4-downtown-st-albert"
+   ],
+   [
+    "The bank got its start in St. Albert in 1912 as a single desk in rented space on Perron Street.",
+    "https://www.t8nmagazine.com/banking-st-albert/"
+   ]
+  ],
+  "note": "generic purple-dye fact replaced; Musee Heritage online exhibition, AGSA page, St. Albert T8N magazine",
+  "batch": "ab-r5"
  },
  {
   "i": 276,
@@ -5789,33 +6150,67 @@
   "i": 329,
   "n": "Cow Palace (Olds Regional Exhibition)",
   "t": "Olds",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "When rodeo cowboys banded together in 1936, they called themselves the Turtles, because it had taken them so long to get organized.",
     "https://faculty.chass.ncsu.edu/slatta/cowboys/essays/rodeo.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The Cow Palace was refitted as a commercial kitchen in 2016, paid for with grants and donations.",
+    "https://oldsregionalexhibition.com/about/our-history/"
+   ],
+   [
+    "The Olds Fair & Rodeo ran for 110 years before it was retired in 2009.",
+    "https://oldsregionalexhibition.com/about/our-history/"
+   ],
+   [
+    "Ploughing matches first came to the Olds exhibition in 1903.",
+    "https://oldsregionalexhibition.com/about/our-history/"
+   ],
+   [
+    "The MegaDomes added in 2007 gave the grounds another 60,350 square feet of space.",
+    "https://oldsregionalexhibition.com/about/our-history/"
+   ]
+  ],
+  "note": "generic rodeo-cowboys fact replaced; ORE history page (1894 platform, 1964 Cow Palace and mule races already used on Olds Farmers' Market, ab-13)",
+  "batch": "ab-r5"
  },
  {
   "i": 330,
   "n": "Westerner Park",
   "t": "Red Deer",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "At Red Deer's first fair, in 1892, the whole town came to supper. That was easier then: only 100 people lived here, and they ate outdoors beside Ross Street.",
     "https://reddeer.ca/about-red-deer/history/history-of-red-deer/uniquely-red-deer/westerner/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "From 1902 to 1983 the fair was held near Waskasoo Creek, on land bought from H.H. Gaetz, before it moved to this site on the south end of town.",
+    "https://reddeer.ca/about-red-deer/history/history-of-red-deer/uniquely-red-deer/westerner/"
+   ],
+   [
+    "The new grounds were finished in time for Red Deer's 11th Oktoberfest in 1982 and officially opened that December 12.",
+    "https://reddeer.ca/about-red-deer/history/history-of-red-deer/uniquely-red-deer/westerner/"
+   ],
+   [
+    "The Centrium was nearly called the Centrum, but the name was changed over possible legal trouble.",
+    "https://reddeer.ca/about-red-deer/history/history-of-red-deer/uniquely-red-deer/westerner/"
+   ],
+   [
+    "In 1963 Rubye MacFarlane, a lady director for over 20 years, became the first woman president of the agricultural society behind the fair.",
+    "https://reddeer.ca/about-red-deer/history/history-of-red-deer/uniquely-red-deer/westerner/"
+   ]
+  ],
+  "note": "current 1892-fair fact is own; added from the same City of Red Deer history page",
+  "batch": "ab-r5"
  },
  {
   "i": 331,
@@ -7672,17 +8067,34 @@
   "i": 425,
   "n": "Deep Freeze: A Byzantine Winter Festival",
   "t": "Edmonton",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "own",
+  "action": "replace",
   "current": [
    [
     "People have tied tiny whistles to pigeons, partly to scare off birds of prey and partly to tell whose birds were whose.",
     "https://artsandculture.google.com/story/CAVh65Uz3K1RKA"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "facts": [
+   [
+    "The Byzantine in the name comes from the founders' plan to line the festival up with the Orthodox New Year on January 14.",
+    "https://ratcreek.org/?p=3966"
+   ],
+   [
+    "Local artists started Deep Freeze around 2007 to brighten the dullest stretch of winter and show off 118 Avenue as an arts district.",
+    "https://ratcreek.org/?p=3966"
+   ],
+   [
+    "Early festivals mixed Ukrainian and French traditions, one year serving Quebec-style maple taffy rolled in snow.",
+    "https://ratcreek.org/?p=3966"
+   ],
+   [
+    "The festival's 10th year had an upside-down village theme, sparked by a picture of an upside-down house.",
+    "https://ratcreek.org/?p=3966"
+   ]
+  ],
+  "note": "generic pigeon-whistle fact replaced; Rat Creek Press 10th-year article (festival site has no history)",
+  "batch": "ab-r5"
  },
  {
   "i": 426,
@@ -9258,8 +9670,8 @@
   "i": 505,
   "n": "Paint of Interest",
   "t": "Red Deer",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "The largest paint-by-numbers picture covered 3,717 square metres in Lahore, Pakistan, and took 1,557 people to colour in.",
@@ -9267,8 +9679,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "paint studio business; own site has no story",
+  "batch": "ab-r5"
  },
  {
   "i": 506,
@@ -9353,7 +9765,7 @@
   "n": "Frank Wong Memorial Park",
   "t": "Olds",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "A siamang's extra-long arms can carry it up to 3 metres in a single swing.",
@@ -9361,8 +9773,8 @@
    ]
   ],
   "facts": [],
-  "note": "partial: olds.ca park page has no naming story; rest not researched: limit",
-  "batch": "ab-17"
+  "note": "olds.ca park page lists equipment only; search found nothing on who Frank Wong was",
+  "batch": "ab-r3"
  },
  {
   "i": 511,
@@ -9831,8 +10243,8 @@
   "i": 534,
   "n": "Next of Kiln Pottery Painting Studio",
   "t": "Sylvan Lake",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "Cobalt is the potter's famous blue, but it's a show-off. Depending on the recipe, the same metal can fire up green, purple, pink or even black.",
@@ -9840,8 +10252,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-19"
+  "note": "pottery painting business; own site and Sylvan Lake spotlight have no story",
+  "batch": "ab-r5"
  },
  {
   "i": 535,
@@ -10041,7 +10453,7 @@
   "n": "Leader Field playground & outdoor rink",
   "t": "Sylvan Lake",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "At soccer's 1966 World Cup, two brothers on England's team were warned by the referee. Neither knew it until the game was over.",
@@ -10049,8 +10461,8 @@
    ]
   ],
   "facts": [],
-  "note": "partial: sylvanlake.ca parks page has no history; rest not researched: limit",
-  "batch": "ab-17"
+  "note": "sylvanlake.ca lists amenities only; no namesake/history found",
+  "batch": "ab-r3"
  },
  {
   "i": 545,
@@ -10086,7 +10498,7 @@
   "n": "Hagerman Park",
   "t": "Sylvan Lake",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Some mother giant pandas love playtime so much that they have woken their babies up to start a game.",
@@ -10094,15 +10506,15 @@
    ]
   ],
   "facts": [],
-  "note": "partial: sylvanlake.ca parks page has no history; rest not researched: limit",
-  "batch": "ab-17"
+  "note": "sylvanlake.ca lists address only; town archives mention a Hagerman family but nothing ties it to the park",
+  "batch": "ab-r3"
  },
  {
   "i": 547,
   "n": "Mickey Lang Park toboggan hill",
   "t": "Blackfalds",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "The poet Longfellow's son got a fine new sled in 1854, after falling into a pond twice while skating. It had a rather grand name: the Great Republic.",
@@ -10110,15 +10522,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "blackfalds.ca lists features only; namesake not found",
+  "batch": "ab-r3"
  },
  {
   "i": 549,
   "n": "McKay Ranch Playground",
   "t": "Blackfalds",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Cattle brands have a language of their own. A letter lying on its side is called lazy, and if you give a letter legs, it's walking.",
@@ -10126,15 +10538,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "blackfalds.ca: ranch-themed playground, no story",
+  "batch": "ab-r3"
  },
  {
   "i": 551,
   "n": "Prairie Ridge Park & Playgrounds",
   "t": "Blackfalds",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Prairie plants do their climbing downward. A wildflower called dotted blazing star can send its roots 3 to 4.5 metres into the ground.",
@@ -10142,31 +10554,40 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "blackfalds.ca: climbing playground, no story",
+  "batch": "ab-r3"
  },
  {
   "i": 553,
   "n": "Windsor Park",
   "t": "Penhold",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Meerkat pups spend most of their time playing, and they make a peeping sound while they do it.",
     "https://animals.sandiegozoo.org/animals/meerkat"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "The Penhold & District Lions Club put in the first playground here, on land a local family donated.",
+    "https://townofpenhold.ca/p/playgrounds"
+   ],
+   [
+    "When that first playground wore out, a town committee and the Optimist Club raised the money to replace it, and volunteers helped install the new equipment in 2012.",
+    "https://townofpenhold.ca/p/playgrounds"
+   ]
+  ],
+  "note": "Town of Penhold playgrounds page (history section)",
+  "batch": "ab-r3"
  },
  {
   "i": 554,
   "n": "Innisfail Spray Park",
   "t": "Innisfail",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "The biggest water pistol fight on record was 3,875 people, split into a blue team and a gold team. It was all over in twelve minutes.",
@@ -10174,8 +10595,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "innisfail.ca gives hours only; no story",
+  "batch": "ab-r3"
  },
  {
   "i": 555,
@@ -10248,16 +10669,21 @@
   "n": "Tom Hamilton Memorial Hill (Kinsmen Recreation Park)",
   "t": "Ponoka",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The biggest sled on record is 10 metres long and 3.1 metres tall. A Swiss village's tourism group built it, then it was pulled through the streets.",
     "https://www.guinnessworldrecords.com/world-records/largest-sled"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "The Ponoka Kinsmen named this hill for Tom Hamilton, a young community builder from town. His family asked that money raised in his memory go into building the hill instead of a trust fund.",
+    "https://www.reddeeradvocate.com/uncategorized/toboggan-hill-named-for-ponoka-avalanche-victim-7100412"
+   ]
+  ],
+  "note": "ponoka.ca has no history; Red Deer Advocate article on the naming",
+  "batch": "ab-r3"
  },
  {
   "i": 559,
@@ -10301,7 +10727,7 @@
   "n": "Co-operative Park spray park & skatepark",
   "t": "Rocky Mountain House",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Some old circuses flooded the ring with water and put on an aquatic show.",
@@ -10309,31 +10735,36 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "rockymtnhouse.com pages give no history or naming; nothing beyond a 2021 ribbon-cutting",
+  "batch": "ab-r3"
  },
  {
   "i": 562,
   "n": "Rotary Park spray park (Crescent Heights)",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A red panda's bushy tail can be as long as its body, a handy balancing pole for tree acrobatics.",
     "https://animals.sandiegozoo.org/animals/red-panda"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "The lookout at the south end of Rotary Park is Jim Fish Ridge, named for a long-time champion of Calgary's parks.",
+    "https://www.calgary.ca/csps/parks/locations/ne-parks/rotary-park.html"
+   ]
+  ],
+  "note": "City of Calgary Rotary Park page",
+  "batch": "ab-r3"
  },
  {
   "i": 563,
   "n": "Valleyview Park spray park",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Cartoonists have been drawing rain all wrong. A falling raindrop isn't shaped like a tear. It's more like the top half of a hamburger bun.",
@@ -10341,79 +10772,111 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "calgary.ca spray park list has address only; no park page or story",
+  "batch": "ab-r3"
  },
  {
   "i": 567,
   "n": "Jumpstart Inclusive Multi Sport Court",
   "t": "Cochrane",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Rubber balls go back about 3,000 years, to ball games played by the Olmec people of ancient Mexico.",
     "https://www.museumofplay.org/blog/preserving-rubber-toys/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "This court was paid for with small donations shoppers made to Jumpstart at Canadian Tire during June 2024. It opened the following July.",
+    "https://www.cochrane.ca/node/2546"
+   ],
+   [
+    "The court is laid out for sitting volleyball and wheelchair tennis as well as basketball and pickleball, so kids of all abilities can play on the same surface.",
+    "https://www.cochrane.ca/node/2546"
+   ]
+  ],
+  "note": "Town of Cochrane opening news release",
+  "batch": "ab-r3"
  },
  {
   "i": 570,
   "n": "Clover Bar Ranch Spray Deck",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "White clover and honeybees are both newcomers from Europe and Asia. They still make a great team here, as the clover is an important source of honey.",
     "https://mdc.mo.gov/discover-nature/field-guide/white-clover"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "The Clover Bar name goes back to Thomas H. Clover, a California gold-rush prospector who later settled at a spot on the North Saskatchewan River near Edmonton that became known as Clover's Bar.",
+    "https://www.strathcona.ca/council-county/history-and-heritage/places/rural-districts/early-communities-place-names/"
+   ]
+  ],
+  "note": "Strathcona County place-names history page; spray deck page itself has no story",
+  "batch": "ab-r3"
  },
  {
   "i": 571,
   "n": "McPherson Spray Deck",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Solar power has a fairly roomy power plant. You could pack 1.3 million Earths inside the Sun.",
     "https://science.nasa.gov/sun/facts/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "McPherson Spray Deck runs on solar power. Panels feed its 14 spray features.",
+    "https://www.strathcona.ca/recreation-events/parks-and-trails/spray-decks/"
+   ]
+  ],
+  "note": "Strathcona County spray decks page",
+  "batch": "ab-r3"
  },
  {
   "i": 576,
   "n": "Richmond Green toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A snowflake that starts melting on the way down chills the air right around itself.",
     "https://nsidc.org/learn/parts-cryosphere/snow/science-snow"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "Richmond Green was a City of Calgary golf course until it closed after the 2019 season. The toboggan hill was kept when the land was turned into a park.",
+    "https://www.calgary.ca/parks/richmond-green-park.html"
+   ],
+   [
+    "Drinking water reservoirs lie under Richmond Green. The disc golf course put in after the golf course closed was laid out right over top of them.",
+    "https://www.calgary.ca/parks/richmond-green-park.html"
+   ],
+   [
+    "The city sold a 5.5-acre corner of Richmond Green for $12 million in 2024, and that money is going back into rebuilding the park.",
+    "https://www.calgary.ca/parks/richmond-green-park.html"
+   ]
+  ],
+  "note": "City of Calgary Richmond Green redevelopment page",
+  "batch": "ab-r3"
  },
  {
   "i": 577,
   "n": "Signal Hill toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "A toboggan has no runners and no brakes. Riders once dug a heel into the snow to turn or stop.",
@@ -10421,15 +10884,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "calgary.ca lists address only; Battalion Park stone numbers are at a different address, so not tied to this hill",
+  "batch": "ab-r3"
  },
  {
   "i": 578,
   "n": "Royal Oak toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Before the famous Flexible Flyer, its inventor made a sled with a padded seat for three riders, called the Fairy Coaster.",
@@ -10437,15 +10900,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "calgary.ca lists address only; neighbourhood hill with no story",
+  "batch": "ab-r3"
  },
  {
   "i": 579,
   "n": "Bridlewood toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Some of the first sleds never met snow. They were used on wet sand.",
@@ -10453,15 +10916,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "calgary.ca lists address only; neighbourhood hill with no story",
+  "batch": "ab-r3"
  },
  {
   "i": 580,
   "n": "New Brighton toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "To climb an icy ridge, an emperor penguin flops on its belly and uses its beak as an anchor so it won't slide back.",
@@ -10469,63 +10932,94 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "calgary.ca lists address only; neighbourhood hill with no story",
+  "batch": "ab-r3"
  },
  {
   "i": 582,
   "n": "Emily Murphy Park toboggan hill",
   "t": "Edmonton",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The biggest snow sculpture on record was 200 metres long and as tall as 35 metres. A team of 600 sculptors made it in Harbin, China, in 2007.",
     "https://www.guinnessworldrecords.com/world-records/largest-snow-sculpture"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "The park is named for Emily Murphy, who became a police magistrate in Edmonton in 1916. She was the first woman magistrate anywhere in the British Empire.",
+    "https://thecanadianencyclopedia.ca/en/article/emily-murphy-plain-language-summary"
+   ],
+   [
+    "On Emily Murphy's first day as a magistrate, a lawyer objected that a woman wasn't a person in the eyes of the law. She spent the next decade proving him wrong, and in 1929 the Privy Council ruled that women are persons.",
+    "https://thecanadianencyclopedia.ca/en/article/emily-murphy-plain-language-summary"
+   ],
+   [
+    "In August 1927, Emily Murphy invited four other Alberta women to her Edmonton home to take up the petition she had drafted. Together they became known for the Persons Case.",
+    "https://thecanadianencyclopedia.ca/en/article/emily-murphy-plain-language-summary"
+   ],
+   [
+    "Before she was a judge, Emily Murphy was a popular author. She wrote four books under the pen name Janey Canuck.",
+    "https://thecanadianencyclopedia.ca/en/article/emily-murphy-plain-language-summary"
+   ]
+  ],
+  "note": "edmonton.ca names her as namesake; details from The Canadian Encyclopedia plain-language summary",
+  "batch": "ab-r3"
  },
  {
   "i": 584,
   "n": "Government House Park toboggan hill",
   "t": "Edmonton",
   "verdict": "own",
-  "action": "keep",
+  "action": "add",
   "current": [
    [
     "The mansion the park is named for spent part of the Second World War as an airline's office and crew quarters.",
     "https://www.edmontonhistoricalboard.com/structures/government-house"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "The park goes back to at least the early 1960s, when it already had a ski and toboggan hill. That hill is the one sledders still use.",
+    "https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/government-house-park"
+   ],
+   [
+    "Government House, the mansion the park is named for, went up in 1913 in Scottish Baronial style, complete with a castle-like notched parapet along the roof.",
+    "https://www.edmontonhistoricalboard.com/structures/government-house"
+   ]
+  ],
+  "note": "City of Edmonton park page; Edmonton Historical Board structure page",
+  "batch": "ab-r3"
  },
  {
   "i": 585,
   "n": "Jubilee Park toboggan hill",
   "t": "Camrose",
-  "verdict": "own",
-  "action": "keep",
+  "verdict": "generic",
+  "action": "replace",
   "current": [
    [
     "Camrose winters got airborne early. At the first ski jump tournament, in January 1912, fans paid 25 cents and watched Adolph Marland fly about 22.5 metres to win.",
     "https://albertashistoricplaces.com/2014/12/11/ski-flyers/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "Jubilee Park was laid out during Alberta's Jubilee celebrations, and it is still the city's main spot for big family and group picnics.",
+    "https://www.camrose.ca/recreation-culture/parks/jubilee-park/"
+   ]
+  ],
+  "note": "Current fact is about Camrose's ski jump in the Stoney Creek valley, not this park (tangent); replaced with City of Camrose Jubilee Park page fact",
+  "batch": "ab-r3"
  },
  {
   "i": 586,
   "n": "Grand Drive Park toboggan hill",
   "t": "Camrose",
-  "verdict": "own",
-  "action": "keep",
+  "verdict": "generic",
+  "action": "clear",
   "current": [
    [
     "Camrose went through three names. It was Stoney Creek, then Sparling in 1905, then Camrose in 1906, after the mail kept getting mixed up with similarly named towns.",
@@ -10533,8 +11027,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "note": "Current fact is about the town's name, not this park (tangent); camrose.ca gives no history for Grand Drive Park",
+  "batch": "ab-r3"
  },
  {
   "i": 587,
@@ -10570,23 +11064,28 @@
   "n": "Broadmoor Public Golf Course toboggan hills",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Killdeer count as shorebirds, but they don't much care about shores. Golf courses are among their favourite hangouts, because the grass is so nicely short.",
     "https://www.hww.ca/en/wildlife/birds/killdeer.html"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-17"
+  "facts": [
+   [
+    "Broadmoor Public Golf Course dates to 1961 and was laid out by course designer Norman H. Woods. From November to March it opens to sledders, skiers and snowshoers instead.",
+    "https://www.strathcona.ca/recreation-events/recreation-centres/broadmoor-public-golf-course/"
+   ]
+  ],
+  "note": "Strathcona County Broadmoor course page",
+  "batch": "ab-r3"
  },
  {
   "i": 589,
   "n": "Strathcona Athletic Park toboggan hill",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "The Prairies know their snowballs. The biggest snowball fight on record was in Saskatoon in 2016, with 7,681 people taking part.",
@@ -10594,15 +11093,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 590,
   "n": "Greengrove Park toboggan hill",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Hawaii has sledding without any snow. Riders on wooden sleds about 3.7 metres long zoom down courses made of lava gravel, sometimes standing up.",
@@ -10610,15 +11109,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 591,
   "n": "McGhan Park toboggan hill",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Victorians didn't go sledding. They went coasting, which was their word for zipping downhill on a sled.",
@@ -10626,15 +11125,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 592,
   "n": "Florian Park toboggan hill",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "For sledding without a hill there's the kicksled of northern Europe. It looks like a dogsled with no dogs: you stand on the back and kick.",
@@ -10642,15 +11141,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 593,
   "n": "Hidden Valley toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Emperor penguins, often seen belly-sliding, waterproof their outer feathers with oil from a gland near the tail.",
@@ -10658,15 +11157,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 594,
   "n": "Monterey Park toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Snow only squeaks underfoot when it's colder than about −10°C. Then your boot crushes the ice crystals instead of letting them flow, and they complain out loud.",
@@ -10674,31 +11173,44 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 595,
   "n": "Scarboro toboggan hill",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "A fancy snowflake can be made of as many as 200 ice crystals stuck together.",
     "https://scied.ucar.edu/learning-zone/storms/snowflakes"
    ]
   ],
-  "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "Royal Sunalta Park, home of the Scarboro sledding hill, belongs to a neighbourhood John Charles Olmsted laid out for the CPR in 1910 as 113 acres of parks and curving streets.",
+    "https://static1.squarespace.com/static/641b4bcc26ddae125b6ff798/t/655bde5adbe1e2301cf1b6b8/1700519514710/SCA+Web+Park+Self-guided+tour.pdf"
+   ],
+   [
+    "Scarboro is one of only two Olmsted neighbourhood plans in Canada built out in full and still intact. The other is Uplands, in Oak Bay, B.C.",
+    "https://scarboro.squarespace.com/heritage-and-landscape"
+   ],
+   [
+    "Scarboro's streets bend to follow the lie of the land, a deliberate Olmsted touch meant to let the scenery, not the houses, run the show.",
+    "https://scarboro.squarespace.com/heritage-and-landscape"
+   ]
+  ],
+  "note": "Scarboro Community Association heritage page and park walking-tour PDF (hill at 1737 14 Ave SW = Royal Sunalta Park)",
+  "batch": "ab-r4"
  },
  {
   "i": 597,
   "n": "Rotary Playscape sliding hill",
   "t": "Spruce Grove",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Snow counts as a mineral. Every time you go sledding, you are sliding on a hill of tiny crystals.",
@@ -10706,15 +11218,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 598,
   "n": "Hilldowns Park sliding hill",
   "t": "Spruce Grove",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Deep snow is secretly blue. Peer down a hole poked in it and you may see a bluish tint, because snow soaks up more red light than blue.",
@@ -10722,8 +11234,8 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 599,
@@ -10788,7 +11300,7 @@
   "n": "Morinville toboggan hill",
   "t": "Morinville",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Those soft little white pellets that sometimes fall instead of flakes have a name: graupel.",
@@ -10796,15 +11308,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 602,
   "n": "Corinthia Park toboggan hill",
   "t": "Leduc",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "The tallest snowman on record is a snow woman. People in Bethel, Maine, spent a month building her 37.21 metres high in 2008.",
@@ -10812,15 +11324,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 603,
   "n": "Elks Community Park toboggan hill",
   "t": "Leduc",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "An elk is also a wapiti, from a Shawnee name meaning white rump. From behind, it makes perfect sense.",
@@ -10828,15 +11340,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 604,
   "n": "Osborne Park toboggan hill",
   "t": "Airdrie",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Luge has a rule every tobogganer will understand: a run only counts if you and your sled cross the finish line together, with all the sled's parts.",
@@ -10844,15 +11356,15 @@
    ]
   ],
   "facts": [],
-  "note": "own page read: lists location only, no story; searches not done: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 605,
   "n": "Grosvenor Park toboggan hill",
   "t": "St. Albert",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Luge sleds can reach 150 kilometres an hour, and there's no steering wheel. Racers steer with tiny shifts of their shoulders, legs and hands.",
@@ -10860,15 +11372,15 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 606,
   "n": "Liberton Park toboggan hill",
   "t": "St. Albert",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Toboggan comes from Mi'kmaq and Maliseet-Passamaquoddy, by way of Canadian French. Way back, the word seems to have been built from bits meaning a tool for dragging with a cord.",
@@ -10876,31 +11388,52 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 607,
   "n": "Mission Park toboggan hill",
   "t": "St. Albert",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "At the toboggan chute in Camden, Maine, home of the U.S. national championships, riders rocket down a handmade wooden trough of ice and shoot out onto a frozen pond.",
     "https://camdensnowbowl.com/toboggan/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "Mission Park's hill hosted the first fireworks show in Alberta, in 1899, set off to celebrate Father Lacombe's golden jubilee.",
+    "https://www.artsandheritage.ca/products/8-mission-park"
+   ],
+   [
+    "Early St. Albert Mission residents had to climb this hill to get to Mass, which made for a hard trek in winter.",
+    "https://www.artsandheritage.ca/products/8-mission-park"
+   ],
+   [
+    "In 1929 Father Alphonse Jan pushed to make the hill a national park. That bid fell through, so St. Albert made it a local park instead.",
+    "https://www.artsandheritage.ca/products/8-mission-park"
+   ],
+   [
+    "Memorial Drive, the curving road through Mission Park, honours the St. Albert Mounted Rifles and everyone from the area who served in the First World War.",
+    "https://www.artsandheritage.ca/products/8-mission-park"
+   ],
+   [
+    "The Chapel of the Immaculate Conception at the foot of the hill went up in 1944 as a second chapel, and it has been in use ever since.",
+    "https://www.artsandheritage.ca/products/8-mission-park"
+   ]
+  ],
+  "note": "Arts and Heritage St. Albert online exhibition, Mission Park",
+  "batch": "ab-r4"
  },
  {
   "i": 608,
   "n": "Napoleon Park toboggan hill",
   "t": "St. Albert",
   "verdict": "generic",
-  "action": "keep",
+  "action": "clear",
   "current": [
    [
     "Bobsleigh is what happened when somebody improved the toboggan. Montrealers were sliding down the Tuque Bleue in the 1870s, then the Swiss added steering.",
@@ -10908,56 +11441,79 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "note": "own pages list location only; nothing of its own found",
+  "batch": "ab-r4"
  },
  {
   "i": 609,
   "n": "Versailles Park sledding hill",
   "t": "St. Albert",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The other Versailles, the French palace, knows about sliding in style. Its coach gallery has a collection of fantastical royal sleighs beside the carriages.",
     "https://en.chateauversailles.fr/discover/estate/great-stables/gallery-coaches"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "Versailles Park's firefighting-themed playground and splash pad are a nod to nearby Fire Hall 3 and to St. Albert's long firefighting history.",
+    "https://stalbert.ca/site/assets/files/15146/ville-giroux_parks-master-plan-2021.pdf"
+   ],
+   [
+    "The park's focus on accessible play honours the St. Albert firefighters' support for muscular dystrophy education and research.",
+    "https://stalbert.ca/site/assets/files/15146/ville-giroux_parks-master-plan-2021.pdf"
+   ],
+   [
+    "The sledding slopes at Versailles Park are grassy berms ringing the central lawn, shaped so the whole space doubles as a small outdoor amphitheatre.",
+    "https://stalbert.ca/site/assets/files/15146/ville-giroux_parks-master-plan-2021.pdf"
+   ]
+  ],
+  "note": "Ville Giroux parks master plan 2021 (City of St. Albert)",
+  "batch": "ab-r4"
  },
  {
   "i": 610,
   "n": "Didsbury Butte toboggan hill",
   "t": "Didsbury",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Ruffed grouse dive into deep powdery snow at night and use it as an insulating blanket.",
     "https://mdc.mo.gov/blogs/discover-nature-notes/snowflake-shapes"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "Didsbury Butte is the town's biggest and fastest sledding hill, and it does double duty as part of the Didsbury Golf Course.",
+    "https://www.didsbury.ca/p/play-outside"
+   ]
+  ],
+  "note": "town play-outside page",
+  "batch": "ab-r4"
  },
  {
   "i": 611,
   "n": "Aspen Ridge Lodge sledding hills",
   "t": "Didsbury",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Snowflake arms start as tiny bumps. A bump catches water vapour first, so it grows, catches even more and turns into a branch.",
     "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "Aspen Ridge Lodge's sledding hills come with an audience: the lodge's residents like to watch the kids play in the snow, so a wave from the sled is well received.",
+    "https://www.didsbury.ca/p/play-outside"
+   ]
+  ],
+  "note": "town play-outside page",
+  "batch": "ab-r4"
  },
  {
   "i": 613,
@@ -11622,71 +12178,95 @@
   "n": "Chestermere Family Bike Park",
   "t": "Chestermere",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Rolling without pedalling is how biking began. The first bicycle, shown off in Germany in 1817, was wooden and had no pedals at all, so riders pushed along with their feet.",
     "https://sustain.auburn.edu/dc-bicycle/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "The Chestermere Family Bike Park started as a youth idea. A local youth leadership group called YELL dreamed it up, then helped plan and build it.",
+    "https://www.theanchor.ca/2014/phase-1-of-family-bike-park-opens/"
+   ],
+   [
+    "The bike park was paid for with donations from community groups and sponsors, and built with plenty of volunteer muscle.",
+    "https://www.theanchor.ca/2014/phase-1-of-family-bike-park-opens/"
+   ]
+  ],
+  "note": "The Anchor (Chestermere local paper) on Phase 1 opening",
+  "batch": "ab-r4"
  },
  {
   "i": 651,
   "n": "South Glenmore Bike Pump Track",
   "t": "Calgary",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Wilbur Wright's used high-wheel bicycle cost him just 3 dollars.",
     "https://wright-brothers.org/Information_Desk/Just_the_Facts/Bicycles/Wright_Bicycles.htm"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "South Glenmore's pump track is really two custom-designed asphalt tracks, built as a team effort by the Parks Foundation, the Calgary Mountain Bike Alliance and the City.",
+    "https://www.calgary.ca/bike-walk-roll/pump-tracks.html"
+   ]
+  ],
+  "note": "City of Calgary pump tracks page",
+  "batch": "ab-r4"
  },
  {
   "i": 652,
   "n": "The LaunchPad Bike Park",
   "t": "Cochrane",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "Pump track is bike racing without the need to pedal. Riders push the bike along with body thrusts over the bumps, and there have been world championships for it since 2019.",
     "https://www.uci.org/bmx-racing/news/2019/all-pumped-up-ready-to-roll-at-the-2019-red-bull-uci-pump-track-world-championships"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "The LaunchPad is on its second life. Bike Cochrane rebuilt the paved pump track and threw a grand opening for LaunchPad Version 2 on October 4, 2025.",
+    "https://bike-cochrane.squarespace.com/bike-parks"
+   ]
+  ],
+  "note": "Bike Cochrane bike-parks page",
+  "batch": "ab-r4"
  },
  {
   "i": 653,
   "n": "Strathcona County Bike Skills Park",
   "t": "Sherwood Park",
   "verdict": "generic",
-  "action": "keep",
+  "action": "replace",
   "current": [
    [
     "The first mountain bikes were old one-speed clunkers. Riders affectionately spelled it klunkers, and kept bolting on better parts, down to brake levers from motorcycles.",
     "https://mmbhof.org/mtn-bike-hall-of-fame/history/"
    ]
   ],
-  "facts": [],
-  "note": "not researched: limit (current fact is generic, revisit)",
-  "batch": "ab-18"
+  "facts": [
+   [
+    "The Strathcona County Bike Skills Park is built mostly from nature's own parts: dirt ramps, boulders and logs make up its ladder bridges, wall ride and jumps.",
+    "https://www.strathcona.ca/recreation-events/parks-and-trails/parks-trails-sports-venues/bike-skills-and-skate-parks/"
+   ]
+  ],
+  "note": "county bike skills page",
+  "batch": "ab-r4"
  },
  {
   "i": 662,
   "n": "6th Camrose Traditional Scouting",
   "t": "Camrose",
-  "verdict": "generic",
-  "action": "keep",
+  "verdict": "none",
+  "action": "clear",
   "current": [
    [
     "Scouting reached Canada in early 1908, when three troops started almost at once in Merrickville and St Catharines, Ontario, and Port Morien, Nova Scotia.",
@@ -11694,8 +12274,8 @@
    ]
   ],
   "facts": [],
-  "note": "not researched: limit",
-  "batch": "ab-20"
+  "note": "generic current fact; Scout group; own site has no history",
+  "batch": "ab-r5"
  },
  {
   "i": 663,
@@ -11787,8 +12367,8 @@
   "action": "keep",
   "current": [],
   "facts": [],
-  "note": "program with no current fact; not researched further: limit",
-  "batch": "ab-18"
+  "note": "drop-in program; no current fact; program page has no story",
+  "batch": "ab-r4"
  },
  {
   "i": 698,
