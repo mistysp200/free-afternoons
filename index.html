@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gs3PbabDhgSUYQb8GNPPM2f/x6m4dJqosDZf6x9lArM=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-X4NABp9fKuERXsvTDkRpH+1wQ1hHLP71sSk1a6g7hTo=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="a768b2264f">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
@@ -1666,7 +1666,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <script src="events.js?v=2e5449b598"></script>
 <script src="towns.js?v=cb69dd2523"></script>
 <script src="homeschool.js?v=548e0bfbf6"></script>
-<script src="reading.js?v=3aae5f2dfe"></script>
+<script src="reading.js?v=66312015ea"></script>
 <script>
 {
 /* ---------- helpers ---------- */
@@ -4464,6 +4464,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   const host=u=>{try{return new URL(u).hostname.replace(/^www\d?\./,"")}catch(e){return u}};
   const src=l=>{l=(l||[]).filter((u,i,a)=>a.findIndex(v=>host(v)===host(u))===i);return l.length?`<span class="hssrc">${l.length>1?"Sources: ":"Source: "}${l.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>`:""};
   const pl=n=>{const q=n&&PLACES.find(x=>x.n===n&&!x.gone&&!x.same);return q?`<a class="plink" translate="no" href="#${q.id}" data-plink="${q.id}">${esc(n)}</a>`:""};
+  /* Inline place links, put in by hand where a reader would want to go next: {{Exact listing name}} or {{shown words|Exact listing name}}. */
+  const rt=t=>String(t).split(/(\{\{[^}]+\}\})/).map(q=>{const m=q.match(/^\{\{(?:([^|}]+)\|)?([^}]+)\}\}$/);if(!m)return esc(q);const z=PLACES.find(x=>x.n===m[2]&&!x.gone&&!x.same),w=m[1]||m[2];return z?`<a class="plink" translate="no" href="#${z.id}" data-plink="${z.id}">${esc(w)}</a>`:esc(w)}).join("");
   const go=l=>{const a=(l||[]).map(pl).filter(Boolean);return a.length?`<div class="go"><b>Go see it</b>${a.join("")}</div>`:""};
   const mo=new Date().getMonth()+1,inM=m=>{if(!m)return false;const[a,b]=String(m).split("-").map(Number),z=b||a;return a<=z?mo>=a&&mo<=z:mo>=a||mo<=z};
   /* small drawn scenes (no photos to credit) */
@@ -4484,8 +4486,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     return `<figure class="rdimg"><img src="${esc(m.f)}" alt="${esc(m.a||"")}" loading="lazy" decoding="async" style="object-position:${Math.round((m.x==null?.5:m.x)*100)}% ${Math.round((m.y==null?.5:m.y)*100)}%"><figcaption>Photo: ${esc(m.c)}${pd?", public domain":" · <a href=\""+esc(m.lu||m.p)+"\" target=\"_blank\" rel=\"noopener\">"+esc(m.l)+"</a>"} · <a href="${esc(m.p)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`};
   const piece=(r,i)=>{let o=`<article class="rd"><span class="kk">${esc(r.k)}</span><h3>${esc(r.t)}</h3>`+pic(r,i);
     if(r.now&&inM(r.m))o+=`<p class="now"><i></i>${esc(r.now)}</p>`;
-    if(r.b)o+=r.b.map(p=>`<p>${esc(p)}</p>`).join("");
-    if(r.li)o+=`<ol>${r.li.map((x,j)=>`<li><i>${j+1}</i><div><strong>${esc(x[0])}</strong>${/^[,;.:]/.test(x[1])?"":" "}${esc(x[1])}${pl(x[2])?"<br>"+pl(x[2]):""}</div></li>`).join("")}</ol>`;
+    if(r.b)o+=r.b.map(p=>`<p>${rt(p)}</p>`).join("");
+    if(r.li)o+=`<ol>${r.li.map((x,j)=>`<li><i>${j+1}</i><div><strong>${esc(x[0])}</strong>${/^[,;.:]/.test(x[1])?"":" "}${rt(x[1])}${pl(x[2])?"<br>"+pl(x[2]):""}</div></li>`).join("")}</ol>`;
     if(r.nums)o+=`<div class="nums">${r.nums.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>`;
     return o+go(r.go)+src(r.src||(r.li||r.nums||[]).map(x=>x[x.length-1]))+"</article>"};
   const P=Math.floor(Date.now()/864e5/3),at=(a,k)=>a.length?a[(P+k)%a.length]:null;
