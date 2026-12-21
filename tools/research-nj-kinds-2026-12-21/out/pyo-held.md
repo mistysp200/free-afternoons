@@ -1,0 +1,13 @@
+- Phillips Farms, Milford (Hunterdon; PYO berries, cherries, apples): phillipsfarms.com refused/failed the fetch script, nothing verified. https://phillipsfarms.com
+- Hillview Farms, Gillette (Morris; PYO blueberries, peaches, apples, pumpkins): no official site found or reachable; only directories. 223 Meyersville Rd.
+- Wightman Farms, Morristown (Morris; PYO apples): site is current but apple picking is only with a Fall Festival ticket, and no festival page or prices could be fetched. Needs a re-read next autumn. https://wightmanfarms.com/pick-your-own.html
+- The Orchards of Concklin, Pomona NY (PYO apples): PYO page is a closed-season thank-you with no crops, months or prices. https://www.orchardsofconcklin.com/pick-your-own
+- Masker Orchards, Warwick NY; Sussex County Strawberry Farm, Newton; Village Tree Farm, Green Village; Circelli Tree Farm, Somerset; Harris Farm, Somerset; Habiak Farms, South Brunswick; Von Thun's Country Farm Market, Monmouth Junction: no official site reachable by the script (or none found); not added.
+- Wolgast Tree Farm, Somerset: own site's latest post is the 2025 season "swan song", nothing for 2026. http://www.wolgasttreefarm.com
+- Suydam Farms, Somerset: now hay and straw only, no Christmas trees or PYO. https://suydamfarms.com
+- Schaefer Farms, Flemington (PYO Christmas trees, pumpkins): home page mentions pick-your-own trees but no dates, prices or season page. https://schaeferfarms.com
+- Kimball's Farm, Belvidere: organic market-farm; site shows 2023 dates, no PYO. https://www.kimballsupick.com
+- Norz Hill Farm, Hillsborough: winter market hours only, no PYO language. https://norzhillfarm.com
+- Dreyer Farms, Cranbury; Stults Farm, Cranbury: beyond the area (about 75+ min); not researched.
+- PA edge (Heckman Orchards, Effort): about 80+ min, not researched.
+- Pepperwood Farm, Hackettstown, Hidden-area Bergen/Essex/Union/Passaic: searches found no PYO farms beyond those already listed (Demarest, Abma's, Secor, Farms View, Bear Swamp). Essex and Union have no cut-your-own or PYO farms per every source seen.

@@ -1,0 +1,9 @@
+- Mt. Freedom Golf, 1275 Sussex Tpke, Randolph (mini golf, safari theme, Friday laser mini golf): own site is copyrighted 2017, prices $7 adult / $6 child look stale, no current-season info. Pin from site map 40.82937,-74.58313. Ask owner / re-check with Facebook post date. https://mtfreedomgolf.com/miniature-golf/
+- Colonial Park Putting Course, 156 Mettlers Rd, Somerset: county page is behind Cloudflare (403), no fees read. Colonial Park (idx 682) is already listed; this could become an extra line there. https://www.somersetcountyparks.org/colonial-park/pages/miniature-golf
+- Germonds Park Miniature Golf, 185 Germonds Rd, West Nyack NY (Town of Clarkstown, non-residents welcome): the town page only shows 2024 dates, $4 cash / $5 card. Stale season dates, hold for a current page. https://www.clarkstown.gov/recreation/parks/
+- Golf Zone, 239 US Hwy 206, Flanders: site returns no readable text to the script (script-rendered), no price or hours read. https://www.thegolfzone.com/
+- Tara Greens Golf Center, 955 Somerset St, Somerset: no official site found; third parties conflict on whether it is open.
+- Bogota Golf Center (indoor course), Bogota: site blocks scripts (Cloudflare 403). https://www.bogotagolfcenter.com
+- Lake Hopatcong Golf Club mini golf and Castle Cove Mini Golf (Lake Hopatcong): no official site found; Castle Cove listed closed by third parties.
+- 94 Pitch & Putt, Washingtonville NY; Palisades Center indoor mini golf, West Nyack NY: no official site found/readable in searches.
+- Carousel Water & Fun Park, Beach Lake PA: out of range and a water park, not searched further.

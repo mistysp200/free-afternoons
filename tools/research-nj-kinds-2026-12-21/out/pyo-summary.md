@@ -1,0 +1,7 @@
+# pyo (pick-your-own farms), North Jersey, 2026-12-21
+Found about 25 candidates by search; 8 already listed or checked-and-skipped overlaps (Alstede, Melick's, Stony Hill, Donaldson, Demarest, Bear Swamp etc. already listed). New: 8 in out/pyo-new.json. Held/skipped: see pyo-held.md.
+New: Ochs Orchard, Apple Ridge Orchards, Apple Dave's Orchard, Pennings Farm (Orchard East), Dr. Davies Farm (Warwick/Congers NY); Wilkens Fruit & Fir Farm (Yorktown Heights NY, ~65-70 min); Hidden Pond Tree Farm (Mendham); Peterson Family Farm (Flemington, ~70 min).
+Already listed (skipped): Alstede, Abma's, Secor, Ort, Terhune, Melick's x2, Hillcrest, Windy Brow, Donaldson, Riamede, Conklin, Stony Hill, Demarest, Snyder's, Giamarese, Von Thun (Washington), Tree-ee-Licious, Bear Swamp and the Sussex/Warren tree farms.
+Coverage: Orange NY, Rockland NY, Westchester NY edge, Morris, Hunterdon, Somerset, Sussex, Warren searched. Bergen, Passaic, Essex, Union: no new PYO farms found.
+Owner questions: (1) Wilkens and Peterson are ~65-70 min, keep as standouts? (2) Pins: Ochs, Apple Dave's, Dr. Davies, Hidden Pond carry site-supplied business coordinates (marked _approx, _pinsrc); the other four have addr only, need geocoding. (3) Many PYO sites said closed for 2026, so months come from the crop lists; where a farm gave no months the crop is omitted from cr (Apple Ridge peaches, Wilkens peaches and pumpkins, Pennings pumpkins, Davies pumpkins and flowers).
+Prices not posted: Pennings, Hidden Pond (trees), Peterson, Apple Dave's bag prices: ct says check website.

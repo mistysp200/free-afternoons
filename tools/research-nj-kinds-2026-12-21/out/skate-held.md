@@ -1,0 +1,15 @@
+- Evergreen Skate Park (Colonia): township page gives only "on Inman Avenue", no hours/rules/street number. https://www.twp.woodbridge.nj.us/825/Evergreen-Skate-Park
+- Livingston Municipal Skate Park (Livingston): township site has no current skate park page; hours/badge rules (resident free, nonresident badge, waiver, helmets) only on ecode360 (blocked, 403) and an old rec plan. https://livingstonnj.org/DocumentCenter/View/6467/Section-VIII---Recreation--Parks-Plan-PDF
+- Randolph Park Skate Park: township says closed until further notice, equipment removed. https://randolphnj.org/361/Skate-Park
+- Berry Lane Skatepark (Jersey City): only a 2020 city press release and aggregators; no official hours/address page found. https://jerseycity.hosted.civiclive.com/news/pressreleases2020/jcopensskateparkwithtonyhawkfoundationgrant
+- The Skate Park (Bayonne): city Division of Parks page names it but gives no address/hours. https://www.bayonnenj.org/Departments/division-of-parks
+- Ann Van Middlesworth Park skate park (Hillsborough): only the township code (ecode360, blocked) and a news item; no fetchable official page. https://archive.centraljersey.com/?p=715421
+- Delaware River Park skate park (Phillipsburg): town page lists it, no hours/rules, and ~75+ min away. https://www.phillipsburgnj.org/our-town/departments/recreation-dept/
+- Thomas Murray Memorial Skate Park (Sparta): no town page found, only a news article.
+- Hopatcong skate park/rink: only ecode360 (blocked); status unknown (2009 report of closure).
+- Pompton Lakes borough skate park (Legion Field): only ecode mention, no official page.
+- Nyack Skatepark (Memorial Park, Depew Ave, Nyack NY): only tourism page; village page with hours not found. https://visitnyack.org/nyack-skatepark-video-2016/
+- Haverstraw NY new skate park (2026): only a news mention; no town page found.
+- Middlesex county, Elizabeth Holland Skate Plaza, West New York Skatepark, Collins Park Bayonne, Edison Skate Park, Hamilton: seen only on aggregators (skatethestates), no official page found.
+- Solid Foundation (Wyckoff/Midland Park): undated Patch listing; its own site says sessions ended 2015. Skip.
+- Morris, Bergen, Sussex (other than Vernon/Ringwood/West Milford already listed), Warren, Hunterdon: searches found no municipal skatepark pages. Morristown officials say Morris County has almost none (liability).

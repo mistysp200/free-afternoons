@@ -1,0 +1,11 @@
+- Launch Rockland (West Nyack NY): own site launchrockland.com returns 523 (origin unreachable); Launch corporate site has no Rockland page. Could not confirm it is open. https://launchrockland.com
+- Bounce! Trampoline Sports (Valley Cottage NY, 612 Corporate Way): no official site reachable (bouncetrampolinesports.com fails); only third-party directories. Hold.
+- Altitude Trampoline Park Woodbridge: official site is behind a Cloudflare check (403); a directory shows it as possibly closed. Hold. https://www.altitudetrampolinepark.com/woodbridge
+- Sky Zone Pine Brook: not in Sky Zone's own location list (likely closed). Skipped.
+- Rockin' Jump Wayne: no current official page found; Sky Zone Wayne (already listed) now operates at the same Willowbrook area. Skipped.
+- The Jumping Jungle (East Brunswick): inflatables and laser tag, not trampolines. Skipped. https://www.jumpingjungle.com
+- Bounce Air Park (Franklin Twp, Somerset): only a news item about an opening; no official page found, opening unconfirmed. Hold.
+- NRG Adventure Park (Paramus): opening expected 2027. Not open.
+- The Jump (Goshen NY), Billy Beez (Middletown NY): only aggregator listings found / play arena not trampoline-led. Hold/skip.
+- Sky Zone Hamilton, Moorestown, Ocean Township, Lakewood; Urban Air Lawrence, Hazlet, Toms River: outside the area (Monmouth out / too far). Skipped.
+- Sky Zone Yonkers (two parks, NY): not researched; about 45–50 min. Owner may want it as NY edge.
