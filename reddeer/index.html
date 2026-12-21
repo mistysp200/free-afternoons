@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fHiU3RIDkFiaGHAVDJaXiH6btJFAIJJexQ6covmNGy0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zjQhbiJNxbgTYWGmmgc2Pj/OCoj5i3v8jD8UBfS9WSg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="ddcfd9a571">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
@@ -2565,6 +2565,11 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-mapexp]");
   b.setAttribute("aria-expanded",String(big));b.setAttribute("aria-label",(big?"Collapse the map for ":"Expand the map for ")+(p?p.n:"this place"));b.firstElementChild.textContent=big?"Collapse map":"Expand map";
   if(el._lm){el._lm.remove();el._ld.remove();el._lm=el._ld=null;el.classList.remove("live")}
   el.querySelector(".mpt").innerHTML="";fillPrev(el.parentNode);if(big&&p)liveMap(el,p)});
+/* a click or tap outside an expanded card map collapses it, as with dialogs (Esc too). A drag that starts on the map and ends outside does not count */
+{let down=null,busy=false;const shut=keep=>{if(busy)return;busy=true;document.querySelectorAll(".mprev.big").forEach(el=>{if(!keep||!el.contains(keep))el.querySelector("[data-mapexp]").click()});busy=false};
+document.addEventListener("pointerdown",e=>{down=e.target},true);
+document.addEventListener("click",e=>{const from=down;down=null;if(busy||from&&from.closest&&from.closest(".mprev.big")&&!e.target.closest("[data-mapexp]"))return;shut(e.target)},true);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!document.querySelector("dialog[open]"))shut()})}
 /* an expanded card map becomes a real map (drag, pinch, zoom); collapsing it goes back to the light static picture */
 function liveMap(el,p){if(LSTATE==="fail")return;if(LSTATE!=="ok"){LWAIT.push(()=>liveMap(el,p));if(LSTATE!=="loading")loadLeaflet(0);return}
   if(!el.classList.contains("big")||el._lm||!el.isConnected)return;
