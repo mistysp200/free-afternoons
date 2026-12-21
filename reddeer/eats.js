@@ -94,5 +94,7 @@ window.EATS=[
 {n:"Beefsteak Restaurant and Bar",t:"Beiseker",ll:[51.38023,-113.52997],k:"family restaurant",w:"Homemade soups, daily lunch specials and burgers",m:"all",web:"beefsteakrestaurant.weebly.com"},
 {n:"PaSu Farm",t:"Carstairs",ll:[51.51055,-114.21401],k:"family restaurant",w:"Sit-down lunch and tea on a working farm; reservations needed",m:"all",web:"pasu.com"},
 {n:"Waters Edge Pub & Cafe",t:"Priddis",ll:[50.88466,-114.32692],k:"café",w:"Daytime café Wednesday to Sunday, with a pub in the evening",m:"all",web:"watersedgepub.ca"},
-{n:"Laggan's Mountain Bakery",t:"Lake Louise",ll:[51.42452,-116.17731],k:"bakery",w:"Fresh bread, sandwiches and treats to take along",m:"all",web:"facebook.com/lllaggans"}
+{n:"Laggan's Mountain Bakery",t:"Lake Louise",ll:[51.42452,-116.17731],k:"bakery",w:"Fresh bread, sandwiches and treats to take along",m:"all",web:"facebook.com/lllaggans"},
+{n:"Water Valley Saloon",t:"Water Valley",ll:[51.50406,-114.61317],k:"family restaurant",w:"Small-town saloon serving family dinners and pub fare",m:"all",web:"wv-saloon.com"},
+{n:"Langdon Firehouse Bar & Grill",t:"Langdon",ll:[50.97901,-113.67779],k:"family restaurant",w:"Family-friendly restaurant side, open noon to 9",m:"all",web:"langdonfirehouse.com"}
 ];

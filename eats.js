@@ -179,5 +179,9 @@ window.EATS=[
 {n:"Airline Lodge & Snackbar",t:"Beddington",ll:[44.82822,-68.09185],k:"diner",w:"Country-style Downeast diner and lodge on the Airline",web:"airlinesnackbar.com"},
 {n:"The Jefferson Scoop",t:"Jefferson",ll:[44.19944,-69.45248],k:"ice cream",w:"Scoops and sundaes with outdoor seating",web:"facebook.com/jeffersonscoop"},
 {n:"Northern Maine Kolache Co",t:"Van Buren",ll:[47.15575,-67.93328],k:"bakery",w:"From-scratch kolaches and pastries, plus burrito bowls and soup",m:"all",web:"northernmainekolache.com"},
-{n:"The Milbridge House Restaurant",t:"Milbridge",ll:[44.53778,-67.88091],k:"family restaurant",w:"Breakfast plates and homemade baked treats, dine in or take out",web:"facebook.com/milbridgehouse"}
+{n:"The Milbridge House Restaurant",t:"Milbridge",ll:[44.53778,-67.88091],k:"family restaurant",w:"Breakfast plates and homemade baked treats, dine in or take out",web:"facebook.com/milbridgehouse"},
+{n:"Three Robbers Pub",t:"Bowdoinham",ll:[44.00888,-69.89599],k:"family restaurant",w:"Cozy pub with patty melts, burgers and pub food, open daily from 11",m:"all",web:"threerobberspub-me.com"},
+{n:"Kennebec River Brewpub",t:"The Forks",ll:[45.26571,-69.99454],k:"family restaurant",w:"Brewpub restaurant at Northern Outdoors, open all year",m:"all",web:"northernoutdoors.com/restaurant"},
+{n:"Sunday River Brewing Company",t:"Bethel",ll:[44.44686,-70.80921],k:"family restaurant",w:"Family-friendly brewpub with local fare, closed Tuesdays",m:"all",web:"sundayriverbrewingcompany.com"},
+{n:"Railroad Pub",t:"Lisbon Falls",ll:[43.9978,-70.06205],k:"family restaurant",w:"Pub meals Tuesday to Sunday, with weekend breakfast",m:"all",web:"railroadpub.com"}
 ];

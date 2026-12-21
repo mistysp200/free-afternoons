@@ -69,5 +69,6 @@ window.EATS=[
 {n:"Alton Village Pizza",t:"Alton",ll:[43.45669,-71.2213],k:"pizza",w:"Locally owned pizza shop for eating in or takeout",m:"all",web:"altonvillagepizza.com"},
 {n:"Lucky's Coffee Garage",t:"Lebanon",ll:[43.6432,-72.25083],k:"cafe",w:"Cafe in a restored garage, with indoor seating and outdoor tables in season",m:"all",web:"luckyscoffeegarage.com"},
 {n:"The Refinery",t:"Andover",ll:[43.43133,-71.86496],k:"american",w:"Restaurant and market with indoor dining and takeout, lunch and dinner Wednesday through Saturday",m:"all",web:"refinerynh.com"},
-{n:"Stella's Italian Kitchen",t:"Lyme",ll:[43.81134,-72.15811],k:"italian",w:"Family-style Italian kitchen and market, open Wednesday through Saturday",m:"all",web:"stellaslyme.com"}
+{n:"Stella's Italian Kitchen",t:"Lyme",ll:[43.81134,-72.15811],k:"italian",w:"Family-style Italian kitchen and market, open Wednesday through Saturday",m:"all",web:"stellaslyme.com"},
+{n:"Traditions Restaurant & Tavern",t:"East Madison",ll:[43.86186,-71.08997],k:"family restaurant",w:"Lakeside breakfast and dinner at Purity Spring, Thursday to Sunday",m:"all",web:"purityspring.com/dine"}
 ];
