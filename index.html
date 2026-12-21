@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-34RkDIc3V0X+3mTK/DT6lukGax2AwsCd9CKNYzfrIwM=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gs3PbabDhgSUYQb8GNPPM2f/x6m4dJqosDZf6x9lArM=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="a768b2264f">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
@@ -1660,7 +1660,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
+<script src="/vendor/supabase-2.120.0.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
 <script src="places.js?v=004f7e4931"></script>
 <script src="eats.js?v=1cc9ae1c6c"></script>
 <script src="events.js?v=37175d7fa4"></script>
@@ -2913,10 +2913,10 @@ function renderHints(){let h="";
 
 /* ---------- map ----------
    A street map (Leaflet + OpenStreetMap tiles), loaded only when someone opens the map.
-   Leaflet comes from unpkg, or jsDelivr if unpkg is down; both are checked against the same integrity hashes.
+   Leaflet comes from our own /vendor/leaflet/, or from unpkg, then jsDelivr if that fails; both are checked against the same integrity hashes.
    If the map can't load, a plain message with a "Try again" button shows instead of a blank box. */
 let LMAP=null,LLAYER=null,LTILES=null,LSTATE="",TOK=false,LWAIT=[];
-const LEAF=["https://unpkg.com/leaflet@1.9.4/dist/","https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/"];
+const LEAF=["/vendor/leaflet/","https://unpkg.com/leaflet@1.9.4/dist/","https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/"];
 const MAPFAIL=what=>`<b>${what}</b><span>Check your internet connection, then try again. The list below still has every place.</span><button type="button" class="btn sm" data-mapretry="1">Try again</button>`;
 function mapMsg(html){const m=$("#mapmsg");if(!html){m.hidden=true;m.innerHTML="";return}m.innerHTML=html;m.hidden=false}
 function loadLeaflet(i){LSTATE="loading";mapMsg("Loading the map…");const base=LEAF[i];
