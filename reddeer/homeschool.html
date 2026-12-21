@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HMWk6ZXSWJrEP+4fW2AFfpdsGS5Dg/V8cpScoVjiTuE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5185n73Z7AuRG/SykxMStjyHWYWyHSfN6H32oWMsQjA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="36dd5d6cc6">
+<meta name="fa-data" content="4817646a0e">
 <title>Home Education in Alberta: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about home education in Alberta, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/homeschool">
@@ -1639,7 +1639,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
-<script src="places.js?v=c952377806"></script>
+<script src="places.js?v=cd6cbd8e68"></script>
 <script src="eats.js?v=353251be24"></script>
 <script src="events.js?v=b1f9fa686e"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
@@ -2538,11 +2538,11 @@ $("#npanel").addEventListener("change",e=>{if(e.target.id!=="nStar")return;NSTAR
   renderBell();openBell();toast(NSTAR?"You'll hear about trips at your starred places":"Starred-place trips are off")});
 $("#npanel").addEventListener("click",e=>{const x=e.target.closest("[data-ndis]"),a=e.target.closest("[data-ndisall]");if(!x&&!a)return;e.preventDefault();e.stopPropagation();
   dismissNotes(x?[x.dataset.ndis]:[...$("#npanel").querySelectorAll("[data-ndis]")].map(b=>b.dataset.ndis))});
-/* Directions: the phone's own map app at the pin (Apple Maps on iPhone and iPad, geo: on Android), Google Maps with the pin's lat,lng everywhere else */
+/* Directions: the phone's own map app at the pin (Apple Maps on iPhone and iPad, geo: on Android), OpenStreetMap directions to the pin's lat,lng everywhere else */
 function dirLink(p,cls){const la=p.ll[0],lo=p.ll[1],ua=navigator.userAgent||"",nm=encodeURIComponent(p.n).replace(/\(/g,"%28").replace(/\)/g,"%29");
   if(/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1))return`<a class="${cls}" href="https://maps.apple.com/?daddr=${la},${lo}&q=${nm}" target="_blank" rel="noopener">Directions</a>`;
   if(/Android/.test(ua))return`<a class="${cls}" href="geo:${la},${lo}?q=${la},${lo}(${nm})">Directions</a>`;
-  return`<a class="${cls}" href="https://www.google.com/maps/dir/?api=1&destination=${la},${lo}" target="_blank" rel="noopener">Directions</a>`}
+  return`<a class="${cls}" href="https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=%3B${la}%2C${lo}" target="_blank" rel="noopener">Directions</a>`}
 /* small map preview: OpenStreetMap tiles around the pin (zoom 15 drawn at half size, so it stays sharp on phones), filled in once the
    box is on screen and its width is known; tapping it opens the full map zoomed to the place */
 const MPINP='<path d="M13 35C13 35 1 21.5 1 13a12 12 0 0 1 24 0c0 8.5-12 22-12 22z" fill="#f2b84b" stroke="#0f1a14" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#0f1a14"/>';
@@ -2814,15 +2814,15 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[d
   if(b.dataset.view){if(b.dataset.view!==VIEW)setView(b.dataset.view);return}
   ev.preventDefault();ev.stopPropagation();openPlanEv(b.dataset.evplan,b.dataset.evd)},true);
 /* Food nearby: hand-picked family-friendly spots from eats.js (checked on their own sites), the nearest few that are
-   open in the chosen month, with a variety of kinds. An optional bo on a pick nudges it up by that many miles (capped at half a mile), so it shows often but never beats a clearly closer spot. Falls back to a map search for family restaurants. */
+   open in the chosen month, with a variety of kinds. An optional bo on a pick nudges it up by that many miles (capped at half a mile), so it shows often but never beats a clearly closer spot. Falls back to an OpenStreetMap restaurant search. */
 const EATS=(window.EATS||[]).filter(e=>e.ll);
 const fdist=mi=>mi<0.25?"steps away":(mi*1.609<9.95?(mi*1.609).toFixed(1):Math.round(mi*1.609))+" km";
-const foodMap=p=>`https://www.google.com/maps/search/family+restaurants/@${p.ll[0]},${p.ll[1]},13z`;
+const foodMap=p=>`https://www.openstreetmap.org/search?query=restaurant#map=14/${p.ll[0]}/${p.ll[1]}`;
 function foodNear(p,n){const mon=(anyDay()?today():parseYmd(F.day)||today()).getMonth()+1,kc={},out=[];
   for(const x of EATS.filter(e=>inSeason(e,mon)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>(a.d-Math.min(a.e.bo||0,.5))-(b.d-Math.min(b.e.bo||0,.5)))){
     if(out.length===n)break;if((kc[x.e.k]||0)>=2)continue;kc[x.e.k]=(kc[x.e.k]||0)+1;out.push(x)}
   return out}
-const eatUrl=e=>e.web?"https://"+e.web:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.n+", "+e.t)}`;
+const eatUrl=e=>e.web?"https://"+e.web:`https://www.openstreetmap.org/?mlat=${e.ll[0]}&mlon=${e.ll[1]}#map=18/${e.ll[0]}/${e.ll[1]}`;
 function foodHTML(p){const l=foodNear(p,4);
   const head=`<div class="nearh"><b>Food nearby</b><a href="${foodMap(p)}" target="_blank" rel="noopener">${l.length?"More on the map":"Search the map"}</a></div>`;
   if(!l.length)return head+`<p class="note" style="margin:2px 0 4px">No picks close by yet.</p>`;
