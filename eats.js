@@ -173,5 +173,8 @@ window.EATS=[
 {n:"Kate's Kones",t:"Andover",ll:[44.63344,-70.75028],k:"ice cream",w:"Seasonal ice cream stand scooping Gifford's",m:undefined,web:"kateskones.com"},
 {n:"Gonneville Farm Ice Cream and Homestyle Cookin",t:"Dayton",ll:[43.54314,-70.52557],k:"family restaurant",w:"Breakfast, lunch and dinner plus ice cream, open daily",m:undefined,web:undefined},
 {n:"Greene Village Bakery",t:"Greene",ll:[44.19104,-70.14167],k:"bakery",w:"Village bakery",m:undefined,web:undefined},
-{n:"Jo's Diner & Pizzeria",t:"Calais",ll:[45.18881,-67.28152],k:"diner",w:"Family-run diner and pizzeria; dine in, take out or delivery",m:undefined,web:undefined}
+{n:"Jo's Diner & Pizzeria",t:"Calais",ll:[45.18881,-67.28152],k:"diner",w:"Family-run diner and pizzeria; dine in, take out or delivery",m:undefined,web:undefined},
+{n:"Kennebec Ice Kreamery",t:"Madison",ll:[44.79991,-69.85018],k:"ice cream",w:"Seasonal soft-serve and ice cream shop, opening in mid-April",m:undefined,web:"facebook.com/profile.php?id=100057188000118"},
+{n:"Frosty Delite",t:"Mexico",ll:[44.55465,-70.53903],k:"ice cream",w:"Seasonal ice cream shop with soft serve",m:undefined,web:"facebook.com/profile.php?id=61559098487260"},
+{n:"Airline Lodge & Snackbar",t:"Beddington",ll:[44.82822,-68.09185],k:"diner",w:"Country-style Downeast diner and lodge on the Airline",m:undefined,web:"airlinesnackbar.com"}
 ];
