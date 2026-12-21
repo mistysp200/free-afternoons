@@ -32,7 +32,7 @@ rep(`Free Afternoons was built by a homeschooling father of twins who wanted a s
 if (!fs.existsSync(path.join(ROOT, "nnj/homeschool.js"))) repRe(/<script src="homeschool\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
 /* the reading column (reading.js) shows only where this region has its own reading.js */
 if (!fs.existsSync(path.join(ROOT, "nnj/reading.js"))) repRe(/<script src="reading\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
-rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · North Jersey</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
+rep(`<title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>`, `<title>North Jersey Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
   `content="${NP} places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta name="theme-color" content="#0f5c3f"`, `<meta name="theme-color" content="#1b2a8a"`);
@@ -121,6 +121,10 @@ rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of North J
 /* ---- region switcher: tap the logo (this page lists every region; the others add North Jersey at launch) ---- */
 rep(switcherHTML("me", ["me", "ab", "nj", "nh"]), switcherHTML("nj", ["me", "ab", "nj", "nh"]));
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
+/* Maine's PNG icon and its WebSite/Organization data are Maine only */
+rep(`<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">\n`, ``);
+repRe(/<script type="application\/ld\+json">[^\n]*<\/script>\n/, "");
+rep(`<link rel="canonical" href="https://freeafternoons.org/">`, `<link rel="canonical" href="https://freeafternoons.org/nnj/">`);
 
 /* ---- check: nothing Maine-specific left ---- */
 {

@@ -76,7 +76,7 @@ rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))
 // About dialog stays, with its own opening paragraph per region
 rep(`Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through Facebook and Yelp to get there.`, `Free Afternoons was made as a gift, a simple way for families to find new places and explore central Alberta with friends, without digging through Facebook and Yelp to get there.`);
 /* privacy.html and terms.html here are this region's own pages (tools/build-legal.js) */
-rep(`<title>Free Afternoons</title>`, `<title>Free Afternoons · Central Alberta</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
+rep(`<title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>`, `<title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
 rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · Central Alberta">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/reddeer/"`);
@@ -173,6 +173,10 @@ rep(switcherHTML("me", MENU), switcherHTML("ab", MENU));
 /* Alberta highways are faster than Maine back roads: about 90 km/h average, 1.2x road detour */
 rep(`const driveMin=mi=>Math.max(3,Math.round(mi*1.25/48*60));`, `const driveMin=mi=>Math.max(3,Math.round(mi*1.2/56*60));`);
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
+/* Maine's PNG icon and its WebSite/Organization data are Maine only */
+rep(`<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">\n`, ``);
+repRe(/<script type="application\/ld\+json">[^\n]*<\/script>\n/, "");
+rep(`<link rel="canonical" href="https://freeafternoons.org/">`, `<link rel="canonical" href="https://freeafternoons.org/reddeer/">`);
 
 /* ---- check: nothing Maine-specific left ---- */
 {

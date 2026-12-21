@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R7M7S3FHuFxAWELFoZ2lE014MrS2gk2Cnlt3ie81Q0Y=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9ExIJRtY0SbY0eSV2TuolWrUTni/XLxV4UyxztqavIc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="ad079f25dd">
-<title>Free Afternoons</title>
+<title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="2300+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<link rel="canonical" href="https://freeafternoons.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">
 <meta property="og:title" content="Free Afternoons">
@@ -19,6 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Free Afternoons: a planner for family adventures across Maine, made for homeschool families. Pick a day and drive time to see 2300+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://freeafternoons.org/#org","name":"Free Afternoons","url":"https://freeafternoons.org/","logo":"https://freeafternoons.org/icon-512.png","sameAs":["https://ko-fi.com/freeafternoons"]},{"@type":"WebSite","@id":"https://freeafternoons.org/#site","name":"Free Afternoons","url":"https://freeafternoons.org/","publisher":{"@id":"https://freeafternoons.org/#org"},"inLanguage":"en"}]}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Free Afternoons">
@@ -4451,7 +4454,7 @@ $("#suggForm").addEventListener("submit",async e=>{e.preventDefault();for(const 
   $("#sgThanksMsg").textContent=r==="sent"?"Your suggestion was sent. It'll be checked against the place's official website before it goes up.":"It's saved in this browser for now. Suggestions will go straight to the organizer once they're switched on.";
   $("#suggForm").hidden=true;$("#sgThanks").hidden=false});
 
-$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a>${window.HSR?` · <a href="homeschool" data-hsopen="start">${esc(window.HSR.title[0]+window.HSR.title.slice(1).toLowerCase())}</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a><span class="kofi"> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></span><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
+$("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.html">Free help for families</a> · <a href="places/">All places</a>${window.HSR?` · <a href="homeschool" data-hsopen="start">${esc(window.HSR.title[0]+window.HSR.title.slice(1).toLowerCase())}</a>`:""} · <a href="#" data-share="1">Share with a friend</a> · <a href="#" data-tour="1">Quick tour</a> · <a href="#" data-langopen="1">🌐 Language</a><span class="kofi"> · <a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></span><span class="inst"> · <a href="#" data-install="1">Add to home screen</a></span>`+
   `<p class="legal">Hours and prices may be out of date: confirm before a group trip. · © ${new Date().getFullYear()} Free Afternoons · Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Member rules</a></p>`;
 /* ---------- Regional reading column ("Know your <region>"), words and sources from reading.js (READ = {title, items}).
    Desktop only (1000px and up), on Places, under the trips panel. Four pieces at a time, one of each kind where the region has
@@ -4531,6 +4534,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     addEventListener("hashchange",fromHash);setTimeout(fromHash);
   }
   if(PAGE){
+  /* the built page carries every tab as plain text (#hsStatic, for search engines and readers without scripts); the tabbed version replaces it on screen */
+  {const st=$("#hsStatic");if(st)st.hidden=true}
   const place=($(".hplace")||{}).textContent||"";
   $(".hero").insertAdjacentHTML("beforebegin",`<main id="hsd" class="hspage" aria-labelledby="hsdT"><p class="hsback"><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to places and events</a></p>
     <div class="hstop"><h1 id="hsdT">${esc(H.title)}</h1><p class="hsi">${esc(H.intro)}</p></div>

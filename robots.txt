@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
+Disallow: /research/
+Disallow: /android/
 
 Sitemap: https://freeafternoons.org/sitemap.xml

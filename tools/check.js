@@ -24,8 +24,15 @@ try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inheri
 catch (e) { fail("stamp-assets failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inherit" }); ok("Homeschool Resources pages built"); }
 catch (e) { fail("build-hspage failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-places.js"], { stdio: "inherit" }); ok("place pages built"); }
+catch (e) { fail("build-places failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-sitemap.js"], { stdio: "inherit" }); ok("sitemap and robots.txt written"); }
 catch (e) { fail("build-sitemap failed (see above)"); }
+/* every sitemap address is a real page (GitHub Pages: a folder serves its index.html, /homeschool serves homeschool.html) and none is noindex */
+{ const urls = [...fs.readFileSync("sitemap.xml", "utf8").matchAll(/<loc>https:\/\/freeafternoons\.org\/([^<]*)<\/loc>/g)].map(m => m[1]), bad = [];
+  for (const u of urls) { const f = u === "" || u.endsWith("/") ? u + "index.html" : /\.\w+$/.test(u) ? u : u + ".html";
+    if (!fs.existsSync(f)) bad.push(u + " (no file)"); else if (/<meta name="robots" content="[^"]*noindex/i.test(fs.readFileSync(f, "utf8"))) bad.push(u + " (noindex)"); }
+  bad.length ? fail(`sitemap: ${bad.length} bad addresses: ${bad.slice(0, 10).join(", ")}`) : ok(`sitemap (${urls.length} addresses, all real pages, none noindex)`); }
 
 /* Place order: a place's id is its position in the list ("p"+index), and saved trips, tips, stars and drive times hang on it.
    tools/place-order.json holds every place's name by position. Appending is fine (the file grows); anything that moves,
