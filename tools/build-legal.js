@@ -54,12 +54,12 @@ function page(r, kind, title, description, body) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'">
 <title>${title} · Free Afternoons${r.dir ? " · " + r.place : ""}</title>
 <meta name="description" content="${description}">${r.noindex ? `\n<meta name="robots" content="noindex">` : ""}
 <link rel="canonical" href="${canon}">
 ${icon}
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 ${r.dir===""?`:root{color-scheme:light dark;--bg:light-dark(#fbf8ee,#0f1a14);--ink:light-dark(#18291f,#e6efe8);--mute:light-dark(#566a5c,#a6b8ac);--line:light-dark(#e2dcc2,#25382d);--soft:light-dark(#f3efdc,#15241b);--sea:light-dark(#0f5c3f,#0b4330);--link:light-dark(#0c7a52,#4fd39a);--gold:#f2b33d}`:r.dir.startsWith("nh")?`:root{color-scheme:light dark;--bg:light-dark(#f8f9f9,#0e1418);--ink:light-dark(#1b2a33,#e8eef2);--mute:light-dark(#566670,#a6b4bd);--line:light-dark(#dfe4e6,#33434d);--soft:light-dark(#eef1f2,#141d23);--sea:light-dark(#34526b,#223646);--link:light-dark(#2f5f84,#a9cbe6);--gold:#e8c46a}`:r.dir.startsWith("nnj")?`:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--sea:light-dark(#1b2a8a,#152068);--link:light-dark(#2438b0,#9db1ff);--gold:#ffc61a}`:`:root{color-scheme:light dark;--bg:light-dark(#ffffff,#100f1b);--ink:light-dark(#1d1b33,#e7e5f3);--mute:light-dark(#5d5a78,#a9a5c4);--line:light-dark(#dedbeb,#29263f);--soft:light-dark(#f4f3fa,#17152a);--sea:light-dark(#7a3b8f,#3d2049);--link:light-dark(#8b3fa3,#cf93de);--gold:#f2b33d}`}
 *{box-sizing:border-box}

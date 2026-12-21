@@ -36,13 +36,13 @@ for (const r of REGIONS) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'sha256-${SHA}'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'sha256-${SHA}'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Free help for families · Free Afternoons${r.dir ? " · " + r.place : ""}</title>
 <meta name="description" content="${esc(desc)}">${hidden ? `\n<meta name="robots" content="noindex">` : ""}
 <link rel="canonical" href="https://freeafternoons.org/${r.dir}help.html">
 <link rel="icon" href="${r.dir ? "icon.png" : "logo.svg"}" type="${r.dir ? "image/png" : "image/svg+xml"}">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>${style}
 [hidden]{display:none!important}
 p{margin:0 0 8px}

@@ -86,7 +86,6 @@ rep(`a planner for family adventures across Maine, made for homeschool families.
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
-repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 /* Alberta: the day cards get a firmer tint, so their text reads over the bright mountains */
 rep(`color-mix(in srgb,var(--sea) 60%,#000) 32%,transparent)`, `color-mix(in srgb,var(--sea) 60%,#000) 46%,transparent)`);

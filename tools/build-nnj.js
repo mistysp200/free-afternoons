@@ -46,7 +46,6 @@ rep(`a planner for family adventures across Maine, made for homeschool families.
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
-repRe(/<link href="https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+Devanagari[^>]*>\n/, "");
 repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 /* North Jersey keeps Maine's light wash and text shadow; no About photo */
 repRe(/<img src="about-maine\.jpg"[^>]*>/, "");

@@ -73,7 +73,7 @@ async function drawImages() {
   if (!code) throw new Error("FCARD-START / FCARD-END not found in index.html");
   const T = { ".html": "text/html", ".js": "text/javascript", ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".png": "image/png", ".woff2": "font/woff2" };
   const render = r => { const [places, free] = counts(r); return `<!DOCTYPE html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>@font-face{font-family:"FA Wordmark";font-style:normal;font-weight:800;src:url(/fonts/fraunces-wordmark.woff2) format("woff2")}
 @font-face{font-family:"FA Wordmark";font-style:italic;font-weight:700;src:url(/fonts/fraunces-wordmark-italic.woff2) format("woff2")}</style></head><body><script>
 ${code[1]}
