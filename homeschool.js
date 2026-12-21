@@ -52,7 +52,7 @@ window.HSR = {
 
   /* The law */
   lawLead: "Maine's homeschool rules fit on one page. Here they are, in order.",
-  steps: ["File a notice", "Teach 175 days", "Send an assessment by Sept 1"],
+  steps: ["File a notice", "Teach 175 days", "Send an assessment by Sept 1 (from year two)"],
   law: [
     { h: "Who", p: ["Children from age 6 until their 17th birthday. A child who turns 17, graduates early, or attends college full time with the commissioner's approval is no longer covered."], s: ["A"] },
     { h: "Your first notice", ul: [
