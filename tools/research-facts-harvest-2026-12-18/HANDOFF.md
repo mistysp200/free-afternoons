@@ -43,3 +43,5 @@ Main now has tools/add-facts.js, which reads these harvest files as they are (`n
 - Coastal Children's Museum (Maine): its own site says it is temporarily closed (seen Dec 19). Check its listing status.
 - Essex Park (North Jersey): the researcher tied the arena to the park only through the township page. Check that link before applying.
 - Sandy Point (Alberta): its facts come from a local newspaper (Rimbey Review), not an official page. Under the own-official-pages rule, check or drop them.
+- William J. Bagnall Wilderness Park (Alberta): its Skunk Hollow facts come from a local history blog, not an official page. Check or drop.
+- Jean Statham place (Alberta): its facts come from the Mountain View Albertan newspaper, not an official page. Check or drop.
