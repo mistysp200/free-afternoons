@@ -6,8 +6,8 @@ Drafted Dec 20, 2026. Paste into Play Console. Facts checked against the live si
 
 **App name** (30 max): `Free Afternoons`
 
-**Short description** (80 max, 63 used):
-`Find family adventures and homeschool field trips across Maine.`
+**Short description** (80 max, 68 used):
+`Family adventures in Maine, New Hampshire, North Jersey and Alberta.`
 
 (Play's metadata policy frowns on promotional words like "free" in the title and short description. "Free Afternoons" is the brand name, so it should pass. If a reviewer objects, say it is the site's name, freeafternoons.org.)
 
