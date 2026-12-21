@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GVe5ZixU6JvwbZ9hI7ptY6JVLClQjZkieyRZn63Sw1k=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Z1WlrILnuFexeXsTxgQQNqxNm7ScgD1XDLmoBjOe0Bs=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="07a3847a4e">
 <title>Homeschooling in New Hampshire: Law, Groups &amp; Resources · Free Afternoons</title>
@@ -1068,6 +1068,15 @@ body.giftopen{overflow:hidden}
 .hscard dl{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:3px 10px;margin:6px 0;font-size:15px}.hscard dt{color:var(--mute);font-weight:600}.hscard dd{margin:0;overflow-wrap:anywhere}
 .hscard .sub{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
 .hscard .web{font-size:14.5px}
+/* the page's town picker: the planner's own location box, moved here while the Groups or Resources tab is open */
+.hsloc{margin:0 0 12px}.hsloc .from{margin:0;max-width:none;justify-content:flex-start}
+.hsloc #fromIn{background:var(--card);border:1px solid var(--line);color:var(--ink);min-height:44px;padding-left:42px;border-radius:999px}
+.hsloc #fromIn::placeholder{color:var(--mute)}.hsloc #fromIn:focus{background:var(--card);outline:2px solid var(--sea2,var(--sea))}
+.hsloc .floc{position:absolute;left:14px;top:50%;transform:translateY(-50%);z-index:1;color:var(--sea2,var(--sea))}
+.hsloc .geo,.hsloc .fclr{background:var(--card);border-color:var(--line);color:var(--ink)}.hsloc .geo{height:44px;width:44px;border-radius:999px}
+.hsloc #fromList{left:0;transform:none}
+#hsp .hsprog{list-style:none;margin:0 0 8px;padding:0}.hsprog li{padding:8px 0;border-top:1px solid var(--line)}.hsprog li>small{display:block;color:var(--mute);font-size:13.5px}
+.hsprog li>span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px}
 .hschips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.hschips .chip{min-height:34px;padding:5px 11px;font-size:13.5px}
 .hscount{color:var(--mute);font-size:14px;margin:4px 0 10px}
 .hsev{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:2px 10px;align-items:start;padding:8px 0;border-top:1px solid var(--line)}
@@ -4292,14 +4301,14 @@ function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<l
 function closeFrom(){$("#fromList").hidden=true;$("#fromIn").setAttribute("aria-expanded","false");$("#fromIn").value=HOME.label;syncClr()}
 /* the × inside the box shows while it holds text; clearing (× or emptying the box and leaving it) means no starting location, remembered */
 function syncClr(){$("#fromClr").hidden=!$("#fromIn").value.trim()}
-function clearHome(){const was=!HOME.unset;HOME={...HOMEU};store.set("fa.home.v2",HOME);$("#fromIn").value="";closeFrom();loadDrive();render();loadWx();if(was)toast("Starting location cleared")}
+function clearHome(){const was=!HOME.unset;HOME={...HOMEU};store.set("fa.home.v2",HOME);$("#fromIn").value="";closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));if(was)toast("Starting location cleared")}
 /* road drive times: one small file per town, made by tools/build-drive.js from OpenStreetMap roads.
    Until it loads, and for any place it does not cover yet, the straight-line estimate stands in. */
 function loadDrive(){if(HOME.unset){DROW=null;DTOWN=-1;return}let bi=-1,bd=1e9;
   MT.forEach((t,i)=>{const d=(t[2]-HOME.ll[0])**2+((t[3]-HOME.ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}});
   if(bi<0||bi===DTOWN)return;DTOWN=bi;DROW=null;
-  getJSON(drvURL(bi)).then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render()}}).catch(()=>{})}
-function pickFrom(o){HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();toast("Drive times now from "+HOME.label)}
+  getJSON(drvURL(bi)).then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render();document.dispatchEvent(new Event("fa-home"))}}).catch(()=>{})}
+function pickFrom(o){HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));toast("Drive times now from "+HOME.label)}
 $("#fromIn").value=HOME.label;syncClr();
 $("#fromClr").addEventListener("mousedown",e=>e.preventDefault());
 $("#fromClr").addEventListener("click",()=>{clearHome();$("#fromIn").blur()});
@@ -4545,12 +4554,19 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   const byTown=H.areas.some(a=>Array.isArray(a[1])),ctyOf=t=>{if(byTown)return t;const r=MT.find(x=>x[0]===t);return r?r[1]:""},
     areaOf=c=>(H.areas.find(a=>Array.isArray(a[1])?a[1].includes(c):a[1].split(" ").includes(c))||[""])[0];
   function groups(){const m=new Map();PLACES.forEach(p=>{const g=p.gp;if(!g||g.u&&T>g.u||p.fl.includes("hsrecheck"))return;const n=g.n||p.n;if(!m.has(n))m.set(n,[]);m.get(n).push(p)});
-    return[...m].map(([n,ps])=>{const cs=[...new Set(ps.map(p=>ctyOf(p.t)).filter(Boolean))];return{n,ps,g:ps[0].gp,cs,areas:[...new Set(cs.map(areaOf))],min:Math.min(...ps.map(p=>p.min??1e9))}})}
+    return[...m].map(([n,ps])=>{const cs=[...new Set(ps.map(p=>ctyOf(p.t)).filter(Boolean))];return{n,ps,g:ps[0].gp,cs,areas:[...new Set(cs.map(areaOf))],min:Math.min(...ps.map(p=>p.min??1e9)),mi:Math.min(...ps.map(p=>p.mi??1e9))}})}
+  const away=mi=>mi<1?"under 1 mi away":Math.round(mi)+" mi away";
+  /* the planner's location box (same node, so same saved location and same handlers) is parked in the hero; a tab that wants it borrows it */
+  const FROM=$(".from"),FHOME={p:FROM.parentNode,n:FROM.nextSibling},slot=()=>`<div class="hsloc" id="hsloc"></div>`;
+  const parkFrom=()=>{if(FROM.parentNode!==FHOME.p)FHOME.p.insertBefore(FROM,FHOME.n)},lendFrom=()=>{const s=$("#hsloc");if(s)s.appendChild(FROM)};
+  /* places on the site that run ${HW} programs (flag hsprog), nearest first once a starting location is set */
+  const progs=()=>{const l=PLACES.filter(p=>p.fl.includes("hsprog")&&!p.gone&&!p.same&&p.min!=null&&Number.isFinite(p.min)).sort((a,b)=>a.min-b.min||a.n.localeCompare(b.n)).slice(0,8);
+    return`<h3>${HW[0].toUpperCase()+HW.slice(1)} programs near you</h3>${slot()}`+(HOME.unset?"":`<ul class="hsprog">${l.map(p=>{const one=String(p.hsp||"").split(/(?<=[.!?])\s/)[0];return`<li><b>${btn(p)}</b> <small>${esc(p.t)} · ${fmtMin(p.min)} · ${away(p.mi)}</small>${one?`<span>${lk(one,p.id)}</span>`:""}</li>`}).join("")}</ul>`)};
   const row=(k,v)=>v?`<dt>${k}</dt><dd>${fmt(v)}</dd>`:"";
   const facts=p=>{const g=p.gp;return row("Meets",g.me||p.hs)+row("Ages",g.ag)+row("Cost",g.ct||p.ct)};
   const web=(g,p)=>{const w=g.w||p.web;return w?`<p class="web"><a href="https://${esc(w.replace(/^https?:\/\//,""))}" target="_blank" rel="noopener">${/facebook\.com/.test(w)?"Facebook page":"Website"}</a></p>`:""};
   function gcard(x){const{g,ps}=x,one=ps.length===1,p=ps[0],kind=g.k?(H.kname&&H.kname[g.k])||g.k[0].toUpperCase()+g.k.slice(1):"";
-    const town=one?(g.t||p.t):[...new Set(ps.map(q=>q.gp.t||q.t))].join(", "),far=HOME.unset||x.min>=1e9?"":` · ${fmtMin(x.min)}`;
+    const town=one?(g.t||p.t):[...new Set(ps.map(q=>q.gp.t||q.t))].join(", "),far=HOME.unset||x.min>=1e9?"":` · ${fmtMin(x.min)} · ${away(x.mi)}`;
     return`<article class="hscard"><h4>${one?btn(p,x.n):esc(x.n)}</h4><p class="meta">${esc([kind,town+(x.cs.length&&!byTown?` (${x.cs.join(" / ")} County)`:"")].filter(Boolean).join(" · "))}${far}</p>`
       +(one?`<dl>${facts(p)}${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`:ps.map(q=>`<div class="sub"><b>${btn(q)}</b><dl>${facts(q)}</dl></div>`).join("")+`<dl>${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`)
       +web(g,p)+`</article>`}
@@ -4567,14 +4583,14 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     groups:()=>{const all=groups(),A=H.areas.map(a=>a[0]).filter(a=>all.some(x=>x.areas.includes(a))),K=Object.keys(H.kinds).filter(k=>all.some(x=>x.g.k===k));
       const l=all.filter(x=>(!G.area||x.areas.includes(G.area))&&(!G.kind||x.g.k===G.kind)).sort((a,b)=>HOME.unset?a.n.localeCompare(b.n):a.min-b.min||a.n.localeCompare(b.n));
       const fb=PLACES.find(p=>p.n===H.fbPlace),M=meet();
-      return`<p class="lead">${fmt(H.groupsLead)}</p>${M.ev(3,"Meet other families")}<div class="hschips" role="group" aria-label="Area">${chip("area","","All areas",!G.area)}${A.map(a=>chip("area",a,a,G.area===a)).join("")}</div>`
+      return`${slot()}<p class="lead">${fmt(H.groupsLead)}</p>${M.ev(3,"Meet other families")}${M.ev(1)?`<p><button type="button" class="link" data-hsgo="events">See all ${HW} events</button></p>`:""}<div class="hschips" role="group" aria-label="Area">${chip("area","","All areas",!G.area)}${A.map(a=>chip("area",a,a,G.area===a)).join("")}</div>`
         +`<div class="hschips" role="group" aria-label="Kind of group">${chip("kind","","All kinds",!G.kind)}${K.map(k=>chip("kind",k,H.kinds[k],G.kind===k)).join("")}</div>`
         +`<p class="hscount" aria-live="polite">${l.length} ${l.length===1?"group":"groups"}${HOME.unset?", A to Z":`, nearest to ${esc(HOME.label)} first`}</p>`+l.map(gcard).join("")+M.libs("hs-groups-meetups")
         +`<p>${fmt(H.groupsEnd)}</p>${fb?`<article class="hscard"><h4>${btn(fb)}</h4>${fb.ed?`<p>${lk(fb.ed,fb.id)}</p>`:""}</article>`:""}`
         +`<p>Know a group that should be here? <button type="button" class="link" data-hssugg="1">Suggest a ${HW} group</button></p>`},
     resources:()=>{const n=PLACES.filter(p=>p.fl.includes("hsprog")).length,M=meet();
       return`<p class="lead">${fmt(H.resLead)}</p><h3>On Free Afternoons</h3><div class="hsgo"><button type="button" class="btn pri" data-hsgo="places">See ${n} places with ${HW} programs</button><button type="button" class="btn" data-hsgo="events">See ${HW} events</button></div>`
-        +M.ev(6)+M.libs("hs-resources-meetups")
+        +progs()+M.ev(6)+M.libs("hs-resources-meetups")
         +H.res.map((r,i)=>`<h3 id="hs-resources-${i+1}">${esc(r.h)}</h3><dl class="hsrl">${r.items.map(([b,t,s])=>`<dt>${fmt(b)}</dt><dd>${fmt(t)}${src(s)}</dd>`).join("")}</dl>`).join("")}};
   /* dated meetups, shared by Groups and Resources: the region's events (within H.nearMi of its center when no town is set, within 90 minutes of a chosen town) and library programs */
   const meet=()=>{const hm=nowHM(),near=p=>HOME.unset?!H.nearMi||miles(HOMEU.ll,p.ll)<=H.nearMi:!(p.min>90);
@@ -4589,8 +4605,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   /* drive minutes are worked out by render() on the planner; this page never runs it, so do the same here */
   const hsMins=()=>{if(HOME.unset||!HOME.ll)return;PLACES.forEach(p=>{if(!p.ll)return;const mi=miles(HOME.ll,p.ll),j=+p.id.slice(1),m=DROW?DROW.m[j]:null;p.mi=mi;p.min=m!=null?Math.max(3,m):driveMin(mi)})};
   function show(t,focus,keep){hsMins();if(!V[t])t="start";TAB=t;dl.querySelectorAll("[data-hstab]").forEach(b=>{const on=b.dataset.hstab===t;b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1});
-    pn.setAttribute("aria-labelledby","hst-"+t);pn.innerHTML=V[t]()+`<p class="hsfoot">${fmt(H.foot)}</p><p class="hsbk"><a class="btn" href="./">Back to places and events</a></p>`;
-    hash(t);
+    pn.setAttribute("aria-labelledby","hst-"+t);parkFrom();pn.innerHTML=V[t]()+`<p class="hsfoot">${fmt(H.foot)}</p><p class="hsbk"><a class="btn" href="./">Back to places and events</a></p>`;
+    lendFrom();hash(t);
     /* on narrow phones the tab row scrolls sideways: bring the chosen tab fully into view */
     {const row=dl.querySelector(".hstabs"),b=$("#hst-"+t);if(row&&b){const l=b.offsetLeft-row.offsetLeft,r=l+b.offsetWidth;if(l<row.scrollLeft)row.scrollLeft=l-8;else if(r>row.scrollLeft+row.clientWidth)row.scrollLeft=r-row.clientWidth+8}}
     if(!keep){const y=pn.getBoundingClientRect().top+scrollY-(($(".top")||{}).offsetHeight||56)-dl.querySelector(".hstabs").offsetHeight-8;if(scrollY>y)scrollTo(0,Math.max(0,y))}
@@ -4613,6 +4629,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   document.addEventListener("click",e=>{const b=e.target.closest("#pmini [data-pmfull]");if(b){e.preventDefault();e.stopPropagation();location.href="./#go="+b.dataset.pmfull}},true);
   const fromHash=()=>{const m=location.hash.match(/^#(?:homeschool=)?(start|law|advice|groups|resources)(?::([\w-]+))?$/);if(!m)return show("start",false,true);if(m[2])goTo(m[1],m[2]);else show(m[1],false,true)};
   addEventListener("hashchange",fromHash);fromHash();
+  /* a new starting location (picked, cleared, or its drive times arriving): redraw the open tab in place, unless the list is still open */
+  document.addEventListener("fa-home",()=>{if((TAB==="groups"||TAB==="resources")&&$("#fromList").hidden){const y=scrollY;show(TAB,false,true);scrollTo(0,y)}});
   }
 }}
 /* keep the filter panel's top bar just under the sticky header, whatever its height */
