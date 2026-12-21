@@ -27,10 +27,10 @@ For places researched earlier, `me-generic-left.json` and `nj-generic-left.json`
 ## Applying with tools/add-facts.js
 Main now has tools/add-facts.js, which reads these harvest files as they are (`node tools/add-facts.js . tools/research-facts-harvest-2026-12-18/me-facts.json --dry`, then without --dry, then `node tools/check.js`). It skips keep entries, refuses repeats across all three sites, and lists places whose live dy changed since research for a hand merge.
 
-## Status (Dec 19, 8:45 PM)
+## Status (Dec 21, 3:10 AM)
 - Maine: done. 1,513 places have new facts (1,449 replace, 64 add), 5,439 facts.
 - North Jersey: done. 339 places have new facts (304 replace, 35 add), 1,255 facts.
-- Alberta: batches 1-6 run. Places cut off by the cap are in queue/ab-requeue.json; batches 7-24 still to run (queue/ab-07..24.json). Canadian spelling.
+- Alberta: batches 1-20 run; places cut off by the cap are in queue/ab-requeue.json; batches 21-24 still to run (queue/ab-21..24.json). Canadian spelling. From batch 3 on, places with nothing of their own are action "clear".
 
 ## Resuming (a cloud research session)
 1. Read RESEARCH-BRIEF.md (the researcher brief) and tools/did-you-know.md.
