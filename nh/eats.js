@@ -67,5 +67,7 @@ window.EATS=[
 {n:"SuperScoops",t:"Henniker",ll:[43.17974,-71.82016],k:"ice cream",w:"Ice cream made on site, with soft serve and dairy-free flavors",m:"4-11",web:"superscoops.com"},
 {n:"1840 Restaurant",t:"Pittsburg",ll:[45.05186,-71.38604],k:"american",w:"Homemade pizza, pasta, soups and burgers, with a wood-fired pizza oven",m:"all",web:"1840nh.com"},
 {n:"Alton Village Pizza",t:"Alton",ll:[43.45669,-71.2213],k:"pizza",w:"Locally owned pizza shop for eating in or takeout",m:"all",web:"altonvillagepizza.com"},
-{n:"Lucky's Coffee Garage",t:"Lebanon",ll:[43.6432,-72.25083],k:"cafe",w:"Cafe in a restored garage, with indoor seating and outdoor tables in season",m:"all",web:"luckyscoffeegarage.com"}
+{n:"Lucky's Coffee Garage",t:"Lebanon",ll:[43.6432,-72.25083],k:"cafe",w:"Cafe in a restored garage, with indoor seating and outdoor tables in season",m:"all",web:"luckyscoffeegarage.com"},
+{n:"The Refinery",t:"Andover",ll:[43.43133,-71.86496],k:"american",w:"Restaurant and market with indoor dining and takeout, lunch and dinner Wednesday through Saturday",m:"all",web:"refinerynh.com"},
+{n:"Stella's Italian Kitchen",t:"Lyme",ll:[43.81134,-72.15811],k:"italian",w:"Family-style Italian kitchen and market, open Wednesday through Saturday",m:"all",web:"stellaslyme.com"}
 ];
