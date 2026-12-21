@@ -6,6 +6,7 @@
    node tools/events-scan.js                  scan Maine feeds, next 90 days
    node tools/events-scan.js reddeer          scan Alberta feeds
    node tools/events-scan.js nnj              scan North Jersey feeds
+   node tools/events-scan.js nh               scan New Hampshire feeds
    A feed with "floating": true reads iCal times that end in Z as local time (for calendars that label local times as UTC).
    node tools/events-scan.js --days 45        change the window
    node tools/events-scan.js --all            also show events we already have
@@ -265,8 +266,8 @@ async function probe(sites) {
 }
 
 (async () => {
-  if (flag('--probe')) { const list = val('--file') ? fs.readFileSync(val('--file'), 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : args.filter(a => !a.startsWith('--') && a !== 'reddeer' && a !== 'nnj'); return probe(list); }
-  const region = args.includes('reddeer') ? 'reddeer' : args.includes('nnj') ? 'nnj' : 'maine';
+  if (flag('--probe')) { const list = val('--file') ? fs.readFileSync(val('--file'), 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : args.filter(a => !a.startsWith('--') && a !== 'reddeer' && a !== 'nnj' && a !== 'nh'); return probe(list); }
+  const region = args.includes('reddeer') ? 'reddeer' : args.includes('nnj') ? 'nnj' : args.includes('nh') ? 'nh' : 'maine';
   const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, 'event-feeds.json'), 'utf8'))[region];
   const evFile = region === 'maine' ? 'events.js' : region + '/events.js';
   const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, evFile), 'utf8'), ctx);

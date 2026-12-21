@@ -1248,4 +1248,225 @@
       }
     ]
   }
+,"nh":{
+ "tz": "America/New_York",
+ "feeds": [
+  {
+   "at": "Remick Country Doctor Museum & Farm",
+   "type": "ical",
+   "url": "https://www.remickmuseum.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Strawbery Banke Museum",
+   "type": "squarespace",
+   "url": "https://strawberybanke.org/events-collection",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Squam Lakes Natural Science Center",
+   "type": "ical",
+   "url": "https://nhnature.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Children's Museum of New Hampshire",
+   "type": "ical",
+   "url": "https://childrens-museum.org/calendars/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Enfield Shaker Museum",
+   "type": "ical",
+   "url": "https://shakermuseum.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Woodman Museum",
+   "type": "ical",
+   "url": "https://woodmanmuseum.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Mt. Kearsarge Indian Museum",
+   "type": "squarespace",
+   "url": "https://indianmuseum.org/calendar",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Jackson Ski Touring Center",
+   "type": "tribe",
+   "url": "https://jacksonxc.org",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Meredith Public Library",
+   "type": "ical",
+   "url": "https://meredithlibrary.libcal.com/ical_subscribe.php?src=p&cid=19820",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Durham Public Library",
+   "type": "ical",
+   "url": "https://durhampubliclibrary.libcal.com/ical_subscribe.php?src=p&cid=21258",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Hollis Social Library",
+   "type": "ical",
+   "url": "https://hollislibrary.libcal.com/ical_subscribe.php?src=p&cid=8282",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Manchester City Library",
+   "type": "ical",
+   "url": "https://manchester-lib-nh.libcal.com/ical_subscribe.php?src=p&cid=20941",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Pelham Public Library",
+   "type": "ical",
+   "url": "https://pelhampubliclibrary.libcal.com/ical_subscribe.php?src=p&cid=16942",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Howe Library",
+   "type": "ical",
+   "url": "https://thehowe.libcal.com/ical_subscribe.php?src=p&cid=16063",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Portsmouth Public Library",
+   "type": "ical",
+   "url": "https://portsmouthpl.librarycalendar.com/events/feed/ical",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Taylor Library",
+   "type": "tribe",
+   "url": "https://taylorlibrary.org",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Gilford Public Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/7bupvt466j8f59oou7j8dbijmc%40group.calendar.google.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Hopkinton Town Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/hopkintoncalendar%40gmail.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Littleton Public Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/ijatot5abfn8bo7ecq9p8063lg%40group.calendar.google.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Cook Memorial Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/tamworthlibrary.org_oeo6b76278q7u746rphg9qcon8%40group.calendar.google.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Frost Free Library",
+   "type": "ical",
+   "url": "https://frostfree.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Tracy Memorial Library",
+   "type": "ical",
+   "url": "https://tracylibrary.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Canaan Town Library",
+   "type": "ical",
+   "url": "https://www.canaanlibrary.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Newbury Public Library",
+   "type": "ical",
+   "url": "https://newburynhlibrary.net/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Bethlehem Public Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/c_c1583880f0572e17fc25a84d89ac63dca4b93a2bc626b5f043b138a22e6c10f4%40group.calendar.google.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Holderness Free Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/cd51a75ca55742839e2f2e391ce14854f50e6e8417d71b9f970408d5af5ec5c8%40group.calendar.google.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Wilton Public & Gregg Free Library",
+   "type": "jsonld",
+   "url": "https://wiltonlibrarynh.org/library-calendar",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Dunbar Free Library",
+   "type": "jsonld",
+   "url": "https://dunbarlibrary.org/events",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Lincoln Public Library",
+   "type": "jsonld",
+   "url": "https://lincoln.lib.nh.us",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Paul Memorial Library",
+   "type": "ical",
+   "url": "https://newfieldslibrary.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Blaisdell Memorial Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/6r8q0ad824hqn657s8qc2kvl84%40group.calendar.google.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Langdon Public Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/info%40langdonlibrary.org/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Philbrick-James Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/musc2ka1r9ngh2m5quqfdcdbfc%40group.calendar.google.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Rollinsford Public Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/rollinsfordlibrary03869%40gmail.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Seabrook Library",
+   "type": "ical",
+   "url": "https://sealib.org/events/?ical=1",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  },
+  {
+   "at": "Chamberlin Free Public Library",
+   "type": "ical",
+   "url": "https://calendar.google.com/calendar/ical/cfpl.calendar%40gmail.com/public/basic.ics",
+   "skip": "\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"
+  }
+ ]
+}
 }
