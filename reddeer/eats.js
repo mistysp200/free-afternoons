@@ -77,5 +77,22 @@ window.EATS=[
 {n:"Lee's Family Restaurant",t:"Calmar",ll:[53.2648,-113.80259],k:"family restaurant",w:"Chinese and Western food, served in town since 1996",m:"all",web:"facebook.com/profile.php?id=100057435138268"},
 {n:"The White Bull Cafe",t:"Drayton Valley",ll:[53.22277,-114.97766],k:"diner",w:"1950s-style diner serving breakfast, lunch and daily specials since 1956",m:"all",web:"thewhitebullcafe.com"},
 {n:"Prairie Whistle Food Co.",t:"Didsbury",ll:[51.66223,-114.13391],k:"family restaurant",w:"Approachable flavours with something familiar for everyone",m:"all",web:"prairiewhistlefoodco.ca"},
-{n:"York Restaurant",t:"Hanna",ll:[51.64362,-111.92819],k:"family restaurant",w:"Freshly made Chinese, Filipino and Western food",m:"all",web:"facebook.com/profile.php?id=61557893970795"}
+{n:"York Restaurant",t:"Hanna",ll:[51.64362,-111.92819],k:"family restaurant",w:"Freshly made Chinese, Filipino and Western food",m:"all",web:"facebook.com/profile.php?id=61557893970795"},
+{n:"Roger's Restaurant",t:"Rimbey",ll:[52.63937,-114.23401],k:"family restaurant",w:"Longtime local restaurant open every day, late morning to evening",m:"all",web:"rogersrestaurant.ca"},
+{n:"Thorsby Family Restaurant",t:"Thorsby",ll:[53.22633,-114.05034],k:"family restaurant",w:"Breakfast until noon, burgers, pizza, and a kids' menu; closed Sundays",m:"all",web:"thorsbyfamilyrestaurant.com"},
+{n:"Evelyn's Memory Lane Diner",t:"High River",ll:[50.57953,-113.87324],k:"diner",w:"Homestyle lunches, scratch-baked pies, and ice cream made in house",m:"all",web:"mlcafe.ca"},
+{n:"PhoXpress",t:"Edmonton",ll:[53.49287,-113.66468],k:"family restaurant",w:"Vietnamese pho, rolls, and rice bowls, open for lunch and supper daily",m:"all",web:"phoxpress.ca"},
+{n:"Caribou Cafe",t:"Kananaskis Village",ll:[50.91408,-115.12874],k:"café",w:"Seasonal ranch cafe with a wood fireplace and a gift shop",m:"5-9",web:"boundaryranch.com/about/restaurant-gift-shop/"},
+{n:"High Seas Coffee",t:"Linden",ll:[51.5905,-113.48419],k:"café",w:"Breakfast, lunch, pastries, house-roasted coffee and seasonal soft serve custard",m:"all",web:"highseascoffee.co"},
+{n:"The Roadside Grill",t:"Bassano",ll:[50.79274,-112.45023],k:"family restaurant",w:"Homestyle meals with Alberta beef, plus Friday fish and chips",m:"all",web:"theroadsidegrillbassano.ca"},
+{n:"Bashaw Eats",t:"Bashaw",ll:[52.58161,-112.974],k:"family restaurant",w:"Family restaurant serving locally sourced food, dine in or take out",m:"all",web:"bashaweats.ca"},
+{n:"Foxhole Canteen",t:"Morinville",ll:[53.80181,-113.65221],k:"café",w:"Coffee shop and bakery with cinnamon buns",m:"all",web:"foxholecanteen.ca"},
+{n:"Pie Shoppe & Eatery at Rosebud Country Inn",t:"Rosebud",ll:[51.30028,-112.94934],k:"café",w:"Fresh sandwiches, homemade soup and pie",web:"rosebudcountryinn.com/eatery"},
+{n:"The Wooden Shoe",t:"Gull Lake",ll:[52.46141,-113.94221],k:"family restaurant",w:"Restaurant, pies, 16 ice cream flavours and Dutch imports",m:"all",web:"woodenshoegulllake.ca"},
+{n:"Stella's Coffee Co.",t:"Killam",ll:[52.79087,-111.8556],k:"café",w:"Coffee and home baking, dine in or take out",m:"all",web:"facebook.com/profile.php?id=61567135828149"},
+{n:"The Wooden Spoon",t:"Sedgewick",ll:[52.77369,-111.69397],k:"café",w:"Daily lunch specials and soup, dine in or take out",m:"all",web:"thewoodenspoonsedge.com"},
+{n:"Beefsteak Restaurant and Bar",t:"Beiseker",ll:[51.38023,-113.52997],k:"family restaurant",w:"Homemade soups, daily lunch specials and burgers",m:"all",web:"beefsteakrestaurant.weebly.com"},
+{n:"PaSu Farm",t:"Carstairs",ll:[51.51055,-114.21401],k:"family restaurant",w:"Sit-down lunch and tea on a working farm; reservations needed",m:"all",web:"pasu.com"},
+{n:"Waters Edge Pub & Cafe",t:"Priddis",ll:[50.88466,-114.32692],k:"café",w:"Daytime café Wednesday to Sunday, with a pub in the evening",m:"all",web:"watersedgepub.ca"},
+{n:"Laggan's Mountain Bakery",t:"Lake Louise",ll:[51.42452,-116.17731],k:"bakery",w:"Fresh bread, sandwiches and treats to take along",m:"all",web:"facebook.com/lllaggans"}
 ];
