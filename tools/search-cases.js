@@ -141,7 +141,7 @@ module.exports = {
     ["liberry", 0, ["Red Deer Public Library – Downtown Branch"], 3],
     ["pick your own", 0, ["The Jungle Farm", "Bowden SunMaze"], 8],
     ["u-pick", 0, ["The Jungle Farm"], 2],
-    ["berries", 0, ["The Jungle Farm"], 4],
+    ["berries", 0, ["The Jungle Farm"], 6],
     ["pumpkin patch", 0, ["The Jungle Farm"], 2],
     ["museum", 0, ["Red Deer Museum + Art Gallery (MAG)", "Sunnybrook Farm Museum"], 3],
     ["musuem", 0, ["Red Deer Museum + Art Gallery (MAG)"], 3],
