@@ -69,6 +69,38 @@
   "batch": "ab-01"
  },
  {
+  "i": 3,
+  "n": "Wild in the Woods (Kerry Wood Nature Centre)",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "A lost wolf howls, and when the pack answers, it howls back deeply so they can find it.",
+    "https://nationalzoo.si.edu/animals/gray-wolf"
+   ]
+  ],
+  "facts": [],
+  "note": "program page has no story of its own; centre and sanctuary facts already used on Kerry Wood Nature Centre and Gaetz Lakes listings; current fact is about wolves",
+  "batch": "ab-22"
+ },
+ {
+  "i": 4,
+  "n": "Kerry Wood Nature Preschool",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "People blink about every three seconds, and each blink lasts well under half a second.",
+    "https://faculty.washington.edu/chudler/facts.html"
+   ]
+  ],
+  "facts": [],
+  "note": "preschool page has no history; centre facts already on Kerry Wood Nature Centre listing; current fact is about blinking",
+  "batch": "ab-22"
+ },
+ {
   "i": 5,
   "n": "Gaetz Lakes Sanctuary",
   "t": "Red Deer",
@@ -250,6 +282,17 @@
   "batch": "ab-r6"
  },
  {
+  "i": 11,
+  "n": "Great Chief Park & Kiwanis ski trails",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Setters Place Ice Oval (Great Chief Park)), no card or fact of its own",
+  "batch": "ab-23"
+ },
+ {
   "i": 12,
   "n": "Heritage Ranch",
   "t": "Red Deer",
@@ -362,6 +405,17 @@
   "batch": "ab-03"
  },
  {
+  "i": 16,
+  "n": "Three Mile Bend Recreation Area",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Bower Ponds), no card or fact of its own",
+  "batch": "ab-23"
+ },
+ {
   "i": 18,
   "n": "Maskepetoon Park",
   "t": "Red Deer",
@@ -472,6 +526,17 @@
   ],
   "note": "society about-us and home pages",
   "batch": "ab-01"
+ },
+ {
+  "i": 23,
+  "n": "Red Deer Archives",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Red Deer Museum + Art Gallery (MAG)), no card or fact of its own",
+  "batch": "ab-23"
  },
  {
   "i": 24,
@@ -631,6 +696,22 @@
   "batch": "ab-10"
  },
  {
+  "i": 29,
+  "n": "Homeschool Sports Sampler (Collicutt Centre)",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "The Edmonton Grads, a women's basketball team, won 502 of their 522 official games.",
+    "https://www.albertasportshallmembers.ca/profiles/506"
+   ]
+  ],
+  "facts": [],
+  "note": "a class; Collicutt Centre facts already on the Collicutt listings; current Edmonton Grads fact is not about this place",
+  "batch": "ab-22"
+ },
+ {
   "i": 30,
   "n": "G.H. Dawe Community Centre",
   "t": "Red Deer",
@@ -658,6 +739,22 @@
   ],
   "note": "City of Red Deer facility page and 2023 release; Alberta Sports Hall of Fame profile of Don Moore. Namesake G.H. Dawe not found on an official page.",
   "batch": "ab-07"
+ },
+ {
+  "i": 31,
+  "n": "Homeschool Phys Ed (G.H. Dawe)",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "The Edmonton Grads women's team once won 147 basketball games in a row.",
+    "https://www.albertasportshallmembers.ca/profiles/506"
+   ]
+  ],
+  "facts": [],
+  "note": "a class; G.H. Dawe facts already on the Dawe listing; current Edmonton Grads fact is not about this place",
+  "batch": "ab-22"
  },
  {
   "i": 32,
@@ -788,6 +885,17 @@
   "batch": "ab-14"
  },
  {
+  "i": 38,
+  "n": "Kin Kanyon spray fountain",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Rotary Picnic Park), no card or fact of its own",
+  "batch": "ab-23"
+ },
+ {
   "i": 39,
   "n": "Rotary Picnic Park",
   "t": "Red Deer",
@@ -802,6 +910,50 @@
   "facts": [],
   "note": "none: city page has no history; one search found nothing on the park itself",
   "batch": "ab-14"
+ },
+ {
+  "i": 40,
+  "n": "Culture Services Centre art & theatre classes",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A Greek philosopher was already noting sleep talkers about 2,500 years ago.",
+    "https://kids.frontiersin.org/articles/10.3389/frym.2014.00009"
+   ]
+  ],
+  "facts": [
+   [
+    "The Culture Services Centre started life as Red Deer’s Intermediate School, built for grades seven to nine and officially opened on November 27, 1940.",
+    "https://www.reddeeradvocate.com/opinion/michael-dawe-historic-school-remains-at-heart-of-red-deer-life-6774158"
+   ],
+   [
+    "The old school cost $50,000 to build. To win backing during the Second World War, the school board made sure the plans included a gymnasium.",
+    "https://www.reddeeradvocate.com/opinion/michael-dawe-historic-school-remains-at-heart-of-red-deer-life-6774158"
+   ],
+   [
+    "The building went on to be Central Elementary School, was renamed City Central School in 1997, and closed as a public school the following year.",
+    "https://www.reddeeradvocate.com/opinion/michael-dawe-historic-school-remains-at-heart-of-red-deer-life-6774158"
+   ],
+   [
+    "The city bought the old school in 2016. It served as offices for the Canada Winter Games before becoming a home for arts and culture.",
+    "https://www.reddeeradvocate.com/opinion/michael-dawe-historic-school-remains-at-heart-of-red-deer-life-6774158"
+   ]
+  ],
+  "note": "Red Deer Advocate local-history column by Michael Dawe on the former Intermediate School; city facility page has no history; current fact is about sleep talking",
+  "batch": "ab-22"
+ },
+ {
+  "i": 41,
+  "n": "Viewpoint Gallery",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Red Deer Museum + Art Gallery (MAG)), no card or fact of its own",
+  "batch": "ab-23"
  },
  {
   "i": 42,
@@ -901,6 +1053,17 @@
   ],
   "note": "SnowSeekers (Travel Alberta) Then and now history article",
   "batch": "ab-10"
+ },
+ {
+  "i": 45,
+  "n": "Waskasoo Environmental Education Society volunteers",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Kerry Wood Nature Centre), no card or fact of its own",
+  "batch": "ab-23"
  },
  {
   "i": 46,
@@ -1463,6 +1626,17 @@
   "batch": "ab-07"
  },
  {
+  "i": 71,
+  "n": "Bashaw Fire Hall Museum",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Rochon Sands Provincial Park (Buffalo Lake)), no card or fact of its own",
+  "batch": "ab-23"
+ },
+ {
   "i": 72,
   "n": "Stettler Town & Country Museum",
   "t": "Stettler",
@@ -1791,6 +1965,17 @@
   ],
   "note": "historicmarkerville.com Fensala Hall page",
   "batch": "ab-19"
+ },
+ {
+  "i": 87,
+  "n": "Medicine River Wildlife Centre volunteering",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Medicine River Wildlife Centre), no card or fact of its own",
+  "batch": "ab-23"
  },
  {
   "i": 90,
@@ -2414,6 +2599,17 @@
   "batch": "ab-07"
  },
  {
+  "i": 118,
+  "n": "Kinsmen Park Outdoor Rink",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Three Hills Aquatic Centre), no card or fact of its own",
+  "batch": "ab-23"
+ },
+ {
   "i": 120,
   "n": "Trochu & District Museum",
   "t": "Trochu",
@@ -2611,6 +2807,39 @@
   "batch": "ab-09"
  },
  {
+  "i": 127,
+  "n": "Penhold Regional Multiplex – Public Skating",
+  "t": "Penhold",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Speed skaters can lean way over on the turns without falling, because the turn itself is pulling them around in a curve.",
+    "https://news.clemson.edu/from-ski-jumping-to-speedskating-winter-sports-represent-physics-in-action/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Multiplex ice is made with water run through a reverse osmosis system, which the town credits for its unusually good ice.",
+    "https://www.townofpenhold.ca/p/arena"
+   ],
+   [
+    "The rink shares its roof with Penhold's town administration office, the Penhold & District Library and the Penhold Youth Club.",
+    "https://townofpenhold.ca/p/penhold-regional-multiplex-1"
+   ],
+   [
+    "The arena boards can be swapped out so the ice works for sledge hockey, where players sit on sleds and push with two short sticks.",
+    "https://www.reddeerexpress.com/news/penhold-regional-multiplex-welcomes-community"
+   ],
+   [
+    "Construction started in early 2009 on the 100,000-square-foot building, which also fit in a gym with a climbing wall, dance studios and a library.",
+    "https://www.reddeerexpress.com/news/penhold-regional-multiplex-welcomes-community"
+   ]
+  ],
+  "note": "town arena + multiplex pages; Red Deer Express opening article",
+  "batch": "ab-21"
+ },
+ {
   "i": 128,
   "n": "Penhold & District Public Library",
   "t": "Penhold",
@@ -2675,6 +2904,72 @@
   "facts": [],
   "note": "Town page lists features only (WIBIT, slide); no history found",
   "batch": "ab-07"
+ },
+ {
+  "i": 133,
+  "n": "Olds Sportsplex – Public Skating",
+  "t": "Olds",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "To get going, figure skaters push their blades almost sideways into the ice, not straight back.",
+    "https://msutoday.msu.edu/news/2026/02/ask-the-expert-physics-of-the-winter-olympics"
+   ]
+  ],
+  "facts": [
+   [
+    "The Sportsplex went up in 1979 and covers more than 10,600 square metres on a 3.5-acre lot.",
+    "https://www.olds.ca/media/k4tbcilx/2024_arena_olds_sportsplex_facility_lifecycle_assessment_and_feasibility_studysalas_o_brien.pdf"
+   ],
+   [
+    "The building holds two sheets of hockey ice plus a six-sheet curling rink, so there can be skating, hockey and curling going on at once.",
+    "https://www.olds.ca/recreation-culture-events/sportsplex-and-skating/"
+   ],
+   [
+    "The Sportsplex is home ice for the Olds College Broncos women's hockey team as well as the Grizzlys.",
+    "https://www.olds.ca/recreation-culture-events/sportsplex-and-skating/"
+   ]
+  ],
+  "note": "olds.ca Sportsplex page; 2024 facility study PDF (built 1979)",
+  "batch": "ab-21"
+ },
+ {
+  "i": 134,
+  "n": "Centennial Park Outdoor Rink",
+  "t": "Olds",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The skateboard trick called the 900 is two and a half full spins in midair.",
+    "https://www.museumofplay.org/toys/skateboard/"
+   ]
+  ],
+  "facts": [
+   [
+    "Building the Centennial Park rink takes about 30 floods and 20,000 gallons of water over two to three weeks, roughly 250 hours of staff time.",
+    "https://www.olds.ca/recreation-culture-events/sportsplex-and-skating/outdoor-ice-rinks/"
+   ],
+   [
+    "The Olds Fire Department helps flood the rink, working alongside the town's parks and Sportsplex crews.",
+    "https://www.olds.ca/recreation-culture-events/sportsplex-and-skating/outdoor-ice-rinks/"
+   ],
+   [
+    "In summer the same spot is a pickleball court, which crews take down each fall before the flooding starts.",
+    "https://www.olds.ca/recreation-culture-events/sportsplex-and-skating/outdoor-ice-rinks/"
+   ],
+   [
+    "Crews stop flooding once it drops below −20 °C, because the water starts freezing inside the hoses.",
+    "https://www.olds.ca/recreation-culture-events/sportsplex-and-skating/outdoor-ice-rinks/"
+   ],
+   [
+    "The rink has no boards. Its edges are just banks of snow.",
+    "https://www.olds.ca/recreation-culture-events/sportsplex-and-skating/outdoor-ice-rinks/"
+   ]
+  ],
+  "note": "olds.ca outdoor ice rinks page",
+  "batch": "ab-21"
  },
  {
   "i": 135,
@@ -2819,6 +3114,17 @@
   "facts": [],
   "note": "Library site, PRL pages and plan of service have no history; one search found only Didsbury in England",
   "batch": "ab-09"
+ },
+ {
+  "i": 141,
+  "n": "Didsbury Memorial Park",
+  "t": "",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "alias entry (same: Didsbury Aquatic Centre), no card or fact of its own",
+  "batch": "ab-23"
  },
  {
   "i": 143,
@@ -3198,6 +3504,38 @@
   "batch": "ab-r5"
  },
  {
+  "i": 166,
+  "n": "Kaykima Wilderness – Red Deer bushcraft classes",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Just two coyotes howling together can sound like a dozen or more.",
+    "https://www.hww.ca/en/wildlife/mammals/coyote.html"
+   ]
+  ],
+  "facts": [],
+  "note": "Calgary-based class business; its site has no story; current fact is about coyotes",
+  "batch": "ab-22"
+ },
+ {
+  "i": 167,
+  "n": "Trailblazer On The Farm",
+  "t": "Sylvan Lake",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Before people bred tasty squash and pumpkins, they may have used dried gourds to carry food and water.",
+    "https://extension.illinois.edu/blogs/good-growing/2026-11-06-pumpkin-pie-ancient-origins-squash"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about gourds generally; own About and On The Farm pages give no history of the farm or schoolhouse",
+  "batch": "ab-23"
+ },
+ {
   "i": 168,
   "n": "Homeschool Programs at Innisfail Public Library",
   "t": "Innisfail",
@@ -3214,6 +3552,17 @@
   "batch": "ab-r5"
  },
  {
+  "i": 169,
+  "n": "Homeschool Gym Class (Ponoka Gymnastics Club)",
+  "t": "Ponoka",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool gym class at a gymnastics club: a program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
   "i": 170,
   "n": "Homeschool Facebook groups around central Alberta",
   "t": "Central Alberta",
@@ -3228,6 +3577,116 @@
   "facts": [],
   "note": "generic current fact; list of Facebook groups",
   "batch": "ab-r5"
+ },
+ {
+  "i": 171,
+  "n": "Red Deer Unschoolers",
+  "t": "Red Deer",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 172,
+  "n": "Catholic Homeschoolers of Central Alberta",
+  "t": "Central Alberta",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 173,
+  "n": "Sylvan Lake Homeschoolers",
+  "t": "Sylvan Lake",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 174,
+  "n": "Lacombe Home Educators",
+  "t": "Lacombe",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 175,
+  "n": "Innisfail and Area Home Schoolers",
+  "t": "Innisfail",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 176,
+  "n": "Ponoka Homeschoolers",
+  "t": "Ponoka",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 177,
+  "n": "Rocky Mountain House Homeschoolers",
+  "t": "Rocky Mountain House",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 178,
+  "n": "Camrose and Area Homeschoolers and Unschoolers",
+  "t": "Camrose",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 179,
+  "n": "Camrose Christian Home Educators",
+  "t": "Camrose",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
+ },
+ {
+  "i": 180,
+  "n": "Drumheller & Area Homeschool Meetup",
+  "t": "Drumheller",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "a homeschool parents group: a playgroup-type program with no story of its own; no current fact",
+  "batch": "ab-24"
  },
  {
   "i": 181,
@@ -3421,6 +3880,31 @@
   ],
   "note": "garden home page; About page not reached (fetch limit)",
   "batch": "ab-06"
+ },
+ {
+  "i": 190,
+  "n": "4-H Alberta clubs (central Alberta)",
+  "t": "Red Deer",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Alberta and Montana 4-H kids have been swapping visits for generations. The first exchange trip brought just four young Montanans to the agriculture school at Olds.",
+    "https://oldscollege.ca/about-us/our-history.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The first club for boys and girls in Alberta, the start of what became 4-H here, got going in 1917.",
+    "https://4hab.com/our-history-values/"
+   ],
+   [
+    "Canadian 4-H clubs went by Boys and Girls Clubs until 1952, when they took on the 4-H name already used in the United States.",
+    "https://thecanadianencyclopedia.ca/index.php/en/article/4-h-clubs"
+   ]
+  ],
+  "note": "current Olds College exchange fact is about Alberta 4-H; added 4hab history page and Canadian Encyclopedia",
+  "batch": "ab-23"
  },
  {
   "i": 191,
@@ -5153,6 +5637,377 @@
   ],
   "note": "Strathcona County Millennium Place page and skate park redevelopment page",
   "batch": "ab-11"
+ },
+ {
+  "i": 277,
+  "n": "Marchant Crane Centrium at Westerner Park",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "One of the first college cheers on record was shouted from the crowd at Princeton in 1884.",
+    "https://usacheer.org/history-of-cheerleading-2"
+   ]
+  ],
+  "facts": [
+   [
+    "The Red Deer Rebels were created for the 1992–93 season to help fill the newly opened Centrium, and played their first game on September 25, 1992.",
+    "https://reddeer.ca/about-red-deer/new/uniquely-red-deer/hockey/"
+   ],
+   [
+    "The Rebels won 31 games in that first season, a WHL record for a brand-new team.",
+    "https://chl.ca/whl-rebels/about-us"
+   ],
+   [
+    "The Rebels brought the Memorial Cup home to Red Deer for the first time in May 2001.",
+    "https://reddeer.ca/about-red-deer/new/uniquely-red-deer/hockey/"
+   ],
+   [
+    "Game 7 of the 2007 Canada–Russia Super Series was played here and ended in a 4-4 tie, in front of more than 6,500 fans.",
+    "https://chl.ca/whl-rebels/about-us"
+   ],
+   [
+    "Westerner Park has been a gathering place for central Albertans since 1891.",
+    "https://www.westernerpark.ca/about/history/"
+   ]
+  ],
+  "note": "reddeer.ca hockey page; chl.ca Rebels About Us; Westerner Park history page",
+  "batch": "ab-21"
+ },
+ {
+  "i": 278,
+  "n": "Gary W. Harris Canada Games Centre",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "During one 86-day stretch, the New York Renaissance basketball team won 88 games in a row.",
+    "https://www.hoophall.com/hall-of-famers/new-york-renaissance/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Centre is named for Gary W. Harris, a Red Deer lawyer and businessman who played basketball at Red Deer College. He and his wife Ruth gave $5 million toward it.",
+    "https://rdpolytech.ca/news/gary-w-harris-2021-alumni-legacy-award-recipient"
+   ],
+   [
+    "The building opened in August 2018 as the legacy building of the 2019 Canada Winter Games, hosting short track speed skating, figure skating, badminton, wheelchair basketball and squash.",
+    "https://educationnewscanada.com/article/education/level/colleges/2/716859/new-legacy-begins-as-rdc-celebrates-grand-opening-of-the-gary-w-harris-canada-games-centre.html"
+   ],
+   [
+    "A long central hallway runs through the building and doubles as a student hangout, with views of athletes training.",
+    "https://hcma.ca/project/gary-w-harris-canada-games-centre/"
+   ]
+  ],
+  "note": "RDP alumni award story (namesake); RDC opening release; HCMA architects project page",
+  "batch": "ab-21"
+ },
+ {
+  "i": 279,
+  "n": "Olds Sportsplex (Grizzlys hockey)",
+  "t": "Olds",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Two hockey-playing brothers brought in numbered jerseys, penalty shots, assists and the blue line in their own West Coast league.",
+    "https://200.mcgill.ca/history/writing-the-rules-of-hockey/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Grizzlys started out in 1981–82 as the Taber Golden Suns and later moved to Olds.",
+    "https://www.oldsgrizzlys.ca/alumni"
+   ],
+   [
+    "The Grizzlys won the 1994 Centennial Cup, the national junior A championship, after tying the final against Kelowna with under a minute left and winning in overtime.",
+    "https://video.hockeycanada.ca/en-ca/news/a-glance-at-grizzlys-glory-20-years-later"
+   ],
+   [
+    "That 1993–94 team lost only eight games all year, going 72-8-2 across the regular season and playoffs, and took a third straight AJHL title.",
+    "https://video.hockeycanada.ca/en-ca/news/a-glance-at-grizzlys-glory-20-years-later"
+   ]
+  ],
+  "note": "oldsgrizzlys.ca alumni page; Hockey Canada 2014 retrospective",
+  "batch": "ab-21"
+ },
+ {
+  "i": 280,
+  "n": "Encana Arena",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A Kodiak, the biggest kind of bear going, would make quite a goalie. A large male standing on his hind legs is over 3 metres tall, about the height of a basketball hoop.",
+    "https://www.adfg.alaska.gov/index.cfm?adfg=brownbear.trivia"
+   ]
+  ],
+  "facts": [
+   [
+    "The Camrose Kodiaks began in 1996, when a local non-profit sport society brought Junior A hockey to Camrose.",
+    "https://www.camrosekodiaks.ca/tradition"
+   ],
+   [
+    "The Kodiaks won five AJHL titles in eight years, in 2001, 2003, 2005, 2007 and 2008.",
+    "https://www.camrosekodiaks.ca/tradition"
+   ],
+   [
+    "Before Encana Arena, the Kodiaks played at the Max McLean Arena, a rink visiting teams were said to dread.",
+    "https://www.camrosekodiaks.ca/tradition"
+   ],
+   [
+    "Encana Arena holds about 3,000 fans for a Kodiaks game, counting standing room.",
+    "https://www.camrosekodiaks.ca/tradition"
+   ]
+  ],
+  "note": "camrosekodiaks.ca Tradition page",
+  "batch": "ab-21"
+ },
+ {
+  "i": 281,
+  "n": "Drumheller Memorial Arena",
+  "t": "Drumheller",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Red Deer River Valley was gouged out by huge floods of melting ice age water, which uncovered the dinosaur bones below.",
+    "https://parks.canada.ca/culture/spm-whs/sites-canada/sec02c"
+   ]
+  ],
+  "facts": [
+   [
+    "Drumheller's senior team, the Miners, won the Allan Cup, Canada's senior hockey championship, in 1966, beating a team from Quebec in the final.",
+    "https://www.drumhellerdragons.ca/tradition"
+   ],
+   [
+    "After that win the Miners were picked to represent Canada on a 1966–67 tour of Europe, including a tournament in Stockholm.",
+    "https://www.drumhellerdragons.ca/tradition"
+   ],
+   [
+    "Drumheller Memorial Arena seats 1,800, with standing room for 444 more.",
+    "https://drumheller.ca/play/memorial-arena"
+   ]
+  ],
+  "note": "drumhellerdragons.ca Tradition page (Miners); drumheller.ca arena page",
+  "batch": "ab-21"
+ },
+ {
+  "i": 282,
+  "n": "Max Bell Centre, Ken Bracko Arena",
+  "t": "Calgary",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Ice hockey made its Olympic debut at a Summer Games, in Belgium in 1920.",
+    "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/corporate-information/canadian-ip-voices-podcast-case-studies-and-blog/four-olympic-sports-you-did-not-know-were-invented-canadians"
+   ]
+  ],
+  "facts": [
+   [
+    "The Calgary Canucks won the 2025 Centennial Cup, the national junior A title, right here at the Max Bell Centre, beating the Melfort Mustangs 7-2.",
+    "https://www.calgarycanucks.ca/"
+   ],
+   [
+    "The Canucks also won the Centennial Cup in 1995, and that team is set to join the Alberta Hockey Hall of Fame.",
+    "https://www.calgarycanucks.ca/"
+   ],
+   [
+    "The Max Bell Centre has been a community hub since 1974 and draws more than 500,000 visits a year.",
+    "https://newsroom.calgary.ca/max-bell-centre-renovation-brings-improved-accessibility-energy-efficiency-and-event-hosting-ability/"
+   ],
+   [
+    "A 2021 renovation added windows between the centre's two arenas, so fans in one can watch the other.",
+    "https://www.calgary.ca/planning/parks-rec/max-bell-centre.html"
+   ]
+  ],
+  "note": "calgarycanucks.ca; City of Calgary Max Bell Centre page and newsroom release",
+  "batch": "ab-21"
+ },
+ {
+  "i": 283,
+  "n": "GFL Twin Arena",
+  "t": "Devon",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The first recorded indoor hockey game with spectators was played in Montreal in 1875. The final score was 2 to 1.",
+    "https://www.canada.ca/en/news/archive/2009/10/backgrounder-james-george-aylwin-creighton-1850-1930-.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The Devon Xtreme joined the AJHL as a brand-new team for 2024–25, playing in a new rink built at the Dale Fisher Arena.",
+    "https://www.ajhl.ca/ajhl-announces-expansion-franchise"
+   ],
+   [
+    "The twin arena's grand opening and the Xtreme's first home game happened on the same day, September 14, 2024, against the Bonnyville Pontiacs.",
+    "https://devon.ca/Government/News-Publications/Community-News/puck-drops-at-gfl-twin-arena-sept-14-2024"
+   ],
+   [
+    "The Devon Lions Club gave $100,000 toward the arena, alongside federal, town and Parkland County money.",
+    "https://devon.ca/Government/News-Publications/Community-News/puck-drops-at-gfl-twin-arena-sept-14-2024"
+   ]
+  ],
+  "note": "AJHL expansion release; Town of Devon opening news",
+  "batch": "ab-21"
+ },
+ {
+  "i": 284,
+  "n": "Scotiabank Saddledome",
+  "t": "Calgary",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Stanley Cup started out looking like a soup bowl, 18.5 centimetres tall, and was worth 10 British pounds.",
+    "https://www.canada.ca/en/parks-canada/news/2017/03/the_stanley_cup.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The Saddledome opened on October 15, 1983, with a Battle of Alberta between the Flames and the Oilers. The Oilers won.",
+    "https://globalnews.ca/news/10018393/saddledome-40-year-anniversary"
+   ],
+   [
+    "The saddle-shaped roof is built from 391 concrete panels lowered onto 118 kilometres of steel cable.",
+    "https://globalnews.ca/news/10018393/saddledome-40-year-anniversary"
+   ],
+   [
+    "Before the roof went up, wind-tunnel tests in 1981 checked how Calgary wind and snow would push on it. No concrete roof of its kind that size had been built yet.",
+    "https://www.nhl.com/flames/news/birth-of-the-saddledome-shaping-the-saddle"
+   ],
+   [
+    "For the 1988 Winter Olympics, the first two rows of seats could be pulled back to make room for the wider Olympic ice.",
+    "https://www.nhl.com/flames/news/birth-of-the-saddledome-shaping-the-saddle"
+   ],
+   [
+    "The June 2013 flood left the building partly underwater. About 650,000 hours of work later, it reopened on September 1.",
+    "https://globalnews.ca/news/10018393/saddledome-40-year-anniversary"
+   ]
+  ],
+  "note": "Global News 40th anniversary piece; NHL.com Flames 'Birth of the Saddledome'",
+  "batch": "ab-21"
+ },
+ {
+  "i": 285,
+  "n": "Father David Bauer Arena",
+  "t": "Calgary",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Stanley Cup weighs nearly 14.6 kilograms, something to think about when a champion hoists it overhead.",
+    "https://www.canada.ca/en/parks-canada/news/2017/03/the_stanley_cup.html"
+   ]
+  ],
+  "facts": [
+   [
+    "The arena is named for Father David Bauer, a Basilian priest and hockey coach whose 1962 plan created Canada's national team, letting players compete while getting an education.",
+    "https://thecanadianencyclopedia.ca/en/article/father-david-william-bauer"
+   ],
+   [
+    "Father Bauer's national team won bronze at the 1968 Winter Olympics in Grenoble, and this Calgary rink was dedicated to him in September 1986.",
+    "https://thecanadianencyclopedia.ca/en/article/father-david-william-bauer"
+   ],
+   [
+    "The arena opened in 1963 and has an Olympic-size ice surface, 200 by 100 feet.",
+    "https://godinos.com/facilities/father-david-bauer-arena/5"
+   ],
+   [
+    "The building also holds the head offices of the Western Hockey League.",
+    "https://godinos.com/facilities/father-david-bauer-arena/5"
+   ]
+  ],
+  "note": "Canadian Encyclopedia on Father Bauer; godinos.com arena page",
+  "batch": "ab-21"
+ },
+ {
+  "i": 286,
+  "n": "Jack Simpson Gym",
+  "t": "Calgary",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "When women first played basketball at Smith College, no male spectators were even allowed.",
+    "https://www.hoophall.com/hall-of-famers/senda-berenson-abbott/"
+   ]
+  ],
+  "facts": [
+   [
+    "The gym is named for Jack Simpson, a self-made Alberta construction engineer whose firm built the Saddledome and many of the University of Calgary's early buildings.",
+    "https://www.ucalgary.ca/news/man-and-family-behind-jack-simpson-gymnasium"
+   ],
+   [
+    "Jack Simpson was known for sealing deals with a handshake rather than a stack of paperwork.",
+    "https://www.ucalgary.ca/news/man-and-family-behind-jack-simpson-gymnasium"
+   ],
+   [
+    "The gym opened on June 3, 1987, built ahead of the 1988 Winter Olympics along with the university's indoor speed skating oval.",
+    "https://godinos.com/facilities/jack-simpson-gym/2"
+   ],
+   [
+    "The court is a floating floor resting on a honeycomb structure that softens the impact on players.",
+    "https://godinos.com/facilities/jack-simpson-gym/2"
+   ],
+   [
+    "Former Soviet leader Mikhail Gorbachev gave a talk in this gym in 2000.",
+    "https://www.ucalgary.ca/news/man-and-family-behind-jack-simpson-gymnasium"
+   ],
+   [
+    "The first national university championship held here, the 1989 men's volleyball tournament, was broadcast live across the country.",
+    "https://www.ucalgary.ca/news/man-and-family-behind-jack-simpson-gymnasium"
+   ]
+  ],
+  "note": "UCalgary news on the man behind the gym; godinos.com facility page",
+  "batch": "ab-21"
+ },
+ {
+  "i": 287,
+  "n": "Rogers Place",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The Stanley Cup was first meant for amateur teams. Once professionals took over, the amateurs were shut out of it completely.",
+    "https://www.canada.ca/en/parks-canada/news/2017/03/the_stanley_cup.html"
+   ]
+  ],
+  "facts": [
+   [
+    "Rogers Place was the first NHL arena in Canada to earn LEED Silver certification for green building, helped along by construction materials sourced close to home.",
+    "https://www.rogersplace.com/fun-facts/"
+   ],
+   [
+    "Rogers Place stands 141 feet tall over seven levels. Building it took about 9,000 tonnes of structural steel and 24,000 cubic metres of concrete.",
+    "https://www.rogersplace.com/fun-facts/"
+   ],
+   [
+    "The arena's centre-hung scoreboard is the largest true high-definition one in the NHL, and more than 1,200 TV screens are spread around the building.",
+    "https://www.rogersplace.com/fun-facts/"
+   ],
+   [
+    "After games, the coaches' interview room is visible right from the sidewalk on 104 Avenue.",
+    "https://www.rogersplace.com/fun-facts/"
+   ],
+   [
+    "Set into the floor of Ford Hall is a round mosaic 45 feet across by Alex Janvier, called Tsą tsą ke k'e, or Iron Foot Place. It honours Edmonton as a gathering place.",
+    "https://www.rogersplace.com/public-art/"
+   ],
+   [
+    "Essential Tree, the faceted sculpture in the northwest plaza, stands 14.5 metres tall beside real ash trees. A real tree would need about 60 years to grow that high.",
+    "https://www.rogersplace.com/public-art/"
+   ]
+  ],
+  "note": "rogersplace.com fun-facts and public-art pages; current Stanley Cup fact is generic",
+  "batch": "ab-22"
  },
  {
   "i": 288,
@@ -6948,6 +7803,39 @@
   "batch": "ab-11"
  },
  {
+  "i": 366,
+  "n": "Discovery Park Outdoor Rink",
+  "t": "Drayton Valley",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A skating champion became a doll: Barbara Ann Scott dolls came in shimmering costumes with tiny skates.",
+    "https://www.historymuseum.ca/blog/barbara-ann-scott-more-than-just-canadas-sweetheart"
+   ]
+  ],
+  "facts": [
+   [
+    "Discovery Park was built where H.W. Pickup Jr. High School used to stand, after the old school was torn down.",
+    "https://www.draytonvalley.ca/wp-content/uploads/2018/03/09-27-2017_Discovery-Park-2017.pdf"
+   ],
+   [
+    "The park's name came from a Drayton Valley resident, picked in 2016 after the town invited everyone to send in ideas by form or online survey.",
+    "https://www.draytonvalley.ca/wp-content/uploads/2017/02/Press-Release-for-Open-Space-Park-Development-November-23rd-2016.pdf"
+   ],
+   [
+    "The park covers just over 8 acres and was planted with trees and plants native to the area.",
+    "https://www.draytonvalley.ca/wp-content/uploads/2018/03/09-27-2017_Discovery-Park-2017.pdf"
+   ],
+   [
+    "Discovery Park's grand opening was planned for 2017 to line up with Drayton Valley's 60th anniversary, and it opened that September.",
+    "https://www.draytonvalley.ca/wp-content/uploads/2017/02/Press-Release-for-Open-Space-Park-Development-November-23rd-2016.pdf"
+   ]
+  ],
+  "note": "town press releases 2016 (naming) and 2017 (opening PDF)",
+  "batch": "ab-21"
+ },
+ {
   "i": 371,
   "n": "Drayton Valley Municipal Library",
   "t": "Drayton Valley",
@@ -7825,6 +8713,31 @@
   "batch": "ab-08"
  },
  {
+  "i": 408,
+  "n": "Alliance Community Multiplex Outdoor Rink",
+  "t": "Alliance",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Future Olympic skating champion Barbara Ann Scott first appeared in an ice show at age six, as Raggedy Ann.",
+    "https://halloffamers.sportshall.ca/?barbara_ann_scott=&language=EN"
+   ]
+  ],
+  "facts": [
+   [
+    "The Alliance Multiplex skates on natural ice, made by winter cold rather than an ice plant.",
+    "https://www.flagstaff.ab.ca/listings/recreation-and-leisure-facilities/"
+   ],
+   [
+    "The rink shares the village recreation grounds with an outdoor riding arena that has hosted gymkhana events, plus two ball diamonds that double as dog parks.",
+    "https://www.villageofalliance.ca/recreation"
+   ]
+  ],
+  "note": "Flagstaff County facility listing; Village of Alliance recreation page; no arena history online",
+  "batch": "ab-21"
+ },
+ {
   "i": 409,
   "n": "Bassano Outdoor Pool",
   "t": "Bassano",
@@ -7839,6 +8752,47 @@
   "facts": [],
   "note": "Town pool pages and search found no history",
   "batch": "ab-08"
+ },
+ {
+  "i": 410,
+  "n": "Bassano & District Centennial Arena public skating",
+  "t": "Bassano",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "After winning the world title, a Canadian skating champion was given a new car and had to give it back to stay eligible for the Olympics.",
+    "https://halloffamers.sportshall.ca/?barbara_ann_scott=&language=EN"
+   ]
+  ],
+  "facts": [],
+  "note": "bassano.ca arena pages give no history or name origin; one search turned up nothing official",
+  "batch": "ab-21"
+ },
+ {
+  "i": 411,
+  "n": "Redwater Outdoor Rink and Skatepark",
+  "t": "Redwater",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The NHL played outdoors in Edmonton in 2003, when it was −18 °C. Montreal's goalie wore a pompom toque on top of his mask, and fans wanted one too.",
+    "https://globalnews.ca/news/10054553/oilers-canadiens-first-heritage-classic-memories/amp"
+   ]
+  ],
+  "facts": [
+   [
+    "In summer the skateboard ramps move right into the outdoor rink, and the same boards host ball hockey.",
+    "https://redwater.ca/p/recreation"
+   ],
+   [
+    "The oil derrick standing at the same address as the rink is a monument to Redwater's oilfield workers and the oil find of August 30, 1948 that changed the town.",
+    "https://www.redwater.ca/p/legacy-interpretive-centre"
+   ]
+  ],
+  "note": "redwater.ca recreation and Legacy Interpretive Centre pages (derrick at 4944 53 St, same as rink)",
+  "batch": "ab-21"
  },
  {
   "i": 413,
@@ -9017,6 +9971,22 @@
   "facts": [],
   "note": "location page holds only marketing and reviews; no story",
   "batch": "ab-11"
+ },
+ {
+  "i": 466,
+  "n": "SkyCastle Roller Rink",
+  "t": "Balzac",
+  "verdict": "none",
+  "action": "clear",
+  "current": [
+   [
+    "In the 1940s there were touring shows performed on roller skates, with stars such as Gloria Nord.",
+    "https://www.rollerskatingmuseum.org/post/glamorous-trailblazer-gloria-nord"
+   ]
+  ],
+  "facts": [],
+  "note": "skycastleroller.ca home/about: a new rink in New Horizon Mall, no story of its own",
+  "batch": "ab-21"
  },
  {
   "i": 467,
@@ -10526,6 +11496,22 @@
   "batch": "ab-r3"
  },
  {
+  "i": 548,
+  "n": "Willow Park (Harvest Meadows)",
+  "t": "Blackfalds",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "In the 15th century, skates sprouted dramatic curled toes. One researcher suspects some of that curl was purely for fashion.",
+    "https://www.sciencefriday.com/articles/history-ice-skates/"
+   ]
+  ],
+  "facts": [],
+  "note": "blackfalds.ca skating and parks pages give no history; one search, nothing more",
+  "batch": "ab-21"
+ },
+ {
   "i": 549,
   "n": "McKay Ranch Playground",
   "t": "Blackfalds",
@@ -10556,6 +11542,35 @@
   "facts": [],
   "note": "blackfalds.ca: climbing playground, no story",
   "batch": "ab-r3"
+ },
+ {
+  "i": 552,
+  "n": "Lincoln Street outdoor rink",
+  "t": "Penhold",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Wayne Gretzky practised stickhandling on a rink his dad made in the backyard, weaving around an obstacle course of bleach bottles.",
+    "https://www.nhl.com/news/wayne-gretzky-hockey-greatness-started-on-backyard-rink"
+   ]
+  ],
+  "facts": [
+   [
+    "The splash park beside the rink is train-themed, because railways are a big part of Penhold's history.",
+    "https://townofpenhold.ca/p/lincoln-street-recreation-area"
+   ],
+   [
+    "The splash park's soft rubber ground is made from recycled material, paid for with a grant from Alberta Recycling.",
+    "https://townofpenhold.ca/p/lincoln-street-recreation-area"
+   ],
+   [
+    "Come summer, the rink's asphalt becomes a basketball court, and its mesh siding keeps loose balls from rolling away.",
+    "https://townofpenhold.ca/p/lincoln-street-recreation-area"
+   ]
+  ],
+  "note": "townofpenhold.ca Lincoln Street Recreation Area page",
+  "batch": "ab-21"
  },
  {
   "i": 553,
@@ -10686,6 +11701,35 @@
   "batch": "ab-r3"
  },
  {
+  "i": 558,
+  "n": "Ponoka Arena outdoor rink",
+  "t": "Ponoka",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "The toe pick, that jagged bit on the front of a figure skate, is a newcomer. It only arrived in the 20th century, to help skaters push off into jumps.",
+    "https://www.sciencefriday.com/articles/history-ice-skates/"
+   ]
+  ],
+  "facts": [
+   [
+    "The outdoor rink beside the arena was about a $1-million project, with the Ponoka Kinsmen Club, the Scott Seaman Sports Rink group and the province all chipping in.",
+    "https://www.ponokanews.com/community/grants-help-kinsmen-fund-new-outdoor-rink-6686830"
+   ],
+   [
+    "The Kinsmen first meant only to fix the old rink's boards and asphalt, then were offered more money if they would dream bigger and build a new one.",
+    "https://www.ponokanews.com/community/grants-help-kinsmen-fund-new-outdoor-rink-6686830"
+   ],
+   [
+    "In summer the rink becomes a pad for lacrosse and soccer.",
+    "https://ponoka.ca/outdoor-rink-odr"
+   ]
+  ],
+  "note": "Ponoka News on the Kinsmen/Scott Seaman rink build; ponoka.ca ODR page",
+  "batch": "ab-21"
+ },
+ {
   "i": 559,
   "n": "Cold Lake Bird Sanctuary",
   "t": "Stettler",
@@ -10776,6 +11820,68 @@
   "batch": "ab-r3"
  },
  {
+  "i": 565,
+  "n": "Victoria Park oval & IceWay",
+  "t": "Edmonton",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Figure skating's father was a ballet dancer. Jackson Haines adapted his dance moves for the ice in the 19th century.",
+    "https://www.sciencefriday.com/articles/history-ice-skates/"
+   ]
+  ],
+  "facts": [
+   [
+    "Victoria Park is named for Queen Victoria.",
+    "https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/victoria-park"
+   ],
+   [
+    "The IceWay began in December 2015 as a 400-metre trial path through the trees called the Freezeway.",
+    "https://globalnews.ca/news/2416192/new-freezeway-skating-path-opens-at-edmonton-park"
+   ],
+   [
+    "The idea behind the path came from a landscape architect who pictured Edmontonians skating to work. It was renamed the IceWay in 2016 when it grew.",
+    "https://globalnews.ca/news/3079840/skating-path-in-edmontons-victoria-park-to-expand-this-december/"
+   ],
+   [
+    "The oval is shared with the Edmonton Speed Skating Association, and the river valley and its trees shelter it from rough weather.",
+    "https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/victoria-park"
+   ]
+  ],
+  "note": "edmonton.ca Victoria Park page; Global News 2015 and 2016 on the Freezeway/IceWay",
+  "batch": "ab-21"
+ },
+ {
+  "i": 566,
+  "n": "Mitford Park & Pond",
+  "t": "Cochrane",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A father lingcod stands guard over the eggs; left alone, the nest can be gobbled up within two days.",
+    "https://www.fisheries.noaa.gov/species/lingcod"
+   ]
+  ],
+  "facts": [
+   [
+    "The Mitford Park pond is stocked with trout every year, through a partnership between the town and the Alberta Conservation Association.",
+    "https://www.cochrane.ca/parks-recreation/parks/mitford-park"
+   ],
+   [
+    "Mitford Park covers 34 hectares along the north bank of the Bow River, with its own covered outdoor stage.",
+    "https://www.cochrane.ca/parks-recreation/parks/mitford-park"
+   ],
+   [
+    "The park's biggest day of the year is July 1, when it hosts Cochrane's Canada Day concert.",
+    "https://www.cochrane.ca/parks-recreation/parks/mitford-park"
+   ]
+  ],
+  "note": "cochrane.ca Mitford Park page; name origin not confirmed on any page read (Mitford ghost town link unproven, left out)",
+  "batch": "ab-21"
+ },
+ {
   "i": 567,
   "n": "Jumpstart Inclusive Multi Sport Court",
   "t": "Cochrane",
@@ -10799,6 +11905,68 @@
   ],
   "note": "Town of Cochrane opening news release",
   "batch": "ab-r3"
+ },
+ {
+  "i": 568,
+  "n": "Lions Park freezeway",
+  "t": "St. Albert",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A lion's roar can be heard up to 8 kilometres away.",
+    "https://nationalzoo.si.edu/animals/lion"
+   ]
+  ],
+  "facts": [
+   [
+    "The St. Albert Lions Club leased this land from the town in 1956 and spent decades building it up with picnic sites, shelters and even mini-golf.",
+    "https://www.t8nmagazine.com/lions-park/"
+   ],
+   [
+    "Lions Park once had its own campground, opened in 1964, and a bandstand built in 1966 for Sunday concerts.",
+    "https://www.t8nmagazine.com/lions-park/"
+   ],
+   [
+    "In 1975 a one-tent travelling circus set up here, complete with clowns, acrobats and animal acts.",
+    "https://www.t8nmagazine.com/lions-park/"
+   ],
+   [
+    "In 1976 someone made off with the park's entire merry-go-round overnight, a job that would have taken at least six adults and a flatbed truck.",
+    "https://www.t8nmagazine.com/lions-park/"
+   ],
+   [
+    "A path built under the railway trestle in 1986 put Lions Park at the centre of the Red Willow Trail system.",
+    "https://www.t8nmagazine.com/lions-park/"
+   ]
+  ],
+  "note": "T8N Magazine (City of St. Albert) Then & Now: Lions Park",
+  "batch": "ab-21"
+ },
+ {
+  "i": 569,
+  "n": "Rotary Park freezeway",
+  "t": "St. Albert",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Canada has the longest skating trail on record: the Lake Windermere Whiteway in B.C., 29.98 kilometres of naturally frozen loops.",
+    "https://www.guinnessworldrecords.com/world-records/longest-ice-skating-trail"
+   ]
+  ],
+  "facts": [
+   [
+    "Rotary Park used to be a dump site. The Saint City Rotary Club led the work to turn it into a park, which officially opened on September 20, 2014.",
+    "https://www.stalbertgazette.com/your-view/disappointed-to-see-rotary-park-mistakenly-called-riel-park-1299244"
+   ],
+   [
+    "Rotary Park sits inside Riel Park, where the town dug sewage lagoons in 1954. Two were later used as landfills, then covered over for sports fields and rodeo grounds.",
+    "https://www.t8nmagazine.com/riel-park/"
+   ]
+  ],
+  "note": "St. Albert Gazette letter from the Rotary club (dump site, 2014 opening); T8N Then & Now: Riel Park; stalbert.ca confirms Rotary Park is in Riel Recreation Park",
+  "batch": "ab-21"
  },
  {
   "i": 570,
@@ -12153,6 +13321,43 @@
   "batch": "ab-06"
  },
  {
+  "i": 647,
+  "n": "Yamnuska Mountain Adventures: Discover Rock Climbing",
+  "t": "Canmore",
+  "verdict": "own",
+  "action": "add",
+  "current": [
+   [
+    "Yamnuska is upside down. Its cliff is Cambrian limestone, sitting on top of far younger Cretaceous shale, the reverse of how rock layers normally pile up.",
+    "https://blogs.agu.org/mountainbeltway/?p=13082"
+   ]
+  ],
+  "facts": [
+   [
+    "Yamnuska began in 1977 as an adult wilderness program run out of the YMCA's Yamnuska Centre.",
+    "https://yamnuska.com/about-us/"
+   ]
+  ],
+  "note": "current fact is about the namesake mountain; added founding from yamnuska.com/about-us",
+  "batch": "ab-23"
+ },
+ {
+  "i": 648,
+  "n": "Alpine Air Adventures: Half-Day Rock Climbing",
+  "t": "Banff",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "The railway once advertised the Canadian mountains as 50 Switzerlands rolled into one, and in 1899 it brought over two genuine Swiss guides to go with them.",
+    "https://parks.canada.ca/pn-np/bc/glacier/culture/histoire-history/suisse-swiss"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about railway Swiss guides generally; company rock-climbing and About pages have no history",
+  "batch": "ab-23"
+ },
+ {
   "i": 649,
   "n": "Red Deer Mountain Bike Park",
   "t": "Red Deer",
@@ -12262,6 +13467,131 @@
   "batch": "ab-r4"
  },
  {
+  "i": 655,
+  "n": "Lacombe Youth Recreation Hockey",
+  "t": "Lacombe",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "At the first official Olympic hockey final, in 1924, one Canadian player was knocked out cold in the first 20 seconds. He came back and scored twice.",
+    "https://thecanadianencyclopedia.ca/en/article/ice-hockey"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about 1924 Olympic hockey; city program page has no history, a program with no story of its own",
+  "batch": "ab-23"
+ },
+ {
+  "i": 656,
+  "n": "Lacombe Skating Club",
+  "t": "Lacombe",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Skating to music goes back a long way in Canada: people were waltzing on the ice in Halifax as early as 1885.",
+    "https://thecanadianencyclopedia.ca/en/article/figure-skating"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about figure skating in Halifax; skatelacombe.ca has no club history",
+  "batch": "ab-23"
+ },
+ {
+  "i": 657,
+  "n": "Lacombe Minor Baseball Association",
+  "t": "Lacombe",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Canada's first recorded baseball-type game was played in Beachville, Upper Canada, on 4 June 1838, seven years before New York's Knickerbockers wrote down their rules.",
+    "https://thecanadianencyclopedia.ca/en/article/baseball"
+   ]
+  ],
+  "facts": [],
+  "note": "lacombeminorbaseball.ca has no history or diamond namesakes; a league or club with no story of its own on its site; current fact is about the sport generally, not this place",
+  "batch": "ab-22"
+ },
+ {
+  "i": 658,
+  "n": "Academy of Gymnastics – Camrose",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Canada's first gymnasium for gymnastics opened in Montréal in 1843, inspired largely by immigrants from Germany and Czechoslovakia.",
+    "https://thecanadianencyclopedia.ca/en/article/gymnastics"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about gymnastics in Montreal 1843; academyofgymnastics.ca has no history of the academy",
+  "batch": "ab-23"
+ },
+ {
+  "i": 659,
+  "n": "Academy of Gymnastics – Wetaskiwin",
+  "t": "Wetaskiwin",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Canada's only Olympic gold medal in artistic gymnastics so far was won by Kyle Shewfelt at the 2004 Games in Athens.",
+    "https://thecanadianencyclopedia.ca/en/article/gymnastics"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about Kyle Shewfelt's Olympic gold; academyofgymnastics.ca has no history of the academy",
+  "batch": "ab-23"
+ },
+ {
+  "i": 660,
+  "n": "Camrose Children's Choirs (Camrose Sings)",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "A choir has more than one singer on each part. With just one voice to a part, it's called an ensemble instead.",
+    "https://thecanadianencyclopedia.ca/en/article/choral-music"
+   ]
+  ],
+  "facts": [
+   [
+    "The Camrose children's choirs started in 1999 and grew into Junior and Senior choirs by 2003, with singers coming in from Hay Lakes, New Norway, Daysland, Bawlf and Meeting Creek.",
+    "https://www.camrosesings.ca/childrenschoirs/"
+   ],
+   [
+    "Vivo Cantando, the auditioned group added in 2009, takes its name from the Spanish for 'I live to sing'.",
+    "https://www.camrosesings.ca/childrenschoirs/"
+   ],
+   [
+    "The choirs are regulars at Camrose's Remembrance Day ceremonies and the Jaywalker's Jamboree.",
+    "https://www.camrosesings.ca/childrenschoirs/"
+   ]
+  ],
+  "note": "camrosesings.ca childrenschoirs page (history section); directors not named",
+  "batch": "ab-23"
+ },
+ {
+  "i": 661,
+  "n": "Camrose and District Soccer Association",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "North America's first international soccer match was Canada against the United States, in Newark, New Jersey, in 1885. Canada won 1–0.",
+    "https://thecanadianencyclopedia.ca/en/article/soccer"
+   ]
+  ],
+  "facts": [],
+  "note": "camrosesoccer.com home and About Us give no founding story; a league or club with no story of its own on its site; current fact is about the sport generally, not this place",
+  "batch": "ab-22"
+ },
+ {
   "i": 662,
   "n": "6th Camrose Traditional Scouting",
   "t": "Camrose",
@@ -12299,6 +13629,54 @@
   "batch": "ab-08"
  },
  {
+  "i": 664,
+  "n": "Red Deer Minor Ball Hockey League",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Ball hockey was long a street game played with a tennis ball. It became a sport of its own after a hollow, no-bounce plastic ball was invented in 1969.",
+    "https://thecanadianencyclopedia.ca/en/article/ball-hockey"
+   ]
+  ],
+  "facts": [],
+  "note": "league ABOUTUS page: founded 2024, no story; current fact is about ball hockey generally",
+  "batch": "ab-22"
+ },
+ {
+  "i": 665,
+  "n": "Red Deer Skating Club",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "The first triple axel ever landed in competition was by a Canadian, Vern Taylor, at the 1978 World Championships in Ottawa.",
+    "https://thecanadianencyclopedia.ca/en/article/figure-skating"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about Vern Taylor's triple axel; club About page says only 'almost 70 years', too vague for a fact",
+  "batch": "ab-23"
+ },
+ {
+  "i": 666,
+  "n": "Red Deer Minor Hockey",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "The Edmonton Mercurys won Olympic hockey gold in Oslo in 1952. No Canadian team won it again for 50 years.",
+    "https://thecanadianencyclopedia.ca/en/article/ice-hockey"
+   ]
+  ],
+  "facts": [],
+  "note": "registration page has no history; a league or club with no story of its own on its site; current fact is about the sport generally, not this place",
+  "batch": "ab-22"
+ },
+ {
   "i": 667,
   "n": "Red Deer Silhouettes Artistic Swim Club",
   "t": "Red Deer",
@@ -12328,6 +13706,310 @@
   "batch": "ab-08"
  },
  {
+  "i": 668,
+  "n": "Red Hot Science (Red Deer Polytechnic)",
+  "t": "Red Deer",
+  "verdict": "none",
+  "action": "replace",
+  "current": [],
+  "facts": [
+   [
+    "Red Hot Science's Four Seasons land camp has Indigenous youth learning fish leather tanning and food preservation, then making digital stories about their year.",
+    "https://rdpolytech.ca/programs/youth-programs/red-hot-science"
+   ]
+  ],
+  "note": "no current fact; one fact from the RDP program page",
+  "batch": "ab-23"
+ },
+ {
+  "i": 669,
+  "n": "City of Red Deer youth recreation programs",
+  "t": "Red Deer",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "booking catalogue of city programs, no story of its own",
+  "batch": "ab-23"
+ },
+ {
+  "i": 670,
+  "n": "Lacombe Minor Hockey Association",
+  "t": "Lacombe",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Hockey has been Canada's official national winter sport since 1994, when Parliament also named lacrosse the national summer sport.",
+    "https://www.canada.ca/en/canadian-heritage/services/official-symbols-canada.html"
+   ]
+  ],
+  "facts": [],
+  "note": "a league; own site has no history; a league or club with no story of its own on its site; current fact is about the sport generally, not this place",
+  "batch": "ab-22"
+ },
+ {
+  "i": 671,
+  "n": "Lacombe Ringette Association",
+  "t": "Lacombe",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Ringette was invented in Canada in 1963 by a parks and recreation director in North Bay, Ontario, who wanted more girls and women playing sports on ice.",
+    "https://www.ringette.ca/our-sport/history-of-ringette/"
+   ]
+  ],
+  "facts": [],
+  "note": "lacomberingette.ca would not load; a league with no story found; current fact is about ringette generally",
+  "batch": "ab-22"
+ },
+ {
+  "i": 672,
+  "n": "Camrose Minor Hockey Association",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "The first Women's World Hockey Championship was held in Ottawa in 1990. Two years later, women's hockey was given full medal status for the 1998 Olympics.",
+    "https://thecanadianencyclopedia.ca/en/article/hayley-wickenheiser"
+   ]
+  ],
+  "facts": [],
+  "note": "a league; registration page has no history; current fact is about women’s hockey generally",
+  "batch": "ab-22"
+ },
+ {
+  "i": 673,
+  "n": "Sylvan Lake Minor Hockey Association",
+  "t": "Sylvan Lake",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Sylvan comes from sylva, Latin for wood or forest. The Cree and Stoney-Nakoda called the lake Snake, and 19th-century explorers knew it as Methy or Swan.",
+    "https://thecanadianencyclopedia.ca/en/article/sylvan-lake"
+   ]
+  ],
+  "facts": [],
+  "note": "a league; current fact is about the lake and town name, a tangent for a hockey association; no association history found",
+  "batch": "ab-22"
+ },
+ {
+  "i": 674,
+  "n": "Stettler Minor Hockey Association",
+  "t": "Stettler",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "At 12, Hayley Wickenheiser played for Alberta at the 1991 Canada Winter Games in a tournament for girls up to 17. She was the smallest player on the team and scored the winning goal in the final.",
+    "https://thecanadianencyclopedia.ca/en/article/hayley-wickenheiser"
+   ]
+  ],
+  "facts": [],
+  "note": "a league; current fact is about a hockey player, not this place",
+  "batch": "ab-22"
+ },
+ {
+  "i": 675,
+  "n": "Wetaskiwin Minor Hockey Association",
+  "t": "Wetaskiwin",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Jacques Plante took a puck to the face on 1 November 1959 and came back wearing a mask. He became the first goalie to wear one regularly.",
+    "https://thecanadianencyclopedia.ca/en/article/jacques-plante"
+   ]
+  ],
+  "facts": [],
+  "note": "a league; current fact is about a goalie mask, not this place",
+  "batch": "ab-22"
+ },
+ {
+  "i": 676,
+  "n": "Olds Minor Hockey Association",
+  "t": "Olds",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Willie O'Ree, the NHL's first Black player in 1958, had lost 95 per cent of the sight in his right eye to a puck two years earlier. He kept it as quiet as he could.",
+    "https://thecanadianencyclopedia.ca/en/article/willie-oree"
+   ]
+  ],
+  "facts": [],
+  "note": "oldsminorhockey.ca home and branding pages have no history; current fact is about an NHL player, not this place",
+  "batch": "ab-22"
+ },
+ {
+  "i": 679,
+  "n": "Dance Magic Studio",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Jules Léotard, who gave his name to the leotard, worked out the first flying trapeze act as a teenager, over the swimming pool at his father's house in Toulouse. The pool was his safety net.",
+    "https://www.historytoday.com/archive/months-past/first-flying-trapeze"
+   ]
+  ],
+  "facts": [],
+  "note": "current fact is about Jules Leotard; studio programs page has no history",
+  "batch": "ab-23"
+ },
+ {
+  "i": 681,
+  "n": "Red Deer Ringette Association",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "In ringette, nobody may carry the ring over a blue line. It has to be passed across to a teammate, which keeps the game full of passing.",
+    "https://www.ringette.ca/kids/how-to-play-ringette/"
+   ]
+  ],
+  "facts": [],
+  "note": "association site has no history; current fact is about ringette rules generally",
+  "batch": "ab-22"
+ },
+ {
+  "i": 682,
+  "n": "Lacoka Lacrosse Association",
+  "t": "Ponoka",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Lacrosse has been Canada's official national summer sport since 1994. Its roots are in stick ball games First Nations played long before European settlers arrived.",
+    "https://www.canada.ca/en/canadian-heritage/services/official-symbols-canada.html"
+   ]
+  ],
+  "facts": [],
+  "note": "lacokalacrosse.com would not load; a league with no story found; current fact is about lacrosse generally",
+  "batch": "ab-22"
+ },
+ {
+  "i": 683,
+  "n": "Didsbury Minor Hockey Association",
+  "t": "Didsbury",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Didsbury is named after Didsbury, near Manchester in England. Mennonite settlers from Ontario were among the first to farm the area, starting in 1893.",
+    "https://thecanadianencyclopedia.ca/en/article/didsbury"
+   ]
+  ],
+  "facts": [],
+  "note": "a league; current fact is about the town name, a tangent for a hockey association",
+  "batch": "ab-22"
+ },
+ {
+  "i": 684,
+  "n": "Camrose Ski Club Youth Nordic Skiing",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "replace",
+  "current": [
+   [
+    "Cross-country ski pioneer Herman Smith-Johannsen got the nickname Jackrabbit from Cree friends in Northern Ontario. He skied from the age of two until he was 106.",
+    "https://skimuseum.ca/remarkable-people/jackrabbit/"
+   ]
+  ],
+  "facts": [
+   [
+    "The Camrose Ski Club began in 1911 as the Fram Ski Club, named for the ship that carried Roald Amundsen to Antarctica.",
+    "https://albertashistoricplaces.com/2014/12/11/ski-flyers/"
+   ],
+   [
+    "Norwegian settlers made Camrose the birthplace of ski jumping in Alberta. In fall 1911 they started building a 50-foot scaffold tower with a long slide in the Stoney Creek Valley.",
+    "https://albertashistoricplaces.com/2014/12/11/ski-flyers/"
+   ],
+   [
+    "Adolph Marland won the club's first tournament in January 1912 with a 74-foot jump. The ski-flying world record set in 2011 is more than ten times that.",
+    "https://albertashistoricplaces.com/2014/12/11/ski-flyers/"
+   ],
+   [
+    "Early Camrose jumpers flew on skis made of hickory or oak, fitted with traditional Norwegian bindings.",
+    "https://www.tourismcamrose.com/sights/camrose-ski-hill"
+   ],
+   [
+    "The last Camrose ski jump, built of welded pipe for the 1990 Alberta Winter Games, came down in 2016.",
+    "https://www.tourismcamrose.com/sights/camrose-ski-hill"
+   ]
+  ],
+  "note": "Alberta Culture RETROactive blog (albertashistoricplaces.com) and Tourism Camrose ski hill page; club site only says one of Canada's oldest",
+  "batch": "ab-23"
+ },
+ {
+  "i": 687,
+  "n": "Ponoka Minor Hockey Association",
+  "t": "Ponoka",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "One of the first hockey games ever broadcast on radio, in Toronto in 1923, was called over an upright telephone.",
+    "https://thecanadianencyclopedia.ca/en/article/foster-hewitt"
+   ]
+  ],
+  "facts": [],
+  "note": "a league; current fact is about radio broadcasting, not this place",
+  "batch": "ab-22"
+ },
+ {
+  "i": 689,
+  "n": "Red Deer Minor Baseball T-Ball and Rally Cap",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "In a Rally Cap game, three teams share an hour. Two play while the third practises skills in the outfield, and they rotate every 20 minutes.",
+    "https://baseball.ca/baseball-puts-on-its-rally-cap"
+   ]
+  ],
+  "facts": [],
+  "note": "reddeerminorbaseball.com would not load; a program with no story; current fact describes Rally Cap generally",
+  "batch": "ab-22"
+ },
+ {
+  "i": 690,
+  "n": "Red Deer Lacrosse Association",
+  "t": "Red Deer",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Box lacrosse may owe its start to a false news story. A report of Australians playing seven a side in an indoor box wasn't true, but it helped inspire the Canadian game in 1931.",
+    "https://www.clhof.org/index.php/en/archives/galleries/gallery/37-archives/gallery/year-in-review/1042-1931"
+   ]
+  ],
+  "facts": [],
+  "note": "site has no history page, only recent youth team results; current fact is about box lacrosse generally",
+  "batch": "ab-22"
+ },
+ {
+  "i": 691,
+  "n": "Camrose Minor Ball Association",
+  "t": "Camrose",
+  "verdict": "generic",
+  "action": "clear",
+  "current": [
+   [
+    "Babe Ruth hit his first professional home run in Toronto in 1914, at age 19, at a ballpark on Hanlan's Point. Legend says the ball landed in Lake Ontario.",
+    "https://thecanadianencyclopedia.ca/en/article/toronto-feature-hanlans-point"
+   ]
+  ],
+  "facts": [],
+  "note": "camroseball.com would not load; a league with no story; current fact is about Babe Ruth, not this place",
+  "batch": "ab-22"
+ },
+ {
   "i": 692,
   "n": "Camrose Sea Serpents Swim Club",
   "t": "Camrose",
@@ -12347,6 +14029,17 @@
   ],
   "note": "Club 'The Club' page; current fact was Marilyn Bell, not this club",
   "batch": "ab-08"
+ },
+ {
+  "i": 695,
+  "n": "Town of Olds Summer Day Camps",
+  "t": "Olds",
+  "verdict": "none",
+  "action": "keep",
+  "current": [],
+  "facts": [],
+  "note": "town day camp program page; only this year's camp themes, no story of its own",
+  "batch": "ab-23"
  },
  {
   "i": 696,
