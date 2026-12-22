@@ -280,7 +280,7 @@ settled the doubt, so the detail was loosened or taken out.
 - Sky Zone Wayne (Wayne): fixed
 - Wild West City (Stanhope): fixed
 - Masar Park (Montville): fixed
-- Lake Parsippany Park (Parsippany): softened
+- Lake Parsippany Park (Parsippany): fixed
 - Stonybrook Swim Club (Butler): fixed
 - Pompton Valley Rail Trail (Pequannock): fixed
 - Greenwood Gardens (Short Hills): fixed
