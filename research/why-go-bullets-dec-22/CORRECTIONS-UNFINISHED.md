@@ -5,101 +5,17 @@ bullets, apply.js, card.patch and HANDOFF.md don't depend on it and can be used 
 
 LOOKS-WRONG.md flags 287 listings. 290 are counted here, because three duplicate North Jersey listings are counted with the ones they repeat.
 
-- Settled: 73. Looked up on official pages and written, with sources.
-- Drafted: 217. Written, with sources, but not reread yet, so read each one against its source first.
+- Settled: 290. Looked up on official pages and written, with sources.
+- Drafted: 0. Written, with sources, but not reread yet, so read each one against its source first.
 - Left: 0. Nothing usable was saved. Start these from LOOKS-WRONG.md.
 
 In corrections-UNFINISHED.json each line has the new ed, tip, wg and wt, the source, why, any lapsing rows (xt) and any other field to
 change (set), beside the text it replaces (was). A verdict of fine means the listing stays as it is. softened means nothing official
 settled the doubt, so the detail was loosened or taken out.
 
-## Settled (73)
+## Settled (290)
 
-### Maine (23)
-
-- Harold Alfond Sports Arena (Orono): fixed
-- Memorial Gym (The Pit) (Orono): fixed
-- Harold Alfond Forum (Biddeford): fixed
-- Underhill Arena (Lewiston): fixed
-- Harold Alfond Athletics and Recreation Center (Waterville): fixed
-- South Portland Public Library (South Portland): fixed
-- Scarborough Public Library (Scarborough): fixed
-- Ellsworth Public Library (Ellsworth): softened
-- Walker Memorial Library (Westbrook): softened
-- Jesup Memorial Library (Bar Harbor): fixed
-- Johnson Hall Performing Arts Center (Gardiner): fixed
-- Buker Community Center (Augusta): fixed
-- Portland Winter Farmers' Market (Portland): fixed
-- Gateway Holiday Market (York): fixed
-- Brunswick-Topsham Land Trust Farmers' Market (Brunswick): fixed
-- Skowhegan State Fairgrounds (Skowhegan): fixed
-- Waterford World's Fairgrounds (Waterford): fixed
-- Pittston Fairgrounds (Pittston): fixed
-- Sunflower Farm Creamery (Cumberland): fixed
-- Boothby's Farm Market & Orchard (Livermore): fixed
-- Long Lake Public Library (St. Agatha): fixed
-- Jay-Niles Memorial Library (Jay): fixed
-- Carrabassett Valley Public Library (Carrabassett Valley): fixed
-
-### North Jersey (17)
-
-- Passaic County 4-H (Wayne): fixed
-- Boys & Girls Club of Wayne (Boys & Girls Clubs of Northwest New Jersey) (Wayne): fixed
-- Montville Soccer Association (Montville): fixed
-- Dream Dance Academy (Ledgewood): fixed
-- East Hanover Soccer Club (East Hanover): fixed
-- MLBTB Soccer Club (Boonton Township): softened
-- Hackettstown Historical Society Museum (Hackettstown): softened
-- Roaring Rock Park (Washington Township): fixed
-- Cornelius Low House Museum (Piscataway): fixed
-- Merrill Park (Iselin): fixed
-- Henry Hudson Trail (Bayshore section) (Aberdeen): fixed
-- Chester Public Library (Chester): fixed
-- Parkway Lanes (Elmwood Park): fixed
-- Farmview Golf Center Miniature Golf (Hackettstown): fixed
-- Apple Ridge Orchards (Warwick): fixed
-- Launch Riverdale (Riverdale): fixed
-- Memorial Park (Nyack) (Nyack): fixed
-
-### Central Alberta (33)
-
-- Shane Homes YMCA at Rocky Ridge (Calgary): fixed
-- Popow's Kinsmen Park (Lacombe): fixed
-- Westview Park (Lacombe): fixed
-- LaunchPad Trampoline Park (Westside) (Edmonton): fixed
-- Flying Squirrel Trampoline Park South Calgary (Calgary): fixed
-- Drayton Valley Museum (Drayton Valley): fixed
-- Drayton Valley Municipal Library (Drayton Valley): fixed
-- Vegreville Centennial Library (Vegreville): fixed
-- Onoway Public Library (Onoway): softened
-- Thorsby Municipal Library (Thorsby): fixed
-- Bon Accord Public Library (Bon Accord): fixed
-- Metro Kalyn Community Library (Bruderheim): softened
-- Morinville Splash Park (Morinville): fixed
-- Elnora & District Museum (Elnora): fixed
-- Vegreville Bowling Lanes (Vegreville): fixed
-- Bear Street, Banff (Banff): fixed
-- Pembina River Provincial Park (Entwistle): fixed
-- Haskayne Legacy Park (Calgary): fixed
-- Rothney Astrophysical Observatory Space Nights (Priddis): fixed
-- Clifford E. Lee Nature Sanctuary (Parkland County): fixed
-- River Valley Adventure Co. rentals (Edmonton): fixed
-- Hagerman Park (Sylvan Lake): fixed
-- Dodds Lake (Innisfail): fixed
-- Jubilee Park & REMAX Spray Park (Spruce Grove): fine
-- Jubilee Park toboggan hill (Camrose): fixed
-- Grosvenor Park toboggan hill (St. Albert): fixed
-- Dinosaur Provincial Park (Patricia): fine
-- Red Deer Minor Ball Hockey League (Red Deer): fixed
-- Red Deer Silhouettes Artistic Swim Club (Red Deer): fixed
-- Stettler Minor Hockey Association (Stettler): softened
-- Red Deer Nordic Ski Club (Red Deer): fixed
-- Calgary Canoe Club canoe rentals and youth paddling camps (Calgary): fixed
-- Crossfield Municipal Library (Crossfield): fixed
-
-## Drafted (217)
-
-### Maine (114)
+### Maine (137)
 
 - Patten Free Library (Bath): fixed
 - Mitchell Field (Harpswell): fixed
@@ -124,6 +40,29 @@ settled the doubt, so the detail was loosened or taken out.
 - Pemaquid Pond Preserve (Bremen): fixed
 - Mantle Lake Park (Presque Isle): fixed
 - Sidney J. Watson Arena (Brunswick): fixed
+- Harold Alfond Sports Arena (Orono): fixed
+- Memorial Gym (The Pit) (Orono): fixed
+- Harold Alfond Forum (Biddeford): fixed
+- Underhill Arena (Lewiston): fixed
+- Harold Alfond Athletics and Recreation Center (Waterville): fixed
+- South Portland Public Library (South Portland): fixed
+- Scarborough Public Library (Scarborough): fixed
+- Ellsworth Public Library (Ellsworth): softened
+- Walker Memorial Library (Westbrook): softened
+- Jesup Memorial Library (Bar Harbor): fixed
+- Johnson Hall Performing Arts Center (Gardiner): fixed
+- Buker Community Center (Augusta): fixed
+- Portland Winter Farmers' Market (Portland): fixed
+- Gateway Holiday Market (York): fixed
+- Brunswick-Topsham Land Trust Farmers' Market (Brunswick): fixed
+- Skowhegan State Fairgrounds (Skowhegan): fixed
+- Waterford World's Fairgrounds (Waterford): fixed
+- Pittston Fairgrounds (Pittston): fixed
+- Sunflower Farm Creamery (Cumberland): fixed
+- Boothby's Farm Market & Orchard (Livermore): fixed
+- Long Lake Public Library (St. Agatha): fixed
+- Jay-Niles Memorial Library (Jay): fixed
+- Carrabassett Valley Public Library (Carrabassett Valley): fixed
 - Madison Public Library (Madison): fixed
 - New Portland Community Library (New Portland): fixed
 - Shaw Public Library (Mercer) (Mercer): fixed
@@ -249,7 +188,7 @@ settled the doubt, so the detail was loosened or taken out.
 - WeAre Home Educators Co-op (Goffstown): fixed
 - Meredith Parks and Recreation (Meredith): fixed
 
-### North Jersey (39)
+### North Jersey (56)
 
 - Park Lake (Rockaway): remove
 - Memorial Park (Rockaway) (Rockaway): fixed
@@ -290,8 +229,25 @@ settled the doubt, so the detail was loosened or taken out.
 - Museum of Early Trades & Crafts (Madison): fixed
 - Calderone School of Music East Hanover (East Hanover): fixed
 - Kinnelon Junior Football and Cheer (Kinnelon): fixed
+- Passaic County 4-H (Wayne): fixed
+- Boys & Girls Club of Wayne (Boys & Girls Clubs of Northwest New Jersey) (Wayne): fixed
+- Montville Soccer Association (Montville): fixed
+- Dream Dance Academy (Ledgewood): fixed
+- East Hanover Soccer Club (East Hanover): fixed
+- MLBTB Soccer Club (Boonton Township): softened
+- Hackettstown Historical Society Museum (Hackettstown): softened
+- Roaring Rock Park (Washington Township): fixed
+- Cornelius Low House Museum (Piscataway): fixed
+- Merrill Park (Iselin): fixed
+- Henry Hudson Trail (Bayshore section) (Aberdeen): fixed
+- Chester Public Library (Chester): fixed
+- Parkway Lanes (Elmwood Park): fixed
+- Farmview Golf Center Miniature Golf (Hackettstown): fixed
+- Apple Ridge Orchards (Warwick): fixed
+- Launch Riverdale (Riverdale): fixed
+- Memorial Park (Nyack) (Nyack): fixed
 
-### Central Alberta (34)
+### Central Alberta (67)
 
 - Maskepetoon Park (Red Deer): fixed
 - Homeschool Sports Sampler (Collicutt Centre) (Red Deer): fixed
@@ -310,6 +266,39 @@ settled the doubt, so the detail was loosened or taken out.
 - Fort Heritage Precinct (NWMP Fort) (Fort Saskatchewan): fixed
 - Government House (Edmonton): fixed
 - Big Knife Provincial Park (Flagstaff County): fixed
+- Shane Homes YMCA at Rocky Ridge (Calgary): fixed
+- Popow's Kinsmen Park (Lacombe): fixed
+- Westview Park (Lacombe): fixed
+- LaunchPad Trampoline Park (Westside) (Edmonton): fixed
+- Flying Squirrel Trampoline Park South Calgary (Calgary): fixed
+- Drayton Valley Museum (Drayton Valley): fixed
+- Drayton Valley Municipal Library (Drayton Valley): fixed
+- Vegreville Centennial Library (Vegreville): fixed
+- Onoway Public Library (Onoway): softened
+- Thorsby Municipal Library (Thorsby): fixed
+- Bon Accord Public Library (Bon Accord): fixed
+- Metro Kalyn Community Library (Bruderheim): softened
+- Morinville Splash Park (Morinville): fixed
+- Elnora & District Museum (Elnora): fixed
+- Vegreville Bowling Lanes (Vegreville): fixed
+- Bear Street, Banff (Banff): fixed
+- Pembina River Provincial Park (Entwistle): fixed
+- Haskayne Legacy Park (Calgary): fixed
+- Rothney Astrophysical Observatory Space Nights (Priddis): fixed
+- Clifford E. Lee Nature Sanctuary (Parkland County): fixed
+- River Valley Adventure Co. rentals (Edmonton): fixed
+- Hagerman Park (Sylvan Lake): fixed
+- Dodds Lake (Innisfail): fixed
+- Jubilee Park & REMAX Spray Park (Spruce Grove): fine
+- Jubilee Park toboggan hill (Camrose): fixed
+- Grosvenor Park toboggan hill (St. Albert): fixed
+- Dinosaur Provincial Park (Patricia): fine
+- Red Deer Minor Ball Hockey League (Red Deer): fixed
+- Red Deer Silhouettes Artistic Swim Club (Red Deer): fixed
+- Stettler Minor Hockey Association (Stettler): softened
+- Red Deer Nordic Ski Club (Red Deer): fixed
+- Calgary Canoe Club canoe rentals and youth paddling camps (Calgary): fixed
+- Crossfield Municipal Library (Crossfield): fixed
 - Arrowwood Municipal Library (Arrowwood): fixed
 - Hussar Arena (Hussar): softened
 - Bibliothèque de Beaumont Library (Beaumont): fixed
@@ -327,5 +316,7 @@ settled the doubt, so the detail was loosened or taken out.
 - Bissell Thrift Shop (Edmonton): fixed
 - BGC Camrose (Camrose): fixed
 - Bronx Bowling (Edmonton): fixed
+
+## Drafted (0)
 
 ## Left (0)
