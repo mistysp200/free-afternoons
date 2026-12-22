@@ -1,12 +1,12 @@
 # Corrections to the doubtful write-ups: UNFINISHED
 
-Paused on the owner's word on December 22, 2026, partway through. Don't apply corrections-UNFINISHED.json as it stands. The finished
+In progress, December 22, 2026. Don't apply corrections-UNFINISHED.json as it stands. The finished
 bullets, apply.js, card.patch and HANDOFF.md don't depend on it and can be used now.
 
 LOOKS-WRONG.md flags 287 listings. 290 are counted here, because three duplicate North Jersey listings are counted with the ones they repeat.
 
 - Settled: 73. Looked up on official pages and written, with sources.
-- Drafted: 92. Written, with sources, but stopped before the last reread, so read each one against its source first.
+- Drafted: 92. Written, with sources, but not reread yet, so read each one against its source first.
 - Left: 125. Nothing usable was saved. Start these from LOOKS-WRONG.md.
 
 In corrections-UNFINISHED.json each line has the new ed, tip, wg and wt, the source, why, any lapsing rows (xt) and any other field to
