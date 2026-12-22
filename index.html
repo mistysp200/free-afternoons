@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fNWJbYdFA7lTRMh9h1IqVDzpNWaR/cDgOcdz3BpWCWg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LpgrRsg9MAcS710+/OmmJjSQUqV8ltpRb86V9HAxvzo=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="01bf3dceab">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
@@ -27,6 +27,8 @@
 <meta name="apple-mobile-web-app-title" content="Free Afternoons">
 <meta name="theme-color" content="#0f5c3f" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b4330" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="hero-maine-m.webp" as="image" type="image/webp" media="(max-width:600px)" fetchpriority="high">
+<link rel="preload" href="hero-maine.webp" as="image" type="image/webp" media="(min-width:600.02px)" fetchpriority="high">
 <link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
@@ -172,7 +174,9 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
 #fromList li[aria-selected=true]{background:var(--soft)}@media(hover:hover){#fromList li:hover{background:var(--soft)}}
 #fromList li.none{color:var(--mute);font-weight:400;cursor:default}
-.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent)),url(hero-maine.jpg) center 70%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
+/* the banner photo (tools/build-hero.py): the whole photo, and on phones just the slice a phone shows; preloaded in the head */
+:root{--hi:url(hero-maine.webp)}@media(max-width:600px){:root{--hi:url(hero-maine-m.webp)}}
+.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent)),var(--hi) center 70%/cover var(--sea);color:#fff;padding:20px max(3vw,16px) 22px}
 .hero h1,.hero .hsub,.hero .mtag{text-shadow:0 1px 3px rgb(0 0 0/.35)}
 /*MAINE-BANNER*/
 /* Maine's banner photo (Cathedral Trail) has bright clouds behind the headline: a soft dark band sits behind the headline and subtitle only, plus a quiet photo credit. The Alberta and North Jersey builds drop this block. */
@@ -3912,7 +3916,7 @@ async function friendCardDraw(o){
   return c}
 /* FCARD-END */
 const inviteURL=()=>location.origin+location.pathname.replace(/[^/]*$/,"")+"invite/#friend="+MYCODE;
-const cardPhoto=async()=>{const h=$(".hero");if(!h)return{};const m=(getComputedStyle(h).backgroundImage.match(/url\(["']?([^"')]+)["']?\)/g)||[]).pop();if(!m)return{};const u=m.replace(/^url\(["']?|["']?\)$/g,"");return{photo:await loadImg(u),focus:REGION==="ab"?[.21,0]:REGION==="nj"?[.5,.3]:[.5,.7]}};
+const cardPhoto=async()=>{const h=$(".hero");if(!h)return{};const m=(getComputedStyle(h).backgroundImage.match(/url\(["']?([^"')]+)["']?\)/g)||[]).pop();if(!m)return{};const u=m.replace(/^url\(["']?|["']?\)$/g,"").replace("-m.webp",".webp");return{photo:await loadImg(u),focus:REGION==="ab"?[.21,0]:REGION==="nj"?[.5,.3]:[.5,.7]}};
 async function openFriendCard(){if(!MYCODE||!ME)return;const dlg=$("#tcard"),m=friendMsg(),tc=touchDevice();
   $("#tcTitle").textContent="Your friend card";$("#tcImg").removeAttribute("src");$("#tcBtns").innerHTML="";$("#tcNote").textContent="Making your card…";if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
   await Promise.all(["800 60px Archivo","700 30px Archivo","500 24px Inter","600 18px Inter","800 40px 'FA Wordmark'","italic 700 40px 'FA Wordmark'"].map(f=>document.fonts.load(f).catch(()=>{})));

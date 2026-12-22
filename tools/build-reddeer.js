@@ -90,7 +90,8 @@ repRe(/<div class="faiths"[\s\S]*?<\/svg>\n\s*<\/div><\/footer>/, "</footer>");
 /* Alberta: the day cards get a firmer tint, so their text reads over the bright mountains */
 rep(`color-mix(in srgb,var(--sea) 60%,#000) 32%,transparent)`, `color-mix(in srgb,var(--sea) 60%,#000) 46%,transparent)`);
 rep(`color-mix(in srgb,var(--sea) 60%,#000) 44%,transparent)`, `color-mix(in srgb,var(--sea) 60%,#000) 58%,transparent)`);
-rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) 21% 0%/cover`);
+rep(`hero-maine`, `hero`, 4); /* the banner files: hero.webp and hero-m.webp, twice each (preload, style) */
+rep(`var(--hi) center 70%/cover`, `var(--hi) 21% 0%/cover`);
 /* a lighter wash over the photo, so the Rockies show through */
 rep(`.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent))`, `.hero{background:linear-gradient(color-mix(in srgb,var(--sea) 72%,transparent),color-mix(in srgb,var(--sea) 52%,transparent))`);
 /* Maine-only extras: the hero text shadow and the About photo */

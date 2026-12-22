@@ -52,7 +52,8 @@ repRe(/<img src="about-maine\.jpg"[^>]*>/, "");
 rep(`<div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`, `<p class="note">Spot something wrong? Email <a href="mailto:freeafternoonsapp@gmail.com">freeafternoonsapp@gmail.com</a>.</p>\n    <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">`);
 
 /* hero: White Mountains ridges from a summit, Sept 2026 (hero.jpg, 2400x1200, the owner's own photo, cropped to leave out the hikers) */
-rep(`url(hero-maine.jpg) center 70%/cover`, `url(hero.jpg) center 55%/cover`);
+rep(`hero-maine`, `hero`, 4); /* the banner files: hero.webp and hero-m.webp, twice each (preload, style) */
+rep(`var(--hi) center 70%/cover`, `var(--hi) center 55%/cover`);
 /* Granite slate, light and dark (New Hampshire is the Granite State) */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#f8f9f9,#0e1418);--ink:light-dark(#1b2a33,#e8eef2);--mute:light-dark(#566670,#a6b4bd);--line:light-dark(#dfe4e6,#33434d);--soft:light-dark(#eef1f2,#141d23);--card:light-dark(#ffffff,#111a20);--sea:light-dark(#34526b,#223646);--sea2:light-dark(#3f6a8c,#a9cbe6);--spruce:var(--sea2);--buoy:var(--sea2);--buoyBg:light-dark(#e6eef4,#16262f);--gold:light-dark(#3f6a8c,#46708f);--onGold:#fff;--mapb:var(--gold);--onMap:#fff;--hlB:#cfe3f3;--cntc:var(--gold)}`);
 

@@ -58,6 +58,7 @@ for (const dir of ["", "reddeer/", "nnj/", "nh/"]) {
   rep(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(H.intro)}">`);
   rep(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${url}">`);
   rep(/<meta name="claude:search" content="[^"]*">/, `<meta name="claude:search" content="${esc(title)}: ${esc(H.intro)}">`);
+  rep(/(?:<link rel="preload" href="hero[^>]*>\n){2}/, "");   // this page hides the banner
   repBody(`<body data-tab="places">`, `<body data-tab="places" data-page="homeschool">`);
   s = s.replace(`<section class="hero">`, () => staticPage(dir, H) + `<section class="hero">`);
   if (!s.includes(`id="hsStatic"`)) throw new Error(dir + "homeschool.html: hero not found for the static text");
