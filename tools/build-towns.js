@@ -17,6 +17,7 @@
 
    Run from the project folder:  node tools/build-towns.js   (after build-places.js, before build-sitemap.js) */
 const { fs, path, ROOT, BASE, esc, slugify, months, miles, byName, c, TOWN, live, index, at, cost, isFree, facts, lead, list, theme, newest, month, page, crumbs, SLUGS, print } = require("./page-bits.js");
+const REC = require("./town-rec.js").towns("me"), recList = require("./town-rec.js").list;   // stops the build when a named listing has closed
 const { topics } = require("./topic-rules.js");
 const OUT = path.join(ROOT, "towns");
 const MIN = 10, KINDS = 3, FLOOR = 8;                                          // TOWN RULE
@@ -65,9 +66,10 @@ const files = new Map();
 for (const x of towns) {
   const tips = new Set(x.picks.filter(k => k.endsWith(":tip")).map(k => k.slice(0, -4)));
   const { t, ps, slug } = x, url = `${BASE}towns/${slug}/`, title = `Things to do with kids in ${t}, Maine`;
+  const rec = REC[t], recP = rec && rec.listing && live.find(p => p.n === rec.listing && index(p) && SLUGS[p.id]);
   const picks = x.picks.map(k => { const id = k.split(":")[0], p = at.get(id); if (!p || !index(p) || p.t !== t) { note.push(`${t}: pick ${id}${p ? ` (${p.n})` : ""} is closed, merged or in another town; skipped`); return null; } return p; }).filter(Boolean);
   if (picks.length < 4) bad.push(`${t}: only ${picks.length} usable picks; choose more in tools/town-pages.json`);
-  const rest = ps.filter(p => !picks.includes(p));                   // "More in X" leaves out the places already under "Good places to start"
+  const rest = ps.filter(p => !picks.includes(p) && p !== recP);                   // "More in X" leaves out the places already under "Good places to start"
   const free = ps.filter(isFree).length, hs = ps.filter(p => p.hsp).sort(byName);
   const eats = (c.window.EATS || []).filter(e => e.t === t && e.web).sort((a, b) => miles(x.ll, a.ll) - miles(x.ll, b.ll));
   eats.filter(e => e.bo).forEach(e => { const i = eats.indexOf(e); if (i > 1) { eats.splice(i, 1); eats.splice(1, 0, e); } });   // a nudged spot (bo) moves up to second, never first
@@ -79,7 +81,10 @@ for (const x of towns) {
 <h1>${esc(title)}</h1>
 <p class="lead">${intro(x)}</p>
 <p class="tally"><b>${ps.length}</b> checked places in ${esc(t)}${free ? `, <b>${free}</b> of them free to visit` : ""}. Latest check: ${month(newest(ps))}.</p>
-<p><a class="go" href="../../">See what's open on your day</a></p>
+<p><a class="go" href="../../">See what's open on your day</a></p>${rec ? `
+<section class="trec"><h2>Town rec and sports</h2>
+<p>${esc(rec.who)}${rec.sports.length ? ` ${esc(rec.sports[0][0].toUpperCase() + recList(rec.sports).slice(1))}.` : ""}</p>
+<p><a class="go" href="${esc(rec.url)}">See sports and sign up</a>${recP ? ` <a class="more" href="../../places/${SLUGS[recP.id]}/">Ages, cost and dates</a>` : ""}</p></section>` : ""}
 <h2>Good places to start</h2>
 <ul class="picks">
 ${picks.map(p => { const f = facts(p); return `<li><h3>${link(p)}</h3>${f ? `<p class="fx">${esc(f)}</p>` : ""}<p>${esc(lead(tips.has(p.id) ? p.tip : p.ed || p.tip))}</p></li>`; }).join("\n")}

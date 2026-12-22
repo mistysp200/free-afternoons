@@ -55,6 +55,9 @@ module.exports = {
     ["library", "Portland", ["Portland Public Library", "South Portland Public Library"], 3],
     ["libraries", 0, ["Skidompha Library"], 2],
     ["liberry", 0, ["Skidompha Library", "Patten Free Library"], 4],
+    // town rec: listings with rec:1 (tools/town-rec.json), nearest first
+    ["town rec", "Brunswick", ["Brunswick Parks & Recreation (youth programs)", "Topsham Parks & Recreation (youth programs)"], 4],
+    ["rec league", "Augusta", ["Buker Community Center"], 3],
     // pick your own: the pyo flag and crops (p.cr) are searchable; "pick out books" isn't u-pick
     ["pick your own", 0, ["Boothby's Farm Market & Orchard", "Pumpkin Valley Farm", "Treworgy Family Orchards", "McDougal Orchards"], 20, { not: /Library/ }],
     ["u-pick", 0, ["Boothby's Farm Market & Orchard", "McDougal Orchards"], 20],

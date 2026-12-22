@@ -6,6 +6,7 @@
 .town a{text-underline-offset:2px}
 .kind a{color:inherit}
 .tally{margin:0 0 16px;color:#5d6862;font-size:15px}.tally b{color:#1d2621}
+.trec{margin:22px 0 0;padding:16px 18px;background:#fff;border:1px solid #e3e1da;border-radius:14px}.town .trec h2{margin:0;font-size:20px}.trec p{margin:6px 0 0;font-size:16px}.trec p+p{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
 .picks{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
 .picks li{margin:0;padding:14px 16px;background:#fff;border:1px solid #e3e1da;border-radius:14px}
 .picks h3{margin:0;font-size:17px;line-height:1.3}

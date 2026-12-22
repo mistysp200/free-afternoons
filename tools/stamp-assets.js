@@ -33,6 +33,9 @@ for (const dir of ["", "reddeer", "nnj", "nh"]) {
   const pre = /<meta name="fa-more" content="places-more\.js\?v=[0-9a-f]*">/g;
   if ((s.match(pre) || []).length !== 1) throw new Error(`${label}: expected one <meta name="fa-more">`);
   s = s.replace(pre, `<meta name="fa-more" content="places-more.js?v=${fp([fs.readFileSync(path.join(ROOT, dir, "places-more.js"))])}">`);
+  const rre = /<meta name="fa-rec" content="rec\.js\?v=[0-9a-f]*">/g;                                          // town rec by town, fetched when Sports & clubs opens
+  if ((s.match(rre) || []).length !== 1) throw new Error(`${label}: expected one <meta name="fa-rec">`);
+  s = s.replace(rre, `<meta name="fa-rec" content="rec.js?v=${fp([fs.readFileSync(path.join(ROOT, dir, "rec.js"))])}">`);
   for (const [, u] of s.matchAll(/<link rel="preload" href="([^"]+)" as="script">/g)) if (!s.includes(`<script src="${u}"></script>`)) throw new Error(`${label}: ${u} is preloaded but loaded from another address, so it would download twice`);
   if (s !== before) { fs.writeFileSync(f, s); changed++; }
 }

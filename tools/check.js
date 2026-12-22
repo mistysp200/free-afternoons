@@ -22,6 +22,8 @@ try { execFileSync(process.execPath, ["tools/build-nh.js"], { stdio: "inherit" }
 catch (e) { fail("build-nh failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-list.js"], { stdio: "inherit" }); ok("places.js split for the pages (list and card details), and the two add up"); }
 catch (e) { fail("build-list failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/town-rec.js"], { stdio: "inherit" }); ok("town rec by town written for all four sites"); }
+catch (e) { fail("town rec data (tools/town-rec.json)"); }
 try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
 catch (e) { fail("stamp-assets failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inherit" }); ok("Homeschool Resources pages built"); }
