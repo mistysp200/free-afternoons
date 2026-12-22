@@ -21,12 +21,12 @@ for (const d of SITES) {
     const u = BASE + d + "places/" + slug + "/"; urls.push(u);
     const m = h.match(/<meta property="og:updated_time" content="(\d{4}-\d{2}-\d{2})">/); if (m) lastmod[u] = m[1];
   }
-  /* town pages (tools/build-towns.js), Maine only */
-  const td = path.join(ROOT, d, "towns"); if (d === "" && fs.existsSync(td)) for (const slug of ["", ...fs.readdirSync(td).sort()]) {
+  /* town and topic pages (tools/build-towns.js, build-topics.js), Maine only */
+  if (d === "") for (const k of ["towns", "topics"]) { const td = path.join(ROOT, k); if (fs.existsSync(td)) for (const slug of ["", ...fs.readdirSync(td).sort()]) {
     const f = path.join(td, slug, "index.html"); if (!fs.existsSync(f) || noindex(f)) continue;
-    const u = BASE + "towns/" + (slug ? slug + "/" : ""); urls.push(u);
+    const u = BASE + k + "/" + (slug ? slug + "/" : ""); urls.push(u);
     const m = fs.readFileSync(f, "utf8").match(/<meta property="og:updated_time" content="(\d{4}-\d{2}-\d{2})">/); if (m) lastmod[u] = m[1];
-  }
+  } }
   for (const p of PAGES) { const f = path.join(ROOT, d, p + ".html"); if (fs.existsSync(f) && !noindex(f)) urls.push(BASE + d + p + (p === "homeschool" ? "" : ".html")); }
 }
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ""}</url>`).join("\n")}\n</urlset>\n`);

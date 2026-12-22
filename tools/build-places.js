@@ -162,7 +162,7 @@ ${near.length ? `<h2>Nearby</h2>\n<ul class="near">${near.map(({ q, d }) => `<li
 <header><a class="brand" href="../">Free Afternoons <span>· ${esc(S.region)}</span></a></header>
 <main class="az">
 <h1>All places, town by town</h1>
-<p class="lead">Every listing on Free Afternoons ${esc(S.region)}, ${n} in all. <a class="go" href="../">Open the planner</a> to see what's open on your day and how far each one is.${S.key === "me" && TOWNS.size ? ` Or <a href="../towns/">start with a town</a>.` : ""}</p>
+<p class="lead">Every listing on Free Afternoons ${esc(S.region)}, ${n} in all. <a class="go" href="../">Open the planner</a> to see what's open on your day and how far each one is.${S.key === "me" && TOWNS.size ? ` Or <a href="../towns/">start with a town</a> or <a href="../topics/">a topic</a>.` : ""}</p>
 <nav class="towns">${towns.map(([t], i) => `<a href="#t${i}">${esc(t.replace(/, [^,]+$/, ""))}</a>`).join(" ")}</nav>
 ${towns.map(([t, ps], i) => `<h2 id="t${i}">${esc(t)}</h2>\n<ul>${ps.sort((a, b) => a.n.localeCompare(b.n)).map(p => `<li><a href="${map[p.id]}/">${esc(p.n)}</a> <span>${esc(TYPES[p.ty] || "")}</span></li>`).join("")}</ul>`).join("\n")}
 </main>

@@ -17,3 +17,10 @@
 .chips{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .chips li{margin:0;padding:7px 14px;background:#fff;border:1px solid #e3e1da;border-radius:999px;font-size:16px}
 @media(min-width:680px){.picks{grid-template-columns:1fr 1fr}.town .near{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}}
+
+/* Topic pages (/topics/…), written by tools/build-topics.js, use everything above */
+.town h3[id]{scroll-margin-top:12px}
+.lend{list-style:none;padding:0;margin:8px 0 0}
+.lend li{margin:0;padding:8px 0;font-size:15px;line-height:1.5;border-bottom:1px solid #e3e1da}
+.lend a{font-size:16px}.lend span{color:#5d6862;font-size:14px}
+@media(min-width:680px){.lend{columns:2;column-gap:28px}.lend li{break-inside:avoid}}

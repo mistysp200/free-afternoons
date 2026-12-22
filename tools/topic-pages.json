@@ -1,0 +1,74 @@
+{
+ "free": {
+  "nav": "Free places",
+  "title": "Free things to do with kids in Maine",
+  "desc": "{count} free places for families in Maine: museums, beaches, lighthouses, farms and skating rinks, with hours and parking checked. Start with {picks}.",
+  "intro": "Several of Maine's art museums never charge, including the [[p1|Bowdoin College Museum of Art]] in Brunswick and the [[p328|Colby College Museum of Art]] in Waterville. Outdoors, you can walk nearly a mile over granite blocks to the [[p1574|Rockland Breakwater Lighthouse]], or see how Atlantic salmon are raised at the [[p215|Craig Brook hatchery]] in Orland. This page covers museums, beaches, lighthouses, farms and rinks. Most trails and playgrounds are free too; those are under [[topic:playgrounds|playgrounds]], [[topic:dog-friendly-trails|dog-friendly trails]] and [[/towns/|each town]].",
+  "tally": "free places",
+  "more": "More free places",
+  "picks": ["p1", "p328", "p1574", "p215", "p1414", "p365", "p1479", "p1001"]
+ },
+ "sledding": {
+  "nav": "Sledding and tubing",
+  "title": "Where to go sledding with kids in Maine",
+  "desc": "{count} sledding hills and snow tubing parks in Maine, with cost, parking and who each one suits. Start with {picks}.",
+  "intro": "[[p35|Salt Bay Farm]] in Damariscotta has two hills, a gentler one and a faster one, so mixed ages can share an afternoon. In Portland, the [[p1825|Riverside golf course]] opens its hills for sledding and makes ice on two big rinks, so pack skates as well. To skip the climb back up, [[p1532|Seacoast Adventure]] in Windham and [[p1390|New Hermon Mountain]] have lift-served snow tubing, both with rules for small riders worth reading first. Elsewhere, plan on bringing your own sled.",
+  "tally": "sledding and tubing spots",
+  "more": "More places to sled",
+  "picks": ["p35~sledding hills", "p1825", "p1532", "p1390", "p52~sledding", "p136~sled", "p1820", "p172"]
+ },
+ "rainy-day": {
+  "nav": "Rainy days",
+  "title": "Rainy-day and indoor things to do with kids in Maine",
+  "desc": "{count} indoor places for families in Maine: museums, pools, rinks, climbing, bowling and trampolines, with hours and cost checked. Start with {picks}.",
+  "intro": "The [[p9|Children's Museum & Theatre]] in Portland and the [[p202|Maine Discovery Museum]] in Bangor each have three floors of hands-on exhibits. If the kids need to move, there's a roller rink in Auburn, the [[p357|Rollodrome]], that has been open since 1954, and a [[p1414|three-level indoor play structure]] in South Portland that costs nothing. Many small museums and historic houses open only for part of the year, so check the months beside each name.",
+  "tally": "indoor places",
+  "more": "More indoor places",
+  "picks": ["p9", "p202", "p1414", "p5", "p357", "p525", "p205", "p203"]
+ },
+ "library-passes": {
+  "nav": "Library passes",
+  "title": "Maine museums and parks you can visit with a library pass",
+  "desc": "{count} Maine museums, gardens and state parks with a pass you can borrow from a library, and which {libs} libraries lend them. Start with {picks}.",
+  "intro": "Check with your library before you buy tickets. We found {n:p50} that lend a pass to the [[p50|Coastal Maine Botanical Gardens]]. The [[p199|Portland Museum of Art]] pass is at {n:p199}, and {n:p42} lend one for the state parks. Some passes cover admission and others lower the price, and each library sets its own rules on who can borrow, how far ahead to reserve and which months a pass runs.",
+  "tally": "places with a pass to borrow",
+  "more": "More places with passes",
+  "picks": ["p50", "p199", "p9", "p7", "p4", "p202", "p49", "p42"]
+ },
+ "dog-friendly-trails": {
+  "nav": "Dog-friendly trails",
+  "title": "Dog-friendly trails for families in Maine",
+  "desc": "{count} Maine trails and preserves where the dog can come, with the leash rule for each one from the trail's own page. Start with {picks}.",
+  "intro": "Most of these trails ask for a leash, and the rule for each is beside its name. A few give dogs more room: at [[p86|Penny Lake Preserve]] in Boothbay Harbor they can go off leash if they stay in sight and come when called, and [[p491|Hinckley Park]] in South Portland sets off-leash hours in the morning and from midafternoon on. For a short climb with a view, try [[p494|Bald Pate Mountain]] in Bridgton. The [[p481|Belfast Rail Trail]] is flat packed gravel, easy going with a stroller.",
+  "tally": "trails that allow dogs",
+  "more": "More dog-friendly trails",
+  "picks": ["p86", "p491", "p494", "p481", "p115", "p492", "p468", "p312"]
+ },
+ "playgrounds": {
+  "nav": "Playgrounds",
+  "title": "Playgrounds in Maine",
+  "desc": "{count} playgrounds across Maine, from town parks to splash pads and state parks, with cost, hours and parking checked. Start with {picks}.",
+  "intro": "[[p714|MacDougal Inclusive Playground]] in Rockland, [[p1636|Jude's Place]] in Lewiston and the [[p712|Brewer Community Playground]] were all built with accessible equipment. [[p57|Fort Williams Park]] in Cape Elizabeth has playgrounds beside Portland Head Light, and [[p521|Riverside Bicentennial Park]] in Presque Isle has a splash pad with 24 spray features next to its big playground.",
+  "tally": "places with a playground",
+  "more": "More playgrounds",
+  "picks": ["p57", "p714", "p712", "p521", "p522", "p56", "p1234", "p2152"]
+ },
+ "pick-your-own": {
+  "nav": "Pick-your-own",
+  "title": "Pick-your-own farms and orchards in Maine",
+  "desc": "{count} Maine farms where families pick their own strawberries, blueberries, apples and pumpkins or cut a tree, with the usual months for each. Start with {picks}.",
+  "intro": "Strawberries usually start in June, blueberries in July, and apples and pumpkins carry the season into October. [[p832|Spiller Farm]] in Wells grows all of those. For something different, [[p852|Perseverance Wild Blueberry Farm]] lends rakes for low-bush berries in August, and [[p851|Smithereen Farm]] in Pembroke has a cranberry bog to pick in fall. Picking depends on the weather and the field, so check with the farm on the day.",
+  "tally": "pick-your-own farms",
+  "more": "More farms",
+  "picks": ["p832", "p654", "p846", "p851", "p852", "p839", "p850", "p218"]
+ },
+ "homeschool-programs": {
+  "nav": "Homeschool programs",
+  "title": "Homeschool programs, co-ops and classes in Maine",
+  "desc": "{count} Maine museums, libraries, nature centers and co-ops with something for homeschoolers, by county. Start with {picks}.",
+  "intro": "[[p148|Fields Pond Audubon Center]] in Holden runs a Thursday morning naturalist program for ages 6 to 14, and the [[p310|Homeschool Hub]] meets weekly at the Waterville library. [[p33|Hidden Valley Nature Center]] in Jefferson holds a monthly ecology day, and the [[p254|Penobscot Marine Museum]] in Searsport has homeschool days with crafts and demonstrations. For Maine's law, getting started and more on local groups, see our [[/homeschool|Homeschool Resources]] page.",
+  "tally": "places and groups with something for homeschoolers",
+  "more": "More homeschool programs",
+  "picks": ["p148:hsp", "p310~weekly homeschool", "p33:hsp", "p254:hsp", "p5:hsp", "p180:hsp", "p275:hsp", "p206:hsp"]
+ }
+}

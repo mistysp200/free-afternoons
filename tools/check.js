@@ -30,6 +30,8 @@ try { execFileSync(process.execPath, ["tools/build-places.js"], { stdio: "inheri
 catch (e) { fail("build-places failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-towns.js"], { stdio: "inherit" }); ok("town pages built"); }
 catch (e) { fail("build-towns failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-topics.js"], { stdio: "inherit" }); ok("topic pages built"); }
+catch (e) { fail("build-topics failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-sitemap.js"], { stdio: "inherit" }); ok("sitemap and robots.txt written"); }
 catch (e) { fail("build-sitemap failed (see above)"); }
 /* the slow tests that only read the built files run side by side with everything below; their results are read further down */
