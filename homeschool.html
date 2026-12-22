@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-q+ptaxdHpo+d9iPzMWAOaakNOpAW5sBMerz9v8qJM2Q=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ltF47edTsFseIKjIrLssFoKqjlpHH0ZH9L6M48ydKxU=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="d244f6c44f"><meta name="fa-more" content="places-more.js?v=80ad6aa171"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="01ce0d718fdc">
+<meta name="fa-data" content="d244f6c44f"><meta name="fa-more" content="places-more.js?v=80ad6aa171"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="6077124a3346">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -1316,6 +1316,8 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 @media(hover:hover){.card:hover .cmore{color:var(--sea2)}}
 .det{padding:14px 16px 16px;border-top-color:var(--hair)}
 .det .sech{border-top:1px solid var(--hair);font-weight:700;font-size:18px;color:var(--ink);margin-top:10px}
+/* Directions sits at the end of the "Getting there" line: the pill takes no extra height, and its tap area reaches past its edges */
+.det .send{display:flex;align-items:center;justify-content:space-between;gap:12px}.det .send .btn{position:relative;margin:-7px 0;font-family:Inter,sans-serif}.det .send .btn::after{content:"";position:absolute;inset:-5px 0}
 .gl{background:var(--soft);border-color:transparent}
 .res,.tshare,.mlist li,.ncard,.evrow{border-color:var(--hair)}
 
@@ -2747,7 +2749,7 @@ function hyNote(p){if(!p.hy)return"";const t=today(),Y=t.getFullYear(),M=t.getMo
   if(p.m&&p.m!=="all"){const[x,y]=String(p.m).split("-").map(Number);if(x<=(y||x)&&M>(y||x))ny=Y+1}
   return p.hy<ny?`<p class="w vnote">Hours shown are from ${p.hy}. The ${ny} hours aren't posted yet.</p>`:""}
 /* the open card, in four quiet sections (Why go, Plan your visit, Getting there, then Explore nearby), each headed by a small label on a hairline */
-const sec=(t,h)=>h.trim()?`<div class="w sech">${t}</div>${h}`:"";
+const sec=(t,h,end="")=>h.trim()?`<div class="w sech${end?" send":""}">${t}${end}</div>${h}`:"";
 /* long hours, cost or parking text: the first sentence shows, a quiet "more" opens the rest */
 function lkMore(t,p,field){t=String(t||"");const id=p.id,k=t.indexOf(". ",40),ref=h=>RLNK.html(h,p,field);if(t.length<170||k<0||k>150)return ref(lk(t,id));
   return`<details class="more"><summary>${ref(lk(t.slice(0,k+1),id))} <span class="mlink">more</span></summary>${ref(lk(t.slice(k+2),id))}</details>`}
@@ -2773,8 +2775,8 @@ function detHTML(p){
   const there=`<div class="w gt"><div class="gtm">${mprevHTML(p)}</div>${pkText(p)?`<div><b>Parking & access</b>${lkMore(pkText(p),p,"pk")}</div>`:""}</div>
   ${p.dg&&DOGT[p.dg[0]]&&(p.dg[1]||p.dg[0]!=="no")?`<div class="w dogs"><b>Dogs</b>${esc(DOGT[p.dg[0]]+"."+(p.dg[1]?" "+p.dg[1]:""))}${/^https:\/\//.test(p.dg[2]||"")?` <a class="dsrc" href="${esc(p.dg[2])}" target="_blank" rel="noopener">source</a>`:""}</div>`:""}`;
   const chk=/^\d{4}-\d\d-\d\d$/.test(p.checked||"")?"Details last checked "+fmtChk(p.checked)+(p.fl.includes("verify")?"; a few are still being confirmed":""):p.fl.includes("verify")?"Details not fully confirmed yet.":"";
-  return`${dy?'<div class="dtop"><div class="dtl">':""}<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${dirLink(p,"btn")}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}${dy?`</div>${dy}</div>`:""}
-  ${sec("Why go",why)}${sec("Plan your visit",plan)}${sec("Getting there",there)}
+  return`${dy?'<div class="dtop"><div class="dtl">':""}<div class="acts"><button class="btn pri" type="button" data-plan="${p.id}">Plan a trip here</button>${wantBtn(p,true)}${p.web?`<a class="btn" href="https://${esc(p.web.split(" ")[0])}" target="_blank" rel="noopener">Website</a>`:""}</div>${glanceHTML(p)}${dy?`</div>${dy}</div>`:""}
+  ${sec("Why go",why)}${sec("Plan your visit",plan)}${sec("Getting there",there,dirLink(p,"btn sm"))}
   ${hyNote(p)}${chk?`<p class="w chkd">${esc(chk)}</p>`:""}
   ${ME?`<div class="w tips" data-tips="${p.id}" hidden></div>`:""}
   <div class="w nearby"><p class="dayof" data-dayof="${p.id}">${dayOfHTML(p,null)}</p><div class="nearh"><b>Explore nearby</b></div><div class="nrow" data-near="${p.id}">${nearHTML(p,null)}</div><div data-food="${p.id}">${foodHTML(p)}</div></div>`}
