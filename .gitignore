@@ -22,3 +22,9 @@ android/**/*.apk
 android/**/*.idsig
 # AGENDA.md backups (tools/agenda-backup.js)
 _backups/
+# map data for tools/local-pins (lives outside the repo; these lines are only a guard)
+*.osm.pbf
+*.osm.pbf.*
+node_modules/
+FreeAfternoonsMapData/
+mapdata/

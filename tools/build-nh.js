@@ -67,6 +67,8 @@ rep(`<span class="nplaces">${MENP}</span> places, <span class="nplaces">${MEFREE
 rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span class="nplaces">${MEFREE}</span> of them free.`, `<span class="nplaces">${NP}</span> places for New Hampshire adventures, <span class="nplaces">${NFREE}</span> of them free.`, 2);
 rep(`<h1>Plan your<br class="hbr"> <span class="hplace">Maine</span> adventures</h1>`, `<h1>Plan your<br class="hbr"> <span class="hplace">New Hampshire</span> adventures</h1>`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest New Hampshire town.`);
+/* data credits: whose address points and outlines placed pins on this site (tools/local-pins/regions.js) */
+rep(` Some pins use address points from the Maine Emergency Services Communication Bureau, Maine municipalities and Maine counties, and land outlines from the Maine Department of Agriculture, Conservation and Forestry and its partners.`, ``);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
   ` Tides by <a href="https://tidesandcurrents.noaa.gov/" rel="noopener">NOAA</a>.</p>`);
 rep(`"Nothing in Maine matches that.`, `"Nothing nearby matches that.`);
