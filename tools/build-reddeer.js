@@ -150,7 +150,6 @@ rep(`set(k,v){try{localStorage.setItem(k,JSON.stringify(v))`, `set(k,v){try{loca
 
 /* ---- database ---- */
 rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";`, `const SB_URL=${JSON.stringify(RD.sbUrl)},SB_KEY=${JSON.stringify(RD.sbKey)};`);
-rep(`const sb=window.supabase?`, `const sb=SB_URL&&window.supabase?`);
 /* Maine's database, shared (supabase/026_alberta.sql): Alberta's trips, tips and trip notices are region "ab" */
 rep(`const REGION="me";`, `const REGION="ab";`);
 

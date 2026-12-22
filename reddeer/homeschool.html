@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wMllVw+xsDSnV9eZzOtqQ3mL6B75YxqlaVBGKaMP7ZQ=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lK4HCMwbGXn0xmMAuecqp9IyI4OqG4Per5LUzDdEBNU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="261baa2ca4">
 <title>Home Education in Alberta: Law, Groups &amp; Resources · Free Afternoons</title>
@@ -1657,7 +1657,6 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/vendor/supabase-2.120.0.js" integrity="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=" crossorigin="anonymous"></script>
 <script src="places.js?v=fd4ba7af59"></script>
 <script src="eats.js?v=79c5d98963"></script>
 <script src="events.js?v=e0778c95cb"></script>
@@ -3090,7 +3089,21 @@ const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V
    ("me", "nj", "ab"), and each site reads and writes only its own. Accounts, friends and groups are shared. Each build sets its own. */
 const REGION="ab";
 const inRegion=q=>REGION?q.eq("region",REGION):q,withRegion=o=>REGION?Object.assign({},o,{region:REGION}):o,myNotices=q=>REGION?q.or("region.is.null,region.eq."+REGION):q,regArgs=o=>REGION?Object.assign({},o,{reg:REGION}):o;
-const sb=SB_URL&&window.supabase?window.supabase.createClient(SB_URL,SB_KEY):null;
+/* The accounts library loads only when it has work to do: someone is signed in on this browser, is coming back from a sign-in,
+   signs in from another tab, or opens the sign-in box. Everyone else skips the download. sb is null until then, and always set when ME is.
+   SBDEAD: it was needed and couldn't load; the next try to sign in fetches it again. */
+let sb=null,SBP=null,SBDEAD=!SB_URL;
+const SBLIB="/vendor/supabase-2.120.0.js",SBSRI="sha256-Qdi7c0qBLEG4dqVb60EP6Be185EO/6LAyuUZnv3R5HQ=",SBTOK=/^sb-.+-auth-token/;
+function sbReady(){if(!SB_URL)return Promise.reject(new Error("no database"));if(SBP)return SBP;
+  SBP=new Promise((res,rej)=>{const s=document.createElement("script");s.src=SBLIB;s.integrity=SBSRI;s.crossOrigin="anonymous";
+    s.onload=()=>{try{sb=window.supabase.createClient(SB_URL,SB_KEY);SBDEAD=false;sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});res(sb)}catch(e){rej(e)}};
+    s.onerror=()=>{s.remove();rej(new Error("accounts library didn't load"))};document.head.appendChild(s)});
+  SBP.catch(()=>{SBP=null;if(!AUTH_READY){SBDEAD=true;AUTH_READY=true;renderSoon()}});return SBP}
+const sbWanted=()=>{try{for(let i=0;i<localStorage.length;i++)if(SBTOK.test(localStorage.key(i)))return true}catch(e){}return/[#&?](access_token|refresh_token|code|token_hash)=/.test(location.hash+location.search)};
+addEventListener("storage",e=>{if(!sb&&e.newValue&&SBTOK.test(e.key||""))sbReady().catch(()=>{})});
+/* the two counts a signed-out visitor sees, asked for directly */
+const anonRpc=(fn,args)=>fetch(SB_URL+"/rest/v1/rpc/"+fn,{method:"POST",headers:{apikey:SB_KEY,Authorization:"Bearer "+SB_KEY,"Content-Type":"application/json"},body:JSON.stringify(args)})
+  .then(async r=>r.ok?{data:await r.json(),error:null}:{data:null,error:{message:"HTTP "+r.status}}).catch(error=>({data:null,error}));
 let ME=null,AUTH_READY=false,TRIPS_ERR=false,AFTER_SIGNIN=null;
 const PID_BY_NAME={...SAMENAME,...Object.fromEntries(PLACES.map(p=>[p.n,p.id]))};
 /* the friends feed and the everyone board aren't connected yet, so their panels stay hidden and these stay empty */
@@ -3149,12 +3162,12 @@ function openCountText(){
     if(!l.length)return`<p class="pempty">No open trips ${openWhere()} in the next two weeks yet. Sign in to plan one, and other families can join you.</p>`;
     return`<p class="pempty"><b>${l.length} open trip${l.length===1?"":"s"}</b> ${openWhere()} in the next two weeks. Sign in to see who's going and join in.</p>`+l.slice(0,6).map(openRow).join("")+(l.length>6?`<p class="pempty">and ${l.length-6} more</p>`:"")}
   return`<p class="pempty">${OPENN?`<b>${OPENN} open trip${OPENN===1?"":"s"}</b> ${openWhere()} this week. Sign in to see where and join in.`:"Sign in to see trips near you and plan your own."}</p>`}
-async function loadOpenCount(){if(!sb||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
-  const pv=await sb.rpc("open_trips_preview",regArgs({places:names,days:14}));if(ME||key!==OPENKEY)return;
-  if(!pv.error){OPENL=pv.data||[]}else{OPENL=null;const{data,error}=await sb.rpc("open_trip_count",regArgs({places:names,days:7}));if(ME||key!==OPENKEY)return;OPENN=error?null:data}
+async function loadOpenCount(){if(SBDEAD||ME)return;const names=PLACES.filter(p=>HOME.unset||p.min<=60).map(p=>p.n),key=HOME.label+"|"+names.length;if(key===OPENKEY)return;OPENKEY=key;
+  const pv=await anonRpc("open_trips_preview",regArgs({places:names,days:14}));if(ME||key!==OPENKEY)return;
+  if(!pv.error){OPENL=pv.data||[]}else{OPENL=null;const{data,error}=await anonRpc("open_trip_count",regArgs({places:names,days:7}));if(ME||key!==OPENKEY)return;OPENN=error?null:data}
   const el=$("#openCount");if(el)el.innerHTML=openCountText()}
 function renderSoon(){if(!ME&&AUTH_READY)loadOpenCount();const sw=$("#tvsw");sw.hidden=!(ME&&FR_OK&&AUTH_READY);sw.querySelectorAll("[data-tv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tv===(FR_OK?TV:"all"))));
-  if(!sb||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=!sb?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Trips</h3><p class="howto">Join a trip another family has posted. To plan your own, open any place.</p><div id="openCount">${openCountText()}</div>${sampleTrip()}<button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
+  if(SBDEAD||!AUTH_READY||!ME||TRIPS_ERR){$("#soon").innerHTML=SBDEAD?`<h3>Trips</h3><p class="pempty">Trips can't load right now. Try again later.</p>`:!AUTH_READY?`<h3>Trips</h3><p class="pempty">Loading…</p>`:!ME?`<h3>Trips</h3><p class="howto">Join a trip another family has posted. To plan your own, open any place.</p><div id="openCount">${openCountText()}</div>${sampleTrip()}<button type="button" class="btn sm sea" data-signin="1">Sign in to see trips</button>`:`<h3>Trips</h3><p class="pempty">Trips couldn't load. <button type="button" class="link" data-tripsretry="1">Try again</button></p>`;$("#nPlan").textContent="";$("#planSub").textContent="";return}
   const t=today(),lim=addDays(t,SOON_DAYS-1),up=upTrips().filter(inPlan),list=up.filter(x=>parseYmd(x.date)<=lim),soonS=new Set(list.map(x=>x.series).filter(Boolean)),laterL=oncePer(up.filter(x=>parseYmd(x.date)>lim&&!soonS.has(x.series))),later=laterL.length,all=upTrips().length,nUp=oncePer(up).length;
   let h="";
   if(list.length){const gs=groupTrips(list),keep=SOON_ALL||gs.length<=SOON_MAX?gs:gs.slice().sort((a,b)=>Math.min(...a.map(tripRank))-Math.min(...b.map(tripRank))||(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time)).slice(0,SOON_MAX).sort((a,b)=>(a[0].date+a[0].time).localeCompare(b[0].date+b[0].time));
@@ -3947,7 +3960,7 @@ const adlg=$("#auth");let AUTHEMAIL="";
 function authStep(s){["auEmail","auCode","auAcct"].forEach(i=>$("#"+i).hidden=i!==s)}
 function authMsg(id,m){const e=$(id);e.textContent=m||"";e.hidden=!m}
 function showAuth(){if(!adlg.open){if(adlg.showModal)adlg.showModal();else adlg.setAttribute("open","")}}
-function askSignIn(why,after){if(!sb){toast("Sign-in isn't available right now. Try again later.");return}
+function askSignIn(why,after){if(!SB_URL){toast("Sign-in isn't available right now. Try again later.");return}sbReady().catch(()=>{});
   AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();loadTs();syncGoogleBtn();$("#auAddr").focus()}
 function openAccount(first){$("#auAcctH").textContent=first?"What name should others see?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
@@ -3957,7 +3970,7 @@ function openAccount(first){$("#auAcctH").textContent=first?"What name should ot
 function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.4-3.9 3.4-6.4 7.2-6.4s6.8 2.5 7.2 6.4"/></svg></span> Sign in`;$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
 $("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
-  authMsg("#auEmailErr","");const ct=tsToken();if(ct===null)return;btn.disabled=true;btn.textContent="Sending…";
+  authMsg("#auEmailErr","");const c=await sbReady().catch(()=>null);if(!c)return authMsg("#auEmailErr","Sign-in couldn't load. Check your connection and try again.");const ct=tsToken();if(ct===null)return;btn.disabled=true;btn.textContent="Sending…";
   const{error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:true,data:{adult_confirmed:true},...(ct?{captchaToken:ct}:{})}});
   btn.disabled=false;btn.textContent="Email me a code";
   if(error){const m=error.message||"";console.warn("Sign-in email failed:",error.status,error.code,m);authMsg("#auEmailErr",error.code==="captcha_failed"||/captcha/i.test(m)?"The sign-in check didn't go through. Wait for it to finish, then try again.":error.status===429||/rate limit|security purposes/i.test(m)?"Too many sign-in emails just now. Wait a little while and try again.":/not authorized/i.test(m)?"Sign-in email isn't open to this address yet. Please check back soon.":error.status>=500?"We couldn't send the email just now. Please try again in a few minutes.":"That didn't work. Check the address and try again.");return}
@@ -4110,7 +4123,7 @@ async function applySession(session){const uid=session&&session.user?session.use
 /* ---------- sign in with Google ---------- */
 /* The button only appears once Google is switched on in Supabase, so it can never lead to an error page. */
 const GKEY="fa.google.pending";
-if(sb)fetch(SB_URL+"/auth/v1/settings",{headers:{apikey:SB_KEY}}).then(r=>r.json()).then(s=>{$("#auGoogleWrap").hidden=!(s&&s.external&&s.external.google)}).catch(()=>{});
+if(SB_URL)fetch(SB_URL+"/auth/v1/settings",{headers:{apikey:SB_KEY}}).then(r=>r.json()).then(s=>{$("#auGoogleWrap").hidden=!(s&&s.external&&s.external.google)}).catch(()=>{});
 /* Google's own button (Google Identity Services) signs people in right here on the site, so Google's prompt names
    freeafternoons.org instead of the database's address. Its code loads only when someone opens the sign-in box.
    Each try carries a one-time nonce: Google seals its hash into the sign-in token and the database checks it, so a
@@ -4140,7 +4153,7 @@ async function gsiRender(){const box=$("#auGsi");try{
   google.accounts.id.initialize({client_id:GCLIENT,nonce:hashed,callback:gsiDone,ux_mode:"popup",context:"signin",itp_support:true});
   box.innerHTML="";google.accounts.id.renderButton(box,{type:"standard",theme:"outline",size:"large",text:"continue_with",shape:"rectangular",logo_alignment:"center",width:Math.min(400,Math.max(220,box.clientWidth||300))})}
   catch(e){console.warn("Google button failed:",e);GSI="fail";syncGoogleBtn()}}
-async function gsiDone(r){authMsg("#auEmailErr","");const ct=tsToken();if(ct===null){$("#auGsi").innerHTML="";syncGoogleBtn();return}
+async function gsiDone(r){authMsg("#auEmailErr","");const c=await sbReady().catch(()=>null);if(!c)return authMsg("#auEmailErr","Sign-in couldn't load. Check your connection and try again.");const ct=tsToken();if(ct===null){$("#auGsi").innerHTML="";syncGoogleBtn();return}
   try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
   const{error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:GNONCE,...(ct?{options:{captchaToken:ct}}:{})});
   $("#auGsi").innerHTML="";
@@ -4148,7 +4161,7 @@ async function gsiDone(r){authMsg("#auEmailErr","");const ct=tsToken();if(ct===n
 $("#auAdult").addEventListener("change",()=>{authMsg("#auEmailErr","");syncGoogleBtn()});
 $("#auGoogle").addEventListener("click",async()=>{
   if(!$("#auAdult").checked){authMsg("#auEmailErr","Please tick the box above first.");$("#auAdult").focus();return}
-  authMsg("#auEmailErr","");try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
+  authMsg("#auEmailErr","");const c=await sbReady().catch(()=>null);if(!c)return authMsg("#auEmailErr","Sign-in couldn't load. Check your connection and try again.");try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
   const{error}=await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}});
   if(error){console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr","Google sign-in isn't working just now. Try the emailed code instead.")}});
 function takeGoogle(){try{const v=sessionStorage.getItem(GKEY);if(v)sessionStorage.removeItem(GKEY);return v?JSON.parse(v):null}catch(e){return null}}
@@ -4756,7 +4769,7 @@ function renderMine(){
     ${sList(want,wantE,"Want to go","Nothing saved yet. Tap <b>☆</b> on any place or event.")}
     <h4>Favourites (${fav.length+favE.length})</h4>
     ${sList(fav,favE,"Favourites","Tap a saved <b>★</b> and choose Favourite to keep the places you love here.")}
-    ${sb&&!ME?`<p class="note">Saved on this device. <button type="button" class="link" data-signin="1">Sign in</button> to keep your lists on all your devices.</p>`:""}`}
+    ${SB_URL&&!ME?`<p class="note">Saved on this device. <button type="button" class="link" data-signin="1">Sign in</button> to keep your lists on all your devices.</p>`:""}`}
 let MCM=(()=>{const t=today();return new Date(t.getFullYear(),t.getMonth(),1)})(),MSEL=null;
 function mineByDay(){const me={},fr={};upTrips().forEach(x=>{if(!placeOf(x.pid))return;const mine=x.going.includes("You")||x.host==="You";
   if(mine)(me[x.date]=me[x.date]||[]).push(x);else if(frTrip(x))(fr[x.date]=fr[x.date]||[]).push(x)});return{me,fr}}
@@ -4933,7 +4946,8 @@ if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||""
     if(g.classList.contains("torn")){if(e.target.closest("[data-gelev]")&&!g.classList.contains("shake")){clearTimeout(gT);rip()}return}
     g.classList.add("torn");gT=setTimeout(rip,(calm?300:1800)+120000)});
   let gT=0;const rip=()=>{if(g.classList.contains("shake"))return;g.classList.add("shake");setTimeout(()=>{g.classList.add("torn2");setTimeout(reveal,calm?300:1700)},calm?0:550)}}}
-if(sb)sb.auth.onAuthStateChange((ev,session)=>{setTimeout(()=>applySession(session))});else{AUTH_READY=true;renderSoon()}
+/* nobody signed in here: start as a visitor, without the accounts library */
+if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>{});else setTimeout(()=>applySession(null));
 }
 </script>
 </body>

@@ -104,7 +104,6 @@ rep(`set(k,v){try{localStorage.setItem(k,JSON.stringify(v))`, `set(k,v){try{loca
 
 /* ---- database ---- */
 rep(`const SB_URL="https://villxtnwlhzvkhsgepbm.supabase.co",SB_KEY="sb_publishable_V08y8wjRmSHmPQwBmKUftA_gelYeSgf";`, `const SB_URL=${JSON.stringify(NJ.sbUrl)},SB_KEY=${JSON.stringify(NJ.sbKey)};`);
-rep(`const sb=window.supabase?`, `const sb=SB_URL&&window.supabase?`);
 /* Maine's database, shared (supabase/025_kinnelon.sql): North Jersey's trips, tips and trip notices are region "nj" */
 rep(`const REGION="me";`, `const REGION="nj";`);
 
