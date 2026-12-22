@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-k0dhdVvW545OYUafIqJhk0PqgpbP/qERdUfnliWWTHg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cy05H9RIudbwUtfkMDf4EkIlZmOas975mQ0h0Pg0rOA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="01bf3dceab"><meta name="fa-more" content="places-more.js?v=db56a2ff63"><meta name="fa-build" content="56c3343250b2">
+<meta name="fa-data" content="01bf3dceab"><meta name="fa-more" content="places-more.js?v=db56a2ff63"><meta name="fa-build" content="7577dab83a0e">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="2300+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/">
@@ -2420,7 +2420,7 @@ function syncFbar(){const t=fbarTop(),bar=$("#fbar");bar.classList.toggle("stuck
   if(FOPEN&&FFLOAT){const r=$("#fbar").getBoundingClientRect(),st=document.documentElement.style;st.setProperty("--fsheet",Math.round(r.bottom+6)+"px");st.setProperty("--fcx",Math.round(r.left+r.width/2)+"px")}}
 function updateFbar(){renderDchips();const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length,n=$("#fbarN");n.hidden=!nf;n.textContent=" ("+nf+")";$("#fbarC").textContent=$("#count").textContent;const sc=$("#sheet [data-close]");if(sc&&VIEW==="events")sc.textContent="Show "+($("#count").textContent||"events");$("#fbarClear").hidden=!ac.length;syncFbar()}
 /* scroll so the results heading sits just below the sticky bar */
-function toResults(smooth){const y=$("#rh").getBoundingClientRect().top+window.scrollY-fbarTop()-52-10;window.scrollTo({top:y,behavior:smooth?"smooth":"auto"})}
+function toResults(smooth){const y=$("#rh").getBoundingClientRect().top+window.scrollY-fbarTop()-52-10;window.scrollTo({top:y,behavior:smooth?GLIDE():"auto"})}
 window.addEventListener("scroll",syncFbar,{passive:true});
 window.addEventListener("resize",syncFbar);
 $("#fbarBtn").addEventListener("click",()=>{
@@ -2671,7 +2671,7 @@ function liveMap(el,p){if(LSTATE==="fail")return;if(LSTATE!=="ok"){LWAIT.push(()
 let MFOCUS=null;const mfSig=()=>JSON.stringify(F)+VIEW;
 document.addEventListener("click",e=>{const b=e.target.closest("[data-mapat]");if(!b)return;e.preventDefault();e.stopPropagation();const dl=$("#pmini");if(dl.open)dl.close();if(psd.open)psd.close();
   setTab("places");if(VIEW!=="places")setView("places");F.map=true;MFOCUS={id:b.dataset.mapat,sig:mfSig()};render();
-  $("#mapwrap").scrollIntoView({behavior:"smooth",block:"center"})});
+  $("#mapwrap").scrollIntoView({behavior:GLIDE(),block:"center"})});
 /* At-a-glance: small line icons for setting, amenities, dogs, ages and visit length; a week strip for hours and a month strip for seasons and crops */
 const ICP={in:'<path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
   out:'<path d="M12 3l5 7h-3l4 6H6l4-6H7z"/><path d="M12 16v5"/>',
@@ -2988,7 +2988,7 @@ psd.addEventListener("close",()=>{const id=PSID;PSID=null;$("#psBody").innerHTML
   if(document.activeElement===document.body){const c=document.getElementById(id),h=c&&c.querySelector(".chead");if(h)h.focus({preventScroll:true})}});
 function openCard(id,scroll){loadMore();const c=document.getElementById(id);if(PHONE.matches&&(!c||c.querySelector(".det").hidden))return openSheet(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
   if(d.hidden){d.hidden=false;fillDet(p,d);b.setAttribute("aria-expanded","true")}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
-  if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
+  if(scroll){c.scrollIntoView({behavior:GLIDE(),block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
 /* Small place card, opened from a place named in listing, event or food text ([data-plink], see PLNK). "See full listing"
    goes to the place's own card in the list. Its text links too, so one place can lead to the next. */
 function openMini(id){id=SAMEAS[id]||id;const p=PLACES.find(x=>x.id===id),dl=$("#pmini");if(!p)return;const st=status(p);
@@ -3212,7 +3212,7 @@ const near=(ll,r)=>!ll||HOME.unset||miles(HOME.ll,ll)<=r;
 const inView=x=>isFr(x)||near((placeOf(x.pid)||{}).ll,TRIP_RADIUS);
 const frTrip=x=>isFr(x)||(x.members||[]).some(m=>isFriend(m.id));
 const inPlan=x=>TV==="friends"&&FR_OK?frTrip(x):inView(x);
-document.addEventListener("click",e=>{if(e.target.closest("[data-soonall]")){SOON_ALL=!SOON_ALL;renderSoon()}if(e.target.closest("[data-soonlater]")){SOON_LATER=!SOON_LATER;renderSoon()}if(e.target.closest("[data-findplace]")){setTab("places");const q=$("#q");q.scrollIntoView({behavior:"smooth",block:"center"});q.focus({preventScroll:true})}const o=e.target.closest("[data-cardopen]");if(o){e.stopPropagation();if(psd.open){$("#psBody .ptrips")?.scrollIntoView({block:"center"});return}const c=document.getElementById(o.dataset.cardopen),d=c&&c.querySelector(".det");if(d&&!d.hidden){c.querySelector(".det .ptrips")?.scrollIntoView({behavior:"smooth",block:"center"})}else openCard(o.dataset.cardopen,false)}});
+document.addEventListener("click",e=>{if(e.target.closest("[data-soonall]")){SOON_ALL=!SOON_ALL;renderSoon()}if(e.target.closest("[data-soonlater]")){SOON_LATER=!SOON_LATER;renderSoon()}if(e.target.closest("[data-findplace]")){setTab("places");const q=$("#q");q.scrollIntoView({behavior:GLIDE(),block:"center"});q.focus({preventScroll:true})}const o=e.target.closest("[data-cardopen]");if(o){e.stopPropagation();if(psd.open){$("#psBody .ptrips")?.scrollIntoView({block:"center"});return}const c=document.getElementById(o.dataset.cardopen),d=c&&c.querySelector(".det");if(d&&!d.hidden){c.querySelector(".det .ptrips")?.scrollIntoView({behavior:GLIDE(),block:"center"})}else openCard(o.dataset.cardopen,false)}});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tv]");if(!b)return;TV=b.dataset.tv==="friends"?"friends":"all";store.set("fa.tv.v1",TV);renderSoon();renderCal()});
 
 const AGEL={"0-4":[0,4],"5-8":[5,8],"9-12":[9,12],"13+":[13,99]};
@@ -4031,7 +4031,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-pkg],[data
 function openInvite(id){const x=S.trips.find(t=>t.id===id),box=$("#invBox");if(!x||!box)return;
   if(!canPick(x)||!myFriends().length){if(canInvite(x))shareTrip(x);else toast("Add some friends first, then invite them here");return}
   if(!box.hidden&&PK.trip===id){box.hidden=true;return}
-  PK.on=new Set();PK.q="";PK.trip=id;pkMount(box);box.scrollIntoView({block:"nearest",behavior:"smooth"})}
+  PK.on=new Set();PK.q="";PK.trip=id;pkMount(box);box.scrollIntoView({block:"nearest",behavior:GLIDE()})}
 async function sendInvites(id){const ids=[...PK.on];if(!ids.length)return toast("Pick who to invite");
   const{data:n,error}=await sb.rpc("invite_friends",{trip:id,friends:ids});
   if(error)return toast(sbError(error,"Invites didn't send. Try again."));
@@ -4162,7 +4162,7 @@ function xFilter(){if(!XTRA)return;const C=XTRA.cards,ok=i=>{const c=C[i];return
   document.querySelectorAll("#xplist [data-xi]").forEach(li=>li.hidden=!ok(+li.dataset.xi))}
 function xCard(i){const c=XTRA.cards[i],el=$("#xcard");if(!c||!el)return;
   el.innerHTML=`<div class="x-ch">${xsw(c.s)}<div><b>${esc(c.n)}</b><span>${esc(c.sub||"")}</span></div><button type="button" class="link" data-xcx="1">Close</button></div><dl>${c.rows.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")}</dl>`;
-  el.hidden=false;el.scrollIntoView({block:"nearest",behavior:"smooth"})}
+  el.hidden=false;el.scrollIntoView({block:"nearest",behavior:GLIDE()})}
 $("#xbar").addEventListener("click",e=>{if(e.target.closest("[data-xopen]"))openXtra()});
 const xUnplay=(root)=>root.querySelectorAll(".x-frame").forEach(f=>f._btn?f.replaceWith(f._btn):f.remove());
 xdlg.addEventListener("close",()=>{clearInterval(XFT);XFT=null;xUnplay(xdlg)});
@@ -4187,10 +4187,10 @@ xdlg.addEventListener("click",e=>{const t=e.target,b=t.closest("button,a");if(!b
   if(d.xclose){xdlg.close();return}if(d.xfact){xFact(1);return}if(d.xcx){$("#xcard").hidden=true;return}
   if(d.yt){const car=b.closest("[data-car]");if(car)xUnplay(car);const f=document.createElement("iframe");f.className="x-frame";f.title=b.getAttribute("aria-label")||"Video";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(d.yt)+"?autoplay=1&rel=0&playsinline=1";f._btn=b;b.replaceWith(f);return}
   if(d.xcar)return;
-  if(d.xgo){const s=document.getElementById(d.xgo);if(s)s.scrollIntoView({behavior:"smooth"});return}
+  if(d.xgo){const s=document.getElementById(d.xgo);if(s)s.scrollIntoView({behavior:GLIDE()});return}
   if(d.xf){XSEL.has(d.xf)?XSEL.delete(d.xf):XSEL.add(d.xf);b.setAttribute("aria-pressed",String(XSEL.has(d.xf)));xFilter();return}
-  if(d.xc){const i=+d.xc,c=XTRA.cards[i];xCard(i);if(XMAP&&c.ll){XMAP.flyTo(c.ll,12.5,{duration:.6});$("#x-map").scrollIntoView({behavior:"smooth"})}return}
-  const h=b.getAttribute("href");if(b.tagName==="A"&&h&&h[0]==="#"){e.preventDefault();const s=document.getElementById(h.slice(1));if(s)s.scrollIntoView({behavior:"smooth"})}});
+  if(d.xc){const i=+d.xc,c=XTRA.cards[i];xCard(i);if(XMAP&&c.ll){XMAP.flyTo(c.ll,12.5,{duration:.6});$("#x-map").scrollIntoView({behavior:GLIDE()})}return}
+  const h=b.getAttribute("href");if(b.tagName==="A"&&h&&h[0]==="#"){e.preventDefault();const s=document.getElementById(h.slice(1));if(s)s.scrollIntoView({behavior:GLIDE()})}});
 async function applySession(session){const uid=session&&session.user?session.user.id:null;
   if(AUTH_READY&&uid===(ME&&ME.id))return;
   if(!uid){if(store.get("fa.saved.owner",null)){WANT.clear();FAV.clear();EVS.clear();saveWant();store.set("fa.saved.owner",null)}SAVED_OK=false;ME=null;LOADSEQ++;S.trips=[];TRIPSIG="";NOTIFS=[];FR=new Map();FR_OK=false;MYCODE="";BLOCKS=new Set();BLK_OK=false;HOSTWAIT=null;CHATREP.clear();DMREP.clear();MATES=[];TINV={};MYINV=new Map();if(frdlg.open)frdlg.close();dropNotifSub();if(tdlg.open)tdlg.close();dropChatSub();XTRA=null;renderXbar();AUTH_READY=true;renderAuthBtn();render();renderSocial();tripFromHash();return}
@@ -4334,9 +4334,12 @@ document.querySelectorAll("dialog").forEach(d=>{d.addEventListener("input",()=>{
 /* the phone tabs: Places and Events are both the list column, Trips is the trips column */
 function syncTabs(){const t=document.body.dataset.tab||"places";document.querySelectorAll("[data-tabbtn]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tabbtn===t&&(!b.dataset.tview||b.dataset.tview===VIEW))))}
 /* phones: a soft fade as another tab's content comes in. It starts after the new screen is drawn and runs beside the page, so it never holds up a tap */
+const GLIDE=()=>CALM()?"auto":"smooth";/* every smooth scroll on the page asks this, so "reduce motion" gets none */
 const CALM=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
 function softIn(){if(!PHONE.matches||CALM()||!document.body.animate)return;
   (document.body.dataset.tab==="plans"?["#plans"]:["#achips","#hints",".lhead","#evrow","#list","#pager"]).forEach(q=>{const e=$(q);if(e&&!e.hidden)e.animate([{opacity:.25},{opacity:1}],{duration:180,easing:"ease-out"})})}
+/* from far down a long list, start a few screens away, so the trip up is short */
+function toTop(){const y=3*innerHeight;if(!CALM()&&window.scrollY>y)window.scrollTo({top:y,behavior:"instant"});window.scrollTo({top:0,behavior:GLIDE()})}
 function setTab(t){document.body.dataset.tab=t;syncTabs();if(t==="places"&&F.map)drawMap();syncFbar()}
 
 /* ---------- plan dialog ---------- */
@@ -4467,7 +4470,7 @@ $("#geoBtn").addEventListener("click",()=>{const b=$("#geoBtn");b.disabled=true;
     if(!best||bd>50){toast("That looks outside Maine. Type a Maine town or ZIP instead.");return}
     pickFrom({label:best[0],ll:[best[2],best[3]]})},
   ()=>{b.disabled=false;toast("Couldn't get your location. Type your town or ZIP instead.")},{timeout:10000,maximumAge:600000})});
-{const dy=$("#days");dy.addEventListener("scroll",fadeDays,{passive:true});window.addEventListener("resize",layoutDays);const dstep=k=>{const c=dy.querySelector(".dc");if(c)dy.scrollBy({left:k*(c.offsetWidth+6)*(+dy.style.getPropertyValue("--dn")||1),behavior:"smooth"})};$("#dPrev").addEventListener("click",()=>dstep(-1));$("#dNext").addEventListener("click",()=>dstep(1));
+{const dy=$("#days");dy.addEventListener("scroll",fadeDays,{passive:true});window.addEventListener("resize",layoutDays);const dstep=k=>{const c=dy.querySelector(".dc");if(c)dy.scrollBy({left:k*(c.offsetWidth+6)*(+dy.style.getPropertyValue("--dn")||1),behavior:GLIDE()})};$("#dPrev").addEventListener("click",()=>dstep(-1));$("#dNext").addEventListener("click",()=>dstep(1));
   if(window.IntersectionObserver)new IntersectionObserver(e=>document.body.classList.toggle("fromvis",e[0].isIntersecting),{threshold:.6}).observe($(".from"))}
 $("#hints").addEventListener("click",e=>{if(e.target.closest("[data-fromfocus]")){window.scrollTo({top:0});$("#fromIn").focus()}});
 $("#fromIn").addEventListener("focus",e=>{e.target.select();FOPTS=fromMatches("");FACT=FOPTS.findIndex(o=>o.label===HOME.label);renderFrom();
@@ -4519,8 +4522,8 @@ document.addEventListener("click",e=>{
   else if(d.hint==="today"){LATE=false;RANGE=null;F.day=ymd(today());dayChanged();render()}else if(d.hint){F.setting="in";RAININ=true;render()}
   else if(d.cal){CSEL=CSEL===d.cal?null:d.cal;renderCal()}
   else if(d.calback){CSEL=null;renderCal()}
-  else if(d.findday){RANGE=null;F.day=d.findday;dayChanged();FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:"smooth"})}
-  else if(d.tabbtn){const on=el.getAttribute("aria-selected")==="true";setTab(d.tabbtn);if(d.tview&&d.tview!==VIEW)setView(d.tview);if(!on)softIn();
+  else if(d.findday){RANGE=null;F.day=d.findday;dayChanged();FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:GLIDE()})}
+  else if(d.tabbtn){const on=el.getAttribute("aria-selected")==="true";setTab(d.tabbtn);if(d.tview&&d.tview!==VIEW)setView(d.tview);if(!on)softIn();else if(getComputedStyle(el.parentNode).position==="fixed")return toTop();/* already here: back to the top */
     /* the bottom tab bar on phones: open the tab at the top of its content */
     if(el.closest(".tabs")&&getComputedStyle(el.parentNode).position==="fixed")window.scrollTo({top:$(".cols").getBoundingClientRect().top+window.scrollY-$(".top").offsetHeight})}
   else if(d.join)joinTrip(d.join)});
@@ -5004,7 +5007,7 @@ function tourShow(){document.querySelectorAll(".tourhi").forEach(e=>e.classList.
    target sits low), then the page scrolls so both are in view. A step with no target on screen keeps the card at the bottom. */
 function tourPlace(noScroll,again){const box=$("#tour");if(!box||TI<1)return;const el=tourTarget(TOUR[TI][0]);
   box.classList.remove("placed","fx");box.style.left=box.style.top="";const old=box.querySelector(".tarw");if(old)old.remove();
-  if(!el){if(!noScroll)window.scrollTo({top:0,behavior:"smooth"});return}
+  if(!el){if(!noScroll)window.scrollTo({top:0,behavior:GLIDE()});return}
   const fx=true;if(!noScroll&&!again){const q=el.getBoundingClientRect();if(q.top<110||q.bottom>innerHeight*.55)el.scrollIntoView({block:"center"})}
   box.classList.add("placed");if(fx)box.classList.add("fx");
   const vw=document.documentElement.clientWidth,vh=innerHeight,G=58,M=12,ox=fx?0:scrollX,oy=fx?0:scrollY,r=el.getBoundingClientRect(),
