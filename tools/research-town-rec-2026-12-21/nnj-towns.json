@@ -3,24 +3,34 @@
   "site": "nnj",
   "town": "Boonton",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.boonton.org/717/Youth-Programs",
-   "https://www.boonton.org/179/Recreation-Sports",
-   "https://www.boonton.org/566/Soccer-Programs",
-   "search: Boonton NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Boonton Parks and Recreation",
+  "serves": [
+   "Boonton"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://www.boonton.org/717/Youth-Programs",
+  "sports": [
+   "soccer",
+   "basketball",
+   "tennis",
+   "multi-sport"
+  ],
+  "url": "https://www.boonton.org/717/Youth-Programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.boonton.org/717/Youth-Programs",
+   "https://www.boonton.org/179/Recreation-Sports"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Boonton online registration (RecDesk)",
+    "url": "https://boonton.recdesk.com/Community/Home",
+    "what": "sign-up for town programs"
+   }
+  ],
+  "note": "Town of Boonton only. No page read says Boonton Township shares these programs. The RecDesk site opens and shows a count of 9 youth programs, but its list came up blank to the reader. Basketball and small-kids classes link out to USA Sport Group and US Sports Institute."
  },
  {
   "site": "nnj",
@@ -75,134 +85,277 @@
   "site": "nnj",
   "town": "Butler",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "kind": "own",
+  "run_by": "Butler Recreation Department",
+  "serves": [
+   "Butler"
+  ],
+  "serves_src": "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
+  "sports": [
+   "cross country",
+   "skiing",
+   "table tennis"
+  ],
+  "url": "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415"
+  ],
   "listing": null,
   "others": [],
-  "looked": [
-   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
-   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17413",
-   "search: Butler NJ recreation youth sports registration"
-  ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "note": "draft"
  },
  {
   "site": "nnj",
   "town": "Chatham",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://chathamrecreation.org/",
-   "https://chathamborough.org/departments/recreation",
-   "https://www.chathamborough.org/boards/advisory/237-joint-recreation",
-   "search: Chatham NJ recreation youth sports registration"
+  "kind": "regional",
+  "run_by": "Chatham Joint Recreation Department",
+  "serves": [
+   "Chatham",
+   "Chatham Township"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://chathamtownship.org/departments/parks-recreation/",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "basketball",
+   "lacrosse",
+   "football",
+   "flag football",
+   "cheerleading",
+   "field hockey",
+   "cross country",
+   "track",
+   "wrestling",
+   "skiing"
+  ],
+  "url": "https://chathamrecreation.org/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://chathamtownship.org/departments/parks-recreation/",
+   "https://www.chathamborough.org/boards/advisory/237-joint-recreation",
+   "https://chathamrecreation.org/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Chatham recreation catalog",
+    "url": "https://secure.rec1.com/NJ/chatham-nj/catalog",
+    "what": "club and program catalog"
+   }
+  ],
+  "note": "Shared by Chatham Borough and Chatham Township, office in the borough hall. The township page says the two towns partner through a Joint Recreation Department. Several sports are run as clubs, and the rec site links to them. The rec1 catalog opens but its program list came up blank to the reader."
  },
  {
   "site": "nnj",
   "town": "Chatham Township",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://chathamtownship-nj.gov/departments/parks-recreation",
-   "https://chathamrecreation.org/",
-   "search: Chatham Township NJ recreation youth sports registration"
+  "kind": "regional",
+  "run_by": "Chatham Joint Recreation Department",
+  "serves": [
+   "Chatham",
+   "Chatham Township"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://chathamtownship.org/departments/parks-recreation/",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "basketball",
+   "lacrosse",
+   "football",
+   "flag football",
+   "cheerleading",
+   "field hockey"
+  ],
+  "url": "https://chathamrecreation.org/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://chathamtownship.org/departments/parks-recreation/",
+   "https://www.chathamborough.org/boards/advisory/237-joint-recreation",
+   "https://chathamrecreation.org/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Chatham recreation catalog",
+    "url": "https://secure.rec1.com/NJ/chatham-nj/catalog",
+    "what": "club and program catalog"
+   }
+  ],
+  "note": "Same joint department and same listing as Chatham (placed in Chatham, where the office is). The township page says the two towns partner through a Joint Recreation Department. Several sports are run as clubs, and the rec site links to them. The rec1 catalog opens but its program list came up blank to the reader."
  },
  {
   "site": "nnj",
   "town": "Chester",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://chestertownship.org/index.php/departments/recreation",
-   "https://www.chesterborough.org/government/news/596-new-chester-borough-recreation-program",
-   "search: Chester NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Chester-Mendham area volunteer clubs, listed by Chester Recreation",
+  "serves": [
+   "Chester",
+   "Chester Township",
+   "Mendham",
+   "Mendham Township"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://mendhambasketball.teamsnapsites.com/?p=200",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "wrestling",
+   "track",
+   "cross country",
+   "ice hockey",
+   "tennis",
+   "multi-sport",
+   "swimming"
+  ],
+  "url": "https://chesterrecreationnj.org/sports/youth-sports/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://chesterrecreationnj.org/sports/youth-sports/",
+   "https://www.mendhamnj.org/documents/RECREATION%20BOOKLET%20FINAL%20WEB%20VERSION%202026.pdf",
+   "https://mendhambasketball.teamsnapsites.com/?p=200"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Chester Mendham Baseball and Softball Club",
+    "url": "https://www.cmbaseballsoftball.org/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "West Morris Soccer Club",
+    "url": "https://www.westmorrissoccer.org/",
+    "what": "recreational and travel soccer"
+   },
+   {
+    "n": "Twin Boro Bears",
+    "url": "https://www.twinborobears.com/",
+    "what": "football and cheerleading"
+   },
+   {
+    "n": "Chester Basketball",
+    "url": "https://www.chesterbasketball.com/",
+    "what": "basketball, K to 8"
+   }
+  ],
+  "note": "Chester Borough. Chester Recreation itself runs only small-kids tennis and multi-sport classes with USA Sport Group, and says it does not run the clubs it lists. The four-town reach is stated for girls rec basketball (residents of both Chesters and both Mendhams) and for football and cheer (the Mendhams or Chesters). Other clubs are only described as Chester-Mendham area."
  },
  {
   "site": "nnj",
   "town": "Chester Township",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://chestertownship.org/index.php/departments/recreation",
-   "https://leagues.teamlinkt.com/cmlax",
-   "https://mendhambasketball.teamsnapsites.com/?p=200",
-   "search: Chester Township NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Chester-Mendham area volunteer clubs, listed by Chester Recreation",
+  "serves": [
+   "Chester",
+   "Chester Township",
+   "Mendham",
+   "Mendham Township"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://mendhambasketball.teamsnapsites.com/?p=200",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "wrestling",
+   "track",
+   "cross country",
+   "ice hockey"
+  ],
+  "url": "https://chesterrecreationnj.org/sports/youth-sports/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://chestertownship.org/index.php/departments/recreation",
+   "https://chesterrecreationnj.org/sports/youth-sports/",
+   "https://mendhambasketball.teamsnapsites.com/?p=200",
+   "https://www.mendhamnj.org/documents/RECREATION%20BOOKLET%20FINAL%20WEB%20VERSION%202026.pdf"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Chester Mendham Baseball and Softball Club",
+    "url": "https://www.cmbaseballsoftball.org/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "West Morris Soccer Club",
+    "url": "https://www.westmorrissoccer.org/",
+    "what": "recreational and travel soccer"
+   },
+   {
+    "n": "Twin Boro Bears",
+    "url": "https://www.twinborobears.com/",
+    "what": "football and cheerleading"
+   },
+   {
+    "n": "Chester Basketball",
+    "url": "https://www.chesterbasketball.com/",
+    "what": "basketball, K to 8"
+   }
+  ],
+  "note": "The township's own recreation department page shows pickleball and summer camps, no youth leagues. The link is the borough's list of area clubs. Girls rec basketball names Chester Township residents in words; football and cheer say the Mendhams or Chesters."
  },
  {
   "site": "nnj",
   "town": "Denville",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://denvillepal.teamsnapsites.com/sports-programs",
-   "search: Denville NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Denville PAL",
+  "serves": [
+   "Denville"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://denvillepal.teamsnapsites.com/sports-programs",
+  "sports": [
+   "basketball",
+   "cheerleading",
+   "cross country",
+   "field hockey",
+   "softball",
+   "track and field",
+   "wrestling"
+  ],
+  "url": "https://denvillepal.teamsnapsites.com/sports-programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://denvillepal.teamsnapsites.com/sports-programs"
+  ],
+  "listing": "p538",
+  "others": [
+   {
+    "n": "Denville Blue Devils PAL Softball",
+    "url": "https://www.denvillesoftball.org/",
+    "what": "softball"
+   },
+   {
+    "n": "Denville PAL Basketball",
+    "url": "https://www.denvillebasketball.com/",
+    "what": "basketball"
+   },
+   {
+    "n": "Denville Striders",
+    "url": "https://www.denvillestriders.com/",
+    "what": "track and field"
+   }
+  ],
+  "note": "Each sport has its own sign-up, linked from this page. No towns-served wording on it."
  },
  {
   "site": "nnj",
@@ -229,238 +382,548 @@
   "site": "nnj",
   "town": "East Hanover",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://easthanovertownship.com/Departments/recreation",
-   "https://www.easthanovertownship.com/News/View/2462/2025-2026-east-hanover-rec-basketball-league",
-   "search: East Hanover NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "East Hanover Recreation with its volunteer leagues",
+  "serves": [
+   "East Hanover"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://easthanovertownship.com/Departments/recreation",
+  "sports": [
+   "football",
+   "cheerleading",
+   "softball",
+   "baseball",
+   "basketball",
+   "soccer",
+   "wrestling",
+   "lacrosse",
+   "swimming",
+   "ice hockey"
+  ],
+  "url": "https://easthanovertownship.com/Departments/recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://easthanovertownship.com/Departments/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "East Hanover Baseball",
+    "url": "http://ehbaseball.com",
+    "what": "baseball, ages 6 to 15"
+   },
+   {
+    "n": "East Hanover Soccer Club",
+    "url": "http://www.easthanoversoccer.org/",
+    "what": "soccer, K to 8"
+   },
+   {
+    "n": "East Hanover Basketball",
+    "url": "https://www.ehbasketball.com/",
+    "what": "basketball, grades 3 to 8"
+   },
+   {
+    "n": "Hanover Storm Hockey",
+    "url": "http://www.hanoverstorm.org",
+    "what": "ice hockey for Hanover, East Hanover and Florham Park"
+   }
+  ],
+  "note": "The town page lists every sport with its season and sign-up months. Football and cheer are joint with Florham Park. Ice hockey is for residents of Hanover, East Hanover and Florham Park. Basketball and the swim team go through the recreation office; most other sports are run by their own boards."
  },
  {
   "site": "nnj",
   "town": "Florham Park",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.florhamparknj.gov/departments/Recreation/RecreationPrograms",
-   "search: Florham Park NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Florham Park Recreation Department",
+  "serves": [
+   "Florham Park"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://www.florhamparknj.gov/departments/Recreation/RecreationPrograms",
+  "sports": [
+   "basketball",
+   "lacrosse",
+   "baseball",
+   "tee ball",
+   "soccer",
+   "multi-sport",
+   "football",
+   "cheerleading"
+  ],
+  "url": "https://www.florhamparknj.gov/departments/Recreation/RecreationPrograms",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.florhamparknj.gov/departments/Recreation/RecreationPrograms",
+   "https://easthanovertownship.com/Departments/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Florham Park Little League",
+    "url": "https://leagues.bluesombrero.com/Default.aspx?tabid=1997423",
+    "what": "tee ball and baseball"
+   },
+   {
+    "n": "Park Youth Lacrosse",
+    "url": "https://parkyouthlacrosse.com/",
+    "what": "lacrosse, pre-K to 8"
+   },
+   {
+    "n": "Florham Park and East Hanover Football",
+    "url": "https://www.leaguelineup.com/welcome.asp?url=florhamparkfalcons",
+    "what": "football and cheerleading"
+   },
+   {
+    "n": "Hanover Storm Hockey",
+    "url": "http://www.hanoverstorm.org",
+    "what": "ice hockey for Hanover, East Hanover and Florham Park"
+   }
+  ],
+  "note": "The department runs basketball; baseball, lacrosse and football are affiliated clubs. Football, cheer and hockey come from the East Hanover recreation page. From grade 2 up, Little League plays in a combined league with East Hanover."
  },
  {
   "site": "nnj",
   "town": "Hanover",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.hanovertownship.com/1417/Sports---Recreation",
-   "https://www.hanovertownship.com/292/Programs",
-   "search: Hanover NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Hanover Township Recreation",
+  "serves": [
+   "Hanover"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://www.hanovertownship.com/1417/Sports---Recreation",
+  "sports": [
+   "wrestling",
+   "basketball",
+   "running",
+   "multi-sport",
+   "swimming"
+  ],
+  "url": "https://www.hanovertownship.com/1417/Sports---Recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.hanovertownship.com/1417/Sports---Recreation",
+   "https://easthanovertownship.com/Departments/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Hanover Township Little League",
+    "url": "https://leagues.bluesombrero.com/Default.aspx?tabid=1955098",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Bee Meadow Swim Team",
+    "url": "https://www.hanovertownship.com/1398/Bee-Meadow-Swim-Team",
+    "what": "summer swim team"
+   },
+   {
+    "n": "Hanover Township club sports",
+    "url": "https://www.hanovertownship.com/quicklinks.aspx?CID=37",
+    "what": "the town's list of club sports"
+   },
+   {
+    "n": "Hanover Storm Hockey",
+    "url": "http://www.hanoverstorm.org",
+    "what": "ice hockey for Hanover, East Hanover and Florham Park"
+   }
+  ],
+  "note": "Department wrestling and basketball are for Hanover Township residents. The Little League address is from the existing listing p763 and was not opened."
  },
  {
   "site": "nnj",
   "town": "Harding",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "kind": "league",
+  "run_by": "Harding Township Recreation Association",
+  "serves": [
+   "Harding"
+  ],
+  "serves_src": "http://htra.info",
+  "sports": [
+   "basketball",
+   "skiing",
+   "soccer",
+   "tee ball",
+   "field hockey",
+   "tennis",
+   "lacrosse"
+  ],
+  "url": "https://www.htra.info",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "http://htra.info"
+  ],
   "listing": null,
   "others": [],
-  "looked": [
-   "https://hardingcivic.org/?p=1218",
-   "search: Harding NJ recreation youth sports registration"
-  ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "note": "draft"
  },
  {
   "site": "nnj",
   "town": "Jefferson",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.jeffersontownship.net/212/Recreation-Programs-for-Children-Adults",
-   "https://www.jeffersontownship.net/209/Recreation-Senior-Services",
-   "search: Jefferson NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Jefferson's independent youth leagues, listed in the township Recreation Directory",
+  "serves": [
+   "Jefferson"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://www.jeffersontownship.net/DocumentCenter/View/6301/2025-Recreation-Directory",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "wrestling",
+   "ice hockey",
+   "skiing"
+  ],
+  "url": "https://www.jeffersontownship.net/DocumentCenter/View/6301/2025-Recreation-Directory",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.jeffersontownship.net/DocumentCenter/View/6301/2025-Recreation-Directory",
+   "https://www.jeffersontownship.net/209/Recreation-Senior-Services",
+   "https://www.jeffersontownship.net/256/Sports",
+   "https://www.jeffersontownship.net/212/Recreation-Programs-for-Children-Adults"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Jefferson Youth Soccer",
+    "url": "https://www.jysonline.com",
+    "what": "soccer"
+   },
+   {
+    "n": "Jefferson Township Youth Baseball",
+    "url": "https://www.jtyb.org",
+    "what": "baseball"
+   },
+   {
+    "n": "Jefferson Basketball Association",
+    "url": "https://www.jeffersonjba.org",
+    "what": "basketball"
+   },
+   {
+    "n": "Jefferson Youth Football League",
+    "url": "https://jeffersonyouthfootballleague.teamsnapsites.com",
+    "what": "football"
+   }
+  ],
+  "note": "The directory is a PDF headed 2025 but already mentions a 2027 partnership, so it looks kept up. It says each league runs its own registration. It is linked from the department page (jeffersontownship.net/209/Recreation-Senior-Services), which is the safer link if the PDF address changes. League names for baseball and basketball are spelled out from their site names, so check them."
  },
  {
   "site": "nnj",
   "town": "Kinnelon",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://kinnelonboro.org/cn/webpage.cfm?tpid=18128",
-   "search: Kinnelon NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Kinnelon Recreation",
+  "serves": [
+   "Kinnelon"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://kinnelonboro.org/cn/webpage.cfm?tpid=18128",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "wrestling",
+   "cross country",
+   "lacrosse",
+   "cheerleading",
+   "football",
+   "flag football",
+   "ice hockey",
+   "volleyball"
+  ],
+  "url": "https://kinnelonboro.org/cn/webpage.cfm?tpid=18128",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://kinnelonboro.org/cn/webpage.cfm?tpid=18128"
+  ],
+  "listing": "p506",
+  "others": [
+   {
+    "n": "Triboro Little League",
+    "url": "https://www.triborolittleleague.com/",
+    "what": "softball, ages 7 and up"
+   },
+   {
+    "n": "Kinnelon Junior Football and Cheer",
+    "url": "https://kinnelonjuniorfootball.org",
+    "what": "football, flag football and cheer"
+   },
+   {
+    "n": "Kinnelon Youth Hockey",
+    "url": "https://kinnelonyouthhockey.org/",
+    "what": "ice hockey"
+   }
+  ],
+  "note": "The page says the Triboro softball league is shared with Bloomingdale and Riverdale."
  },
  {
   "site": "nnj",
   "town": "Lincoln Park",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Lincoln Park NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Lincoln Park PAL",
+  "serves": [
+   "Lincoln Park"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://sites.google.com/site/lincolnparksoccerclub",
+  "sports": [
+   "soccer",
+   "swimming",
+   "baseball",
+   "softball",
+   "tee ball"
+  ],
+  "url": "https://sites.google.com/site/lincolnparksoccerclub",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://sites.google.com/site/lincolnparksoccerclub",
+   "https://lincolnpark.org/CivicSend/ViewMessage/message/139896",
+   "https://www.lincolnpark.org/188/Recreation",
+   "https://www.lincolnpark.org/338/LP-Dolphins-Swim-Team"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "LP Dolphins Swim Team",
+    "url": "https://www.lincolnpark.org/338/LP-Dolphins-Swim-Team",
+    "what": "summer swim team, run by the recreation department"
+   },
+   {
+    "n": "Lincoln Park Recreation catalog",
+    "url": "https://secure.rec1.com/NJ/lincoln-park-nj/catalog",
+    "what": "town registration"
+   }
+  ],
+  "note": "PAL runs the team sports; the recreation department runs the Dolphins swim team, camps and adult leagues. Soccer is current for 2026. PAL baseball, softball and tee ball come from a 2021 borough newsletter, and no current page for them turned up. The rec1 catalog came up blank to the reader. The club's site is hosted on Google Sites."
  },
  {
   "site": "nnj",
   "town": "Long Hill",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://longhillnj.gov/recreation/index.html",
-   "https://longhillnj.gov/recreation/youth-sports-orgs.html",
-   "https://longhillnj.gov/recreation/community-pass.html",
-   "search: Long Hill NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Long Hill's volunteer sports groups, listed by Long Hill Parks and Recreation",
+  "serves": [
+   "Long Hill"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://longhillnj.gov/recreation/youth-sports-orgs.html",
+  "sports": [
+   "soccer",
+   "lacrosse",
+   "baseball",
+   "softball",
+   "basketball"
+  ],
+  "url": "https://longhillnj.gov/recreation/youth-sports-orgs.html",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://longhillnj.gov/recreation/youth-sports-orgs.html",
+   "https://longhillnj.gov/recreation/rec-BB.html",
+   "https://longhillnj.gov/recreation/index.html"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Long Hill recreation basketball",
+    "url": "https://longhillnj.gov/recreation/rec-BB.html",
+    "what": "basketball, grades 1 to 8, run by the township"
+   }
+  ],
+  "note": "The township runs recreation basketball for grades 1 to 8. Soccer and lacrosse are regional: Watchung Hills Soccer Association and Hills Lacrosse both serve Long Hill, Warren, Watchung and Green Brook, per this page. Baseball and softball are Long Hill's own association. The page links to each group, but the reader could not show those addresses."
  },
  {
   "site": "nnj",
   "town": "Madison",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.rosenet.org/784/Program-Info-Registration",
-   "search: Madison NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Madison Borough Recreation",
+  "serves": [
+   "Madison"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://www.rosenet.org/784/Program-Info-Registration",
+  "sports": [
+   "football",
+   "cheerleading",
+   "soccer",
+   "field hockey",
+   "cross country",
+   "basketball",
+   "ice hockey",
+   "wrestling",
+   "skiing",
+   "lacrosse",
+   "baseball",
+   "softball",
+   "track",
+   "tee ball",
+   "multi-sport"
+  ],
+  "url": "https://www.rosenet.org/784/Program-Info-Registration",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.rosenet.org/784/Program-Info-Registration",
+   "https://www.madisonhardingsoccer.com/about-us/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Madison Harding Soccer Club",
+    "url": "https://www.madisonhardingsoccer.com/about-us/",
+    "what": "soccer, ages 5 to 15, Madison and Harding Township"
+   },
+   {
+    "n": "Madison basketball",
+    "url": "http://madisonhoops.com/",
+    "what": "basketball"
+   },
+   {
+    "n": "Madison Little League",
+    "url": "http://madisonll.teamsnapsites.com",
+    "what": "baseball"
+   },
+   {
+    "n": "Madison softball",
+    "url": "http://madisonsoftball.teamsnapsites.com/",
+    "what": "softball"
+   }
+  ],
+  "note": "One page with a sign-up link for every sport. The borough calls these recognized and directly administered programs, and several are volunteer clubs."
  },
  {
   "site": "nnj",
   "town": "Mendham",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
+  "kind": "league",
+  "run_by": "Chester-Mendham area volunteer clubs, listed by Mendham Borough Recreation",
+  "serves": [
+   "Mendham",
+   "Mendham Township",
+   "Chester",
+   "Chester Township"
+  ],
+  "serves_src": "https://mendhambasketball.teamsnapsites.com/?p=200",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "wrestling",
+   "track",
+   "cross country",
+   "ice hockey",
+   "field hockey",
+   "rugby"
+  ],
+  "url": "https://www.mendhamnj.org/cn/webpage.cfm?TPID=12582",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
    "https://www.mendhamnj.org/cn/webpage.cfm?TPID=12582",
    "https://www.mendhamnj.org/documents/RECREATION%20BOOKLET%20FINAL%20WEB%20VERSION%202026.pdf",
-   "search: Mendham NJ recreation youth sports registration"
+   "https://mendhambasketball.teamsnapsites.com/?p=200"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "listing": "new",
+  "others": [
+   {
+    "n": "Chester Mendham Baseball and Softball Club",
+    "url": "https://www.cmbaseballsoftball.org/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "West Morris Soccer Club",
+    "url": "https://www.westmorrissoccer.org/",
+    "what": "recreational and travel soccer"
+   },
+   {
+    "n": "Twin Boro Bears",
+    "url": "https://www.twinborobears.com/",
+    "what": "football and cheerleading"
+   },
+   {
+    "n": "Mendham Basketball",
+    "url": "http://www.mendhambasketball.com/",
+    "what": "basketball"
+   }
+  ],
+  "note": "Mendham Borough. The recreation department runs a day camp and events and sends families to the clubs. The 2026 recreation booklet (linked from the same page) has the best detail on ages and sign-up dates. Four-town residency is stated for girls rec basketball and for football and cheer; boys rec basketball is the two Mendhams only."
  },
  {
   "site": "nnj",
   "town": "Mendham Township",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
+  "kind": "league",
+  "run_by": "Chester-Mendham area volunteer clubs, listed by Mendham Township Recreation",
+  "serves": [
+   "Mendham Township",
+   "Mendham",
+   "Chester",
+   "Chester Township"
+  ],
+  "serves_src": "https://mendhambasketball.teamsnapsites.com/?p=200",
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "wrestling",
+   "track",
+   "cross country",
+   "field hockey",
+   "tennis"
+  ],
+  "url": "https://www.mendhamtownship.org/343/Local-Sports-Clubs",
+  "url_what": "youth sports page",
+  "link_ok": "linked",
+  "src": [
    "https://www.mendhamtownship.org/node/721",
    "https://www.mendhamtownship.org/node/10686",
-   "search: Mendham Township NJ recreation youth sports registration"
+   "https://mendhambasketball.teamsnapsites.com/?p=200",
+   "https://www.mendhamnj.org/documents/RECREATION%20BOOKLET%20FINAL%20WEB%20VERSION%202026.pdf"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "listing": "new",
+  "others": [
+   {
+    "n": "Chester Mendham Baseball and Softball Club",
+    "url": "http://cmbaseballsoftball.org/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Mendham Basketball",
+    "url": "https://mendhambasketball.teamsnapsites.com/?p=200",
+    "what": "basketball"
+   },
+   {
+    "n": "West Morris Soccer Club",
+    "url": "https://www.westmorrissoccer.org/",
+    "what": "recreational and travel soccer"
+   },
+   {
+    "n": "Twin Boro Bears",
+    "url": "https://www.twinborobears.com/",
+    "what": "football and cheerleading"
+   }
+  ],
+  "looked": [],
+  "note": "The township's own department runs soccer and tennis classes with US Sports Institute and says it works with the local sports leagues for the rest. The four-town rule is stated for girls rec basketball. Boys rec basketball is the two Mendhams only. The clubs' own listings (Mendham Basketball, Chester Mendham Baseball and Softball, Twin Boro Bears) are in x-morris-1-new.json."
  },
  {
   "site": "nnj",
@@ -513,238 +976,567 @@
   "site": "nnj",
   "town": "Montville",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.montvillenj.org/m/newsflash/Home/Detail/754?arc=1160",
-   "search: Montville NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Montville Township Parks and Recreation",
+  "serves": [
+   "Montville"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.montvillenj.org/186/General-Program-Information",
+  "url_what": "department page",
+  "link_ok": "linked",
+  "src": [
+   "https://www.montvillenj.org/m/newsflash/Home/Detail/754?arc=1160",
+   "https://www.montvillenj.org/"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Montville Baseball & Softball Association",
+    "url": "https://mbsa-nj.com",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Montville Soccer Association",
+    "url": "https://montvillesoccernj.com",
+    "what": "soccer"
+   }
+  ],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
   "town": "Morris Township",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://morristwp.com/129",
-   "search: Morris Township NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Morris Township Parks and Recreation",
+  "serves": [
+   "Morris Township"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "field hockey",
+   "football",
+   "hockey",
+   "lacrosse",
+   "rugby",
+   "soccer",
+   "mountain biking",
+   "wrestling",
+   "swimming",
+   "tennis",
+   "pickleball"
+  ],
+  "url": "https://morristwp.com/129",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://morristwp.com/129",
+   "https://morristwp.com/227",
+   "https://morristwp.com/229"
+  ],
+  "listing": "p510",
+  "others": [
+   {
+    "n": "Morris United Soccer Club",
+    "url": "https://clubs.bluesombrero.com/Default.aspx?tabid=638762",
+    "what": "recreational and travel soccer"
+   },
+   {
+    "n": "Morristown Junior Colonials Travel Basketball",
+    "url": "https://www.leagueathletics.com/?nomobile=true&org=JRCOLONIALHOOPS.NET",
+    "what": "travel basketball, run by Morristown Recreation"
+   },
+   {
+    "n": "Morristown Junior Colonials Hockey",
+    "url": "https://www.jrcolonialshockey.com/",
+    "what": "rec ice hockey"
+   }
+  ],
+  "looked": [],
+  "note": "The township runs its own basketball clinics (ages 5 to 14) and small-kids sports. Soccer is Morris United, which gives priority to Morris Township, Morristown and Morris Plains residents (morristwp.com/227). Morris Plains' page says Junior Colonials lacrosse and ice hockey also serve all three towns. The department itself charges non-residents $10 a program."
  },
  {
   "site": "nnj",
   "town": "Morris Plains",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://morrisplainsboro.org/sports-programs/",
-   "search: Morris Plains NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Volunteer leagues, listed by Morris Plains Recreation",
+  "serves": [
+   "Morris Plains"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "rugby",
+   "wrestling",
+   "ice hockey",
+   "swimming"
+  ],
+  "url": "https://morrisplainsboro.org/sports-programs/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://morrisplainsboro.org/sports-programs/",
+   "https://morristwp.com/227"
+  ],
+  "listing": "p637",
+  "others": [
+   {
+    "n": "Morris Plains Soccer Association",
+    "url": "https://morrisplainssoccer.leagueapps.com/",
+    "what": "rec soccer, ages 3 to 10"
+   },
+   {
+    "n": "Morris Plains Basketball Association",
+    "url": "https://morrisplainsbasketball.leagueapps.com/",
+    "what": "basketball, K to grade 8"
+   },
+   {
+    "n": "Morristown Area Little League",
+    "url": "https://mall.leagueapps.com/pages/welcome",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Morris Plains Marlins",
+    "url": "https://morris-plains.swimtopia.com/",
+    "what": "summer swim team, ages 5 to 18"
+   }
+  ],
+  "looked": [],
+  "note": "Soccer, basketball and swim team are Morris Plains' own clubs. Baseball merged with Morristown National in 2024. The page says Junior Colonials boys lacrosse serves Morristown, Morris Plains and Morris Township, and Junior Colonials hockey is for the same three towns plus towns with no rec hockey."
  },
  {
   "site": "nnj",
   "town": "Morristown",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.mymorristown.com/departments/parks_and_recreation/athletics.php",
-   "https://www.mymorristown.com/departments/parks_and_recreation/basketball.php",
-   "search: Morristown NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Morristown Recreation Division",
+  "serves": [
+   "Morristown"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "karate",
+   "cheer",
+   "multi-sport",
+   "swimming"
+  ],
+  "url": "https://townofmorristown.org/rec",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://townofmorristown.org/rec",
+   "https://www.townofmorristown.org/index.asp?SEC=250C8D99-2E79-43BD-9EC5-6D2AFAE0928F",
+   "https://morristwp.com/227",
+   "https://morrisplainsboro.org/sports-programs/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Morristown Area Little League",
+    "url": "https://mall.leagueapps.com/pages/welcome",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Morris United Soccer Club",
+    "url": "https://clubs.bluesombrero.com/Default.aspx?tabid=638762",
+    "what": "recreational and travel soccer"
+   },
+   {
+    "n": "Morristown Wildcats",
+    "url": "https://www.morristownwildcats.org/",
+    "what": "football and cheerleading"
+   },
+   {
+    "n": "MoTown Grapplers",
+    "url": "https://www.motowngrapplers.com/",
+    "what": "wrestling, ages 5 to 14"
+   }
+  ],
+  "looked": [],
+  "note": "The first-pass addresses at mymorristown.com are Morristown, Tennessee. Do not use them. Morristown Recreation also runs Junior Colonials travel basketball, grades 4 to 8. Its programs take non-residents for $10 more. The other leagues here come from the Morris Plains and Morris Township pages. Soccer gives priority to Morristown, Morris Township and Morris Plains residents."
  },
  {
   "site": "nnj",
   "town": "Mount Arlington",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Mount Arlington Recreation Department",
+  "serves": [
+   "Mount Arlington"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
+  "sports": [
+   "softball",
+   "soccer",
+   "t-ball",
+   "baseball"
+  ],
+  "url": "https://mountarlingtonnj.org/recreation/",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
    "https://mountarlingtonnj.org/recreation/",
    "https://mountarlingtonnj.org/recreation/youth-soccer/",
+   "https://mountarlingtonnj.org/recreation/youth-t-ball-and-coach-pitch/",
    "https://mountarlingtonnj.org/recreation/youth-girls-softball/",
-   "search: Mount Arlington NJ recreation youth sports registration"
+   "https://mountarlingtonnj.org/recreation/recreation-forms/"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Softball says girls who live or go to school in Mount Arlington and Roxbury may play. The soccer page still says the league had no spring 2022 season for lack of a coordinator, so soccer may not be running. Pages are thin and mostly undated."
  },
  {
   "site": "nnj",
   "town": "Mount Olive",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.mountolivetwpnj.org/recreation-department/page/childrens-sports",
-   "search: Mount Olive NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Mount Olive youth sports associations, listed by the Mount Olive Recreation Department",
+  "serves": [
+   "Mount Olive"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "softball",
+   "football",
+   "cheerleading",
+   "track",
+   "cross country",
+   "soccer",
+   "wrestling",
+   "basketball",
+   "lacrosse",
+   "volleyball",
+   "field hockey"
+  ],
+  "url": "https://www.mountolivetwpnj.org/551/Childrens-Sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.mountolivetwpnj.org/551/Childrens-Sports",
+   "https://www.mountolivetwpnj.org/543/Recreation-Department",
+   "https://www.mountolivetwpnj.org/550/Childrens-Activities",
+   "https://www.leaguelineup.com/welcome.asp?url=movba"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Mt. Olive Junior Baseball/Softball Association",
+    "url": "https://mtolivebsa.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Mt. Olive Soccer Club",
+    "url": "http://www.mountolivesoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Mt. Olive Basketball Association",
+    "url": "http://www.mobasketball.org/",
+    "what": "basketball"
+   },
+   {
+    "n": "Jr. Marauders Football",
+    "url": "https://mofootball.sportngin.com/home",
+    "what": "football"
+   }
+  ],
+  "looked": [],
+  "note": "Nine volunteer associations run the team sports. The volleyball one calls itself a sports association of the township recreation department. The department also runs its own clinics, such as junior field hockey and small-kids soccer, open to all towns. The older /recreation-department/page/childrens-sports address no longer opens."
  },
  {
   "site": "nnj",
   "town": "Mountain Lakes",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://mountainlakes.gov/departments/recreation-department",
-   "search: Mountain Lakes NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Volunteer leagues, listed by the Mountain Lakes Recreation Department",
+  "serves": [
+   "Mountain Lakes"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "cheerleading",
+   "field hockey",
+   "football",
+   "golf",
+   "lacrosse",
+   "rugby",
+   "soccer",
+   "track",
+   "wrestling",
+   "swimming",
+   "diving",
+   "tennis",
+   "sailing"
+  ],
+  "url": "https://mountainlakes.gov/departments/recreation-department",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://mountainlakes.gov/departments/recreation-department"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Tri-Town Little League",
+    "url": "http://www.tritownll.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Junior Laker Basketball",
+    "url": "https://juniorlakerbasketball.org/",
+    "what": "basketball"
+   },
+   {
+    "n": "MLBTB Soccer",
+    "url": "http://www.mlbtb.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Grayhawks Football and Cheer",
+    "url": "https://www.grayhawksfootball.org/",
+    "what": "football and cheerleading"
+   }
+  ],
+  "looked": [],
+  "note": "The department signs kids up itself for track and points to USA Sports Group for small-kids soccer, flag football, multi-sport and tennis. The rest are leagues shared with nearby towns by name, but the borough page does not say which towns each one serves."
  },
  {
   "site": "nnj",
   "town": "Netcong",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://netcong.org/rec-com/",
-   "https://www.byramtwp.org/index.php/parks_rec/leagues",
-   "search: Netcong NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Lenape Valley Basketball",
+  "serves": [
+   "Byram",
+   "Netcong",
+   "Stanhope"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": "https://lenapevalleybasketball.sites.playmetrics.com/",
+  "sports": [
+   "basketball",
+   "lacrosse",
+   "baseball",
+   "softball",
+   "soccer",
+   "football",
+   "cheerleading"
+  ],
+  "url": "https://lenapevalleybasketball.sites.playmetrics.com/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://lenapevalleybasketball.sites.playmetrics.com/",
+   "https://lenapevalleylacrosse.sportngin.com/",
+   "https://netcong.org/rec-com/",
+   "https://www.byramtwp.org/index.php/parks_rec/leagues"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Lenape Valley Lacrosse",
+    "url": "https://lenapevalleylacrosse.sportngin.com/",
+    "what": "lacrosse, K to grade 8"
+   },
+   {
+    "n": "Lenape Valley Youth Baseball and Softball",
+    "url": "https://www.lvybs.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Lenape Valley Soccer",
+    "url": "http://www.lenapesoccer.org",
+    "what": "soccer"
+   },
+   {
+    "n": "Lenape Valley Patriots",
+    "url": "https://lenapevalleypatriots.sportngin.com/",
+    "what": "football and cheerleading"
+   }
+  ],
+  "looked": [],
+  "note": "The borough Recreation Commission runs concerts, trips and contests, not youth sports. Two leagues name Netcong in words: basketball (Byram, Netcong and Stanhope) and lacrosse (Byram, Netcong, Stanhope, Hopatcong). The baseball, soccer and football pages do not print their towns, so those are leads. Byram's page lists every Lenape Valley sport in one place. No listing, since the basketball page prints no address. Matches the Stanhope row."
  },
  {
   "site": "nnj",
   "town": "Parsippany-Troy Hills",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.parsippany.net/departments/recreation-department",
-   "https://parsippanypal.leagueapps.com/pages/About",
-   "search: Parsippany-Troy Hills NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Parsippany Police Athletic League (PAL)",
+  "serves": [
+   "Parsippany-Troy Hills"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "wrestling",
+   "baseball",
+   "softball",
+   "cheerleading",
+   "field hockey",
+   "flag football",
+   "soccer"
+  ],
+  "url": "https://parsippanypal.org/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "http://www.parsippanypal.org/",
+   "https://parsippanypal.org/programs-events/youth-programs/winter/youth-basketball/basketball-rec-3-12/",
+   "https://www.parsippany.net/News/View/3299/fall-2024-youth-sports"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Par-Troy East Little League",
+    "url": "https://www.partroyeast.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Par-Troy West Little League",
+    "url": "http://www.partroywestbaseball.org/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Parsippany Soccer Club",
+    "url": "http://www.parsippanysoccerclub.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Parsippany Lacrosse Club",
+    "url": "http://www.parsippanylacrosse.com/",
+    "what": "lacrosse"
+   }
+  ],
+  "looked": [],
+  "note": "The township recreation page would not open. PAL and the recreation department share one sign-up site, titled Parsippany Rec & PAL. League links come from the township's fall 2024 youth sports notice, which also names Little Vikings football and cheer (Facebook page only). blocked: www.parsippany.net/departments/recreation-department (client error)."
  },
  {
   "site": "nnj",
   "town": "Pequannock",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.peqtwp.org/186/Township-Parks",
-   "https://www.peqtwp.org/398/Contacts",
-   "search: Pequannock NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Pequannock Township Parks and Recreation",
+  "serves": [
+   "Pequannock"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "wrestling",
+   "field hockey",
+   "swimming"
+  ],
+  "url": "https://www.peqtwp.org/183/Programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.peqtwp.org/183/Programs",
+   "https://www.peqtwp.org/182/Parks-Recreation",
+   "https://www.peqtwp.org/DocumentCenter/View/16818/Winter-2026---2027pdf"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Pequannock Soccer Club",
+    "url": "https://pequannocksoccer.org",
+    "what": "soccer"
+   },
+   {
+    "n": "Pequannock Lacrosse Club",
+    "url": "https://pequannock-lacrosse-club.leaguemanagement.usalacrosse.com",
+    "what": "lacrosse"
+   },
+   {
+    "n": "Pequannock Piranhas",
+    "url": "https://pequannockpiranhas.swimtopia.com/",
+    "what": "swim team"
+   }
+  ],
+  "looked": [],
+  "note": "The programs page links a brochure for each season. Registration is on CommunityPass. The township pages do not list the volunteer baseball, softball or football leagues. The lacrosse club came up in search and was not read."
  },
  {
   "site": "nnj",
   "town": "Randolph",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://randolphnj.org/383/Youth-Programs",
-   "search: Randolph NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Randolph Township Parks and Recreation",
+  "serves": [
+   "Randolph"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "lacrosse",
+   "football",
+   "flag football",
+   "cheerleading",
+   "wrestling",
+   "ice hockey",
+   "track",
+   "cross country",
+   "tennis",
+   "swimming"
+  ],
+  "url": "https://randolphnj.org/383/Youth-Programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://randolphnj.org/383/Youth-Programs"
+  ],
+  "listing": "p509",
+  "others": [
+   {
+    "n": "Randolph Soccer Club",
+    "url": "http://www.randolphsoccer.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Randolph Little League Baseball",
+    "url": "https://www.randolphnjbaseball.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Randolph Bulldogs Football",
+    "url": "https://www.randolphbulldogs.org/",
+    "what": "football"
+   },
+   {
+    "n": "Randolph Recreation Lacrosse",
+    "url": "https://www.randolphlax.org/",
+    "what": "lacrosse"
+   }
+  ],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -799,111 +1591,266 @@
   "site": "nnj",
   "town": "Rockaway",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://rockawayborough.org/departments/recreation/",
-   "https://rockawayborough.org/departments/recreation/track/index.shtml",
-   "search: Rockaway NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Rockaway Borough Parks and Recreation",
+  "serves": [
+   "Rockaway"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "football",
+   "flag football",
+   "cheerleading",
+   "wrestling"
+  ],
+  "url": "https://rockawayborough.org/departments/recreation/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://rockawayborough.org/departments/recreation/",
+   "https://whartonnj.com/index.php/programs/recreation-and-sports",
+   "https://www.jrknightsfootball.net/teams/?u=jrknights&s=football"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Rockaway Rowdies Soccer",
+    "url": "https://www.rockawayrowdies.com/",
+    "what": "soccer, ages 5 to 15"
+   },
+   {
+    "n": "Rockaway Borough Little League",
+    "url": "https://www.rockawayboroll.org/Default.aspx?tabid=2306986",
+    "what": "baseball and softball, ages 4 to 16"
+   },
+   {
+    "n": "Jr. Knights Football and Cheer",
+    "url": "https://www.jrknightsfootball.net/teams/?u=jrknights&s=football",
+    "what": "football and cheer for Mine Hill, Wharton, Rockaway and Dover"
+   },
+   {
+    "n": "Rockaway Township Girls Basketball",
+    "url": "https://rtgirlshoops.teamsnapsites.com/",
+    "what": "girls basketball"
+   }
+  ],
+  "looked": [],
+  "note": "Rockaway Borough. Volunteer groups run each sport, but the borough counts them as its recreation programs and lists others separately as not affiliated. Girls in grades 3 to 8 play basketball in the Rockaway Township program. Wharton's page says that program takes K to 8 from Rockaway Township, Rockaway Borough and Wharton, and that Renegades Lacrosse serves the same area plus Denville."
  },
  {
   "site": "nnj",
   "town": "Rockaway Township",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.rockawaytownship.org/165/Parks-Recreation",
-   "https://rockawaytownshipsoftball.sportngin.com",
-   "https://rtgirlshoops.teamsnapsites.com/?p=675",
-   "search: Rockaway Township NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Rockaway Township Division of Recreation",
+  "serves": [
+   "Rockaway Township"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "football",
+   "flag football",
+   "cheerleading",
+   "ice hockey",
+   "roller hockey",
+   "tennis",
+   "track",
+   "cross country",
+   "lacrosse",
+   "wrestling"
+  ],
+  "url": "https://www.rockawaytownship.org/165/Parks-Recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.rockawaytownship.org/165/Parks-Recreation",
+   "https://whartonnj.com/index.php/programs/recreation-and-sports"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Rockaway Township Soccer Association",
+    "url": "http://www.rtsa.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Rockaway Township Baseball Association",
+    "url": "https://www.rtbaseball.org/",
+    "what": "baseball, ages 4 to 16"
+   },
+   {
+    "n": "Rockaway Township Rockets",
+    "url": "http://www.rtrockets.com",
+    "what": "football and cheer"
+   },
+   {
+    "n": "Rockaway Township Girls Basketball",
+    "url": "https://rtgirlshoops.teamsnapsites.com/",
+    "what": "girls basketball"
+   }
+  ],
+  "looked": [],
+  "note": "Volunteer groups run the sports under the township's recreation page, most with a booster club fee. Soccer is for Rockaway Township residents only. Girls basketball and Renegades Lacrosse also take kids from Rockaway Borough and Wharton, per Wharton's page. Wrestling goes by high school: Morris Knolls families join the Jr. Eagles through Denville PAL, Morris Hills families the Jr. Knights."
  },
  {
   "site": "nnj",
   "town": "Roxbury",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.roxburynj.us/351/Program-Info-Links",
-   "https://sports.bluesombrero.com/roxburybaseball",
-   "search: Roxbury NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Roxbury Recreation",
+  "serves": [
+   "Roxbury"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "football",
+   "flag football",
+   "cheerleading",
+   "soccer",
+   "cross country",
+   "field hockey",
+   "volleyball",
+   "baseball",
+   "softball",
+   "lacrosse",
+   "basketball",
+   "wrestling",
+   "street hockey",
+   "track",
+   "swimming"
+  ],
+  "url": "https://www.roxburynj.us/351/Program-Info-Links",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.roxburynj.us/351/Program-Info-Links",
+   "https://sports.bluesombrero.com/roxburybaseball"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Roxbury Baseball Association",
+    "url": "https://sports.bluesombrero.com/roxburybaseball",
+    "what": "baseball, ages 4 to 15"
+   }
+  ],
+  "looked": [],
+  "note": "The page gives grades and sign-up windows for every sport. Soccer, baseball, softball and lacrosse sign up on their own sites, linked from the department's Linktree. Mount Arlington's softball page welcomes girls from Roxbury too. No page says Netcong or Mount Arlington kids play in Roxbury programs."
  },
  {
   "site": "nnj",
   "town": "Washington Township",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://recreation.wtmorris.org/index.php/sports-groups",
-   "https://recreation.wtmorris.org/index.php/programs/registration-procedure",
-   "search: Washington Township NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Long Valley volunteer leagues, listed by Washington Township Recreation",
+  "serves": [
+   "Washington Township"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "basketball",
+   "ice hockey",
+   "lacrosse",
+   "cheerleading",
+   "football",
+   "track",
+   "soccer",
+   "softball",
+   "wrestling",
+   "rugby"
+  ],
+  "url": "https://recreation.wtmorris.org/index.php/sports-groups",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://recreation.wtmorris.org/index.php/sports-groups",
+   "https://recreation.wtmorris.org/index.php/programs/youth-summer-programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Long Valley Baseball Club",
+    "url": "https://www.longvalleybaseball.org",
+    "what": "baseball"
+   },
+   {
+    "n": "Long Valley Basketball Association",
+    "url": "https://www.longvalleybasketball.com/",
+    "what": "basketball"
+   },
+   {
+    "n": "Long Valley Raiders Football Association",
+    "url": "https://www.lvrfa.org/",
+    "what": "football"
+   },
+   {
+    "n": "Long Valley Girls Softball Association",
+    "url": "https://www.longvalleysoftball.com/",
+    "what": "softball"
+   }
+  ],
+  "looked": [],
+  "note": "Washington Township in Morris County (Long Valley). The department's own kids' list right now is musical theatre and a Santa letter drive, so the eleven volunteer groups run the sports. The rec soccer association is listed with only a Facebook page."
  },
  {
   "site": "nnj",
   "town": "Wharton",
   "county": "Morris",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://whartonnj.com/index.php/programs/recreation-and-sports",
-   "search: Wharton NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Volunteer leagues, listed by Wharton Borough Recreation",
+  "serves": [
+   "Wharton"
   ],
-  "note": "The shared page-read limit refused every try, so these pages were found by search but not read. Start with the first address."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "basketball"
+  ],
+  "url": "https://whartonnj.com/index.php/programs/recreation-and-sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://whartonnj.com/index.php/programs/recreation-and-sports",
+   "https://www.jrknightsfootball.net/teams/?u=jrknights&s=football"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Wharton Area Little League",
+    "url": "http://leagues.bluesombrero.com/whartonareall",
+    "what": "baseball"
+   },
+   {
+    "n": "Wharton Soccer Club",
+    "url": "http://sports.bluesombrero.com/Default.aspx?tabid=587384",
+    "what": "soccer"
+   },
+   {
+    "n": "Junior Knights Football and Cheer",
+    "url": "https://www.jrknightsfootball.net/teams/?u=jrknights&s=football",
+    "what": "football and cheer for Mine Hill, Wharton, Rockaway and Dover"
+   },
+   {
+    "n": "Rockaway Township Girls Basketball",
+    "url": "https://rtgirlshoops.teamsnapsites.com/",
+    "what": "girls basketball, K to grade 8"
+   }
+  ],
+  "looked": [],
+  "note": "The borough's own program is a summer camp. Its page says girls basketball and Renegades Lacrosse take K to 8 from the Morris Hills and Morris Knolls sending districts, including Rockaway Township, Rockaway Borough and Wharton. Boys basketball is not mentioned."
  },
  {
   "site": "nnj",

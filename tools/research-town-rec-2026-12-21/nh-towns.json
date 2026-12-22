@@ -4,21 +4,50 @@
   "town": "Atkinson",
   "county": "Rockingham",
   "pop": 7420,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "town-atkinsonnh.com/node/2081"
+  "kind": "league",
+  "run_by": "Timberlane Youth Soccer League and other volunteer leagues listed by Atkinson Recreation",
+  "serves": [
+   "Atkinson"
   ],
-  "note": "in progress"
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "lacrosse",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://atkinson.recdesk.com/Community/Page?pageId=21112",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://atkinson.recdesk.com/Community/Page?pageId=21112",
+   "https://atkinson.recdesk.com/Community/Home"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Timberlane Youth Soccer League",
+    "url": "https://www.timberlaneyouthsoccer.org/",
+    "what": "recreational soccer"
+   },
+   {
+    "n": "Timberlane Youth Lacrosse",
+    "url": "http://timberlaneyouthlacrosse.org/",
+    "what": "lacrosse"
+   },
+   {
+    "n": "Timberwolves Soccer Club",
+    "url": "https://www.timberwolvessc.com/",
+    "what": "club soccer"
+   },
+   {
+    "n": "Atkinson Youth Baseball Softball",
+    "url": "https://www.atkinsonyouthball.com/",
+    "what": "baseball and softball"
+   }
+  ],
+  "looked": [],
+  "note": "The town department runs the Sun 'n Fun summer program but lists no youth sports of its own. Its League Info page is the link here. The Atkinson Youth Baseball Softball site showed only a 2016 notice, so it may be out of date."
  },
  {
   "site": "nh",
@@ -39,7 +68,7 @@
   "looked": [
    "auburnnh.us/node/2351"
   ],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
@@ -72,40 +101,54 @@
   "town": "Candia",
   "county": "Rockingham",
   "pop": 4216,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Candia Youth Athletic Association",
+  "serves": [
+   "Candia"
+  ],
   "serves_src": null,
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "url": "https://www.cyaasports.com/",
+  "url_what": "youth sports page",
+  "link_ok": "linked",
+  "src": [
+   "https://www.candianh.org/1318/Community-Links",
+   "https://www.candianh.org/1208/Parks-Recreation"
+  ],
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "The town's Community Links page sends families to this association. Its site has not been read yet."
  },
  {
   "site": "nh",
   "town": "Chester",
   "county": "Rockingham",
   "pop": 5387,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "chesternh.org/node/125"
+  "kind": "own",
+  "run_by": "Chester Recreation Department",
+  "serves": [
+   "Chester"
   ],
-  "note": "in progress"
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "flag football",
+   "field hockey",
+   "futsal"
+  ],
+  "url": "https://www.chesternh.org/1286/Recreation-Department",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.chesternh.org/1286/Recreation-Department",
+   "https://www.chesternh.org/1301/Soccer"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The department page lists each sport and links to the sign-up site at sports.bluesombrero.com."
  },
  {
   "site": "nh",
@@ -124,7 +167,7 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
@@ -145,7 +188,7 @@
   "looked": [
    "townofdeerfieldnh.com/parks-recreation/links/online-registration"
   ],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
@@ -166,7 +209,7 @@
   "looked": [
    "derrynh.gov/parks-recreation"
   ],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
@@ -187,28 +230,37 @@
   "looked": [
    "eppingnh.gov/recreation-department"
   ],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
   "town": "Exeter",
   "county": "Rockingham",
   "pop": 16178,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "exeternh.gov/recreation/youth-sports"
+  "kind": "own",
+  "run_by": "Exeter Parks and Recreation",
+  "serves": [
+   "Exeter"
   ],
-  "note": "in progress"
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "field hockey",
+   "skiing",
+   "fencing",
+   "pickleball"
+  ],
+  "url": "https://www.exeternh.gov/recreation/youth-sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.exeternh.gov/recreation/youth-sports"
+  ],
+  "listing": "p627",
+  "others": [],
+  "looked": [],
+  "note": "Soccer and field hockey are known from the titles of the department's own program pages."
  },
  {
   "site": "nh",
@@ -227,7 +279,7 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
@@ -246,7 +298,7 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
@@ -265,26 +317,51 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
   "town": "Hampton",
   "county": "Rockingham",
   "pop": 16351,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Hampton Youth Association",
+  "serves": [
+   "Hampton"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "sports": [
+   "baseball",
+   "softball",
+   "volleyball"
+  ],
+  "url": "https://www.hyasports.org/",
+  "url_what": "youth sports page",
+  "link_ok": "refused",
+  "src": [
+   "https://www.hamptonnh.gov/649/FAQs",
+   "https://www.hamptonnh.gov/QuickLinks.aspx?CID=30"
+  ],
   "listing": null,
-  "others": [],
+  "others": [
+   {
+    "n": "Hampton Recreation & Parks",
+    "url": "https://hamptonrec.recdesk.com/Community/Home",
+    "what": "town recreation programs"
+   },
+   {
+    "n": "Seacoast United Soccer Club",
+    "url": "https://seacoastunited.com/",
+    "what": "soccer (p632)"
+   },
+   {
+    "n": "Little Warriors",
+    "url": "http://www.littlewarriorsfootball.sportssignup.com/site/",
+    "what": "tackle football"
+   }
+  ],
   "looked": [],
-  "note": "in progress"
+  "note": "blocked: www.hyasports.org. The town's FAQ page says youth leagues, from sign-up to scheduling, are handled mainly by this association, and the town links to its site. Sports are known only from older program titles on sportsengine.com. No listing written because no program page could be read."
  },
  {
   "site": "nh",
@@ -303,45 +380,87 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
   "town": "Londonderry",
   "county": "Rockingham",
   "pop": 28437,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Volunteer leagues listed by Londonderry Recreation",
+  "serves": [
+   "Londonderry"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://londonderrynh.gov/315/Youth-Leagues",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://londonderrynh.gov/315/Youth-Leagues",
+   "https://londonderrynh.gov/286"
+  ],
+  "listing": "p613",
+  "others": [
+   {
+    "n": "Londonderry Basketball Club",
+    "url": "https://www.lbchoops.org/",
+    "what": "recreation basketball"
+   },
+   {
+    "n": "Londonderry Athletic Field Association",
+    "url": "https://www.lafa.info/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Londonderry Youth Soccer",
+    "url": "https://londonderrysc.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Londonderry Wildcats",
+    "url": "https://www.lyfs.org/",
+    "what": "sport not named on the town page"
+   }
+  ],
   "looked": [],
-  "note": "in progress"
+  "note": "The town department runs other programs through londonderrynh.myrec.com; team sports for kids are run by these leagues."
  },
  {
   "site": "nh",
   "town": "Newmarket",
   "county": "Rockingham",
   "pop": 9663,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Newmarket Recreation Department",
+  "serves": [
+   "Newmarket"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "sports": [
+   "soccer",
+   "cheer",
+   "track and field",
+   "bowling",
+   "flag football"
+  ],
+  "url": "https://www.newmarketnh.gov/305/Youth-Programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.newmarketnh.gov/305/Youth-Programs",
+   "https://www.newmarketnh.gov/316/Soccer"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Sign-up is at newmarketrecreation.recdesk.com, linked from the soccer page."
  },
  {
   "site": "nh",
@@ -360,26 +479,42 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
   "town": "North Hampton",
   "county": "Rockingham",
   "pop": 4525,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "North Hampton Youth Association",
+  "serves": [
+   "North Hampton"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "T-ball",
+   "baseball"
+  ],
+  "url": "https://www.northhampton-nh.gov/449/North-Hampton-Youth-Association",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.northhampton-nh.gov/449/North-Hampton-Youth-Association",
+   "https://www.northhampton-nh.gov/recreation/pages/youth-programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "North Hampton Recreation",
+    "url": "https://northhamptonnh.recdesk.com/Community/Program",
+    "what": "before and after school care, no-school days"
+   }
+  ],
   "looked": [],
-  "note": "in progress"
+  "note": "The association's own site, www.northhamptonyouthassociation.org, did not answer the reader, so the link is the town page about it, which points there."
  },
  {
   "site": "nh",
@@ -398,121 +533,242 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
   "town": "Nottingham",
   "county": "Rockingham",
   "pop": 5442,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Nottingham Parks & Recreation Department",
+  "serves": [
+   "Nottingham"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "basketball",
+   "wrestling",
+   "flag football",
+   "martial arts",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.nottingham-nh.gov/parks-recreation-department/pages/i-youth-programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.nottingham-nh.gov/parks-recreation-department/pages/i-youth-programs",
+   "https://www.nottingham-nh.gov/parks-recreation-department/pages/summer-camp",
+   "https://nyanottingham.org/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Nottingham Youth Association",
+    "url": "https://nyanottingham.org/",
+    "what": "baseball, softball and basketball"
+   },
+   {
+    "n": "Northern Strikers Soccer",
+    "url": "https://northernstrikers.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Black Bear Lacrosse",
+    "url": "https://www.blackbearyouthlacrosse.org/",
+    "what": "lacrosse"
+   }
+  ],
   "looked": [],
-  "note": "in progress"
+  "note": "Rec basketball is run with the Nottingham Youth Association. The association runs baseball and softball. Sign-up for town programs is at secure.rec1.com/NH/nottingham-nh/catalog."
  },
  {
   "site": "nh",
   "town": "Plaistow",
   "county": "Rockingham",
   "pop": 7923,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Plaistow Recreation Department",
+  "serves": [
+   "Plaistow"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://plaistownh.myrec.com/info/activities/default.aspx?type=activities",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://plaistownh.myrec.com/info/activities/default.aspx?type=activities",
+   "https://plaistownh.myrec.com/info/activities/program_details.aspx?ProgramID=30111",
+   "https://plaistownh.myrec.com/info/activities/program_details.aspx?ProgramID=29991"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Timberlane Youth Soccer League",
+    "url": "https://www.timberlaneyouthsoccer.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Timberlane Youth Lacrosse",
+    "url": "https://www.timberrattlersyouthlacrosse.org/",
+    "what": "lacrosse"
+   },
+   {
+    "n": "Timberlane Tornadoes",
+    "url": "https://timberlane-tornadoes.com/",
+    "what": "football and cheer"
+   },
+   {
+    "n": "Seacoast Flag Football",
+    "url": "https://www.fgsflag.com/",
+    "what": "flag football"
+   }
+  ],
   "looked": [],
-  "note": "in progress"
+  "note": "The town runs baseball and softball. Its Youth Sports page (ProgramID=29991 on the same site) lists the separate leagues for soccer, basketball, lacrosse and football. Timberlane Youth Basketball has only a Facebook link there."
  },
  {
   "site": "nh",
   "town": "Portsmouth",
   "county": "Rockingham",
   "pop": 23536,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Portsmouth Recreation Department",
+  "serves": [
+   "Portsmouth"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "sports": [
+   "basketball",
+   "swimming"
+  ],
+  "url": "https://www.portsmouthnh.gov/recreation/youth-programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.portsmouthnh.gov/recreation/youth-programs"
+  ],
+  "listing": "p634",
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Sign-up is at portsmouthnh.myrec.com, linked from the page. Non-residents may join at a higher fee. The Y branch (p606) is also in town."
  },
  {
   "site": "nh",
   "town": "Raymond",
   "county": "Rockingham",
   "pop": 10996,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Raymond Recreation Department",
+  "serves": [
+   "Raymond"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://www.raymondnh.gov/athletics",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.raymondnh.gov/athletics"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "The department runs sports with three volunteer groups named on the page: Raymond Youth Basketball Association, Raymond Youth Athletic Association and Raymond Soccer Club. Sign-up for all is at raymondnh.recdesk.com."
  },
  {
   "site": "nh",
   "town": "Rye",
   "county": "Rockingham",
   "pop": 5633,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Rye Recreation Department",
+  "serves": [
+   "Rye",
+   "New Castle"
+  ],
+  "serves_src": "https://www.ryenh.gov/808/2027-Winter-Basketball-Grades-1-2-Co-Rec",
+  "sports": [
+   "basketball",
+   "soccer",
+   "skiing",
+   "track and field"
+  ],
+  "url": "https://www.ryenh.gov/420/Youth-Programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.ryenh.gov/420/Youth-Programs",
+   "https://www.ryenh.gov/808/2027-Winter-Basketball-Grades-1-2-Co-Rec",
+   "https://www.ryenh.gov/DocumentCenter/View/314/2026-Winter-Newsletter"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Winter basketball for grades 1 and 2 is for Rye and New Castle residents only; summer camps take non-residents too. Online sign-up is at rye.recdesk.com, named in the newsletter. Fall soccer is known from the title of the town's Fall Soccer League 2026 page."
  },
  {
   "site": "nh",
   "town": "Salem",
   "county": "Rockingham",
   "pop": 31588,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Volunteer leagues listed by Salem Community Services",
+  "serves": [
+   "Salem"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "lacrosse",
+   "football",
+   "cheer",
+   "basketball"
+  ],
+  "url": "https://salemnh.gov/442/Recreation-Groups-Organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://salemnh.gov/442/Recreation-Groups-Organizations",
+   "https://salemnh.myrec.com/info/activities/default.aspx?type=activities"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Salem Youth Soccer",
+    "url": "https://salemsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Salem Youth Basketball",
+    "url": "https://www.salembasketball.org/?org=WWQ.SALEMBASKETBALL.ORG",
+    "what": "basketball"
+   },
+   {
+    "n": "Salem Youth Softball",
+    "url": "https://www.salemnhsoftball.org/page/show/7411696",
+    "what": "softball"
+   },
+   {
+    "n": "Salem Rams",
+    "url": "https://salemrams.org/",
+    "what": "football and cheer"
+   }
+  ],
   "looked": [],
-  "note": "in progress"
+  "note": "The town also runs flag football, dodgeball and adaptive sports itself, with sign-up at salemnh.myrec.com. Baseball and lacrosse have only Facebook links on the town page."
  },
  {
   "site": "nh",
@@ -531,68 +787,124 @@
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "Not reached: page-reading limit."
  },
  {
   "site": "nh",
   "town": "Seabrook",
   "county": "Rockingham",
   "pop": 8418,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Seabrook Recreation Department",
+  "serves": [
+   "Seabrook"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "sports": [
+   "basketball",
+   "cheerleading",
+   "baseball",
+   "softball",
+   "martial arts",
+   "pickleball"
+  ],
+  "url": "https://seabrooknh.myrec.com/info/activities/default.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://seabrooknh.myrec.com/info/activities/default.aspx",
+   "https://seabrooknh.info/recreation/"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "in progress"
+  "note": "The town page links the same sign-up site at www.seabrookrec.com, which refused the reader; the myrec address opened."
  },
  {
   "site": "nh",
   "town": "Stratham",
   "county": "Rockingham",
   "pop": 7806,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "strathamnh.gov/node/22033"
+  "kind": "own",
+  "run_by": "Stratham Parks & Recreation",
+  "serves": [
+   "Stratham"
   ],
-  "note": "in progress"
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "field hockey",
+   "ultimate frisbee"
+  ],
+  "url": "https://www.strathamnh.gov/departments/parks_recreation/programs_sports/youth_sports.php",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.strathamnh.gov/departments/parks_recreation/programs_sports/youth_sports.php",
+   "https://www.strathamnh.gov/node/22033"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Sign-up dates come from the older copy of the same town page (node/22033)."
  },
  {
   "site": "nh",
   "town": "Windham",
   "county": "Rockingham",
   "pop": 16383,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "windhamnh.gov/180/Athletic-Programs"
+  "kind": "league",
+  "run_by": "Volunteer leagues, listed by Windham Recreation Department",
+  "serves": [
+   "Windham"
   ],
-  "note": "in progress"
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "T-ball",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "flag football",
+   "tennis"
+  ],
+  "url": "https://www.windhamnh.gov/180/Athletic-Programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.windhamnh.gov/180/Athletic-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Windham Basketball Club",
+    "url": "http://windhamhoops.org/",
+    "what": "basketball"
+   },
+   {
+    "n": "Windham Baseball/Softball, Inc.",
+    "url": "http://windhambaseball.com",
+    "what": "T-ball, baseball and softball"
+   },
+   {
+    "n": "Windham Wolverines",
+    "url": "http://windhamwolverines.net",
+    "what": "football and cheer"
+   },
+   {
+    "n": "Windham Youth Lacrosse",
+    "url": "https://www.windhamnhlacrosse.com",
+    "what": "lacrosse"
+   }
+  ],
+  "looked": [],
+  "note": "The town page sends families straight to the leagues. Windham Soccer Association is already listed as p633; the town still links its old address, windhamsoccer.org. The department itself runs summer tennis and soccer for ages 1 to 5, with sign-up at windham.recdesk.com."
  },
  {
   "site": "nh",
@@ -663,24 +975,42 @@
   "town": "Durham",
   "county": "Strafford",
   "pop": 15264,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Oyster River Youth Association Durham Lee Madbury youth sports registration",
-   "https://ci.durham.nh.us/recreation (found in search, not read, fetch limit)",
-   "https://durhamrec.recdesk.com/community (found in search, not read, fetch limit)",
-   "https://www.ci.durham.nh.us/community/youth-organizations (found in search, not read, fetch limit)"
+  "kind": "regional",
+  "run_by": "Oyster River Youth Association",
+  "serves": [
+   "Durham",
+   "Lee",
+   "Madbury"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://oryarec.org/",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball"
+  ],
+  "url": "https://oryarec.org/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://oryarec.org/",
+   "https://oryarec.org/soccer/",
+   "https://durhamrec.recdesk.com/Community/Page?pageId=12386"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Durham Parks & Recreation",
+    "url": "https://durhamrec.recdesk.com/Community/Program?category=3",
+    "what": "other youth programs and a January ski and ride program at Gunstock for ages 8 to 18"
+   },
+   {
+    "n": "Oyster River Otters",
+    "url": "https://www.gomotionapp.com/team/neoro/page/home",
+    "what": "swim team, ages 5 to 18"
+   }
+  ],
+  "looked": [],
+  "note": "Durham's own department sends families here for youth sports sign-up. The three towns subsidize recreation sports, so fees differ by town."
  },
  {
   "site": "nh",
@@ -710,22 +1040,31 @@
   "town": "Lee",
   "county": "Strafford",
   "pop": 4584,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Town of Lee NH recreation commission youth sports Oyster River",
-   "https://www.ci.durham.nh.us/community/youth-organizations (found in search, not read, fetch limit)"
+  "kind": "regional",
+  "run_by": "Oyster River Youth Association",
+  "serves": [
+   "Durham",
+   "Lee",
+   "Madbury"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://oryarec.org/",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball"
+  ],
+  "url": "https://oryarec.org/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://oryarec.org/",
+   "https://oryarec.org/soccer/",
+   "https://durhamrec.recdesk.com/Community/Page?pageId=12386"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Shared with Durham and Madbury. The listing sits in Durham."
  },
  {
   "site": "nh",
@@ -781,118 +1120,189 @@
   "town": "Rochester",
   "county": "Strafford",
   "pop": 34124,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Rochester NH recreation youth sports registration",
-   "https://rec.rochesternh.gov/ (found in search, not read, fetch limit)",
-   "https://www.rochesternh.gov/node/190281 (found in search, not read, fetch limit)",
-   "https://www.rochesternh.gov/node/14156 (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "Rochester Recreation & Arena",
+  "serves": [
+   "Rochester"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "cheerleading",
+   "karate",
+   "ice skating"
+  ],
+  "url": "https://www.rochesternh.gov/recreation-arena-clone/pages/programs-events-and-activities",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.rochesternh.gov/recreation-arena-clone/pages/programs-events-and-activities",
+   "https://www.rochesternh.gov/sites/g/files/vyhlif9211/f/pages/winter_programs_2026-2027_1.pdf",
+   "https://www.rochesternh.gov/rochester-recreation-arena"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Rochester Youth Softball",
+    "url": "http://rochestergirlssoftball.com/",
+    "what": "softball, per the Somersworth town page"
+   }
+  ],
+  "looked": [],
+  "note": "The page links the seasonal guides and the RecDesk youth list (rochesterrec.recdesk.com/Community/Program?category=3)."
  },
  {
   "site": "nh",
   "town": "Rollinsford",
   "county": "Strafford",
   "pop": 2636,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Rollinsford NH recreation youth sports registration",
-   "https://rollinsford.nh.us/category/recreation (found in search, not read, fetch limit)",
-   "https://rollinsford.nh.us/?p=2223 (found in search, not read, fetch limit)",
-   "https://roso-soccer-club.sportngin.com/recreation (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "ROSO Soccer Club",
+  "serves": [
+   "Rollinsford"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://roso-soccer-club.sportngin.com/recreation",
+  "url_what": "youth sports page",
+  "link_ok": "linked",
+  "src": [
+   "https://roso-soccer-club.sportngin.com/ourclub",
+   "https://rollinsford.nh.us/category/recreation",
+   "https://rollinsford.nh.us/boards-committees/recreation-committee/"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The club is based in Rollinsford. The town's recreation page says the department would not offer children's activities that year and points to intramural basketball, soccer and floor hockey at Rollinsford Grade School; the post has no date. The town summer camp page is from 2023."
  },
  {
   "site": "nh",
   "town": "Somersworth",
   "county": "Strafford",
   "pop": 12320,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Somersworth NH recreation youth sports registration",
-   "https://www.somersworthnh.gov/parks-recreation/pages/community-youth-sports-contacts (found in search, not read, fetch limit)",
-   "https://www.somersworthnh.gov/parks-recreation (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Volunteer leagues, listed by Somersworth Parks & Recreation",
+  "serves": [
+   "Somersworth"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "baseball",
+   "football",
+   "cheerleading",
+   "softball"
+  ],
+  "url": "https://www.somersworthnh.gov/parks-recreation/pages/community-youth-sports-contacts",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.somersworthnh.gov/parks-recreation/pages/community-youth-sports-contacts"
+  ],
+  "listing": "p607",
+  "others": [
+   {
+    "n": "ROSO Soccer Club",
+    "url": "https://www.rososoccerclub.org/",
+    "what": "soccer, ages 5 and up"
+   },
+   {
+    "n": "Somersworth Little League",
+    "url": "https://clubs.bluesombrero.com/Default.aspx?tabid=707618",
+    "what": "baseball, ages 4 to 12"
+   },
+   {
+    "n": "Somersworth Youth Football & Cheer",
+    "url": "https://www.somersworthfootballprogram.org/",
+    "what": "football and cheer"
+   },
+   {
+    "n": "Rochester Youth Softball",
+    "url": "http://rochestergirlssoftball.com/",
+    "what": "softball"
+   }
+  ],
+  "looked": [],
+  "note": "p607 is the Y branch in town, not one of these leagues. The city page is the best single link for team sports. blocked: www.rososoccerclub.org (robots)."
  },
  {
   "site": "nh",
   "town": "Strafford",
   "county": "Strafford",
   "pop": 4331,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Strafford NH recreation youth sports registration",
-   "https://strafford.nh.gov/strafford-recreation/ (found in search, not read, fetch limit)",
-   "https://strafford.nh.gov/tag/basketball (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Strafford Recreational Sports",
+  "serves": [
+   "Strafford"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "flag football",
+   "skiing",
+   "track and field",
+   "lacrosse"
+  ],
+  "url": "https://www.straffordrecsports.org/youth",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://strafford.nh.gov/strafford-recreation/",
+   "https://www.straffordrecsports.org/",
+   "https://www.straffordrecsports.org/youth"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Barrington Youth Association",
+    "url": "https://tshq.bluesombrero.com/byanh",
+    "what": "baseball, merged with the Strafford program"
+   },
+   {
+    "n": "Black Bear Youth Lacrosse",
+    "url": "https://www.blackbearyouthlacrosse.org/",
+    "what": "lacrosse"
+   }
+  ],
+  "looked": [],
+  "note": "A separate group, not a town department. The town page names it as the provider of youth sports. The town calls it the Strafford Recreational Organization."
  },
  {
   "site": "nh",
   "town": "Amherst",
   "county": "Hillsborough",
   "pop": 11959,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Amherst NH recreation youth sports registration",
-   "https://www.amherstnh.gov/parks-recreation-department (found in search, not read, fetch limit)",
-   "https://www.amherstnh.gov/parks-recreation-department/pages/soccer (found in search, not read, fetch limit)",
-   "https://www.amherstnh.gov/parks-recreation-department/pages/basketball (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "Amherst Parks & Recreation Department",
+  "serves": [
+   "Amherst",
+   "Mont Vernon"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://www.amherstnh.gov/1362/Basketball",
+  "sports": [
+   "soccer",
+   "basketball",
+   "softball",
+   "lacrosse"
+  ],
+  "url": "https://www.amherstnh.gov/parks-recreation-department",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.amherstnh.gov/1362/Basketball",
+   "https://www.amherstnh.gov/parks-recreation-department/pages/soccer",
+   "https://www.amherstnh.gov/parks-recreation-department"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Each sport has its own town page, and the department page links the season guide. Softball and lacrosse are known from their page titles. Mont Vernon kids pay the resident rate for basketball."
  },
  {
   "site": "nh",
@@ -920,22 +1330,53 @@
   "town": "Bedford",
   "county": "Hillsborough",
   "pop": 23943,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Bedford NH recreation youth sports registration",
-   "https://bedfordnh.myrec.com/info/affiliated/default.aspx (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Volunteer leagues, listed by Bedford Parks & Recreation",
+  "serves": [
+   "Bedford"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "basketball",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "soccer",
+   "softball",
+   "tennis"
+  ],
+  "url": "https://bedfordnh.myrec.com/info/affiliated/default.aspx",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://bedfordnh.myrec.com/info/affiliated/default.aspx"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Bedford Little League",
+    "url": "http://www.bedfordll.com",
+    "what": "baseball"
+   },
+   {
+    "n": "Bedford Basketball League",
+    "url": "http://www.bedfordbl.com",
+    "what": "basketball, grade 2 through high school"
+   },
+   {
+    "n": "Bedford Athletic Club",
+    "url": "http://www.bedfordac.com",
+    "what": "soccer, pre-K through high school"
+   },
+   {
+    "n": "Bedford Girls Softball League",
+    "url": "http://www.bedfordsoftball.com",
+    "what": "softball"
+   }
+  ],
+  "looked": [],
+  "note": "The page also lists Bedford Bulldogs football and cheer (http://www.bedfordbulldogs.org), Bedford Cannons Youth Lacrosse (http://www.bedfordcannons.org) and Granite State Kids Tennis (http://www.granitestatekids.com). The department's own programs are at bedfordnh.myrec.com/info/activities/default.aspx?type=activities, not opened."
  },
  {
   "site": "nh",
@@ -1106,24 +1547,55 @@
   "town": "Manchester",
   "county": "Hillsborough",
   "pop": 117556,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Manchester NH recreation youth sports registration",
-   "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Youth-and-Adult-Sports-Leagues/Youth-Sports-Leagues (found in search, not read, fetch limit)",
-   "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Programs-and-Activities (found in search, not read, fetch limit)",
-   "https://manchesternh.recdesk.com/Community/Home (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Private youth leagues, listed by Manchester Parks & Recreation",
+  "serves": [
+   "Manchester"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "basketball",
+   "football",
+   "cheerleading",
+   "flag football",
+   "hockey",
+   "lacrosse",
+   "soccer",
+   "softball"
+  ],
+  "url": "https://manchesternh.recdesk.com/Community/Page?pageId=44902",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://manchesternh.recdesk.com/Community/Page?pageId=44902",
+   "https://www.manchesternh.gov/Departments/Parks-and-Recreation/Youth-and-Adult-Sports-Leagues/Youth-Sports-Leagues"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Manchester Basketball League",
+    "url": "https://www.manchesterbasketballleague.com/",
+    "what": "basketball"
+   },
+   {
+    "n": "Manchester Cal Ripken",
+    "url": "https://www.manchestercalripken.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Manchester North Soccer League",
+    "url": "https://www.mnsl.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Manchester Girls Softball League",
+    "url": "https://www.mgslnh.com/",
+    "what": "softball"
+   }
+  ],
+  "looked": [],
+  "note": "The city says leagues are run by private organizations on its fields. The list has 17 entries, including four soccer leagues (Angels, East, North, South), so some sports depend on your part of the city. Boys & Girls Clubs of Greater Manchester is listed as p608."
  },
  {
   "site": "nh",
@@ -1198,46 +1670,98 @@
   "town": "Nashua",
   "county": "Hillsborough",
   "pop": 92892,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Nashua NH recreation youth sports registration",
-   "https://www.nashuanh.gov/393/Parks-Recreation (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "Nashua Parks and Recreation",
+  "serves": [
+   "Nashua"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "softball",
+   "baseball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "hockey",
+   "lacrosse",
+   "cross country"
+  ],
+  "url": "https://www.nashuanh.gov/553/Youth-Sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.nashuanh.gov/553/Youth-Sports",
+   "https://www.nashuanh.gov/393/Parks-Recreation"
+  ],
+  "listing": "p636",
+  "others": [
+   {
+    "n": "Nashua Cal Ripken",
+    "url": "https://www.nashuacalripken.org/home",
+    "what": "baseball"
+   },
+   {
+    "n": "Nashua Youth Soccer League",
+    "url": "http://nashuayouthsoccer.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Nashua Blast",
+    "url": "https://www.nashualacrosse.com/",
+    "what": "lacrosse"
+   },
+   {
+    "n": "Boys & Girls Club of Greater Nashua",
+    "url": "https://www.bgcn.com/",
+    "what": "youth programs"
+   }
+  ],
+  "looked": [],
+  "note": "The city itself runs Biddy Basketball and Babe Ruth softball. The other sports are separate leagues that the city page links to. The Y is listed as p609."
  },
  {
   "site": "nh",
   "town": "New Boston",
   "county": "Hillsborough",
   "pop": 6268,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: New Boston NH recreation youth sports registration",
-   "https://www.newbostonnh.gov/pages/recreation-kids (found in search, not read, fetch limit)",
-   "https://newboston.recdesk.com/Community (found in search, not read, fetch limit)",
-   "https://www.newbostonnh.gov/node/49981 (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "New Boston Recreation Department",
+  "serves": [
+   "New Boston"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "T-ball",
+   "basketball",
+   "cheerleading",
+   "softball",
+   "soccer",
+   "tennis",
+   "mountain biking"
+  ],
+  "url": "https://www.newbostonnh.gov/pages/recreation-kids",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.newbostonnh.gov/pages/recreation-kids"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Tri-Town Youth Soccer League",
+    "url": "https://tritownsoccer.com/",
+    "what": "recreational soccer for Goffstown, Dunbarton and New Boston"
+   },
+   {
+    "n": "Goffstown Youth Softball",
+    "url": "https://goffstownsoftballusa.sportngin.com/",
+    "what": "spring and fall softball"
+   }
+  ],
+  "looked": [],
+  "note": "Sign-up is at newboston.recdesk.com, linked from the page."
  },
  {
   "site": "nh",
@@ -1256,172 +1780,220 @@
   "listing": null,
   "others": [],
   "looked": [
-   "search: New Ipswich NH recreation youth sports registration",
-   "https://www.newipswichnh.gov/node/34 (found in search, not read, fetch limit)"
+   "https://www.newipswichnh.gov/node/34",
+   "https://www.newipswichnh.gov/pages/departments",
+   "https://nird.recdesk.com/Community/Home (not opened)"
   ],
-  "note": "Not reached: page-reading limit."
+  "note": "in progress"
  },
  {
   "site": "nh",
   "town": "Pelham",
   "county": "Hillsborough",
   "pop": 14814,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Pelham NH recreation youth sports registration",
-   "https://pelhamweb.com/295/Recreation (found in search, not read, fetch limit)",
-   "https://www.pelhamweb.com/293/Documents-Forms (found in search, not read, fetch limit)",
-   "https://www.pelhamweb.com/node/7136 (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "Pelham Parks & Recreation",
+  "serves": [
+   "Pelham"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://pelhamweb.com/295/Recreation",
+  "sports": [
+   "basketball",
+   "lacrosse",
+   "soccer",
+   "softball",
+   "track and field",
+   "wrestling",
+   "golf",
+   "karate",
+   "skiing",
+   "tennis",
+   "pickleball"
+  ],
+  "url": "https://pelhamweb.com/295/Recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://pelhamweb.com/295/Recreation"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Each program has its own page linked from this one, with its registration month."
  },
  {
   "site": "nh",
   "town": "Peterborough",
   "county": "Hillsborough",
   "pop": 6702,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Peterborough NH recreation youth sports registration",
-   "https://www.peterboroughnh.gov/departments/recreation/recreation_program_opportunities.php (found in search, not read, fetch limit)",
-   "https://peterboroughnh.myrec.com (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "Peterborough Recreation Department",
+  "serves": [
+   "Peterborough"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://peterboroughnh.myrec.com/info/activities/default.aspx",
+  "sports": [
+   "basketball",
+   "skiing"
+  ],
+  "url": "https://peterboroughnh.myrec.com/info/activities/default.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://peterboroughnh.myrec.com/info/activities/default.aspx",
+   "https://peterboroughnh.myrec.com/info/activities/program_details.aspx?ProgramID=30153",
+   "https://peterboroughnh.myrec.com/"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The list shows only what is open now (winter), so other seasons may bring more sports."
  },
  {
   "site": "nh",
   "town": "Weare",
   "county": "Hillsborough",
   "pop": 9190,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Weare NH recreation youth sports registration",
-   "https://www.sportsengine.com/org/weare-athletic-club (found in search, not read, fetch limit)",
-   "https://www.weare.nh.gov/print/2016 (found in search, not read, fetch limit)",
-   "https://www.wearenh.gov/organizations (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Weare Athletic Club",
+  "serves": [
+   "Weare"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "http://www.weareathleticclub.com",
+  "sports": [],
+  "url": "http://www.weareathleticclub.com",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "http://www.weareathleticclub.com",
+   "https://www.wearenh.gov/organizations",
+   "https://www.wearenh.gov/parks-recreation-commission"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "John Stark Generals Youth Football & Cheerleading",
+    "url": "http://www.jsgfca.org",
+    "what": "football and cheer"
+   }
+  ],
+  "note": "The club organizes recreational sports for Weare kids in pre-K to grade 8, but the pages read name no sports. The town commission looks after fields and parks and names no youth sports."
  },
  {
   "site": "nh",
   "town": "Wilton",
   "county": "Hillsborough",
   "pop": 3928,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Wilton NH recreation youth sports registration",
-   "https://www.wiltonnh.gov/residents/recreation (found in search, not read, fetch limit)",
-   "https://clubs.bluesombrero.com/wjaanh (found in search, not read, fetch limit)",
-   "https://www.town.lyndeborough.nh.us/node/89 (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Wilton-Lyndeborough Junior Athletic Association (WJAA)",
+  "serves": [
+   "Wilton",
+   "Lyndeborough"
   ],
-  "note": "in progress"
+  "serves_src": "https://clubs.bluesombrero.com/wjaanh",
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "t-ball"
+  ],
+  "url": "https://clubs.bluesombrero.com/wjaanh",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://clubs.bluesombrero.com/wjaanh",
+   "https://www.wiltonnh.gov/residents/recreation"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The town recreation page sends families to WJAA. The copy of the league page that opened had nothing newer than October 2023, so the season dates need a check."
  },
  {
   "site": "nh",
   "town": "Chesterfield",
   "county": "Cheshire",
   "pop": 3576,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Chesterfield NH recreation youth sports registration",
-   "https://chesterfield.nh.gov/230/Youth-Sports (found in search, not read, fetch limit)",
-   "https://www.chesterfield.nh.gov/211/Parks-Recreation (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "Chesterfield Parks & Recreation",
+  "serves": [
+   "Chesterfield"
   ],
-  "note": "in progress"
+  "serves_src": "https://chesterfield.nh.gov/230/Youth-Sports",
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://chesterfield.nh.gov/230/Youth-Sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://chesterfield.nh.gov/230/Youth-Sports",
+   "https://www.chesterfield.nh.gov/302/Basketball",
+   "https://www.chesterfield.nh.gov/211/Parks-Recreation"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Thin pages: no grades, dates or fees. The soccer PDF linked from the page did not open."
  },
  {
   "site": "nh",
   "town": "Hinsdale",
   "county": "Cheshire",
   "pop": 3917,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Hinsdale NH recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Hinsdale Parks and Recreation",
+  "serves": [
+   "Hinsdale"
   ],
-  "note": "in progress"
+  "serves_src": "https://hinsdalenh.gov/parks-rec",
+  "sports": [
+   "basketball",
+   "cheer",
+   "running",
+   "swimming"
+  ],
+  "url": "https://hinsdalenh.gov/parks-rec",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://hinsdalenh.gov/parks-rec",
+   "https://hinsdalenh.gov/communitycenter"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Running is Girls on the Run and Heart & Sole. Swimming is the town pool."
  },
  {
   "site": "nh",
   "town": "Jaffrey",
   "county": "Cheshire",
   "pop": 5412,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Jaffrey NH recreation youth sports registration",
-   "https://townofjaffrey.com/423 (found in search, not read, fetch limit)",
-   "https://www.townofjaffrey.com/427/Parks-Recreation-Monthly-Newsletters (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "Jaffrey Parks & Recreation",
+  "serves": [
+   "Jaffrey"
   ],
-  "note": "in progress"
+  "serves_src": "https://townofjaffrey.com/423",
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://jaffrey.recdesk.com/Community/Program?category=3",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://townofjaffrey.com/423",
+   "https://jaffrey.recdesk.com/Community/Home",
+   "https://jaffrey.recdesk.com/Community/Program?category=3"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Mt Monadnock Little League",
+    "url": "https://mtmonadnocklittleleague.com",
+    "what": "baseball and softball, already listed (p647)"
+   }
+  ],
+  "note": "The youth list counts 4 winter sports programs and 3 for February vacation week, but the names load by script and could not be read."
  },
  {
   "site": "nh",
@@ -1663,21 +2235,28 @@
   "town": "Plainfield",
   "county": "Sullivan",
   "pop": 2537,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Plainfield NH recreation youth sports registration Meriden Kimball Union soccer basketball"
+  "kind": "own",
+  "run_by": "Plainfield Recreation Department",
+  "serves": [
+   "Plainfield"
   ],
-  "note": "in progress"
+  "serves_src": "https://mail.plainfieldnh.org/reccomm.htm",
+  "sports": [
+   "baseball",
+   "basketball",
+   "soccer",
+   "softball",
+   "t-ball"
+  ],
+  "url": "https://mail.plainfieldnh.org/reccomm.htm",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://mail.plainfieldnh.org/reccomm.htm"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "blocked: plainfieldnh.gov (its rules bar automated readers). The page that opened is the older town site, with 2021-22 sign-up forms. Someone should look at the newer page by hand: https://www.plainfieldnh.org/pview.aspx?id=55865&catid=890"
  },
  {
   "site": "nh",
@@ -1811,151 +2390,212 @@
   "town": "Chichester",
   "county": "Merrimack",
   "pop": 2763,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://dt5602vnjxv0c.cloudfront.net/portals/8056/docs/2026 meeting minutes/2026 january cya meeting minutes .pdf (not opened: page-read limit)",
-   "search: Chichester NH youth sports association parks recreation registration",
-   "search: Chichester Youth Association CYA NH baseball soccer basketball"
+  "kind": "league",
+  "run_by": "Chichester Youth Association",
+  "serves": [
+   "Chichester"
   ],
-  "note": "in progress"
+  "serves_src": "https://www.chichesteryouth.com/",
+  "sports": [
+   "baseball",
+   "softball",
+   "t-ball",
+   "soccer"
+  ],
+  "url": "https://www.chichesteryouth.com/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.chichesteryouth.com/",
+   "https://dt5602vnjxv0c.cloudfront.net/portals/8056/docs/2026 meeting minutes/2026 january cya meeting minutes .pdf"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": ""
  },
  {
   "site": "nh",
   "town": "Concord",
   "county": "Merrimack",
   "pop": 44517,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [],
-  "note": "in progress"
+  "kind": "own",
+  "run_by": "Concord Parks and Recreation",
+  "serves": [
+   "Concord"
+  ],
+  "serves_src": "https://www.concordnh.gov/1451/Program-Offerings",
+  "sports": [
+   "basketball",
+   "flag football",
+   "soccer"
+  ],
+  "url": "https://www.concordnh.gov/1451/Program-Offerings",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.concordnh.gov/1451/Program-Offerings"
+  ],
+  "listing": "p612",
+  "others": [
+   {
+    "n": "The Granite YMCA, Concord Family Branch",
+    "url": "https://graniteymca.org/location/concord",
+    "what": "already listed (p604)"
+   }
+  ],
+  "note": ""
  },
  {
   "site": "nh",
   "town": "Dunbarton",
   "county": "Merrimack",
   "pop": 3215,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Dunbarton NH recreation youth sports soccer basketball registration",
-   "search: Dunbarton NH recreation commission youth Tri-Town soccer baseball"
+  "kind": "own",
+  "run_by": "Dunbarton Recreation Committee",
+  "serves": [
+   "Dunbarton"
   ],
-  "note": "in progress"
+  "serves_src": "https://www.dunbartonnh.org/1428/Recreation-Opportunities",
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://www.dunbartonnh.org/1428/Recreation-Opportunities",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.dunbartonnh.org/1428/Recreation-Opportunities",
+   "https://www.dunbartonnh.org/1423/Dunbarton-Recreation-Committee",
+   "https://www.dunbartonnh.org/1440/Basketball"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Bow Athletic Club",
+    "url": "https://www.bowathleticclub.com/",
+    "what": "soccer from grade 3, football, field hockey, wrestling, tee-ball, baseball, softball, lacrosse and golf"
+   }
+  ],
+  "note": "Dunbarton runs soccer to grade 2 and basketball to grade 6. The town page names Bow Athletic Club as its partner for the other sports and older kids."
  },
  {
   "site": "nh",
   "town": "Epsom",
   "county": "Merrimack",
   "pop": 4994,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://dt5602vnjxv0c.cloudfront.net/portals/5746/docs/2026/eyaa%20bylaws-2026.pdf (not opened: page-read limit)",
-   "search: Epsom NH youth athletic association recreation registration",
-   "search: Epsom Youth Athletic Association EYAA NH registration"
+  "kind": "league",
+  "run_by": "Epsom Youth Athletic Association",
+  "serves": [
+   "Epsom"
   ],
-  "note": "in progress"
+  "serves_src": "https://sports.bluesombrero.com/eyaa/",
+  "sports": [
+   "soccer",
+   "basketball",
+   "softball",
+   "baseball",
+   "t-ball"
+  ],
+  "url": "https://sports.bluesombrero.com/eyaa/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://sports.bluesombrero.com/eyaa/",
+   "https://dt5602vnjxv0c.cloudfront.net/portals/5746/docs/2025/09.17.25 eyaa meeting minutes.pdf"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Easy to mix up: eyaa.org is the Epping association, not Epsom. September 2025 minutes say Epsom had no baseball that season and was working to bring it back."
  },
  {
   "site": "nh",
   "town": "Franklin",
   "county": "Merrimack",
   "pop": 8710,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Franklin Parks and Recreation Department",
+  "serves": [
+   "Franklin"
+  ],
+  "serves_src": "https://franklinnh.recdesk.com/Community",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://franklinnh.recdesk.com/Community/Program?category=3",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://franklinnh.recdesk.com/Community",
+   "https://franklinnh.recdesk.com/Community/Program?category=3",
+   "https://www.franklinnh.gov/parks-recreation"
+  ],
+  "listing": "p643",
   "others": [],
-  "looked": [],
-  "note": "in progress"
+  "note": "The youth list shows 5 basketball programs and 12 before and after school ones; names load by script and could not be read."
  },
  {
   "site": "nh",
   "town": "Henniker",
   "county": "Merrimack",
   "pop": 4667,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Henniker NH youth athletics recreation registration",
-   "search: Henniker Athletic Committee Henniker Youth sports"
+  "kind": "own",
+  "run_by": "Henniker Youth Athletics Committee",
+  "serves": [
+   "Henniker"
   ],
-  "note": "in progress"
+  "serves_src": "https://www.hennikerathletics.org/",
+  "sports": [
+   "softball",
+   "baseball",
+   "t-ball",
+   "basketball"
+  ],
+  "url": "https://www.hennikerathletics.org/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.hennikerathletics.org/",
+   "https://www.henniker.org/henniker-youth-athletics"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Town list of private programs",
+    "url": "https://www.henniker.org/henniker-youth-athletics",
+    "what": "John Stark United Soccer, John Stark Generals Football, Henniker Youth Hockey"
+   }
+  ],
+  "note": "A town committee. Soccer, football and hockey are private programs the town does not run."
  },
  {
   "site": "nh",
   "town": "Hooksett",
   "county": "Merrimack",
   "pop": 15094,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://hyaa.sportngin.com/ (not opened: page-read limit)",
-   "search: Hooksett NH parks recreation youth sports registration",
-   "search: Hooksett Youth Athletic Association HYAA soccer basketball baseball"
+  "kind": "league",
+  "run_by": "Hooksett Youth Athletic Association",
+  "serves": [
+   "Hooksett"
   ],
-  "note": "in progress"
+  "serves_src": "https://www.hyaasportsnh.org/",
+  "sports": [
+   "football",
+   "softball",
+   "baseball",
+   "t-ball",
+   "track",
+   "basketball"
+  ],
+  "url": "https://www.hyaasportsnh.org/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.hyaasportsnh.org/",
+   "https://www.hooksett.gov/community/civic_groups.php"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Easy to mix up: hyaa.org is in New Jersey and hyaa.sportngin.com is in Minnesota."
  },
  {
   "site": "nh",
@@ -2014,23 +2654,23 @@
   "town": "Loudon",
   "county": "Merrimack",
   "pop": 5713,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
+  "kind": "league",
+  "run_by": "Loudon Sports Association",
+  "serves": [
+   "Loudon"
+  ],
+  "serves_src": "https://www.loudonnh.org/1369/Loudon-Sports-Association-LSA",
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "url": "https://www.loudonnh.org/1369/Loudon-Sports-Association-LSA",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.loudonnh.org/1369/Loudon-Sports-Association-LSA",
+   "https://www.loudonnh.org/1365/Get-Involved"
+  ],
   "listing": null,
   "others": [],
-  "looked": [
-   "https://www.loudonnh.org/node/1053 (not opened: page-read limit)",
-   "search: Loudon NH recreation committee youth sports league registration",
-   "search: Loudon NH youth athletic association soccer baseball basketball"
-  ],
-  "note": "in progress"
+  "note": "The town page describes the association but names no sports."
  },
  {
   "site": "nh",
@@ -2059,22 +2699,34 @@
   "town": "Northfield",
   "county": "Merrimack",
   "pop": 5047,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Tilton Northfield NH recreation council Pines Community Center youth sports registration",
-   "search: Winnisquam youth sports Northfield Tilton Sanbornton"
+  "kind": "regional",
+  "run_by": "Tilton-Northfield Recreation Council (Pines Community Center)",
+  "serves": [
+   "Tilton",
+   "Northfield"
   ],
-  "note": "in progress"
+  "serves_src": "https://www.pinescommunitycenter.com/",
+  "sports": [
+   "basketball",
+   "soccer",
+   "field hockey"
+  ],
+  "url": "https://www.pinescommunitycenter.com/youth-programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.pinescommunitycenter.com/",
+   "https://www.pinescommunitycenter.com/youth-programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Tilton Northfield Little League",
+    "url": "https://leagues.bluesombrero.com/tiltonnorthfieldlittleleague",
+    "what": "baseball"
+   }
+  ],
+  "note": "The center says it is \"Serving the towns of Tilton & Northfield, New Hampshire, since 1954\"."
  },
  {
   "site": "nh",
@@ -2105,23 +2757,28 @@
   "town": "Pittsfield",
   "county": "Merrimack",
   "pop": 4202,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.pittsfieldnh.gov/node/191 (not opened: page-read limit)",
-   "https://www.pittsfieldnh.gov/node/76406 (not opened: page-read limit)",
-   "search: Pittsfield NH parks and recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Pittsfield Youth Athletic Association and Pittsfield Youth Baseball Association",
+  "serves": [
+   "Pittsfield"
   ],
-  "note": "in progress"
+  "serves_src": "https://www.pittsfieldnh.gov/home/news/pittsfield-town-crier-week-june-28-2026",
+  "sports": [
+   "soccer",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://tshq.bluesombrero.com/pittsfieldbaseball",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.pittsfieldnh.gov/home/news/pittsfield-town-crier-week-june-28-2026",
+   "https://tshq.bluesombrero.com/pittsfieldbaseball",
+   "https://www.pittsfieldnh.gov/node/76406"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The town newsletter of June 28, 2026 has fall soccer sign-up, taken through the PYAA/PYBA Facebook page. The league site copy that opened shows the 2021 season."
  },
  {
   "site": "nh",
@@ -2153,29 +2810,40 @@
   "town": "Alton",
   "county": "Belknap",
   "pop": 6079,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://alton.nh.gov/recreation-program-registration/ (not opened: page-read limit)",
-   "search: town rec searches for neighboring towns returned alton.nh.gov pages"
+  "kind": "own",
+  "run_by": "Alton Parks and Recreation Department",
+  "serves": [
+   "Alton"
   ],
-  "note": "in progress"
+  "serves_src": "https://alton.nh.gov/category/recreation-post/rec-programs/",
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://alton.nh.gov/category/recreation-post/rec-programs/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://alton.nh.gov/category/recreation-post/rec-programs/",
+   "https://alton.nh.gov/events/parks-and-recreation-soccer-lets-play/",
+   "https://alton.nh.gov/recreation-program-registration/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Alton Youth League",
+    "url": "https://clubs.bluesombrero.com/altonyouthleaguenh",
+    "what": "baseball and softball"
+   }
+  ],
+  "note": "Basketball is open to kids from Alton and surrounding towns."
  },
  {
   "site": "nh",
   "town": "Barnstead",
   "county": "Belknap",
   "pop": 4969,
-  "kind": "notreached",
+  "kind": "notfound",
   "run_by": null,
   "serves": [],
   "serves_src": null,
@@ -2183,22 +2851,28 @@
   "url": null,
   "url_what": null,
   "link_ok": null,
-  "src": [],
+  "src": [
+   "https://www.barnstead.org/node/8066",
+   "https://www.barnstead.org/parks-recreation-commission",
+   "https://www.barnsteadnhparks-rec.com/"
+  ],
   "listing": null,
   "others": [],
   "looked": [
-   "https://www.Barnstead.org/parks-recreation-commission/links/parks-recreation-website (not opened: page-read limit)",
-   "search: Barnstead NH parks and recreation youth sports registration",
-   "search: Barnstead NH youth athletics soccer basketball"
+   "https://www.barnstead.org/node/8066",
+   "https://www.barnstead.org/parks-recreation-commission",
+   "https://www.barnsteadnhparks-rec.com/",
+   "search: Barnstead NH youth sports league registration",
+   "search: Barnstead Youth Baseball Softball Association website"
   ],
-  "note": "in progress"
+  "note": "The town says most sports are run by other groups and does not name them. Its own Parks and Recreation offers summer swimming lessons and a skating rink. Lead: Alton basketball is open to surrounding towns."
  },
  {
   "site": "nh",
   "town": "Belmont",
   "county": "Belknap",
   "pop": 7544,
-  "kind": "notreached",
+  "kind": "notfound",
   "run_by": null,
   "serves": [],
   "serves_src": null,
@@ -2206,36 +2880,52 @@
   "url": null,
   "url_what": null,
   "link_ok": null,
-  "src": [],
+  "src": [
+   "https://www.belmontnh.gov/departments/parks-and-recreation/",
+   "https://belmontnh.gov/resources/things-to-do/",
+   "https://bms.sau80.org/for_students/athletics"
+  ],
   "listing": null,
   "others": [],
   "looked": [
-   "https://www.belmontnh.gov/departments/parks-and-recreation/ (not opened: page-read limit)",
-   "search: Belmont NH parks and recreation youth sports registration"
+   "https://www.belmontnh.gov/departments/parks-and-recreation/",
+   "https://belmontnh.gov/resources/things-to-do/",
+   "https://bms.sau80.org/for_students/athletics",
+   "search: Belmont NH youth sports league",
+   "search: Belmont Youth soccer basketball baseball belmontnh.gov"
   ],
-  "note": "in progress"
+  "note": "Belmont has a Parks and Recreation Department, but its page lists a summer camp and no youth sports. Belmont Middle School has its own school teams."
  },
  {
   "site": "nh",
   "town": "Gilford",
   "county": "Belknap",
   "pop": 7773,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.gilfordrec.com/events/programs (not opened: page-read limit)",
-   "search: Gilford NH parks and recreation youth sports programs registration"
+  "kind": "own",
+  "run_by": "Gilford Parks and Recreation Department",
+  "serves": [
+   "Gilford"
   ],
-  "note": "NOT REACHED: the shared page-read limit ran out before any official page for this town was opened. This is not a finding that nothing exists. Strong lead: the department's program page, https://www.gilfordrec.com/events/programs"
+  "serves_src": "https://gilfordrec.com/programs_overview",
+  "sports": [
+   "soccer",
+   "basketball",
+   "skiing",
+   "track and field",
+   "tennis",
+   "swimming",
+   "golf"
+  ],
+  "url": "https://gilfordrec.com/programs_overview",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://gilfordrec.com/programs_overview",
+   "https://www.gilfordrec.com/events/programs"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The copy of the dated program page (gilfordrec.com/events/programs) that opened showed 2024 camps, so the overview page is the safer link."
  },
  {
   "site": "nh",
@@ -2273,24 +2963,53 @@
   "town": "Laconia",
   "county": "Belknap",
   "pop": 17461,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Volunteer leagues listed by Laconia Parks & Recreation",
+  "serves": [
+   "Laconia"
+  ],
+  "serves_src": "https://laconianh.gov/259/Sports-Leagues",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "football",
+   "cheer",
+   "basketball",
+   "lacrosse"
+  ],
+  "url": "https://laconianh.gov/259/Sports-Leagues",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
   "src": [
-   "https://laconianh.gov/505/Parks-Recreation"
+   "https://laconianh.gov/259/Sports-Leagues",
+   "https://laconianh.gov/262/Youth-Programs",
+   "https://laconianh.gov/206/Parks-Recreation"
   ],
   "listing": null,
-  "others": [],
-  "looked": [
-   "https://laconianh.gov/505/Parks-Recreation",
-   "search: Laconia New Hampshire Parks and Recreation youth sports registration"
+  "others": [
+   {
+    "n": "Laconia Little League",
+    "url": "https://laconiall.org",
+    "what": "baseball"
+   },
+   {
+    "n": "Laconia Youth Soccer League",
+    "url": "https://laconiayouthsoccer.sportngin.com",
+    "what": "soccer"
+   },
+   {
+    "n": "Laconia Chiefs Youth Football & Cheer",
+    "url": "https://laconiachiefs.com",
+    "what": "football and cheer"
+   },
+   {
+    "n": "Lou Athanas Youth Basketball League",
+    "url": "https://laybl.org",
+    "what": "basketball"
+   }
   ],
-  "note": "NOT FINISHED: an official page was read but the page-reading limit ran out before the right one, so this is not a real \"not found\". Laconia Parks and Recreation (306 Union Avenue) is the city department, but the page read names no youth sports. Read next: https://laconianh.gov/206/Parks-Recreation, its programs page. The Town of Meredith youth sports page links Laconia Lacrosse Club, https://laclax.sportngin.com/ (not opened)."
+  "note": "The city says \"All sports leagues in Laconia are run by Non-Profit Organizations throughout the city.\" The city itself runs weekday open gyms for tiny tykes through high school. The page also lists Lakes Region Girls Softball (lakesregiongirlssoftball.com) and Laconia Lacrosse Club (laclax.uslaxteams.com). League sites were not opened."
  },
  {
   "site": "nh",
@@ -2349,131 +3068,191 @@
   "town": "Sanbornton",
   "county": "Belknap",
   "pop": 3080,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "own",
+  "run_by": "Sanbornton Recreation Department",
+  "serves": [
+   "Sanbornton"
+  ],
+  "serves_src": "https://www.sanborntonnh.org/194/Recreation",
+  "sports": [
+   "soccer",
+   "basketball",
+   "field hockey",
+   "volleyball",
+   "tennis"
+  ],
+  "url": "https://www.sanborntonnh.org/194/Recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
-   "https://www.sanborntonnh.org/node/21"
+   "https://www.sanborntonnh.org/194/Recreation",
+   "https://www.sanborntonnh.org/448/2026-2027-Winter-Basketball"
   ],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.sanborntonnh.org/node/21",
-   "search: Sanbornton Tilton Northfield New Hampshire recreation youth sports"
+  "listing": "new",
+  "others": [
+   {
+    "n": "Tilton Northfield Little League",
+    "url": "https://leagues.bluesombrero.com/tiltonnorthfieldlittleleague",
+    "what": "baseball, linked from the town page"
+   },
+   {
+    "n": "Winnisquam Youth Softball League",
+    "url": "https://www.facebook.com/Winnisquamyouthsoftball/",
+    "what": "softball, linked from the town page"
+   }
   ],
-  "note": "NOT FINISHED: an official page was read but the page-reading limit ran out before the right one, so this is not a real \"not found\". Sanbornton has a Recreation Department, but its main page names no sports. Search turned up its 2023 fall soccer and field hockey sign-up flyers, not opened. Read next: https://www.sanborntonnh.org/sites/g/files/vyhlif3776/f/pages/2023_fall_soccer_flyer_registration.pdf, then look for anything newer."
+  "note": "Online sign-up is at https://secure.rec1.com/NH/sanbornton-nh/catalog (linked from the basketball page)."
  },
  {
   "site": "nh",
   "town": "Tilton",
   "county": "Belknap",
   "pop": 4039,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Tilton Northfield recreation youth sports Pines Community Center (2 searches)"
+  "kind": "regional",
+  "run_by": "Pines Community Center (Tilton-Northfield Recreation Council)",
+  "serves": [
+   "Tilton",
+   "Northfield"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Lead: Tilton-Northfield Recreation Council, seen only on third-party charity pages. Its own site did not turn up. Check the Tilton and Northfield town sites."
+  "serves_src": "https://www.pinescommunitycenter.com/",
+  "sports": [
+   "basketball",
+   "soccer",
+   "field hockey"
+  ],
+  "url": "https://www.pinescommunitycenter.com/youth-programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.pinescommunitycenter.com/",
+   "https://www.pinescommunitycenter.com/youth-programs"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The center says it is \"Serving the towns of Tilton & Northfield, New Hampshire, since 1954\". The building is in Northfield, so the listing carries a Northfield address. Sign-up is at pinescc.activityreg.com, linked from the home page."
  },
  {
   "site": "nh",
   "town": "Bartlett",
   "county": "Carroll",
   "pop": 3246,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Bartlett New Hampshire recreation department youth sports soccer basketball registration"
+  "kind": "own",
+  "run_by": "Bartlett Recreation Department",
+  "serves": [
+   "Bartlett",
+   "Jackson",
+   "Hart's Location"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: Bartlett Recreation has its own site. Read next: https://bartlettparks.org/programs/youth-athletics and https://bartlettparks.org/registration/. Check whether it names Jackson too."
+  "serves_src": "https://bartlettrec.org/",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://bartlettrec.org/",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://bartlettrec.org/",
+   "https://www.townofbartlettnh.org/town-services/bartlett-recreation-department/",
+   "https://sites.google.com/sau9.org/jackson-grammar/fun-link-page"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The department says it serves \"the communities of Bartlett, Jackson and Hart's Location\" and runs the elementary school sports. It has a sports sign-up form at https://bartlettrec.org/youth-sports-registration-form/, which turned up in search but its server refused the reader (robots file unreachable), so worth opening by hand: it would be the better link. blocked: bartlettrec.org (some pages). bartlettparks.org is Bartlett, Illinois, not this town."
  },
  {
   "site": "nh",
   "town": "Conway",
   "county": "Carroll",
   "pop": 10244,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "own",
+  "run_by": "Conway Parks & Recreation Department",
+  "serves": [
+   "Conway"
+  ],
+  "serves_src": "https://conwaynh.myrec.com/info/activities/default.aspx",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://conwaynh.myrec.com/info/activities/default.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
-   "https://conwaynh.myrec.com/"
+   "https://conwaynh.myrec.com/info/activities/default.aspx",
+   "https://conwaynh.myrec.com/info/activities/program_details.aspx?ProgramID=30080",
+   "https://conwaynh.myrec.com/info/affiliated/default.aspx"
   ],
-  "listing": "p615",
-  "others": [],
-  "looked": [
-   "https://conwaynh.myrec.com/"
+  "listing": "new",
+  "others": [
+   {
+    "n": "North Conway Community Center",
+    "url": "https://northconwaycc.myrec.com/info/activities/default.aspx",
+    "what": "youth sports, already listed (p615)"
+   },
+   {
+    "n": "Ham Arena",
+    "url": "http://hamarena.com",
+    "what": "youth hockey and skating"
+   }
   ],
-  "note": "NOT FINISHED: an official page was read but the page-reading limit ran out before the right one, so this is not a real \"not found\". The home page of the Conway town recreation site names only a teen center and trips. Its program list, https://conwaynh.myrec.com/info/activities/default.aspx, was not opened. North Conway Community Center (p615, northconwaycc.myrec.com) is already listed and is the likely provider, but it was not opened today."
+  "note": "The town list shows only what is open now, which is winter basketball for K to grade 6. The North Conway Community Center link was not opened today."
  },
  {
   "site": "nh",
   "town": "Madison",
   "county": "Carroll",
   "pop": 2664,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: madison-nh.org recreation department youth soccer t-ball basketball"
+  "kind": "own",
+  "run_by": "Madison Recreation (Town of Madison)",
+  "serves": [
+   "Madison"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: the town has a Rec Program page, https://www.madison-nh.org/boards/rec-program/, and a 2025 field schedule that shows rec T-ball."
+  "serves_src": "https://www.madisonrecnh.com/",
+  "sports": [
+   "basketball",
+   "softball",
+   "t-ball",
+   "soccer",
+   "field hockey",
+   "flag football"
+  ],
+  "url": "https://madisonrec.recdesk.com/Community/Program",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.madisonrecnh.com/",
+   "https://www.madison-nh.org/boards/rec-program/"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Flag football is run \"with the Town of Freedom\". The sign-up site was not opened. The home page, https://www.madisonrecnh.com/, opened and is a good second link."
  },
  {
   "site": "nh",
   "town": "Moultonborough",
   "county": "Carroll",
   "pop": 5011,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Moultonborough New Hampshire Recreation Department youth sports registration"
+  "kind": "own",
+  "run_by": "Moultonborough Recreation Department",
+  "serves": [
+   "Moultonborough"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: https://www.moultonboroughnh.gov/227/Youth-Sports-Programs. The town also posts a 2025-26 youth sport registration form and basketball sheets for pre-K to grade 6."
+  "serves_src": "https://www.moultonboroughnh.gov/221/Recreation-Department",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://moultonboroughnh.recdesk.com/Community/Home",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.moultonboroughnh.gov/221/Recreation-Department",
+   "https://www.moultonboroughnh.gov/227/Youth-Sports-Programs",
+   "https://www.moultonboroughnh.gov/DocumentCenter/View/3840/4th-5th-and-6th-Grade-Basketball-info",
+   "https://www.moultonboroughnh.gov/DocumentCenter/View/3764/2025-26-Youth-Sport-Registration-Form",
+   "https://moultonboroughnh.recdesk.com/Community/Home"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The Youth Sports page listed no sports on the day it was read. The basketball sheets are for the 2025-26 season."
  },
  {
   "site": "nh",
@@ -2494,217 +3273,348 @@
   "looked": [
    "search: Ossipee NH recreation department youth sports (2 searches)"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. No Ossipee town recreation page turned up. Read next: https://effinghamnh.net/pages/recreation-programs, the neighboring town, to see whether it names Ossipee. Then the Ossipee town site."
+  "note": "Not reached yet."
  },
  {
   "site": "nh",
   "town": "Tamworth",
   "county": "Carroll",
   "pop": 2849,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Madison Tamworth Freedom recreation youth sports"
+  "kind": "own",
+  "run_by": "Tamworth Recreation Department",
+  "serves": [
+   "Tamworth"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: Tamworth Recreation Department, https://sites.google.com/view/tamworthrecreation/home."
+  "serves_src": "https://sites.google.com/view/tamworthrecreation/home",
+  "sports": [
+   "soccer",
+   "t-ball",
+   "baseball",
+   "softball",
+   "track and field",
+   "basketball",
+   "tennis"
+  ],
+  "url": "https://tamworthrec.recdesk.com/Community/Home",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://sites.google.com/view/tamworthrecreation/home"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The department home page, https://sites.google.com/view/tamworthrecreation/home, opened and is a good second link."
  },
  {
   "site": "nh",
   "town": "Tuftonboro",
   "county": "Carroll",
   "pop": 2580,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Wolfeboro Tuftonboro NH parks and recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Tuftonboro Parks & Recreation Commission",
+  "serves": [
+   "Tuftonboro"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Read next: https://www.wolfeboronh.us/node/707 (Community Recreation Organizations) to see whether an official page names Tuftonboro. Then the Tuftonboro town site."
+  "serves_src": "https://www.tuftonboronh.gov/parks-recreation-commission",
+  "sports": [
+   "preschool soccer"
+  ],
+  "url": "https://www.tuftonboronh.gov/parks-recreation-commission",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.tuftonboronh.gov/parks-recreation-commission",
+   "https://www.tuftonboronh.gov/parks-recreation-commission/pages/tinytykes-soccer-meets-smiles",
+   "https://www.tuftonboronh.gov/home/pages/community-links",
+   "https://www.wolfeboronh.us/node/639"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Wolfeboro Parks & Recreation",
+    "url": "https://wolfeboro.recdesk.com/Community/Home",
+    "what": "soccer, field hockey and preschool sports; linked from the Tuftonboro town site"
+   },
+   {
+    "n": "Wolfeboro Area Recreation Association (The Nick)",
+    "url": "http://thenick.org/",
+    "what": "fields and recreation; linked from the Tuftonboro town site"
+   }
+  ],
+  "note": "The town itself names only preschool soccer (ages 2 to 5). For older kids the town site links to Wolfeboro Parks & Recreation, whose forms are kept at the Tuftonboro town hall and library. No page says in words that Wolfeboro serves Tuftonboro."
  },
  {
   "site": "nh",
   "town": "Wakefield",
   "county": "Carroll",
   "pop": 5326,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Wakefield NH parks and recreation youth sports registration Sanbornville"
+  "kind": "own",
+  "run_by": "Wakefield Parks & Recreation Department",
+  "serves": [
+   "Wakefield"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: Wakefield has its own registration site at wakefieldnh.myrec.com, with a 2026 parents manual. A page search returned: https://wakefieldnh.myrec.com/info/calendar/list.aspx."
+  "serves_src": "https://wakefieldnh.myrec.com/info/activities/default.aspx",
+  "sports": [
+   "basketball",
+   "skiing",
+   "snowboarding"
+  ],
+  "url": "https://wakefieldnh.myrec.com/info/activities/default.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://wakefieldnh.myrec.com/info/activities/default.aspx",
+   "https://wakefieldnh.myrec.com/info/activities/program_details.aspx?ProgramID=29936"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The list shows only what is open now (winter)."
  },
  {
   "site": "nh",
   "town": "Wolfeboro",
   "county": "Carroll",
   "pop": 6516,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Wolfeboro Tuftonboro NH parks and recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Wolfeboro Parks & Recreation",
+  "serves": [
+   "Wolfeboro"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong leads: https://www.wolfeboronh.us/node/639 (programs) and https://www.wolfeboronh.us/node/707 (Community Recreation Organizations, probably the leagues)."
+  "serves_src": "https://www.wolfeboronh.us/node/639",
+  "sports": [
+   "soccer",
+   "field hockey",
+   "preschool sports"
+  ],
+  "url": "https://wolfeboro.recdesk.com/Community/Home",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.wolfeboronh.us/node/639",
+   "https://www.wolfeboronh.us/node/707"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Community Recreation Organizations (town list)",
+    "url": "https://www.wolfeboronh.us/node/707",
+    "what": "youth lacrosse, youth hockey, boys basketball, Cal Ripken baseball and Babe Ruth softball"
+   }
+  ],
+  "note": "The town list of leagues gives phone contacts and no league links."
  },
  {
   "site": "nh",
   "town": "Bethlehem",
   "county": "Grafton",
   "pop": 2578,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Bethlehem NH recreation department youth sports Profile Franconia"
+  "kind": "own",
+  "run_by": "Bethlehem Recreation Department",
+  "serves": [
+   "Bethlehem"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Lead: Bethlehem Recreation Department has a RecDesk site, bethlehemrec.recdesk.com (a parent handbook came up in search)."
+  "serves_src": "https://bethlehemrec.recdesk.com/RecDeskPortal/Portals/1589/Parent Handbook .pdf",
+  "sports": [
+   "baseball",
+   "basketball"
+  ],
+  "url": "https://bethlehemrec.recdesk.com/Community/Home",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://bethlehemrec.recdesk.com/RecDeskPortal/Portals/1589/Parent Handbook .pdf",
+   "https://bethlehemrec.recdesk.com/Community/Program",
+   "https://www.bethlehemrecreation.com/"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The handbook names only baseball. Basketball comes from a league category on the sign-up site, where the program list was empty in late December. Not the same as townofbethlehem.org (New York) or Bethlehem, Pennsylvania."
  },
  {
   "site": "nh",
   "town": "Bristol",
   "county": "Grafton",
   "pop": 3257,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Tapply-Thompson Community Center Bristol NH youth sports registration"
+  "kind": "regional",
+  "run_by": "Tapply-Thompson Community Center",
+  "serves": [
+   "Alexandria",
+   "Bridgewater",
+   "Bristol",
+   "Danbury",
+   "Groton",
+   "Hebron",
+   "Hill",
+   "New Hampton"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: Tapply-Thompson Community Center, https://ttccrec.org/about-us/ and its 2026 summer newsletter, https://ttccrec.org/wp-content/uploads/2025/12/2026-Summer-Crusader-Newsletter.pdf. Check which towns it names."
+  "serves_src": "https://ttccrec.org/youth",
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball",
+   "t-ball",
+   "soccer"
+  ],
+  "url": "https://secure.rec1.com/NH/tapply-thompson-community-center/catalog",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://ttccrec.org/youth",
+   "https://ttccrec.org/youth_programs/basketball/",
+   "https://ttccrec.org/youth_programs/baseball-softball-t-ball/",
+   "https://ttccrec.org/?p=5388"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The center says it is \"Proudly serving the towns of: Alexandria, Bridgewater, Bristol, Danbury, Groton, Hebron, Hill & New Hampton\". Its youth page, https://ttccrec.org/youth, opened and is a good second link."
  },
  {
   "site": "nh",
   "town": "Campton",
   "county": "Grafton",
   "pop": 3491,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Campton Thornton NH recreation department youth sports (2 searches)"
+  "kind": "own",
+  "run_by": "Campton Recreation Department",
+  "serves": [
+   "Campton"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Read next: https://camptonnh.org/nh/about/area-recreation. A 2024 golf event refers to a \"Campton Rec\" group, so a town program probably exists."
+  "serves_src": "https://www.camptonnh.gov/services/recreation/index.php",
+  "sports": [
+   "basketball",
+   "swimming"
+  ],
+  "url": "https://www.camptonnh.gov/services/recreation/index.php",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.camptonnh.gov/services/recreation/index.php"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": ""
  },
  {
   "site": "nh",
   "town": "Canaan",
   "county": "Grafton",
   "pop": 4000,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Canaan NH recreation youth sports Mascoma youth sports league"
+  "kind": "league",
+  "run_by": "Mascoma Youth Sports League",
+  "serves": [
+   "Canaan",
+   "Dorchester",
+   "Enfield",
+   "Grafton",
+   "Orange"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Leads: Mascoma Youth Sports, https://mascomayouthsports.sportngin.com, and Mascoma Valley Parks and Recreation, mvpr.recdesk.com. The recreation brochures found date from 2017 to 2020, so check that it is still active and which towns it names."
+  "serves_src": "https://mascomayouthsports.sportngin.com",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://mascomayouthsports.sportngin.com",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://mascomayouthsports.sportngin.com",
+   "https://www.enfieldnh.gov/media/24746"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Enfield Parks & Recreation",
+    "url": "https://mvpr.recdesk.com/Community/Home",
+    "what": "camps and clinics such as youth volleyball"
+   }
+  ],
+  "note": "The league says it serves \"the Mascoma school district - Canaan, Dorchester, Enfield, Grafton, and Orange, NH\". Its own home page looks old (2022), but the Enfield town newsletter of June 2026 has fall 2026 soccer sign-up through it."
  },
  {
   "site": "nh",
   "town": "Enfield",
   "county": "Grafton",
   "pop": 4512,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Enfield NH recreation department youth sports; Mascoma youth sports league"
+  "kind": "league",
+  "run_by": "Mascoma Youth Sports League",
+  "serves": [
+   "Canaan",
+   "Dorchester",
+   "Enfield",
+   "Grafton",
+   "Orange"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Leads shared with Canaan: https://mascomayouthsports.sportngin.com and mvpr.recdesk.com. No page read says they serve Enfield. Check enfieldnh.gov too."
+  "serves_src": "https://mascomayouthsports.sportngin.com",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://mascomayouthsports.sportngin.com",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://mascomayouthsports.sportngin.com",
+   "https://www.enfieldnh.gov/media/24746"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Enfield Parks & Recreation",
+    "url": "https://mvpr.recdesk.com/Community/Home",
+    "what": "camps and clinics such as youth volleyball"
+   }
+  ],
+  "note": "The league says it serves \"the Mascoma school district - Canaan, Dorchester, Enfield, Grafton, and Orange, NH\". Its own home page looks old (2022), but the Enfield town newsletter of June 2026 has fall 2026 soccer sign-up through it."
  },
  {
   "site": "nh",
   "town": "Hanover",
   "county": "Grafton",
   "pop": 12000,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Hanover NH Parks and Recreation youth sports programs registration"
+  "kind": "own",
+  "run_by": "Hanover Parks & Recreation",
+  "serves": [
+   "Hanover"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: https://hanovernh.org/699/Youth-Athletics."
+  "serves_src": "https://hanovernh.org/699/Youth-Athletics",
+  "sports": [
+   "soccer",
+   "field hockey",
+   "flag football",
+   "cross country",
+   "basketball",
+   "lacrosse",
+   "t-ball",
+   "softball",
+   "track and field"
+  ],
+  "url": "https://hanovernh.org/699/Youth-Athletics",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://hanovernh.org/699/Youth-Athletics"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Dresden Baseball Association",
+    "url": "https://www.dresdenbaseballassociation.org/",
+    "what": "baseball for Lyme, Hanover, Norwich and Thetford children"
+   },
+   {
+    "n": "Hanover Hockey Association",
+    "url": "https://www.hanoverhockey.org/",
+    "what": "ice hockey from age 4"
+   },
+   {
+    "n": "Hanover Middle School Football",
+    "url": "https://www.hanoverbearsfootball.com/",
+    "what": "football, grades 6 to 8, for Lyme, Hanover and Norwich"
+   },
+   {
+    "n": "Richmond Middle School Athletics",
+    "url": "https://rms.sau70.org/enrichment/athletics-co-curricular",
+    "what": "school teams, grades 7 and 8"
+   }
+  ],
+  "note": "The town page has the Register button and the grade-by-grade pages, so it beats a direct link to the account sign-in page."
  },
  {
   "site": "nh",
@@ -2725,70 +3635,128 @@
   "looked": [
    "search: Haverhill NH recreation commission youth sports (2 searches)"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Lead: Haverhill Recreation Commission exists, seen only on a third-party donation site. Its own page did not turn up; most results were for Haverhill, Massachusetts. Check the town site."
+  "note": "Not reached yet."
  },
  {
   "site": "nh",
   "town": "Lebanon",
   "county": "Grafton",
   "pop": 16296,
-  "kind": "notreached",
-  "run_by": "Lebanon Recreation, Arts and Parks",
+  "kind": "own",
+  "run_by": "Lebanon Recreation, Arts & Parks",
   "serves": [
    "Lebanon"
   ],
-  "serves_src": null,
-  "sports": [],
+  "serves_src": "https://lebanonnh.gov/246/Recreation-Arts-and-Parks",
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball",
+   "lacrosse",
+   "field hockey",
+   "flag football",
+   "tackle football",
+   "cross country",
+   "track and field",
+   "ice hockey",
+   "skiing",
+   "snowboarding",
+   "mountain biking",
+   "tennis",
+   "golf"
+  ],
   "url": "https://lebanonnh.gov/246/Recreation-Arts-and-Parks",
   "url_what": "department page",
-  "link_ok": null,
-  "src": [],
+  "link_ok": "opened",
+  "src": [
+   "https://lebanonnh.gov/246/Recreation-Arts-and-Parks"
+  ],
   "listing": "p635",
-  "others": [],
-  "looked": [],
-  "note": "NOT REACHED: the page-reading limit ran out before this page was opened. Kind, provider and link are carried over from the existing listing in the batch file, not checked today. link_ok is null for that reason. Lead for others: Lebanon Youth Baseball, https://lebanonyouthbaseball.sportngin.com/ (not opened)."
+  "others": [
+   {
+    "n": "Lebanon Youth Baseball",
+    "url": "http://www.lebanonyouthbaseball.com/",
+    "what": "baseball"
+   }
+  ],
+  "note": "The page lists every youth sport by season and links to sign-up at https://secure.rec1.com/NH/city-of-lebanon/catalog."
  },
  {
   "site": "nh",
   "town": "Littleton",
   "county": "Grafton",
   "pop": 6085,
-  "kind": "notreached",
+  "kind": "own",
   "run_by": "Littleton Parks and Recreation",
   "serves": [
    "Littleton"
   ],
-  "serves_src": null,
-  "sports": [],
-  "url": "https://littletonnh.myrec.com",
-  "url_what": "department page",
-  "link_ok": null,
-  "src": [],
+  "serves_src": "https://littletonnh.myrec.com/info/activities/default.aspx",
+  "sports": [
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://littletonnh.myrec.com/info/activities/default.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://littletonnh.myrec.com/info/activities/default.aspx",
+   "https://littletonnh.myrec.com/info/activities/program_details.aspx?ProgramID=29927"
+  ],
   "listing": "p622",
   "others": [],
-  "looked": [],
-  "note": "NOT REACHED: the page-reading limit ran out before this page was opened. Kind, provider and link are carried over from the existing listing in the batch file, not checked today. link_ok is null for that reason."
+  "note": "The list shows only what is open now. Basketball is in-house for K to grade 6 ($35) with a travel option for grades 3 to 6 ($50)."
  },
  {
   "site": "nh",
   "town": "Plymouth",
   "county": "Grafton",
   "pop": 6622,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Plymouth NH Parks and Recreation youth sports registration (2 searches)"
+  "kind": "own",
+  "run_by": "Plymouth Parks & Recreation Department",
+  "serves": [
+   "Plymouth"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: Plymouth Parks and Recreation has a site at https://sites.google.com/pemibaker.org/plymouthparksandrecreation/about-us/lets-get-social; open its programs page from there. Do not confuse with Plymouth, MA or CT."
+  "serves_src": "https://sites.google.com/pemibaker.org/plymouthparksandrecreation",
+  "sports": [
+   "basketball",
+   "wrestling",
+   "swimming"
+  ],
+  "url": "https://sites.google.com/pemibaker.org/plymouthparksandrecreation/youth",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation",
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation/youth",
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation/youth/basketball-programs/coed-rec-basketball",
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation/other/local-recreational-opportunities"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Pemi Baker Soccer Club",
+    "url": "https://www.pemibakersoccer.net/",
+    "what": "soccer"
+   },
+   {
+    "n": "Plymouth Area Babe Ruth",
+    "url": "https://plymouthareababeruth.sportngin.com/home",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Plymouth Regional Huskies",
+    "url": "https://www.plymouthregionalhuskies.com/",
+    "what": "youth league listed by the department"
+   },
+   {
+    "n": "Plymouth Youth Lacrosse",
+    "url": "https://www.plymouthyouthlacrosse.org/",
+    "what": "lacrosse"
+   }
+  ],
+  "note": "Kids from SAU 48 towns (Campton, Ellsworth, Holderness, Rumney, Thornton, Waterville Valley, Wentworth) may register after Plymouth residents if there is space, so this is not a joint department."
  },
  {
   "site": "nh",
@@ -2809,90 +3777,108 @@
   "looked": [
    "search: Campton Thornton NH recreation department youth sports (2 searches)"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. No Thornton recreation page turned up. Read https://camptonnh.org/nh/about/area-recreation for any mention of Thornton, then the Thornton town site."
+  "note": "Not reached yet."
  },
  {
   "site": "nh",
   "town": "Berlin",
   "county": "Coos",
   "pop": 9959,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Berlin NH Recreation Department youth sports registration soccer basketball"
+  "kind": "own",
+  "run_by": "Berlin Recreation & Parks Department",
+  "serves": [
+   "Berlin"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong leads on the city site: https://www.berlinnh.gov/node/981 (registration), /node/63596 (North Country Youth Soccer League), /node/65086 (K-2 soccer), /node/63811 (field hockey), /node/65936 (hockey)."
+  "serves_src": "https://www.berlinnh.gov/490/Berlin-Recreation-Center-Programs",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.berlinnh.gov/490/Berlin-Recreation-Center-Programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.berlinnh.gov/490/Berlin-Recreation-Center-Programs",
+   "https://www.berlinnh.gov/341/Registration-Information",
+   "https://www.berlinnh.gov/189/Recreation-Parks",
+   "https://www.berlinnh.gov/node/63596"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "NCYSL is the North Country Youth Soccer League. Older city pages (2023) also show K to 2 fall soccer, hockey and a ski program with the schools, not confirmed for this year. Some programs are for Berlin residents only."
  },
  {
   "site": "nh",
   "town": "Gorham",
   "county": "Coos",
   "pop": 2670,
-  "kind": "notreached",
-  "run_by": "Gorham Parks and Recreation",
+  "kind": "own",
+  "run_by": "Gorham Parks & Recreation Department",
   "serves": [
    "Gorham"
   ],
-  "serves_src": null,
+  "serves_src": "https://gorhamnh.gov/pages/parks-recreation",
   "sports": [],
   "url": "https://gorhamnh.gov/pages/parks-recreation",
   "url_what": "department page",
-  "link_ok": null,
-  "src": [],
+  "link_ok": "opened",
+  "src": [
+   "https://gorhamnh.gov/pages/parks-recreation"
+  ],
   "listing": "p645",
   "others": [],
-  "looked": [],
-  "note": "NOT REACHED: the page-reading limit ran out before this page was opened. Kind, provider and link are carried over from the existing listing in the batch file, not checked today. link_ok is null for that reason."
+  "note": "The page offers \"Youth Sports & Summer Programs\" for pre-K to grade 6 but names no sports. The list is in a Google Drive folder that shows no file names to the reader. Online sign-up is through the town payment site."
  },
  {
   "site": "nh",
   "town": "Lancaster",
   "county": "Coos",
   "pop": 3292,
-  "kind": "notreached",
+  "kind": "own",
   "run_by": "Colonel Town Recreation",
   "serves": [
    "Lancaster"
   ],
-  "serves_src": null,
-  "sports": [],
-  "url": "https://coloneltownnh.myrec.com",
-  "url_what": "department page",
-  "link_ok": null,
-  "src": [],
+  "serves_src": "https://coloneltownnh.myrec.com/info/activities/default.aspx",
+  "sports": [
+   "baseball",
+   "softball",
+   "wrestling"
+  ],
+  "url": "https://coloneltownnh.myrec.com/info/activities/default.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://coloneltownnh.myrec.com/info/activities/default.aspx",
+   "https://coloneltownnh.myrec.com/info/default.aspx"
+  ],
   "listing": "p644",
   "others": [],
-  "looked": [],
-  "note": "NOT REACHED: the page-reading limit ran out before this page was opened. Kind, provider and link are carried over from the existing listing in the batch file, not checked today. link_ok is null for that reason. Check whether Colonel Town is a town department and whether it names other towns."
+  "note": "The site links to the Lancaster town site and gives Lancaster residents discounts, but no page read says in words that it is a town department or that it serves other towns."
  },
  {
   "site": "nh",
   "town": "Whitefield",
   "county": "Coos",
   "pop": 2589,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Whitefield NH recreation youth sports"
+  "kind": "own",
+  "run_by": "Whitefield Recreation (Town of Whitefield)",
+  "serves": [
+   "Whitefield"
   ],
-  "note": "NOT REACHED: the shared page-reading limit ran out before an official page could be opened, so this is not a finding that nothing exists. Strong lead: https://www.whitefieldnh.gov/pages/whitefield-recreation."
+  "serves_src": "https://www.whitefieldnh.gov/pages/whitefield-recreation",
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.whitefieldnh.gov/pages/whitefield-recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.whitefieldnh.gov/pages/whitefield-recreation"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Sign-up is by paper form linked from the page. The basketball forms are scans that could not be read."
  }
 ]

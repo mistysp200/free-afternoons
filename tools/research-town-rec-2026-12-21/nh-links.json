@@ -35,9 +35,9 @@
   "id": "p636",
   "n": "Nashua Parks and Recreation",
   "web": "nashuanh.gov/393/Parks-Recreation",
-  "opens": null,
-  "better": null,
-  "why": "Not checked: shared page-reading limit reached."
+  "opens": true,
+  "better": "https://www.nashuanh.gov/553/Youth-Sports",
+  "why": "The youth sports page has the city's own basketball and softball plus every other youth league in Nashua, each with a link. The current link is the general department page."
  },
  {
   "id": "p647",
@@ -67,17 +67,17 @@
   "id": "p612",
   "n": "Concord Parks and Recreation",
   "web": "concordnh.gov/1451/Program-Offerings",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked by this session: the shared page-read limit ran out. No change suggested."
+  "why": "Links straight to youth basketball, flag football and fall soccer, and to online sign-up."
  },
  {
   "id": "p643",
   "n": "Franklin Parks and Recreation",
   "web": "franklinnh.recdesk.com",
-  "opens": null,
-  "better": null,
-  "why": "Not checked by this session: the shared page-read limit ran out. No change suggested."
+  "opens": true,
+  "better": "https://franklinnh.recdesk.com/Community/Program?category=3",
+  "why": "Opens straight on the youth program list, basketball included. The bare address came up blank to the reader; the inner pages open."
  },
  {
   "id": "p614",
@@ -99,33 +99,33 @@
   "id": "p635",
   "n": "Lebanon Recreation, Arts and Parks",
   "web": "lebanonnh.gov/246/Recreation-Arts-and-Parks",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked today: the shared page-reading limit ran out."
+  "why": "Lists every youth sport by season and links to sign-up."
  },
  {
   "id": "p622",
   "n": "Littleton Parks and Recreation",
   "web": "littletonnh.myrec.com",
-  "opens": null,
-  "better": null,
-  "why": "Not checked today: the shared page-reading limit ran out."
+  "opens": true,
+  "better": "https://littletonnh.myrec.com/info/activities/default.aspx",
+  "why": "Goes straight to the program list with youth basketball and cheer. The current link is the home page."
  },
  {
   "id": "p645",
   "n": "Gorham Parks and Recreation",
   "web": "gorhamnh.gov/pages/parks-recreation",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked today: the shared page-reading limit ran out."
+  "why": "Has the youth sports folder and the online sign-up link."
  },
  {
   "id": "p644",
   "n": "Colonel Town Recreation",
   "web": "coloneltownnh.myrec.com",
-  "opens": null,
-  "better": null,
-  "why": "Not checked today: the shared page-reading limit ran out."
+  "opens": true,
+  "better": "https://coloneltownnh.myrec.com/info/activities/default.aspx",
+  "why": "Goes straight to the program list with baseball, softball and wrestling. The current link is the home page."
  },
  {
   "id": "p637",
@@ -134,5 +134,29 @@
   "opens": true,
   "better": "https://www.dover.nh.gov/government/city-operations/recreation/butterfield-gym/youth-basketball/",
   "why": "Youth basketball page gives grades, dates, fees and how to register. The current link is the general department page. Keep the current link if the listing is about the whole department."
+ },
+ {
+  "id": "p627",
+  "n": "Exeter Parks and Recreation",
+  "web": "exeternh.gov/recreation",
+  "opens": null,
+  "better": "https://www.exeternh.gov/recreation/youth-sports",
+  "why": "Goes straight to the youth sports list. Keep the current link if the listing covers the whole department."
+ },
+ {
+  "id": "p634",
+  "n": "Portsmouth Recreation Department",
+  "web": "portsmouthnh.gov/recreation/youth-programs",
+  "opens": true,
+  "better": null,
+  "why": "Already the right page: grades, dates, fees and sign-up links."
+ },
+ {
+  "id": "p613",
+  "n": "Londonderry Recreation Department",
+  "web": "londonderrynh.gov/286/Recreation",
+  "opens": true,
+  "better": "https://londonderrynh.gov/315/Youth-Leagues",
+  "why": "Youth team sports are run by four leagues, and this town page links to all of them. Keep the current link if the listing is about the department's own programs."
  }
 ]
