@@ -26,8 +26,20 @@ window.HSR = {
     CUR: "https://www.alberta.ca/curriculum",
     SSA: "https://schoolsportalberta.ca/system/files/2025-06/asaa-2025-26-policy-handbook_1.pdf",
     IMM: "https://myhealth.alberta.ca/Topic/Immunization/Pages/school.aspx",
-    MEAS: "https://myhealth.alberta.ca/Topic/Immunization/Documents/measles-faq.pdf"
+    MEAS: "https://myhealth.alberta.ca/Topic/Immunization/Documents/measles-faq.pdf",
+    PATD: "https://www.alberta.ca/system/files/ecc-pat-administration-schedules.pdf",
+    PATB: "https://www.alberta.ca/system/files/ecc-pat-general-information-bulletin-2026-27.pdf",
+    DIPD: "https://www.alberta.ca/system/files/custom_downloaded_images/edc-diploma-exam-schedule.pdf"
   },
+  /* "Your year at a glance" on Start here: [when, text, sources, [last day, text from then on]?] */
+  year: { lead: "You notify again every school year. If you'd like funding, September 29 is the date to plan around.", items: [
+    ["Spring", "Look for a supervising school for the year ahead, if you want one.", ["HE"]],
+    ["Every school year", "Send your notification: to your supervising school, or to the Minister of Education if your program isn't supervised.", ["HE"]],
+    ["By September 29", "For funding, a supervising school has to have accepted your program. One accepted later isn't funded that year.", ["HE"]],
+    ["During the year", "In a supervised program, the school evaluates your child's progress at least twice.", ["HE"]],
+    ["January, May and June", "Provincial Achievement Tests, if your child is in a supervised program and you want them. Grade 9: January 18–27 or June 1–22, 2027. Grade 6: May 31 to June 16, 2027.", ["PATD", "PATB"], ["2027-06-22", "Provincial Achievement Tests for Grades 6 and 9, if your child is in a supervised program and you want them."]],
+    ["High school", "The next diploma exams run January 14–28, April 6–14 and June 11–28, 2027. Talk to your supervising school well ahead.", ["DIPD"], ["2027-06-28", "Diploma exams run several times a year. Talk to your supervising school well ahead."]]
+  ] },
   tabs: [["start", "Start here"], ["law", "The law"], ["advice", "Advice"], ["groups", "Groups"], ["resources", "Resources"]],
 
   /* Start here: [question, answer, sources] */
@@ -73,7 +85,8 @@ window.HSR = {
     { h: "Your program", p: ["You develop and manage the program, and each year you choose activities that will help your child reach the outcomes you've chosen: Alberta's programs of study, the regulation's schedule, or a mix."], ul: [
         "**Supervised, not following the programs of study:** you certify that your activities will meet the outcomes, and give your supervising school a written description: the activities and how they meet the outcomes, your methods and resources, how you'll evaluate progress, and who teaches if it isn't you. A teacher from the school will help you write it if you ask. Tell the school about any big changes during the year.",
         "**Not supervised:** you plan to the same outcomes but don't submit a description."], s: ["REG", "HB"] },
-    { h: "The schedule of outcomes", p: ["If you don't follow the programs of study, the regulation's schedule sets the goals: a solid core of language arts, math, science and social studies, plus goals such as reading for understanding and enjoyment, writing and speaking clearly, using math to solve problems, knowing Canada's history and geography, an active and healthy lifestyle, an appreciation of the arts, using technology well, and working alone and in a team."], s: ["REG"] },
+    { h: "The schedule of outcomes", p: ["If you don't follow the programs of study, the regulation's schedule sets the goals: a solid core of language arts, math, science and social studies, plus goals such as reading for understanding and enjoyment, writing and speaking clearly, using math to solve problems, knowing Canada's history and geography, an active and healthy lifestyle, an appreciation of the arts, using technology well, and working alone and in a team."], s: ["REG"],
+      sub: ["If you plan by subject, these places can help:", ["Language arts [places](#subj:lit)", "Math [places](#subj:math)", "Science [places](#subj:eng-geo-space-marine-eco-animals-bot)", "Social studies [places](#subj:hist-ind-geog)", "Active living [places](#subj:pe)", "Health [places](#subj:hlth)", "Arts [places](#subj:art-perf)"]] },
     { h: "Evaluations and records", ul: [
         "**Every program:** evaluate progress at regular intervals and note how and when you did it, and keep dated samples of work and a general record of activities.",
         "**Supervised:** a teacher from your supervising school evaluates your child's progress at least twice a school year, at a time and place you both agree on, with you there if you like. The school advises you, makes recommendations when they'd help, and keeps student records you can see.",

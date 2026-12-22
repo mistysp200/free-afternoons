@@ -15,20 +15,25 @@ const SEO = { "": "Homeschooling in Maine", "nnj/": "Homeschooling in New Jersey
    hides it (#hsStatic) and draws the tabbed version. Group cards come from places.js gp, like the Groups tab. */
 function staticPage(dir, H) {
   const url = k => (H.S && H.S[k]) || k, T = new Date().toISOString().slice(0, 10);
+  const c = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, dir, "places.js"), "utf8") + ";this.__P=PLACES;this.__T={...(typeof CORE===\"undefined\"?{}:CORE),...TOP};", c);
+  const live = c.__P.filter(p => !p.gone && !p.same);
+  /* [places](#subj:key): the same count and link the page script draws (subj() in index.html); an unknown key stops the build */
+  const subj = k => { const ks = k.split("-"), odd = ks.filter(t => !c.__T[t]); if (odd.length) throw new Error(`${dir}homeschool.js: #subj:${k} has unknown topic keys: ${odd.join(", ")}`);
+    const n = live.filter(p => ks.some(t => (p.tp || []).includes(t) || (p.cs || []).includes(t))).length; return n ? `<span class="hssub">· <a href="./#subj=${esc(k)}">${n} ${n === 1 ? "place" : "places"}</a></span>` : ""; };
   const fmt = t => String(t).split(/(\[[^\]]+\]\([^)\s]+\))/).map(x => { const m = x.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
-    if (m) { const io = m[2].match(/^#(\w+)/); return io ? `<a href="#${esc(io[1])}">${esc(m[1])}</a>` : `<a href="${esc(m[2])}">${esc(m[1])}</a>`; }
+    if (m) { const io = m[2].match(/^#(\w+)(?::([\w-]+))?/); if (io && io[1] === "subj") return subj(io[2]); return io ? `<a href="#${esc(io[1])}">${esc(m[1])}</a>` : `<a href="${esc(m[2])}">${esc(m[1])}</a>`; }
     return esc(x).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); }).join("");
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (_) { return "source"; } };
   const src = l => l && l.length ? ` <span class="hssrc">Source: ${[...new Set(l.map(url))].map(u => `<a href="${esc(u)}">${esc(host(u))}</a>`).join(" · ")}</span>` : "";
   const tab = k => esc((H.tabs.find(t => t[0] === k) || [k, k])[1]);
   let o = `<main id="hsStatic" class="hspage"><div class="hstop"><h1>${esc(H.title)}</h1><p class="hsi">${esc(H.intro)}</p></div>`;
   o += `<section><h2>${tab("start")}</h2><h3>In short</h3><ol>${H.steps.map(x => `<li>${esc(x)}</li>`).join("")}</ol>`;
+  if (H.year) o += `<h3>Your year at a glance</h3><p>${fmt(H.year.lead)}</p><dl class="hsyear">${H.year.items.map(([w, t, s, x]) => `<div><dt>${esc(w)}</dt><dd>${fmt(x && T > x[0] ? x[1] : t)}${src(s)}</dd></div>`).join("")}</dl>`;
   o += H.faq.map(x => typeof x === "string" ? `<h3>${esc(x)}</h3>` : `<h4>${esc(x[0])}</h4><p>${fmt(x[1])}${src(x[2])}</p>`).join("") + "</section>";
-  o += `<section><h2>${tab("law")}</h2><p>${fmt(H.lawLead)}</p>` + H.law.map((x, i) => `<h3>${i + 1}. ${esc(x.h)}</h3>${(x.p || []).map(t => `<p>${fmt(t)}</p>`).join("")}${x.ul ? `<ul>${x.ul.map(t => `<li>${fmt(t)}</li>`).join("")}</ul>` : ""}${x.ol ? `<ol>${x.ol.map(t => `<li>${fmt(t)}</li>`).join("")}</ol>` : ""}<p>${src(x.s)}</p>`).join("")
+  o += `<section><h2>${tab("law")}</h2><p>${fmt(H.lawLead)}</p>` + H.law.map((x, i) => `<h3>${i + 1}. ${esc(x.h)}</h3>${(x.p || []).map(t => `<p>${fmt(t)}</p>`).join("")}${x.ul ? `<ul>${x.ul.map(t => `<li>${fmt(t)}</li>`).join("")}</ul>` : ""}${x.ol ? `<ol>${x.ol.map(t => `<li>${fmt(t)}</li>`).join("")}</ol>` : ""}<p>${src(x.s)}</p>${x.sub ? `<p>${fmt(x.sub[0])}</p><ul>${x.sub[1].filter(t => fmt(t).includes("hssub")).map(t => `<li>${fmt(t)}</li>`).join("")}</ul>` : ""}`).join("")
     + `<h3>Read it yourself</h3><ul>${H.lawLinks.map(([l, k]) => `<li><a href="${esc(url(k))}">${esc(l)}</a></li>`).join("")}</ul></section>`;
   o += `<section><h2>${tab("advice")}</h2><p>${fmt(H.adviceLead)}</p>` + H.advice.map(a => { let ul = a.ul || []; if (a.xt && T > a.xt[0]) ul = ul.map(t => t === a.xt[1] ? a.xt[2] : t);
     return `<h3>${esc(a.h)}</h3><p><b>For:</b> ${fmt(a.f)}</p><p><b>How:</b> ${fmt(a.how)}</p>${ul.length ? `<ul>${ul.map(t => `<li>${fmt(t)}</li>`).join("")}</ul>` : ""}<p>${src(a.s)}</p>`; }).join("") + "</section>";
-  const c = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, dir, "places.js"), "utf8") + ";this.__P=PLACES;", c);
   const gs = new Map(); c.__P.forEach(p => { const g = p.gp; if (!g || p.gone || p.same || (g.u && T > g.u) || /(^| )hsrecheck( |$)/.test(p.f || "")) return; const n = g.n || p.n; if (!gs.has(n)) gs.set(n, { g, ps: [] }); gs.get(n).ps.push(p); });
   const kname = k => k ? (H.kname && H.kname[k]) || k[0].toUpperCase() + k.slice(1) : "";
   o += `<section><h2>${tab("groups")}</h2><p>${fmt(H.groupsLead)}</p><ul>${[...gs].sort((a, b) => a[0].localeCompare(b[0])).map(([n, { g, ps }]) => `<li><b>${esc(n)}</b>${[kname(g.k), g.t || [...new Set(ps.map(p => p.t))].join(", "), g.ag && "ages " + g.ag].filter(Boolean).map(x => " · " + esc(x)).join("")}</li>`).join("")}</ul><p>${fmt(H.groupsEnd)}</p></section>`;
