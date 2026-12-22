@@ -3831,21 +3831,38 @@
   "site": "nnj",
   "town": "Fair Lawn",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Fair Lawn NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Fair Lawn All-Sports Association",
+  "serves": [
+   "Fair Lawn"
   ],
-  "note": "Not finished yet."
+  "serves_src": "https://fairlawn.org/rec-programs",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "street hockey"
+  ],
+  "url": "https://fairlawn.org/rec-programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://fairlawn.org/rec-programs",
+   "https://fairlawn.org/basketball",
+   "https://fairlawn.org/p/recreation",
+   "https://fairlawnallsports.sportngin.com/register/form/893487392"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Fair Lawn All-Sports baseball and softball sign-up",
+    "url": "https://fairlawnallsports.sportngin.com/register/form/893487392",
+    "what": "spring 2026 form; a new one is posted each season"
+   }
+  ],
+  "looked": [],
+  "note": "PEND"
  },
  {
   "site": "nnj",
@@ -3891,21 +3908,33 @@
   "site": "nnj",
   "town": "Franklin Lakes",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Franklin Lakes NJ recreation youth sports registration"
+  "kind": "own",
+  "run_by": "Franklin Lakes Recreation and Parks Department",
+  "serves": [
+   "Franklin Lakes"
   ],
-  "note": "Not finished yet."
+  "serves_src": "https://www.franklinlakes.org/sports",
+  "sports": [
+   "baseball",
+   "basketball",
+   "cheerleading",
+   "football",
+   "lacrosse",
+   "soccer",
+   "softball",
+   "adaptive sports"
+  ],
+  "url": "https://www.franklinlakes.org/sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.franklinlakes.org/sports",
+   "https://www.franklinlakes.org/rec"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Each sport has its own page. A 2026 schedule of sign-up dates and fees is linked from the sports page."
  },
  {
   "site": "nnj",
@@ -3956,21 +3985,54 @@
   "site": "nnj",
   "town": "Glen Rock",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Glen Rock NJ recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Glen Rock sports associations (listed by Glen Rock Recreation)",
+  "serves": [
+   "Glen Rock"
   ],
-  "note": "Not finished yet."
+  "serves_src": "https://recreation.glenrocknj.net/flat",
+  "sports": [
+   "baseball",
+   "softball",
+   "football",
+   "lacrosse",
+   "soccer",
+   "basketball",
+   "wrestling",
+   "hockey"
+  ],
+  "url": "https://recreation.glenrocknj.net/flat",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://recreation.glenrocknj.net/flat",
+   "https://recreation.glenrocknj.net/programs/spring-programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Glen Rock Baseball & Softball Association",
+    "url": "https://leagues.bluesombrero.com/glenrockll",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Glen Rock Soccer Club",
+    "url": "https://glenrocksoccerclub.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Glen Rock Youth Basketball League",
+    "url": "https://glenrockyouthbasketball.teamsnapsites.com/",
+    "what": "basketball"
+   },
+   {
+    "n": "Glen Rock Junior Football Association",
+    "url": "https://www.grjfa.com/",
+    "what": "football"
+   }
+  ],
+  "looked": [],
+  "note": "The borough page lists every association with a link, lacrosse, Shooting Stars and hockey included. Borough Recreation itself runs tennis and multisport classes with USA Sport Group. The page address ends in /flat, which looks like a site-map view."
  },
  {
   "site": "nnj",
@@ -5545,11 +5607,12 @@
    "softball clinic",
    "cheer"
   ],
-  "url": "https://cedargrovenj.org/departments/recreation",
+  "url": "https://cedargrovenj.org/247/Recreation-Department",
   "url_what": "department page",
   "link_ok": "opened",
   "src": [
-   "https://cedargrovenj.org/departments/recreation",
+   "https://cedargrovenj.org/247/Recreation-Department",
+   "https://cedargrovenj.org/DocumentCenter/View/2060/3-4-Rec-Basketball-2026-27-PDF",
    "https://cedargrovenj.org/departments/recreation/fall-programs",
    "https://cedargrovenj.org/departments/recreation/winter-programs"
   ],
@@ -5567,12 +5630,12 @@
    },
    {
     "n": "Cedar Grove Jr. Lacrosse",
-    "url": "http://cedargrovelacrosse.org/",
+    "url": "https://cedargrovelacrosseclub.sportsengine-prelive.com/",
     "what": "lacrosse"
    }
   ],
   "looked": [],
-  "note": "Football, baseball, softball and lacrosse are run by parent organizations the department page links to. League sites were not opened."
+  "note": "Sign-up portal is parksrec.egov.basgov.com/cedargrovenj, linked from the page. Football, baseball, softball and lacrosse are run by parent organizations the page links to. League sites were not opened, and the lacrosse link the town gives looks like a test address."
  },
  {
   "site": "nnj",
@@ -5614,18 +5677,34 @@
    "East Orange"
   ],
   "serves_src": null,
-  "sports": [],
-  "url": "https://www.eastorange-nj.gov/284/Registration-Payment",
-  "url_what": "program list and sign-up",
+  "sports": [
+   "basketball",
+   "bowling",
+   "boxing",
+   "cheer",
+   "track and field",
+   "cross country",
+   "karate",
+   "wrestling",
+   "soccer",
+   "softball",
+   "tee-ball",
+   "flag football",
+   "tennis",
+   "swimming"
+  ],
+  "url": "https://www.eastorange-nj.gov/279/Seasonal-Sports",
+  "url_what": "youth sports page",
   "link_ok": "opened",
   "src": [
-   "https://www.eastorange-nj.gov/200/Recreation-Cultural-Affairs",
-   "https://www.eastorange-nj.gov/284/Registration-Payment"
+   "https://www.eastorange-nj.gov/279/Seasonal-Sports",
+   "https://www.eastorange-nj.gov/284/Registration-Payment",
+   "https://www.eastorange-nj.gov/200/Recreation-Cultural-Affairs"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "EO"
+  "note": "Sign-up is CommunityPass, explained at www.eastorange-nj.gov/284/Registration-Payment. New families email or call first to have an account set up. Fall tackle football is run by teams the page names without links: East Orange Jr. Jaguars, PPY Panthers, Royal Rams and East Orange Wildcats. The page's spelling of the Rams is unclear."
  },
  {
   "site": "nnj",
@@ -5709,24 +5788,29 @@
   "site": "nnj",
   "town": "Irvington",
   "county": "Essex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Irvington Recreation Department",
+  "serves": [
+   "Irvington"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "sports": [
+   "basketball",
+   "martial arts",
+   "tennis",
+   "volleyball"
+  ],
+  "url": "https://irvingtonnj.gov/recreation-department/",
+  "url_what": "department page",
+  "link_ok": "opened",
   "src": [
-   "https://irvington.net/recreation-department/"
+   "https://irvingtonnj.gov/recreation-department/",
+   "https://irvingtonnj.gov/wp-content/uploads/2026/06/AFTERSCHOOL-APPLICATION-.-June-2026.pdf"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
-  "looked": [
-   "https://irvington.net/recreation-department/",
-   "https://irvingtonnj.gov/recreation-department/"
-  ],
-  "note": "IRV"
+  "looked": [],
+  "note": "The page links the after-school, summer camp and adult forms. The after-school form also lists Golden Knights Football, with a phone number only."
  },
  {
   "site": "nnj",
@@ -5793,7 +5877,8 @@
   "link_ok": "opened",
   "src": [
    "https://maplewoodnj.gov/government/community-services/recreation/youth-programming/youth-sports",
-   "https://maplewood.recdesk.com/Community/Program"
+   "https://maplewood.recdesk.com/Community/Program",
+   "https://www.maplewoodnj.gov/about-us/information-directory/contact-directory"
   ],
   "listing": "new",
   "others": [
@@ -5827,7 +5912,7 @@
    "https://twp.millburn.nj.us/175/Recreation-Programs",
    "https://www.twp.millburn.nj.us/404/Program-Registration-Forms"
   ],
-  "note": "MIL"
+  "note": "blocked: twp.millburn.nj.us. The recreation pages come up in search on the town's own site but would not open for the reader, so no sports are named and no listing was written."
  },
  {
   "site": "nnj",
@@ -6026,21 +6111,40 @@
   "site": "nnj",
   "town": "South Orange Village",
   "county": "Essex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "kind": "own",
+  "run_by": "South Orange Department of Recreation and Cultural Affairs",
+  "serves": [
+   "South Orange Village"
+  ],
+  "serves_src": "https://www.southorange.org/145/Recreation-And-Arts-Leisure",
+  "sports": [
+   "baseball",
+   "basketball",
+   "volleyball",
+   "tennis"
+  ],
+  "url": "https://secure.rec1.com/NJ/south-orange-village-township-nj/catalog",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.southorange.org/145/Recreation-And-Arts-Leisure",
+   "https://www.southorange.org/CivicSend/ViewMessage/message/278832",
+   "https://southorange.org/CivicSend/ViewMessage/message/192506"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Cougar Soccer Club",
+    "url": "https://cougarsoccerclub.com/south-orange-soccer/",
+    "what": "soccer, promoted in the village recreation newsletter"
+   },
+   {
+    "n": "USA Sport Group for South Orange Recreation",
+    "url": "https://usasportgroup.com/orgs/234-South-Orange-Recreation",
+    "what": "tennis and multi-sport classes"
+   }
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -6128,41 +6232,69 @@
   "site": "nnj",
   "town": "West Orange",
   "county": "Essex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "kind": "league",
+  "run_by": "Mountain Top League",
+  "serves": [
+   "West Orange"
+  ],
+  "serves_src": "https://mountaintopleague.com/",
+  "sports": [
+   "basketball",
+   "soccer",
+   "softball",
+   "street hockey"
+  ],
+  "url": "https://mountaintopleague.com/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://mountaintopleague.com/",
+   "https://mountaintopleague.com/basketball/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "West Orange PAL",
+    "url": "https://www.wopal.org/",
+    "what": "football, cheerleading and baseball"
+   },
+   {
+    "n": "West Orange Recreation programs",
+    "url": "https://www.westorange.org/205/Programs",
+    "what": "the township's own program list; blocked the reader"
+   }
+  ],
+  "note": "blocked: westorange.org. The league's basketball page says it is co-sponsored by the West Orange Recreation Department and run by volunteer trustees. The township has its own recreation department, whose pages could not be read. Baseball is marked inactive on the league site."
  },
  {
   "site": "nnj",
   "town": "Bayonne",
   "county": "Hudson",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Bayonne Division of Recreation",
+  "serves": [
+   "Bayonne"
+  ],
+  "serves_src": "https://www.bayonnenj.org/News/View/12204/division-of-recreation-announces-registration-for-the-11th-season-of-the-special-needs-baseball-league-buddy-baseball",
+  "sports": [
+   "baseball (special needs)",
+   "soccer (special needs)",
+   "swimming",
+   "kickball",
+   "flag football",
+   "football"
+  ],
+  "url": "https://register.capturepoint.com/CityofBayonne",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.bayonnenj.org/News/View/12204/division-of-recreation-announces-registration-for-the-11th-season-of-the-special-needs-baseball-league-buddy-baseball",
+   "https://www.bayonnenj.org/News/View/12028/division-of-recreation-announces-swim-lessons-at-16th-street-pool-for-youth-in-grades-1st-through-8th-grade",
+   "https://www.bayonnenj.org/News/View/10087/upcoming-recreation-programs/"
+  ],
+  "listing": "new",
   "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "note": "The registration site did not open for the reader, and the city's old recreation page is a 404. The city posts each program as a news item."
  },
  {
   "site": "nnj",
@@ -6173,7 +6305,7 @@
   "serves": [
    "Guttenberg"
   ],
-  "serves_src": "https://www.guttenbergnj.org/News/View/8739/registration-now-open-for-baseball-and-t-ball",
+  "serves_src": "https://www.guttenbergnj.org/departments/recreation",
   "sports": [
    "baseball",
    "T-ball",
@@ -6183,16 +6315,23 @@
    "volleyball",
    "cricket"
   ],
-  "url": "https://www.guttenbergnj.org/News/View/8739/registration-now-open-for-baseball-and-t-ball",
-  "url_what": "program list and sign-up",
+  "url": "https://www.guttenbergnj.org/departments/recreation",
+  "url_what": "department page",
   "link_ok": "opened",
   "src": [
+   "https://www.guttenbergnj.org/departments/recreation",
    "https://www.guttenbergnj.org/News/View/8739/registration-now-open-for-baseball-and-t-ball",
    "https://www.guttenbergnj.org/_Content/pdf/Newsletter-Oct-2026.pdf"
   ],
   "listing": "new",
-  "others": [],
-  "note": "The link is one season's news post (January 2026). The town posts each sport's sign-up as a news item, and no lasting recreation page turned up."
+  "others": [
+   {
+    "n": "Guttenberg Recreation online registration",
+    "url": "http://register.capturepoint.com/guttenbergtownship",
+    "what": "sign-up for town programs"
+   }
+  ],
+  "note": "The department page holds the sign-up link and a program calendar. Ages, fees and seasons came from the town's news posts and October 2026 newsletter."
  },
  {
   "site": "nnj",
@@ -6244,41 +6383,75 @@
   "site": "nnj",
   "town": "Hoboken",
   "county": "Hudson",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "kind": "own",
+  "run_by": "Hoboken Recreation Division",
+  "serves": [
+   "Hoboken"
+  ],
+  "serves_src": "https://hobokennj.gov/news/city-of-hoboken-wins-new-jersey-youth-soccers-recreation-program-of-the-year",
+  "sports": [
+   "soccer",
+   "basketball",
+   "wrestling",
+   "baseball",
+   "softball",
+   "tennis",
+   "cheerleading",
+   "volleyball",
+   "field hockey",
+   "flag football"
+  ],
+  "url": "https://hoboken.recdesk.com/Community/Program",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://hobokennj.gov/news/city-of-hoboken-wins-new-jersey-youth-soccers-recreation-program-of-the-year",
+   "https://hobokennj.gov/resources/recreation",
+   "https://www.hobokennj.gov/athletics-and-facilities",
+   "https://hoboken.recdesk.com/Community/Program"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Hoboken Little League",
+    "url": "https://www.leaguelineup.com/hobll",
+    "what": "baseball; found by search, page not read"
+   }
+  ],
+  "note": "The program list opened and showed 18 winter 2027 youth programs, but the details came up blank to the reader."
  },
  {
   "site": "nnj",
   "town": "Jersey City",
   "county": "Hudson",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Jersey City Department of Recreation",
+  "serves": [
+   "Jersey City"
+  ],
+  "serves_src": "https://jcrec.recdesk.com/Community/Program",
+  "sports": [
+   "basketball",
+   "soccer",
+   "track and field",
+   "boxing",
+   "ice hockey",
+   "ice skating",
+   "football",
+   "tennis",
+   "baseball"
+  ],
+  "url": "https://jcrec.recdesk.com/Community/Program",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://jcrec.recdesk.com/Community/Program",
+   "https://www.jerseycitynj.gov/Rec",
+   "https://www.jerseycitynj.gov/cityhall/deptofparksrecreationyouthdevelopment/youth"
+  ],
+  "listing": "new",
   "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "note": "Categories showed on RecDesk but the program details came up blank to the reader."
  },
  {
   "site": "nnj",
@@ -6324,41 +6497,70 @@
   "site": "nnj",
   "town": "North Bergen",
   "county": "Hudson",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "North Bergen Recreation Department",
+  "serves": [
+   "North Bergen"
+  ],
+  "serves_src": "https://www.northbergen.org/Departments/parks-and-recreation",
+  "sports": [
+   "basketball",
+   "wrestling",
+   "soccer",
+   "football",
+   "cheerleading",
+   "baseball",
+   "T-ball",
+   "softball",
+   "flag football",
+   "swimming",
+   "tennis",
+   "volleyball"
+  ],
+  "url": "https://www.northbergen.org/Departments/parks-and-recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.northbergen.org/Departments/parks-and-recreation",
+   "https://www.northbergen.org/_Content/pdf/Rec-programs-and-events.pdf",
+   "https://www.northbergen.org/News/View/11407/soccer-registration-opens-jan-22-for-ages-5-to-16"
+  ],
+  "listing": "new",
   "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "note": "The page links a 2026 program list PDF that is an image the reader couldn't read. Seasons come from the older list (2019) and were checked against the 2026 soccer post."
  },
  {
   "site": "nnj",
   "town": "Secaucus",
   "county": "Hudson",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "kind": "own",
+  "run_by": "Secaucus Recreation Department",
+  "serves": [
+   "Secaucus"
+  ],
+  "serves_src": "https://secaucus.recdesk.com/Community/Program",
+  "sports": [
+   "soccer",
+   "basketball",
+   "cheerleading"
+  ],
+  "url": "https://secaucus.recdesk.com/Community/Program",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://secaucus.recdesk.com/Community/Program",
+   "https://www.secaucusrecreation.org/page/show/4656899-soccer",
+   "https://www.secaucusrecreation.org/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Secaucus Recreation sports pages",
+    "url": "https://www.secaucusrecreation.org/",
+    "what": "soccer, basketball and cheerleading details, some of it from 2019"
+   }
+  ],
+  "note": "RecDesk showed 14 recreation programs, 13 of them winter, but the details came up blank to the reader. The older sports site still explains each sport."
  },
  {
   "site": "nnj",
@@ -6393,21 +6595,37 @@
   "site": "nnj",
   "town": "Weehawken",
   "county": "Hudson",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "note": "",
-  "looked": [
-   "in progress"
-  ]
+  "kind": "own",
+  "run_by": "Weehawken Recreation Department",
+  "serves": [
+   "Weehawken"
+  ],
+  "serves_src": "https://weehawken-nj.us/recreation",
+  "sports": [
+   "baseball",
+   "T-ball",
+   "softball",
+   "basketball",
+   "soccer",
+   "tennis"
+  ],
+  "url": "https://weehawken.recdesk.com/Community/Program?category=3",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://weehawken-nj.us/recreation",
+   "https://weehawken-recreation-guide.pages.dev/spring2026final.pdf",
+   "https://weehawken.recdesk.com/Community/Program?category=3"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Weehawken recreation page",
+    "url": "https://weehawken-nj.us/recreation",
+    "what": "season brochures, fields and courts"
+   }
+  ],
+  "note": "Check the sports."
  },
  {
   "site": "nnj",
