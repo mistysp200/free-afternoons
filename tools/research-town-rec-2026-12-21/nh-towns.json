@@ -23,7 +23,7 @@
    "https://atkinson.recdesk.com/Community/Page?pageId=21112",
    "https://atkinson.recdesk.com/Community/Home"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Timberlane Youth Soccer League",
@@ -47,28 +47,40 @@
    }
   ],
   "looked": [],
-  "note": "The town department runs the Sun 'n Fun summer program but lists no youth sports of its own. Its League Info page is the link here. The Atkinson Youth Baseball Softball site showed only a 2016 notice, so it may be out of date."
+  "note": "The new listing is Timberlane Youth Soccer League. The town department runs the Sun 'n Fun summer program but lists no youth sports of its own. Its League Info page is the link here. The Atkinson Youth Baseball Softball site showed only a 2016 notice, so it may be out of date."
  },
  {
   "site": "nh",
   "town": "Auburn",
   "county": "Rockingham",
   "pop": 6210,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "auburnnh.us/node/2351"
+  "kind": "own",
+  "run_by": "Auburn Parks and Recreation",
+  "serves": [
+   "Auburn"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.auburnnh.gov/213/Parks-and-Recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.auburnnh.gov/213/Parks-and-Recreation",
+   "https://www.auburnnh.us/node/37631",
+   "https://sports.bluesombrero.com/Default.aspx?tabid=995403"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Auburn Soccer Club",
+    "url": "https://sports.bluesombrero.com/Default.aspx?tabid=995403",
+    "what": "K and grade 1 development soccer, and travel teams"
+   }
+  ],
+  "looked": [],
+  "note": "The town page says its activities range from youth sports to senior trips, and links to sign-up at auburnpr.activityreg.com, which showed the reader a blank app. The town also keeps a Community Recreation Organizations page that could not be read because of the page-reading limit; Auburn Little League is one to add from it. Tot soccer is known from a town page title. No listing written because no town program facts could be read."
  },
  {
   "site": "nh",
@@ -178,7 +190,8 @@
   "url_what": "program list and sign-up",
   "link_ok": "linked",
   "src": [
-   "https://www.timberlaneyouthsoccer.org/faq"
+   "https://www.timberlaneyouthsoccer.org/faq",
+   "https://www.timberlaneyouthsoccer.org/about"
   ],
   "listing": "new",
   "others": [
@@ -228,39 +241,41 @@
   "town": "Derry",
   "county": "Rockingham",
   "pop": 34691,
-  "kind": "league",
-  "run_by": "Derry Soccer Club and other groups listed by Derry Parks & Recreation",
+  "kind": "own",
+  "run_by": "Derry Parks and Recreation",
   "serves": [
    "Derry"
   ],
   "serves_src": null,
   "sports": [
-   "soccer",
-   "lacrosse",
-   "football",
-   "cheer",
-   "baseball",
-   "softball",
-   "running"
+   "basketball",
+   "judo",
+   "swimming"
   ],
-  "url": "https://www.derrynh.gov/388/Private-Sports-Groups-Organizations",
-  "url_what": "youth sports page",
-  "link_ok": "opened",
+  "url": "https://derrynh.myrec.com/info/activities/default.aspx?type=activities",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
   "src": [
-   "https://www.derrynh.gov/388/Private-Sports-Groups-Organizations",
+   "https://derrynh.myrec.com/info/activities/program_details.aspx?ProgramID=29901",
    "https://www.derrynh.gov/parks-recreation",
+   "https://www.derrynh.gov/388/Private-Sports-Groups-Organizations",
    "https://derrysoccerclub.ottosport.ai/recreation-hawks"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Derry Soccer Club, Hawks recreation",
     "url": "https://derrysoccerclub.ottosport.ai/recreation-hawks",
     "what": "recreational soccer from age 2 and a half"
+   },
+   {
+    "n": "Derry's list of private sports groups",
+    "url": "https://www.derrynh.gov/388/Private-Sports-Groups-Organizations",
+    "what": "baseball, softball, lacrosse, football, cheer and soccer"
    }
   ],
   "looked": [],
-  "note": "DERRY_NOTE"
+  "note": "The town runs basketball, judo and swim lessons. Soccer, baseball, softball, lacrosse and football are run by separate groups that the town lists on one page."
  },
  {
   "site": "nh",
@@ -284,12 +299,13 @@
   "link_ok": "opened",
   "src": [
    "https://www.eyaa.org/",
+   "https://dt5602vnjxv0c.cloudfront.net/portals/8245/docs/sponsorship/2026%20sponsor%20offerings.pdf",
    "https://www.eppingnh.gov/308/Recreation-Department"
   ],
   "listing": "new",
   "others": [],
   "looked": [],
-  "note": "EPPING_NOTE"
+  "note": "The copy of the home page we were given was from 2014, but the association's 2026 sponsor sheet shows it is active. The town department page names no youth sports."
  },
  {
   "site": "nh",
@@ -327,31 +343,34 @@
   "county": "Rockingham",
   "pop": 4958,
   "kind": "league",
-  "run_by": "Fremont Athletic Association",
+  "run_by": "Sanborn Community Basketball",
   "serves": [
+   "Kingston",
+   "Newton",
    "Fremont"
   ],
-  "serves_src": null,
+  "serves_src": "https://sanborncommunitybasketball.teamsnapsites.com/about-us/",
   "sports": [
-   "baseball"
+   "basketball"
   ],
-  "url": "https://fremont-athletic-association.sportngin.com/",
-  "url_what": "youth sports page",
-  "link_ok": "refused",
+  "url": "https://sanborncommunitybasketball.teamsnapsites.com",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
-   "https://www.fremont.nh.gov/node/1747",
-   "https://sanborncommunitybasketball.teamsnapsites.com"
+   "https://sanborncommunitybasketball.teamsnapsites.com",
+   "https://sanborncommunitybasketball.teamsnapsites.com/about-us/",
+   "https://www.fremont.nh.gov/node/1747"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
-    "n": "Sanborn Community Basketball",
-    "url": "https://sanborncommunitybasketball.teamsnapsites.com",
-    "what": "basketball for Kingston, Newton and Fremont, K to grade 8"
+    "n": "Fremont Athletic Association",
+    "url": "https://fremont-athletic-association.sportngin.com/",
+    "what": "baseball and other sports; site would not open for the reader"
    }
   ],
   "looked": [],
-  "note": "blocked: fremont-athletic-association.sportngin.com. The town lists the Athletic Association among its Fremont organizations. Baseball is known from the title of a page on the association's own site."
+  "note": "blocked: fremont-athletic-association.sportngin.com. The town lists the Athletic Association among its Fremont organizations, and it may well be the better main link once someone opens it. The new listing sits in Kingston."
  },
  {
   "site": "nh",
@@ -462,21 +481,28 @@
    "Newton",
    "Fremont"
   ],
-  "serves_src": "https://sanborncommunitybasketball.teamsnapsites.com",
+  "serves_src": "https://sanborncommunitybasketball.teamsnapsites.com/about-us/",
   "sports": [
    "basketball"
   ],
   "url": "https://sanborncommunitybasketball.teamsnapsites.com",
-  "url_what": "youth sports page",
+  "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
    "https://sanborncommunitybasketball.teamsnapsites.com",
+   "https://sanborncommunitybasketball.teamsnapsites.com/about-us/",
    "https://www.kingstonnh.gov/recreation"
   ],
-  "listing": null,
-  "others": [],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Sanborn Baseball Softball Association",
+    "url": "https://tshq.bluesombrero.com/Default.aspx?tabid=2533055",
+    "what": "baseball and softball; page last updated in 2019"
+   }
+  ],
   "looked": [],
-  "note": "KINGSTON_NOTE"
+  "note": "The town recreation page offers a summer camp and field use forms, but no youth sports. Two other baseball groups turn up in searches with Kingston in the name; which state they are in was not checked."
  },
  {
   "site": "nh",
@@ -570,21 +596,28 @@
    "Newton",
    "Fremont"
   ],
-  "serves_src": "https://sanborncommunitybasketball.teamsnapsites.com",
+  "serves_src": "https://sanborncommunitybasketball.teamsnapsites.com/about-us/",
   "sports": [
    "basketball"
   ],
   "url": "https://sanborncommunitybasketball.teamsnapsites.com",
-  "url_what": "youth sports page",
+  "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
    "https://sanborncommunitybasketball.teamsnapsites.com",
+   "https://sanborncommunitybasketball.teamsnapsites.com/about-us/",
    "https://leagues.bluesombrero.com/newtonbsa"
   ],
-  "listing": null,
-  "others": [],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Sanborn Baseball Softball Association",
+    "url": "https://tshq.bluesombrero.com/Default.aspx?tabid=2533055",
+    "what": "baseball and softball; page last updated in 2019"
+   }
+  ],
   "looked": [],
-  "note": "NEWTON_NOTE"
+  "note": "The new listing sits in Kingston. The older Newton baseball site has no news since 2020. The town recreation commission page could not be read because of the page-reading limit."
  },
  {
   "site": "nh",
@@ -626,34 +659,33 @@
   "town": "Northwood",
   "county": "Rockingham",
   "pop": 4757,
-  "kind": "own",
-  "run_by": "Northwood Recreation Department",
+  "kind": "league",
+  "run_by": "Northwood Youth Baseball",
   "serves": [
    "Northwood"
   ],
   "serves_src": null,
   "sports": [
-   "skiing",
-   "snowboarding",
-   "baseball"
+   "baseball",
+   "T-ball"
   ],
-  "url": "https://www.northwoodnh.org/entity/-25",
-  "url_what": "department page",
+  "url": "https://leagues.bluesombrero.com/northwoodyouthbaseball",
+  "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
-   "https://www.northwoodnh.org/entity/-25",
-   "https://leagues.bluesombrero.com/northwoodyouthbaseball"
+   "https://leagues.bluesombrero.com/northwoodyouthbaseball",
+   "https://www.northwoodnh.org/entity/-25"
   ],
   "listing": "new",
   "others": [
    {
-    "n": "Northwood Youth Baseball",
-    "url": "https://leagues.bluesombrero.com/northwoodyouthbaseball",
-    "what": "baseball and T-ball, ages 4 to 12"
+    "n": "Northwood Recreation Department",
+    "url": "https://www.northwoodnh.org/entity/-25",
+    "what": "Gunstock ski and snowboard program, ages 8 to 18"
    }
   ],
   "looked": [],
-  "note": "NORTHWOOD_NOTE"
+  "note": "The town department page showed a youth ski and snowboard program but no team sports, and the copy read looked a few years old. No official page for soccer or basketball was found."
  },
  {
   "site": "nh",
@@ -791,20 +823,27 @@
   "serves_src": null,
   "sports": [
    "basketball",
+   "soccer",
    "baseball",
-   "softball",
-   "soccer"
+   "softball"
   ],
-  "url": "https://www.raymondnh.gov/athletics",
+  "url": "https://raymondnh.gov/town_departments/recreation/athletics.php",
   "url_what": "youth sports page",
   "link_ok": "opened",
   "src": [
+   "https://raymondnh.gov/town_departments/recreation/athletics.php",
    "https://www.raymondnh.gov/athletics"
   ],
   "listing": "new",
-  "others": [],
+  "others": [
+   {
+    "n": "Raymond Soccer Club",
+    "url": "https://www.raymondsoccerclub.com/",
+    "what": "soccer from age 3"
+   }
+  ],
   "looked": [],
-  "note": "The department runs sports with three volunteer groups named on the page: Raymond Youth Basketball Association, Raymond Youth Athletic Association and Raymond Soccer Club. Sign-up for all is at raymondnh.recdesk.com."
+  "note": "The department runs sports with volunteer groups for basketball, soccer and baseball and softball. Sign-up for all is at raymondnh.recdesk.com. An older page, www.raymondnh.gov/athletics, shows fees from an earlier season."
  },
  {
   "site": "nh",
@@ -888,7 +927,7 @@
    }
   ],
   "looked": [],
-  "note": "The town also runs flag football, dodgeball and adaptive sports itself, with sign-up at salemnh.myrec.com. Baseball and lacrosse have only Facebook links on the town page."
+  "note": "The new listing is for the town's own recreation programs. The town runs flag football, dodgeball and adaptive sports itself, with sign-up at salemnh.myrec.com. Baseball and lacrosse have only Facebook links on the town page."
  },
  {
   "site": "nh",
@@ -1651,21 +1690,31 @@
   "town": "Hillsborough",
   "county": "Hillsborough",
   "pop": 5992,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Hillsborough NH recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Hillsboro Youth Athletic Association (HYAA)",
+  "serves": [
+   "Hillsborough"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.hyaanh.org/",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://hillsboroughnh.org/parks-and-recreation/"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Hillsborough Parks and Recreation",
+    "url": "https://hillsboro.recdesk.com/Community/Home",
+    "what": "recreation programs for all ages, with online sign-up"
+   }
+  ],
+  "looked": [],
+  "note": "The town's Parks and Recreation page links to HYAA and to its own sign-up site. blocked: www.hyaanh.org (robots), so no listing was written; soccer is known only from a page title there. The town sign-up site was not read because of the page-reading limit."
  },
  {
   "site": "nh",
@@ -1861,23 +1910,47 @@
   "town": "Merrimack",
   "county": "Hillsborough",
   "pop": 29325,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Merrimack NH recreation youth sports registration",
-   "https://merrimack.recdesk.com/community (found in search, not read, fetch limit)",
-   "https://www.MerrimackNH.gov/community-links/links/merrimack-youth-association-mya (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Merrimack Youth Association (MYA)",
+  "serves": [
+   "Merrimack"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "basketball",
+   "football",
+   "cheerleading",
+   "golf",
+   "lacrosse",
+   "soccer",
+   "softball",
+   "wrestling"
+  ],
+  "url": "https://merrimackyouthassociation.com/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://merrimackyouthassociation.com/",
+   "https://myasoccer.org/recreation-program",
+   "https://merrimackyouthbaseball.sportngin.com/",
+   "https://merrimack.recdesk.com/community"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Merrimack Parks & Recreation",
+    "url": "https://merrimack.recdesk.com/Community/Program",
+    "what": "day camps, toddler and vacation programs"
+   },
+   {
+    "n": "Merrimack Youth Baseball",
+    "url": "https://www.myabaseball.com/our-programs",
+    "what": "baseball, ages 3 to 16"
+   }
+  ],
+  "looked": [],
+  "note": "The town's own department runs camps and general youth programs; no team sports were listed there. The town website keeps a link page for MYA, which did not open for the reader."
  },
  {
   "site": "nh",
@@ -2056,23 +2129,26 @@
   "town": "New Ipswich",
   "county": "Hillsborough",
   "pop": 5385,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.newipswichnh.gov/node/34",
-   "https://www.newipswichnh.gov/pages/departments",
-   "https://nird.recdesk.com/Community/Home (not opened)"
+  "kind": "own",
+  "run_by": "New Ipswich Parks and Recreation",
+  "serves": [
+   "New Ipswich"
   ],
-  "note": "in progress"
+  "serves_src": "https://nird.recdesk.com/Community/Program",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://nird.recdesk.com/Community/Program",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://nird.recdesk.com/Community/Program",
+   "https://www.newipswichnh.gov/pages/departments",
+   "https://www.newipswichnh.gov/uploads/2025_town_report.pdf"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "The list shows 4 youth and 4 basketball programs, but the names load by script and could not be read. Basketball is also a line in the 2026 town budget. No soccer, baseball or softball provider was found on an official page."
  },
  {
   "site": "nh",
@@ -2146,16 +2222,22 @@
    "Weare"
   ],
   "serves_src": "http://www.weareathleticclub.com",
-  "sports": [],
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
   "url": "http://www.weareathleticclub.com",
   "url_what": "department page",
   "link_ok": "opened",
   "src": [
    "http://www.weareathleticclub.com",
    "https://www.wearenh.gov/organizations",
-   "https://www.wearenh.gov/parks-recreation-commission"
+   "https://www.wearenh.gov/parks-recreation-commission",
+   "https://www.sportsengine.com/org/weare-athletic-club/program/weare-athletic-club-winter-basketball-23-24",
+   "https://www.sportsengine.com/org/weare-athletic-club/program/weare-athletic-club-2023-fall-soccer",
+   "https://challengersports.com/camps/weare-athletic-club-fall-tinytykes-2026-weare-nh/"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "John Stark Generals Youth Football & Cheerleading",
@@ -2163,7 +2245,7 @@
     "what": "football and cheer"
    }
   ],
-  "note": "The club organizes recreational sports for Weare kids in pre-K to grade 8, but the pages read name no sports. The town commission looks after fields and parks and names no youth sports."
+  "note": "The club organizes recreational sports for Weare kids in pre-K to grade 8. Its old sign-up pages also name baseball, softball, t-ball, lacrosse and cheer (titles seen in search, not opened). It has moved to a new sign-up site, linked from its home page. The town commission looks after fields and parks and names no youth sports."
  },
  {
   "site": "nh",
@@ -2540,10 +2622,23 @@
   "url_what": "youth sports page",
   "link_ok": "opened",
   "src": [
-   "https://mail.plainfieldnh.org/reccomm.htm"
+   "https://mail.plainfieldnh.org/reccomm.htm",
+   "https://mail.plainfieldnh.org/recreation.htm",
+   "https://plainfieldsdnh.sites.thrillshare.com/o/psd/page/athletics"
   ],
   "listing": "new",
-  "others": [],
+  "others": [
+   {
+    "n": "Twin Valley Hockey Association",
+    "url": "http://www.twinvalleyfyers.com",
+    "what": "youth ice hockey"
+   },
+   {
+    "n": "Plainfield School athletics",
+    "url": "https://plainfieldsdnh.sites.thrillshare.com/o/psd/page/athletics",
+    "what": "school soccer, basketball, track and baseball, grades 5 to 8"
+   }
+  ],
   "note": "blocked: plainfieldnh.gov (its rules bar automated readers). The page that opened is the older town site, with 2021-22 sign-up forms. Someone should look at the newer page by hand: https://www.plainfieldnh.org/pview.aspx?id=55865&catid=890"
  },
  {
@@ -2695,7 +2790,8 @@
   "link_ok": "opened",
   "src": [
    "https://www.chichesteryouth.com/",
-   "https://dt5602vnjxv0c.cloudfront.net/portals/8056/docs/2026 meeting minutes/2026 january cya meeting minutes .pdf"
+   "https://dt5602vnjxv0c.cloudfront.net/portals/8056/docs/2026 meeting minutes/2026 january cya meeting minutes .pdf",
+   "https://www.chichesteryouth.com/Default.aspx?tabid=847833"
   ],
   "listing": "new",
   "others": [],
@@ -2867,23 +2963,35 @@
   ],
   "serves_src": "https://www.hyaasportsnh.org/",
   "sports": [
-   "football",
+   "basketball",
    "softball",
    "baseball",
    "t-ball",
-   "track",
-   "basketball"
+   "football",
+   "track"
   ],
   "url": "https://www.hyaasportsnh.org/",
   "url_what": "youth sports page",
   "link_ok": "opened",
   "src": [
    "https://www.hyaasportsnh.org/",
-   "https://www.hooksett.gov/community/civic_groups.php"
+   "https://www.hooksett.gov/community/civic_groups.php",
+   "https://clubs.bluesombrero.com/hyaabasketball"
   ],
   "listing": "new",
-  "others": [],
-  "note": "Easy to mix up: hyaa.org is in New Jersey and hyaa.sportngin.com is in Minnesota."
+  "others": [
+   {
+    "n": "Hooksett Basketball (HYAA)",
+    "url": "https://clubs.bluesombrero.com/hyaabasketball",
+    "what": "basketball, pre-K and up"
+   },
+   {
+    "n": "Hooksett Girls Softball League",
+    "url": "https://clubs.bluesombrero.com/hooksettsoftball",
+    "what": "softball, ages 5 to 16"
+   }
+  ],
+  "note": "Easy to mix up: hyaa.org is in New Jersey and hyaa.sportngin.com is in Minnesota. Baseball, football and track are read from the names of the fields on the association page, so they need a check."
  },
  {
   "site": "nh",
@@ -2954,11 +3062,18 @@
   "link_ok": "opened",
   "src": [
    "https://www.loudonnh.org/1369/Loudon-Sports-Association-LSA",
-   "https://www.loudonnh.org/1365/Get-Involved"
+   "https://www.loudonnh.org/1365/Get-Involved",
+   "https://www.loudonnh.org/1213/Recreation-Committee"
   ],
   "listing": null,
-  "others": [],
-  "note": "The town page describes the association but names no sports."
+  "others": [
+   {
+    "n": "Loudon Youth Athletic Association",
+    "url": "https://tshq.bluesombrero.com/lyaanh",
+    "what": "league site found in search, not opened"
+   }
+  ],
+  "note": "The town page says the association gives kids a place to play and learn teamwork, but names no sports or sign-up. A separate league site, tshq.bluesombrero.com/lyaanh, would not load for the reader (limit on the reading service, not the site); check it by hand, then write a listing. The town itself offers swim lessons and tennis."
  },
  {
   "site": "nh",
@@ -3209,7 +3324,8 @@
   "link_ok": "opened",
   "src": [
    "https://gilfordrec.com/programs_overview",
-   "https://www.gilfordrec.com/events/programs"
+   "https://www.gilfordrec.com/events/programs",
+   "https://gilfordrec.com/"
   ],
   "listing": "new",
   "others": [],
@@ -3272,9 +3388,10 @@
   "src": [
    "https://laconianh.gov/259/Sports-Leagues",
    "https://laconianh.gov/262/Youth-Programs",
-   "https://laconianh.gov/206/Parks-Recreation"
+   "https://laconianh.gov/206/Parks-Recreation",
+   "https://laybl.org/"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Laconia Little League",
@@ -3294,10 +3411,10 @@
    {
     "n": "Lou Athanas Youth Basketball League",
     "url": "https://laybl.org",
-    "what": "basketball"
+    "what": "basketball, kindergarten through grade 12, Laconia residents only"
    }
   ],
-  "note": "The city says \"All sports leagues in Laconia are run by Non-Profit Organizations throughout the city.\" The city itself runs weekday open gyms for tiny tykes through high school. The page also lists Lakes Region Girls Softball (lakesregiongirlssoftball.com) and Laconia Lacrosse Club (laclax.uslaxteams.com). League sites were not opened."
+  "note": "The city says \"All sports leagues in Laconia are run by Non-Profit Organizations throughout the city.\" The city itself runs weekday open gyms for tiny tykes through high school. The page also lists Lakes Region Girls Softball (lakesregiongirlssoftball.com) and Laconia Lacrosse Club (laclax.uslaxteams.com). The basketball league is the one listed, since its page is current; the Little League page copy that opened was from 2015."
  },
  {
   "site": "nh",

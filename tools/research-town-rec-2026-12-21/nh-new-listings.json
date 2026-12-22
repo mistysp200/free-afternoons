@@ -449,7 +449,7 @@
   "f": "sched",
   "pk": "55 Recreation Road, Rye. We've checked but nowhere official lists this information.",
   "ed": "Winter basketball starts in kindergarten, with travel teams from grade 3. There is also a ski and ride program, and summer camps in softball, baseball, basketball, beach volleyball and soccer.",
-  "tip": "Deadlines come early: sign-up for winter basketball closed on November 6. Grades 1 and 2 basketball is for Rye and New Castle residents only, but the summer camps are open to everyone.",
+  "tip": "Deadlines come early: winter basketball sign-up was due by November 6, 2026, with a late fee after that. Grades 1 and 2 basketball is for Rye and New Castle residents only, but the summer camps are open to everyone.",
   "ag": "kindergarten to grade 6 for winter basketball",
   "xc": "sport",
   "web": "www.ryenh.gov/420/Youth-Programs",
@@ -560,7 +560,7 @@
   "m": "all",
   "s": "both",
   "f": "sched verify",
-  "pk": "237A Atlantic Avenue, North Hampton. We've checked but nowhere official lists this information.",
+  "pk": "The town page gives no field address, only the town office at 237A Atlantic Avenue. We've checked but nowhere official lists this information.",
   "ed": "This volunteer group runs soccer, basketball, T-ball and baseball for North Hampton kids.",
   "tip": "The town page links to the association's own site, where you register. The town's recreation department handles before and after school care instead.",
   "xc": "sport",
@@ -574,42 +574,6 @@
    "North Hampton"
   ],
   "_note": "Address is the town office printed on the page, not a field. The association site did not answer."
- },
- {
-  "n": "Raymond Recreation Department (youth programs)",
-  "t": "Raymond",
-  "ll": null,
-  "addr": "RAYMOND_ADDR",
-  "_approx": true,
-  "ty": "lesson",
-  "tp": [
-   "pe"
-  ],
-  "cs": [
-   "phys"
-  ],
-  "kc": null,
-  "ac": null,
-  "ct": "Basketball $55 for K to grade 2, $80 for grades 3 and 4, $110 for grades 5 to 8. Indoor soccer $60.",
-  "hs": "Indoor soccer on Sunday afternoons in January and February. Baseball and softball sign-up runs until March 10.",
-  "h": null,
-  "m": "all",
-  "s": "both",
-  "f": "sched",
-  "pk": "RAYMOND_ADDR. We've checked but nowhere official lists this information.",
-  "ed": "Basketball runs from kindergarten to grade 8. Baseball starts with tee ball at age 4, softball is for girls 6 to 16, and indoor soccer for ages 4 to 12 is played in the middle school gym.",
-  "tip": "Sign up for all of them at raymondnh.recdesk.com. For indoor soccer, bring shin guards and non-marking sneakers; cleats and turf shoes are not allowed.",
-  "ag": "4 to 16, depending on the sport",
-  "xc": "sport",
-  "web": "www.raymondnh.gov/athletics",
-  "src": [
-   "https://www.raymondnh.gov/athletics"
-  ],
-  "checked": "2026-12-22",
-  "_serves": [
-   "Raymond"
-  ],
-  "_note": "Soccer dates on the page match an earlier year (January 7 to February 11), so dates and fees may have changed. Run with three volunteer groups."
  },
  {
   "n": "Greater Hampstead Civic Club (youth sports)",
@@ -632,7 +596,7 @@
   "m": "all",
   "s": "both",
   "f": "sched",
-  "pk": "Memorial Gym, Hampstead. We've checked but nowhere official lists this information.",
+  "pk": "Memorial Gym and the Depot Road fields, Hampstead. We've checked but nowhere official lists this information.",
   "ed": "Basketball starts with Biddy Ball in grade 1 and runs through high school. Fall soccer starts at age 4, with most games at the Depot Road fields. There are youth golf lessons, and a Junior Olympics each September.",
   "tip": "Basketball is for Hampstead residents, though high school boys from nearby towns may play too. Full scholarships are there for the asking, with no application.",
   "ag": "4 through high school for soccer; 6 to 18 for basketball",
@@ -669,7 +633,7 @@
   "m": "all",
   "s": "both",
   "f": "sched verify",
-  "pk": "Moore Park, High Street, Candia. We've checked but nowhere official lists this information.",
+  "pk": "The club site gives no field address. Moore Park, next to the town hall on High Street, is the town's athletic field. We've checked but nowhere official lists this information.",
   "ed": "This volunteer club runs soccer, basketball, baseball and softball for Candia kids. In winter there is a learn to ski and ride program at Pats Peak, with a bus.",
   "tip": "Look for the sign-up form for each sport on the club's site. The 2027 ski bus form is there now.",
   "xc": "sport",
@@ -687,9 +651,9 @@
  },
  {
   "n": "Timberlane Youth Soccer League",
-  "t": "Plaistow",
+  "t": "Hampstead",
   "ll": null,
-  "addr": "TYSL_ADDR",
+  "addr": "PO Box 3274, East Hampstead, NH 03826",
   "_approx": true,
   "ty": "game",
   "tp": [
@@ -706,14 +670,15 @@
   "m": "all",
   "s": "both",
   "f": "sched verify",
-  "pk": "TYSL_ADDR. We've checked but nowhere official lists this information.",
+  "pk": "Fields vary. See the Fields page on the league's site.",
   "ed": "Co-ed rec soccer for teams from U4 to U19, with games on Saturdays for every age group.",
   "tip": "The league mainly serves the Timberlane towns, but kids from neighboring towns may play too. Coaches get in touch about two weeks before the season starts.",
   "ag": "U4 to U19",
   "xc": "sport",
   "web": "timberlaneyouthsoccer.org/register/",
   "src": [
-   "https://www.timberlaneyouthsoccer.org/faq"
+   "https://www.timberlaneyouthsoccer.org/faq",
+   "https://www.timberlaneyouthsoccer.org/about"
   ],
   "checked": "2026-12-22",
   "_serves": [
@@ -722,7 +687,229 @@
    "Sandown",
    "Atkinson"
   ],
-  "_note": "Home town not confirmed."
+  "_note": "Placed in Hampstead only because the league's mailing address is in East Hampstead. The pin needs a real field: www.timberlaneyouthsoccer.org/season-info/fields could not be read because of the page-reading limit."
+ },
+ {
+  "n": "Raymond Recreation Department (youth programs)",
+  "t": "Raymond",
+  "ll": null,
+  "addr": "4 Epping Street, Raymond, NH 03077",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Soccer late August to October, with indoor soccer in January and February. Basketball November to February.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "4 Epping Street, Raymond (town hall mailing address). We've checked but nowhere official lists this information.",
+  "ed": "Basketball runs from kindergarten to grade 8, with Saturday sessions for the youngest and league games for grades 5 to 8. Soccer starts at age 3 with a parent, and tee ball and softball start at 4.",
+  "tip": "Sign up for all of them at raymondnh.recdesk.com. Soccer sign-up opens in May and basketball in early September. A late basketball sign-up costs $10 more, if there is room.",
+  "ag": "3 and up for soccer; K to grade 8 for basketball; 4 to 16 for baseball and softball",
+  "xc": "sport",
+  "web": "raymondnh.gov/town_departments/recreation/athletics.php",
+  "src": [
+   "https://raymondnh.gov/town_departments/recreation/athletics.php"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Raymond"
+  ],
+  "_note": "Pin is the town hall; no recreation office address is printed on the page."
+ },
+ {
+  "n": "Sanborn Community Basketball",
+  "t": "Kingston",
+  "ll": null,
+  "addr": "Kingston, NH 03848",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Dates are not given on the pages we read. Check the site.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "The league site gives no gym address. We've checked but nowhere official lists this information.",
+  "ed": "Community basketball for kids in Kingston, Newton and Fremont. It starts with co-ed play for kindergarten to grade 2, then boys and girls teams from grade 3.",
+  "tip": "Use the Register button on the site.",
+  "ag": "kindergarten to grade 8",
+  "xc": "sport",
+  "web": "sanborncommunitybasketball.teamsnapsites.com",
+  "src": [
+   "https://sanborncommunitybasketball.teamsnapsites.com",
+   "https://sanborncommunitybasketball.teamsnapsites.com/about-us/"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Kingston",
+   "Newton",
+   "Fremont"
+  ],
+  "_note": "No gym or office address on the pages read, so there is only a town to pin. Needs a gym address before it goes on the map. Home page last changed November 2025. Girls teams are listed to grade 6 and boys to grade 8."
+ },
+ {
+  "n": "Northwood Youth Baseball",
+  "t": "Northwood",
+  "ll": null,
+  "addr": "Northwood Elementary School, Northwood, NH 03261",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Season dates are not given on the page. Check the site.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "Northwood Elementary School, Northwood. We've checked but nowhere official lists this information.",
+  "ed": "Hometown baseball for ages 4 to 12, starting with T-ball for the youngest. The field is at Northwood Elementary School.",
+  "tip": "Register on the league's site when sign-up opens.",
+  "ag": "4 to 12",
+  "xc": "sport",
+  "web": "leagues.bluesombrero.com/northwoodyouthbaseball",
+  "src": [
+   "https://leagues.bluesombrero.com/northwoodyouthbaseball"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Northwood"
+  ],
+  "_note": "The page said 2026 registration opens soon. No street address for the field."
+ },
+ {
+  "n": "Derry Parks and Recreation (youth programs)",
+  "t": "Derry",
+  "ll": null,
+  "addr": "31 West Broadway, Derry, NH 03038",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "2027 winter basketball $50 for residents, $65 for non-residents.",
+  "hs": "Winter basketball on Saturdays, January 9 to March 20, 2027. Judo all year. Swim lessons in July and August.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "31 West Broadway, Derry. We've checked but nowhere official lists this information.",
+  "ed": "Winter basketball is played on Saturdays in school gyms, with groups from preschool to grade 8. The town also runs judo all year and summer swim lessons.",
+  "tip": "Most sign-ups are online, but PeeWee basketball and swim lessons are not. For swim lessons, sign up at the office and come to an assessment before the session starts.",
+  "ag": "3 to 14 for basketball",
+  "xc": "sport",
+  "web": "derrynh.myrec.com/info/activities/default.aspx?type=activities",
+  "src": [
+   "https://derrynh.myrec.com/info/activities/program_details.aspx?ProgramID=29901",
+   "https://www.derrynh.gov/parks-recreation"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Derry"
+  ],
+  "_note": "Pin is the recreation office. Games are at various school gyms."
+ },
+ {
+  "n": "Epping Youth Athletic Association",
+  "t": "Epping",
+  "ll": null,
+  "addr": "Mary Blair Field, Epping, NH 03042",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Soccer in fall, basketball in winter, baseball and softball in spring.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "Mary Blair Field, Epping. We've checked but nowhere official lists this information.",
+  "ed": "This volunteer group runs soccer, basketball, baseball and softball for Epping kids. Baseball opening day is held at Mary Blair Field.",
+  "tip": "Check the association's site ahead of each season for sign-up dates.",
+  "ag": "6 to 12, with basketball through grade 8",
+  "xc": "sport",
+  "web": "www.eyaa.org",
+  "src": [
+   "https://dt5602vnjxv0c.cloudfront.net/portals/8245/docs/sponsorship/2026%20sponsor%20offerings.pdf",
+   "https://www.eyaa.org/"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Epping"
+  ],
+  "_note": "Facts come from the association's 2026 sponsor sheet. No street address for the field was printed."
+ },
+ {
+  "n": "Salem Community Services (youth recreation programs)",
+  "t": "Salem",
+  "ll": null,
+  "addr": "33 Geremonty Drive, Salem, NH 03079",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Winter flag football was $80 for residents and $85 for non-residents in 2025. Check the website for current fees.",
+  "hs": "Winter flag football ran February to mid March in 2025. See each program for its dates.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "33 Geremonty Drive, Salem. We've checked but nowhere official lists this information.",
+  "ed": "The town runs indoor winter flag football for ages 8 to 15 in a school gym, along with dodgeball and adaptive sports.",
+  "tip": "Soccer, basketball, baseball, softball, lacrosse and football are run by separate leagues. The town lists them on its Recreation Groups & Organizations page.",
+  "xc": "sport",
+  "web": "salemnh.myrec.com/info/activities/default.aspx?type=activities",
+  "src": [
+   "https://salemnh.myrec.com/info/activities/default.aspx?type=activities",
+   "https://salemnh.myrec.com/info/activities/program_details.aspx?ProgramID=29874",
+   "https://salemnh.gov/442/Recreation-Groups-Organizations"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Salem"
+  ],
+  "_note": "Pin is the town hall. The flag football page read was for 2025."
  },
  {
   "n": "Strafford Recreational Sports (youth programs)",
@@ -1322,6 +1509,44 @@
   "_note": "Soccer facts are from fall 2024 and basketball from 2018-19, both stored copies, so check before publishing. The address is the one on the club's home page for its haunted house. Basketball was played at Henry Wilson Memorial School."
  },
  {
+  "n": "Merrimack Youth Association (MYA)",
+  "t": "Merrimack",
+  "ll": null,
+  "addr": "Merrimack, NH 03054",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Recreational soccer from September to early November. Each sport sets its own season.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "Merrimack. We've checked but nowhere official lists this information.",
+  "ed": "One volunteer association runs baseball, softball, basketball, football and cheer, lacrosse, soccer, wrestling and golf. Baseball starts with T-ball at ages 3 and 4, and recreational soccer runs from U4 to U18.",
+  "tip": "Kids join because they want to play, not on ability. Each sport has its own page and sign-up, so start at the MYA home page and pick one.",
+  "ag": "kindergarten through high school, with younger T-ball and soccer groups",
+  "xc": "sport",
+  "web": "merrimackyouthassociation.com",
+  "src": [
+   "https://merrimackyouthassociation.com/",
+   "https://myasoccer.org/recreation-program",
+   "https://merrimackyouthbaseball.sportngin.com/"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Merrimack"
+  ],
+  "_note": "No street address is given for the MYA Building, so the pin needs a town field. The youngest soccer groups played at Reeds Ferry Elementary School in 2024, the season shown on the soccer page."
+ },
+ {
   "n": "Pelham Parks & Recreation (youth programs)",
   "t": "Pelham",
   "ll": null,
@@ -1659,7 +1884,7 @@
   "n": "Plainfield Recreation Department (youth programs)",
   "t": "Plainfield",
   "ll": null,
-  "addr": "Meriden, Plainfield, NH",
+  "addr": "110 Main Street, Plainfield, NH 03781",
   "_approx": true,
   "ty": "game",
   "tp": [
@@ -1676,20 +1901,21 @@
   "m": "all",
   "s": "both",
   "f": "sched verify",
-  "pk": "Fields around Plainfield. We've checked but nowhere official lists this information.",
+  "pk": "110 Main Street, Plainfield (town office). Games are on fields around town. We've checked but nowhere official lists this information.",
   "ed": "Kids from kindergarten to grade 4 can play a sport in every season: soccer, basketball, t-ball, and baseball or softball once they reach grade 3. There is a fishing derby in late spring too.",
   "tip": "Games are on fields around town. Check with the town for current sign-up forms, since the page we read is an older one.",
   "ag": "kindergarten through grade 4",
   "xc": "sport",
   "web": "mail.plainfieldnh.org/reccomm.htm",
   "src": [
-   "https://mail.plainfieldnh.org/reccomm.htm"
+   "https://mail.plainfieldnh.org/reccomm.htm",
+   "https://mail.plainfieldnh.org/recreation.htm"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Plainfield"
   ],
-  "_note": "Sullivan County. Newest forms on the page are 2021-22. No street address on it, so the pin needs one (town office). The newer town site bars automated readers."
+  "_note": "Sullivan County. Newest forms on the page are 2021-22. The newer town site bars automated readers. Pin is the town office; the address comes from the heading of a town document seen in search, so check it."
  },
  {
   "n": "Sanbornton Recreation Department (youth programs)",
@@ -1750,19 +1976,21 @@
   "s": "both",
   "f": "sched verify",
   "pk": "35 Main Street, Hooksett (association address). We've checked but nowhere official lists this information.",
-  "ed": "Volunteers run youth sports for Hooksett kids, from tee ball and softball to football and track. Many games are at Donati Field and Cawley Middle School.",
-  "tip": "Sign-up is through the association, not the town. The field pages on its site show which fields are open.",
+  "ed": "Volunteers run youth sports for Hooksett kids. Basketball starts with a pre-K and kindergarten group in the school gyms, and tee ball and softball are played at Donati Field.",
+  "tip": "Sign-up is through the association, not the town. Basketball and girls softball (ages 5 to 16) each have their own site.",
   "xc": "sport",
   "web": "www.hyaasportsnh.org",
   "src": [
    "https://www.hyaasportsnh.org/",
+   "https://clubs.bluesombrero.com/hyaabasketball",
+   "https://clubs.bluesombrero.com/hooksettsoftball",
    "https://www.hooksett.gov/community/civic_groups.php"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Hooksett"
   ],
-  "_note": "Merrimack County. The latest date on the copy read was October 2024. Ages, fees and seasons were not on it. Pin is the association address (town hall)."
+  "_note": "Merrimack County. Fees and seasons were not on the copies read; the main page copy ends in October 2024. Pin is the association address, 35 Main Street (town hall, beside Donati Field)."
  },
  {
   "n": "Henniker Youth Athletics",
@@ -1804,7 +2032,7 @@
   "n": "Epsom Youth Athletic Association",
   "t": "Epsom",
   "ll": null,
-  "addr": "Epsom Central School, Epsom, NH 03234",
+  "addr": "282 Black Hall Road, Epsom, NH 03234",
   "_approx": true,
   "ty": "game",
   "tp": [
@@ -1821,7 +2049,7 @@
   "m": "all",
   "s": "both",
   "f": "sched verify",
-  "pk": "Epsom Central School, Epsom. We've checked but nowhere official lists this information.",
+  "pk": "282 Black Hall Road, Epsom (Epsom Central School). We've checked but nowhere official lists this information.",
   "ed": "Volunteers run soccer, basketball, softball, baseball and tee ball for Epsom kids. In fall, soccer groups go from pre-K up through grades 5 and 6.",
   "tip": "Watch the address: the Epsom site is on bluesombrero.com, and eyaa.org belongs to Epping. Ask about baseball, which took a break in 2025.",
   "ag": "pre-K through grade 8",
@@ -1829,19 +2057,20 @@
   "web": "sports.bluesombrero.com/eyaa/",
   "src": [
    "https://sports.bluesombrero.com/eyaa/",
-   "https://dt5602vnjxv0c.cloudfront.net/portals/5746/docs/2025/09.17.25 eyaa meeting minutes.pdf"
+   "https://dt5602vnjxv0c.cloudfront.net/portals/5746/docs/2025/09.17.25 eyaa meeting minutes.pdf",
+   "https://ecs.sau53.org/en-US/about-us-81f5337d"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Epsom"
   ],
-  "_note": "Merrimack County. Seasons come from the September 2025 minutes. No street address for the fields on the pages read."
+  "_note": "Merrimack County. Seasons come from the September 2025 minutes. Pin is Epsom Central School, which other league sites list as an Epsom playing field."
  },
  {
   "n": "Chichester Youth Association",
   "t": "Chichester",
   "ll": null,
-  "addr": "Chichester, NH 03258",
+  "addr": "Carpenter Park, Bear Hill Road, Chichester, NH 03258",
   "_approx": true,
   "ty": "game",
   "tp": [
@@ -1858,21 +2087,22 @@
   "m": "all",
   "s": "both",
   "f": "sched",
-  "pk": "Chichester. We've checked but nowhere official lists this information.",
+  "pk": "Carpenter Park, Bear Hill Road, Chichester. We've checked but nowhere official lists this information.",
   "ed": "Volunteers run baseball, softball and t-ball in spring and soccer in fall. Baseball and softball are for ages 7 to 12, with t-ball for younger kids.",
-  "tip": "Spring sign-up closes on March 15. Use the Register link on the association website.",
+  "tip": "Spring sign-up closes on March 15. The home fields are at Carpenter Park, on the right after you turn onto Bear Hill Road from Route 28.",
   "ag": "kindergarten through grade 6 for soccer, ages 7 to 12 for baseball and softball",
   "xc": "sport",
   "web": "www.chichesteryouth.com",
   "src": [
    "https://www.chichesteryouth.com/",
-   "https://dt5602vnjxv0c.cloudfront.net/portals/8056/docs/2026 meeting minutes/2026 january cya meeting minutes .pdf"
+   "https://dt5602vnjxv0c.cloudfront.net/portals/8056/docs/2026 meeting minutes/2026 january cya meeting minutes .pdf",
+   "https://www.chichesteryouth.com/Default.aspx?tabid=847833"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Chichester"
   ],
-  "_note": "Merrimack County. No field address on the pages read. \"Younger kids\" for t-ball is our reading, no age is given."
+  "_note": "Merrimack County. No street number is given for the park. \"Younger kids\" for t-ball is our reading, no age is given."
  },
  {
   "n": "Pittsfield Youth Athletic Association and Youth Baseball Association",
@@ -1916,7 +2146,7 @@
   "n": "Gilford Parks and Recreation Department (youth programs)",
   "t": "Gilford",
   "ll": null,
-  "addr": "Gilford, NH 03249",
+  "addr": "47 Cherry Valley Road, Gilford, NH 03249",
   "_approx": true,
   "ty": "lesson",
   "tp": [
@@ -1928,24 +2158,139 @@
   "kc": null,
   "ac": null,
   "ct": "Check the website for current fees.",
-  "hs": "Check the website for season dates.",
+  "hs": "Soccer and basketball in fall and winter. Learn-to-ski evenings in January. Track and field, golf, tennis and swim lessons in spring and summer.",
   "h": null,
   "m": "all",
   "s": "both",
   "f": "sched verify",
-  "pk": "Gilford. We've checked but nowhere official lists this information.",
-  "ed": "Kids can play soccer and basketball or try skiing at Gunstock, track and field, tennis, swimming and golf. There is a soccer group just for preschoolers.",
-  "tip": "The programs overview page describes each one. Sign-up dates are on the department website.",
+  "pk": "47 Cherry Valley Road, Gilford (recreation office). We've checked but nowhere official lists this information.",
+  "ed": "Kids can play soccer and basketball, learn to ski at Gunstock or cross-country ski at Bolduc Park. Warm months bring track and field, golf, tennis and swim lessons, and there is a soccer group just for preschoolers.",
+  "tip": "In past seasons youth basketball was for grades 1 to 6 and the ski lessons for grades 3 to 8. Check the department website for current sign-up.",
   "xc": "sport",
   "web": "gilfordrec.com/programs_overview",
   "src": [
-   "https://gilfordrec.com/programs_overview"
+   "https://gilfordrec.com/programs_overview",
+   "https://gilfordrec.com/"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Gilford"
   ],
-  "_note": "Belknap County. Office address still to be added."
+  "_note": "Belknap County. The copies read show 2022 to 2024 programs, so grades and months need a check."
+ },
+ {
+  "n": "Weare Athletic Club",
+  "t": "Weare",
+  "ll": null,
+  "addr": "Purington Memorial Field, Salmen Road, Weare, NH 03281",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "TinyTykes soccer $95 for six weeks (fall 2026). Check the website for other fees.",
+  "hs": "Soccer August to October. Basketball November to early March, with pre-K and kindergarten starting in January.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "Purington Memorial Field, Salmen Road, Weare. Park in the lot and walk to the field.",
+  "ed": "Volunteers run recreational sports for Weare kids, with co-ed soccer in fall and basketball in winter. The youngest, ages 2 to 5, can start with TinyTykes soccer.",
+  "tip": "The club has a new sign-up site, so make a fresh account through the link on its home page. In past years basketball sign-up closed around the start of October.",
+  "ag": "pre-K through grade 8",
+  "xc": "sport",
+  "web": "www.weareathleticclub.com",
+  "src": [
+   "http://www.weareathleticclub.com",
+   "https://www.wearenh.gov/organizations",
+   "https://www.sportsengine.com/org/weare-athletic-club/program/weare-athletic-club-winter-basketball-23-24",
+   "https://www.sportsengine.com/org/weare-athletic-club/program/weare-athletic-club-2023-fall-soccer",
+   "https://challengersports.com/camps/weare-athletic-club-fall-tinytykes-2026-weare-nh/"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Weare"
+  ],
+  "_note": "Hillsborough County. League seasons come from 2023-24 sign-up pages; TinyTykes is current (run with Challenger Sports). Its page spells the field Purlington, the town spells it Purington."
+ },
+ {
+  "n": "New Ipswich Parks and Recreation (youth programs)",
+  "t": "New Ipswich",
+  "ll": null,
+  "addr": "500 Turnpike Road, New Ipswich, NH 03071",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Basketball in winter. Pool in summer.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "500 Turnpike Road, New Ipswich (middle school gym). We've checked but nowhere official lists this information.",
+  "ed": "The town runs youth basketball in winter, and there is a town pool and a summer program once school is out.",
+  "tip": "Sign up through the online program list, where you can filter for youth or basketball.",
+  "xc": "sport",
+  "web": "nird.recdesk.com/Community/Program",
+  "src": [
+   "https://nird.recdesk.com/Community/Program",
+   "https://nird.recdesk.com/Community/Facility/Detail?facilityId=14",
+   "https://www.newipswichnh.gov/uploads/2025_town_report.pdf"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "New Ipswich"
+  ],
+  "_note": "Hillsborough County. Grades, dates and fees could not be read. Winter and summer are our reading of the November program list and the budget lines. Pin is the middle school gym on the department facility list; that basketball is played there is likely, not stated."
+ },
+ {
+  "n": "Lou Athanas Youth Basketball League",
+  "t": "Laconia",
+  "ll": null,
+  "addr": "306 Union Avenue, Laconia, NH 03246",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Check the website for this season.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "306 Union Avenue, Laconia (Laconia Community Center). We've checked but nowhere official lists this information.",
+  "ed": "Laconia kids play in co-ed groups when they are small, then on girls and boys teams from around grade 5. A co-ed high school group keeps it going through grade 12.",
+  "tip": "The league is for Laconia residents only. When sign-up is closed, you can ask on the website to be told when it opens.",
+  "ag": "kindergarten through grade 12",
+  "xc": "sport",
+  "web": "laybl.org",
+  "src": [
+   "https://laybl.org/",
+   "https://laconianh.gov/259/Sports-Leagues"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Laconia"
+  ],
+  "_note": "Belknap County. No season dates or fees on the page. The page gives two slightly different lists of grade groups. For other sports see the city page, laconianh.gov/259/Sports-Leagues."
  },
  {
   "n": "Pines Community Center (Tilton-Northfield Recreation Council)",
