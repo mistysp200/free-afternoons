@@ -20,7 +20,8 @@
   "link_ok": "opened",
   "src": [
    "https://www.boonton.org/717/Youth-Programs",
-   "https://www.boonton.org/179/Recreation-Sports"
+   "https://www.boonton.org/179/Recreation-Sports",
+   "https://thetcyfl.teamsnapsites.com/?p=491"
   ],
   "listing": "new",
   "others": [
@@ -28,9 +29,14 @@
     "n": "Boonton online registration (RecDesk)",
     "url": "https://boonton.recdesk.com/Community/Home",
     "what": "sign-up for town programs"
+   },
+   {
+    "n": "Lincoln Park Raiders football (Lincoln Park PAL)",
+    "url": "http://lpraidersfootball.com",
+    "what": "football, listed as Lincoln Park/Boonton"
    }
   ],
-  "note": "Town of Boonton only. No page read says Boonton Township shares these programs. The RecDesk site opens and shows a count of 9 youth programs, but its list came up blank to the reader. Basketball and small-kids classes link out to USA Sport Group and US Sports Institute."
+  "note": "Town of Boonton only. The Tri-County Youth Football League (thetcyfl.teamsnapsites.com) lists its Raiders team as Lincoln Park/Boonton, run by Lincoln Park PAL. No page read says Boonton Township shares these programs. The RecDesk site opens and shows a count of 9 youth programs, but its list came up blank to the reader. Basketball and small-kids classes link out to USA Sport Group and US Sports Institute."
  },
  {
   "site": "nnj",
@@ -85,8 +91,8 @@
   "site": "nnj",
   "town": "Butler",
   "county": "Morris",
-  "kind": "neighbor",
-  "run_by": "Bloomingdale Recreation (Bloomingdale/Butler Youth Basketball), with shared Tri-Boro leagues",
+  "kind": "regional",
+  "run_by": "Shared Bloomingdale and Butler youth leagues",
   "serves": [
    "Butler",
    "Bloomingdale"
@@ -94,22 +100,29 @@
   "serves_src": "https://parksrec.egov.basgov.com/bloomingdalenj/Search?TagId=725",
   "sports": [
    "basketball",
+   "football",
+   "cheerleading",
    "baseball",
-   "softball",
-   "tee ball"
+   "softball"
   ],
   "url": "https://parksrec.egov.basgov.com/bloomingdalenj/Search?TagId=725",
   "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
    "https://parksrec.egov.basgov.com/bloomingdalenj/Search?TagId=725",
+   "https://www.bbycbulldogs.com/",
    "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
    "https://www.butlerborough.com/cn/webpage.cfm?tpid=17416",
-   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17413",
+   "https://thetcyfl.teamsnapsites.com/?p=491",
    "https://www.bloomingdalenj.net/Documents/2015%5FTriboro%5FRegistration%2Epdf"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
+   {
+    "n": "Bloomingdale Butler Youth Football and Cheer (Bulldogs)",
+    "url": "https://www.bbycbulldogs.com/",
+    "what": "football and cheerleading, ages 4 to 15"
+   },
    {
     "n": "Triboro Little League",
     "url": "https://www.triborolittleleague.com/",
@@ -118,7 +131,7 @@
    {
     "n": "Butler Recreation Department",
     "url": "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
-    "what": "borough programs, cross country, skiing and summer recreation"
+    "what": "borough programs and summer recreation"
    },
    {
     "n": "Butler Recreation sign-up",
@@ -126,7 +139,7 @@
     "what": "borough registration"
    }
   ],
-  "note": "Bloomingdale Recreation's program list titles its K to 8 league Bloomingdale/Butler Youth Basketball for 2026-27, but does not spell out rules for Butler residents. Triboro Little League says it serves Bloomingdale, Butler and Kinnelon on a 2015 form on the Bloomingdale borough site; the league's own site would not open. Butler's own recreation department names cross country, skiing and table tennis without details, and its page is mostly adult programs. Bloomingdale is in Passaic County, so any listing belongs in that batch."
+  "note": "The link is Bloomingdale Recreation's youth list, which holds the K to 8 Bloomingdale/Butler Youth Basketball league for 2026-27. It does not spell out rules for Butler residents. Football and cheer are run jointly as Bloomingdale Butler. Triboro Little League says it serves Bloomingdale, Butler and Kinnelon on a 2015 form on Bloomingdale's site; the league's own site would not open. The new listing is for Butler's own recreation department, which names cross country, skiing and table tennis but mostly details adult programs. Bloomingdale is in Passaic County. blocked: www.triborolittleleague.com (client error)."
  },
  {
   "site": "nnj",
@@ -272,7 +285,7 @@
     "what": "basketball, K to 8"
    }
   ],
-  "note": "Chester Borough. Chester Recreation itself runs only small-kids tennis and multi-sport classes with USA Sport Group, and says it does not run the clubs it lists. The four-town reach is stated for girls rec basketball (residents of both Chesters and both Mendhams) and for football and cheer (the Mendhams or Chesters). Other clubs are only described as Chester-Mendham area."
+  "note": "Chester Borough. Chester Recreation itself runs only small-kids tennis and multi-sport classes with USA Sport Group, and says it does not run the clubs it lists. The four-town reach is stated for girls rec basketball (residents of both Chesters and both Mendhams) and for football and cheer (the Mendhams or Chesters). Other clubs are only described as Chester-Mendham area. blocked: www.cmbaseballsoftball.org (robots)."
  },
  {
   "site": "nnj",
@@ -332,7 +345,7 @@
     "what": "basketball, K to 8"
    }
   ],
-  "note": "The township's own recreation department page shows pickleball and summer camps, no youth leagues. The link is the borough's list of area clubs. Girls rec basketball names Chester Township residents in words; football and cheer say the Mendhams or Chesters."
+  "note": "The township's own recreation department page shows pickleball and summer camps, no youth leagues. The link is the borough's list of area clubs. Girls rec basketball names Chester Township residents in words; football and cheer say the Mendhams or Chesters. blocked: www.cmbaseballsoftball.org (robots)."
  },
  {
   "site": "nnj",
@@ -503,7 +516,7 @@
     "what": "ice hockey for Hanover, East Hanover and Florham Park"
    }
   ],
-  "note": "The department runs basketball; baseball, lacrosse and football are affiliated clubs. Football, cheer and hockey come from the East Hanover recreation page. From grade 2 up, Little League plays in a combined league with East Hanover."
+  "note": "The department runs basketball; baseball, lacrosse and football are affiliated clubs. The football, cheer and hockey links come from the East Hanover recreation page. From grade 2 up, Little League plays in a combined league with East Hanover."
  },
  {
   "site": "nnj",
@@ -573,7 +586,7 @@
    "tennis",
    "lacrosse"
   ],
-  "url": "https://www.htra.info",
+  "url": "http://htra.info",
   "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
@@ -588,7 +601,7 @@
     "what": "soccer, ages 5 to 15, Madison and Harding Township"
    }
   ],
-  "note": "A volunteer-style recreation association, not clearly a town department. Girls lacrosse has merged with Madison's program, and soccer and ice hockey are shared with Madison too, per the association's site. The association's site also points to Madison Little League and Softball."
+  "note": "The page does not say whether the association is part of town government, so it is marked as a league. Girls lacrosse has merged with Madison's program, and soccer and ice hockey are shared with Madison too, per the association's site. The association's site also points to Madison Little League and Softball."
  },
  {
   "site": "nnj",
@@ -705,37 +718,49 @@
   "serves": [
    "Lincoln Park"
   ],
-  "serves_src": "https://sites.google.com/site/lincolnparksoccerclub",
+  "serves_src": "https://lppal.org/",
   "sports": [
+   "basketball",
    "soccer",
-   "swimming",
    "baseball",
    "softball",
-   "tee ball"
+   "football",
+   "cheerleading",
+   "swimming"
   ],
-  "url": "https://sites.google.com/site/lincolnparksoccerclub",
-  "url_what": "youth sports page",
+  "url": "https://lppal.org/",
+  "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
+   "https://lppal.org/",
    "https://sites.google.com/site/lincolnparksoccerclub",
-   "https://lincolnpark.org/CivicSend/ViewMessage/message/139896",
    "https://www.lincolnpark.org/188/Recreation",
    "https://www.lincolnpark.org/338/LP-Dolphins-Swim-Team"
   ],
   "listing": "new",
   "others": [
    {
+    "n": "Lincoln Park soccer",
+    "url": "https://lppal.org/soccer-1",
+    "what": "soccer"
+   },
+   {
+    "n": "Lincoln Park Blue Devils baseball",
+    "url": "https://www.lincolnparkbluedevils.com",
+    "what": "baseball"
+   },
+   {
+    "n": "Lincoln Park Raiders football",
+    "url": "http://lpraidersfootball.com",
+    "what": "football"
+   },
+   {
     "n": "LP Dolphins Swim Team",
     "url": "https://www.lincolnpark.org/338/LP-Dolphins-Swim-Team",
     "what": "summer swim team, run by the recreation department"
-   },
-   {
-    "n": "Lincoln Park Recreation catalog",
-    "url": "https://secure.rec1.com/NJ/lincoln-park-nj/catalog",
-    "what": "town registration"
    }
   ],
-  "note": "PAL runs the team sports; the recreation department runs the Dolphins swim team, camps and adult leagues. Soccer is current for 2026. PAL baseball, softball and tee ball come from a 2021 borough newsletter, and no current page for them turned up. The rec1 catalog came up blank to the reader. The club's site is hosted on Google Sites."
+  "note": "PAL runs the team sports; the recreation department runs the Dolphins swim team, camps and adult leagues. The Tri-County Youth Football League lists the PAL's football team as Lincoln Park/Boonton. PAL's basketball details are on the front page, and the other sports have their own sites."
  },
  {
   "site": "nnj",
@@ -890,7 +915,7 @@
     "what": "basketball"
    }
   ],
-  "note": "Mendham Borough. The recreation department runs a day camp and events and sends families to the clubs. The 2026 recreation booklet (linked from the same page) has the best detail on ages and sign-up dates. Four-town residency is stated for girls rec basketball and for football and cheer; boys rec basketball is the two Mendhams only."
+  "note": "Mendham Borough. The recreation department runs a day camp and events and sends families to the clubs. The 2026 recreation booklet (linked from the same page) has the best detail on ages and sign-up dates. Four-town residency is stated for girls rec basketball and for football and cheer; boys rec basketball is the two Mendhams only. blocked: www.cmbaseballsoftball.org (robots)."
  },
  {
   "site": "nnj",
@@ -904,55 +929,55 @@
    "Chester",
    "Chester Township"
   ],
-  "serves_src": "https://mendhambasketball.teamsnapsites.com/?p=200",
+  "serves_src": "https://www.mendhamtownship.org/343/Local-Sports-Clubs",
   "sports": [
-   "basketball",
+   "soccer",
    "baseball",
    "softball",
-   "soccer",
+   "basketball",
    "football",
    "cheerleading",
    "lacrosse",
    "wrestling",
    "track",
    "cross country",
-   "field hockey",
+   "mountain biking",
    "tennis"
   ],
   "url": "https://www.mendhamtownship.org/343/Local-Sports-Clubs",
   "url_what": "youth sports page",
-  "link_ok": "linked",
+  "link_ok": "opened",
   "src": [
+   "https://www.mendhamtownship.org/343/Local-Sports-Clubs",
    "https://www.mendhamtownship.org/node/721",
    "https://www.mendhamtownship.org/node/10686",
-   "https://mendhambasketball.teamsnapsites.com/?p=200",
-   "https://www.mendhamnj.org/documents/RECREATION%20BOOKLET%20FINAL%20WEB%20VERSION%202026.pdf"
+   "https://mendhambasketball.teamsnapsites.com/?p=200"
   ],
   "listing": "new",
   "others": [
    {
     "n": "Chester Mendham Baseball and Softball Club",
-    "url": "http://cmbaseballsoftball.org/",
-    "what": "baseball and softball"
+    "url": "http://www.cmbaseballsoftball.org",
+    "what": "baseball and softball, Township and Borough"
    },
    {
     "n": "Mendham Basketball",
-    "url": "https://mendhambasketball.teamsnapsites.com/?p=200",
-    "what": "basketball"
+    "url": "http://www.mendhambasketball.com",
+    "what": "basketball, Township and Borough"
    },
    {
     "n": "West Morris Soccer Club",
-    "url": "https://www.westmorrissoccer.org/",
-    "what": "recreational and travel soccer"
+    "url": "http://www.westmorrissoccer.org",
+    "what": "rec and travel soccer, the Chesters and Mendhams"
    },
    {
     "n": "Twin Boro Bears",
-    "url": "https://www.twinborobears.com/",
-    "what": "football and cheerleading"
+    "url": "http://twinborobears.org",
+    "what": "football and cheerleading, the Chesters and Mendhams"
    }
   ],
   "looked": [],
-  "note": "The township's own department runs soccer and tennis classes with US Sports Institute and says it works with the local sports leagues for the rest. The four-town rule is stated for girls rec basketball. Boys rec basketball is the two Mendhams only. The clubs' own listings (Mendham Basketball, Chester Mendham Baseball and Softball, Twin Boro Bears) are in x-morris-1-new.json."
+  "note": "The township page says in words that soccer, lacrosse, football and cheer serve the Chesters and Mendhams, the running club takes both Mendhams and Chester, and baseball and basketball cover the Township and Borough. The department itself runs soccer and tennis classes with US Sports Institute. The clubs' own listings (Mendham Basketball, Chester Mendham Baseball and Softball, Twin Boro Bears) are in x-morris-1-new.json."
  },
  {
   "site": "nnj",
@@ -1013,32 +1038,52 @@
   "serves_src": null,
   "sports": [
    "basketball",
+   "cross country",
+   "track",
+   "field hockey",
+   "flag football",
+   "volleyball",
+   "street hockey",
+   "lacrosse",
    "soccer",
-   "baseball",
-   "softball"
+   "tennis",
+   "golf",
+   "archery",
+   "skiing"
   ],
   "url": "https://www.montvillenj.org/186/General-Program-Information",
-  "url_what": "department page",
-  "link_ok": "linked",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
-   "https://www.montvillenj.org/m/newsflash/Home/Detail/754?arc=1160",
-   "https://www.montvillenj.org/"
+   "https://www.montvillenj.org/186/General-Program-Information",
+   "https://www.montvillenj.org/187/Other-Sport-Organizations",
+   "https://www.montvillenj.org/451/Seasonal-Program-Brochures"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
-    "n": "Montville Baseball & Softball Association",
-    "url": "https://mbsa-nj.com",
-    "what": "baseball and softball"
+    "n": "Montville Athletic League (Broncos)",
+    "url": "https://montvilleathleticleague.teamsnapsites.com/",
+    "what": "football, wrestling, travel basketball and cheerleading"
    },
    {
     "n": "Montville Soccer Association",
-    "url": "https://montvillesoccernj.com",
-    "what": "soccer"
+    "url": "https://www.montvillesoccernj.com/",
+    "what": "rec and travel soccer, ages 5 to 14"
+   },
+   {
+    "n": "Montville Lacrosse Club",
+    "url": "https://www.montvillelacrosseclub.com/",
+    "what": "lacrosse, grades 1 to 8"
+   },
+   {
+    "n": "Montville Baseball & Softball Association",
+    "url": "https://mbsa-nj.com/",
+    "what": "baseball and softball"
    }
   ],
   "looked": [],
-  "note": ""
+  "note": "The department runs in-town basketball, track, cross country, field hockey and many clinics. Volunteer groups run soccer, baseball, softball, lacrosse, football, wrestling and cheer, all listed at montvillenj.org/187/Other-Sport-Organizations. Seasonal brochures are Canva files the reader cannot open."
  },
  {
   "site": "nnj",
@@ -1233,7 +1278,7 @@
   "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Softball says girls who live or go to school in Mount Arlington and Roxbury may play. The soccer page still says the league had no spring 2022 season for lack of a coordinator, so soccer may not be running. Pages are thin and mostly undated."
+  "note": "Softball says girls who live or go to school in Mount Arlington and Roxbury may play. The soccer page still says the league had no spring 2022 season for lack of a coordinator, so soccer may not be running. Pages are thin and mostly undated. A second page, mountarlingtonnj.org/youth-sports/, was found but could not be read because of the shared page limit."
  },
  {
   "site": "nnj",
@@ -1853,9 +1898,11 @@
   "link_ok": "opened",
   "src": [
    "https://whartonnj.com/index.php/programs/recreation-and-sports",
-   "https://www.jrknightsfootball.net/teams/?u=jrknights&s=football"
+   "https://www.jrknightsfootball.net/teams/?u=jrknights&s=football",
+   "https://sports.bluesombrero.com/Default.aspx?tabid=593654",
+   "https://www.whartonnj.com/images/Summer_Rec_Information_2026_1.pdf"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Wharton Area Little League",
@@ -1879,7 +1926,7 @@
    }
   ],
   "looked": [],
-  "note": "The borough's own program is a summer camp. Its page says girls basketball and Renegades Lacrosse take K to 8 from the Morris Hills and Morris Knolls sending districts, including Rockaway Township, Rockaway Borough and Wharton. Boys basketball is not mentioned."
+  "note": "The borough's own program is a summer camp for Wharton residents, kindergarten to grade 8. Its page says girls basketball and Renegades Lacrosse take K to 8 from the Morris Hills and Morris Knolls sending districts, including Rockaway Township, Rockaway Borough and Wharton. Boys basketball is not mentioned. The new listing is the soccer club, the only Wharton league page with facts I could read."
  },
  {
   "site": "nnj",

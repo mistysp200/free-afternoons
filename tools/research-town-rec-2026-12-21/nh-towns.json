@@ -107,18 +107,25 @@
    "Candia"
   ],
   "serves_src": null,
-  "sports": [],
+  "sports": [
+   "baseball",
+   "softball",
+   "T-ball",
+   "soccer",
+   "basketball",
+   "skiing"
+  ],
   "url": "https://www.cyaasports.com/",
-  "url_what": "youth sports page",
-  "link_ok": "linked",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
    "https://www.candianh.org/1318/Community-Links",
-   "https://www.candianh.org/1208/Parks-Recreation"
+   "https://www.cyaasports.com/"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "The town's Community Links page sends families to this association. Its site has not been read yet."
+  "note": "The town's Community Links page sends families to this association. An older address, cyaa.org, refused the reader; the town links to cyaasports.com."
  },
  {
   "site": "nh",
@@ -155,19 +162,39 @@
   "town": "Danville",
   "county": "Rockingham",
   "pop": 4548,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Timberlane Youth Soccer League",
+  "serves": [
+   "Danville",
+   "Plaistow",
+   "Sandown",
+   "Atkinson"
+  ],
+  "serves_src": "https://www.timberlaneyouthsoccer.org/faq",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://timberlaneyouthsoccer.org/register/",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.timberlaneyouthsoccer.org/faq"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Timberlane Youth Lacrosse",
+    "url": "https://www.timberrattlersyouthlacrosse.org/",
+    "what": "lacrosse, as listed by Plaistow Recreation"
+   },
+   {
+    "n": "Timberlane Tornadoes",
+    "url": "https://timberlane-tornadoes.com/",
+    "what": "football and cheer, as listed by Plaistow Recreation"
+   }
+  ],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "No sports page was found on the Danville town site, whose recreation committee runs events. The league FAQ says it mainly serves the Timberlane district towns and names Danville among towns with players. It also names Hampstead, Newton, Derry and Haverhill. Older Danville Youth Soccer League pages on the town site would not open."
  },
  {
   "site": "nh",
@@ -201,42 +228,68 @@
   "town": "Derry",
   "county": "Rockingham",
   "pop": 34691,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "derrynh.gov/parks-recreation"
+  "kind": "league",
+  "run_by": "Derry Soccer Club and other groups listed by Derry Parks & Recreation",
+  "serves": [
+   "Derry"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "lacrosse",
+   "football",
+   "cheer",
+   "baseball",
+   "softball",
+   "running"
+  ],
+  "url": "https://www.derrynh.gov/388/Private-Sports-Groups-Organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.derrynh.gov/388/Private-Sports-Groups-Organizations",
+   "https://www.derrynh.gov/parks-recreation",
+   "https://derrysoccerclub.ottosport.ai/recreation-hawks"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Derry Soccer Club, Hawks recreation",
+    "url": "https://derrysoccerclub.ottosport.ai/recreation-hawks",
+    "what": "recreational soccer from age 2 and a half"
+   }
+  ],
+  "looked": [],
+  "note": "DERRY_NOTE"
  },
  {
   "site": "nh",
   "town": "Epping",
   "county": "Rockingham",
   "pop": 8111,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "eppingnh.gov/recreation-department"
+  "kind": "league",
+  "run_by": "Epping Youth Athletic Association",
+  "serves": [
+   "Epping"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://www.eyaa.org/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.eyaa.org/",
+   "https://www.eppingnh.gov/308/Recreation-Department"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "EPPING_NOTE"
  },
  {
   "site": "nh",
@@ -305,19 +358,25 @@
   "town": "Greenland",
   "county": "Rockingham",
   "pop": 4166,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Greenland Recreation Department",
+  "serves": [
+   "Greenland"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "sports": [
+   "skiing"
+  ],
+  "url": "https://www.greenlandrec.com/openregistrations",
+  "url_what": "program list and sign-up",
+  "link_ok": "refused",
+  "src": [
+   "https://www.greenland-nh.com/"
+  ],
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "blocked: www.greenlandrec.com. The department's own site does not let the reader in, so nothing on it could be checked; its titles show a programs page, a registration page and a ski club. The town home page does not mention it. No listing written because no program facts could be read."
  },
  {
   "site": "nh",
@@ -836,19 +895,50 @@
   "town": "Sandown",
   "county": "Rockingham",
   "pop": 6757,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Sandown Baseball & Softball and Timberlane Youth Soccer League",
+  "serves": [
+   "Sandown",
+   "Plaistow",
+   "Atkinson",
+   "Danville"
+  ],
+  "serves_src": "https://sandown.us/DocumentCenter/View/242/2026-Welcome-Packet?bidId=",
+  "sports": [
+   "baseball",
+   "softball",
+   "T-ball",
+   "soccer",
+   "skiing"
+  ],
+  "url": "https://www.timberlaneyouthsoccer.org/faq",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://sandown.us/DocumentCenter/View/242/2026-Welcome-Packet?bidId=",
+   "https://www.timberlaneyouthsoccer.org/faq",
+   "https://www.sandown.us/1335/Youth-And-Family-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Sandown Baseball & Softball",
+    "url": "http://www.sbsanh.com",
+    "what": "T-ball through adult baseball and softball"
+   },
+   {
+    "n": "Timberlane Youth Soccer League",
+    "url": "https://timberlaneyouthsoccer.org/register/",
+    "what": "soccer sign-up page"
+   },
+   {
+    "n": "Sandown Recreation",
+    "url": "https://sandown.recdesk.com/Community/Home",
+    "what": "family programs, craft days and summer recreation"
+   }
+  ],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "The four towns are named for the soccer league only. The town's 2026 welcome packet names both leagues and a ski club for grades 3 to 12. Sandown Recreation runs family and summer programs, but no sports were listed. sbsanh.com was not opened."
  },
  {
   "site": "nh",
@@ -1078,23 +1168,38 @@
   "town": "Farmington",
   "county": "Strafford",
   "pop": 6807,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Farmington New Hampshire Parks and Recreation youth sports registration",
-   "https://farmingtonnh.myrec.com/info (found in search, not read, fetch limit)",
-   "https://farmingtonnh.myrec.com (found in search, not read, fetch limit)"
+  "kind": "y",
+  "run_by": "Farmington 500 Boys and Girls Club",
+  "serves": [
+   "Farmington",
+   "Middleton"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://www.farmington500.org/Default.aspx?tabid=1843987",
+  "sports": [
+   "soccer",
+   "basketball",
+   "football",
+   "karate"
+  ],
+  "url": "https://www.farmington500.org/Default.aspx?tabid=1731638",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.farmington.nh.us/node/2583",
+   "https://www.farmington500.org/Default.aspx?tabid=1731638",
+   "https://www.farmington500.org/Default.aspx?tabid=1843987",
+   "https://farmingtonnh.myrec.com/info/activities/default.aspx"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Farmington Parks and Recreation",
+    "url": "https://farmingtonnh.myrec.com/info/activities/default.aspx",
+    "what": "karate, 4-H and community events"
+   }
+  ],
+  "looked": [],
+  "note": "The town page names the club as the provider of youth athletics for Farmington and surrounding communities. The town department's only youth sport is karate. The newest season on the club's program list as read was fall soccer 2024, from a stored copy, so check it is current. Farmington-Middleton resident rates are from a 2018-19 basketball page. Football is known from a page title only."
  },
  {
   "site": "nh",
@@ -1444,23 +1549,53 @@
   "town": "Brookline",
   "county": "Hillsborough",
   "pop": 6183,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Brookline NH recreation youth sports registration",
-   "https://www.brooklinenh.gov/node/2002 (found in search, not read, fetch limit)",
-   "https://www.brooklinenh.gov/recreation-commission/links/youth-basketball (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Hollis Brookline volunteer leagues",
+  "serves": [
+   "Hollis",
+   "Brookline"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://www.brooklinenh.gov/recreation-commission/links/youth-basketball",
+  "sports": [
+   "soccer",
+   "baseball",
+   "football",
+   "lacrosse",
+   "basketball"
+  ],
+  "url": "https://www.hollisnh.gov/1513/Community-Organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.brooklinenh.gov/recreation-commission/links/youth-basketball",
+   "https://www.hollisnh.gov/1513/Community-Organizations",
+   "https://www.brooklinenh.gov/node/2002"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Brookline Hollis Youth Soccer League",
+    "url": "https://tshq.bluesombrero.com/Default.aspx?tabid=1405781",
+    "what": "soccer"
+   },
+   {
+    "n": "Hollis Brookline Cal Ripken",
+    "url": "https://www.hbcalripken.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Hollis/Brookline Youth Lacrosse",
+    "url": "http://hblax.com/",
+    "what": "lacrosse"
+   },
+   {
+    "n": "Hollis/Brookline Junior Cavaliers",
+    "url": "http://www.hbjrcavs.com",
+    "what": "football"
+   }
+  ],
+  "looked": [],
+  "note": "Teams are shared with Hollis, and the Hollis town page has the fullest list. Brookline's own page covers basketball only. Its Recreation Commission looks after the ball fields and the town beach and runs events, not leagues."
  },
  {
   "site": "nh",
@@ -1537,21 +1672,53 @@
   "town": "Hollis",
   "county": "Hillsborough",
   "pop": 8679,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Hollis NH recreation youth sports registration"
+  "kind": "league",
+  "run_by": "Hollis Brookline volunteer leagues, listed by the Town of Hollis",
+  "serves": [
+   "Hollis",
+   "Brookline"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://www.brooklinenh.gov/recreation-commission/links/youth-basketball",
+  "sports": [
+   "soccer",
+   "baseball",
+   "football",
+   "lacrosse",
+   "basketball"
+  ],
+  "url": "https://www.hollisnh.gov/1513/Community-Organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.hollisnh.gov/1513/Community-Organizations",
+   "https://www.brooklinenh.gov/recreation-commission/links/youth-basketball",
+   "https://www.hbcalripken.org/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Brookline Hollis Youth Soccer League",
+    "url": "https://tshq.bluesombrero.com/Default.aspx?tabid=1405781",
+    "what": "soccer"
+   },
+   {
+    "n": "Hollis Brookline Cal Ripken",
+    "url": "https://www.hbcalripken.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Hollis/Brookline Youth Lacrosse",
+    "url": "http://hblax.com/",
+    "what": "lacrosse"
+   },
+   {
+    "n": "Hollis/Brookline Junior Cavaliers",
+    "url": "http://www.hbjrcavs.com",
+    "what": "football"
+   }
+  ],
+  "looked": [],
+  "note": "The town page covers all community groups, with sports among them. The page that names both towns in words is about the Hollis Brookline Basketball Club, which serves Hollis Brookline youth from kindergarten to grade 9."
  },
  {
   "site": "nh",
@@ -1585,23 +1752,54 @@
   "town": "Litchfield",
   "county": "Hillsborough",
   "pop": 8909,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Litchfield NH recreation youth sports registration",
-   "https://lrc.litchfieldnh.gov/home/sports-programs (found in search, not read, fetch limit)",
-   "https://recreation.litchfieldnh.gov/ (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Volunteer leagues, listed by the Litchfield Recreation Commission",
+  "serves": [
+   "Litchfield"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "softball",
+   "baseball",
+   "flag football",
+   "soccer",
+   "wrestling",
+   "cheerleading",
+   "football"
+  ],
+  "url": "https://litchfieldnh.gov/234/Sports-Programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://litchfieldnh.gov/234/Sports-Programs",
+   "https://lrc.litchfieldnh.gov/home/sports-programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Litchfield Recreational Basketball League",
+    "url": "https://www.lrbl.net/",
+    "what": "basketball"
+   },
+   {
+    "n": "Litchfield Youth Soccer",
+    "url": "https://litchfieldyouthsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Litchfield Baseball",
+    "url": "https://www.litchfieldbaseball.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Litchfield Girls Softball League",
+    "url": "https://www.litchfieldgirlssoftball.com/",
+    "what": "softball"
+   }
+  ],
+  "looked": [],
+  "note": "The page also lists Hudson-Litchfield Bears football and cheer (https://hlbears.org), Litchfield Youth Wrestling and a flag football group with only a Facebook page."
  },
  {
   "site": "nh",
@@ -1686,45 +1884,74 @@
   "town": "Milford",
   "county": "Hillsborough",
   "pop": 16524,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Milford NH recreation youth sports registration",
-   "https://milford.nh.gov/recreation (found in search, not read, fetch limit)",
-   "https://milfordnh.recdesk.com/RecDeskPortal/Portals/324/Summer 2025.pdf (found in search, not read, fetch limit)"
+  "kind": "league",
+  "run_by": "Milford Community Athletic Association (MCAA)",
+  "serves": [
+   "Milford"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://mcaa.us",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://mcaa.us",
+   "https://www.milford.nh.gov/node/10303",
+   "https://milfordnh.recdesk.com/RecDeskPortal/Portals/324/Winter%20Guide%202025-2026.pdf"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Milford Recreation Department",
+    "url": "https://milfordnh.recdesk.com/Community/Program?category=3",
+    "what": "short toddler and youth classes, such as basketball for ages 2 to 5"
+   },
+   {
+    "n": "Milford Jr Spartans",
+    "url": "https://sites.google.com/view/milfordjrspartans/home",
+    "what": "football and cheerleading"
+   }
+  ],
+  "looked": [],
+  "note": "The town has its own Recreation Department, but team sports are run by MCAA, which the town links to on its community links page."
  },
  {
   "site": "nh",
   "town": "Mont Vernon",
   "county": "Hillsborough",
   "pop": 2655,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Mont Vernon NH recreation youth sports registration",
-   "https://www.amherstnh.gov/parks-recreation-department/pages/basketball (found in search, not read, fetch limit)"
+  "kind": "neighbor",
+  "run_by": "Amherst Parks & Recreation Department",
+  "serves": [
+   "Amherst",
+   "Mont Vernon"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": "https://www.amherstnh.gov/1362/Basketball",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://www.amherstnh.gov/1362/Basketball",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.amherstnh.gov/1362/Basketball",
+   "https://www.montvernonnh.us/1309/Mont-Vernon-Recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Mont Vernon Recreation",
+    "url": "https://www.montvernonnh.us/1413/Pats-Peak-Learn-to-Ski-Ride-2027",
+    "what": "learn to ski and ride at Pats Peak"
+   }
+  ],
+  "looked": [],
+  "note": "Amherst's page says Mont Vernon residents get the resident rate for basketball if they call the office to register, and grades 1 and 2 hoops meets at Mont Vernon Village School. That wording is on the basketball page only. Mont Vernon Recreation runs its own ski program, pickleball and town events, but no team sports were listed."
  },
  {
   "site": "nh",
@@ -3320,21 +3547,24 @@
   "town": "Ossipee",
   "county": "Carroll",
   "pop": 4492,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Ossipee NH recreation department youth sports (2 searches)"
+  "kind": "own",
+  "run_by": "Ossipee Parks & Recreation Department",
+  "serves": [
+   "Ossipee",
+   "Effingham"
   ],
-  "note": "Not reached yet."
+  "serves_src": "https://effinghamnh.net/pages/recreation-programs",
+  "sports": [],
+  "url": "https://ossipee.recdesk.com/Community/Home",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.ossipee.org/ossipee-parks-recreation",
+   "https://effinghamnh.net/pages/recreation-programs"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Effingham says its residents \"pay annually to participate\" in this department's programs. The department page says it runs youth sports but does not name them; the 2026 fall brochure linked there probably does, but could not be read today. (Reader limit, not a block.)"
  },
  {
   "site": "nh",
@@ -3474,7 +3704,7 @@
   "serves": [
    "Bethlehem"
   ],
-  "serves_src": "https://bethlehemrec.recdesk.com/RecDeskPortal/Portals/1589/Parent Handbook .pdf",
+  "serves_src": "https://bethlehemrec.recdesk.com/RecDeskPortal/Portals/1589/Parent%20Handbook%20.pdf",
   "sports": [
    "baseball",
    "basketball"
@@ -3483,7 +3713,7 @@
   "url_what": "program list and sign-up",
   "link_ok": "linked",
   "src": [
-   "https://bethlehemrec.recdesk.com/RecDeskPortal/Portals/1589/Parent Handbook .pdf",
+   "https://bethlehemrec.recdesk.com/RecDeskPortal/Portals/1589/Parent%20Handbook%20.pdf",
    "https://bethlehemrec.recdesk.com/Community/Program",
    "https://www.bethlehemrecreation.com/"
   ],
@@ -3552,7 +3782,7 @@
   ],
   "listing": "new",
   "others": [],
-  "note": ""
+  "note": "The department page lists youth basketball and a swim clinic. It does not say whether other towns may join. The basketball page, https://www.camptonnh.gov/services/recreation/basketball.php, could not be read today (reader limit, not a block)."
  },
  {
   "site": "nh",
@@ -3568,16 +3798,21 @@
    "Grafton",
    "Orange"
   ],
-  "serves_src": "https://mascomayouthsports.sportngin.com",
+  "serves_src": "https://mvpr.recdesk.com/Community/Page?pageId=22575",
   "sports": [
-   "soccer"
+   "soccer",
+   "field hockey",
+   "basketball",
+   "baseball",
+   "softball"
   ],
   "url": "https://mascomayouthsports.sportngin.com",
   "url_what": "youth sports page",
   "link_ok": "opened",
   "src": [
    "https://mascomayouthsports.sportngin.com",
-   "https://www.enfieldnh.gov/media/24746"
+   "https://www.enfieldnh.gov/media/24746",
+   "https://mvpr.recdesk.com/Community/Page?pageId=22575"
   ],
   "listing": "new",
   "others": [
@@ -3587,7 +3822,7 @@
     "what": "camps and clinics such as youth volleyball"
    }
   ],
-  "note": "The league says it serves \"the Mascoma school district - Canaan, Dorchester, Enfield, Grafton, and Orange, NH\". Its own home page looks old (2022), but the Enfield town newsletter of June 2026 has fall 2026 soccer sign-up through it."
+  "note": "The Enfield Parks & Recreation page says the league runs \"throughout the communities of Canaan, Dorchester, Enfield, Grafton, and Orange, NH\". The league's own home page looks old (2022), but the Enfield newsletter of June 2026 has fall 2026 soccer sign-up through it. Enfield's page points sign-up to an older address, mysl3748001.sportssignup.com, not opened."
  },
  {
   "site": "nh",
@@ -3603,16 +3838,21 @@
    "Grafton",
    "Orange"
   ],
-  "serves_src": "https://mascomayouthsports.sportngin.com",
+  "serves_src": "https://mvpr.recdesk.com/Community/Page?pageId=22575",
   "sports": [
-   "soccer"
+   "soccer",
+   "field hockey",
+   "basketball",
+   "baseball",
+   "softball"
   ],
   "url": "https://mascomayouthsports.sportngin.com",
   "url_what": "youth sports page",
   "link_ok": "opened",
   "src": [
    "https://mascomayouthsports.sportngin.com",
-   "https://www.enfieldnh.gov/media/24746"
+   "https://www.enfieldnh.gov/media/24746",
+   "https://mvpr.recdesk.com/Community/Page?pageId=22575"
   ],
   "listing": "new",
   "others": [
@@ -3622,7 +3862,7 @@
     "what": "camps and clinics such as youth volleyball"
    }
   ],
-  "note": "The league says it serves \"the Mascoma school district - Canaan, Dorchester, Enfield, Grafton, and Orange, NH\". Its own home page looks old (2022), but the Enfield town newsletter of June 2026 has fall 2026 soccer sign-up through it."
+  "note": "The Enfield Parks & Recreation page says the league runs \"throughout the communities of Canaan, Dorchester, Enfield, Grafton, and Orange, NH\". The league's own home page looks old (2022), but the Enfield newsletter of June 2026 has fall 2026 soccer sign-up through it. Enfield's page points sign-up to an older address, mysl3748001.sportssignup.com, not opened."
  },
  {
   "site": "nh",
@@ -3694,9 +3934,12 @@
   "listing": null,
   "others": [],
   "looked": [
-   "search: Haverhill NH recreation commission youth sports (2 searches)"
+   "http://www.haverhill-nh.com/index.asp?SEC=090C72D2-3E2D-475B-8198-D2DB7A66D70C&DE=43E98F30-8E9A-47A6-883F-B3B85F68DDCC",
+   "https://www.haverhill-nh.com/index.asp?SEC=D4FBA195-B144-4DD2-B96E-7C108F877F2B",
+   "https://www.haverhill-nh.com/index.asp?SEC=775EE069-765A-4632-8CFD-86C8EB09712D&DE=39879390-F947-44FC-A457-27A6443EBDCD (not read: reader limit; announces the sign-up link for all programs)",
+   "search: Haverhill NH recreation youth sports (4 searches)"
   ],
-  "note": "Not reached yet."
+  "note": "Not finished, so not a finding that nothing exists. Haverhill has its own Parks & Recreation Department at 2975 Dartmouth College Highway, North Haverhill, but the two pages read name no youth sports. The town announcement in the list should give the sign-up site. Do not confuse with Haverhill, Massachusetts."
  },
  {
   "site": "nh",
@@ -3836,9 +4079,14 @@
   "listing": null,
   "others": [],
   "looked": [
-   "search: Campton Thornton NH recreation department youth sports (2 searches)"
+   "https://tcs.pemibaker.org/athletics/local-recreation-programs (not read: reader limit; most likely has the answer)",
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation",
+   "https://www.thorntonnh.gov/1205/Services",
+   "https://www.camptonnh.gov/services/recreation/index.php",
+   "https://camptonnh.org/nh/about/services",
+   "search: Thornton NH recreation youth sports (5 searches)"
   ],
-  "note": "Not reached yet."
+  "note": "Not finished, so not a finding that nothing exists. The Thornton town services page names no recreation department. Plymouth Parks & Recreation says kids from Thornton and the other SAU 48 towns may register after Plymouth residents if space remains. Campton Recreation is next door, but no page read says it serves Thornton. Read next: the Thornton Central School page of local recreation programs, first in the list."
  },
  {
   "site": "nh",
