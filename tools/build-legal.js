@@ -244,6 +244,7 @@ ${intro(r)}
 </ul>
 
 <h2>Copyright</h2>
+<p>Our write-ups and our own photos can't be copied or republished without permission; photos credited to others keep their own licenses, and OpenStreetMap's map data and official facts aren't ours to claim.</p>
 <p>If something on Free Afternoons copies your work without permission, email <a href="mailto:${EMAIL}">${EMAIL}</a> with what the work is, where it appears on the site, and how to reach you. It will be looked at and taken down if it shouldn't be there.</p>
 
 <h2>Changes to these rules</h2>

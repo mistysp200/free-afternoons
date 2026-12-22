@@ -121,5 +121,9 @@ window.EATS=[
 {n:"Blue Ginger",t:"Acme",ll:[51.49586,-113.50971],k:"family restaurant",w:"Chinese and Western dishes plus a pizza menu, open for supper seven days a week",web:"acmeblueginger.wixsite.com/blueginger"},
 {n:"J&T Family Restaurant",t:"Vulcan",ll:[50.4039,-113.26163],k:"family restaurant",w:"Family restaurant serving both Chinese and Western dishes",web:"facebook.com/p/JT-Family-Restaurant-100068002148508"},
 {n:"Center Street Eatery",t:"Arrowwood",ll:[50.73759,-113.1508],k:"family restaurant",w:"Family-style village restaurant with chef-prepared breakfast, lunch and dinner",web:"facebook.com/p/Center-Street-Eatery-Arrowwood-Alberta-100063452991483"},
-{n:"Stacey's Happy Place",t:"Eckville",ll:[52.35962,-114.36787],k:"café",w:"New and used books with local coffee, and everyone welcome",web:"lacombetourism.com/staceys-happy-place"}
+{n:"Stacey's Happy Place",t:"Eckville",ll:[52.35962,-114.36787],k:"café",w:"New and used books with local coffee, and everyone welcome",web:"lacombetourism.com/staceys-happy-place"},
+{n:"CJ's Deli and Restaurant",t:"Forestburg",ll:[52.58377,-112.06266],k:"deli",w:"Homemade soups and sandwiches with gluten-free options, in Forestburg since 1985",m:"all",web:"flagstaff.ca/explore-discover/things-to-do/dining"},
+{n:"The Table",t:"Onoway",ll:[53.70282,-114.19557],k:"café",w:"Café and general store with hearty sandwiches and lattes, to eat in or take out",web:"facebook.com/thetableonoway"},
+{n:"Chelsea's Pub & Family Restaurant",t:"Bon Accord",ll:[53.83635,-113.41078],k:"family restaurant",w:"Family-friendly pub restaurant with pizza, burgers and wings, open every day",web:"chelseaspub.ca"},
+{n:"Rainbow Wok & Grill",t:"Redwater",ll:[53.94979,-113.11082],k:"family restaurant",w:"Chinese dishes, burgers and wings, with family dining in the restaurant, open since 1986",web:"rainbowwokandgrill.com"}
 ];

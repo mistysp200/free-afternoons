@@ -100,5 +100,6 @@ window.EATS=[
 {n:"North Country Family Restaurant",t:"Groveton",ll:[44.5991,-71.5112],k:"family restaurant",w:"Family restaurant with soups, sandwiches and dinner specials like turkey and haddock",web:"facebook.com/p/North-Country-Family-Restaurant-61557665190149"},
 {n:"Gilsum Village Store",t:"Gilsum",ll:[43.04803,-72.26354],k:"general store",w:"General store with egg sandwiches, grilled cheese, soup of the day and toys for kids",web:"gilsumvillagestore.com"},
 {n:"Thai Bamboo Exotic Thai Cuisine",t:"Troy",ll:[42.83723,-72.18822],k:"thai",w:"Thai dishes, from curries with rice to shrimp salad",web:"facebook.com/thaibambootroynh"},
-{n:"Stuart & John's Sugar House",t:"Westmoreland",ll:[43.00439,-72.43648],k:"breakfast and lunch",w:"Weekend pancakes with their own maple syrup, plus a calf barn and summer play area",m:"2-11",web:"stuartandjohns.com"}
+{n:"Stuart & John's Sugar House",t:"Westmoreland",ll:[43.00439,-72.43648],k:"breakfast and lunch",w:"Weekend pancakes with their own maple syrup, plus a calf barn and summer play area",m:"2-11",web:"stuartandjohns.com"},
+{n:"Cup & Cone",t:"Berlin",ll:[44.46891,-71.18212],k:"ice cream",w:"Ice cream, coffee, bagels and breakfast, open every day from early morning",m:"all",web:"cupandconenh.com"}
 ];
