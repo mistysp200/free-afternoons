@@ -179,8 +179,8 @@ settled the doubt, so the detail was loosened or taken out.
 - Littlefield Woods (Chebeague Island): fixed
 - Holden Community Learning Trails (Holden): fixed
 - The Secret Garden Preserve (Kennebunk): fixed
-- St. Clair Preserve (Northport): softened
-- Evergreen Cemetery Woods and Ponds (Portland): softened
+- St. Clair Preserve (Northport): fixed
+- Evergreen Cemetery Woods and Ponds (Portland): fixed
 - Meadow Brook Preserve (Swanville) (Swanville): fixed
 - Clark Road Wildlife Preserve (Unity): fixed
 - Wiggly Bridge and Steedman Woods (York): fixed
@@ -189,7 +189,7 @@ settled the doubt, so the detail was loosened or taken out.
 - Hermit Island Campground (Phippsburg): fixed
 - New England Outdoor Center: Penobscot Family Float (T1 R8 WELS (Millinocket Lake)): fixed
 - South Portland Parks, Recreation & Waterfront (youth programs) (South Portland): fixed
-- Maine Evolution Youth Hockey (Gorham): softened
+- Maine Evolution Youth Hockey (Gorham): fixed
 - The Telling Room (Portland): fixed
 - MIKA Manchester (Manchester): fixed
 - MIKA Skowhegan (Skowhegan): fixed
