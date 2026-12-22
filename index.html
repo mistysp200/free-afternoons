@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hOxkXxIlmwcm/QxclkUjRXRCBpTtsrWEK8TKfvIM4uk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SAdsazElWhX7p8IfjYg4sLe1zljngJ+GMREg7EX8wh0=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="d244f6c44f"><meta name="fa-more" content="places-more.js?v=bf2bb7067e"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="6590ce839973">
+<meta name="fa-data" content="d244f6c44f"><meta name="fa-more" content="places-more.js?v=bf2bb7067e"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="855ea344574f">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="2400+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/">
@@ -34,7 +34,7 @@
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="preload" href="places-list.js?v=96b6f40bcf" as="script">
 <link rel="preload" href="eats.js?v=85d1eb2cc3" as="script">
-<link rel="preload" href="events.js?v=25cde296a2" as="script">
+<link rel="preload" href="events.js?v=96fb90d70a" as="script">
 <link rel="preload" href="towns.js?v=cb69dd2523" as="script">
 <link rel="preload" href="homeschool.js?v=728cb8846b" as="script">
 <link rel="preload" href="reading.js?v=66312015ea" as="script">
@@ -1718,7 +1718,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 
 <script src="places-list.js?v=96b6f40bcf"></script>
 <script src="eats.js?v=85d1eb2cc3"></script>
-<script src="events.js?v=25cde296a2"></script>
+<script src="events.js?v=96fb90d70a"></script>
 <script src="towns.js?v=cb69dd2523"></script>
 <script src="homeschool.js?v=728cb8846b"></script>
 <script src="reading.js?v=66312015ea"></script>
@@ -1748,6 +1748,10 @@ function shutOn(p,date){if(!p.cx)return null;const z=n=>String(n).padStart(2,"0"
   for(const[a,b,part]of p.cx){const t=a.length===5?md:day,to=b||a;if(t<a||t>to)continue;const[m,n]=to.slice(-5).split("-").map(Number);
     return{part,label:part||"Closed "+(to===t?"":"through ")+MN[m-1]+" "+n}}
   return null}
+/* Christmas Day and New Year's Day: normal hours can't be trusted, so an indoor place with no posted closing (cx) says "Check holiday hours", and
+   regular weekly events rest unless they are light displays or outdoors. Dated events are left alone. HOLN also words the note above the list. */
+const HOLN={"12-24":["Christmas Eve","many places close early"],"12-25":["Christmas Day","most indoor places are closed"],"12-31":["New Year's Eve","many places close early"],"01-01":["New Year's Day","many indoor places are closed or open late"]};
+const holDay=d=>{const k=ymd(d).slice(5);return k==="12-25"||k==="01-01"},holUnsure=(p,d)=>p.s!=="out"&&holDay(d);
 function hoursOn(p,date){const shut=shutOn(p,date);if(shut)return shut.part?{unknown:true,shut}:{open:false,shut};const mon=date.getMonth()+1,dow=date.getDay(),spec=specFor(p,mon);if(spec==null)return{unknown:true};
   for(const seg of spec.split(";")){const[ds,ts]=seg.trim().split(" ");if(!dayList(ds).includes(dow))continue;if(!ts)return{open:true,times:null};
     const[a,b]=ts.split("-");return{open:true,times:[a==="dawn"?DAWN[mon-1]:+a,b==="dusk"?DUSK[mon-1]:+b],dawn:a==="dawn",dusk:b==="dusk"}}
@@ -1846,7 +1850,7 @@ let PLX=null;const lk=(t,self,ll)=>(PLX||(PLX=PLNK.make(PLACES.map(p=>[p.n,p.id,
 /* ---------- filter state ---------- */
 /* drive time: the slider and the map buttons share F.maxMin; ANYMIN (past 2 hr) means any distance */
 const ANYMIN=150,DMINS=[[30,"30 min"],[60,"1 hr"],[90,"1½ hr"],[120,"2 hr"],[ANYMIN,"Any"]];
-const DEF={q:"",day:"",tod:"all",eve:false,s:12,e:17,maxMin:60,cost:"any",setting:"any",topics:[],types:[],hs:false,lt:false,deal:false,dog:false,pg:false,pyo:false,want:false,fav:false,prac:[],incCheck:true,showSeason:false,showClosed:false,sort:"suggested",map:false};
+const DEF={q:"",day:"",tod:"all",eve:false,s:12,e:17,maxMin:60,dset:false,cost:"any",setting:"any",topics:[],types:[],hs:false,lt:false,deal:false,dog:false,pg:false,pyo:false,want:false,fav:false,prac:[],incCheck:true,showSeason:false,showClosed:false,sort:"suggested",map:false};
 /* filters reset every visit; only the sort order and map toggle are remembered */
 const SAVED=store.get("fa.filters.v2",{});
 let F=Object.assign({},DEF,{sort:typeof SAVED.sort==="string"?SAVED.sort:DEF.sort,map:!!SAVED.map});
@@ -1909,6 +1913,7 @@ function statusOn(p,d){
   if(p.sched)return{k:"sched",label:"By schedule"};
   if(h.unknown)return{k:"check",label:"Check ahead"};
   if(!h.open)return{k:"closed",label:"Closed "+DN[d.getDay()]};
+  if(holUnsure(p,d))return{k:"check",label:"Check holiday hours"};
   if(!h.times)return{k:"likely",label:"Open "+DN[d.getDay()]+", hours unconfirmed"};
   const[o,c]=h.times;if(o===0&&c===24)return{k:"open",label:"Open 24 hrs"};
   return SRCH.hoursLabel(o,c,F.s,F.e,h,fmtH)}
@@ -2232,7 +2237,7 @@ function passes(p,st,wide){
   /* Playgrounds: only ones open on the chosen day and time, even in a search (a school playground is closed on a school-day morning) */
   if((F.want||F.fav)&&!(F.want&&WANT.has(p.n)||F.fav&&FAV.has(p.n)))return false;
   if(F.q&&!SRCH.places(F.q,PLACES,TOP).has(p))return false;
-  if(!HOME.unset&&F.maxMin<ANYMIN&&p.min>F.maxMin&&!(F.q&&F.maxMin===DEF.maxMin))return false;
+  if(!HOME.unset&&F.maxMin<ANYMIN&&p.min>F.maxMin&&!dAnySearch())return false;
   if(F.cost==="free"&&!(p.kc===0&&p.ac===0))return false;
   if(F.cost==="kids10"&&!(p.kc!=null&&p.kc<=10))return false;
   if(F.setting!=="any"&&p.s!==F.setting&&p.s!=="both")return false;
@@ -2416,7 +2421,7 @@ function render(){setTimes();
     $("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   renderHints();
   /* 20 results, then Show more; any change to the search starts over, while a background refresh stays put. The map still shows every match. */
-  const psig=JSON.stringify([VIEW,XC,F.q,F.day,RANGE,F.tod,F.s,F.e,F.eve,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.lt,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
+  const psig=JSON.stringify([VIEW,XC,F.q,F.day,RANGE,F.tod,F.s,F.e,F.eve,F.maxMin,F.dset,F.cost,F.setting,F.topics,F.types,F.hs,F.lt,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
   if(psig!==PAGESIG){PAGESIG=psig;LIMIT=PAGE_SIZE}
   renderPager(rows.length);
   const pr=PIN&&STALL.find(r=>r.p.id===PIN.id);
@@ -2697,11 +2702,13 @@ ICP.nodog=ICP.dog+'<path d="M4 4l16 16"/>';
 const ic=(k,lbl)=>`<svg class="ic" viewBox="0 0 24 24"${lbl?` role="img" aria-label="${esc(lbl)}"><title>${esc(lbl)}</title>`:' aria-hidden="true">'}${ICP[k]}</svg>`;
 const SURF={paved:"Paved path",gravel:"Packed gravel path",boardwalk:"Boardwalk",rough:"Rough trail",mixed:"Mixed surfaces"};
 /* only what the rest of the card doesn't say: a no-dogs warning, path surface, ages and the light. Empty when there is none. */
+/* "5-12" reads "Ages 5–12"; wording such as "all ages" or "grades K–8" just gets its capital */
+const agLbl=a=>{const t=a.replace(/(\d)-(\d)/g,"$1–$2");return/^\d/.test(t)?"Ages "+t:t[0].toUpperCase()+t.slice(1)};
 function glanceHTML(p){const g=[],add=(k,t,c)=>g.push(`<span class="gl${c?" "+c:""}">${ic(k)}${esc(t)}</span>`);
   if(p.dg&&p.dg[0]==="no")add("nodog",DOGT.no,"no");
   /* path surface from the official page (surf); says nothing about strollers on its own */
   if(p.surf&&SURF[p.surf]&&(p.s==="out"||p.s==="both"))add("path",SURF[p.surf]);
-  if(p.ag)add("kid","Ages "+p.ag.replace("-","–"));
+  if(p.ag)add("kid",agLbl(p.ag));
   {const lu=lightUntil(p,anyDay()?today():parseYmd(F.day));if(lu)add("sun",lu)}
   return g.length?`<div class="w glance">${g.join("")}</div>`:""}
 /* the wide space before the icons hangs at a line end, so a row that wraps under the town starts flush */
@@ -2847,6 +2854,7 @@ const LTP=new Set(EVENTS.filter(e=>e.lt&&(e.d||e.until?evLast(e)>=LTNOW:LTNOW<=L
 function evOn(e,d){const y=ymd(d);if(e.from&&y<e.from)return false;if(e.until&&y>e.until)return false;if(e.skip&&e.skip.includes(y))return false;
   if(e.p&&e.p.cx){const sh=shutOn(e.p,d);if(sh&&!sh.part)return false}
   if(e.m&&e.m!=="all"&&!inRange(e.m,d.getMonth()+1))return false;if(e.d)return e.d.includes(y);if(!e.r)return false;
+  if(!e.lt&&e.p&&holUnsure(e.p,d))return false;
   return e.r.split(",").some(t=>{const m=t.trim().match(/^(-?\d)?([A-Z][a-z]{2})$/);if(!m)return false;const w=DOWS.indexOf(m[2]);if(d.getDay()!==w)return false;if(!m[1])return true;
     const n=+m[1];if(n>0)return Math.ceil(d.getDate()/7)===n;return d.getDate()+7>new Date(d.getFullYear(),d.getMonth()+1,0).getDate()})}
 /* an event is over today once its end time has passed on the visitor's own clock (no end time: an hour after it starts; no times at all: it lasts to the end of the day) */
@@ -2872,7 +2880,7 @@ const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone)
 function evCard(e,d){const p=e.p,fr=evFree(e);
   return`<article class="card ev${fr?" fr":""}"><div class="evl"><div class="evd evt">${evClock(e)}</div>${fr?`<span class="st st-free">FREE</span>`:""}</div><div>
   <h3>${esc(e.n)}</h3><div class="meta">${[`<a class="plink" translate="no" href="#${p.id}" data-plink="${p.id}">${esc(e.at)}</a>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
-  ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?(/^\d/.test(e.ag)?"Ages ":"")+e.ag.replace("-","–"):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
+  ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?agLbl(e.ag):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${evStar(e)}</div></div></article>`}
 /* "This weekend" chip on Events: Saturday and Sunday of the current or coming weekend (just Sunday on a Sunday), by the site's own clock (SUN_TZ), whatever the visitor's device says. Picking a day turns it off. */
 let WKND=false;
@@ -2918,7 +2926,7 @@ function renderEvRow(){const box=$("#evrow");
     +l.slice(0,EVROW_MAX).map(({e,d})=>`<button type="button" class="evri" data-view="events"><span class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),esc(e.at),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></button>`).join("");
   box.hidden=false}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===ymd(today())&&evDoneToday(e,nowHM()))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
-  return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""} (next: ${esc(fmtDay(d))})</li>`).join("")}</ul></div>`}
+  return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""}${evRule(e)?` (next: ${esc(fmtDay(d))})`:""}</li>`).join("")}</ul></div>`}
 function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, activities":v==="clubs"?"Soccer, swim, violin, robotics":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
 function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));
   openPlan(e.p.id);$("#plDate").value=date;if(e.s)$("#plTime").value=e.s;if(e.e&&END_OK)$("#plEnd").value=e.e;$("#plNote").value="For the "+e.n+".";renderSame();planMoreHint()}
@@ -3014,6 +3022,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-plink],[da
 function showPlace(id){id=SAMEAS[id]||id;if(PHONE.matches){openSheet(id);return}setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint"><span>Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}.</span><button type="button" data-hint="in">Show indoor places</button></div>`}
+  if(!anyDay()&&!RANGE){const n=HOLN[F.day.slice(5)];if(n)h+=`<div class="hint"><span>${n[0]}: ${n[1]}. Check with the place before you go.</span></div>`}
   if(HOME.unset)h+=`<div class="hint"><span>Showing all of Maine.</span><button type="button" class="hloc" data-fromfocus="1">Choose your starting location</button></div>`;
   $("#hints").innerHTML=h}
 
@@ -3032,9 +3041,11 @@ function loadLeaflet(i){LSTATE="loading";mapMsg("Loading the map…");const base
   s.onerror=()=>{css.remove();s.remove();if(i+1<LEAF.length)loadLeaflet(i+1);else{LSTATE="fail";if(F.map)drawMap()}};
   document.head.appendChild(s)}
 function cssColor(v){const e=document.createElement("span");e.style.color=`var(${v})`;document.body.appendChild(e);const c=getComputedStyle(e).color;e.remove();return c}
-function renderDchips(){const b=$("#dchips");b.hidden=!!HOME.unset;if(HOME.unset){b.innerHTML="";return}
-  b.innerHTML=`<span class="dl">Drive time</span>`+DMINS.map(([v,l])=>`<button type="button" class="chip" data-dmin="${v}" aria-pressed="${v===ANYMIN?F.maxMin>=ANYMIN:F.maxMin===v}">${l}</button>`).join("")}
-$("#dchips").addEventListener("click",e=>{const c=e.target.closest("[data-dmin]");if(!c)return;F.maxMin=+c.dataset.dmin;render()});
+/* a search looks at any distance until the family taps a drive time themselves (F.dset), and the chips say so */
+function dAnySearch(){return!!F.q&&F.maxMin===DEF.maxMin&&!F.dset}
+function renderDchips(){const any=F.maxMin>=ANYMIN||VIEW!=="events"&&dAnySearch();const b=$("#dchips");b.hidden=!!HOME.unset;if(HOME.unset){b.innerHTML="";return}
+  b.innerHTML=`<span class="dl">Drive time</span>`+DMINS.map(([v,l])=>`<button type="button" class="chip" data-dmin="${v}" aria-pressed="${v===ANYMIN?any:!any&&F.maxMin===v}">${l}</button>`).join("")}
+$("#dchips").addEventListener("click",e=>{const c=e.target.closest("[data-dmin]");if(!c)return;F.maxMin=+c.dataset.dmin;F.dset=!!F.q;render()});
 function drawMap(){if(LSTATE==="ok")return drawStreetMap();if(LSTATE==="fail")return mapMsg(MAPFAIL("The map couldn't load right now."));if(!LSTATE)loadLeaflet(0)}
 /* "you are here": a full-size pin, drawn above the place dots */
 const HOMEPIN_PRIDE=`<svg viewBox="0 0 30 40" aria-hidden="true"><defs><clipPath id="hpc"><path d="M15 38.5S2.5 24.6 2.5 15a12.5 12.5 0 0 1 25 0c0 9.6-12.5 23.5-12.5 23.5z"/></clipPath><linearGradient id="hps" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity=".28"/><stop offset=".75" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#hpc)"><rect x="0" y="2.5" width="30" height="6.1" fill="#e40303"/><rect x="0" y="8.5" width="30" height="6.1" fill="#ff8c00"/><rect x="0" y="14.5" width="30" height="6.1" fill="#ffed00"/><rect x="0" y="20.5" width="30" height="6.1" fill="#008026"/><rect x="0" y="26.5" width="30" height="6.1" fill="#004dff"/><rect x="0" y="32.5" width="30" height="6.1" fill="#750787"/><rect x="0" y="0" width="30" height="40" fill="url(#hps)"/></g><path d="M15 38.5S2.5 24.6 2.5 15a12.5 12.5 0 0 1 25 0c0 9.6-12.5 23.5-12.5 23.5z" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M8.6 16.6L15 11l6.4 5.6v6.2h-4.3v-3.9h-4.2v3.9H8.6z" fill="#fff" stroke="rgba(0,0,0,.45)" stroke-width=".8" stroke-linejoin="round"/></svg>`;
@@ -3290,7 +3301,7 @@ const VISNOTE={friends:"Your friends and the people you invite can see this trip
 const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label class="hvis"><b>Who can see it${x.series?" (all upcoming dates)":""}</b><select data-tvis="${x.id}">${VISOPT.filter(o=>(o[0]!=="private"||SERIES_OK)&&(o[0]!=="invited"||INV_OK||x.vis==="invited")).map(o=>`<option value="${o[0]}"${x.vis===o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label><span class="note">${VISNOTE[x.vis]||VISNOTE.all}</span>${INV_OK&&GUEST_OK&&(x.vis==="friends"||x.vis==="invited")?`<label class="hguest"><input type="checkbox" data-tguest="${x.id}"${x.guests?" checked":""}> Let the families going invite their friends too</label>`:""}${r.length?`<p class="note">Removed: ${r.map(p=>`${esc(p.display_name||"A family")} <button type="button" class="link" data-letback="${p.user_id}">Let back</button>`).join(" · ")}</p>`:""}</div>`};
 async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("trip_removed_people",{trip:id});if(error)return;REMOVED[id]=data||[];if(TRIP===id)refreshTrip()}
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
-  const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
+  const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:h.open&&holUnsure(p,d)?"Check holiday hours. Usually: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const st=tideSt(p),tfl=p.fl.includes("tide"),lt=st?tideText(st,x.date,tfl):"",lu=lightUntil(p,d);
   if(st&&!TIDEC[st+"|"+x.date])tideLoad(st,x.date).then(()=>{if(TRIP===x.id&&TIDEC[st+"|"+x.date])refreshTrip()});
   const sub=[esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())+" · "+fmtTT(x)].concat(x.rule?[esc(repLabel(x.rule,d))]:[]).join(" · ");
@@ -5079,6 +5090,8 @@ function tourPlace(noScroll,again){const box=$("#tour");if(!box||TI<1)return;con
   if(side==="up"||side==="dn")a.style.left=clamp(cx-x-26,10,bw-62)+"px";else a.style.top=clamp(cy-y-22,8,bh-52)+"px";box.appendChild(a);
 }
 addEventListener("resize",()=>{if(TI>0)tourPlace(true)});
+/* a family that has already picked a town or started a search doesn't need the welcome card any more */
+{const go=()=>{if(TI===0){TI=-1;tourShow()}};document.addEventListener("fa-home",go);$("#q").addEventListener("input",go)}
 {let q=0;addEventListener("scroll",()=>{if(TI>0&&!q)q=requestAnimationFrame(()=>{q=0;tourPlace(true)})},{passive:true})}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-tour],[data-tournext],[data-tourback],[data-tourend]");if(!t)return;e.preventDefault();
   if(t.dataset.tour){TI=0;window.scrollTo({top:0})}else if(t.dataset.tournext)TI++;else if(t.dataset.tourback)TI=Math.max(0,TI-1);else TI=-1;tourShow()});
