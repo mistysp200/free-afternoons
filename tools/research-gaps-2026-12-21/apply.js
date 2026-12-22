@@ -48,7 +48,7 @@ for (const r of data) {
   if (r.confirm && (p.f || "").split(" ").includes("verify")) { const f = (q.f || "").split(" ").filter(x => x && x !== "verify").join(" "); if (f) q.f = f; else delete q.f; any = true; }
   if (any) want.set(hit[0], q);
 }
-const starts = []; lines.forEach((l, i) => { if (l.startsWith("{n:")) starts.push(i); });
+const starts = []; lines.forEach((l, i) => { if (/^\{(n|same|gone):/.test(l)) starts.push(i); });
 if (starts.length !== before.length) throw `${starts.length} listing lines but ${before.length} listings: stop`;
 for (const [i, q] of want) {
   const L = split(lines[starts[i]]), p = before[i];
