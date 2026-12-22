@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-H3tOqcB80X0Mw7xed4k8KeJYdI5x3hi1jsGbYdps0C8=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6Ij9m/mrYUKy/1rPHy6JCJix+f39ix9N2re3k7Qhp90=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="6c0d9a30ec"><meta name="fa-more" content="places-more.js?v=fe051f3384"><meta name="fa-build" content="1bc1820c08fe">
+<meta name="fa-data" content="6c0d9a30ec"><meta name="fa-more" content="places-more.js?v=fe051f3384"><meta name="fa-build" content="34c4e5843049">
 <title>North Jersey Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="750+ places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/">
@@ -1378,7 +1378,7 @@ dialog form{padding:20px}
 .pempty,.howto{font-size:14px;line-height:1.5;color:var(--mute)}.pempty .link,.howto .link{color:var(--sea2);font-weight:600;text-decoration:none}
 @media(hover:hover){.pempty .link:hover,.howto .link:hover{text-decoration:underline;text-underline-offset:3px}}
 /* the dialog close X: small, round, line icon, pinned to the top corner while the dialog scrolls */
-.dlgx{position:sticky;top:10px;float:right;z-index:5;margin:10px 10px 4px 12px;width:34px;height:34px;display:grid;place-items:center;padding:0;border:1px solid var(--hair);border-radius:999px;background:color-mix(in srgb,var(--card) 88%,transparent);color:var(--ink);cursor:pointer;box-shadow:var(--sh1);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .15s var(--ease),border-color .15s var(--ease)}
+.dlgx{position:sticky;top:10px;float:right;z-index:40;margin:10px 10px 4px 12px;width:34px;height:34px;display:grid;place-items:center;padding:0;border:1px solid var(--hair);border-radius:999px;background:color-mix(in srgb,var(--card) 88%,transparent);color:var(--ink);cursor:pointer;box-shadow:var(--sh1);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .15s var(--ease),border-color .15s var(--ease)}
 .dlgx svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 @media(hover:hover){.dlgx:hover{background:color-mix(in srgb,var(--sea2) 10%,var(--card));border-color:color-mix(in srgb,var(--sea2) 45%,var(--card))}}
 /* filter chip icons: line drawings in the site color, white on a picked chip */
@@ -2431,11 +2431,12 @@ document.addEventListener("click",e=>{if(document.querySelector("dialog[open]")|
   if(!open.length)return;const y0=inCard?inCard.getBoundingClientRect().top:0;
   open.forEach(c=>{c.querySelector(".det").hidden=true;const h=c.querySelector(".chead");if(h)h.setAttribute("aria-expanded","false")});
   if(inCard){const dy=inCard.getBoundingClientRect().top-y0;if(Math.abs(dy)>1)window.scrollBy(0,dy)}},true);
-/* A click on the dimmed area around a dialog closes it, unless something has been typed into it */
-document.addEventListener("click",e=>{const d=e.target;if(!(d instanceof HTMLDialogElement)||!d.open)return;const b=d.getBoundingClientRect();
+/* A tap on the dimmed area around a window closes it (tryClose asks first when it should). The press has to begin out there too,
+   so dragging to select words and letting go outside doesn't count. */
+{let from=null;document.addEventListener("pointerdown",e=>{from=e.target},true);
+document.addEventListener("click",e=>{const d=e.target,began=from;from=null;if(!(d instanceof HTMLDialogElement)||!d.open||began&&began!==d)return;const b=d.getBoundingClientRect();
   if(e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom)return;
-  const typed=[...d.querySelectorAll("textarea,input[type=text],input[type=email],input[type=search],input:not([type])")].some(f=>!f.hidden&&f.offsetParent&&f.value.trim()!==(f.defaultValue||"").trim());
-  if(!typed)d.close()});
+  tryClose(d)})}
 document.addEventListener("click",e=>{if(!e.target.closest("#pager [data-more]"))return;const from=LIMIT;LIMIT+=PAGE_SIZE;
   $("#list").insertAdjacentHTML("beforeend",cardsHTML(from,LIMIT));renderPager(SHOWN.length);
   const c=$("#list").querySelectorAll("article.card")[from];if(c)c.querySelector(".chead").focus({preventScroll:true})});
@@ -4285,20 +4286,38 @@ document.addEventListener("pointerdown",e=>{const t=$("#toast");if(!t.classList.
    Added on first open (so dialogs built later get it too); focus still lands where it did before, not on the X. */
 const DLGX='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>';
 const addX=d=>{let x=d.querySelector(":scope>.dlgx");if(x)return x;x=document.createElement("button");x.type="button";x.className="dlgx";
-  x.setAttribute("aria-label","Close");x.title="Close";x.innerHTML=DLGX;x.onclick=()=>d.close();d.prepend(x);sheetSwipe(d);return x};
+  x.setAttribute("aria-label","Close");x.title="Close";x.innerHTML=DLGX;x.onclick=()=>tryClose(d);d.prepend(x);sheetSwipe(d);
+  d.setAttribute("closedby","none");d.addEventListener("cancel",e=>{if(e.target===d){e.preventDefault();tryClose(d)}});return x};
+/* One rule for closing a window, whichever way: X, Back, Escape, a tap outside, a swipe, Cancel, Close or Not now. It asks only when
+   eight or more words someone typed would be lost, counted across the window's text boxes. Words that were there before they
+   started typing don't count. Saving and sending close the window themselves, or empty the box, so they never ask. */
+const BEFORE=new WeakMap();/* window -> what each text box held before it was typed in */
+const textBox=f=>f.tagName==="TEXTAREA"||f.tagName==="INPUT"&&/^(text|email|tel|url)$/.test(f.type)&&f.id!=="frQ";
+const boxKey=f=>f.id||f.name||f.getAttribute("aria-label")||"";/* by name, so a box redrawn while being typed in is still the same box */
+const words=v=>v.split(/\s+/).filter(Boolean);
+["focusin","beforeinput","input"].forEach(t=>document.addEventListener(t,e=>{const f=e.target,d=f.closest&&f.closest("dialog");if(!d||!textBox(f))return;
+  let m=BEFORE.get(d);if(!m)BEFORE.set(d,m=new Map);if(!m.has(boxKey(f)))m.set(boxKey(f),t==="input"?f.defaultValue:f.value)},true));
+document.addEventListener("close",e=>BEFORE.delete(e.target),true);
+function halfDone(d){const m=BEFORE.get(d);if(!m)return false;let n=0;
+  d.querySelectorAll("textarea,input").forEach(f=>{if(!textBox(f)||f.closest("[hidden]")||!m.has(boxKey(f)))return;/* a folded-away section still counts */
+    const had=words(m.get(boxKey(f)));words(f.value).forEach(w=>{const i=had.indexOf(w);if(i<0)n++;else had.splice(i,1)})});
+  return n>=8}
+const keepWriting=d=>halfDone(d)&&!confirm("Close this? What you've written hasn't been sent.");
+function tryClose(d){if(!d.open||keepWriting(d))return;if(d.id==="auth")AFTER_SIGNIN=null;d.close()}
+/* the buttons that only close: asked here, before their own handlers run */
+const CLOSERS="#plCancel,#auCancel,#auCancel2,#auClose,#sgCancel,#sgDone,#rulesCancel,[data-pldone],[data-tripclose],[data-teamclose],[data-rgclose],[data-xclose],button[value=ok],button[value=x]";
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(CLOSERS),d=b&&b.closest("dialog");
+  if(d&&keepWriting(d)){e.preventDefault();e.stopImmediatePropagation()}},true);
+/* Escape. closedby="none" (set in addX) keeps the browser from closing a window by itself, so this is the way; on a phone the
+   Back button then goes to the Back button block, which asks the same question. */
+addEventListener("keydown",e=>{if(e.key!=="Escape"||e.defaultPrevented||e.isComposing)return;const d=topDlg();if(d){e.preventDefault();if(!e.repeat)tryClose(d)}});
 /* Phones: swipe a sheet down to close it. Only when the sheet itself is scrolled to its top (or from the grab bar), and never over
-   something that scrolls or drags by itself, so it can't fight with reading. With a trip form or a message begun, it asks first. */
-const TOUCHED=new WeakSet();
-function halfDone(d){const v=[...d.querySelectorAll("textarea,input,select")].filter(f=>f.getClientRects().length&&f.type!=="search"&&f.id!=="frQ");
-  if(v.some(f=>f.tagName==="TEXTAREA"&&f.value.trim()&&(f.value!==f.defaultValue||/^(chatIn|dmIn)$/.test(f.id))))return true;
-  return TOUCHED.has(d)&&(/^(plan|sugg)$/.test(d.id)?v.length>0:v.some(f=>/^(text|email|tel|url)$/.test(f.type)&&f.value.trim()))}
+   something that scrolls or drags by itself, so it can't fight with reading. */
 function sheetSwipe(d){let g=null,run=0;
-  const touched=()=>TOUCHED.add(d),bd=o=>o==null?d.style.removeProperty("--bd"):d.style.setProperty("--bd",o.toFixed(2)),calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const bd=o=>o==null?d.style.removeProperty("--bd"):d.style.setProperty("--bd",o.toFixed(2)),calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
   const clear=()=>{run++;d.style.transition=d.style.transform=d.style.pointerEvents="";bd()};
   const slide=(y,ms,then)=>{const k=++run;if(calm())return then();d.style.transition="transform "+ms+"ms cubic-bezier(.2,.75,.25,1)";d.style.transform="translateY("+y+"px)";setTimeout(()=>{if(k===run)then()},ms+20)};
-  d.addEventListener("input",e=>{if(/^(plan|sugg)$/.test(d.id)||!/^(checkbox|radio)$/.test(e.target.type))touched()});
-  d.addEventListener("click",e=>{if(e.target.closest("#plAges button,#plWho button"))touched()});
-  d.addEventListener("close",()=>{TOUCHED.delete(d);g=null;clear();d.classList.remove("still")});
+  d.addEventListener("close",()=>{g=null;clear();d.classList.remove("still")});
   d.addEventListener("touchstart",e=>{if(g&&g.on)return;g=null;if(!PHONE.matches||e.touches.length>1)return;const t=e.touches[0],top=d.getBoundingClientRect().top,el=e.target;if(t.clientY<top)return;
     if(t.clientY-top>30){if(d.scrollTop>0||el.closest("textarea,select,input[type=range],iframe,.leaflet-container,.smenu,.toast"))return;
       for(let n=el;n&&n!==d;n=n.parentElement)if(n.scrollHeight>n.clientHeight+1&&/auto|scroll/.test(getComputedStyle(n).overflowY))return;
@@ -4311,14 +4330,11 @@ function sheetSwipe(d){let g=null,run=0;
   const end=e=>{const q=g;g=null;if(!q||!q.on)return;if(e.timeStamp-q.at>90)q.v=0;
     const go=e.type==="touchend"&&(q.dy>Math.min(140,d.offsetHeight*.3)||q.v>.5&&q.dy>24),ask=go&&halfDone(d);
     if(go&&!ask){d.style.pointerEvents="none";bd(0);slide(d.offsetHeight+20,180,()=>{if(d.open)d.close();else clear()})}
-    else{bd(1);slide(0,200,()=>{clear();if(ask&&d.open&&confirm("Close this? What you've written hasn't been sent."))d.close()})}};
+    else{bd(1);slide(0,200,()=>{clear();if(ask)tryClose(d)})}};
   d.addEventListener("touchend",end);d.addEventListener("touchcancel",end)}
 {const P=HTMLDialogElement.prototype,sm=P.showModal,sh=P.show;
   const wrap=f=>function(){const x=addX(this),r=f.call(this);DSTK=DSTK.filter(d=>d!==this&&d.open).concat(this);if(document.activeElement===x){const n=[...this.querySelectorAll("button,[href],input,select,textarea,[tabindex]:not([tabindex='-1'])")].find(e=>e!==x&&!e.disabled&&e.getClientRects().length);if(n)n.focus({preventScroll:true})}return r};
   P.showModal=wrap(sm);P.show=wrap(sh)}
-/* a tap outside any dialog closes it, unless something was typed in it (so a stray tap can't lose it) */
-document.querySelectorAll("dialog").forEach(d=>{d.addEventListener("input",()=>{d.dataset.typed="1"});d.addEventListener("close",()=>{delete d.dataset.typed});
-  d.addEventListener("click",e=>{if(e.target!==d||d.dataset.typed)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})});
 /* the phone tabs: Places and Events are both the list column, Trips is the trips column */
 function syncTabs(){const t=document.body.dataset.tab||"places";document.querySelectorAll("[data-tabbtn]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tabbtn===t&&(!b.dataset.tview||b.dataset.tview===VIEW))))}
 /* phones: a soft fade as another tab's content comes in. It starts after the new screen is drawn and runs beside the page, so it never holds up a tap */
@@ -5120,7 +5136,9 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
     if(history.state)return;HI++;SPARE++;AHEAD=[];history.replaceState({fa:HI,s:SID},"");later()}
   addEventListener("popstate",e=>{const st=e.state;if(!st||st.fa==null)return adopt();
     const k=st.fa;if(BUSY>=0){const mine=BUSY===k;BUSY=-1;clearTimeout(busyT);if(mine){HI=k;later();return}}
-    if(k===HI)return;clearTimeout(T);const tab=S[lastTab()];Object.assign(tab,snap());
+    if(k===HI)return;
+    if(k<HI&&S.slice(k+1).some(x=>{const d=x.t==="d"?document.getElementById(x.id):x.t==="c"&&PSID===x.id?psd:null;/* a place's sheet counts as its card */return d&&d.open&&keepWriting(d)})){BUSY=HI;clearTimeout(busyT);busyT=setTimeout(()=>{BUSY=-1},1200);history.go(HI-k);return}
+    clearTimeout(T);const tab=S[lastTab()];Object.assign(tab,snap());
     if(k<HI){const gone=S.slice(k+1);S=S.slice(0,k+1);gone.forEach((x,i)=>AHEAD[k+1+i]=x);HI=k;SPARE=Math.max(0,HI-(S.length-1));
       show(gone);save();if(!gone.length)history.back()/* nothing was open there any more: don't make them press twice */}
     else{const was=S.length;for(let i=HI+1;i<=k;i++){const x=AHEAD[i];if(x&&!SPARE&&(x.t==="t"||x.t==="c"))S.push(x);else SPARE++}
