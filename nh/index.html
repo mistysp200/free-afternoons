@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QOL/fRsdggyyQT/zaD2sq0FQuVuKaaN2Y788zGJPgMc=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-dPRw/cCtJJ1kfVGv4kQfRSBUPfogUgjAc7mL+ClrvJg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="933a2ea7c7">
 <title>New Hampshire Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
@@ -477,6 +477,8 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .tshare .btn{text-decoration:none}
 .schedh{margin:18px 2px 8px;padding-top:14px;border-top:1px solid var(--line)}
 .schedh h3{margin:0;font-size:17px}
+.pinh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 2px -4px;font-size:14px;color:var(--mute)}
+.pinned{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:6px}
 .schedh p{margin:2px 0 0;font-size:13px;color:var(--mute)}
 .st-season{background:color-mix(in srgb,var(--warn) 14%,transparent);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent)}
 .tags{display:flex;align-items:flex-end;gap:10px;padding:0 14px 12px}
@@ -2303,6 +2305,13 @@ function renderSheet(){const s=$("#sheet"),prev=shotSheet(s);
   </div>`;floatActive(s,prev)}
 
 /* ---------- results ---------- */
+/* A place page's "Open in the planner" (#go=p12) pins that one card at the top of the list, open. It stays through
+   background redraws (drive times, sign-in) and lets go when the search or view changes, or with "Back to the full list". */
+let PIN=null;
+const pinKey=()=>JSON.stringify([VIEW,XC,F.q,F.day,RANGE,F.tod,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.lt,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort]);
+function goPlace(id){id=SAMEAS[id]||id;if(!PLACES.some(p=>p.id===id))return;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}
+  FOPEN=false;PIN={id,open:true,key:null};$("#list").innerHTML="";render();toResults(false)}
+document.addEventListener("click",e=>{if(!e.target.closest("[data-unpin]"))return;PIN=null;render();toResults(false)});
 function render(){setTimes();
   if(HOME.unset&&F.sort==="dist")F.sort="suggested";$("#sort option[value=dist]").disabled=!!HOME.unset;
   store.set("fa.filters.v2",{sort:F.sort,map:F.map});
@@ -2326,6 +2335,7 @@ function render(){setTimes();
   {const sch=rows.filter(r=>r.st.k==="sched");if(!inXC()&&sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
   if(F.sort==="suggested"&&!inXC())mixKinds(rows);
   SHOWN=rows;renderPlanner();renderXC();
+  if(PIN){const k=pinKey();if(PIN.key==null)PIN.key=k;else if(PIN.key!==k){PIN=null;const x=$("#list .pinned");if(x){x.previousElementSibling.remove();x.remove()}}}
   renderEvRow();
   if(VIEW==="events"){renderEvents();$("#mapwrap").hidden=true;renderCal();renderSoon();renderBell();updateFbar();return}
   if(inXC()){$("#rh").textContent=F.q?"Sports & clubs search":"Sports & clubs";$("#count").textContent=nDrop()+" listing"+(nDrop()===1?"":"s")}
@@ -2340,7 +2350,10 @@ function render(){setTimes();
   const psig=JSON.stringify([VIEW,XC,F.q,F.day,RANGE,F.tod,F.s,F.e,F.eve,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.lt,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort,HOME.ll]);
   if(psig!==PAGESIG){PAGESIG=psig;LIMIT=PAGE_SIZE}
   renderPager(rows.length);
-  $("#list").innerHTML=rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favorites yet. Tap a saved <b>★</b> and choose Favorite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`;
+  const pr=PIN&&STALL.find(r=>r.p.id===PIN.id);
+  if(PIN){const d=$("#list .pinned .det");if(d)PIN.open=!d.hidden}
+  $("#list").innerHTML=(pr?`<div class="pinh"><span>From your link</span><button type="button" class="link" data-unpin="1">Back to the full list</button></div><div class="pinned">${cardHTML(pr)}</div>`:"")+(rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favorites yet. Tap a saved <b>★</b> and choose Favorite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`);
+  if(pr&&PIN.open)openCard(PIN.id);
   $("#mapwrap").hidden=!F.map;$("#mapBtn").setAttribute("aria-pressed",F.map);$("#mapBtnT").textContent=F.map?"Hide map":"Map";$("#sort").value=F.sort;
   if(F.map)drawMap();renderCal();renderSoon();renderBell();updateFbar()}
 /* ---------- Filters bar: sits right above the results and sticks under the header while scrolling; the panel drops down from it ---------- */
@@ -2408,7 +2421,7 @@ function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p
 let RDIN=null;const RDAT=[6,20];
 const rdAfter=i=>{const j=RDAT.indexOf(i+1);return RDIN&&!F.q&&!inXC()&&j>=0&&i+1<SHOWN.length?RDIN(j):""};
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(!inXC()&&r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+cardHTML(r)+rdAfter(i)}).join("")}
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(!inXC()&&r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+(PIN&&PIN.id===r.p.id?"":cardHTML(r))+rdAfter(i)}).join("")}
 /* "Pick your own" on a card, with what's usually ready on the chosen day */
 function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ripe(p,chosenMon());
   return`<span class="tag pyo">Pick your own${r.length?": "+esc(r.join(", ").toLowerCase()):""}</span>`}
@@ -4543,7 +4556,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
         RANGE=null;F=Object.assign({},DEF,{sort:F.sort,map:F.map,day:"any",maxMin:ANYMIN,topics:ts});setTab("places");setView("places");SUBSIG=PAGESIG;
         /* stop at the filter chips just above the list, so the subject is in view */
         setTimeout(()=>{toResults(false);const c=$("#achips");if(c.offsetHeight)window.scrollBy(0,c.getBoundingClientRect().top-fbarTop()-$("#fbar").offsetHeight-10)});return}
-      m=location.hash.match(/^#go=(p\d+)$/);if(m){history.replaceState(null,"",location.pathname+location.search);showPlace(m[1])}};
+      m=location.hash.match(/^#go=(p\d+)$/);if(m){history.replaceState(null,"",location.pathname+location.search);goPlace(m[1])}};
     let SUBSIG="";document.addEventListener("click",()=>setTimeout(()=>{if(/^#subj=/.test(location.hash)&&PAGESIG!==SUBSIG)history.replaceState(null,"",location.pathname+location.search)}));
     addEventListener("hashchange",fromHash);setTimeout(fromHash);
   }
