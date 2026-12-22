@@ -6,8 +6,8 @@ bullets, apply.js, card.patch and HANDOFF.md don't depend on it and can be used 
 LOOKS-WRONG.md flags 287 listings. 290 are counted here, because three duplicate North Jersey listings are counted with the ones they repeat.
 
 - Settled: 73. Looked up on official pages and written, with sources.
-- Drafted: 139. Written, with sources, but not reread yet, so read each one against its source first.
-- Left: 78. Nothing usable was saved. Start these from LOOKS-WRONG.md.
+- Drafted: 217. Written, with sources, but not reread yet, so read each one against its source first.
+- Left: 0. Nothing usable was saved. Start these from LOOKS-WRONG.md.
 
 In corrections-UNFINISHED.json each line has the new ed, tip, wg and wt, the source, why, any lapsing rows (xt) and any other field to
 change (set), beside the text it replaces (was). A verdict of fine means the listing stays as it is. softened means nothing official
@@ -97,9 +97,9 @@ settled the doubt, so the detail was loosened or taken out.
 - Calgary Canoe Club canoe rentals and youth paddling camps (Calgary): fixed
 - Crossfield Municipal Library (Crossfield): fixed
 
-## Drafted (139)
+## Drafted (217)
 
-### Maine (86)
+### Maine (114)
 
 - Patten Free Library (Bath): fixed
 - Mitchell Field (Harpswell): fixed
@@ -151,15 +151,20 @@ settled the doubt, so the detail was loosened or taken out.
 - Boy Scout Point Town Park (Vinalhaven): fixed
 - Nequasset Park (Woolwich): fixed
 - Long Cove Headwaters Preserve (Searsport): fixed
+- Turtle Head Preserve (Islesboro): softened
 - South Bay Narrows (Cobscook Shores) (Lubec): fixed
 - Denbow Bluffs (Cobscook Shores) (Lubec): fixed
 - Pike Lands Preserve (Lubec): fixed
 - Ingersoll Point Preserve (Addison): fixed
 - Ogunquit Beach (Main Beach) (Ogunquit): fine
 - Footbridge Beach (Ogunquit): fine
+- Hilton-Winn Preserve (York): softened
+- Gardiner Public Library (Gardiner): softened
 - Urban Air Adventure Park Bangor (Bangor): fixed
 - Schooner Mini Golf (Saco): fixed
+- Lura Hoit Memorial Pool (Hampden): softened
 - Hosmer Field Complex (Rumford): fixed
+- Wonder Mountain Fun Park (Wells): softened
 - Gifford's Ice Cream and Mini Golf, Waterville (Waterville): fixed
 - Gifford's Ice Cream and Mini Golf, Skowhegan (Skowhegan): fixed
 - Kenneth E. Stoddard Shell Museum (Boothbay): fixed
@@ -187,8 +192,64 @@ settled the doubt, so the detail was loosened or taken out.
 - Maine Evolution Youth Hockey (Gorham): softened
 - The Telling Room (Portland): fixed
 - MIKA Manchester (Manchester): fixed
+- MIKA Skowhegan (Skowhegan): fixed
+- Scarborough Soccer Club (Scarborough): fixed
+- Kennebunkport Parks & Recreation (youth programs) (Kennebunkport): fixed
+- Washington County 4-H (Machias): fixed
+- Thomaston Recreation (youth programs) (Thomaston): fixed
+- Madison Recreation Department (youth programs) (Madison): fixed
+- Bethel Outdoor Adventure river trips (kayak, canoe and tube) (Bethel): fixed
+- Perception of Aroostook (kayak and paddleboard rentals) (Presque Isle): fixed
+- Fort Fairfield Community Center Open Gym (Fort Fairfield): fixed
+- Denmark Public Library (Denmark): softened
+- Lubec Farmers' Market (Lubec): fixed
+- Fort Fairfield Blockhouse Museum (Fort Fairfield): fixed
+- Hartford Beach (Hartford): fine
+- Bob's Sugarhouse (Dover-Foxcroft): fixed
+- Groves House (Smithfield Maine Historical Society) (Smithfield): fixed
+- Pittsfield Depot House Museum (Pittsfield): fixed
+- Gray Public Library (Gray): fixed
+- USM Art Gallery (Gorham) (Gorham): fixed
+- Sandy Hill Farm (Eliot): fixed
+- White Mountain National Forest: Lord Hill Network (Stow): fixed
+- Limington Parks & Recreation (youth programs) (Limington): fixed
+- Abbot Historical Society (Abbot): fixed
+- Massabesic Little League (Lyman): fixed
 
-### North Jersey (23)
+### New Hampshire (30)
+
+- Jericho Mountain State Park (Berlin): fixed
+- Creek Farm (Portsmouth): fixed
+- Hoyt Wildlife Sanctuary (Madison): softened
+- Ashuelot Recreational Rail Trail (Keene): fixed
+- Conway Branch Rail Trail (Ossipee): fixed
+- Contoocook Beach (Jaffrey): fixed
+- Crown Hill Pool (Nashua): fixed
+- Hudson Greeley Park (Hudson): fixed
+- Bartlett Beach (Laconia): fixed
+- Nebi Park (Dover): fixed
+- Whaleback Mountain (Enfield): fixed
+- Everett Arena (Concord): fixed
+- Boutwell's Bowling Center (Concord): fixed
+- Eastman Cross Country Center (Grantham): fixed
+- Whitefield Public Library (Whitefield): fixed
+- Andover Public Library (Andover): softened
+- Concord Public Library (Concord): fixed
+- Franklin Public Library (Franklin): fixed
+- Hill Public Library (Hill): softened
+- Tracy Memorial Library (New London): fixed
+- Chesterfield Public Library (Chesterfield): fixed
+- Hanover Town Library (Etna Library) (Etna): fixed
+- Holderness Free Library (Holderness): fixed
+- Orozco Murals, Baker-Berry Library (Hanover): softened
+- Brookdale Fruit Farm (Hollis): fixed
+- Ham Arena (Conway): fine
+- Conway Scenic Railroad (North Conway): fixed
+- Seacoast Repertory Theatre (Portsmouth): softened
+- WeAre Home Educators Co-op (Goffstown): fixed
+- Meredith Parks and Recreation (Meredith): fixed
+
+### North Jersey (39)
 
 - Park Lake (Rockaway): remove
 - Memorial Park (Rockaway) (Rockaway): fixed
@@ -213,8 +274,24 @@ settled the doubt, so the detail was loosened or taken out.
 - Sussex County Library (Main Library) (Newton): fixed
 - Readington Township Library (Whitehouse Station): fixed
 - Three Bridges Library (Three Bridges): fixed
+- Brooklyn Botanic Garden (Brooklyn): fixed
+- Stonerow Tree Farm (Branchville): fixed
+- The Evergreen Farm (Lebanon): fixed
+- Sky Zone Wayne (Wayne): fixed
+- Wild West City (Stanhope): fixed
+- Masar Park (Montville): fixed
+- Lake Parsippany Park (Parsippany): softened
+- Stonybrook Swim Club (Butler): fixed
+- Pompton Valley Rail Trail (Pequannock): fixed
+- Greenwood Gardens (Short Hills): fixed
+- Lincoln Park Beach Club (Lincoln Park): fixed
+- Big SNOW American Dream (SNOW Play and Tubing) (East Rutherford): fixed
+- Yogi Berra Museum & Learning Center (Little Falls): fixed
+- Museum of Early Trades & Crafts (Madison): fixed
+- Calderone School of Music East Hanover (East Hanover): fixed
+- Kinnelon Junior Football and Cheer (Kinnelon): fixed
 
-### Central Alberta (30)
+### Central Alberta (34)
 
 - Maskepetoon Park (Red Deer): fixed
 - Homeschool Sports Sampler (Collicutt Centre) (Red Deer): fixed
@@ -225,9 +302,13 @@ settled the doubt, so the detail was loosened or taken out.
 - Penhold & District Public Library (Penhold): fixed
 - Didsbury Municipal Library (Didsbury): fixed
 - The Confluence Historic Site & Parkland (Fort Calgary) (Calgary): fixed
+- Muttart Conservatory (Edmonton): softened
+- Edmonton Valley Zoo (Edmonton): fixed
 - Trailblazer On The Farm (Sylvan Lake): fixed
 - Koinonia@Home (Koinonia Christian School Red Deer) (Red Deer): fixed
+- Bow Habitat Station & Sam Livingston Fish Hatchery (Calgary): fine
 - Fort Heritage Precinct (NWMP Fort) (Fort Saskatchewan): fixed
+- Government House (Edmonton): fixed
 - Big Knife Provincial Park (Flagstaff County): fixed
 - Arrowwood Municipal Library (Arrowwood): fixed
 - Hussar Arena (Hussar): softened
@@ -247,94 +328,4 @@ settled the doubt, so the detail was loosened or taken out.
 - BGC Camrose (Camrose): fixed
 - Bronx Bowling (Edmonton): fixed
 
-## Left (78)
-
-### Maine (28)
-
-- Turtle Head Preserve (Islesboro)
-- Hilton-Winn Preserve (York)
-- Gardiner Public Library (Gardiner)
-- Lura Hoit Memorial Pool (Hampden)
-- Wonder Mountain Fun Park (Wells)
-- MIKA Skowhegan (Skowhegan)
-- Scarborough Soccer Club (Scarborough)
-- Kennebunkport Parks & Recreation (youth programs) (Kennebunkport)
-- Washington County 4-H (Machias)
-- Thomaston Recreation (youth programs) (Thomaston)
-- Madison Recreation Department (youth programs) (Madison)
-- Bethel Outdoor Adventure river trips (kayak, canoe and tube) (Bethel)
-- Perception of Aroostook (kayak and paddleboard rentals) (Presque Isle)
-- Fort Fairfield Community Center Open Gym (Fort Fairfield)
-- Denmark Public Library (Denmark)
-- Lubec Farmers' Market (Lubec)
-- Fort Fairfield Blockhouse Museum (Fort Fairfield)
-- Hartford Beach (Hartford)
-- Bob's Sugarhouse (Dover-Foxcroft)
-- Groves House (Smithfield Maine Historical Society) (Smithfield)
-- Pittsfield Depot House Museum (Pittsfield)
-- Gray Public Library (Gray)
-- USM Art Gallery (Gorham) (Gorham)
-- Sandy Hill Farm (Eliot)
-- White Mountain National Forest: Lord Hill Network (Stow)
-- Limington Parks & Recreation (youth programs) (Limington)
-- Abbot Historical Society (Abbot)
-- Massabesic Little League (Lyman)
-
-### New Hampshire (30)
-
-- Jericho Mountain State Park (Berlin)
-- Creek Farm (Portsmouth)
-- Hoyt Wildlife Sanctuary (Madison)
-- Ashuelot Recreational Rail Trail (Keene)
-- Conway Branch Rail Trail (Ossipee)
-- Contoocook Beach (Jaffrey)
-- Crown Hill Pool (Nashua)
-- Hudson Greeley Park (Hudson)
-- Bartlett Beach (Laconia)
-- Nebi Park (Dover)
-- Whaleback Mountain (Enfield)
-- Everett Arena (Concord)
-- Boutwell's Bowling Center (Concord)
-- Eastman Cross Country Center (Grantham)
-- Whitefield Public Library (Whitefield)
-- Andover Public Library (Andover)
-- Concord Public Library (Concord)
-- Franklin Public Library (Franklin)
-- Hill Public Library (Hill)
-- Tracy Memorial Library (New London)
-- Chesterfield Public Library (Chesterfield)
-- Hanover Town Library (Etna Library) (Etna)
-- Holderness Free Library (Holderness)
-- Orozco Murals, Baker-Berry Library (Hanover)
-- Brookdale Fruit Farm (Hollis)
-- Ham Arena (Conway)
-- Conway Scenic Railroad (North Conway)
-- Seacoast Repertory Theatre (Portsmouth)
-- WeAre Home Educators Co-op (Goffstown)
-- Meredith Parks and Recreation (Meredith)
-
-### North Jersey (16)
-
-- Brooklyn Botanic Garden (Brooklyn)
-- Stonerow Tree Farm (Branchville)
-- The Evergreen Farm (Lebanon)
-- Sky Zone Wayne (Wayne)
-- Wild West City (Stanhope)
-- Masar Park (Montville)
-- Lake Parsippany Park (Parsippany)
-- Stonybrook Swim Club (Butler)
-- Pompton Valley Rail Trail (Pequannock)
-- Greenwood Gardens (Short Hills)
-- Lincoln Park Beach Club (Lincoln Park)
-- Big SNOW American Dream (SNOW Play and Tubing) (East Rutherford)
-- Yogi Berra Museum & Learning Center (Little Falls)
-- Museum of Early Trades & Crafts (Madison)
-- Calderone School of Music East Hanover (East Hanover)
-- Kinnelon Junior Football and Cheer (Kinnelon)
-
-### Central Alberta (4)
-
-- Muttart Conservatory (Edmonton)
-- Edmonton Valley Zoo (Edmonton)
-- Bow Habitat Station & Sam Livingston Fish Hatchery (Calgary)
-- Government House (Edmonton)
+## Left (0)
