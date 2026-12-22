@@ -4114,26 +4114,37 @@
   "site": "nnj",
   "town": "Haworth",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "neighbor",
+  "run_by": "Closter Recreation Commission",
+  "serves": [
+   "Closter",
+   "Haworth"
+  ],
+  "serves_src": "https://www.closterrec.com/uploads/9/4/4/3/9443482/winter_registration_letter_haworth.pdf",
+  "sports": [
+   "basketball",
+   "indoor soccer",
+   "wrestling",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.closterrec.com/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
-   "https://files.constantcontact.com/7ac334f7701/606dcff0-97aa-4c57-a580-31ffe56c4b92.pdf?rdr=true"
+   "https://www.closterrec.com/",
+   "https://www.closterrec.com/uploads/9/4/4/3/9443482/winter_registration_letter_haworth.pdf",
+   "https://www.closterrec.com/tri-town-baseball--softball.html"
   ],
   "listing": null,
-  "others": [],
-  "looked": [
-   "https://files.constantcontact.com/7ac334f7701/606dcff0-97aa-4c57-a580-31ffe56c4b92.pdf?rdr=true",
-   "search: Haworth New Jersey recreation commission youth sports registration",
-   "search: Closter Recreation Commission Haworth residents",
-   "lead: http://www.closterrec.com"
+  "others": [
+   {
+    "n": "Tri-Town Baseball & Softball",
+    "url": "https://www.closterrec.com/tri-town-baseball--softball.html",
+    "what": "baseball and softball; the committee has Closter, Demarest and Haworth members"
+   }
   ],
-  "note": "Strong lead: Closter Recreation's winter sports flyer says CommunityPass sign-up opens for Closter and Haworth residents, but its dates fit 2022."
+  "note": "Closter Recreation writes a separate winter sports letter for Haworth saying sign-up is open to Closter and Haworth residents (its dates fit fall 2025; the current page links it beside 2026-27 winter sports). Sign-up is at register.communitypass.net/closter. The Closter listing belongs to batch x-bergen-1, so none was written here. No official page found for fall outdoor soccer."
  },
  {
   "site": "nnj",
@@ -4199,7 +4210,13 @@
   "serves_src": "https://saddleriver.gov/sports_program",
   "sports": [
    "baseball",
-   "softball"
+   "softball",
+   "soccer",
+   "football",
+   "flag football",
+   "cheer",
+   "lacrosse",
+   "wrestling"
   ],
   "url": "https://hhksrbaseball.com/",
   "url_what": "youth sports page",
@@ -4207,10 +4224,11 @@
   "src": [
    "https://hhksrbaseball.com/",
    "https://hohokussaddleriversoccer.teamsnapsites.com",
+   "https://hohokussaddleriversoccer.teamsnapsites.com/field-locations/",
    "https://saddleriver.gov/community_groups",
    "https://saddleriver.gov/sports_program"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Ho-Ho-Kus / Saddle River Soccer",
@@ -4225,7 +4243,7 @@
    {
     "n": "Highlands Lacrosse Association",
     "url": "https://highlandslacrosse.com/",
-    "what": "lacrosse, K to grade 8; Allendale, Ho-Ho-Kus, Upper Saddle River, Saddle River, Waldwick and Midland Park"
+    "what": "lacrosse, K to grade 8; six towns including Ho-Ho-Kus"
    },
    {
     "n": "Northern Highlands Junior Wrestling",
@@ -4233,7 +4251,7 @@
     "what": "wrestling; Upper Saddle River, Saddle River, Ho-Ho-Kus and Allendale"
    }
   ],
-  "note": "Ho-Ho-Kus and Saddle River field teams together, sport by sport. Saddle River's official page is the one that lists them all. The Ho-Ho-Kus borough recreation page was not found by search."
+  "note": "Ho-Ho-Kus and Saddle River field teams together. Saddle River's official page (saddleriver.gov/sports_program) lists the shared leagues; no Ho-Ho-Kus borough recreation page was found by search. Two listings written, baseball/softball and soccer. If the Saddle River batch also lists the baseball league, keep one."
  },
  {
   "site": "nnj",
@@ -4271,26 +4289,31 @@
   "site": "nnj",
   "town": "Little Ferry",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "own",
+  "run_by": "Little Ferry Recreation",
+  "serves": [
+   "Little Ferry",
+   "South Hackensack"
+  ],
+  "serves_src": "https://www.southhackensacknj.org/wordpress/wp-content/uploads/2024/01/2024-LFSH-Spring-Flyer.pdf",
+  "sports": [
+   "basketball",
+   "soccer",
+   "football",
+   "baseball"
+  ],
+  "url": "https://littleferrynj.org/departments-boards/recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
-   "https://southhackensacknj.org/recreation",
-   "https://www.southhackensacknj.org/news/2026/01/18/lfsh-spring-soccer-season-registration-now-open/",
-   "https://littleferry.k12.nj.us/page/community-main"
+   "https://littleferrynj.org/departments-boards/recreation",
+   "https://littleferrynj.org/news/basketball-registration",
+   "https://www.southhackensacknj.org/wordpress/wp-content/uploads/2024/01/2024-LFSH-Spring-Flyer.pdf",
+   "https://southhackensacknj.org/recreation"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
-  "looked": [
-   "https://southhackensacknj.org/recreation",
-   "search: Little Ferry New Jersey recreation department youth sports registration"
-  ],
-  "note": "South Hackensack's recreation page says it shares baseball, softball, football and soccer with Little Ferry."
+  "note": "Only soccer is clearly shared with South Hackensack (the LFSH season, 2024 flyer; the 2026 season was also announced). South Hackensack's page says it shares baseball, softball, football and soccer with Little Ferry. The borough page says football is through the P.A.L. and baseball through Little League, with no links. Sign-up: register.communitypass.net/littleferry"
  },
  {
   "site": "nnj",
@@ -4411,47 +4434,95 @@
   "site": "nnj",
   "town": "Maywood",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Maywood Youth Athletic Association",
+  "serves": [
+   "Maywood",
+   "Rochelle Park",
+   "Hackensack",
+   "Carlstadt",
+   "East Rutherford"
+  ],
+  "serves_src": "https://dt5602vnjxv0c.cloudfront.net/portals/5797/docs/myaa%20by-laws%20-%20rev.%20november%202025.pdf",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "swimming"
+  ],
+  "url": "https://www.maywoodnj.com/index.asp?SEC=7913E3D3-B911-433C-8B5F-C2B5B6C28A7C",
+  "url_what": "department page",
+  "link_ok": "opened",
   "src": [
-   "https://dt5602vnjxv0c.cloudfront.net/portals/5797/docs/myaa%20by-laws%20-%20rev.%20november%202025.pdf"
-  ],
-  "listing": null,
-  "others": [],
-  "looked": [
+   "https://www.maywoodnj.com/index.asp?SEC=7913E3D3-B911-433C-8B5F-C2B5B6C28A7C",
+   "https://sports.bluesombrero.com/default.aspx?tabid=486575",
    "https://dt5602vnjxv0c.cloudfront.net/portals/5797/docs/myaa%20by-laws%20-%20rev.%20november%202025.pdf",
-   "https://www.maywoodnj.com/about-maywood"
+   "https://www.mrpgs.org/"
   ],
-  "note": "Maywood Youth Athletic Association by-laws (Nov 2025) name Maywood, Rochelle Park, Hackensack, Carlstadt and East Rutherford."
+  "listing": "new",
+  "others": [
+   {
+    "n": "Maywood Youth Athletic Association",
+    "url": "https://sports.bluesombrero.com/default.aspx?tabid=486575",
+    "what": "recreation baseball"
+   },
+   {
+    "n": "Maywood/Rochelle Park Girls Softball",
+    "url": "https://www.mrpgs.org/",
+    "what": "girls softball"
+   },
+   {
+    "n": "Maywood Dolphins Swim Team",
+    "url": "https://www.maywoodswim.com/",
+    "what": "swim team"
+   }
+  ],
+  "note": "The link is the borough recreation page, which lists all three groups and Community Pass. The association's own site still shows a spring 2022 notice, but its by-laws are from November 2025 and say recreation teams draw from residents of all five towns named. Its site only mentions rec soccer in passing."
  },
  {
   "site": "nnj",
   "town": "Midland Park",
   "county": "Bergen",
-  "kind": "own",
-  "run_by": "Midland Park Sports and Recreation Department",
+  "kind": "league",
+  "run_by": "Midland Park Baseball Association",
   "serves": [
    "Midland Park"
   ],
   "serves_src": null,
   "sports": [
+   "baseball",
+   "softball",
+   "lacrosse",
    "track and field"
   ],
   "url": "https://www.midlandparknj.gov/sports-and-recreation-department",
   "url_what": "department page",
   "link_ok": "opened",
   "src": [
-   "https://www.midlandparknj.gov/sports-and-recreation-department"
+   "https://www.midlandparknj.gov/sports-and-recreation-department",
+   "https://www.midlandparknj.org/print/308",
+   "https://tshq.bluesombrero.com/midlandparkbaseball",
+   "https://saddleriver.gov/sports_program"
   ],
-  "listing": null,
-  "others": [],
-  "note": "Page has a Sports Registrations link; sports not yet read."
+  "listing": "new",
+  "others": [
+   {
+    "n": "Midland Park Baseball Association",
+    "url": "https://tshq.bluesombrero.com/midlandparkbaseball",
+    "what": "rec baseball April to June, plus travel"
+   },
+   {
+    "n": "Midland Park softball",
+    "url": "https://tshq.bluesombrero.com/midlandparksoftball",
+    "what": "softball (found by search, not opened)"
+   },
+   {
+    "n": "Highlands Lacrosse Association",
+    "url": "https://highlandslacrosse.com/",
+    "what": "lacrosse, K to grade 8; Midland Park is one of six towns"
+   }
+  ],
+  "note": "The link is the borough's Sports and Recreation Department, which has a Sports Registrations link; the reader could not show which sports sit behind it, so check by eye. Baseball is the only league confirmed on its own page. Soccer, basketball and wrestling were not confirmed."
  },
  {
   "site": "nnj",
@@ -4487,7 +4558,7 @@
   "others": [
    {
     "n": "Montvale Recreation Department",
-    "url": "https://www.montvalenj.gov/departments/recreation/",
+    "url": "https://www.montvalenj.gov/departments/recreation/recreation-programs/",
     "what": "girls volleyball, tennis, golf and pickleball lessons, basketball camp and summer camp"
    }
   ],
@@ -4497,23 +4568,40 @@
   "site": "nnj",
   "town": "Moonachie",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "neighbor",
+  "run_by": "Wood-Ridge Board of Recreation",
+  "serves": [
+   "Wood-Ridge",
+   "Moonachie"
+  ],
+  "serves_src": "https://www.woodridgenj.gov/Departments/football-and-cheering",
+  "sports": [
+   "football",
+   "cheer",
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer",
+   "track and field",
+   "wrestling"
+  ],
+  "url": "https://www.woodridgenj.gov/Departments/recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
-   "https://www.woodridgenj.gov/Departments/recreation"
+   "https://www.woodridgenj.gov/Departments/recreation",
+   "https://www.woodridgenj.gov/Departments/football-and-cheering",
+   "https://www.woodridgenj.gov/News/View/2599/wood-ridge-moonachie-little-league-registration-is-open"
   ],
   "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.woodridgenj.gov/Departments/recreation"
+  "others": [
+   {
+    "n": "Wood-Ridge / Moonachie Little League",
+    "url": "https://tshq.bluesombrero.com/woodridgemoonachiell",
+    "what": "baseball and softball; proof of residency in either town"
+   }
   ],
-  "note": "Wood-Ridge recreation page lists a Moonachie liaison on its Board of Recreation."
+  "note": "The football and cheering page says only Wood-Ridge and Moonachie residents may register for football, $50 per child or $150 for three or more siblings of either town. The Board of Recreation has a Moonachie liaison. The soccer and basketball pages do not say whether Moonachie children may join. The Wood-Ridge listing belongs to batch x-bergen-3, so none was written here."
  },
  {
   "site": "nnj",
@@ -4558,7 +4646,7 @@
   "town": "North Arlington",
   "county": "Bergen",
   "kind": "league",
-  "run_by": "North Arlington's volunteer leagues, listed by the Recreation Department",
+  "run_by": "North Arlington's volunteer leagues, listed by the North Arlington Recreation Department",
   "serves": [
    "North Arlington"
   ],
@@ -4620,36 +4708,63 @@
    "softball",
    "baseball"
   ],
-  "url": "https://www.northvalenjrec.com/",
+  "url": "https://www.northvalenjrec.com/registration",
   "url_what": "program list and sign-up",
-  "link_ok": "linked",
+  "link_ok": "opened",
   "src": [
+   "https://www.northvalenjrec.com/registration",
+   "https://www.northvalenjrec.com/",
    "https://www.boroughofnorthvale.com/community-services/recreation"
   ],
   "listing": "new",
   "others": [],
-  "note": "Borough page also lists Junior Marksmen. Old Tappan's page says Northern Valley PAL runs flag football for Old Tappan and Northvale residents."
+  "note": "Old Tappan's page says Northern Valley PAL runs flag football for Old Tappan and Northvale residents. Northvale's borough page also lists Junior Marksmen."
  },
  {
   "site": "nnj",
   "town": "Norwood",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Norwood New Jersey Bergen County recreation commission youth sports registration",
-   "https://www.norwoodboro.org/live-feed/"
+  "kind": "league",
+  "run_by": "Norwood Softball Baseball League",
+  "serves": [
+   "Norwood"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "softball",
+   "T-ball",
+   "basketball",
+   "football",
+   "cheer"
+  ],
+  "url": "https://norwoodsbl.com/",
+  "url_what": "youth sports page",
+  "link_ok": "linked",
+  "src": [
+   "https://www.norwoodboro.org/live-feed/?page_no=3",
+   "https://www.norwoodboro.org/live-feed?page_no=2",
+   "https://www.norwoodboro.org/page/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Norwood Recreation",
+    "url": "https://www.norwoodboro.org/page/recreation",
+    "what": "department page; summer basketball sign-up is posted in spring"
+   },
+   {
+    "n": "Norwood Basketball League",
+    "url": "https://NorwoodBasketballLeague.demosphere-secure.com/_registration",
+    "what": "summer basketball sign-up"
+   },
+   {
+    "n": "Northern Valley Jr. Knights",
+    "url": "https://nveaglesfootball.com/",
+    "what": "football and cheer"
+   }
+  ],
+  "note": "The borough's recreation page lists no sports; sign-ups are posted in the borough's news feed (spring 2026). norwoodsbl.com could not be read (its robots file did not answer), so check it opens. No soccer or winter basketball page found."
  },
  {
   "site": "nnj",
@@ -4727,7 +4842,7 @@
   "town": "Oradell",
   "county": "Bergen",
   "kind": "league",
-  "run_by": "Oradell and River Dell volunteer leagues, listed by the Oradell Recreation Department",
+  "run_by": "Oradell Little League, Oradell Junior Basketball and the River Dell leagues",
   "serves": [
    "Oradell",
    "River Edge"
@@ -4749,11 +4864,24 @@
   "link_ok": "opened",
   "src": [
    "https://www.oradell.org/parks-public-spaces/pages/youth-sports-organizations",
-   "https://www.oradell.org/recreation-department"
+   "https://www.oradell.org/recreation-department",
+   "https://www.oradell.org/parks-public-spaces",
+   "https://www.oradell.org/parks-public-spaces/pages/sports-recreation"
   ],
-  "listing": null,
-  "others": [],
-  "note": "The borough page lists Oradell Junior Basketball, Oradell Little League, River Dell Junior Cheer, River Dell Junior Football, River Dell Junior Wrestling, River Dell Lacrosse and River Dell Soccer, and says they serve Oradell and River Edge children. The reader did not show each group's web address."
+  "listing": "new",
+  "others": [
+   {
+    "n": "River Dell Soccer Association",
+    "url": "https://www.riverdellsoccer.org",
+    "what": "soccer, K to grade 8 (address from River Edge's official page, read by batch x-bergen-3)"
+   },
+   {
+    "n": "River Dell Junior Wrestling",
+    "url": "https://www.riverdelljuniorwrestling.com/",
+    "what": "wrestling (address from River Edge's official page, read by batch x-bergen-3)"
+   }
+  ],
+  "note": "The borough page lists seven groups and says they serve Oradell and River Edge children: Oradell Junior Basketball, Oradell Little League, River Dell Junior Cheer, Junior Football, Junior Wrestling, Lacrosse and Soccer. The Recreation Department itself runs a summer day camp."
  },
  {
   "site": "nnj",
@@ -4789,16 +4917,26 @@
    "Paramus"
   ],
   "serves_src": null,
-  "sports": [],
+  "sports": [
+   "basketball",
+   "football",
+   "wrestling",
+   "volleyball",
+   "cross country",
+   "softball",
+   "tennis",
+   "pickleball"
+  ],
   "url": "https://www.paramusborough.gov/204/Recreation",
   "url_what": "department page",
   "link_ok": "opened",
   "src": [
-   "https://www.paramusborough.gov/204/Recreation"
+   "https://www.paramusborough.gov/204/Recreation",
+   "https://www.paramusborough.gov/DocumentCenter/View/5830/2026-Paramus-Recreation-Fall-Brochure"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
-  "note": "sports pending"
+  "note": "The department page links each season's brochure and the registration page (paramusborough.gov/222/Registration). Sports are from the fall 2026 brochure; spring baseball and soccer were not checked."
  },
  {
   "site": "nnj",
@@ -4810,43 +4948,76 @@
    "Park Ridge"
   ],
   "serves_src": null,
-  "sports": [],
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "soccer"
+  ],
   "url": "http://www.parkridgeathletics.com/",
   "url_what": "youth sports page",
-  "link_ok": "linked",
+  "link_ok": "opened",
   "src": [
+   "http://www.parkridgeathletics.com/",
+   "https://cdn2.sportngin.com/attachments/document/fe9f-3505852/PRAA_By_Laws_Executed_12_10_2025.pdf",
    "https://www.parkridgeboro.com/resident/athletic-association",
    "https://www.parkridgeboro.com/committees/recreation"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Park Ridge Recreation",
     "url": "https://www.parkridgeboro.com/committees/recreation",
-    "what": "tennis and golf lessons, pre-school multi-sports, summer camp"
+    "what": "tennis and junior golf lessons, pre-school multi-sports, summer camp"
    }
   ],
-  "note": "pending"
+  "note": "The association's page said its registration home was not available when read, so sign-up links may only show in season. Sports named are from its December 2025 by-laws. The borough's recreation committee runs lessons and camp."
  },
  {
   "site": "nnj",
   "town": "Ramsey",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
+  "kind": "own",
+  "run_by": "Ramsey Recreation (Borough of Ramsey)",
+  "serves": [
+   "Ramsey"
+  ],
+  "serves_src": "https://www.ramseynj.com/218/Recreation",
+  "sports": [
+   "basketball",
+   "wrestling",
+   "volleyball"
+  ],
+  "url": "https://www.ramseynj.com/218/Recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
    "https://www.ramseynj.com/218/Recreation"
   ],
-  "note": "Not finished."
+  "listing": "new",
+  "others": [
+   {
+    "n": "Ramsey Soccer Association",
+    "url": "https://ramseysoccerassociation.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Ramsey Baseball and Softball Association",
+    "url": "https://ramseybaseball.leagueapps.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Ramsey Junior Football and Cheer",
+    "url": "https://ramseyfootball.com/",
+    "what": "football and cheerleading"
+   },
+   {
+    "n": "Ramsey Lacrosse",
+    "url": "https://www.ramseylacrosse.com/",
+    "what": "lacrosse"
+   }
+  ],
+  "note": "The borough runs winter basketball, wrestling and girls volleyball. Independent clubs run the other sports, and the same page links to all of them, including field hockey, swimming, ice hockey and travel basketball. The sign-up catalog is https://secure.rec1.com/NJ/ramsey-nj/catalog."
  },
  {
   "site": "nnj",
@@ -4893,22 +5064,52 @@
   "site": "nnj",
   "town": "Ridgewood",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.ridgewoodnj.net/186/Recreation",
+  "kind": "league",
+  "run_by": "Village-recognized volunteer athletic organizations",
+  "serves": [
+   "Ridgewood"
+  ],
+  "serves_src": "https://www.ridgewoodnj.net/187/Village-Athletic-Organizations",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "football",
+   "wrestling",
+   "lacrosse",
+   "roller hockey",
+   "soccer"
+  ],
+  "url": "https://www.ridgewoodnj.net/187/Village-Athletic-Organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
    "https://www.ridgewoodnj.net/187/Village-Athletic-Organizations"
   ],
-  "note": "Not finished."
+  "listing": null,
+  "others": [
+   {
+    "n": "Ridgewood Baseball and Softball Association",
+    "url": "https://www.rbsa.us/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Ridgewood Soccer Association",
+    "url": "https://ridgewoodsoccer.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Ridgewood Junior Football Association",
+    "url": "https://www.ridgewoodjrfootball.com/",
+    "what": "football"
+   },
+   {
+    "n": "Ridgewood Lacrosse Association",
+    "url": "http://www.ridgewoodlax.com/",
+    "what": "lacrosse"
+   }
+  ],
+  "note": "The village's own page lists every recognized youth sports group. Also listed: Ridgewood Biddy Basketball (Rebels), Ridgewood Hoops Club, Ridgewood Junior Wrestling, Ridgewood Roller Hockey and Maroons Soccer Club."
  },
  {
   "site": "nnj",
@@ -5112,21 +5313,33 @@
   "site": "nnj",
   "town": "South Hackensack",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
+  "kind": "regional",
+  "run_by": "Little Ferry/South Hackensack (LFSH) Recreation Soccer",
+  "serves": [
+   "South Hackensack",
+   "Little Ferry"
+  ],
+  "serves_src": "https://www.southhackensacknj.org/wordpress/wp-content/uploads/2024/01/2024-LFSH-Spring-Flyer.pdf",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://register.communitypass.net/littleferry",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.southhackensacknj.org/wordpress/wp-content/uploads/2024/01/2024-LFSH-Spring-Flyer.pdf",
+   "https://www.southhackensacknj.org/news/2026/01/18/lfsh-spring-soccer-season-registration-now-open/",
    "https://www.littleferrynj.org/content/121/1543/default.aspx"
   ],
-  "note": "Not finished."
+  "listing": "new",
+  "others": [
+   {
+    "n": "Little Ferry Recreation",
+    "url": "https://www.littleferrynj.org/content/121/1543/default.aspx",
+    "what": "basketball, spring and fall soccer, with links for football and baseball"
+   }
+  ],
+  "note": "Only soccer is confirmed as shared. South Hackensack posted that spring 2026 sign-up was open; ages and the sign-up site come from the 2024 flyer on the township's site. Little Ferry's recreation page does not say whether its basketball, football or baseball take South Hackensack kids."
  },
  {
   "site": "nnj",
@@ -5180,39 +5393,106 @@
   "site": "nnj",
   "town": "Tenafly",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [],
-  "note": "Not finished."
+  "kind": "own",
+  "run_by": "Tenafly Recreation Department",
+  "serves": [
+   "Tenafly"
+  ],
+  "serves_src": "https://www.tenaflynj.gov/199/Youth-Sports",
+  "sports": [
+   "football",
+   "cheerleading",
+   "wrestling",
+   "lacrosse",
+   "softball",
+   "soccer",
+   "basketball",
+   "tennis",
+   "golf",
+   "gymnastics",
+   "swimming"
+  ],
+  "url": "https://www.tenaflynj.gov/199/Youth-Sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.tenaflynj.gov/199/Youth-Sports",
+   "https://www.tenaflynj.gov/225/Youth-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Tenafly co-sponsored sports",
+    "url": "https://www.tenaflynj.gov/377/Co-Sponsored-Sports",
+    "what": "the borough's list of partner leagues"
+   },
+   {
+    "n": "Tenafly Recreation registration",
+    "url": "https://www.tenaflynj.gov/360/Registration",
+    "what": "sign-up for borough programs"
+   },
+   {
+    "n": "Tenafly youth classes and clinics",
+    "url": "https://www.tenaflynj.gov/225/Youth-Programs",
+    "what": "classes for ages 3 to 5 and kindergarten to grade 8"
+   }
+  ],
+  "note": "Teams are on the Youth Sports page and skills classes are on the Youth Programs page. The co-sponsored list and registration page were found but not read."
  },
  {
   "site": "nnj",
   "town": "Upper Saddle River",
   "county": "Bergen",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.usrtoday.org/171"
+  "kind": "own",
+  "run_by": "Upper Saddle River Recreation Department",
+  "serves": [
+   "Upper Saddle River"
   ],
-  "note": "Not finished."
+  "serves_src": "https://www.usrtoday.org/171",
+  "sports": [
+   "soccer",
+   "basketball",
+   "softball",
+   "baseball",
+   "tennis",
+   "pickleball",
+   "lacrosse",
+   "wrestling",
+   "football",
+   "cheerleading",
+   "hockey"
+  ],
+  "url": "https://www.usrtoday.org/171",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.usrtoday.org/171",
+   "https://highlandsbaseball.teamsnapsites.com/recbaseball/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Upper Saddle River Rec Baseball",
+    "url": "https://www.leaguelineup.com/welcome.asp?url=usrbaseball",
+    "what": "baseball"
+   },
+   {
+    "n": "Highlands Lacrosse Association",
+    "url": "https://highlandslacrosse.com/",
+    "what": "lacrosse, kindergarten to grade 8"
+   },
+   {
+    "n": "Northern Highlands Junior Wrestling",
+    "url": "https://nhjuniorwrestling.com/",
+    "what": "wrestling"
+   },
+   {
+    "n": "Highlands Travel Baseball",
+    "url": "https://highlandsbaseball.teamsnapsites.com/registration/",
+    "what": "travel baseball"
+   }
+  ],
+  "note": "The department page posts a flyer for each sport and season, and sign-up steps are on the flyers. Recreation leagues are volunteer groups listed by the department. Lacrosse, wrestling, football and hockey are shared Highlands-area clubs."
  },
  {
   "site": "nnj",
@@ -5704,7 +5984,7 @@
   "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Sign-up is CommunityPass, explained at www.eastorange-nj.gov/284/Registration-Payment. New families email or call first to have an account set up. Fall tackle football is run by teams the page names without links: East Orange Jr. Jaguars, PPY Panthers, Royal Rams and East Orange Wildcats. The page's spelling of the Rams is unclear."
+  "note": "Sign-up is CommunityPass, explained at www.eastorange-nj.gov/284/Registration-Payment. New families email or call first to have an account set up. Fall tackle football is run by teams the page names without links: East Orange Jr. Jaguars, PPY Panthers, Royal Rams (spelled Boyal Rams on the page) and East Orange Wildcats."
  },
  {
   "site": "nnj",
@@ -5771,7 +6051,8 @@
   "src": [
    "https://www.graa.org/",
    "https://graa.org/registrations/",
-   "https://www.glenridgenj.org/youth"
+   "https://www.glenridgenj.org/youth",
+   "https://graa.org/fields/"
   ],
   "listing": "new",
   "others": [
@@ -5905,12 +6186,22 @@
   "url": "https://twp.millburn.nj.us/175/Recreation-Programs",
   "url_what": "program list and sign-up",
   "link_ok": "refused",
-  "src": [],
+  "src": [
+   "https://millburnshorthillsyouthbaseball.teamsnapsites.com/?p=36"
+  ],
   "listing": null,
-  "others": [],
+  "others": [
+   {
+    "n": "Millburn Short Hills Youth Baseball",
+    "url": "https://millburnshorthillsyouthbaseball.teamsnapsites.com/?p=36",
+    "what": "baseball"
+   }
+  ],
   "looked": [
    "https://twp.millburn.nj.us/175/Recreation-Programs",
-   "https://www.twp.millburn.nj.us/404/Program-Registration-Forms"
+   "https://www.twp.millburn.nj.us/404/Program-Registration-Forms",
+   "https://twp.millburn.nj.us/m/newsflash/Archive/Item/95?arcId=246",
+   "search: Millburn Township recreation youth sports programs registration"
   ],
   "note": "blocked: twp.millburn.nj.us. The recreation pages come up in search on the town's own site but would not open for the reader, so no sports are named and no listing was written."
  },

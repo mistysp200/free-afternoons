@@ -322,21 +322,28 @@
   "site": "reddeer",
   "town": "Penhold",
   "county": null,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Penhold Alberta recreation youth sports"
+  "kind": "own",
+  "run_by": "Town of Penhold",
+  "serves": [
+   "Penhold"
   ],
-  "note": "Not looked at yet."
+  "serves_src": null,
+  "sports": [
+   "skating"
+  ],
+  "url": "https://townofpenhold.ca/p/courses-camps",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://townofpenhold.ca/p/courses-camps",
+   "https://townofpenhold.ca/p/learn-2-skate",
+   "https://townofpenhold.ca/p/penhold-youth-club",
+   "https://townofpenhold.ca/p/community-services"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The Town runs learn to skate, clubs, camps and the Penhold Youth Club. No town page read names a minor hockey, soccer or ball association, or says which town's teams Penhold kids join."
  },
  {
   "site": "reddeer",
@@ -493,21 +500,26 @@
   "site": "reddeer",
   "town": "Sundre",
   "county": null,
-  "kind": "notreached",
+  "kind": "notfound",
   "run_by": null,
   "serves": [],
   "serves_src": null,
   "sports": [],
   "url": null,
   "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "link_ok": "opened",
+  "src": [
+   "https://www.sundre.com/p/recreation-and-culture-",
+   "https://sundre.com/t/tourism/sports"
+  ],
   "listing": null,
   "others": [],
   "looked": [
-   "search: Sundre Alberta recreation youth sports"
+   "https://www.sundre.com/p/recreation-and-culture-",
+   "https://sundre.com/t/tourism/sports",
+   "search: Sundre recreation youth sports clubs"
   ],
-  "note": "Not looked at yet."
+  "note": ""
  },
  {
   "site": "reddeer",
@@ -765,12 +777,13 @@
   "site": "reddeer",
   "town": "Cochrane",
   "county": null,
-  "kind": "own",
+  "kind": "regional",
   "run_by": "SLS Centre (Spray Lake Sawmills Recreation Park Society)",
   "serves": [
-   "Cochrane"
+   "Cochrane",
+   "Rocky View County"
   ],
-  "serves_src": null,
+  "serves_src": "https://www.slscentre.com/about-us",
   "sports": [
    "multi-sport",
    "volleyball",
@@ -784,12 +797,13 @@
   "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
-   "https://www.slscentre.com/programs/registered-programs"
+   "https://www.slscentre.com/programs/registered-programs",
+   "https://www.slscentre.com/about-us"
   ],
   "listing": "new",
   "others": [],
   "looked": [],
-  "note": "The centre is run by a non-profit society, not a town department."
+  "note": "Co-owned by the Town of Cochrane and Rocky View County and run by a non-profit society, which its page says serves both. The pages read name no team leagues."
  },
  {
   "site": "reddeer",
@@ -808,12 +822,19 @@
   "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
-   "https://live.leduc.ca/leduc/public/category/browse/RECSCHOOLAGED"
+   "https://live.leduc.ca/leduc/public/category/browse/RECSCHOOLAGED",
+   "https://www.leduc.ca/registered-programs"
   ],
   "listing": "new",
-  "others": [],
+  "others": [
+   {
+    "n": "Leduc Soccer Association",
+    "url": "https://leagues.teamlinkt.com/leducsoccerassociation/OutdoorProgram",
+    "what": "soccer"
+   }
+  ],
   "looked": [],
-  "note": ""
+  "note": "The City runs lessons, Sportball and day camps. The city pages read list no sports clubs; the soccer association came from a search and was not opened."
  },
  {
   "site": "reddeer",
@@ -826,18 +847,27 @@
   ],
   "serves_src": null,
   "sports": [
+   "multi-sport",
+   "sport skill-builder camps",
    "drop-in sports"
   ],
-  "url": "https://www.beaumont.ab.ca/recreation-activities/recreational-programs/",
-  "url_what": "department page",
-  "link_ok": "opened",
+  "url": "https://www.clickit.beaumont.ab.ca/BEAUMONT/public/category/browse/COMMUNITYCHILDTEEN",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
   "src": [
-   "https://www.beaumont.ab.ca/recreation-activities/recreational-programs/"
+   "https://www.beaumont.ab.ca/recreation-activities/recreational-programs/",
+   "https://www.beaumont.ab.ca/recreation-activities/recreational-programs/programs-camps/"
   ],
   "listing": "new",
-  "others": [],
+  "others": [
+   {
+    "n": "Edmonton Minor Soccer Association",
+    "url": "https://emsamain.com/play/register/",
+    "what": "soccer"
+   }
+  ],
   "looked": [],
-  "note": ""
+  "note": "The City runs lessons and camps. Its pages name no team leagues; the soccer association in others names Beaumont on its own sign-up page (read in batch ab-2)."
  },
  {
   "site": "reddeer",
