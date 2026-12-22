@@ -324,7 +324,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 /* pinned: a strip in the page color under the header, fading out below, so the cards slide underneath the button */
 .fbar.stuck{height:50px;margin-bottom:26px;background:var(--bg);border-image:conic-gradient(var(--bg) 0 0) fill 0/0/0 100vmax;pointer-events:auto}
 .fbar.stuck .fbarb{align-self:center;box-shadow:0 3px 10px rgba(0,0,0,.16)}}
-#results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}
+#results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}#results>.achips .clear{color:var(--sea2)}
 #results .ach{border-color:var(--edge);background:color-mix(in srgb,var(--sea2) 10%,var(--card));color:var(--ink)}#results .ach span{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}@media(hover:hover){#results .ach:hover{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}}
 .sheet.float{--fw:min(860px,100vw - 2*max(3vw,16px));position:fixed;z-index:26;box-sizing:border-box;width:var(--fw);left:clamp(max(3vw,16px),var(--fcx,50vw) - var(--fw)/2,100vw - var(--fw) - max(3vw,16px));top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
 .sheet.float .sfoot{top:0}
@@ -1090,6 +1090,12 @@ body.giftopen{overflow:hidden}
 #hsp h3.hsin{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
 #hsp .hsmore{margin:-6px 0 18px;font-size:14.5px;color:var(--mute)}
 #hsp h3.hsfh{font-size:16px;margin:18px 0 8px}
+#hsp .hssub{white-space:nowrap}
+/* a section heading takes focus when a link opens it; it isn't a control, so no ring */
+#hsp h3:focus{outline:none}
+/* the year at a glance: when on the left, what to do on the right; stacked on phones */
+#hsp .hsyear{margin:0 0 18px;border-bottom:1px solid var(--line)}.hsyear>div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:2px 14px;padding:9px 0;border-top:1px solid var(--line)}.hsyear dt{font-weight:700}.hsyear dd{margin:0}
+@media(max-width:600px){.hsyear>div{grid-template-columns:minmax(0,1fr)}}
 /* phones: card labels sit above their text, so the text gets the full width (no mid-word breaks in emails) */
 @media(max-width:480px){.hscard dl{grid-template-columns:minmax(0,1fr);gap:0}.hscard dt{font-size:13px;margin-top:6px}.hscard dt:first-child{margin-top:0}.hscard dd{overflow-wrap:break-word}}
 @media(max-width:600px){.hspage .hstabs{margin:0 -14px;padding:0 6px;gap:0}.hstabs button{padding:10px 6px 9px;font-size:14px}.hspage #hsp{padding-top:14px}.hssteps{gap:4px}#hsp .hssteps li{font-size:13px;padding:8px 4px}.hssteps .ar{font-size:14px}}
@@ -4534,7 +4540,9 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   const PAGE=document.body.dataset.page==="homeschool",HSU="homeschool";
   const ICO=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 4l9 6.5M5.5 9v10.5h13V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M9.5 19.5v-5h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>`;
   /* On the main page every entry point (header button, hero pill, footer and Free help row links) goes to the page's own address;
-     old #homeschool[=tab] links are sent on to it, and the page's "See places" buttons come back as #hsgo=places|events. */
+     old #homeschool[=tab] links are sent on to it, and the page's "See places" buttons come back as #hsgo=places|events.
+     #subj=mest (or several topic keys, #subj=hist-ind-geog) opens Places on that school subject, any day and any distance, so the
+     list matches the count on the page. The address keeps it, for Back and reload, until the filters change. */
   if(!PAGE){
     const goHS=t=>{location.href=HSU+(t&&t!=="start"?"#"+t:"")};
     $("#authBtn").insertAdjacentHTML("beforebegin",`<button class="mybtn" id="hsBtn" type="button" aria-label="${esc(H.title)}"><span aria-hidden="true">${ICO}</span> ${esc(H.btn||"Homeschool")}</button>`);
@@ -4544,7 +4552,12 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     $("#hsBtn").addEventListener("click",()=>goHS("start"));
     const fromHash=()=>{let m=location.hash.match(/^#homeschool(?:=(\w+))?$/);if(m)return location.replace(HSU+(m[1]&&m[1]!=="start"?"#"+m[1]:""));
       m=location.hash.match(/^#hsgo=(places|events)$/);if(m){setTab("places");Object.assign(F,{hs:true});if(VIEW!==m[1])setView(m[1]);else render();setTimeout(()=>toResults(true));setTimeout(()=>{if(/^#hsgo=/.test(location.hash))history.replaceState(null,"",location.pathname+location.search)},1500);return}
+      m=location.hash.match(/^#subj=([\w-]+)$/);if(m){const ts=[...new Set(m[1].split("-"))].filter(t=>TOPN[t]);if(!ts.length)return history.replaceState(null,"",location.pathname+location.search);
+        RANGE=null;F=Object.assign({},DEF,{sort:F.sort,map:F.map,day:"any",maxMin:ANYMIN,topics:ts});setTab("places");setView("places");SUBSIG=PAGESIG;
+        /* stop at the filter chips just above the list, so the subject is in view */
+        setTimeout(()=>{toResults(false);const c=$("#achips");if(c.offsetHeight)window.scrollBy(0,c.getBoundingClientRect().top-fbarTop()-$("#fbar").offsetHeight-10)});return}
       m=location.hash.match(/^#go=(p\d+)$/);if(m){history.replaceState(null,"",location.pathname+location.search);showPlace(m[1])}};
+    let SUBSIG="";document.addEventListener("click",()=>setTimeout(()=>{if(/^#subj=/.test(location.hash)&&PAGESIG!==SUBSIG)history.replaceState(null,"",location.pathname+location.search)}));
     addEventListener("hashchange",fromHash);setTimeout(fromHash);
   }
   if(PAGE){
@@ -4556,9 +4569,12 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     <div class="hstabs" role="tablist" aria-label="${esc(H.title)}">${H.tabs.map(([k,l])=>`<button type="button" role="tab" id="hst-${k}" data-hstab="${k}" aria-controls="hsp" aria-selected="false" tabindex="-1">${esc(l)}</button>`).join("")}</div>
     <div id="hsp" role="tabpanel" tabindex="0"></div></main>`);
   const dl=$("#hsd"),pn=$("#hsp"),T=ymd(new Date()),HW=H.word||"homeschool";let TAB="start";const G={area:"",kind:""};
+  /* [places](#subj:key) in the text: a link to the places with that subject (keys as in #subj= above), with the count from places.js; no matches, no link */
+  const subj=k=>{const ks=k.split("-").filter(t=>TOPN[t]),n=PLACES.filter(p=>ks.some(t=>p.tp.includes(t)||(p.cs||[]).includes(t))).length,l=n+(n===1?" place":" places");
+    return n?`<span class="hssub">· <a href="./#subj=${esc(k)}" aria-label="${esc(l+": "+ks.map(t=>TOPN[t]).join(", "))}">${l}</a></span>`:""};
   /* text: **bold**, [label](url); listed place names become card links (full names only: the page has no location) */
   const fmt=t=>String(t).split(/(\[[^\]]+\]\([^)\s]+\))/).map(s=>{const m=s.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
-    const io=m&&m[2].match(/^#(\w+)(?::([\w-]+))?$/);
+    const io=m&&m[2].match(/^#(\w+)(?::([\w-]+))?$/);if(io&&io[1]==="subj")return subj(io[2]);
     if(io)return`<a href="#${esc(io[1])}${io[2]?":"+esc(io[2]):""}" data-hsto="${esc(io[1])}" data-hsat="${esc(io[2]||"")}">${esc(m[1])}</a>`;
     if(m)return`<a href="${esc(m[2])}"${/^https?:/.test(m[2])?' target="_blank" rel="noopener"':""}>${esc(m[1])}</a>`;
     return lk(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}).join("");
@@ -4589,12 +4605,14 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
       +(one?`<dl>${facts(p)}${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`:ps.map(q=>`<div class="sub"><b>${btn(q)}</b><dl>${facts(q)}</dl></div>`).join("")+`<dl>${row("Faith",g.fa)}${row("Joining",g.jn)}</dl>`)
       +web(g,p)+`</article>`}
   const steps=()=>`<ol class="hssteps" aria-label="In short">${H.steps.map((s,i)=>`${i?'<span class="ar" aria-hidden="true">→</span>':""}<li><b>${i+1}</b>${esc(s)}</li>`).join("")}</ol>`;
+  /* the year's dates: [when, text, sources, [last day, text from then on]?] */
+  const year=()=>H.year?`<h3 class="hsfh" id="hs-start-year">Your year at a glance</h3><p>${fmt(H.year.lead)}</p><dl class="hsyear">${H.year.items.map(([w,t,s,x])=>`<div><dt>${esc(w)}</dt><dd>${fmt(x&&T>x[0]?x[1]:t)}${src(s)}</dd></div>`).join("")}</dl>`:"";
   const chip=(k,v,l,on)=>`<button type="button" class="chip" data-hsg="${k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(l)}</button>`;
   const V={
-    start:()=>{let n=0;return`<h3 class="hsin">In short</h3>${steps()}<p class="hsmore">${fmt(H.shortMore||"The details are on [The law](#law) tab.")}</p>`
+    start:()=>{let n=0;return`<h3 class="hsin">In short</h3>${steps()}<p class="hsmore">${fmt(H.shortMore||"The details are on [The law](#law) tab.")}</p>`+year()
       +H.faq.map(x=>{if(typeof x==="string")return`<h3 class="hsfh">${esc(x)}</h3>`;const[q,a,s,k]=x;n++;return`<details class="hsq" id="hs-start-${k||n}"><summary>${esc(q)}</summary><p>${fmt(a)}${src(s)}</p></details>`}).join("")},
     law:()=>`<p class="lead">${fmt(H.lawLead)}</p>`
-      +H.law.map((x,i)=>`<h3 id="hs-law-${i+1}">${i+1}. ${esc(x.h)}</h3>${(x.p||[]).slice(0,1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ul?`<ul>${x.ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${(x.p||[]).slice(1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ol?`<ol>${x.ol.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol>`:""}<p>${src(x.s)}</p>`).join("")
+      +H.law.map((x,i)=>`<h3 id="hs-law-${i+1}">${i+1}. ${esc(x.h)}</h3>${(x.p||[]).slice(0,1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ul?`<ul>${x.ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${(x.p||[]).slice(1).map(t=>`<p>${fmt(t)}</p>`).join("")}${x.ol?`<ol>${x.ol.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol>`:""}<p>${src(x.s)}</p>${x.sub?`<p>${fmt(x.sub[0])}</p><ul>${x.sub[1].filter(t=>fmt(t).includes("hssub")).map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}`).join("")
       +`<h3>Read it yourself</h3><ul>${H.lawLinks.map(([l,k])=>`<li><a href="${esc(url(k))}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("")}</ul>`,
     advice:()=>`<p class="lead">${fmt(H.adviceLead)}</p>`+H.advice.map((a,i)=>{let ul=a.ul||[];if(a.xt&&T>a.xt[0])ul=ul.map(t=>t===a.xt[1]?a.xt[2]:t);
       return`<section class="hscard" id="hs-advice-${i+1}"><h3>${a.w?`<a href="${esc(url(a.w))}" target="_blank" rel="noopener">${esc(a.h)}</a>`:esc(a.h)}</h3><dl><dt>For</dt><dd>${fmt(a.f)}</dd><dt>How</dt><dd>${fmt(a.how)}</dd></dl>${ul.length?`<ul>${ul.map(t=>`<li>${fmt(t)}</li>`).join("")}</ul>`:""}${a.s.length?`<p>${src(a.s)}</p>`:""}</section>`}).join(""),
@@ -4635,6 +4653,8 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   function goTo(t,k){show(t,false,true);const el=k&&pn.querySelector("#hs-"+t+"-"+k);if(!el){if(k)hash(t);return}if(el.tagName==="DETAILS")el.open=true;hash(t,k);
     el.scrollIntoView({block:"start"});el.classList.remove("hsflash");void el.offsetWidth;el.classList.add("hsflash");
     const f=el.tagName==="DETAILS"?el.querySelector("summary"):el;if(f){if(!f.hasAttribute("tabindex")&&!/^(SUMMARY|A|BUTTON)$/.test(f.tagName))f.tabIndex=-1;f.focus({preventScroll:true})}}
+  /* leaving for a subject's places: note the section in the address first, so Back returns to it */
+  dl.addEventListener("click",e=>{const a=e.target.closest(".hssub a");if(!a)return;let x=a;while(x&&x.parentNode!==pn)x=x.parentNode;while(x&&!(x.id||"").startsWith("hs-"+TAB+"-"))x=x.previousElementSibling;if(x)hash(TAB,x.id.slice(4+TAB.length))});
   dl.addEventListener("click",e=>{const a=e.target.closest("[data-hsto]");if(a){e.preventDefault();goTo(a.dataset.hsto,a.dataset.hsat)}});
   dl.addEventListener("click",e=>{const b=e.target.closest("[data-hstab],[data-hsg],[data-hsgo],[data-hssugg]");if(!b)return;const d=b.dataset;
     if(d.hstab)return show(d.hstab);

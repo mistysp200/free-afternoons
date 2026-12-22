@@ -5,6 +5,8 @@
    Markup in text: **bold**, [label](https://…), and links within the page: [label](#law:4) opens that tab at that spot
    (start:N or start:key = FAQ item, law:N = section, advice:N = card, resources:N = heading, resources:meetups; FAQ items take an optional key as a 4th field). Listed place names become links to their cards by themselves.
    The Groups tab is drawn from places.js (listings with a `gp` field), not from here.
+   [places](#subj:math) after a subject = "· 71 places", counted from places.js, opening Places on that subject (several topic keys: #subj:hist-ind-geog).
+   year = the "Your year at a glance" block on Start here: [when, text, sources, [last day, text from then on]?].
    A region without this file has no Homeschool button; the Alberta and North Jersey builds drop the tag. */
 window.HSR = {
   title: "Homeschool Resources",
@@ -22,6 +24,14 @@ window.HSR = {
     HS: "https://www.homeschoolersofmaine.org/start-homeschooling/high-school-and-beyond/",
     PORT: "https://www.homeschoolersofmaine.org/events-services/home-portfolio-evaluations/"
   },
+  year: { lead: "After your first notice, one date repeats every year: September 1. The rest is a suggested order for getting there with time to spare.", items: [
+    ["Fall", "Decide how you'll show this year's progress. [The law](#law:4) lists the five choices. A test from your school district or a review by its advisory board has to be agreed on with the district before you file, so ask early.", ["REQ", "A"]],
+    ["Fall, high school", "Planning on an AP exam? Contact schools as early in the school year as you can. They order exams in mid-November.", ["https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam"]],
+    ["All year", "Teach at least 175 days, and save work samples if you're planning a portfolio review.", ["REQ", "PORT"]],
+    ["Spring", "Book your test or review. [Homeschoolers of Maine](https://www.homeschoolersofmaine.org/events-services/home-portfolio-evaluations/) reviews portfolios any time of year, by mail, in groups or online. Ask about its deadlines when you register.", ["PORT"]],
+    ["June 30", "The school year ends, and the next one starts July 1.", ["REQ"]],
+    ["By September 1", "Send your letter saying you're continuing, with one assessment from the school year that just ended, even if it was your first. Starting for the first time in the fall? Your first notice is due the same day, with no assessment.", ["REQ", "A"]]
+  ] },
   tabs: [["start", "Start here"], ["law", "The law"], ["advice", "Advice"], ["groups", "Groups"], ["resources", "Resources"]],
 
   /* Start here: [question, answer, sources] */
@@ -34,9 +44,9 @@ window.HSR = {
     ["Do I need a teaching degree or certificate?", "No. The law lists what the notice must include, and a teaching credential isn't on the list.", ["A"]],
     ["Is an online public school the same as homeschooling?", "No. [Maine Connections Academy](https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs), for example, is a virtual public charter school, and its own FAQ says it is not homeschooling.", ["https://www.connectionsacademy.com/maine-virtual-school/learn-more/faqs"]],
     "Teaching and testing",
-    ["What subjects do I have to cover?", "English and language arts, math, science, social studies, physical education, health, library skills and fine arts. Maine studies once between grades 6 and 12, and computer proficiency shown once between grades 7 and 12. You choose how to teach them.", ["REQ", "A"]],
+    ["What subjects do I have to cover?", "English and language arts, math, science, social studies, physical education, health, library skills and fine arts. Maine studies once between grades 6 and 12, and computer proficiency shown once between grades 7 and 12. You choose how to teach them, and [The law, section 3](#law:3) links each one to places around Maine.", ["REQ", "A"]],
     ["Who picks the curriculum? Does the state pay for it?", "You do, and no. The DOE says parents choose the curriculum and take full responsibility for their child's education, and that home instruction is funded by the parent.", ["HI"]],
-    ["Is there testing?", "Not in your first year homeschooling in Maine. Each year after that, you choose one of five ways to show progress and send the result with your September 1 letter. [The law](#law:4) lists all five.", ["REQ"]],
+    ["Is there testing?", "Nothing is due with your first notice. After that, each September 1 letter comes with one assessment from the school year that just ended, your first year included. You choose one of five ways to show progress. [The law](#law:4) lists all five.", ["REQ"]],
     ["What records should I keep?", "Copies of everything you file, until home instruction ends. The state can ask to see them. What you file is confidential.", ["A"]],
     "Public school classes, sports and services",
     ["Can my child still take a class or play a sport at our public school?", "Yes. Apply in writing (to the superintendent for a class, to the principal for an activity), and your child follows the same rules and eligibility standards as enrolled students. The law says approval may not be unreasonably withheld. More in [The law, section 6](#law:6).", ["B"]],
@@ -61,7 +71,7 @@ window.HSR = {
         "**What:** your name, signature and address; your child's name and age; the start date; and your promise of 175 days of instruction in the required subjects plus an annual assessment.",
         "**Confirmation:** if you give an email address, you get an acknowledgment.",
         "**No assessment** is due with a first notice."], s: ["REQ"] },
-    { h: "What to teach", p: ["At least 175 days a year, covering:"], ul: ["English and language arts", "Math", "Science", "Social studies", "Physical education", "Health education", "Library skills", "Fine arts", "Maine studies, in at least one grade from 6 to 12", "Computer proficiency, shown at one grade from 7 to 12"], s: ["REQ", "A"] },
+    { h: "What to teach", p: ["At least 175 days a year, covering:"], ul: ["English and language arts [places](#subj:ela)", "Math [places](#subj:math)", "Science [places](#subj:sci)", "Social studies [places](#subj:soc)", "Physical education [places](#subj:phys)", "Health education [places](#subj:hlth)", "Library skills [places](#subj:libs)", "Fine arts [places](#subj:fine)", "Maine studies, in at least one grade from 6 to 12 [places](#subj:mest)", "Computer proficiency, shown at one grade from 7 to 12 [places](#subj:comp)"], s: ["REQ", "A"] },
     { h: "Every year after", p: ["By **September 1**, send a letter saying you're continuing, with the result of **just one** assessment from the year before. You pick which one; you don't need to do more than one. The school year runs July 1 to June 30.", "**Choose any one** of these five:"], ol: [
         "A standardized achievement test, given through your school district or another way the commissioner approves.",
         "A test written by your local school officials, agreed on before you file.",

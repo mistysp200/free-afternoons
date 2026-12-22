@@ -28,6 +28,14 @@ window.HSR = {
     CMNH: "https://childrens-museum.org/plan-your-visit/",
     M4A: "https://museums4all.org/for-visitors/"
   },
+  /* "Your year at a glance" on Start here: [when, text, sources, [last day, text from then on]?] */
+  year: { lead: "New Hampshire's home education law sets no yearly filing, test or report, so this list is short.", items: [
+    ["September 30", "The cutoff for age 6. A child who turns 6 after this date doesn't have to start until the next school year.", ["C1"]],
+    ["Fall, high school", "Planning on an AP exam? Contact schools as early in the school year as you can. They order exams in mid-November.", ["https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam"]],
+    ["Before a class or season", "If your child wants to join a public school course, club or team, ask for the school board's participation policy and its sign-up dates.", ["C1C"]],
+    ["Any time", "A declaration of home education is needed only when you take a child out of public school, or to join its programs.", ["A"]],
+    ["When you finish", "A certificate of completion is optional. Send yours to the commissioner of education, and the state issues one within 30 days.", ["A"]]
+  ] },
   tabs: [["start", "Start here"], ["law", "The law"], ["advice", "Advice"], ["groups", "Groups"], ["resources", "Resources"]],
 
   /* Start here: [question, answer, sources] */
@@ -64,7 +72,9 @@ window.HSR = {
         "**When you do need one:** when you withdraw a child from public school, or when you want your child to use public school programs under RSA 193:1-c ([section 4](#law:4)).",
         "**The state:** the Department of Education doesn't accept or keep home education notices, and doesn't pass them on to districts.",
         "**Ending a program:** no notice. A home education program ends by itself when the student enrolls full time in a public school, a public charter school, a nonpublic school or the Education Freedom Account program."], s: ["A", "TA", "HE"] },
-    { h: "What to teach, and records", p: ["The law doesn't list required subjects, and it doesn't require you to submit a plan. Your hours and dates don't have to follow the school district's calendar. The resident district superintendent must work with you if you ask for help meeting the goals of your program.", "Portfolios, recordkeeping and annual evaluations are no longer required. The State Board of Education is repealing the old Ed 315 rules that required them. A home educated child's data isn't tracked in the state's longitudinal data system unless the child takes part in the statewide assessment or is counted in the district's attendance for a course."], s: ["A", "TA"] },
+    { h: "What to teach, and records", p: ["The law doesn't list required subjects, and it doesn't require you to submit a plan. Your hours and dates don't have to follow the school district's calendar. The resident district superintendent must work with you if you ask for help meeting the goals of your program.", "Portfolios, recordkeeping and annual evaluations are no longer required. The State Board of Education is repealing the old Ed 315 rules that required them. A home educated child's data isn't tracked in the state's longitudinal data system unless the child takes part in the statewide assessment or is counted in the district's attendance for a course."], s: ["A", "TA"],
+      /* NH places carry few cs subject tags yet, so these use the topic tags (same groupings as tools/tag-core.js) */
+      sub: ["If you plan by subject, these places can help:", ["Reading and writing [places](#subj:lit)", "Math [places](#subj:math)", "Science and nature [places](#subj:eng-geo-space-marine-eco-animals-bot)", "History and social studies [places](#subj:hist-ind-geog)", "Art, music and theater [places](#subj:art-perf)", "Physical education [places](#subj:pe)"]] },
     { h: "Public school classes, activities and sports", ul: [
         "**Access:** home educated students may take part in the courses and co-curricular programs of the district where they live, including the statewide assessment and the PSAT. Co-curricular means clubs, athletics, performing groups and service activities.",
         "**One rule:** the school board sets a policy for taking part, and it can't be stricter for home educated students than for the district's own students.",

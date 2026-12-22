@@ -23,6 +23,13 @@ window.HSR = {
     ATH: "https://www.nj.gov/education/safety/health/athlete/",
     SIAA: "https://www.njsiaa.org/sites/default/files/documents/2025-08/njsiaa-policies-and-procedures-25-26-final.pdf"
   },
+  /* "Your year at a glance" on Start here: [when, text, sources, [last day, text from then on]?] */
+  year: { lead: "New Jersey sets no yearly filing or test for homeschoolers, so this list is short.", items: [
+    ["When you start", "Letting your local board of education know is encouraged, not required. If your child is leaving high school, fill out the district's transfer form.", ["FAQ"]],
+    ["Fall, high school", "Planning on an AP exam? Contact schools as early in the school year as you can. They order exams in mid-November.", ["https://apstudents.collegeboard.org/help-center/im-homeschooled-how-can-i-take-ap-exam"]],
+    ["Before a sports season", "If your board of education lets your child play on a school team, the sports physical has to be within 365 days before the first official practice.", ["FAQ", "ATH"]],
+    ["Every year", "Apply again if your child wants shared-time classes at the county vocational school. Ask the school for its deadline.", ["FAQ"]]
+  ] },
   tabs: [["start", "Start here"], ["law", "The law"], ["advice", "Advice"], ["groups", "Groups"], ["resources", "Resources"]],
 
   /* Start here: [question, answer, sources] */
@@ -59,7 +66,8 @@ window.HSR = {
         "**Leaving high school:** you complete the district's transfer form, which includes your plan to teach elsewhere than at school.",
         "**If the district asks:** a board may ask for a letter of intent only when it has credible evidence a child isn't being educated. Withdrawing to homeschool isn't that evidence on its own.",
         "**Records:** the district doesn't have to keep a record for a homeschooled child. If you send it information, it may keep a record only to show your child is being educated."], s: ["FAQ"] },
-    { h: "What to teach", p: ["The test is academic equivalence. In State v. Massa (1967), a New Jersey court held that parents need to show only that their teaching is academically equivalent to the local public school, not that it matches the social side of group schooling.", "There's no list of required subjects or days for homeschoolers, no curriculum approval, no teaching certificate, and no required testing. You may ask your district for its curriculum, which is a public record (you may pay copying costs). The state's [learning standards](https://www.nj.gov/education/standards/) cover nine content areas."], s: ["FAQ", "STD"] },
+    { h: "What to teach", p: ["The test is academic equivalence. In State v. Massa (1967), a New Jersey court held that parents need to show only that their teaching is academically equivalent to the local public school, not that it matches the social side of group schooling.", "There's no list of required subjects or days for homeschoolers, no curriculum approval, no teaching certificate, and no required testing. You may ask your district for its curriculum, which is a public record (you may pay copying costs). The state's [learning standards](https://www.nj.gov/education/standards/) cover nine content areas."], s: ["FAQ", "STD"],
+      sub: ["If you plan by subject, these places can help:", ["English and language arts [places](#subj:ela)", "Math [places](#subj:math)", "Science [places](#subj:sci)", "Social studies [places](#subj:soc)", "Physical education [places](#subj:phys)", "Health education [places](#subj:hlth)", "Library skills [places](#subj:libs)", "Fine arts [places](#subj:fine)", "Computer skills [places](#subj:comp)"]] },
     { h: "Public school classes, activities and sports", ul: [
         "**Classes, activities and sports:** your local board of education may allow them, but doesn't have to. If it does, your child meets the same requirements as enrolled students ([records the school may need](#start:vaccines)). For high school teams, [NJSIAA's homeschool guidelines](https://www.njsiaa.org/sites/default/files/documents/2025-08/njsiaa-policies-and-procedures-25-26-final.pdf) also ask that you live in the district and send the principal a written request to try out.",
         "**Textbooks:** a board may lend books or materials, but doesn't have to.",
