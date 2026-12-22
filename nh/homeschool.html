@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wyqGJ3Sp4Fswy++DetvTCUe/wR1CfjGwBmq0n+iemhU=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mzcKH+ArM+PiT44/cba0wGVW7G561aE5H6no+/oBANk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="933a2ea7c7"><meta name="fa-more" content="places-more.js?v=bd8f385c6b"><meta name="fa-build" content="a1a22391e3a3">
+<meta name="fa-data" content="933a2ea7c7"><meta name="fa-more" content="places-more.js?v=bd8f385c6b"><meta name="fa-build" content="bd5428c8be50">
 <title>Homeschooling in New Hampshire: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in New Hampshire, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/nh/homeschool">
@@ -2495,7 +2495,9 @@ function starRef(ref){const id=ref.slice(2);if(ref[0]==="p"){const p=PLACES.find
   const e=EVENTS.find(x=>x.id===id);return e&&{ref,kind:"event",item:evKey(e),name:e.n,e}}
 const listOf=(kind,item)=>kind==="place"?FAV.has(item)?"fav":WANT.has(item)?"want":"":EVS.get(item)||"";
 function putLocal(kind,item,l){if(kind==="place"){WANT.delete(item);FAV.delete(item);if(l==="want")WANT.add(item);else if(l==="fav")FAV.add(item)}else if(l)EVS.set(item,l);else EVS.delete(item)}
-async function setSaved(r,l,quiet){const was=listOf(r.kind,r.item);if(was===l)return;putLocal(r.kind,r.item,l);saveWant();savedUI(r,!was&&l);if(!quiet)savedToast(r,l,was);
+/* a tiny buzz for two happy moments only, saving a place and joining a trip, on phones that can */
+const buzz=()=>{try{if(navigator.vibrate&&matchMedia("(pointer:coarse)").matches)navigator.vibrate(20)}catch(e){}};
+async function setSaved(r,l,quiet){const was=listOf(r.kind,r.item);if(was===l)return;if(l&&!was&&!quiet&&r.kind==="place")buzz();putLocal(r.kind,r.item,l);saveWant();savedUI(r,!was&&l);if(!quiet)savedToast(r,l,was);
   if(!await pushSaved(r.kind,r.item,l)){putLocal(r.kind,r.item,was);saveWant();savedUI(r);toast("Couldn't save that to your account. Try again.")}}
 function savedUI(r,pop){const l=listOf(r.kind,r.item);
   if(r.p&&(F.want||F.fav)){render();renderPlanner();renderBell();if(mdlg.open)renderMine();return}
@@ -3391,7 +3393,7 @@ async function joinTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr)return;if
   const joining=!tr.going.includes("You");
   const{error}=joining?await sb.from("trip_members").insert({trip_id:id}):await sb.from("trip_members").delete().eq("trip_id",id).eq("user_id",ME.id);
   if(error)return toast(sbError(error,joining?"Couldn't add you to that trip. Try again.":"Couldn't take you off that trip. Try again."));
-  await loadTrips();
+  if(joining)buzz();await loadTrips();
   if(tdlg.open&&TRIP===id)toast(joining?"You're on the list":"You've dropped out");
   else if(joining){openTrip(id);toast("You're in. Here are the details.")}}
 async function cancelTrip(id){const tr=S.trips.find(x=>x.id===id);if(!tr||!ME||tr.hostId!==ME.id)return;
@@ -4350,7 +4352,7 @@ async function followSeries(sid){if(!ME)return askSignIn();
   const r=await sb.from("series_follows").insert({series_id:sid});if(r.error&&r.error.code!=="23505")return toast(sbError(r.error,"That didn't work. Try again."));
   const t0=ymd(today()),rows=S.trips.filter(x=>x.series===sid&&x.date>=t0&&!x.going.includes("You")).map(x=>({trip_id:x.id}));
   if(rows.length){const m=await sb.from("trip_members").insert(rows);if(m.error)toast(sbError(m.error,"Couldn't add you to every date. Try again."))}
-  FOLLOW.add(sid);await loadTrips();toast("You're in for every date")}
+  buzz();FOLLOW.add(sid);await loadTrips();toast("You're in for every date")}
 async function unfollowSeries(sid){if(!ME||!confirm("Stop going every time? You'll come off all the upcoming dates."))return;
   const r=await sb.from("series_follows").delete().eq("series_id",sid).eq("user_id",ME.id);if(r.error)return toast(sbError(r.error,"That didn't work. Try again."));
   const t0=ymd(today()),ids=S.trips.filter(x=>x.series===sid&&x.date>=t0&&x.going.includes("You")&&x.hostId!==ME.id).map(x=>x.id);
