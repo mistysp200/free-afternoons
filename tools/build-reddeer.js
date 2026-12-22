@@ -117,8 +117,8 @@ rep(`const HSLAST=false;`, `const HSLAST=true;`);
 rep(`all:"Meet other homeschool families.`, `all:"Meet other home-ed families.`);
 rep(`for places with free days, library passes or EBT discounts.`, `for places with free days, admission by donation or kids-free entry.`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest Alberta town.`);
-rep(`<b>Weather, tides, the map,`, `<b>Weather, the map,`);
-rep(`from Open-Meteo, NOAA, OpenStreetMap,`, `from Open-Meteo, OpenStreetMap,`);
+rep(`<b>Weather, tides and the map</b>`, `<b>Weather and the map</b>`);
+rep(`from Open-Meteo, NOAA and OpenStreetMap,`, `from Open-Meteo and OpenStreetMap,`);
 repRe(/ Tides by <a href="https:\/\/tidesandcurrents\.noaa\.gov\/" rel="noopener">NOAA<\/a>\. Logo: Maine's 1901 flag[\s\S]*?Wikimedia Commons<\/a>\)\.<\/p>/,
   ` Photos: Three Sisters from Policeman Creek, Canmore, by Jakub Fryš (<a href="https://commons.wikimedia.org/wiki/File:Three_Sisters_from_Police_Creek.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped); link preview: Abraham Lake, by Joli Rumi (<a href="https://commons.wikimedia.org/wiki/File:Abraham_Lake_in_Alberta.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>, cropped).</p>`);
 rep(`Drive times are by road from the center of your town, so allow extra for traffic, weather and stops.`, `Drive times are by road from the centre of your town, so allow extra for traffic, weather and stops. Prices are in Canadian dollars.`);
