@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-JqDKPMpnCX7R4anwFJleVzyvhmD/hnc5Bfq6OvMLRNQ=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o+w6Q1XT93b+hE7m37n8Z0yjQBX7D3Q9jl4DkldFeqI=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="f891a59938"><meta name="fa-more" content="places-more.js?v=556c743e06"><meta name="fa-build" content="d097f0cbc905">
+<meta name="fa-data" content="f891a59938"><meta name="fa-more" content="places-more.js?v=556c743e06"><meta name="fa-build" content="034fadd46bcd">
 <title>Homeschooling in New Jersey: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in New Jersey, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/homeschool">
@@ -63,7 +63,7 @@ a{color:var(--sea2)}
 .bn .w2{font-weight:800}
 .bt{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap}
 .tagline{font:400 14px/1.3 Inter,sans-serif;letter-spacing:0;opacity:.75;white-space:nowrap;align-self:center}
-.from label{font-size:15px;opacity:.85}.floc{display:flex;color:var(--hlB,var(--gold))}.floc svg{width:22px;height:22px}
+.from label{font-size:15px;opacity:.85}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .notif{position:relative}
 .mtop{display:none}.mph{display:none}
@@ -173,13 +173,14 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .geo:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .geo svg{width:18px;height:18px}
 .from.need #fromIn{border-color:var(--hlB,var(--gold))}
-#fromIn{flex:1;min-width:0;width:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:7px 10px;color:#fff;font-size:16px}
+#fromIn{flex:1;min-width:0;width:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:7px 10px;color:#fff;font-size:16px;text-overflow:ellipsis}
 #fromIn::placeholder{color:rgba(255,255,255,.85)}
 #fromIn:focus{outline:2px solid var(--hlB,var(--gold));background:rgba(255,255,255,.2)}
 #fromList{position:absolute;left:0;top:calc(100% + 6px);width:min(300px,calc(100vw - 32px));max-height:340px;overflow:auto;margin:0;padding:4px;list-style:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:40}
 #fromList li{padding:8px 10px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-weight:600}
 #fromList li span{font-weight:400;font-size:13px;color:var(--mute);text-align:right}
 #fromList li[aria-selected=true]{background:var(--soft)}@media(hover:hover){#fromList li:hover{background:var(--soft)}}
+#fromList li.fgeo{justify-content:flex-start;align-items:center;gap:8px;color:var(--sea2)}.fgeo svg{width:18px;height:18px;flex:none}
 #fromList li.none{color:var(--mute);font-weight:400;cursor:default}
 /* the banner photo (tools/build-hero.py): the whole photo, and on phones just the slice a phone shows; preloaded in the head */
 :root{--hi:url(hero.webp)}@media(max-width:600px){:root{--hi:url(hero-m.webp)}}
@@ -1089,9 +1090,8 @@ body.giftopen{overflow:hidden}
 .hscard .web{font-size:14.5px}
 /* the page's town picker: the planner's own location box, moved here while the Groups or Resources tab is open */
 .hsloc{margin:0 0 12px}.hsloc .from{margin:0;max-width:none;justify-content:flex-start}
-.hsloc #fromIn{background:var(--card);border:1px solid var(--line);color:var(--ink);min-height:44px;padding-left:42px;border-radius:999px}
+.hsloc #fromIn{background:var(--card);border:1px solid var(--line);color:var(--ink);min-height:44px;padding-left:14px;border-radius:999px}
 .hsloc #fromIn::placeholder{color:var(--mute)}.hsloc #fromIn:focus{background:var(--card);outline:2px solid var(--sea2,var(--sea))}
-.hsloc .floc{position:absolute;left:14px;top:50%;transform:translateY(-50%);z-index:1;color:var(--sea2,var(--sea))}
 .hsloc .geo,.hsloc .fclr{background:var(--card);border-color:var(--line);color:var(--ink)}.hsloc .geo{height:44px;width:44px;border-radius:999px}
 .hsloc #fromList{left:0;transform:none}
 #hsp .hsprog{list-style:none;margin:0 0 8px;padding:0}.hsprog li{padding:8px 0;border-top:1px solid var(--line)}.hsprog li>small{display:block;color:var(--mute);font-size:13.5px}
@@ -1185,9 +1185,7 @@ body[data-page=homeschool]{padding-bottom:0}
  .hero .hspill{margin:16px 0 0;padding:2px 0;border:0;background:none;font:500 13.5px Inter,sans-serif;color:rgba(255,255,255,.88);text-shadow:0 1px 3px rgba(0,0,0,.5);text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:4px}
  .hero .hspill svg{width:14px;height:14px}
  .from{margin-top:22px}
- #fromIn{min-height:46px;font-size:16px;padding-left:42px}
- /* phones: the pin sits inside the box, so the box and the locate button fill the row evenly */
- .hero .from .floc{position:absolute;left:12px;top:50%;transform:translateY(-50%);z-index:1}
+ #fromIn{min-height:46px;font-size:16px;padding-left:14px}
  /* phones: day cards fill the row exactly, edge to edge with the box above, at every scroll stop */
  .hero .days,.hero .days.paged.more{padding-left:0;padding-right:0;clip-path:none;-webkit-mask-image:none;mask-image:none}
  .hero .days.paged>.dc{flex-basis:calc((100% - (var(--dn) - 1)*8px)/var(--dn))}
@@ -1221,7 +1219,7 @@ body[data-page=homeschool]{padding-bottom:0}
 }
 /* the longer placeholder fits on narrow phones (typed text stays 16px, so iPhones don't zoom) */
 @media(max-width:400px){#fromIn::placeholder{font-size:15px}}
-@media(max-width:340px){.hero #fromIn{padding-left:38px;padding-right:6px}#fromIn::placeholder{font-size:13.5px}.hero .from .floc{left:9px}}
+@media(max-width:340px){.hero #fromIn{padding-right:6px}#fromIn::placeholder{font-size:13.5px}}
 /* phones: the heading sits midway between the header and the location box (equal space above and below) */
 @media(max-width:600px){
  .hero{padding-top:calc(var(--toph,56px) + 22px)}
@@ -1357,10 +1355,10 @@ dialog form{padding:20px}
 /* small phones: the Filters sheet's two buttons share the row evenly ("Clear all" drops "filters") */
 @media(max-width:372px){.sfoot{gap:8px}.sfoot .btn,.sfoot .link{flex:1 1 0;padding:8px 10px;font-size:14px;white-space:nowrap}.sfw{display:none}}
 /* the × that clears the starting location, inside the box at its right end */
-.fclr{flex:none;align-self:center;width:30px;height:30px;margin:0 2px 0 -34px;padding:0;display:grid;place-items:center;border:0;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;z-index:1}
-.fclr[hidden]{display:none}.fclr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.fclr{position:relative;flex:none;align-self:center;width:30px;height:30px;margin:0 6px 0 -44px;padding:0;display:grid;place-items:center;border:0;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;z-index:1}
+.fclr::after{content:"";position:absolute;inset:-7px}.fclr[hidden]{display:none}.fclr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 @media(hover:hover){.fclr:hover{background:rgba(255,255,255,.3)}}
-.from:has(.fclr:not([hidden])) #fromIn{padding-right:38px}
+.from:has(.fclr:not([hidden])) #fromIn{padding-right:44px}@media(max-width:340px){.from:has(.fclr:not([hidden])) #fromIn{padding-right:39px}}
 /* Homeschool Resources: the spot an in-page link jumps to glows briefly */
 @keyframes hsflash{0%,40%{background:color-mix(in srgb,var(--sea2) 16%,transparent)}100%{background:transparent}}
 #hsp .hsflash{animation:hsflash 1.6s var(--ease);border-radius:10px}
@@ -1431,7 +1429,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <h1>Plan your<br class="hbr"> <span class="hplace">North Jersey</span> adventures</h1>
     <p class="mtag mph"><span class="nplaces">750+</span> places, <span class="nplaces">400+</span> of them free</p>
     <p class="hsub">We've checked the hours, the prices and the parking situation.</p></div>
-    <div class="from"><label for="fromIn" class="floc" title="My location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg><span class="sr">My location</span></label>
+    <div class="from"><label for="fromIn" class="sr">My location</label>
       <input id="fromIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromList" autocomplete="off" spellcheck="false" placeholder="Choose your starting location">
       <button class="fclr" id="fromClr" type="button" aria-label="Clear starting location" title="Clear starting location" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></button>
       <button class="geo" id="geoBtn" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3L13.5 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
@@ -4469,14 +4467,16 @@ const MT=typeof NJ_TOWNS!=="undefined"?NJ_TOWNS:[],MZ=typeof NJ_ZIPS!=="undefine
 const nearTown=ll=>{let best=null,bd=1e9;for(const t of MT){const d=(t[2]-ll[0])**2+((t[3]-ll[1])*0.72)**2;if(d<bd){bd=d;best=t}}return best?best[0]:""};
 const COMMON=["Bloomingdale","Boonton","Butler","Denville","Franklin Lakes","Jefferson","Kinnelon","Lincoln Park","Mahwah","Montclair","Montville","Morristown","Newton","Oakland","Parsippany","Pequannock","Pompton Lakes","Randolph","Ridgewood","Ringwood","Riverdale","Sparta","Wayne","West Milford"];
 const MCOM=COMMON.map(n=>{const t=MT.find(x=>x[0]===n);return t?{label:n,sub:"",ll:[t[2],t[3]]}:TOWNS[n]?{label:n,sub:"",ll:TOWNS[n]}:null}).filter(Boolean);
+/* the list as it opens: "Use my location" first (it does just what the arrow button does), then the common towns */
+const FALL=navigator.geolocation?[{geo:1,label:"Use my location"}].concat(MCOM):MCOM;
 let FOPTS=[],FACT=-1;
 function fromMatches(q){q=q.trim().toLowerCase().replace(/[.,]+$/,"").replace(/[,\s]+(maine|me|alberta|ab|new jersey|nj)$/,"").trim();
-  if(!q)return MCOM;
+  if(!q)return FALL;
   if(/^\d/.test(q))return MZ.filter(z=>z[0].startsWith(q)).slice(0,8).map(z=>({label:z[0],sub:"ZIP · near "+nearTown([z[1],z[2]]),ll:[z[1],z[2]],near:nearTown([z[1],z[2]])}));
   const a=MT.filter(t=>t[0].toLowerCase().startsWith(q)),b=MT.filter(t=>!t[0].toLowerCase().startsWith(q)&&t[0].toLowerCase().includes(q));
   return a.concat(b).slice(0,8).map(t=>({label:t[0],sub:t[1]+" County",ll:[t[2],t[3]]}))}
 function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<li class="none">No North Jersey town or ZIP matches</li>`;ul.hidden=false;return}
-  ul.innerHTML=FOPTS.map((o,i)=>`<li role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${esc(o.label)}<span>${esc(o.sub)}</span></li>`).join("")+(FOPTS===MCOM?`<li class="none" role="presentation">Not listed? Type any New Jersey town or ZIP.</li>`:"");ul.hidden=false;
+  ul.innerHTML=FOPTS.map((o,i)=>o.geo?`<li class="fgeo" role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${$("#geoBtn").innerHTML}${esc(o.label)}</li>`:`<li role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${esc(o.label)}<span>${esc(o.sub)}</span></li>`).join("")+(FOPTS===FALL?`<li class="none" role="presentation">Not listed? Type any New Jersey town or ZIP.</li>`:"");ul.hidden=false;
   $("#fromIn").setAttribute("aria-expanded","true");$("#fromIn").setAttribute("aria-activedescendant",FACT>=0?"fo"+FACT:"");
   const a=FACT>=0&&$("#fo"+FACT);if(a){if(a.offsetTop<ul.scrollTop)ul.scrollTop=a.offsetTop;else if(a.offsetTop+a.offsetHeight>ul.scrollTop+ul.clientHeight)ul.scrollTop=a.offsetTop+a.offsetHeight-ul.clientHeight}}
 function closeFrom(){$("#fromList").hidden=true;$("#fromIn").setAttribute("aria-expanded","false");$("#fromIn").value=HOME.label;syncClr()}
@@ -4489,7 +4489,8 @@ function loadDrive(){if(HOME.unset){DROW=null;DTOWN=-1;return}let bi=-1,bd=1e9;
   MT.forEach((t,i)=>{const d=(t[2]-HOME.ll[0])**2+((t[3]-HOME.ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}});
   if(bi<0||bi===DTOWN)return;DTOWN=bi;DROW=null;
   getJSON(drvURL(bi)).then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render();document.dispatchEvent(new Event("fa-home"))}}).catch(()=>{})}
-function pickFrom(o){HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));toast("Drive times now from "+HOME.label)}
+function pickFrom(o){if(o.geo){closeFrom();$("#fromIn").blur();$("#geoBtn").click();return}
+  HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));toast("Drive times now from "+HOME.label)}
 $("#fromIn").value=HOME.label;syncClr();
 $("#fromClr").addEventListener("mousedown",e=>e.preventDefault());
 $("#fromClr").addEventListener("click",()=>{clearHome();$("#fromIn").blur()});
@@ -4506,10 +4507,11 @@ $("#geoBtn").addEventListener("click",()=>{const b=$("#geoBtn");b.disabled=true;
 $("#hints").addEventListener("click",e=>{if(e.target.closest("[data-fromfocus]")){window.scrollTo({top:0});$("#fromIn").focus()}});
 $("#fromIn").addEventListener("focus",e=>{e.target.select();FOPTS=fromMatches("");FACT=FOPTS.findIndex(o=>o.label===HOME.label);renderFrom();
   const ul=$("#fromList"),a=FACT>=0&&$("#fo"+FACT);if(a)ul.scrollTop=a.offsetTop-ul.clientHeight/2+a.offsetHeight/2});
-$("#fromIn").addEventListener("input",e=>{FOPTS=fromMatches(e.target.value);FACT=FOPTS.length?0:-1;renderFrom();syncClr()});
+$("#fromIn").addEventListener("input",e=>{FOPTS=fromMatches(e.target.value);FACT=FOPTS.length&&FOPTS!==FALL?0:-1;renderFrom();syncClr()});
 /* Enter (or a phone keyboard's Go) picks the highlighted town, or the top match for what was typed */
 let FENT=0;
-function enterFrom(){const v=$("#fromIn").value.trim(),open=!$("#fromList").hidden;if(!v||Date.now()-FENT<400||(!open&&v===HOME.label))return;
+function enterFrom(){const v=$("#fromIn").value.trim(),open=!$("#fromList").hidden,g=open&&FOPTS[FACT]&&FOPTS[FACT].geo;if((!v&&!g)||Date.now()-FENT<400||(!open&&v===HOME.label))return;
+  if(g){FENT=Date.now();pickFrom(FOPTS[FACT]);return}
   const o=(open&&FACT>=0&&FOPTS[FACT])||fromMatches(v)[0];if(!o||!o.ll)return;
   FENT=Date.now();pickFrom(o);$("#fromIn").blur()}
 $("#fromIn").setAttribute("enterkeyhint","go");
