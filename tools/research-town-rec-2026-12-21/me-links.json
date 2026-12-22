@@ -19,9 +19,9 @@
   "id": "p1963",
   "n": "Northern York County Branch YMCA",
   "web": "ymcaofsouthernmaine.org/locations/branches/northern-york-county-branch",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened: the shared fetch budget ran out first."
+  "why": "Opens. Branch page with 2026 hours. The Y of Southern Maine site shows no youth sports page, only swim club, swim lessons and camp."
  },
  {
   "id": "p1964",
@@ -35,17 +35,17 @@
   "id": "p1999",
   "n": "Maine Wild (youth hockey)",
   "web": "mainewildhockey.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened: the shared fetch budget ran out first."
+  "why": "Opens. The newest season the reader saw was fall 2023 (stored copy), so check that the program is current."
  },
  {
   "id": "p2371",
   "n": "Biddeford Little League",
   "web": "biddefordlittleleague.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared fetch budget ran out first. The city's Affiliates page links the same site."
+  "why": "The site returned an error to the reader. Open it by hand. The city's Affiliates page links the same site."
  },
  {
   "id": "p1995",
@@ -75,9 +75,9 @@
   "id": "p2010",
   "n": "Marshwood Little Hawks Football & Cheer",
   "web": "mlhfootballandcheer.sportngin.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened: the shared fetch budget ran out first. South Berwick's town page links the same site."
+  "why": "Opens. Newest item seen is from May 2024 (stored copy). South Berwick's town page links the same site."
  },
  {
   "id": "p2007",
@@ -187,25 +187,25 @@
   "id": "p2384",
   "n": "Sanford-Springvale Little League",
   "web": "tshq.bluesombrero.com/Default.aspx?tabid=2538322",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared fetch budget ran out first."
+  "why": "The site returned an error to the reader. Open it by hand; it is an old-style tab address, so it may break."
  },
  {
   "id": "p2008",
   "n": "Marshwood Softball Little League",
   "web": "marshwoodsoftball.org",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared fetch budget ran out first. South Berwick's town page links a different address: https://leagues.bluesombrero.com/default.aspx?portalid=81613."
+  "why": "The site returned an error to the reader, and so did the address on South Berwick's town page (leagues.bluesombrero.com, portal 81613). Open both by hand."
  },
  {
   "id": "p2009",
   "n": "Marshwood Youth Baseball",
   "web": "marshwoodyouthbaseball.sportngin.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened: the shared fetch budget ran out first. South Berwick's town page links the same site."
+  "why": "Opens. Covers T-ball and baseball for Eliot, South Berwick and Rollinsford, ages 4 to 15."
  },
  {
   "id": "p2184",
@@ -283,17 +283,17 @@
   "id": "p1957",
   "n": "Cumberland Soccer Club",
   "web": "cumberlandsoccerclub.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today. The Cumberland recreation links page still points to this site."
+  "why": "Opens. Shows fall 2026 and a registration link."
  },
  {
   "id": "p2005",
   "n": "Cumberland / North Yarmouth Little League",
   "web": "cnyll.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today. The Cumberland recreation links page still points to this site."
+  "why": "Opens. Little League based in Cumberland; no year shown."
  },
  {
   "id": "p1895",
@@ -307,33 +307,33 @@
   "id": "p1909",
   "n": "Casco Bay Hockey Association",
   "web": "cascobayhockey.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened today."
+  "why": "blocked: cascobayhockey.com (robots). Not a sign that it is dead."
  },
  {
   "id": "p2369",
   "n": "Falmouth Little League",
   "web": "falmouthlittleleague.net",
-  "opens": null,
-  "better": null,
-  "why": "Not opened today."
+  "opens": true,
+  "better": "https://www.falmouthlittleleague.net/registration",
+  "why": "The home page opens and links to this registration page. The registration page itself was not opened."
  },
  {
   "id": "p1916",
   "n": "Casco Bay Branch YMCA",
   "web": "ymcaofsouthernmaine.org",
-  "opens": null,
-  "better": null,
-  "why": "Not opened today."
+  "opens": true,
+  "better": "https://www.ymcaofsouthernmaine.org/locations/branches/casco-bay-branch/",
+  "why": "The current link is the home page for the whole Y. This is the Freeport branch's own page and it opens. Neither shows youth team sports."
  },
  {
   "id": "p2374",
   "n": "Tri-Town Little League (Durham, Freeport and Pownal)",
   "web": "tritownll.org",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today."
+  "why": "Opens. Newest post seen is June 2024 (stored copy)."
  },
  {
   "id": "p1891",
@@ -347,17 +347,17 @@
   "id": "p1910",
   "n": "Maine Evolution Youth Hockey",
   "web": "maineevolution.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened today."
+  "why": "blocked: maineevolution.com (robots). Not a sign that it is dead."
  },
  {
   "id": "p1985",
   "n": "Gray-New Gloucester-Raymond Little League",
   "web": "sites.google.com/gnglittleleague.org/gngrlittleleague/home",
-  "opens": null,
-  "better": null,
-  "why": "Not opened today."
+  "opens": true,
+  "better": "https://sites.google.com/gnglittleleague.org/gngrlittleleague/register-practices-assessments",
+  "why": "The home page opens with the 2026 season and links to this registration page. The registration page itself was not opened."
  },
  {
   "id": "p2368",
@@ -379,17 +379,17 @@
   "id": "p1997",
   "n": "Naples Youth Basketball (Naples Recreation)",
   "web": "naplesme.myrec.com/info/activities/program_details.aspx?ProgramID=29829",
-  "opens": null,
+  "opens": true,
   "better": "https://naplesme.myrec.com/info/activities/default.aspx",
-  "why": "Current link is one season's program id and was not opened today. The program list opened and will last longer."
+  "why": "The current link opens but is one program's id. The program list opened earlier and will last longer."
  },
  {
   "id": "p570",
   "n": "Greater Portland Branch YMCA",
   "web": "www.ymcaofsouthernmaine.org/poolschedules",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today."
+  "why": "Opens, with this week's pool schedules for all three branches. Right if the card is about swimming."
  },
  {
   "id": "p1889",
@@ -403,17 +403,17 @@
   "id": "p1906",
   "n": "Boys & Girls Club (Portland)",
   "web": "bgcmaine.org",
-  "opens": null,
-  "better": null,
-  "why": "Not opened today."
+  "opens": true,
+  "better": "https://bgcmaine.org/portland",
+  "why": "The home page opens and links to this Portland clubhouse page (linked, not opened). Sports are at https://bgcmaine.org/sports-recreation, which opens."
  },
  {
   "id": "p2376",
   "n": "Portland Little League",
   "web": "portlandll.org",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened today."
+  "why": "The site returned an error to the reader. Open it by hand."
  },
  {
   "id": "p1952",
@@ -427,17 +427,17 @@
   "id": "p1956",
   "n": "Scarborough Soccer Club",
   "web": "scarboroughsc.org/programs",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today."
+  "why": "Opens. Fall 2026 calendar for ages 9 to 14."
  },
  {
   "id": "p1992",
   "n": "Scarborough Little League",
   "web": "scarboroughlittleleague.org",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened today."
+  "why": "The site returned an error to the reader. Open it by hand."
  },
  {
   "id": "p2362",
@@ -459,17 +459,17 @@
   "id": "p1907",
   "n": "Boys & Girls Club (South Portland)",
   "web": "bgcmaine.org",
-  "opens": null,
-  "better": null,
-  "why": "Not opened today."
+  "opens": true,
+  "better": "https://bgcmaine.org/south-portland",
+  "why": "The home page opens and links to this South Portland clubhouse page (linked, not opened). Sports are at https://bgcmaine.org/sports-recreation, which opens."
  },
  {
   "id": "p1991",
   "n": "South Portland Little League",
   "web": "southportlandlittleleague.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened today."
+  "why": "The site returned an error to the reader. Open it by hand."
  },
  {
   "id": "p1962",
@@ -483,9 +483,9 @@
   "id": "p2370",
   "n": "Westbrook Little League",
   "web": "westbrookmelittleleague.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today."
+  "why": "Opens. Newest post seen is June 2024 (stored copy)."
  },
  {
   "id": "p1894",
@@ -499,25 +499,25 @@
   "id": "p1958",
   "n": "Windham Youth Basketball Association",
   "web": "windhambasketball.com/wyba",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today."
+  "why": "Opens. Current 2026-27 season, pre-K to grade 8."
  },
  {
   "id": "p1959",
   "n": "Windham Youth Soccer Association",
   "web": "windhamyouthsoccer.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today."
+  "why": "Opens. Shows fall 2026 and in-house sign-up."
  },
  {
   "id": "p2004",
   "n": "Windham Little League",
   "web": "windhamll.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened today."
+  "why": "The site returned an error to the reader. Open it by hand."
  },
  {
   "id": "p1892",
@@ -531,9 +531,9 @@
   "id": "p2006",
   "n": "Yarmouth Little League",
   "web": "yarmouthlittleleague.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened today."
+  "why": "Opens. Shows the 2026 season and a registration link."
  },
  {
   "id": "p158",
@@ -643,9 +643,9 @@
   "id": "p575",
   "n": "Down East Family YMCA, Lawrence Center",
   "web": "www.defymca.org/programs/aquatics-programs/pool-facilities-rules",
-  "opens": null,
+  "opens": true,
   "better": "https://www.defymca.org/programs/youth-sports/",
-  "why": "The current link is pool rules (not opened today). This is the Y's youth sports page for Blue Hill, Bucksport and Ellsworth. If the card is about the pool, keep it and add a youth sports card."
+  "why": "The current link opens and is the pool facilities and rules page for Ellsworth, Blue Hill and Bucksport. The better link is the Y's youth sports page. If the card is about the pool, keep it and add a youth sports card."
  },
  {
   "id": "p1921",
@@ -659,9 +659,9 @@
   "id": "p574",
   "n": "Down East Family YMCA, Wiggins Center",
   "web": "www.defymca.org/programs/aquatics-programs/pool-facilities-rules",
-  "opens": null,
+  "opens": true,
   "better": "https://www.defymca.org/programs/youth-sports/",
-  "why": "The current link is pool rules (not opened today). The youth sports page opens and has sports and a sign-up link for each branch."
+  "why": "The current link opens and is the pool facilities and rules page. The youth sports page has sports and a sign-up link for each branch."
  },
  {
   "id": "p2011",
@@ -675,17 +675,17 @@
   "id": "p1933",
   "n": "YMCA of Auburn-Lewiston (Y Turner Street)",
   "web": "alymca.org/programs/youth-sports",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked: page-reading limit ran out."
+  "why": "Opens. Lists youth basketball, field hockey, swim team, gymnastics and more, with sign-up."
  },
  {
   "id": "p1976",
   "n": "Boys & Girls Club (Auburn-Lewiston)",
   "web": "bgcmaine.org",
-  "opens": null,
-  "better": null,
-  "why": "Not checked: page-reading limit ran out."
+  "opens": true,
+  "better": "https://bgcmaine.org/sports-recreation",
+  "why": "The home page covers all clubs. This page opens and lists sports for Auburn and Lewiston with a membership link. Auburn and Lewiston also each have a page: bgcmaine.org/auburn and bgcmaine.org/lewiston."
  },
  {
   "id": "p1975",
@@ -747,25 +747,25 @@
   "id": "p351",
   "n": "Buker Community Center (Homeschool PE)",
   "web": "augustame.myrec.com/info/activities/program_details.aspx?ProgramID=30185",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked. A homeschool class listing, and the class still shows on the department program list."
+  "why": "Opens. Homeschool PE class, November 2026 to May 2027. One program's id, so it will need a new link next year."
  },
  {
   "id": "p572",
   "n": "Kennebec Valley YMCA",
   "web": "kvymca.org/pools",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked: shared fetch limit reached. Lead: kvymca.org/youth-family-programming came up in search as the Y youth page."
+  "why": "Opens. Right page for the pools. The Y links youth programs separately; its only youth sport linked here is the Stingrays swim team, https://kvymca.org/stingrays-swim-team/."
  },
  {
   "id": "p589",
   "n": "Buker Community Center",
   "web": "augustamaine.gov",
-  "opens": null,
+  "opens": true,
   "better": "https://augustame.myrec.com/info/activities/default.aspx",
-  "why": "Current link is the city home page (not opened). This one is the recreation program list."
+  "why": "The current link opens but is the city home page, with no direct recreation link. The better one is the recreation program list."
  },
  {
   "id": "p2028",
@@ -811,9 +811,9 @@
   "id": "p159",
   "n": "Alfond Youth & Community Center",
   "web": "clubaycc.org/programs/youth/homeschool-classes/",
-  "opens": null,
+  "opens": true,
   "better": "https://www.clubaycc.org/programs/youth/athletics/",
-  "why": "Current link is the homeschool page (not opened). This one has every youth sport with dates and sign-up. Keep the homeschool link too if the listing depends on it."
+  "why": "The current link opens and is right for homeschool classes (winter session January 4 to February 13). The athletics page is better only for a youth sports card."
  },
  {
   "id": "p1927",
@@ -827,9 +827,9 @@
   "id": "p2030",
   "n": "Central Maine Youth Hockey Association",
   "web": "cmyha.org",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not checked: shared fetch limit reached. The city recreation page links to it."
+  "why": "blocked: cmyha.org (robots). The city recreation page links to it."
  },
  {
   "id": "p1925",
@@ -875,89 +875,89 @@
   "id": "p361",
   "n": "Skowhegan Community Center (Homeschool Meet & Greet)",
   "web": "skowheganme.myrec.com/info/activities/program_details.aspx?ProgramID=29954",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked. A homeschool event listing, not a sports one."
+  "why": "Opens. Homeschool meet and greet, November 2026 to March 2027. One program's id, so it will need a new link next year."
  },
  {
   "id": "p1917",
   "n": "Bangor Parks & Recreation (youth programs)",
   "web": "bangorme.myrec.com/info/calendar/list.aspx",
-  "opens": null,
+  "opens": true,
   "better": "https://bangorme.myrec.com/info/activities/default.aspx",
-  "why": "The program list goes straight to sign-up; the current link is a calendar. The calendar page was not opened, the program list was."
+  "why": "The current link opens but is an event calendar. The program list goes straight to sign-up."
  },
  {
   "id": "p573",
   "n": "Bangor Region YMCA",
   "web": "bangory.org/open-swim",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged. It points at open swim, so a youth sports page may serve better."
+  "why": "Opens. Lap and family swim page, right if the card is about swimming. The site has no youth team sports page; its Youth menu has the Barracudas swim team and taekwondo."
  },
  {
   "id": "p2022",
   "n": "Bangor Soccer Club",
   "web": "bangorsoccerclub.org/page/show/742341-spring-recreation-soccer-program",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "why": "blocked: bangorsoccerclub.org (robots). Not a sign that it is dead."
  },
  {
   "id": "p2377",
   "n": "Bangor Little League",
   "web": "bangorlittleleague.com",
-  "opens": null,
-  "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "opens": true,
+  "better": "https://registration.bluesombrero.com/26715/available-programs",
+  "why": "The home page opens (2026 news) and links to this sign-up page. The sign-up page itself was not opened, so keep the home page if you want the safer link."
  },
  {
   "id": "p1918",
   "n": "Brewer Parks & Recreation (youth programs)",
   "web": "brewerme.myrec.com/info/calendar/list.aspx",
-  "opens": null,
+  "opens": true,
   "better": "https://brewerme.myrec.com/info/activities/default.aspx",
-  "why": "The program list goes straight to sign-up; the current link is a calendar. The calendar page was not opened, the program list was."
+  "why": "The current link opens but is an event calendar. The program list goes straight to sign-up."
  },
  {
   "id": "p2012",
   "n": "Brewer Little League",
   "web": "clubs.bluesombrero.com/brewerll",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "why": "Opens, but the newest item seen is from April 2022 (stored copy). Check by hand that the league still uses this site."
  },
  {
   "id": "p2013",
   "n": "Brewer Youth Hockey",
   "web": "brewerhockey.org/ltpfaq",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "why": "blocked: brewerhockey.org (robots). Not a sign that it is dead."
  },
  {
   "id": "p2386",
   "n": "Glenburn Little League",
   "web": "glenburnlittleleague.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "why": "The site returned an error to the reader. Open it by hand."
  },
  {
   "id": "p1919",
   "n": "Hampden Recreation (youth programs)",
   "web": "hampdenme.myrec.com/info/calendar/list.aspx",
-  "opens": null,
+  "opens": true,
   "better": "https://hampdenme.myrec.com/info/activities/default.aspx",
-  "why": "The program list goes straight to sign-up; the current link is a calendar. The calendar page was not opened, the program list was."
+  "why": "The current link opens but is an event calendar. The program list goes straight to sign-up."
  },
  {
   "id": "p2026",
   "n": "Bronco Youth Football",
   "web": "clubs.bluesombrero.com/broncoyouthfootball",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "why": "Opens. 2026 season; the league says it serves Hampden, Frankfort, Newburgh and Winterport."
  },
  {
   "id": "p2017",
@@ -1003,9 +1003,9 @@
   "id": "p2385",
   "n": "Orrington Little League",
   "web": "orringtonll.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "why": "The address now redirects to https://www.orringtonlittleleague.org/, which returned an error to the reader. Open that one by hand, and use it if it works."
  },
  {
   "id": "p2189",
@@ -1067,8 +1067,8 @@
   "id": "p2023",
   "n": "Presque Isle Youth Hockey",
   "web": "piyh.org",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not opened: the shared page-reading limit ran out. Address unchanged."
+  "why": "blocked: piyh.org (robots). Not a sign that it is dead."
  }
 ]

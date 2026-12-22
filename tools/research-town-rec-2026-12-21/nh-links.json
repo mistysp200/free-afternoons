@@ -3,33 +3,33 @@
   "id": "p607",
   "n": "The Granite YMCA, Somersworth Branch",
   "web": "graniteymca.org/location/somersworth",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked: shared page-reading limit reached."
+  "why": "Opens, updated December 2026. No Somersworth youth sports page exists on the site."
  },
  {
   "id": "p605",
   "n": "The Granite YMCA, Goffstown Family Branch",
   "web": "graniteymca.org/location/goffstown",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked: shared page-reading limit reached."
+  "why": "Opens, updated December 2026. No Goffstown youth sports page exists; the Y's Sports & Adventure page lists only gymnastics there."
  },
  {
   "id": "p608",
   "n": "Boys & Girls Clubs of Greater Manchester",
   "web": "bgcgm.org/programs/union-street-clubhouse-2",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked: shared page-reading limit reached."
+  "why": "Opens. Clubhouse page, with athletics listed under each grade group."
  },
  {
   "id": "p609",
   "n": "YMCA of Greater Nashua, Westwood Park Branch",
   "web": "nmymca.org/programs/sports-recreation",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked: shared page-reading limit reached."
+  "why": "Opens. Lists basketball, soccer, flag football and more, with sign-up links."
  },
  {
   "id": "p636",
@@ -43,17 +43,17 @@
   "id": "p647",
   "n": "Mt Monadnock Little League",
   "web": "mtmonadnocklittleleague.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Not checked: shared page-reading limit reached."
+  "why": "The site returned an error to the reader. Open it by hand."
  },
  {
   "id": "p639",
   "n": "Keene Knights Youth Football and Cheer",
   "web": "keeneknights.sportngin.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not checked by this session: the shared page-read limit ran out. No change suggested."
+  "why": "Opens. Newest season seen is 2024 (stored copy), so check that it is current."
  },
  {
   "id": "p604",
@@ -91,9 +91,9 @@
   "id": "p615",
   "n": "North Conway Community Center",
   "web": "northconwaycc.myrec.com",
-  "opens": null,
-  "better": null,
-  "why": "Not checked today: the shared page-reading limit ran out."
+  "opens": true,
+  "better": "https://northconwaycc.myrec.com/info/activities/default.aspx?type=activities",
+  "why": "The current link is the sign-up site's home page. This one is its program list, and it opens."
  },
  {
   "id": "p635",
@@ -139,9 +139,9 @@
   "id": "p627",
   "n": "Exeter Parks and Recreation",
   "web": "exeternh.gov/recreation",
-  "opens": null,
+  "opens": true,
   "better": "https://www.exeternh.gov/recreation/youth-sports",
-  "why": "Goes straight to the youth sports list. Keep the current link if the listing covers the whole department."
+  "why": "The current link opens and is the department page. The better link goes straight to youth sports. Keep the current link if the listing covers the whole department."
  },
  {
   "id": "p634",

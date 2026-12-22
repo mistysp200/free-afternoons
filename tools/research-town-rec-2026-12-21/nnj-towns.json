@@ -7357,19 +7357,55 @@
   "site": "nnj",
   "town": "Hackettstown",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Hackettstown Recreation Department",
+  "serves": [
+   "Hackettstown"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "baseball",
+   "softball",
+   "track and field",
+   "soccer",
+   "cross country",
+   "basketball",
+   "golf",
+   "swimming"
+  ],
+  "url": "https://www.hackettstown.net/419/Recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.hackettstown.net/419/Recreation",
+   "https://independencenj.recdesk.com/Community",
+   "https://www.hackettstown.net/425/Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Colonial Little League",
+    "url": "https://www.coloniallittleleague.org/",
+    "what": "baseball, ages 5 to 14"
+   },
+   {
+    "n": "Tiger Junior Lacrosse Club",
+    "url": "https://www.tigerjrlax.com/",
+    "what": "lacrosse, pre-K to grade 8"
+   },
+   {
+    "n": "Tiger Football Club",
+    "url": "https://www.tigerfootballclub.com/",
+    "what": "football"
+   },
+   {
+    "n": "Tiger Cheer Association",
+    "url": "https://www.tigercheerassociation.com/",
+    "what": "cheer"
+   }
+  ],
   "looked": [],
-  "note": ""
+  "note": "Online sign-up is secure.rec1.com/NJ/hackettstown-nj/catalog, linked from this page. The old hackettstown.recdesk.com address is dead. Baseball is run with Colonial Little League (p762). Each sport has its own page under hackettstown.net/425/Programs."
  },
  {
   "site": "nnj",
@@ -7515,7 +7551,7 @@
   "site": "nnj",
   "town": "White",
   "county": "Warren",
-  "kind": "notreached",
+  "kind": "notfound",
   "run_by": null,
   "serves": [],
   "serves_src": null,
@@ -7523,65 +7559,174 @@
   "url": null,
   "url_what": null,
   "link_ok": null,
-  "src": [],
+  "src": [
+   "https://www.white-township.com/home",
+   "https://leaguelineup.com/information.asp?url=wcgsa"
+  ],
   "listing": null,
   "others": [],
-  "looked": [],
-  "note": ""
+  "looked": [
+   "https://www.white-township.com/home",
+   "https://leaguelineup.com/information.asp?url=wcgsa",
+   "https://clubs.bluesombrero.com/belvidereyaa",
+   "https://www.belviderenj.net/recreation/page/youth-wrestling-youth-athletic-assn",
+   "search: White Township Warren County NJ recreation youth sports",
+   "search: White Township Belvidere NJ youth athletic association little league soccer",
+   "search: youth sports league boundary White Township Belvidere Harmony Oxford Hope",
+   "https://www.leaguelineup.com/miscinfo.asp?menuid=33&url=wcnjsoftball"
+  ],
+  "note": "The township site has no recreation or sports page. One lead: the Warren County Girls Softball Association names White among its towns (K to grade 9), but its pages are undated or from 2017 and give no sign-up steps. Belvidere Youth Athletic Association is a second lead, but its page does not say it takes White children."
  },
  {
   "site": "nnj",
   "town": "Berkeley Heights",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Berkeley Heights Recreation Department",
+  "serves": [
+   "Berkeley Heights"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "basketball",
+   "soccer",
+   "speed and agility",
+   "dodgeball",
+   "baseball",
+   "football",
+   "lacrosse",
+   "softball",
+   "wrestling"
+  ],
+  "url": "https://www.berkeleyheights.gov/214/Recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.berkeleyheights.gov/214/Recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Berkeley Heights Police Athletic League",
+    "url": "http://bhpal.org/",
+    "what": "baseball, football, lacrosse, soccer, softball and wrestling, pre-K to grade 8"
+   },
+   {
+    "n": "Berkeley Heights Youth Soccer Club",
+    "url": "http://bhysc.com/",
+    "what": "development and travel soccer, pre-K to grade 8"
+   }
+  ],
   "looked": [],
-  "note": ""
+  "note": "Split: Recreation runs basketball, soccer and clinics; the PAL runs most team leagues. The department page has the season booklets, the sign-up link and both groups, so it is the best single link."
  },
  {
   "site": "nnj",
   "town": "Clark",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Clark Recreation Department",
+  "serves": [
+   "Clark"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "basketball",
+   "soccer",
+   "volleyball",
+   "street hockey",
+   "golf",
+   "skateboarding",
+   "pickleball"
+  ],
+  "url": "https://www.ourclark.com/380/Programs-Classes",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.ourclark.com/380/Programs-Classes",
+   "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog",
+   "https://secure.rec1.com/NJ/clark-recreation-nj/catalog"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Clark Little League",
+    "url": "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog",
+    "what": "baseball for Clark, Winfield Park and Garwood"
+   },
+   {
+    "n": "Clark Soccer Club",
+    "url": "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog",
+    "what": "soccer in fall and spring"
+   },
+   {
+    "n": "Clark Youth Football",
+    "url": "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog",
+    "what": "football"
+   },
+   {
+    "n": "Clark Girls Softball",
+    "url": "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog",
+    "what": "softball"
+   }
+  ],
   "looked": [],
-  "note": ""
+  "note": "The page has the yearly catalog and the sign-up link (secure.rec1.com/NJ/clark-recreation-nj/catalog, which loads by script). The leagues are independent and described in the town's 2026-2027 catalog; their links here point to that catalog because no web addresses were read. Indoor soccer takes Clark and Garwood residents."
  },
  {
   "site": "nnj",
   "town": "Cranford",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Cranford Recreation & Parks Department",
+  "serves": [
+   "Cranford"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "basketball",
+   "golf",
+   "soccer",
+   "football",
+   "cheerleading",
+   "wrestling",
+   "lacrosse",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.cranfordrecbasketball.org/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.cranfordrecbasketball.org/",
+   "https://www.cranfordnj.org/sites/g/files/vyhlif436/f/uploads/23-24_fall_winter_brochurev3.pdf",
+   "https://www.cranfordnj.org/print/358"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Cranford Police Athletic League",
+    "url": "https://www.cranfordpal.org",
+    "what": "football, cheerleading, wrestling and travel basketball"
+   },
+   {
+    "n": "Cranford Soccer Club",
+    "url": "https://www.cranfordsoccer.com",
+    "what": "rec and travel soccer, pre-K to high school"
+   },
+   {
+    "n": "Cranford Youth Lacrosse",
+    "url": "https://www.cranfordlacrosse.org",
+    "what": "lacrosse, grades 1 to 8"
+   },
+   {
+    "n": "Cranford Baseball and Softball",
+    "url": "https://www.cbsl07016.org",
+    "what": "baseball and softball"
+   }
+  ],
   "looked": [],
-  "note": ""
+  "note": "Split: the department runs rec basketball and clinics, separate groups run the rest. The link is the department's basketball league site; its other programs use Community Pass (register.communitypass.net/cranford), which did not open for the reader. Sports details come from the 2023-24 brochure, the newest one with the full list that was readable."
  },
  {
   "site": "nnj",
@@ -7634,7 +7779,7 @@
   "town": "Fanwood",
   "county": "Union",
   "kind": "league",
-  "run_by": "Scotch Plains-Fanwood youth leagues",
+  "run_by": "Scotch Plains Fanwood Baseball League and Scotch Plains Fanwood Soccer Association",
   "serves": [
    "Fanwood",
    "Scotch Plains"
@@ -7671,7 +7816,7 @@
    }
   ],
   "looked": [],
-  "note": "Fanwood Recreation itself runs after-school and summer camp programs, not team sports, by its own page. The Scotch Plains page lists the shared leagues in words. Fanwood's page links the baseball league at an older address, spfbaseballleague.org."
+  "note": "Fanwood Recreation itself runs after-school and summer camp programs, not team sports, by its own page. The Scotch Plains page lists the shared leagues in words. Fanwood's page links the baseball league at an older address, spfbaseballleague.org. No listing written here: the leagues' home town is Scotch Plains, which is in batch x-uwh-2."
  },
  {
   "site": "nnj",
@@ -7693,48 +7838,84 @@
   "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
-   "https://garwoodnj.myrec.com/info/activities/"
+   "https://garwoodnj.myrec.com/info/activities/",
+   "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog"
   ],
   "listing": "new",
-  "others": [],
+  "others": [
+   {
+    "n": "Clark Little League",
+    "url": "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog",
+    "what": "baseball, open to Garwood residents"
+   },
+   {
+    "n": "Clark indoor soccer",
+    "url": "https://www.ourclark.com/380/Programs-Classes",
+    "what": "Saturday indoor soccer, open to Garwood residents"
+   },
+   {
+    "n": "Clark Boys Lacrosse",
+    "url": "https://www.ourclark.com/DocumentCenter/View/3577/2026-2027-Clark-Rec-Catalog",
+    "what": "lacrosse for Clark and Garwood boys, K to grade 8"
+   }
+  ],
   "looked": [],
-  "note": ""
+  "note": "Clark's 2026-2027 catalog says its Little League, boys lacrosse and indoor soccer take Garwood children."
  },
  {
   "site": "nnj",
   "town": "Hillside",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Hillside Recreation Department",
+  "serves": [
+   "Hillside"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "sports": [
+   "basketball",
+   "track",
+   "double dutch"
+  ],
+  "url": "https://hillsidenj.us/recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://hillsidenj.us/recreation",
+   "https://www.hillsidenj.us/css/hillsidenj/attachments/22987/5ebb263373eed_Registration_Form.pdf"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": ""
+  "note": "The department page (last changed March 2026) shows event flyers only, no schedule or online sign-up. Sports come from the township's undated winter registration form."
  },
  {
   "site": "nnj",
   "town": "Kenilworth",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Kenilworth Recreation Department",
+  "serves": [
+   "Kenilworth"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "baseball",
+   "softball",
+   "track and field"
+  ],
+  "url": "https://kenilworthborough.com/234/Recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://kenilworthborough.com/234/Recreation"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": ""
+  "note": "Online sign-up is register.communitypass.net/boroughofkenilworth, linked from this page. Soccer, baseball, softball and track pages are middle school teams; basketball is the kids' rec program."
  },
  {
   "site": "nnj",
@@ -7765,361 +7946,675 @@
   "site": "nnj",
   "town": "Mountainside",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "league",
+  "run_by": "Mountainside Softball & Baseball League",
+  "serves": [
+   "Mountainside"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "softball",
+   "T-ball"
+  ],
+  "url": "https://msbl.teamsnapsites.com/recreation/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://msbl.teamsnapsites.com/recreation/",
+   "https://msbl.teamsnapsites.com",
+   "https://www.mountainside-nj.com/department/recreation/",
+   "https://www.mountainside-nj.com/recreation/recreational-programsregistration/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Mountainside Recreation Department",
+    "url": "https://secure.rec1.com/NJ/mountainside-nj/catalog",
+    "what": "the borough's own program catalog and sign-up"
+   }
+  ],
+  "note": "The borough has a Recreation Department and says all programs are open for sign-up on CivicRec, but the catalog did not load for the reader, so its sports are unknown. The league is the only youth sport confirmed on a page. If a person can open the catalog and it lists sports, switch this row to own."
  },
  {
   "site": "nnj",
   "town": "New Providence",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "own",
+  "run_by": "New Providence Recreation (Community Activities Department)",
+  "serves": [
+   "New Providence"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "baseball",
+   "T-ball",
+   "soccer",
+   "flag football",
+   "track and field"
+  ],
+  "url": "https://www.newprov.us/200/Youth-Sports-Leagues",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.newprov.us/200/Youth-Sports-Leagues",
+   "https://www.newprov.us/DocumentCenter/View/14765/2026-Youth-Spring-Brochure-FINAL",
+   "https://newprovidencepal.org/history-mission/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "New Providence PAL",
+    "url": "https://newprovidencepal.org/",
+    "what": "baseball, basketball, cheerleading, football, softball and wrestling"
+   }
+  ],
+  "note": "Shared between the borough (in-town leagues for younger grades) and the New Providence PAL, a nonprofit."
  },
  {
   "site": "nnj",
   "town": "Plainfield",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Plainfield Division of Parks & Recreation",
+  "serves": [
+   "Plainfield"
+  ],
   "serves_src": null,
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "url": "https://plainfieldnj.gov/residents/recreation.php",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://plainfieldnj.gov/residents/recreation.php",
+   "https://plainfieldnj.gov/residents/parks___recreation_events.php",
+   "https://www.leaguelineup.com/welcome.asp?url=plfd"
   ],
-  "note": ""
+  "listing": null,
+  "others": [
+   {
+    "n": "Plainfield Vikings",
+    "url": "https://www.leaguelineup.com/welcome.asp?url=plfd",
+    "what": "flag and tackle football, cheer, dance and pom, ages 5 to 16 (own site; not linked from the city page)"
+   }
+  ],
+  "note": "The city page links CommunityPass sign-up and names football, baseball, soccer and tennis fields, but lists no youth league or class, so sports is empty and no listing was written. The Vikings page showed 2025 registration."
  },
  {
   "site": "nnj",
   "town": "Rahway",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "league",
+  "run_by": "Volunteer leagues listed by the City of Rahway",
+  "serves": [
+   "Rahway"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "football",
+   "cheerleading",
+   "baseball",
+   "basketball",
+   "rugby"
+  ],
+  "url": "https://rahwaynj.gov/401/Youth-Sport-Leagues",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://rahwaynj.gov/401/Youth-Sport-Leagues",
+   "https://rahwayyouthsoccer.com/",
+   "https://cityofrahway.org/559/Adult-and-Youth-Programming"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Rahway Youth Soccer Association",
+    "url": "https://rahwayyouthsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Rahway PAL",
+    "url": "https://www.facebook.com/RahwayPAL/",
+    "what": "baseball and basketball"
+   },
+   {
+    "n": "C.O.R.E. Youth Basketball",
+    "url": "https://www.instagram.com/rahwayyouthbasketball/",
+    "what": "basketball"
+   },
+   {
+    "n": "Union County Mudturtles Rugby",
+    "url": "https://www.mudturtlerfc.com/",
+    "what": "rugby"
+   }
+  ],
+  "note": "The city page says youth leagues are organized by outside organizations. It also lists Rahway Chiefs football and cheer and the Rahway Seminoles. The new listing is for the soccer association. City-run classes sign up at register.communitypass.net/rahway."
  },
  {
   "site": "nnj",
   "town": "Roselle",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Borough of Roselle Recreation Department",
+  "serves": [
+   "Roselle"
+  ],
   "serves_src": null,
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "url": "https://www.boroughofroselle.com/departments/recreation_department.php",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.boroughofroselle.com/departments/recreation_department.php",
+   "https://www.boroughofroselle.com/news_detail_T2_R102.php"
   ],
-  "note": ""
+  "listing": null,
+  "others": [
+   {
+    "n": "Borough of Roselle program catalog",
+    "url": "https://secure.rec1.com/NJ/borough-of-roselle-nj/catalog",
+    "what": "online sign-up for the borough's programs"
+   }
+  ],
+  "note": "The department page sends families to its CivicRec catalog but names no youth sports. The only sport found was a free winter basketball league for grades 1 to 8 in 2021-2022, too old to list. No listing written."
  },
  {
   "site": "nnj",
   "town": "Roselle Park",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Roselle Park Department of Recreation",
+  "serves": [
+   "Roselle Park"
+  ],
   "serves_src": null,
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "url": "https://rprecreation.recdesk.com/Community/Program?category=3",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.rosellepark.net/recreation",
+   "https://rprecreation.recdesk.com/Community/Program",
+   "https://rprecreation.recdesk.com/Community/Facility/Detail?facilityId=1"
   ],
-  "note": ""
+  "listing": "new",
+  "others": [],
+  "note": "The program list loads by script, so names and fees could not be read; it counted 11 youth programs. Search results showed basketball and wrestling titles there, not confirmed. Kenilworth residents are told to email about Twin Boro programs, so some teams are shared, but no page read says which."
  },
  {
   "site": "nnj",
   "town": "Scotch Plains",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "own",
+  "run_by": "Scotch Plains Department of Parks and Recreation",
+  "serves": [
+   "Scotch Plains"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "softball",
+   "field hockey",
+   "hockey",
+   "tennis",
+   "skiing and snowboarding"
+  ],
+  "url": "https://register.capturepoint.com/scotchplains",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.scotchplainsnj.gov/basketball",
+   "https://www.scotchplainsnj.gov/softball",
+   "https://www.scotchplainsnj.gov/allied-association"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Scotch Plains Fanwood Baseball League",
+    "url": "http://www.spfpalbaseball.org",
+    "what": "baseball, ages 5 to 18"
+   },
+   {
+    "n": "Scotch Plains Fanwood Soccer Association",
+    "url": "http://www.spfsoccer.com/",
+    "what": "soccer, ages 4 to 17"
+   },
+   {
+    "n": "SPF Raider Flag Rugby",
+    "url": "https://www.mudturtlerfc.com/clubs/youth-flag/scotchplains/",
+    "what": "flag rugby, ages 5 to 14"
+   },
+   {
+    "n": "Scotch Plains-Fanwood PAL",
+    "url": "https://www.scotchplainsnj.gov/allied-association",
+    "what": "youth sports with travel teams; no site given"
+   }
+  ],
+  "note": "The township runs basketball and softball. Baseball, soccer and rugby are run by leagues that the township page says serve Scotch Plains and Fanwood together."
  },
  {
   "site": "nnj",
   "town": "Springfield",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "own",
+  "run_by": "Springfield Recreation Department",
+  "serves": [
+   "Springfield"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "softball",
+   "football",
+   "soccer",
+   "baseball",
+   "lacrosse",
+   "tennis"
+  ],
+  "url": "https://springfield-nj.us/departments/recreation/",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://springfield-nj.us/?p=32",
+   "https://springfield-nj.us/news/featured-announcements/registration-open-for-youth-basketball/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Soccer Club of Springfield",
+    "url": "http://www.soccerclubofspringfield.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Springfield NJ Baseball League",
+    "url": "http://www.springfieldnjbaseballleague.com/",
+    "what": "baseball"
+   },
+   {
+    "n": "Springfield Girls Softball",
+    "url": "http://www.springfieldgirlssoftball.com/",
+    "what": "softball"
+   },
+   {
+    "n": "Springfield Jr. Dawgs Football",
+    "url": "http://www.springfieldjrdawgsfootball.com/",
+    "what": "football"
+   }
+  ],
+  "note": "The department runs basketball with the Springfield Basketball Association. Other sports are affiliated groups listed on the same page, lacrosse included."
  },
  {
   "site": "nnj",
   "town": "Summit",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "own",
+  "run_by": "Summit Department of Community Programs",
+  "serves": [
+   "Summit"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "football",
+   "flag football",
+   "volleyball",
+   "tennis",
+   "wrestling",
+   "cheerleading",
+   "field hockey",
+   "fencing"
+  ],
+  "url": "https://summitcommunityprograms.com/220/Sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://summitcommunityprograms.com/220/Sports",
+   "https://summitcommunityprograms.com/398/Recreation-Basketball",
+   "https://www.summitcommunityprograms.com/326/Youth-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Summit Area YMCA",
+    "url": "https://www.thesay.org/youth-swim",
+    "what": "youth swim and other Y programs"
+   }
+  ],
+  "note": "The Y already has a listing (p719)."
  },
  {
   "site": "nnj",
   "town": "Union",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Union Recreation Department",
+  "serves": [
+   "Union"
+  ],
   "serves_src": null,
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "url": "https://www.uniontownship.com/395/Sport-League-Contacts-Info",
+  "url_what": "youth sports page",
+  "link_ok": "refused",
+  "src": [
+   "https://ecode360.com/37575164"
+  ],
   "listing": null,
   "others": [],
   "looked": [
-   "searches done, pages not yet read"
+   "https://www.uniontownship.com/395/Sport-League-Contacts-Info",
+   "search: Township of Union NJ recreation youth sports",
+   "search: Union Little League Union NJ"
   ],
-  "note": ""
+  "note": "blocked: www.uniontownship.com. Union in Union County, not the Hunterdon one. The township code confirms a Union Recreation Department with resident child league fees, ages 2 to 17. The sports themselves could not be read, so no listing. The link came from search and should be opened by a person. A Union Little League site (leaguelineup.com/unionlittleleaguenj, fall 2025, ages 5 to 13) does not say which Union it is, so it is only a lead."
  },
  {
   "site": "nnj",
   "town": "Westfield",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "league",
+  "run_by": "Volunteer leagues listed by the Town of Westfield",
+  "serves": [
+   "Westfield"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "basketball",
+   "softball",
+   "ice hockey",
+   "lacrosse",
+   "football",
+   "wrestling",
+   "rugby",
+   "soccer",
+   "tennis",
+   "ultimate frisbee"
+  ],
+  "url": "https://www.westfieldnj.gov/356/Westfield-Sports-Associations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.westfieldnj.gov/356/Westfield-Sports-Associations",
+   "http://www.westfieldnjbasketball.com/",
+   "https://westfieldnjbasketball.ottosport.ai/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Westfield Basketball Association",
+    "url": "https://www.westfieldnjbasketball.com/registration",
+    "what": "in-town and travel basketball"
+   },
+   {
+    "n": "Westfield Soccer Association",
+    "url": "http://www.westfieldnjsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Westfield Baseball",
+    "url": "http://www.leaguelineup.com/welcome.asp?url=westfieldbaseball",
+    "what": "baseball"
+   },
+   {
+    "n": "Westfield Recreation Department",
+    "url": "https://secure.rec1.com/NJ/westfield-nj/catalog",
+    "what": "swim lessons, summer playground and other town classes"
+   }
+  ],
+  "note": "The town page says these leagues are not run by its Recreation Department. It also links girls softball, ice hockey, lacrosse, PAL football and wrestling, rugby and tennis. The new listing is for the basketball association. The Westfield Area YMCA already has a listing (p752) and also runs youth sports leagues."
  },
  {
   "site": "nnj",
   "town": "Clinton",
   "county": "Hunterdon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "own",
+  "run_by": "Town of Clinton Recreation Committee (CCYA)",
+  "serves": [
+   "Clinton"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://secure.rec1.com/NJ/town-of-clinton-nj/catalog",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://clintonnj.gov/790/2026-27-CCYA-Basketball-Registration",
+   "https://www.clintonnj.gov/283/Youth-Sports",
+   "https://utrecreation.com/basketball/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "North Hunterdon Youth Baseball and Softball",
+    "url": "https://www.nhyb.us/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "North Hunterdon Junior Lions",
+    "url": "https://www.jrlionsfootball.com/northhunterdonjrlionsfootball/",
+    "what": "football"
+   },
+   {
+    "n": "Hunterdon Lions Track Club",
+    "url": "https://www.hunterdonlionstc.org/",
+    "what": "track"
+   },
+   {
+    "n": "North Hunterdon Wrestling Club",
+    "url": "https://www.northlions.com/register",
+    "what": "wrestling"
+   }
+  ],
+  "note": "The town's Youth Sports page (clintonnj.gov/283/Youth-Sports) lists every league it sends families to and is a good second link."
  },
  {
   "site": "nnj",
   "town": "Clinton Township",
   "county": "Hunterdon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "league",
+  "run_by": "Volunteer leagues listed by Clinton Township",
+  "serves": [
+   "Clinton Township"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "cheerleading",
+   "football",
+   "lacrosse",
+   "soccer",
+   "track",
+   "wrestling"
+  ],
+  "url": "https://www.clintontwpnj.gov/pages/sports-organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.clintontwpnj.gov/pages/sports-organizations",
+   "https://www.clintontwpnj.gov/News/View/74/spring-sports-classes-starting-in-april",
+   "http://www.nhyb.us/",
+   "https://www.leaguelineup.com/welcome.asp?url=hbyb"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "North Hunterdon Youth Baseball",
+    "url": "http://www.nhyb.us/",
+    "what": "rec and select baseball and Buddy Ball, ages 4 to 12"
+   },
+   {
+    "n": "High Bridge Youth Basketball",
+    "url": "https://leagues.teamlinkt.com/highbridgeyouthbasketball/LeagueandBoard",
+    "what": "rec basketball; its site names Clinton Township"
+   },
+   {
+    "n": "North Hunterdon Junior Lions",
+    "url": "http://www.jrlionsfootball.com/",
+    "what": "football"
+   },
+   {
+    "n": "NJ14 Soccer Club",
+    "url": "https://nj14soccerclub.com/",
+    "what": "soccer"
+   }
+  ],
+  "note": "Team sports are run by leagues. The new listing is for Clinton Township Recreation, which offers sports classes for ages 1.5 to 9 with USA Sport Group."
  },
  {
   "site": "nnj",
   "town": "High Bridge",
   "county": "Hunterdon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "league",
+  "run_by": "High Bridge Youth Basketball",
+  "serves": [
+   "High Bridge",
+   "Clinton Township"
   ],
-  "note": ""
+  "serves_src": "https://www.leaguelineup.com/welcome.asp?url=hbyb",
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://leagues.teamlinkt.com/highbridgeyouthbasketball/LeagueandBoard",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://leagues.teamlinkt.com/highbridgeyouthbasketball/LeagueandBoard",
+   "https://www.leaguelineup.com/welcome.asp?url=hbyb",
+   "https://www.leaguelineup.com/information.asp?url=hbys",
+   "https://www.leaguelineup.com/welcome.asp?url=hbys"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "High Bridge Youth Soccer",
+    "url": "https://www.leaguelineup.com/welcome.asp?url=hbys",
+    "what": "fall soccer at Union Forge Park"
+   }
+  ],
+  "note": "Two volunteer leagues, each with a new listing. Basketball says it is for High Bridge, Clinton Township and neighboring communities. Soccer welcomes non-residents. The borough site was not read."
  },
  {
   "site": "nnj",
   "town": "Lebanon Township",
   "county": "Hunterdon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Lebanon Township Athletic Association",
+  "serves": [
+   "Lebanon Township"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://www.ltaanj.org/",
+  "url_what": "youth sports page",
+  "link_ok": "refused",
+  "src": [
+   "https://www.leaguelineup.com/information.asp?url=hbys",
+   "https://www.califonboro.org/?p=1362",
+   "https://lebanontownship.net/copy-of-committees-and-commissions/"
+  ],
   "listing": null,
   "others": [],
   "looked": [
-   "searches done, pages not yet read"
+   "https://www.ltaanj.org/",
+   "https://www.ltaanj.org/news",
+   "https://ltaa.sportsoffice.com/sport.php?level_id=1&org_id=40&sport_id=70"
   ],
-  "note": ""
+  "note": "blocked: www.ltaanj.org (robots). The association's own site could not be read, so no listing. High Bridge Youth Soccer names LTAA in Lebanon Township as its soccer partner, and a 2015 Califon Borough post described its basketball for grades 1 to 8 with no residency rule. Search titles also show Tewksbury Girls Lacrosse there. The township Recreation Commission page lists no youth sports."
  },
  {
   "site": "nnj",
   "town": "Readington",
   "county": "Hunterdon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "own",
+  "run_by": "Readington Recreation",
+  "serves": [
+   "Readington"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://readingtonrecreation.org/programs/category/recreation-team-sports-youth/list/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://readingtonrecreation.org/programs/category/recreation-team-sports-youth/list/"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Baseball looks to be run by a separate junior baseball league (rtjbl.sportngin.com, found by search and not read)."
  },
  {
   "site": "nnj",
   "town": "Tewksbury",
   "county": "Hunterdon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Tewksbury Athletic Association",
+  "serves": [
+   "Tewksbury"
+  ],
   "serves_src": null,
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "url": "https://www.tewksburytwp.net/parks_and_recreation/youth_recreation_information.php",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.tewksburytwp.net/parks_and_recreation/youth_recreation_information.php",
+   "https://www.tewksburyschools.org/community/tewksbury-athletic-association"
+  ],
   "listing": null,
   "others": [],
-  "looked": [
-   "searches done, pages not yet read"
-  ],
-  "note": ""
+  "note": "The township calls the association the umbrella group for youth sports, but names no sports. WARNING: the association address that the school page links (taa-sports.org) is now a gambling site, so never link it. The township page opened from a stored copy, and its site is moving to tewksburynj.gov, so check the link. No listing written."
  },
  {
   "site": "nnj",
   "town": "Union",
   "county": "Hunterdon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "searches done, pages not yet read"
+  "kind": "own",
+  "run_by": "Union Township Recreation",
+  "serves": [
+   "Union"
   ],
-  "note": ""
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "tennis",
+   "volleyball",
+   "golf",
+   "fencing",
+   "martial arts",
+   "speed and agility"
+  ],
+  "url": "https://utrecreation.com/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://uniontwp-hcnj.gov/recreation",
+   "http://www.utrecreation.com/",
+   "https://utrecreation.com/basketball/",
+   "https://utrecreation.com/fall-soccer/",
+   "https://utrecreation.com/program-fee-schedule/"
+  ],
+  "listing": "new",
+  "others": [],
+  "note": "Union Township in Hunterdon County, not the Union County one. Kids from elsewhere may join for a $20 out-of-town fee. In grades 3 to 8, basketball teams play the Town of Clinton, Franklin, Bethlehem, Delaware, Kingwood/Frenchtown and Holland/Alexandria/Milford, and each of those signs up its own kids."
  },
  {
   "site": "nnj",
@@ -8201,9 +8696,10 @@
   "link_ok": "opened",
   "src": [
    "https://bernards.org/recreation-page-list/256-area-sports-leagues-and-community-contacts",
-   "https://bernards.org/departments/recreation"
+   "https://bernards.org/departments/recreation",
+   "https://www.bernards.org/recreation-page-list/257-ski-and-board-club"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Ridge Youth Sports",
@@ -8227,7 +8723,7 @@
    }
   ],
   "looked": [],
-  "note": "The township recreation department runs a summer program, a ski and board club and adaptive programs. Team sports are run by the nonprofit leagues it lists on this page."
+  "note": "The township recreation department runs a summer program, a ski and board club and adaptive programs. Team sports are run by the nonprofit leagues it lists on this page. The new listing is for the township department. blocked: www.ridgeyouthsports.com"
  },
  {
   "site": "nnj",
@@ -8281,37 +8777,85 @@
   "site": "nnj",
   "town": "Bound Brook",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Bound Brook Recreation Department",
+  "serves": [
+   "Bound Brook",
+   "South Bound Brook"
+  ],
+  "serves_src": "https://irp.cdn-website.com/f0c6fdec/files/uploaded/Recreation-Policies-1-12.pdf",
+  "sports": [
+   "soccer",
+   "baseball",
+   "softball",
+   "basketball",
+   "flag football",
+   "cheerleading",
+   "wrestling"
+  ],
+  "url": "https://boundbrook-nj.org/recreation/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://boundbrook-nj.org/recreation/",
+   "https://irp.cdn-website.com/f0c6fdec/files/uploaded/Recreation-Policies-1-12.pdf"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The recreation policy says South Bound Brook residents may be eligible for a sport when South Bound Brook has no team of its own. The older recreation site at tshq.bluesombrero.com/boundbrookrec looks unused."
  },
  {
   "site": "nnj",
   "town": "Branchburg",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Private youth sports clubs listed by Branchburg Township",
+  "serves": [
+   "Branchburg"
+  ],
+  "serves_src": "https://www.branchburg.nj.us/about_recreation/index.php",
+  "sports": [
+   "baseball",
+   "basketball",
+   "softball",
+   "soccer",
+   "lacrosse",
+   "football"
+  ],
+  "url": "https://branchburg.nj.us/about/welcome/general_info/related_links.php",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.branchburg.nj.us/about_recreation/index.php",
+   "https://branchburg.nj.us/about/welcome/general_info/related_links.php",
+   "https://www.branchburgsoccer.com/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Branchburg In-Town Soccer Club",
+    "url": "https://www.branchburgsoccer.com/",
+    "what": "recreational soccer"
+   },
+   {
+    "n": "Branchburg Baseball",
+    "url": "http://www.branchburgbaseball.com/",
+    "what": "baseball"
+   },
+   {
+    "n": "Branchburg Basketball",
+    "url": "https://www.branchburgbasketball.com/",
+    "what": "basketball"
+   },
+   {
+    "n": "Branchburg Blaze Softball",
+    "url": "http://www.branchburgblaze.org/",
+    "what": "softball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The township page says most youth sports in Branchburg are privately run. The sports links sit low on a general links page, under Area Sports. The new listing is for the in-town soccer club, whose home page last showed the 2024 season in the copy read."
  },
  {
   "site": "nnj",
@@ -8363,179 +8907,417 @@
    "Franklin Township"
   ],
   "serves_src": "https://www.franklintwpnj.org/departments/recreation-and-parks",
-  "sports": [],
-  "url": "https://franklintwp.recdesk.com/Community/Home",
-  "url_what": "program list and sign-up",
-  "link_ok": "linked",
-  "src": [
-   "https://www.franklintwpnj.org/departments/recreation-and-parks"
+  "sports": [
+   "basketball",
+   "baseball",
+   "soccer",
+   "football",
+   "wrestling",
+   "track"
   ],
-  "listing": null,
-  "others": [],
+  "url": "https://franklintwp.recdesk.com/Community/Program?category=3",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.franklintwpnj.org/departments/recreation-and-parks",
+   "https://franklintwp.recdesk.com/Community/Program?category=3",
+   "https://www.franklintwpnj.org/departments/youth-center"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Franklin Township/South Bound Brook Little League",
+    "url": "https://www.franklintwpnj.org/departments/youth-center",
+    "what": "baseball, listed on the township's Youth Center page"
+   },
+   {
+    "n": "Franklin Township Soccer League",
+    "url": "https://www.franklintwpnj.org/departments/youth-center",
+    "what": "soccer, listed on the Youth Center page"
+   },
+   {
+    "n": "Pop Warner Football",
+    "url": "https://www.franklintwpnj.org/departments/youth-center",
+    "what": "football, listed on the Youth Center page"
+   },
+   {
+    "n": "Franklin Township Wrestling",
+    "url": "https://www.franklintwpnj.org/departments/youth-center",
+    "what": "wrestling, co-sponsored by the recreation department"
+   }
+  ],
   "looked": [],
-  "note": "Sports not read yet: they sit in the RecDesk catalog."
+  "note": "The RecDesk youth category shows 14 items, but the list loads by script and was not readable. Basketball comes from the titles of the township's own league posts in search (Youth Basketball League, grades 2 and 3), which the reader could not open. The township also has an Independent Sports Organizations page. blocked: www.franklintwpnj.org (some pages only)"
  },
  {
   "site": "nnj",
   "town": "Green Brook",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "Green Brook Recreation",
+  "serves": [
+   "Green Brook"
+  ],
+  "serves_src": "https://www.greenbrooktwp.org/cms.php?page_id=128&page_name=Recreation",
+  "sports": [
+   "basketball",
+   "volleyball",
+   "hockey"
+  ],
+  "url": "https://www.greenbrooktwp.org/cms.php?page_id=128&page_name=Recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.greenbrooktwp.org/cms.php?page_id=128&page_name=Recreation",
+   "https://www.watchungnj.gov/resident/recreation-programs-events",
+   "https://longhillnj.gov/recreation/youth-sports-orgs.html"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Warren Youth Basketball",
+    "url": "https://warrenyouthbasketball.org/",
+    "what": "recreation basketball open to Green Brook residents, grades 3 to 8"
+   },
+   {
+    "n": "Watchung Hills Soccer Association",
+    "url": "https://www.whsa.org/",
+    "what": "soccer for Long Hill, Warren, Watchung and Green Brook"
+   },
+   {
+    "n": "Green Brook Hockey Club",
+    "url": "http://www.greenbrookhockeyclub.com/",
+    "what": "in-line and field hockey"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "Green Brook, Watchung, Warren and Long Hill Township share a cooperative agreement on out-of-town fees, described on Watchung's recreation page. The Long Hill page names Green Brook among the towns the soccer and lacrosse clubs serve."
  },
  {
   "site": "nnj",
   "town": "Hillsborough",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "Hillsborough Township Parks and Recreation",
+  "serves": [
+   "Hillsborough"
+  ],
+  "serves_src": "https://hillsboroughnj.gov/departments/parks-and-recreation",
+  "sports": [
+   "soccer",
+   "basketball",
+   "softball",
+   "baseball",
+   "football",
+   "cheerleading",
+   "track",
+   "field hockey",
+   "lacrosse"
+  ],
+  "url": "https://hillsboroughnj.gov/departments/parks-and-recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://hillsboroughnj.gov/departments/parks-and-recreation",
+   "https://hillsboroughnj.gov/resident/links"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Hillsborough Baseball League",
+    "url": "https://www.hbsleague.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Junior Raider Football",
+    "url": "https://www.jrraiders.org/",
+    "what": "football, cheerleading, track, field hockey and girls lacrosse"
+   },
+   {
+    "n": "Hillsborough Soccer Club",
+    "url": "https://www.hillsboroughsoccerclub.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Hillsborough Dukes",
+    "url": "http://www.hillsboroughdukes.com/",
+    "what": "football and cheer"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The township runs soccer, basketball and girls softball itself. The other sports are with the leagues it links. Sign-up is at register.capturepoint.com/hillsborough."
  },
  {
   "site": "nnj",
   "town": "Manville",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Manville Recreation Department",
+  "serves": [
+   "Manville"
+  ],
+  "serves_src": "https://www.manvillenj.org/329/Sports",
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.manvillenj.org/329/Sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.manvillenj.org/329/Sports"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": ""
  },
  {
   "site": "nnj",
   "town": "North Plainfield",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "North Plainfield Recreation",
+  "serves": [
+   "North Plainfield"
+  ],
+  "serves_src": "https://www.nprecreation.com/",
+  "sports": [
+   "basketball",
+   "wrestling",
+   "flag football",
+   "cheer",
+   "baseball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://www.nprecreation.com/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.nprecreation.com/",
+   "https://northplainfieldnj.gov/boards/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "NPYSA",
+    "url": "https://www.nprecreation.com/",
+    "what": "youth soccer, with its own page on the recreation site"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "Sign-up goes through a Stack Sports account linked from the recreation site."
  },
  {
   "site": "nnj",
   "town": "Peapack and Gladstone",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "Peapack and Gladstone Recreation",
+  "serves": [
+   "Peapack and Gladstone"
+  ],
+  "serves_src": "https://peapackgladstone.org/departments/recreation",
+  "sports": [
+   "T-ball",
+   "floor hockey",
+   "kickball",
+   "baseball",
+   "softball",
+   "lacrosse"
+  ],
+  "url": "https://peapackgladstone.org/departments/recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://peapackgladstone.org/departments/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Somerset Hills Ball Club",
+    "url": "https://www.shballclub.org",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Somerset Hills Lacrosse Club",
+    "url": "https://www.somersethillslax.com/",
+    "what": "lacrosse"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The borough runs T-ball, a small winter program and open gym. Baseball, softball and lacrosse teams are with the area clubs it links."
  },
  {
   "site": "nnj",
   "town": "Raritan",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Raritan Borough Recreation",
+  "serves": [
+   "Raritan"
+  ],
+  "serves_src": "https://www.raritanboro.org/News/View/2705/instructional-winter-basketball-now-open-for-registration",
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://www.raritanboro.org/Departments/recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.raritanboro.org/Departments/recreation",
+   "https://www.raritanboro.org/News/View/2705/instructional-winter-basketball-now-open-for-registration"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "Programs are posted one at a time on the borough news page, not on the recreation page. Soccer comes from a 2024 news post title."
  },
  {
   "site": "nnj",
   "town": "Somerville",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "Somerville Recreation Department",
+  "serves": [
+   "Somerville"
+  ],
+  "serves_src": "https://www.somervillenj.org/spring-soccer-league",
+  "sports": [
+   "soccer",
+   "basketball",
+   "tennis",
+   "baseball",
+   "softball",
+   "wrestling",
+   "football",
+   "cheerleading"
+  ],
+  "url": "https://register.communitypass.net/somerville",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://somervillenj.org/topics/recreation",
+   "https://www.somervillenj.org/spring-soccer-league",
+   "https://somervillenj.org/winter-basketball-league"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Somerville Baseball Inc.",
+    "url": "https://somervillenj.org/topics/recreation",
+    "what": "baseball and softball, named on the borough page"
+   },
+   {
+    "n": "Junior Pioneers Wrestling Club",
+    "url": "https://somervillenj.org/topics/recreation",
+    "what": "wrestling, named on the borough page"
+   },
+   {
+    "n": "Somerville Branchburg United",
+    "url": "https://www.sbujrpioneers.org/",
+    "what": "football and cheerleading"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The borough runs soccer, basketball and tennis. The league pages read were for the 2025 seasons."
  },
  {
   "site": "nnj",
   "town": "South Bound Brook",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [],
-  "note": "Not reached yet."
+  "kind": "neighbor",
+  "run_by": "Bound Brook Recreation Department",
+  "serves": [
+   "Bound Brook",
+   "South Bound Brook"
+  ],
+  "serves_src": "https://irp.cdn-website.com/f0c6fdec/files/uploaded/Recreation-Policies-1-12.pdf",
+  "sports": [
+   "soccer",
+   "baseball",
+   "softball",
+   "basketball",
+   "flag football",
+   "cheerleading",
+   "wrestling"
+  ],
+  "url": "https://boundbrook-nj.org/recreation/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://irp.cdn-website.com/f0c6fdec/files/uploaded/Recreation-Policies-1-12.pdf",
+   "https://boundbrook-nj.org/recreation/",
+   "https://www.franklintwpnj.org/departments/youth-center"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Franklin Township/South Bound Brook Little League",
+    "url": "https://www.franklintwpnj.org/departments/youth-center",
+    "what": "baseball, named on Franklin Township's Youth Center page"
+   }
+  ],
+  "looked": [
+   "search: South Bound Brook NJ borough recreation commission youth sports",
+   "search: South Bound Brook recreation programs youth (borough sites)"
+  ],
+  "note": "Conditional: Bound Brook's recreation policy says South Bound Brook residents may be eligible for sports when South Bound Brook does not have a team. No page for a South Bound Brook program turned up in search. Families should check with Bound Brook before signing up. The Little League is shared with Franklin Township by name. The new listing is Bound Brook's."
  },
  {
   "site": "nnj",
   "town": "Warren",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Independent volunteer organizations recognized by Warren Township",
+  "serves": [
+   "Warren"
+  ],
+  "serves_src": "https://www.warrennj.org/671/Sports-Programs",
+  "sports": [
+   "soccer",
+   "baseball",
+   "softball",
+   "basketball",
+   "lacrosse",
+   "tennis"
+  ],
+  "url": "https://www.warrennj.org/671/Sports-Programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.warrennj.org/671/Sports-Programs",
+   "https://www.whsa.org/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Watchung Hills Soccer Association",
+    "url": "https://www.whsa.org/",
+    "what": "soccer"
+   },
+   {
+    "n": "Watchung Hills Baseball/Softball",
+    "url": "https://watchunghillsbaseballsoftball.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Warren Youth Basketball",
+    "url": "https://warrenyouthbasketball.org/",
+    "what": "basketball"
+   },
+   {
+    "n": "Watchung Hills Lacrosse Club",
+    "url": "https://watchunghillslacrosseclub.org/",
+    "what": "lacrosse"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The township recreation department runs youth tennis lessons for Warren residents. Its page says team sports are run by independent volunteer organizations. It also links Watchung Hills Pop Warner (whpw.org) and the wrestling association. The new listing is for the soccer association, which serves Warren, Watchung, Green Brook and Long Hill Township."
  },
  {
   "site": "nnj",
@@ -8563,9 +9345,11 @@
   "url_what": "youth sports page",
   "link_ok": "opened",
   "src": [
-   "https://www.watchungnj.gov/resident/recreation-programs-events"
+   "https://www.watchungnj.gov/resident/recreation-programs-events",
+   "https://www.whsa.org/",
+   "https://watchungnj.gov/media/attachments/2025/06/16/whsa-fall-recreation-flyer.pptx-7.pdf"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Watchung Hills Soccer Association",
@@ -8589,79 +9373,177 @@
    }
   ],
   "looked": [],
-  "note": "Watchung, Warren, Green Brook and Long Hill Township have a cooperative agreement: each town's families may sign up for the others' programs and camps without an out-of-town fee, though the page says it may not apply to all programs."
+  "note": "Watchung, Warren, Green Brook and Long Hill Township have a cooperative agreement: each town's families may sign up for the others' programs and camps without an out-of-town fee, though the page says it may not apply to all programs. The new listing is the soccer association, placed in Warren."
  },
  {
   "site": "nnj",
   "town": "Carteret",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Carteret Soccer Academy, Carteret Little League and other local clubs",
+  "serves": [
+   "Carteret"
+  ],
+  "serves_src": "https://www.carteret.net/wp-content/uploads/2025/06/June-Carteret-Press-Online.pdf",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://carteretsocceracademy.com",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.carteret.net/wp-content/uploads/2025/06/June-Carteret-Press-Online.pdf",
+   "https://www.carteret.net/health-department/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Carteret Little League",
+    "url": "https://www.carteretlittleleague.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Kraze Fast Pitch",
+    "url": "https://krazefastpitch.ryzerevents.com",
+    "what": "softball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The borough has a recreation office, but its page shows only a 2022 basketball clinic form for kids. The clubs come from the June 2025 Carteret Press on the borough website. The soccer academy is used as the main link because it is the only club whose program details could be read there. Check both club links by hand. blocked: carteretsocceracademy.com (robots), carteretlittleleague.org (refused)"
  },
  {
   "site": "nnj",
   "town": "Dunellen",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Dunellen Parks and Recreation",
+  "serves": [
+   "Dunellen"
+  ],
+  "serves_src": "https://dunellennj.myrec.com/info/activities/program_details.aspx?ProgramID=29963",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://dunellennj.myrec.com/info/activities/default.aspx?type=activities",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://dunellennj.myrec.com/info/activities/default.aspx?type=activities",
+   "https://dunellennj.myrec.com/info/activities/program_details.aspx?ProgramID=29963",
+   "https://dunellennj.myrec.com"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "Youth basketball is the one kids' sport on the list this month. A spring open soccer program also turned up in search for 2026. Non-residents may join basketball for $15 more. The site keeps an affiliated groups page for outside leagues, not opened."
  },
  {
   "site": "nnj",
   "town": "East Brunswick",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Coalition of Athletic Organizations, listed by East Brunswick Township",
+  "serves": [
+   "East Brunswick"
+  ],
+  "serves_src": "https://www.eastbrunswick.org/329/Coalition-of-Athletic-Organizations",
+  "sports": [
+   "baseball",
+   "soccer",
+   "basketball",
+   "lacrosse",
+   "wrestling",
+   "tennis",
+   "cricket",
+   "track",
+   "golf"
+  ],
+  "url": "https://www.eastbrunswick.org/329/Coalition-of-Athletic-Organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.eastbrunswick.org/329/Coalition-of-Athletic-Organizations",
+   "https://www.eastbrunswick.org/790/Recreation-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "East Brunswick Recreation and Parks programs",
+    "url": "https://www.eastbrunswick.org/790/Recreation-Programs",
+    "what": "multi-sports for little ones, youth track and golf clinics"
+   },
+   {
+    "n": "East Brunswick Soccer Club",
+    "url": "http://ebsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "East Brunswick Baseball League",
+    "url": "http://www.ebbl.org/",
+    "what": "baseball"
+   },
+   {
+    "n": "Fast Break Basketball",
+    "url": "https://www.fastbreakbasketball.org/",
+    "what": "basketball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "Team sports are run by separate organizations. The township page shows them as logos, so sports are read from their names and web addresses. The recreation department runs its own classes and clinics, and the new listing is for those."
  },
  {
   "site": "nnj",
   "town": "Edison",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Edison Recreation Department (sponsors the volunteer youth leagues)",
+  "serves": [
+   "Edison"
+  ],
+  "serves_src": "https://edisonnj.org/departments/recreation_department/youth_sport_leagues.php",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball",
+   "cricket",
+   "football",
+   "soccer",
+   "wrestling",
+   "buddy ball"
+  ],
+  "url": "https://edisonnj.org/departments/recreation_department/youth_sport_leagues.php",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://edisonnj.org/departments/recreation_department/youth_sport_leagues.php"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Edison Township Youth Basketball",
+    "url": "https://www.leaguelineup.com/welcome.asp?url=etyb",
+    "what": "basketball"
+   },
+   {
+    "n": "Edison United Soccer",
+    "url": "https://www.edisonunitedsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "North Edison Baseball & Softball",
+    "url": "https://www.northed.com/home",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Edison Boys Baseball",
+    "url": "https://www.edisonboysbaseball.com/",
+    "what": "baseball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The township page lists 11 sponsored groups and says all registration is done through the individual group. Recreation's own programs register at register.capturepoint.com/Edison."
  },
  {
   "site": "nnj",
@@ -8779,270 +9661,485 @@
   "site": "nnj",
   "town": "Milltown",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "Milltown Department of Recreation",
+  "serves": [
+   "Milltown"
+  ],
+  "serves_src": "https://www.milltownnj.org/292/Youth-Recreation-Programs",
+  "sports": [
+   "soccer",
+   "tennis",
+   "basketball",
+   "multi sports",
+   "track and field"
+  ],
+  "url": "https://www.milltownnj.org/292/Youth-Recreation-Programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.milltownnj.org/292/Youth-Recreation-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Milltown Baseball & Softball",
+    "url": "https://www.leaguelineup.com/welcome.asp?url=mll",
+    "what": "baseball and softball (found by search, not opened)"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "Sign-up is at register.capturepoint.com/BoroughofMilltown, linked from the page. The camp line on the page still mentions 2024 dates."
  },
  {
   "site": "nnj",
   "town": "New Brunswick",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
+  "kind": "own",
+  "run_by": "New Brunswick Division of Recreation",
+  "serves": [
+   "New Brunswick"
+  ],
+  "serves_src": "https://www.cityofnewbrunswick.org/residents/recreation/index.php",
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "url": "https://www.cityofnewbrunswick.org/residents/recreation/index.php",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.cityofnewbrunswick.org/residents/recreation/index.php"
+  ],
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "blocked: www.cityofnewbrunswick.org (robots) on the page a parent needs, https://www.cityofnewbrunswick.org/residents/recreation/youth_sports.php. The department page that did open names no sports and says to call or visit. A search result title on the city site mentions spring youth baseball and softball forms. No listing written, since no program facts could be read. Check the youth sports page by hand and use it as the link if it opens. The department page also says the Teen Center and Fitness Center are closed until further notice."
  },
  {
   "site": "nnj",
   "town": "North Brunswick",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "North Brunswick Department of Parks, Recreation & Community Services",
+  "serves": [
+   "North Brunswick"
+  ],
+  "serves_src": "https://www.northbrunswicknj.gov/266/Recreation-Programs",
+  "sports": [
+   "basketball",
+   "multi sports",
+   "tennis",
+   "martial arts",
+   "wrestling",
+   "swim team"
+  ],
+  "url": "https://www.northbrunswicknj.gov/266/Recreation-Programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.northbrunswicknj.gov/266/Recreation-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "North Brunswick youth sports organizations (township list)",
+    "url": "https://northbrunswicknj.gov/youth-sports-organizations/",
+    "what": "independent leagues, per the page title"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The township also has a Youth Sports Organizations page, but it refused the reader (client error). Search results show township posts for a baseball and softball association and for Indians football and cheer."
  },
  {
   "site": "nnj",
   "town": "Perth Amboy",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Perth Amboy Office of Recreation",
+  "serves": [
+   "Perth Amboy"
+  ],
+  "serves_src": "https://perthamboy.hosted.civiclive.com/services/recreational_services",
+  "sports": [
+   "basketball",
+   "wrestling",
+   "boxing"
+  ],
+  "url": "https://parecreation.recdesk.com/Community/Program?category=3",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://perthamboy.hosted.civiclive.com/services/recreational_services",
+   "https://parecreation.recdesk.com/community/page?pageid=16909"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The city page links this youth category on its own RecDesk site. Program details there are mostly flyer images. Search results also show youth baseball and soccer league pages on the same site (soccer dated 2023), not read."
  },
  {
   "site": "nnj",
   "town": "Piscataway",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Piscataway Recreation Department",
+  "serves": [
+   "Piscataway"
+  ],
+  "serves_src": "https://piscatawaynj.org/departments/recreation/",
+  "sports": [
+   "t-ball",
+   "baseball",
+   "basketball",
+   "cheerleading",
+   "football",
+   "gym hockey",
+   "softball",
+   "tennis",
+   "wrestling"
+  ],
+  "url": "https://piscatawaynj.org/departments/recreation/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://piscatawaynj.org/departments/recreation/"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The department page links a separate page for each sport. Football and cheerleading are Pop Warner."
  },
  {
   "site": "nnj",
   "town": "Sayreville",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "Sayreville Recreation Department",
+  "serves": [
+   "Sayreville"
+  ],
+  "serves_src": "https://sayrevillenj.myrec.com/info/activities/default.aspx",
+  "sports": [
+   "wrestling",
+   "multi sports",
+   "baseball"
+  ],
+  "url": "https://sayrevillenj.myrec.com/info/activities/default.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://sayrevillenj.myrec.com/info/activities/default.aspx",
+   "https://sayrevillenj.myrec.com/info/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Sayreville Soccer Club",
+    "url": "https://sayrevillesoccerclub.demosphere-secure.com/recreation/about-rec",
+    "what": "recreation soccer (found by search, not opened)"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The program list also carries Sayreville Little League and Sayreville Athletic Association as sports organizations, so most team sports look league-run."
  },
  {
   "site": "nnj",
   "town": "South Amboy",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "South Amboy Youth Athletic Association (SAYAA)",
+  "serves": [
+   "South Amboy"
+  ],
+  "serves_src": "https://www.southamboynj.gov/Departments/recreation",
+  "sports": [
+   "baseball",
+   "softball",
+   "t-ball"
+  ],
+  "url": "https://www.southamboynj.gov/Departments/recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.southamboynj.gov/Departments/recreation",
+   "https://www.southamboynj.gov/News/View/4298/2026-spring-sports-registration-now-open"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "South Amboy Youth Athletic Association",
+    "url": "http://www.sayaa.net",
+    "what": "sign-up for baseball, softball and t-ball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The city's recreation page hands children's sports to SAYAA and says they run all year. Sign-up is at sayaa.net, linked from the city's 2026 spring post; that site was not opened. The city also runs a summer camp."
  },
  {
   "site": "nnj",
   "town": "South Plainfield",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "South Plainfield Recreation Department",
+  "serves": [
+   "South Plainfield"
+  ],
+  "serves_src": "https://www.southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Recreation%20Home/",
+  "sports": [
+   "basketball",
+   "wrestling",
+   "cheerleading"
+  ],
+  "url": "https://www.southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Recreation%20Home/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Recreation%20Home/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "South Plainfield Junior Baseball",
+    "url": "http://www.leaguelineup.com/welcome.asp?url=spjbc",
+    "what": "baseball"
+   },
+   {
+    "n": "South Plainfield Ponytail Softball",
+    "url": "http://tshq.bluesombrero.com/default.aspx?portalid=22861",
+    "what": "softball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "Baseball and softball are run by independent leagues linked on the page. Most program details are flyer images the reader could not see. The online catalog (register.capturepoint.com) link carries a season id, so the page itself is the better link."
  },
  {
   "site": "nnj",
   "town": "South River",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "South River Parks & Recreation",
+  "serves": [
+   "South River"
+  ],
+  "serves_src": "https://www.southrivernj.org/237/Parks-Recreation",
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball",
+   "t-ball",
+   "wrestling"
+  ],
+  "url": "https://www.southrivernj.org/237/Parks-Recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.southrivernj.org/237/Parks-Recreation"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The page links online registration at secure.rec1.com/NJ/south-river-borough-nj/catalog (not opened)."
  },
  {
   "site": "nnj",
   "town": "Woodbridge",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "own",
+  "run_by": "Woodbridge Township Recreation Department",
+  "serves": [
+   "Woodbridge"
+  ],
+  "serves_src": "https://www.twp.woodbridge.nj.us/331/Recreation",
+  "sports": [
+   "soccer",
+   "baseball",
+   "basketball",
+   "multi sports",
+   "swimming"
+  ],
+  "url": "https://www.twp.woodbridge.nj.us/331/Recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.twp.woodbridge.nj.us/331/Recreation",
+   "https://www.twp.woodbridge.nj.us/CivicSend/ViewMessage/message/85800",
+   "https://www.twp.woodbridge.nj.us/QuickLinks.aspx?CID=49"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Woodbridge Buddy Ball",
+    "url": "http://woodbridgebuddyball.org/",
+    "what": "buddy ball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The page shows a youth sports flyer and a 2027 futsal flyer as pictures, which the reader could not see, so the sports named here come from its summer sports camps in an undated township newsletter. Sign-up is at register.communitypass.net/townshipofwoodbridge, linked from the page. The township has many community leagues that this page does not list in text."
  },
  {
   "site": "nnj",
   "town": "Aberdeen",
   "county": "Monmouth",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Aberdeen Township Recreation (page that lists the youth athletic organizations)",
+  "serves": [
+   "Aberdeen"
+  ],
+  "serves_src": "https://www.aberdeennj.org/274/Youth-Athletic-Organizations",
+  "sports": [
+   "soccer",
+   "basketball",
+   "football",
+   "cheerleading",
+   "baseball",
+   "softball",
+   "wrestling"
+  ],
+  "url": "https://www.aberdeennj.org/274/Youth-Athletic-Organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.aberdeennj.org/274/Youth-Athletic-Organizations"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Aberdeen Matawan youth soccer (amsoccer.org)",
+    "url": "https://amsoccer.org",
+    "what": "soccer"
+   },
+   {
+    "n": "Youth co-ed basketball (MAYB)",
+    "url": "https://www.leaguelineup.com/welcome.asp?url=mayb",
+    "what": "basketball"
+   },
+   {
+    "n": "Babe Ruth baseball (MABRL)",
+    "url": "https://mabrl.com/",
+    "what": "baseball"
+   },
+   {
+    "n": "Aberdeen Matawan Girls Softball",
+    "url": "https://aberdeenmatawangirlssoftball.teamsnapsites.com/",
+    "what": "girls softball and girls basketball"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The township has its own recreation department, which runs summer camp and events (sign-up at parksrec.egov.basgov.com/aberdeen), but team sports are run by the volunteer groups listed. Several carry Matawan in the name; the page does not state who they serve, so no shared arrangement is claimed."
  },
  {
   "site": "nnj",
   "town": "Hazlet",
   "county": "Monmouth",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Hazlet Recreation (page that points to the volunteer soccer league)",
+  "serves": [
+   "Hazlet"
+  ],
+  "serves_src": "https://hazlettwp.org/759/Programs-Events",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://hazlettwp.org/759/Programs-Events",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://hazlettwp.org/759/Programs-Events"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Hazlet United Soccer Association",
+    "url": "https://hazlettwp.org/CivicAlerts.aspx?AID=1564",
+    "what": "soccer"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The township has its own department, but its current list is toddler play, cooking and science, with no team sports of its own. The only sport on the page is the soccer association's spring 2027 sign-up. A Hazlet Youth Athletic League (basketball, wrestling) turned up only in local news, so it is a lead, not an answer."
  },
  {
   "site": "nnj",
   "town": "Keansburg",
   "county": "Monmouth",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "own",
+  "run_by": "Keansburg Recreation Committee",
+  "serves": [
+   "Keansburg"
+  ],
+  "serves_src": "https://keansburgnj.gov/residents/volunteers/",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball"
+  ],
+  "url": "https://keansburgnj.gov/residents/park-recreation/",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://keansburgnj.gov/residents/volunteers/",
+   "https://keansburgnj.gov/residents/park-recreation/"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The borough's volunteer page names Keansburg Baseball and Softball and Keansburg Basketball as Recreation-sponsored children's programs, and Keansburg Football and Cheer as a private group with no link. Neither page has sign-up details; the recreation page sends families to its Facebook page for current news. A basketball sign-up event page on the site dates from 2016."
  },
  {
   "site": "nnj",
   "town": "Keyport",
   "county": "Monmouth",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "kind": "league",
+  "run_by": "Bayshore Buccaneers",
+  "serves": [
+   "Keyport",
+   "Union Beach"
+  ],
+  "serves_src": "https://leagues.bluesombrero.com/bayshorebuccaneers",
+  "sports": [
+   "football",
+   "cheerleading"
+  ],
+  "url": "https://leagues.bluesombrero.com/bayshorebuccaneers",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://leagues.bluesombrero.com/bayshorebuccaneers",
+   "https://keyportonline.com/keyportrec"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The league says it serves Keyport, Union Beach and the surrounding communities. Keyport Recreation's own page showed no program entries when read. Bayshore Sports and Recreation has a basketball listing titled Keyport on SportsEngine, not opened."
  },
  {
   "site": "nnj",
   "town": "Union Beach",
   "county": "Monmouth",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "kind": "league",
+  "run_by": "Bayshore Sports and Recreation (BSAREC)",
+  "serves": [
+   "Union Beach"
+  ],
+  "serves_src": "https://www.unionbeachnj.gov/ubnj/Community/Bayshore%20Sports%20and%20Recreation",
+  "sports": [
+   "baseball",
+   "softball",
+   "basketball"
+  ],
+  "url": "https://www.unionbeachnj.gov/ubnj/Community/Bayshore%20Sports%20and%20Recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.unionbeachnj.gov/ubnj/Community/Bayshore%20Sports%20and%20Recreation",
+   "https://www.unionbeachnj.gov/ubnj/Community/Recreation%20Committee"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Bayshore Buccaneers",
+    "url": "https://leagues.bluesombrero.com/bayshorebuccaneers",
+    "what": "Pop Warner football and cheer"
+   }
+  ],
   "looked": [],
-  "note": "Not reached yet."
+  "note": "The borough's own Recreation page names no youth sports."
  }
 ]

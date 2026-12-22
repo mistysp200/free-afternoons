@@ -75,57 +75,57 @@
   "id": "p548",
   "n": "Lincoln Park Recreation Summer Camps",
   "web": "lincolnpark.org/360/Summer-Camps",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Right page for the camps. The swim team is a separate page."
+  "why": "Opens. Right page for the camps, with summer 2026 dates."
  },
  {
   "id": "p555",
   "n": "East Hanover Baseball",
   "web": "ehbaseball.com",
-  "opens": null,
+  "opens": "refused",
   "better": null,
-  "why": "Same address the town recreation page gives."
+  "why": "The site returned an error to the reader. Open it by hand. Same address the town recreation page gives."
  },
  {
   "id": "p556",
   "n": "East Hanover Soccer Club",
   "web": "easthanoversoccer.org",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Same address the town recreation page gives."
+  "why": "Opens, but the newest item seen is from fall 2014 (stored copy). Check by hand that the club still uses this site. Same address the town recreation page gives."
  },
  {
   "id": "p549",
   "n": "Jefferson Youth Soccer",
   "web": "jysonline.com",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Same address the township directory gives."
+  "why": "Opens. Newest update seen is September 2022, with a 2024 copyright (stored copy), so check that it is current. Same address the township directory gives."
  },
  {
   "id": "p521",
   "n": "Kinnelon Junior Football and Cheer",
   "web": "kinnelonjuniorfootball.org",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Same address the borough recreation page gives."
+  "why": "Opens. 2026 football and cheer registration is linked from the page."
  },
  {
   "id": "p763",
   "n": "Hanover Township Little League",
   "web": "leagues.bluesombrero.com/Default.aspx?tabid=1955098",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "League's own site, not opened in this pass."
+  "why": "Opens as Hanover Township Little League, Cedar Knolls. Old-style tab address, so it may break one day."
  },
  {
   "id": "p505",
   "n": "Greater Morristown YMCA",
   "web": "greatermorristownymca.org/aquatics/aquatics-programs",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Swim listing, not opened in this pass."
+  "why": "Opens. Right page for swim lessons. The Y's youth leagues page only points to an outside partner, i9 Sports."
  },
  {
   "id": "p510",
@@ -171,16 +171,40 @@
   "id": "p562",
   "n": "Ridgewood YMCA",
   "web": "ridgewoodymca.org",
-  "opens": null,
+  "opens": true,
   "better": null,
-  "why": "Not opened. A Y home page, and the village's own clubs run team sports."
+  "why": "Opens. No youth team sports page; the closest are the Breakers swim team and the Youth: Ages 5+ page."
  },
  {
   "id": "p753",
   "n": "Wyckoff Family YMCA",
   "web": "wyckoffymca.org",
-  "opens": null,
+  "opens": true,
+  "better": "https://wyckoffymca.org/index.php?submenu=YouthSports&src=gendocs&ref=YouthSports&category=Sports",
+  "why": "The home page opens and links to this Youth Sports page, which also opens and has a register link. The page is thin, and the town's own recreation department runs town sports."
+ },
+ {
+  "id": "p762",
+  "n": "Colonial Little League",
+  "web": "coloniallittleleague.org",
+  "opens": "refused",
   "better": null,
-  "why": "Not opened. A Y home page, and Wyckoff Recreation runs town sports."
+  "why": "The reader could not load the site, but Hackettstown and Independence recreation pages both link it. Independence says it takes ages 5 to 14 from Independence, Liberty, Allamuchy and Hackettstown."
+ },
+ {
+  "id": "p719",
+  "n": "Summit Area YMCA",
+  "web": "www.thesay.org/youth-swim",
+  "opens": true,
+  "better": null,
+  "why": "Opens and suits a swim listing. The Y's youth sports page is https://thesay.org/programs/sports/ if the listing is ever widened to sports."
+ },
+ {
+  "id": "p752",
+  "n": "Westfield Area YMCA",
+  "web": "www.westfieldynj.org/youth-swim",
+  "opens": true,
+  "better": null,
+  "why": "Opens and suits a swim listing. The Y's youth sports page is https://www.westfieldynj.org/youth-sports-dance and sign-up for everything is https://app.amilia.com/store/en/westfieldareay/shop/programs."
  }
 ]

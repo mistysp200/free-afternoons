@@ -2458,50 +2458,61 @@
   "town": "Walpole",
   "county": "Cheshire",
   "pop": 3638,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: Walpole NH recreation department youth sports registration",
-   "search: Town of Walpole New Hampshire recreation committee youth soccer baseball Fall Mountain",
-   "search: Fall Mountain youth sports Charlestown Walpole Alstead Langdon NH"
+  "kind": "own",
+  "run_by": "Town of Walpole Recreation Department",
+  "serves": [
+   "Walpole"
   ],
-  "note": "Searches only. No official Walpole, NH recreation or league page came up (most results were Walpole, MA), and the town's own site was not opened."
+  "serves_src": "https://www.walpolenh.us/recreation",
+  "sports": [
+   "soccer",
+   "basketball",
+   "swimming"
+  ],
+  "url": "https://www.walpolenh.us/recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.walpolenh.us/recreation",
+   "https://www.walpolenh.us/recreation/page/fall-soccer-program",
+   "https://www.walpolenh.us/recreation/page/winter-basketball-program"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The town site is walpolenh.us. Soccer and basketball each have a page with a sign-up form to download; no dates or fees are printed. No baseball found on the town pages."
  },
  {
   "site": "nh",
   "town": "Winchester",
   "county": "Cheshire",
   "pop": 4186,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "ELMM Community Center",
+  "serves": [
+   "Winchester"
+  ],
+  "serves_src": "https://www.elmmcenter.org/sports.html",
+  "sports": [
+   "basketball",
+   "baseball",
+   "soccer",
+   "flag football",
+   "cheerleading"
+  ],
+  "url": "https://www.elmmcenter.org/sports.html",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
   "src": [
-   "https://www.winchester-nh.gov/print/16186",
-   "https://www.sportsengine.com/org/elmm-community-center/program/spring-baseball-winchester-nh"
+   "https://www.elmmcenter.org/sports.html",
+   "https://elmmcenter.org/winter-basketball.html",
+   "https://www.elmmcenter.org/baseball.html",
+   "https://www.winchester-nh.gov/about"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
-  "looked": [
-   "https://www.winchester-nh.gov/print/16186",
-   "https://www.sportsengine.com/org/elmm-community-center/program/spring-baseball-winchester-nh",
-   "search: Winchester NH recreation youth sports registration ELMM community center",
-   "search: ELMM Community Center Winchester NH youth soccer basketball 2026"
-  ],
-  "note": "ELMM Community Center (21 Durkee Street) ran youth soccer and baseball, but everything found is from 2021. Nothing current seen, so not given as the answer. It is the lead to check."
+  "looked": [],
+  "note": "A nonprofit community center (Ellen Lambert Murphy Memorial Community Center), not a town department, so the closest kind is league. Its site has 2025-2026 basketball and 2026 baseball sign-ups. The page names Winchester only as its location; no residency rule is given."
  },
  {
   "site": "nh",
@@ -3154,24 +3165,35 @@
   "town": "Pembroke",
   "county": "Merrimack",
   "pop": 7574,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Suncook youth leagues, supported by the Pembroke Recreation Commission",
+  "serves": [
+   "Pembroke"
+  ],
+  "serves_src": "https://www.pembroke-nh.com/1411/Recreation-Commission",
+  "sports": [
+   "soccer",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.pembroke-nh.com/1411/Recreation-Commission",
+  "url_what": "department page",
+  "link_ok": "opened",
   "src": [
-   "https://sites.google.com/view/pembroke-recreation/home"
+   "https://www.pembroke-nh.com/1411/Recreation-Commission",
+   "https://sites.google.com/view/pembroke-recreation/home",
+   "https://www.allenstownnh.gov/parks-recreation-commission/links/suncook-little-league"
   ],
   "listing": null,
-  "others": [],
-  "looked": [
-   "https://sites.google.com/view/pembroke-recreation/home",
-   "search: Allenstown Pembroke NH youth sports recreation Suncook registration"
+  "others": [
+   {
+    "n": "Suncook Little League",
+    "url": "https://www.allenstownnh.gov/parks-recreation-commission/links/suncook-little-league",
+    "what": "T-ball and baseball, home games at Pembroke Memorial Park and Epsom Central School"
+   }
   ],
-  "note": "The town's recreation site covers summer camp only, no sports. Lead, not opened: Suncook Little League (see Allenstown). No page read says it serves Pembroke."
+  "looked": [],
+  "note": "The town page says it supports volunteer-run programs including the Suncook Youth Soccer League, Suncook Little League and Suncook Babe Ruth Softball, but links to none of them. The town itself runs the summer program, swim lessons and tennis lessons. No league site turned up in search, so no league listing was written."
  },
  {
   "site": "nh",
@@ -3268,29 +3290,41 @@
   "town": "Barnstead",
   "county": "Belknap",
   "pop": 4969,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Alton Youth League",
+  "serves": [
+   "Alton",
+   "Barnstead",
+   "Chichester",
+   "Epsom",
+   "Gilmanton",
+   "Loudon",
+   "Pittsfield"
+  ],
+  "serves_src": "https://clubs.bluesombrero.com/Default.aspx?tabid=617131",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://clubs.bluesombrero.com/altonyouthleaguenh",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
   "src": [
-   "https://www.barnstead.org/node/8066",
-   "https://www.barnstead.org/parks-recreation-commission",
-   "https://www.barnsteadnhparks-rec.com/"
+   "https://clubs.bluesombrero.com/Default.aspx?tabid=617131",
+   "https://clubs.bluesombrero.com/altonyouthleaguenh",
+   "https://barnsteadnhparks-rec.com/faqs",
+   "https://www.barnstead.org/node/8066"
   ],
   "listing": null,
-  "others": [],
-  "looked": [
-   "https://www.barnstead.org/node/8066",
-   "https://www.barnstead.org/parks-recreation-commission",
-   "https://www.barnsteadnhparks-rec.com/",
-   "search: Barnstead NH youth sports league registration",
-   "search: Barnstead Youth Baseball Softball Association website"
+  "others": [
+   {
+    "n": "Barnstead Parks & Recreation",
+    "url": "https://barnsteadnhparks-rec.com/",
+    "what": "summer swim program"
+   }
   ],
-  "note": "The town says most sports are run by other groups and does not name them. Its own Parks and Recreation offers summer swimming lessons and a skating rink. Lead: Alton basketball is open to surrounding towns."
+  "looked": [],
+  "note": "WEAK, check before publishing. The league page says the league consists of seven towns, Barnstead among them, and lists the Barnstead Recreation Field. It may mean town teams that play each other, so Barnstead may take its own sign-ups. The page's last year shown is 2020. No listing written. Baseball only from the division page; softball is read from division labels. Alton's free fall soccer for ages 4 to 8 is open to surrounding towns: https://alton.nh.gov/category/recreation-post/rec-programs/"
  },
  {
   "site": "nh",
@@ -4059,24 +4093,28 @@
   "town": "Haverhill",
   "county": "Grafton",
   "pop": 4778,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "http://www.haverhill-nh.com/index.asp?SEC=090C72D2-3E2D-475B-8198-D2DB7A66D70C&DE=43E98F30-8E9A-47A6-883F-B3B85F68DDCC",
-   "https://www.haverhill-nh.com/index.asp?SEC=D4FBA195-B144-4DD2-B96E-7C108F877F2B",
-   "https://www.haverhill-nh.com/index.asp?SEC=775EE069-765A-4632-8CFD-86C8EB09712D&DE=39879390-F947-44FC-A457-27A6443EBDCD (not read: reader limit; announces the sign-up link for all programs)",
-   "search: Haverhill NH recreation youth sports (4 searches)"
+  "kind": "own",
+  "run_by": "Haverhill Parks & Recreation Department",
+  "serves": [
+   "Haverhill"
   ],
-  "note": "Not finished, so not a finding that nothing exists. Haverhill has its own Parks & Recreation Department at 2975 Dartmouth College Highway, North Haverhill, but the two pages read name no youth sports. The town announcement in the list should give the sign-up site. Do not confuse with Haverhill, Massachusetts."
+  "serves_src": "https://www.haverhill-nh.com/index.asp?SEC=775EE069-765A-4632-8CFD-86C8EB09712D&DE=39879390-F947-44FC-A457-27A6443EBDCD",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://haverhill.recdesk.com/Community/Program",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.haverhill-nh.com/index.asp?SEC=775EE069-765A-4632-8CFD-86C8EB09712D&DE=39879390-F947-44FC-A457-27A6443EBDCD",
+   "https://haverhill.recdesk.com/Community/Program",
+   "http://www.haverhill-nh.com/index.asp?SEC=090C72D2-3E2D-475B-8198-D2DB7A66D70C&DE=43E98F30-8E9A-47A6-883F-B3B85F68DDCC"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The sign-up site has youth baseball clinic and softball clinic categories; the town page names 2025 baseball clinics and the 2025 HARP summer camp. The program list did not load any dates, ages or prices for the reader. No team league for soccer, basketball or little league was found. Do not confuse with Haverhill, Massachusetts."
  },
  {
   "site": "nh",
@@ -4204,26 +4242,55 @@
   "town": "Thornton",
   "county": "Grafton",
   "pop": 2944,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "https://tcs.pemibaker.org/athletics/local-recreation-programs (not read: reader limit; most likely has the answer)",
-   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation",
-   "https://www.thorntonnh.gov/1205/Services",
-   "https://www.camptonnh.gov/services/recreation/index.php",
-   "https://camptonnh.org/nh/about/services",
-   "search: Thornton NH recreation youth sports (5 searches)"
+  "kind": "neighbor",
+  "run_by": "Plymouth Parks & Recreation Department",
+  "serves": [
+   "Plymouth",
+   "Campton",
+   "Ellsworth",
+   "Holderness",
+   "Rumney",
+   "Thornton",
+   "Waterville Valley",
+   "Wentworth"
   ],
-  "note": "Not finished, so not a finding that nothing exists. The Thornton town services page names no recreation department. Plymouth Parks & Recreation says kids from Thornton and the other SAU 48 towns may register after Plymouth residents if space remains. Campton Recreation is next door, but no page read says it serves Thornton. Read next: the Thornton Central School page of local recreation programs, first in the list."
+  "serves_src": "https://sites.google.com/pemibaker.org/plymouthparksandrecreation",
+  "sports": [
+   "basketball",
+   "wrestling",
+   "swimming"
+  ],
+  "url": "https://sites.google.com/pemibaker.org/plymouthparksandrecreation/youth",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation",
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation/youth",
+   "https://sites.google.com/pemibaker.org/plymouthparksandrecreation/other/local-recreational-opportunities",
+   "https://www.camptonnh.gov/services/recreation/basketball.php",
+   "https://tcs.pemibaker.org/school-activities/soccer",
+   "https://www.thorntonnh.gov/1205/Services"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Pemi Baker Soccer Club",
+    "url": "https://www.pemibakersoccer.net/",
+    "what": "soccer, linked by Plymouth Recreation"
+   },
+   {
+    "n": "Plymouth Area Babe Ruth",
+    "url": "https://plymouthareababeruth.sportngin.com/home",
+    "what": "baseball and softball, linked by Plymouth Recreation"
+   },
+   {
+    "n": "Plymouth Regional Huskies",
+    "url": "https://www.plymouthregionalhuskies.com/",
+    "what": "youth football and cheer"
+   }
+  ],
+  "looked": [],
+  "note": "Plymouth names Thornton among the SAU 48 towns that get the second round of sign-up, after Plymouth residents. That is open registration, not a town contract. The listing is the Plymouth one from batch x-nh-4. Campton Recreation basketball also takes non-residents ($85 a child, residents $60) if spots remain. Thornton Central School has its own grade 5 to 8 soccer and basketball teams. blocked: plymouthareababeruth.sportngin.com. The school's Local Recreation Programs page gave an error twice."
  },
  {
   "site": "nh",

@@ -3,7 +3,7 @@ const O='/home/claude/free-afternoons/tools/research-town-rec-2026-12-21/';fs.mk
 const plan={me:{batch:[1,2,3,4,5,6].map(i=>`me-${i}`),res:[1,2,3,4,5,6].map(i=>`me-${i}`).concat('me-g1','me-g2','x-gaps-me')},
  nh:{batch:[1,2,3,4].map(i=>`nh-${i}`),res:['nh-1','nh-2','nh-3','nh-4','nh-r1','nh-r2','nh-r3','nh-r4','x-nh-1','x-nh-2','x-nh-3','x-nh-4','x-gaps-nh']},
  nnj:{batch:['nj-morris-1','nj-passaic-sussex-1','nj-bergen-1','nj-bergen-2','nj-essex-hudson-1','nj-union-west-1','nj-south-1'],res:['nj-morris-1','nj-passaic-sussex-1','x-morris-1','x-morris-2','x-bergen-1','x-bergen-2','x-bergen-3','x-esshud-1','x-esshud-2','x-uwh-1','x-uwh-2','x-south-1','x-south-2','x-gaps-nnj']},
- reddeer:{batch:['ab-1','ab-2'],res:['ab-1','ab-2','x-ab-1']}};
+ reddeer:{batch:['ab-1','ab-2'],res:['ab-1','ab-2','x-ab-1','x-gaps-reddeer']}};
 const S={};
 for(const s in plan){const all=plan[s].batch.flatMap(b=>rd(`in/${b}.json`));const cty=x=>s==='nnj'?(x.county||'').replace(/ County$/,''):'';const key=x=>x.town+'|'+cty(x);
  const M=new Map();for(const f of plan[s].res)for(const r of rd(`out/${f}-towns.json`)){const unread=/NOT REACHED|NOT FINISHED/.test(r.note||'')||r.kind==='notreached';const row={...r};if(unread)row.kind='notreached';const k=key(r),old=M.get(k);if(old&&old.kind!=='notreached'&&unread)continue;M.set(k,row)}
