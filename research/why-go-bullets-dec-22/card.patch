@@ -1,0 +1,92 @@
+diff --git a/index.html b/index.html
+index 2d1ece5..14ce66b 100644
+--- a/index.html
++++ b/index.html
+@@ -533,6 +533,9 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
+ .det div b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+ .det .sech{grid-column:1/-1;margin:14px 0 2px;padding-top:16px;border-top:2px solid color-mix(in srgb,var(--sea2) 45%,transparent);font:800 17px Archivo,sans-serif;color:var(--sea2)}
+ .det .why{font-size:16px;line-height:1.5}
++.det .wgo{margin:0;padding:0;list-style:none;display:grid;gap:7px;line-height:1.4}
++.det .wgo li{position:relative;padding-left:18px}.det .wgo li::before{content:"";position:absolute;left:3px;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--sea2)}
++.det .wgo .wtip::before{background:var(--gold)}.det .wgo .wtip b{display:inline;margin-right:4px}
+ .gt{display:grid;gap:10px}@container (min-width:720px){.det .gt{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.det .gt:has(.mprev.big){grid-template-columns:minmax(0,1fr)}}
+ .det .sea .mo{margin-top:8px}
+ .more>summary{list-style:none;cursor:pointer}.more>summary::-webkit-details-marker{display:none}
+@@ -1759,7 +1762,7 @@ const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
+ /* summer camps (p.cm): [[name,ages,when,cost,url,until],…]; a camp row drops the day after its optional until date */
+ {const T=ymd(new Date());PLACES.forEach(p=>{if(p.cm){p.cm=p.cm.filter(c=>!c[5]||T<=c[5]);if(!p.cm.length)delete p.cm}})}
+ /* dated text that lapses by itself (p.xt): [[until,field,find,replacement?],…]. After "until" (a date, shown through that day) the exact text "find" in that field is swapped for the replacement, or dropped. Use it for holiday hours, "next session Dec 18" and the like */
+-const lapse=(p,only)=>{if(!p.xt)return;const T=ymd(new Date());for(const[u,k,f,r]of p.xt)if((!only||k in only)&&T>u&&typeof p[k]==="string"&&p[k].includes(f))p[k]=p[k].replace(f,r||"").replace(/\s+([.,;:])/g,"$1").replace(/\s{2,}/g," ").trim()};
++const lapse=(p,only)=>{if(!p.xt)return;const T=ymd(new Date());for(const[u,k,f,r]of p.xt){if((only&&!(k in only))||T<=u)continue;const fix=s=>s.includes(f)?s.replace(f,r||"").replace(/\s+([.,;:])/g,"$1").replace(/\s{2,}/g," ").trim():s;if(typeof p[k]==="string")p[k]=fix(p[k]);else if(Array.isArray(p[k]))p[k]=p[k].map(fix).filter(Boolean)}};
+ PLACES.forEach(p=>lapse(p));
+ /* what only an open card shows (facts, sources, parking, links, date checked) comes in a second file, places-more.js, fetched as soon
+    as the list is up (tools/build-list.js splits places.js). A card opened before it lands fills in when it does. */
+@@ -2741,10 +2744,15 @@ const sec=(t,h)=>h.trim()?`<div class="w sech">${t}</div>${h}`:"";
+ /* long hours, cost or parking text: the first sentence shows, a quiet "more" opens the rest */
+ function lkMore(t,p,field){t=String(t||"");const id=p.id,k=t.indexOf(". ",40),ref=h=>RLNK.html(h,p,field);if(t.length<170||k<0||k>150)return ref(lk(t,id));
+   return`<details class="more"><summary>${ref(lk(t.slice(0,k+1),id))} <span class="mlink">more</span></summary>${ref(lk(t.slice(k+2),id))}</details>`}
++/* Why go: quick bullets (wg), the local tip last (wt). A place with no bullets yet shows its write-up as before.
++   The bullets are linked as one text, so each place named still links once. */
++function whyHTML(p){if(!p.wg||!p.wg.length)return`<div class="w why">${RLNK.html(lk(p.ed,p.id),p,"ed")}</div>${p.tip?`<div class="w"><b>Local tip</b>${RLNK.html(lk(p.tip,p.id),p,"tip")}</div>`:""}`;
++  const L=lk(p.wg.concat(p.wt||p.tip||[]).join("\u0001"),p.id).split("\u0001").map((h,i)=>RLNK.html(h,p,i<p.wg.length?"ed":"tip"));
++  return`<ul class="w why wgo">${L.map((h,i)=>i<p.wg.length?`<li>${h}</li>`:`<li class="wtip"><b>Local tip</b> ${h}</li>`).join("")}</ul>`}
+ function detHTML(p){
+   const dy=dykHTML(p);
+   const trips=(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})();
+-  const why=`<div class="w why">${RLNK.html(lk(p.ed,p.id),p,"ed")}</div>${p.tip?`<div class="w"><b>Local tip</b>${RLNK.html(lk(p.tip,p.id),p,"tip")}</div>`:""}${dy}`;
++  const why=whyHTML(p)+dy;
+   const plan=`${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
+   ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lkMore(p.hs,p,"hs")}${p.m&&p.m!=="all"?`<span class="sea">${monHTML(p.m)}</span>`:""}</div>
+   <div><b>Cost</b>${lkMore(p.ct,p,"ct")}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${p.cm&&p.cm.length?`<div class="w res cmps"><b>Summer camps</b><ul>${p.cm.map(c=>`<li>${/^https:\/\//.test(c[4]||"")?`<a href="${esc(c[4])}" target="_blank" rel="noopener">${esc(c[0])}</a>`:esc(c[0])}${[c[1],c[2],c[3]].filter(Boolean).length?` <span class="cmw">· ${[c[1],c[2],c[3]].filter(Boolean).map(esc).join(" · ")}</span>`:""}</li>`).join("")}</ul></div>`:""}${lendsHTML(p)}
+diff --git a/tools/add-places.js b/tools/add-places.js
+index ad21e4a..352305b 100644
+--- a/tools/add-places.js
++++ b/tools/add-places.js
+@@ -3,7 +3,7 @@
+    Afterwards run node tools/build-drive.js, then node tools/check.js. */
+ // node picadd.js <places.js> <research.json> [fixes.json] : append researched places (notes stripped) before the closing "];"
+ const fs=require('fs');const [file,res,fx]=process.argv.slice(2);let a=require(require('path').resolve(res));const fix=fx?JSON.parse(fs.readFileSync(fx,'utf8')):{};
+-const K=['n','t','st','ll','pa','ty','tp','cs','kc','ac','ct','hs','h','cx','m','hy','s','f','cr','pk','ed','tip','dy','hu','ag','vt','ts','surf','hsp','sp','gp','xc','xt','res','cm','dl','dg','web','src','checked'];
++const K=['n','t','st','ll','pa','ty','tp','cs','kc','ac','ct','hs','h','cx','m','hy','s','f','cr','pk','ed','tip','wg','wt','dy','hu','ag','vt','ts','surf','hsp','sp','gp','xc','xt','res','cm','dl','dg','web','src','checked'];
+ const P=new Function(fs.readFileSync(file,'utf8')+';return PLACES')();
+ const lines=a.filter(e=>!(fix[e.n]&&fix[e.n].drop)).map(e=>{Object.assign(e,fix[e.n]||{});if(P.some(p=>p.n===e.n))throw 'dupe '+e.n;
+  for(const k of ['ed','tip','ct','hs','pk'])if(e[k]&&/!|isn't posted|sources disagree|unclear|unconfirmed/i.test(e[k]))throw e.n+' '+k+': '+e[k];
+diff --git a/tools/build-list.js b/tools/build-list.js
+index baccc48..bc15e73 100644
+--- a/tools/build-list.js
++++ b/tools/build-list.js
+@@ -6,7 +6,7 @@
+    Before moving another field here, make sure the page reads it only in an open card (detHTML, dykHTML, RLNK).
+    Run from the project folder:  node tools/build-list.js */
+ const fs = require("fs"), path = require("path"), zlib = require("zlib");
+-const ROOT = path.join(__dirname, ".."), MORE = ["dy", "src", "pk", "res", "checked"];
++const ROOT = path.join(__dirname, ".."), MORE = ["dy", "src", "pk", "res", "checked", "wg", "wt"];
+ const NOTE = "/* Free Afternoons: built from places.js by tools/build-list.js. Don't edit this file; edit places.js. */\n";
+ const obj = o => "{" + Object.entries(o).map(([k, v]) => (/^[a-z]\w*$/i.test(k) ? k : JSON.stringify(k)) + ":" + JSON.stringify(v)).join(",") + "}";
+ const kb = s => Math.round(zlib.gzipSync(s).length / 1024);
+diff --git a/tools/check.js b/tools/check.js
+index bc44ec9..697177c 100644
+--- a/tools/check.js
++++ b/tools/check.js
+@@ -75,7 +75,7 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
+   const badCx = P.filter(p => p.cx && !(Array.isArray(p.cx) && p.cx.every(okCx)));
+   if (badCx.length) fail(`${dir}/places.js: closed dates (cx) must be [from, to?, note?]: ` + badCx.map(p => p.n).join(", "));
+   /* lapsing text (xt): [[until "YYYY-MM-DD", field, exact text, replacement?], ...]; the text must really be in the field, so a reworded listing cannot leave a dead note */
+-  const badXt = P.filter(p => p.xt && !(Array.isArray(p.xt) && p.xt.every(x => Array.isArray(x) && /^20\d\d-\d\d-\d\d$/.test(x[0]) && typeof p[x[1]] === "string" && x[2] && p[x[1]].includes(x[2]))));
++  const badXt = P.filter(p => p.xt && !(Array.isArray(p.xt) && p.xt.every(x => Array.isArray(x) && /^20\d\d-\d\d-\d\d$/.test(x[0]) && x[2] && [].concat(p[x[1]] || []).some(v => typeof v === "string" && v.includes(x[2])))));
+   if (badXt.length) fail(`${dir}/places.js: lapsing text (xt) must be [until, field, exact text in that field, replacement?]: ` + badXt.map(p => p.n).join(", "));
+   try { const F = {}; new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F); ok(`${dir}: ${F.EATS.length} food spots`); }
+   catch (e) { fail(`${dir}/eats.js: ` + e.message); }
+diff --git a/tools/set-field.js b/tools/set-field.js
+index cc11d16..22e6e78 100644
+--- a/tools/set-field.js
++++ b/tools/set-field.js
+@@ -2,7 +2,7 @@
+    values.json: [{"n":"Place name","t":"Town","v":value}, ...]; v null removes the field. The field goes in its place in the key order
+    (the same order as add-places.js). Refuses names it can't find, and checks that nothing else on any line changed. Then run check.js. */
+ const fs=require('fs'),path=require('path');const[dir,field,vf]=process.argv.slice(2);
+-const K=['n','t','st','ll','pa','ty','tp','cs','kc','ac','ct','hs','h','cx','m','hy','s','f','cr','pk','ed','tip','dy','hu','ag','vt','ts','surf','hsp','sp','xc','res','dl','dg','web','src','checked'];
++const K=['n','t','st','ll','pa','ty','tp','cs','kc','ac','ct','hs','h','cx','m','hy','s','f','cr','pk','ed','tip','wg','wt','dy','hu','ag','vt','ts','surf','hsp','sp','xc','res','dl','dg','web','src','checked'];
+ if(!K.includes(field))throw 'unknown field '+field;
+ const file=path.join(dir,'places.js'),load=s=>new Function(s+';return PLACES')();let s=fs.readFileSync(file,'utf8');const before=load(s);
+ const vals=JSON.parse(fs.readFileSync(vf,'utf8'));let lines=s.split('\n'),done=0,miss=[];

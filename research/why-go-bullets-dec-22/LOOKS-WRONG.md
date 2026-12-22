@@ -1,0 +1,314 @@
+# Originals that look wrong or out of date
+
+Found while writing the Why go bullets on December 22, 2026. Judged from reading the text; nothing here was looked up unless it says so.
+The bullets carry each one over as written, except where a line says otherwise. If you fix an original, fix its bullets (wg, wt) too. Dated lines suit a lapsing note (xt).
+
+## Look at these first
+
+1. **Bethel Outdoor Adventure river trips** (Bethel, Maine): kayak ages read backwards, "10+ on the shorter trip, 6+ on the longer trip". It's a safety age.
+2. **Park Lake** and **Park Lake (Lombardo Park)** (Rockaway, North Jersey): one lake listed twice, and they disagree on who can use the beach. Memorial Park in Rockaway and Memorial Field in Wanaque also look listed twice.
+3. **Long Lake Public Library** (Maine): "open weekday afternoons" in one line, closed Fridays in the next.
+4. **Ocean Path and Thunder Hole** (Acadia, Maine): "all 4 miles one way"; it's usually given as about 2 miles each way.
+5. **Rothney Observatory** (Alberta): tours run "when the sky is clear" and also "rain or shine".
+6. **Yogi Berra Museum** (North Jersey): says he "grew up a block from the field"; he's usually said to have grown up in St. Louis.
+7. **Government House** (Edmonton): called "the official residence of Alberta's Lieutenant Governor"; as far as I know it stopped being that in 1938.
+8. **Dates already past on December 22:** Hudson Museum and Portland Conservatory of Music (December 12), Lost Valley (register by December 15), Challenger Learning Center (December 18), Stickley Museum, Red Mill Museum Village, Jersey Mike's Arena, Penhold, Didsbury, Bear Street, Fort Heritage Precinct.
+
+## Maine (137)
+
+- **Patten Free Library** (Bath): Says "Children's Museum & Theater of Maine"; the site's own listing spells it "Theatre"
+- **Mitchell Field** (Harpswell): Dogs "leashed 10–4", yet South Beach lets dogs swim off leash "during those hours"; nothing says what applies outside 10–4
+- **Fernald's Neck Preserve** (Lincolnville): "Mind the gate time" never gives the time
+- **Alfond Youth & Community Center** (Waterville): Rules on sneakers, food and under-13s could be for the ninja zone only or the whole building
+- **Lost Valley Ski Area** (Auburn): "Register by December 15" for the January kids' programs has passed
+- **Camden Snow Bowl** (Camden): Vacation-week programs run Dec 26–30, stale right after launch
+- **Hudson Museum** (Orono): Points to the Wabanaki Winter Market on Dec 12, 2026, which has passed
+- **Lucky Catch Lobstering Cruises** (Portland): "Portland Headlight" is probably Portland Head Light
+- **Penobscot Theatre Company** (Bangor): Tip is a musical "through Dec 27", stale before launch day
+- **The Portland Players** (South Portland): Workshop registration closes Jan 2
+- **Challenger Learning Center of Maine** (Bangor): "Cheaper if you sign up by Dec 18" has passed
+- **Homeschool Hub (Waterville Public Library)** (Waterville): "Stay for Tuesday Crafternoons another week" reads oddly
+- **Portland Conservatory of Music** (Portland): The Dec 12 holiday sing-along has passed
+- **Sawyer Arena** (Bangor): Says figure-skate ice is "$3 too" but never prices the lunchtime skate
+- **Patten Lumbermen's Museum** (Patten): "Pair it with the monument" never names the monument
+- **Burnt Coat Harbor Light and Hockamock Head** (Swan's Island): "The last ferry off the island" never names the island
+- **Thompson Free Library** (Dover-Foxcroft): Says to call for the homeschool drop-in, with no word on when it is
+- **Sweet Tomatoes Learning Center** (Jay): Write-up says kids are outside every day, tip asks about "the current day of the week"
+- **Otter Trails** (Belfast): Three-day-a-week cooperative in one line, "regular gatherings and workshops" in the next
+- **Animal Welfare Society youth volunteers** (West Kennebunk): Write-up says 12 and up beside a parent, tip says 16–17 can come alone with consent (the bullet uses the tip's version)
+- **Pemaquid Pond Preserve** (Bremen): "A new orange loop opened in 2025" will soon read as dated
+- **Mantle Lake Park** (Presque Isle): Trout pond "only for kids under 16", but the tip says adults can fish with a complimentary license
+- **Sidney J. Watson Arena** (Brunswick): Written for someone living in Brunswick, odd on a statewide site
+- **Harold Alfond Sports Arena** (Orono): "The Saturday 3 p.m. faceoff against Vermont" is one game with no date
+- **Memorial Gym (The Pit)** (Orono): Names a January 9 game, so it goes stale within weeks
+- **Harold Alfond Forum** (Biddeford): Names January games, so it goes stale within weeks
+- **Underhill Arena** (Lewiston): Names a January 17 game; "a free 1 p.m. rivalry for Brunswick families" reads oddly
+- **Harold Alfond Athletics and Recreation Center** (Waterville): Written for someone living in Brunswick ("up I-295 from Brunswick")
+- **South Portland Public Library** (South Portland): New Year's party, out of date next week
+- **Scarborough Public Library** (Scarborough): New Year's party, out of date next week
+- **Ellsworth Public Library** (Ellsworth): New Year's party, out of date next week; also "Noon Years Eve" is missing its apostrophe
+- **Walker Memorial Library** (Westbrook): New Year's party, out of date next week
+- **Jesup Memorial Library** (Bar Harbor): Winter solstice party, out of date now
+- **Johnson Hall Performing Arts Center** (Gardiner): New Year's Eve show, out of date next week
+- **Buker Community Center** (Augusta): Gingerbread Build Off is probably over
+- **Portland Winter Farmers' Market** (Portland): Winter market gives no day or time in the write-up
+- **Gateway Holiday Market** (York): Letters to Santa market is over within days
+- **Brunswick-Topsham Land Trust Farmers' Market** (Brunswick): Gives no day, time or season in the write-up
+- **Skowhegan State Fairgrounds** (Skowhegan): $1 gate days and $20 bracelets are 2026 details, now past
+- **Waterford World's Fairgrounds** (Waterford): Sunday hours "9–5 in 2026" are past
+- **Pittston Fairgrounds** (Pittston): "In its 74th year in 2026" is past
+- **Sunflower Farm Creamery** (Cumberland): Tip says "stay for the goats after yoga", but yoga isn't mentioned anywhere else
+- **Boothby's Farm Market & Orchard** (Livermore): Write-up has wagon rides to the "back orchards", the tip to the "lower orchard"
+- **Long Lake Public Library** (St. Agatha): Write-up says open weekday afternoons, tip says closed Fridays
+- **Jay-Niles Memorial Library** (Jay): "Plan summer visits for Friday or a weekday" is odd, since Friday is a weekday
+- **Carrabassett Valley Public Library** (Carrabassett Valley): "Winter hours start January 2" reads as old after that date
+- **Madison Public Library** (Madison): "No ramp right now (a new one is planned by the end of 2026)" runs out in about a week
+- **New Portland Community Library** (New Portland): Unclear whether Homeschool Fridays are every Friday or the 2nd and 4th
+- **Shaw Public Library (Mercer)** (Mercer): Write-up says open Saturday morning, tip says only the 1st and 3rd Saturday (the bullet uses the tip's version)
+- **Winter Harbor Public Library** (Winter Harbor): Tip says "These are the library's winter hours", but the only time given is mahjong
+- **Spruce Mountain Ski Slope** (Jay): "Opening day is December 26" goes stale in four days
+- **Morrison Hill Orchard** (Farmington): Season is "finishing with Macoun", then lists two later apples
+- **Mill Brook Preserve South** (Westbrook): "The largest alewife migration from Casco Bay to Highland Lake" is odd wording
+- **Stockholm Landing and Trails** (Stockholm): Says "Madawaska River"; the river in Stockholm is probably the Little Madawaska
+- **Sabattus Mountain** (Lovell): View names "Shawnee Peak", which other listings call Pleasant Mountain
+- **Number 4 Mountain Trail** (Greenville): "The last miles are on gravel logging roads" seems to mean the drive in, but can read as the hike
+- **Mosher Hill Falls (Kinney Family Forest)** (Farmington): Blazes and signs "still to come" may be out of date
+- **Hatch Preserve at Hawk Mountain** (Waterford): "Foot traffic only for now" may be out of date
+- **Virgil Parris Forest: Lowell Trail** (Buckfield): "Foot traffic only for now" may be out of date
+- **Tiger Hill Community Forest** (Sebago): "No built hiking trails yet" may be out of date
+- **Crescent Beach (Raymond)** (Raymond): "Shown on the town's Places to Play map at Crescent Lake" reads as if the location was never confirmed
+- **Powell Point Preserve** (Freeport): "An FCT sign" is never explained
+- **Woodward Cove** (Brunswick): Mentions "the water trail" as if it had been introduced
+- **Rines Forest** (Cumberland): Vernal pools are along the trails in one line and "across the road" in the other
+- **Royal River Park** (Yarmouth): "Is being renovated in 2026" needs a fresh check
+- **Frank Knight Forest** (Yarmouth): Dog rule can be read two ways (only on that loop, or leash needed only there)
+- **Schoodic Bog Preserve** (Sullivan): "Newer east-side loop is flagged but not yet blazed" has no date
+- **Ocean Path and Thunder Hole (Acadia National Park)** (Bar Harbor): Tip says "all 4 miles one way"; Ocean Path is usually given as about 2 miles each way
+- **Olson Field Preserve** (Cushing): Suggests a summer tour of the Olson House through the Farnsworth; check that tours are running
+- **Tip Toe Mountain** (Vinalhaven): "At the far north end of the island" doesn't fit a view down Crockett Cove to the southern bay
+- **Boy Scout Point Town Park** (Vinalhaven): "Recently reopened trails" has no date
+- **Nequasset Park** (Woolwich): "There is no lifeguard mentioned" reads like a research note
+- **Long Cove Headwaters Preserve** (Searsport): "Add the Orange Loop for 2.3 miles" doesn't say if that is the total or the extra
+- **Turtle Head Preserve** (Islesboro): "Some of the oldest known stone in the world" is doubtful
+- **South Bay Narrows (Cobscook Shores)** (Lubec): Write-up says a 0.4-mile loop, tip says the whole loop is about 0.6 mile
+- **Denbow Bluffs (Cobscook Shores)** (Lubec): "A bluff that splits north and south along the shore" is garbled, probably the trail
+- **Pike Lands Preserve** (Lubec): Tip warns about "the pocket beach", but the write-up names two beaches
+- **Ingersoll Point Preserve** (Addison): "DCC" is never spelled out
+- **Ogunquit Beach (Main Beach)** (Ogunquit): Dog ban "April 1 through September 8" may be the 2026 date only
+- **Footbridge Beach** (Ogunquit): Dog ban "April 1 through September 8" may be the 2026 date only
+- **Hilton-Winn Preserve** (York): Boardwalk trail "has been closed for high water", no date
+- **Gardiner Public Library** (Gardiner): Storytime "has run" Tuesdays, so it isn't clear it is current
+- **Urban Air Adventure Park Bangor** (Bangor): Says weekdays open at 4 in the school year, then calls Friday after noon a quiet time
+- **Schooner Mini Golf** (Saco): "Closed for winter and reopening in May 2027" needs changing in spring
+- **Lura Hoit Memorial Pool** (Hampden): "Open in winter" doesn't say whether it is open the rest of the year
+- **Hosmer Field Complex** (Rumford): Phone number has no area code (364-7758)
+- **Wonder Mountain Fun Park** (Wells): Still gives the 2026 opening date
+- **Gifford's Ice Cream and Mini Golf, Waterville** (Waterville): Tip says to call the mini golf line but gives no number
+- **Gifford's Ice Cream and Mini Golf, Skowhegan** (Skowhegan): Tip says to call the mini golf line but gives no number
+- **Kenneth E. Stoddard Shell Museum** (Boothbay): Says to call "near opening day" but gives no month
+- **Rumford Public Library** (Rumford): Story time "set to resume shortly after the new year" needs an update in January
+- **Pleasant Hill Woods Preserve** (Falmouth): Trailhead "temporarily closed", no date
+- **Gardiner Waterfront Park** (Gardiner): Free Friday night concerts have no season
+- **Rolfe Hill Forest** (Casco): "More trails are being built in 2026" goes stale in about a week
+- **Maine Bound Gear Library (University of Maine)** (Orono): "Hours shown are the school-year schedule" only makes sense beside the hours
+- **Cottage Street Recreation Park Ice Rink** (Norway): "The town expected the rink to open in early January" gives no year
+- **Harbor Beach and Fishermen's Walk** (York): Cliff Walk "is closed after storm damage", no date
+- **Rock Dam Preserve** (Beddington): Says "no facilities" but lists a campsite with a picnic table
+- **Littlefield Woods** (Chebeague Island): "An easy walk from the island's roads by bike" is a garbled sentence
+- **Holden Community Learning Trails** (Holden): British spelling "neighbouring" in the original (the bullet has "neighboring")
+- **The Secret Garden Preserve** (Kennebunk): "Recently reopened" and "still being upgraded" have no date
+- **St. Clair Preserve** (Northport): Both "Knight's Pond" and "Knights Pond Road"; the "northernmost Atlantic white cedar stand on the East Coast" may need a source
+- **Evergreen Cemetery Woods and Ponds** (Portland): Gate hours of 7 am to 4:30 pm may be winter hours only
+- **Meadow Brook Preserve (Swanville)** (Swanville): Trail "closed because of beaver flooding", no date
+- **Clark Road Wildlife Preserve** (Unity): "New loop trail" has no date
+- **Wiggly Bridge and Steedman Woods** (York): Says the Cliff Walk is closed for storm damage, no date
+- **Rangeley Outdoor Heritage Museum** (Oquossoc): Tip is about a different museum, and "The 2026 exhibit" is about to be out of date
+- **Bar Harbor Historical Society Museum** (Bar Harbor): "From June 1" gives no year
+- **Hermit Island Campground** (Phippsburg): "From March 2" gives no year
+- **New England Outdoor Center: Penobscot Family Float** (T1 R8 WELS (Millinocket Lake)): Tip is about NEOC cabins, not the float
+- **South Portland Parks, Recreation & Waterfront (youth programs)** (South Portland): Tip is only that sign-up opened December 14 and 17, stale by spring
+- **Maine Evolution Youth Hockey** (Gorham): Write-up says new skaters can work up to a first team, tip says they need experience first
+- **The Telling Room** (Portland): February and April camp sign-up is true now, stale by spring
+- **MIKA Manchester** (Manchester): Free trial is dated December 2026
+- **MIKA Skowhegan** (Skowhegan): Free trial is dated December 2026
+- **Scarborough Soccer Club** (Scarborough): "Mark March 31 on the calendar" never says what happens that day
+- **Kennebunkport Parks & Recreation (youth programs)** (Kennebunkport): "The three towns" are never named
+- **Washington County 4-H** (Machias): "Re-enrollment closes December 31" is stale next week
+- **Thomaston Recreation (youth programs)** (Thomaston): "Registration for the 2026–27 season is open now" will go stale
+- **Madison Recreation Department (youth programs)** (Madison): Called free, but the tip mentions a nonresident fee
+- **Bethel Outdoor Adventure river trips (kayak, canoe and tube)** (Bethel): Kayak ages look backwards: "10+ on the shorter trip, 6+ on the longer trip". Check first, since it is a safety age
+- **Perception of Aroostook (kayak and paddleboard rentals)** (Presque Isle): "Ask for the third child's seat when you book a tandem" is garbled (the bullet says "a child's seat")
+- **Fort Fairfield Community Center Open Gym** (Fort Fairfield): Write-up says weekend afternoons and evenings, tip mentions a "daily open gym schedule"
+- **Denmark Public Library** (Denmark): Hours "changed recently", no date
+- **Lubec Farmers' Market** (Lubec): Market ends at noon, then suggests a beach "for the rest of the morning"
+- **Fort Fairfield Blockhouse Museum** (Fort Fairfield): Open one morning a month, but the library is suggested for "the rest of the afternoon"
+- **Hartford Beach** (Hartford): Pass office is closed Thursdays, Fridays and Sundays, so presumably open Saturdays; worth confirming
+- **Bob's Sugarhouse** (Dover-Foxcroft): "9 to 4 both days in 2026" is past
+- **Groves House (Smithfield Maine Historical Society)** (Smithfield): "186-year-old mail wheel" goes out of date every year
+- **Pittsfield Depot House Museum** (Pittsfield): Phone number has no area code (487-3136)
+- **Gray Public Library** (Gray): Says "Children's Museum of Maine"; other listings use the full name
+- **USM Art Gallery (Gorham)** (Gorham): "The Juried Student Exhibition opens February 11" gives no year
+- **Sandy Hill Farm** (Eliot): Says the farm opens for two events a year but names one
+- **White Mountain National Forest: Lord Hill Network** (Stow): Write-up says the routes make loops, tip says to turn back the way you came
+- **Limington Parks & Recreation (youth programs)** (Limington): Winter basketball registration closed in mid-November
+- **Abbot Historical Society** (Abbot): Mentions "a summer Wednesday" but never gives open days
+- **Massabesic Little League** (Lyman): Never says which sport the league plays
+
+## New Hampshire (30)
+
+- **Jericho Mountain State Park** (Berlin): "A newer park" has no date
+- **Creek Farm** (Portsmouth): "Wentworth Coolidge Mansion" lacks the hyphen in the site's own listing, so it won't link
+- **Hoyt Wildlife Sanctuary** (Madison): "A bog pond with a memorable name" never gives the name
+- **Ashuelot Recreational Rail Trail** (Keene): The trail runs from Keene to Hinsdale, but the bridge line has it heading "north into downtown Keene"
+- **Conway Branch Rail Trail** (Ossipee): "Newly opened" has no date
+- **Contoocook Beach** (Jaffrey): Tip sends visitors to "Humiston Field"; the listing is "Humiston Park"
+- **Crown Hill Pool** (Nashua): Tip is about Greeley Park's wading pool, not Crown Hill
+- **Hudson Greeley Park** (Hudson): Tip is only the park's location
+- **Bartlett Beach** (Laconia): Write-up says a bathhouse, tip says the bathhouses
+- **Nebi Park** (Dover): Says the name is Abenaki for a bend in the river; "nebi" is usually given as water. Also spells the river "Cochecho", other listings "Cocheco"
+- **Whaleback Mountain** (Enfield): Tip is only "Holiday week runs December 26 to January 2", stale after that
+- **Everett Arena** (Concord): Tip is the last session dates (February 27 and March 7, 2027), stale after early March
+- **Boutwell's Bowling Center** (Concord): Write-up says every lane has bumpers, tip says to ask for them
+- **Eastman Cross Country Center** (Grantham): Unclear whether "free during center hours" covers the rink or only the sledding hill
+- **Whitefield Public Library** (Whitefield): "A large expansion is under way" needs a recheck
+- **Andover Public Library** (Andover): Same seed library tip, word for word, as Bachelder Library; it may belong to only one
+- **Concord Public Library** (Concord): Says to look for "the binder" but never says what it is for
+- **Franklin Public Library** (Franklin): Calls it "Franklin Free Public Library", which doesn't match the listing
+- **Hill Public Library** (Hill): Calls the Thursday program "Kids Korner" in one line and "Children's Hour" in the next
+- **Tracy Memorial Library** (New London): Weekly story time "in the garden" has no season
+- **Chesterfield Public Library** (Chesterfield): The tip is town history, not a tip
+- **Hanover Town Library (Etna Library)** (Etna): "A National Register village library since 1898" reads as if it was listed in 1898 (the bullet separates the two)
+- **Holderness Free Library** (Holderness): The tip is library history, not a tip
+- **Orozco Murals, Baker-Berry Library** (Hanover): Doesn't say whether the Hood Museum's tours cover the murals
+- **Brookdale Fruit Farm** (Hollis): "Open daily through the holidays", stale soon
+- **Ham Arena** (Conway): Hockey skates and figure skates both "start at youth size 8", maybe a slip
+- **Conway Scenic Railroad** (North Conway): Leans on the Santa's Holiday Special, stale after Christmas
+- **Seacoast Repertory Theatre** (Portsmouth): Class grades overlap (5 to 8, then 8 to 12)
+- **WeAre Home Educators Co-op** (Goffstown): "Registration for the year closes August 15" has passed for this year
+- **Meredith Parks and Recreation** (Meredith): Broken sentence: "Resident registration opens ahead of non-residents" (smoothed in the bullet)
+
+## North Jersey (53)
+
+- **Saddle River County Park (Wild Duck Pond)** (Ridgewood): "About 2 miles each way between areas" is unclear
+- **Sourland Mountain Preserve** (Hillsborough): "The reopened Maple Flats Trail" has no date
+- **Stickley Museum at Craftsman Farms** (Morris Plains): The free open houses (Nov 28, Dec 5 and Dec 12, 2026) have passed
+- **Dey Mansion** (Wayne): "A low-cost visit for kids in the Revolutionary War period" is an odd sentence
+- **Newark Museum of Art** (Newark): "Open noon to 5" may be Sunday only
+- **Red Mill Museum Village** (Clinton): The whole tip is December dates, most of them passed
+- **Job Gymnasium, Felician University** (Rutherford): Never says which sport
+- **Walsh Gymnasium, Seton Hall** (South Orange): "December men's game with a Teddy Bear Toss" has probably been played
+- **Jersey Mike's Arena, Rutgers** (Piscataway): Offers the December 20 Lafayette game, which has passed, and calls it a Big Ten seat
+- **Sports Illustrated Stadium** (Harrison): "NWSL champions Gotham FC" needs a check now the 2026 season is over
+- **Warwick Valley Farmers Market** (Warwick): Only service animals allowed, yet mentions water bowls along the sidewalk
+- **Alstede Farms** (Chester): Mostly about Country Christmas and Brunch with Santa, stale within days
+- **Bergen County Zoo** (Paramus): "Stroller rental is $5 deposit" doesn't say if $5 is the fee or a refundable deposit
+- **Park Lake** (Rockaway): Looks like the same place as the other Park Lake listing, and they disagree: one says everyone 5 and older needs a borough beach tag, the other says members only
+- **Memorial Park (Rockaway)** (Rockaway): Looks like the same place as Memorial Park / Heady Field, listed twice
+- **Memorial Field (Wanaque)** (Wanaque): Looks like the same place as Memorial Field in Wanaque, listed twice
+- **Mattano Park** (Elizabeth): Write-up says "spray pool", tip says "splash pads"
+- **Sussex County Library (Main Library)** (Newton): Listed in Newton, but the tip names Newton among the other branches
+- **Readington Township Library** (Whitehouse Station): "Closed Tuesdays, Sundays and Saturdays in August" can be read two ways
+- **Three Bridges Library** (Three Bridges): "Closed Tuesdays, Sundays and Saturdays in August" can be read two ways; same line as Readington
+- **Brooklyn Botanic Garden** (Brooklyn): Pay-what-you-wish offer ends January 15, 2027
+- **Stonerow Tree Farm** (Branchville): Write-up says "a few weekends after Thanksgiving", tip says "only two weekends"
+- **The Evergreen Farm** (Lebanon): "Supply is limited this year" and the weekend dates are about 2026
+- **Sky Zone Wayne** (Wayne): "A short drive down Route 23" doesn't say from where
+- **Wild West City** (Stanhope): 2027 opening weekend, needs an update in spring
+- **Masar Park** (Montville): Write-up says the rink is "open for pick-up play", tip says it is open to residents (the bullet uses residents)
+- **Lake Parsippany Park** (Parsippany): Says only that the park has "many amenities", so it needs real facts
+- **Stonybrook Swim Club** (Butler): "Tri-Boro residents" are never named
+- **Pompton Valley Rail Trail** (Pequannock): "Newest rail trail" has no date
+- **Greenwood Gardens** (Short Hills): "Closed for winter; 2027 opening day is April 16", needs an update in April
+- **Lincoln Park Beach Club** (Lincoln Park): 2026 season ended August 30, needs a 2027 update
+- **Big SNOW American Dream (SNOW Play and Tubing)** (East Rutherford): "The 1.5 hours" is never explained
+- **Yogi Berra Museum & Learning Center** (Little Falls): Says Yogi Berra "grew up a block from the field"; he is usually said to have grown up in St. Louis
+- **Museum of Early Trades & Crafts** (Madison): "Closed for construction, by donation for now" needs a recheck
+- **Calderone School of Music East Hanover** (East Hanover): Early childhood classes "on hold for now", no date
+- **Kinnelon Junior Football and Cheer** (Kinnelon): "New for 2026" will read as dated soon
+- **Passaic County 4-H** (Wayne): "Grades K–13" may be 4-H's own wording, but looks like a typo
+- **Boys & Girls Club of Wayne (Boys & Girls Clubs of Northwest New Jersey)** (Wayne): "Fall 2026/Spring 2027" tryouts described as open, but fall is over
+- **Montville Soccer Association** (Montville): "New in fall 2026" will read as dated soon
+- **Dream Dance Academy** (Ledgewood): "Register early" for a September 1 cutoff that has passed
+- **East Hanover Soccer Club** (East Hanover): Ball sizes disagree for grade 6 (size 4 for grades 3–6, size 5 "from grade 6 up")
+- **MLBTB Soccer Club** (Boonton Township): "Spring 2027 and winter soccer registration are open now" will go stale
+- **Hackettstown Historical Society Museum** (Hackettstown): "Currently" showing Revolutionary War uniforms will date
+- **Roaring Rock Park** (Washington Township): A 1.9-mile white trail and "a 1.9-mile loop on the north side" may be the same trail
+- **Cornelius Low House Museum** (Piscataway): "Current exhibit" will date
+- **Merrill Park** (Iselin): "Some utility work may cause road detours" has no date
+- **Henry Hudson Trail (Bayshore section)** (Aberdeen): Port Monmouth section closure has no end date
+- **Chester Public Library** (Chester): Write-up says Saturday storytime, tip says storytime is Wednesdays
+- **Parkway Lanes** (Elmwood Park): Broken phrase: "A Bergen County lanes since 1959" (fixed in the bullet)
+- **Farmview Golf Center Miniature Golf** (Hackettstown): Unclear whether "cash or check, since cards are not taken for parties" covers everyone
+- **Apple Ridge Orchards** (Warwick): "Macintosh" is probably McIntosh
+- **Launch Riverdale** (Riverdale): "A new trampoline park" has no date
+- **Memorial Park (Nyack)** (Nyack): "Was being rebuilt in 2026" needs a recheck in 2027
+
+## Central Alberta (67)
+
+- **Maskepetoon Park** (Red Deer): Typo in the original: "a 1800s Cree leader" (the bullet says "in the 1800s")
+- **Homeschool Sports Sampler (Collicutt Centre)** (Red Deer): "Registration for both winter blocks is open now" will go out of date
+- **Kinsmen Aquatic Centre** (Lacombe): Pop-up swim times are for December only
+- **Horseshoe Canyon** (Drumheller): "Keep kids close to the rim" can be read as sending them toward the edge (the bullet says "close at the rim")
+- **Trochu Arboretum & Gardens** (Trochu): "Visit after dark this month for the Forest of Lights" names no month
+- **Innisfail Twin Arena – Public Skating** (Innisfail): Holiday skates "Dec 21–23 and 29–30" have no year and pass next week
+- **Penhold & District Public Library** (Penhold): Family Movie Night Dec 11 and holiday crafts Dec 15–19 have passed
+- **Didsbury Municipal Library** (Didsbury): The December 14 craft has passed
+- **The Confluence Historic Site & Parkland (Fort Calgary)** (Calgary): Closed for construction, no end date
+- **Muttart Conservatory** (Edmonton): Crimson and Cheer ends January 3, 2027
+- **Edmonton Valley Zoo** (Edmonton): Evening animal talks have no season
+- **Trailblazer On The Farm** (Sylvan Lake): "Ages 5–12" sits beside "Pre-K"
+- **Koinonia@Home (Koinonia Christian School Red Deer)** (Red Deer): Open house is January 15, 2027
+- **Bow Habitat Station & Sam Livingston Fish Hatchery** (Calgary): Hatchery is closed noon to 1 on Fridays and Saturdays, but feeding is listed at noon Tuesday to Thursday
+- **Fort Heritage Precinct (NWMP Fort)** (Fort Saskatchewan): The December 12 drop-in has passed
+- **Government House** (Edmonton): Calls it "the official residence of Alberta's Lieutenant Governor"; as far as I know it stopped being that in 1938
+- **Big Knife Provincial Park** (Flagstaff County): "No drinking water for now", no date
+- **Shane Homes YMCA at Rocky Ridge** (Calgary): "Closest big pool for anyone driving down Highway 2", but it is on Calgary's northwest edge
+- **Popow's Kinsmen Park** (Lacombe): "Brand-new playground, rebuilt in fall 2024" is two years old
+- **Westview Park** (Lacombe): "Fresh equipment" has no date
+- **LaunchPad Trampoline Park (Westside)** (Edmonton): Tip sends people to the park's Google profile for holiday hours
+- **Flying Squirrel Trampoline Park South Calgary** (Calgary): The toddler rate runs all open hours, "so" weekday afternoons are quietest: the second part doesn't follow
+- **Drayton Valley Museum** (Drayton Valley): "Closed for the season" and "return in June 2027" will go out of date
+- **Drayton Valley Municipal Library** (Drayton Valley): Holiday closure, stale after New Year's
+- **Vegreville Centennial Library** (Vegreville): Holiday closure, stale after New Year's
+- **Onoway Public Library** (Onoway): Holiday closure, stale after New Year's
+- **Thorsby Municipal Library** (Thorsby): Holiday closure, stale after New Year's
+- **Bon Accord Public Library** (Bon Accord): Holiday closure, stale after New Year's
+- **Metro Kalyn Community Library** (Bruderheim): "Closed Dec 21 over the holidays" is past and seems to lack a reopening date
+- **Morinville Splash Park** (Morinville): "Washrooms are open 8 am to 10 pm daily" sits beside "Closed for the winter"
+- **Elnora & District Museum** (Elnora): "Homesteading days in 1906, through the arrival of the railway" is a muddled sentence
+- **Vegreville Bowling Lanes** (Vegreville): "Public bowling every day" conflicts with groups only in July and August
+- **Bear Street, Banff** (Banff): Tickets "open December 15 at 10 am" has passed
+- **Pembina River Provincial Park** (Entwistle): "Closed for stair repairs" has no date
+- **Haskayne Legacy Park** (Calgary): "Phase 2 construction is coming" has no date
+- **Rothney Astrophysical Observatory Space Nights** (Priddis): Telescope tours run "when the sky is clear", but the tip says "tours run rain or shine"
+- **Clifford E. Lee Nature Sanctuary** (Parkland County): Boardwalk "is being built, so for now", no date
+- **River Valley Adventure Co. rentals** (Edmonton): Closure of the river launches "for the 2026 season" is nearly past
+- **Hagerman Park** (Sylvan Lake): "No washrooms are listed here" reads like a research note
+- **Dodds Lake** (Innisfail): "There is no lifeguard mentioned" reads like a research note
+- **Jubilee Park & REMAX Spray Park** (Spruce Grove): Sponsor spelled "REMAX" here and "RE/MAX" in Sherwood Park
+- **Jubilee Park toboggan hill** (Camrose): "The better pick after school in December" dates after this month
+- **Grosvenor Park toboggan hill** (St. Albert): Says St. Albert names four tobogganing parks, but the site lists five
+- **Dinosaur Provincial Park** (Patricia): Its kind is set to "beach", which looks like the wrong category for Dinosaur Provincial Park
+- **Red Deer Minor Ball Hockey League** (Red Deer): "Register before December 31" goes stale next week
+- **Red Deer Silhouettes Artistic Swim Club** (Red Deer): "Levels 3–4 skip ahead if your child is 7+" is garbled; the bullet reads it as strong swimmers of 7 and up can start there
+- **Stettler Minor Hockey Association** (Stettler): "Can still join U7 and U9 this season" will go stale
+- **Red Deer Nordic Ski Club** (Red Deer): "December pre-season nights" are nearly over
+- **Calgary Canoe Club canoe rentals and youth paddling camps** (Calgary): Camp ages overlap (9–12 and 12–14)
+- **Crossfield Municipal Library** (Crossfield): "Open until 7 pm Monday to Wednesday and on Saturday afternoons" doesn't say if 7 pm covers Saturday
+- **Arrowwood Municipal Library** (Arrowwood): Closure "Dec 18 to Jan 5" needs to come off after January 5
+- **Hussar Arena** (Hussar): "Pucks are provided" sits beside public skating, may be about shinny
+- **Bibliothèque de Beaumont Library** (Beaumont): Tip is mostly this year's holiday closures, stale after January 1
+- **Four Seasons Park** (Beaumont): Spray park hours "can be cut back in very hot spells" sounds backwards
+- **Chestermere Public Library** (Chestermere): Tip is mostly this year's holiday closures, stale after January 1
+- **Sheep River Library** (Diamond Valley): Tip is mostly this year's holiday closures, stale after January 1
+- **Breton Municipal Library** (Breton): Tip is mostly this year's holiday closures, stale after January 1
+- **Evansburg Public Library** (Evansburg): Library move: closed December 21 to January 4, reopens at 4924 48 Street on January 5; the address and pin may need changing then
+- **Wildwood Public Library** (Wildwood): Tip is mostly this year's holiday closures, stale after January 1
+- **David Knipe Memorial Library** (Bawlf): Tip is mostly this year's holiday closures, stale after January 1
+- **Veteran Municipal Library** (Veteran): "Open two times a week" never says which days
+- **Keephills Public Library** (Keephills): Tip says a card here "also opens the pool"; nearby libraries say only that passes can be checked out
+- **Seba Beach Public Library** (Seba Beach): "Summer hours differ from September to June" is unclear
+- **Goodwill Calgary Price Drop Shop** (Calgary): Same text as the regular Goodwill stores, with nothing on what "Price Drop" means
+- **Bissell Thrift Shop** (Edmonton): "Donations are taken daily from 10 to 4:30; the shop is open on Sundays" reads oddly
+- **BGC Camrose** (Camrose): "The 2026–27 registration system was still being updated" looks out of date
+- **Bronx Bowling** (Edmonton): Write-up says family drop-in is weekday afternoons, tip says Monday to Wednesday at 4pm
