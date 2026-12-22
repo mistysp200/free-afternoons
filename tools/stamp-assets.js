@@ -15,6 +15,9 @@ for (const dir of ["", "reddeer", "nnj", "nh"]) {
     if ((s.match(re) || []).length !== 1) throw new Error(`${label}: expected one <script src="${d}"> tag`);
     s = s.replace(re, `<script src="${d}?v=${fp([fs.readFileSync(path.join(ROOT, dir, d))])}"></script>`);
   }
+  /* each data file is also preloaded in the head, so they download together, not one behind another; same address, or it downloads twice */
+  s = s.replace(/<link rel="preload" href="([a-z-]+\.js)(?:\?v=[0-9a-f]*)?" as="script">(\r?\n)/g, (m, d, nl) =>
+    s.includes(`<script src="${d}`) ? `<link rel="preload" href="${d}?v=${fp([fs.readFileSync(path.join(ROOT, dir, d))])}" as="script">${nl}` : "");
   /* optional per-region page data (Homeschool Resources, the reading column): stamped when the page loads it */
   for (const d of ["homeschool.js", "reading.js"]) {
     const re = new RegExp(`<script src="${d.replace(".", "\\.")}(\\?v=[0-9a-f]*)?"></script>`, "g"), n = (s.match(re) || []).length;
@@ -30,6 +33,7 @@ for (const dir of ["", "reddeer", "nnj", "nh"]) {
   const pre = /<meta name="fa-more" content="places-more\.js\?v=[0-9a-f]*">/g;
   if ((s.match(pre) || []).length !== 1) throw new Error(`${label}: expected one <meta name="fa-more">`);
   s = s.replace(pre, `<meta name="fa-more" content="places-more.js?v=${fp([fs.readFileSync(path.join(ROOT, dir, "places-more.js"))])}">`);
+  for (const [, u] of s.matchAll(/<link rel="preload" href="([^"]+)" as="script">/g)) if (!s.includes(`<script src="${u}"></script>`)) throw new Error(`${label}: ${u} is preloaded but loaded from another address, so it would download twice`);
   if (s !== before) { fs.writeFileSync(f, s); changed++; }
 }
 console.log(`Asset fingerprints ${changed ? "updated on " + changed + " page(s)" : "already current"}.`);

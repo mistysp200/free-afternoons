@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-R0nP2oEnkaqunWNmB1TPDCPVJDHBOWP2nNaJq2mvA+k=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-daKYJgCnzyowPD+g+Yu7C2Q4oR+Q/hMPzJZYQ/I7t8w=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="c934808eca"><meta name="fa-more" content="places-more.js?v=5dd2f403ba">
 <title>North Jersey Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
@@ -30,6 +30,12 @@
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="preload" href="places-list.js?v=e9864e99f0" as="script">
+<link rel="preload" href="eats.js?v=06544cb468" as="script">
+<link rel="preload" href="events.js?v=3ab8f02fa9" as="script">
+<link rel="preload" href="towns.js?v=b47b8f18de" as="script">
+<link rel="preload" href="homeschool.js?v=f9c5e9a044" as="script">
+<link rel="preload" href="reading.js?v=c17561e54a" as="script">
 <style>
 /* VOICE everyday: a quick, friendly planner for families
    IDEA the harbour notice board: pick a day, see what's open, see who's going
@@ -2157,11 +2163,11 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
      a row, take the best later row of another kind instead, but only one that is nearly as good (same tier, score within
      gap), so distance stays the main order. Kinds in "skip" (the search asked for them) are never held back.
      o: {kind(r), score(r), tier(r), gap, cap (2), win (6), skip (Set)} */
-  function mix(rows,o){const cap=o.cap||2,win=o.win||6,out=[],rest=rows.slice();
-    while(rest.length){const h=rest[0],last=out.slice(1-win),ok=r=>{const k=o.kind(r);return o.skip&&o.skip.has(k)||last.filter(x=>o.kind(x)===k).length<cap};
-      let pick=0;if(!ok(h))for(let i=1;i<rest.length;i++){const r=rest[i];if(o.tier(r)!==o.tier(h)||o.score(h)-o.score(r)>o.gap)break;if(ok(r)){pick=i;break}}
+  function mix(rows,o){const cap=o.cap||2,win=o.win||6,out=[],rest=rows.map(r=>({r,k:o.kind(r),s:o.score(r),t:o.tier(r)}));
+    while(rest.length){const h=rest[0],from=Math.max(0,out.length-win+1),ok=x=>{if(o.skip&&o.skip.has(x.k))return true;let n=0;for(let j=from;j<out.length;j++)if(out[j].k===x.k)n++;return n<cap};
+      let pick=0;if(!ok(h))for(let i=1;i<rest.length;i++){const x=rest[i];if(x.t!==h.t||h.s-x.s>o.gap)break;if(ok(x)){pick=i;break}}
       out.push(rest.splice(pick,1)[0])}
-    return out}
+    return out.map(x=>x.r)}
   /* Card label for a place open o–c (hours) when the chosen window is s–e. Open for (most of) the window: "Open 10am–4pm",
      or "Closes at 3pm" / "Opens at 2pm" when it shuts or opens partway through. Open less than an hour of it (or none): it
      counts as closed, and the label says when it opens, that it closes soon, or what its hours are. h.dawn / h.dusk: sun times, named as such. */
@@ -2417,7 +2423,7 @@ const chosenMon=()=>(anyDay()?today():parseYmd(F.day)).getMonth()+1;
 let EVSOON=new Set(),EVSIG="";
 function evSoon(){const a=ymd(anyDay()?today():parseYmd(F.day));if(a===EVSIG)return EVSOON;const b=ymd(addDays(parseYmd(a),13));
   try{EVSOON=new Set(EVENTS.filter(e=>e.d&&e.d.some(x=>x>=a&&x<=b&&!(e.skip||[]).includes(x))).map(e=>e.p.id));EVSIG=a}catch(_){EVSOON=new Set()}return EVSOON}
-const sugCtx=(p,wet,warm)=>({mon:chosenMon(),ev:evSoon().has(p.id),want:isSaved(p),me:!!(typeof ME!=="undefined"&&ME),max:HOME.unset?null:F.maxMin<ANYMIN?F.maxMin:90,trip:typeof S!=="undefined"&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
+const sugCtx=(p,wet,warm)=>({mon:chosenMon(),ev:evSoon().has(p.id),want:isSaved(p),me:!!(typeof ME!=="undefined"&&ME),max:HOME.unset?null:F.maxMin<ANYMIN?F.maxMin:90,trip:typeof S!=="undefined"&&S.trips.length>0&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
 function searchScore(p,st){const c=sugCtx(p,null,null);
   return SRCH.searchRank(SRCH.places(F.q,PLACES,TOP).get(p),HOME.unset?0:p.min,SRCH_PEN[st.k]??0,SRCH.bonus(p,c),HOME.unset,c)}
 /* Browsing: drive time leads, and no bonus outranks a clearly closer place (SRCH.score) */
