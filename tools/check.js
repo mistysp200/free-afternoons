@@ -61,6 +61,9 @@ const LINKS = later("tools/link-tests.js"), DYK = later("tools/dyk-tests.js"), L
 for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index.html"]) {
   const s = fs.readFileSync(f, "utf8"), m = s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
   try { new Function(m[1]); ok(f + " script parses"); } catch (e) { fail(f + ": " + e.message); }
+  /* a function in a { } block also lands on window: one called open() replaced window.open and broke Google sign-in for a week (Dec 22) */
+  const own = [...m[1].matchAll(/\bfunction\s+(open|close|stop|focus|blur|print|alert|confirm|prompt|fetch|scroll|scrollTo|scrollBy|postMessage|matchMedia|getComputedStyle|getSelection|setTimeout|clearTimeout|setInterval|clearInterval|requestAnimationFrame|cancelAnimationFrame|addEventListener|removeEventListener|dispatchEvent|queueMicrotask|structuredClone|atob|btoa)\s*\(/g)].map(x => x[1]);
+  if (own.length) fail(f + ": a function named like one of the browser's own, which it would replace: " + own.join(", "));
 }
 
 for (const dir of [".", "reddeer", "nnj", "nh"]) {
@@ -223,6 +226,8 @@ const out = lint.out.split("\n")
 out.length ? console.log("! wording to look at:\n" + out.join("\n")) : ok("wording check");
 
 /* the member-rules version that members agree to must match the date on the rules page */
+{ const g = fs.readFileSync("signed-in.html", "utf8").replace(/\r\n/g, "\n"), js = (g.match(/<script>([\s\S]*?)<\/script>/) || [])[1] || "", sha = require("crypto").createHash("sha256").update(js).digest("base64");
+  g.includes("'sha256-" + sha + "'") ? ok("signed-in.html script matches its security policy") : fail("signed-in.html: the script changed, so its security policy needs sha256-" + sha); }
 { const e = (fs.readFileSync("tools/build-legal.js", "utf8").match(/EFFECTIVE = "([0-9-]+)"/) || [])[1], t = (fs.readFileSync("index.html", "utf8").match(/const TERMS_V="([0-9-]+)"/) || [])[1];
   if (e && e === t) ok("member rules version matches (" + e + ")"); else fail("TERMS_V in index.html (" + t + ") and EFFECTIVE in tools/build-legal.js (" + e + ") must be the same date"); }
 /* the privacy page names who runs the site; warn (without blocking) while that is still a placeholder */

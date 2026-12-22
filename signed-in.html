@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-EVZSw9iILT1EOLMuoFEF7PRQ/LVHRc7mCrNZ0NwNg1M='; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signing you in · Free Afternoons</title>
+<style>html{color-scheme:light dark;font:16px system-ui,sans-serif}body{margin:20vh 20px;text-align:center}</style>
+<script>
+/* Google sends people back here with their sign-in in the address. Pass it straight on to the page they left (kept in this
+   browser as fa.google.pending, see GKEY in index.html), which finishes the sign-in. Only our own pages, never another address. */
+(function () {
+  var to = "/", h = location.hash.slice(1) || location.search.slice(1);
+  try {
+    var p = JSON.parse(localStorage.getItem("fa.google.pending"));
+    if (p && /^\/((reddeer|nnj|nh)\/)?(index\.html|homeschool(\.html)?)?$/.test(p.path)) to = p.path;
+  } catch (e) {}
+  location.replace(to + "#" + (h || "error=nothing_back"));
+})();
+</script>
+</head>
+<body><p>Signing you in…</p><p><a href="/">Back to Free Afternoons</a></p></body>
+</html>

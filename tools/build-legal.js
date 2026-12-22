@@ -151,7 +151,7 @@ ${acct ? stored : ""}
 <ul>
 ${acct ? `  <li><b>Supabase</b> stores accounts, trips, chat, tips, friends and saved lists, and runs the sign-in.</li>
   <li><b>Resend</b> delivers the one-time sign-in codes you ask for by email. Those are the only emails the site sends.</li>
-  <li><b>Google</b> handles Sign in with Google, if you choose it. Google's sign-in button loads from Google only when you open the sign-in box.</li>
+  <li><b>Google</b> handles Sign in with Google, if you choose it. Choosing it takes you to Google's own page and back. Nothing loads from Google before that.</li>
   <li><b>Cloudflare Turnstile</b> is the quick check in the sign-in box that keeps bots out. It looks at your browser's request and a few technical signals to tell people from bots.</li>
   <li><b>Your browser's push service</b> (from Google, Apple or Mozilla) delivers phone notifications, if you turn them on.</li>
 ` : ""}  <li><b>Web3Forms</b> emails suggestions and contact messages to the person who runs the site. Your name and email address are optional and only used to reply to you.</li>

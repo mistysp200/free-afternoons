@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CEJKlMktIDtKEOffRwLzIiLfXO9AJXUeJ2xspNbx/sk=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6ISfA0eUPl0Ya9AuuipKAIvJOYRK+9TNrbju4QjDUxg=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="d244f6c44f"><meta name="fa-more" content="places-more.js?v=460008ef1c"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="7f86b931731a">
+<meta name="fa-data" content="d244f6c44f"><meta name="fa-more" content="places-more.js?v=460008ef1c"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="764cb9e0712f">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="2400+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/">
@@ -750,8 +750,7 @@ dialog label.auchk input{flex:none;margin-top:3px}.aunewl{margin:-4px 0 12px 26p
 .gwrap{display:grid;gap:12px}
 .gwrap[hidden]{display:none}
 .gbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:44px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:600 15px Inter,sans-serif;cursor:pointer}
-.gbtn[hidden],.gsi[hidden]{display:none}
-.gsi{display:flex;justify-content:center;min-height:44px}
+.gbtn[hidden]{display:none}.gbtn:disabled{opacity:.7;cursor:default}
 @media(hover:hover){.gbtn:hover{background:#f5f6f6}}
 .gbtn:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
 .gbtn svg{width:18px;height:18px;flex:none}
@@ -759,7 +758,8 @@ dialog label.auchk input{flex:none;margin-top:3px}.aunewl{margin:-4px 0 12px 26p
 .auor::before,.auor::after{content:"";flex:1;border-top:1px solid var(--line)}
 .aunm{display:grid;gap:2px}.aunmv{display:flex;align-items:center;gap:10px;font-size:16px}.aunmv .link{font-size:14px}
 .audel{margin:0;font-size:13px}.audel .link{color:var(--mute)}@media(hover:hover){.audel .link:hover{color:var(--ink)}}
-.auerr{margin:0;font-size:14px;color:var(--buoy);font-weight:600}
+.auerr{margin:0;font-size:14px;color:var(--warn,light-dark(#b3431b,#ff9466));font-weight:600}
+dialog label.auchk.miss{outline:2px solid var(--warn,light-dark(#b3431b,#ff9466));outline-offset:6px;border-radius:4px}#auAdultErr{margin-top:2px}
 form[hidden]{display:none}
 .chatlog{display:grid;gap:10px;list-style:none;margin:0 0 10px;padding:2px;max-height:280px;overflow-y:auto}
 .cm{display:flex;gap:8px;align-items:flex-start;max-width:90%}
@@ -1550,14 +1550,15 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <dialog id="team" class="mine team" aria-labelledby="teamTitle"><div id="teamBody"></div></dialog>
 <dialog id="tripd" class="tripd" aria-labelledby="tripTitle"><div id="tripBody"></div></dialog>
 <dialog id="auth" aria-labelledby="auTitle">
-  <form id="auEmail">
+  <form id="auEmail" novalidate>
     <h3 style="font-size:22px" id="auTitle">Sign in or join</h3>
     <p class="note" id="auWhy"></p>
-    <label class="auchk"><input id="auAdult" type="checkbox" required> I'm a parent or guardian, 18 or older. Accounts are for adults.</label>
+    <label class="auchk" id="auAdultL"><input id="auAdult" type="checkbox" required aria-describedby="auAdultErr"> I'm a parent or guardian, 18 or older. Accounts are for adults.</label>
+    <p class="auerr" id="auAdultErr" role="alert" hidden></p>
     <div class="auts" id="auTs" hidden></div>
+    <p class="auerr" id="auGErr" role="alert" hidden></p>
     <div class="gwrap" id="auGoogleWrap" hidden>
-      <div class="gsi" id="auGsi" hidden></div>
-      <button class="gbtn" type="button" id="auGoogle"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Continue with Google</button>
+      <button class="gbtn" type="button" id="auGoogle"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span id="auGoogleT">Continue with Google</span></button>
       <div class="auor">or</div>
     </div>
     <label>Email<input id="auAddr" type="email" required maxlength="200" autocomplete="email"></label>
@@ -1617,7 +1618,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
       <li><b>On this device.</b> My location is saved only in this browser, along with what keeps you signed in. Your Want to go list and favorites are saved here too. Signed in, they're also kept with your account, so they show on all your devices, and signing out takes them off this browser. Clearing your browser data removes what's saved in it. If you use the location button, your browser asks first, and the site keeps only your nearest Maine town. The site also keeps a copy of its own pages in this browser so it can open without a connection.</li>
       <li><b>To delete your account</b> and everything posted with it, open Account and choose Delete my account. It takes effect straight away.</li>
       <li><b>Suggestions</b> you send are emailed to the person who runs the site, through a form service called Web3Forms, and are used only to check and add places. Your name and email are optional; they're only used to reply to you.</li>
-      <li><b>Weather, tides and the map</b> load straight into your browser from Open-Meteo, NOAA and OpenStreetMap, with jsDelivr and unpkg as backups for the map code. When you open the sign-in box, Google's sign-in button loads from Google, and a spam check called Turnstile loads from Cloudflare. These services see an ordinary web request, as with any website.</li>
+      <li><b>Weather, tides and the map</b> load straight into your browser from Open-Meteo, NOAA and OpenStreetMap, with jsDelivr and unpkg as backups for the map code. When you open the sign-in box, a spam check called Turnstile loads from Cloudflare. If you choose Continue with Google, you go to Google's own page and come back. These services see an ordinary web request, as with any website.</li>
       <li>The site is hosted on GitHub Pages, which keeps standard server logs.</li>
     </ul>
     <p class="note" id="privPage">The full <a href="privacy.html">privacy policy</a> and <a href="terms.html">member rules</a> have all the details, including who runs the site and how long things are kept.</p>
@@ -2929,7 +2930,7 @@ function renderEvRow(){const box=$("#evrow");
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===ymd(today())&&evDoneToday(e,nowHM()))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""}${evRule(e)?` (next: ${esc(fmtDay(d))})`:""}</li>`).join("")}</ul></div>`}
 function setView(v){VIEW=v;document.body.dataset.view=v;$("#q").placeholder=v==="events"?"Events, places, activities":v==="clubs"?"Soccer, swim, violin, robotics":QPH;document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===v)));syncTabs();render()}
-function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date));
+function openPlanEv(id,date){const e=EVENTS.find(x=>x.id===id);if(!e)return;if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlanEv(id,date),["event",id,date]);
   openPlan(e.p.id);$("#plDate").value=date;if(e.s)$("#plTime").value=e.s;if(e.e&&END_OK)$("#plEnd").value=e.e;$("#plNote").value="For the "+e.n+".";renderSame();planMoreHint()}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[data-evplan],[data-qclear],[data-xc],[data-xcsugg]");if(!b)return;
   if(b.dataset.xcsugg)return openSugg("place");
@@ -3210,7 +3211,7 @@ addEventListener("storage",e=>{if(!sb&&e.newValue&&SBTOK.test(e.key||""))sbReady
 /* the two counts a signed-out visitor sees, asked for directly */
 const anonRpc=(fn,args)=>fetch(SB_URL+"/rest/v1/rpc/"+fn,{method:"POST",headers:{apikey:SB_KEY,Authorization:"Bearer "+SB_KEY,"Content-Type":"application/json"},body:JSON.stringify(args)})
   .then(async r=>r.ok?{data:await r.json(),error:null}:{data:null,error:{message:"HTTP "+r.status}}).catch(error=>({data:null,error}));
-let ME=null,AUTH_READY=false,TRIPS_ERR=false,AFTER_SIGNIN=null;
+let ME=null,AUTH_READY=false,TRIPS_ERR=false,AFTER_SIGNIN=null,AGAIN=null;
 const PID_BY_NAME={...SAMENAME,...Object.fromEntries(PLACES.map(p=>[p.n,p.id]))};
 /* the friends feed and the everyone board aren't connected yet, so their panels stay hidden and these stay empty */
 const S={trips:[]};
@@ -4066,8 +4067,13 @@ const adlg=$("#auth");let AUTHEMAIL="";
 function authStep(s){["auEmail","auCode","auAcct"].forEach(i=>$("#"+i).hidden=i!==s)}
 function authMsg(id,m){const e=$(id);e.textContent=m||"";e.hidden=!m}
 function showAuth(){if(!adlg.open){if(adlg.showModal)adlg.showModal();else adlg.setAttribute("open","")}}
-function askSignIn(why,after){if(!SB_URL){toast("Sign-in isn't available right now. Try again later.");return}sbReady().catch(()=>{});
-  AFTER_SIGNIN=after||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";authMsg("#auEmailErr","");authStep("auEmail");showAuth();loadGsi();loadTs();syncGoogleBtn();$("#auAddr").focus()}
+/* after: what to carry on with once signed in. again: the same as plain data, ["plan",…] or ["event",…], for a sign-in that leaves the page (Google) */
+function askSignIn(why,after,again){if(!SB_URL){toast("Sign-in isn't available right now. Try again later.");return}sbReady().catch(()=>{});
+  AFTER_SIGNIN=after||null;AGAIN=again||null;$("#auWhy").textContent=why||"Sign in to see trips, plan your own and chat with everyone going.";clearAuth();gBusy(false);authStep("auEmail");showAuth();loadTs();$("#auAddr").focus()}
+const clearAuth=()=>{["#auEmailErr","#auGErr"].forEach(i=>authMsg(i,""));adultMsg("")};
+/* the 18+ box: what's missing is said right under it, with the box outlined and scrolled into view */
+function adultMsg(m){authMsg("#auAdultErr",m);$("#auAdultL").classList.toggle("miss",!!m);$("#auAdult").setAttribute("aria-invalid",String(!!m))}
+function adultOk(){if($("#auAdult").checked)return true;authMsg("#auEmailErr","");authMsg("#auGErr","");adultMsg("Please tick this box first.");$("#auAdult").focus({preventScroll:true});$("#auAdultL").scrollIntoView({block:"center",behavior:GLIDE()});return false}
 function openAccount(first){$("#auAcctH").textContent=first?"What name should others see?":"Your account";
   $("#auAcctNote").textContent=first?"Other members see this name on trips and in chats. A family name works well.":"Signed in as "+(ME.email||"");
   $("#auName").value=first?"":ME.name;authMsg("#auNameErr","");$("#auSignOut").hidden=first;$("#auDelP").hidden=first;$("#auFindL").hidden=true;$("#auNewLP").hidden=first||!FR_OK||!MYCODE;AUFIRST=first;
@@ -4075,8 +4081,9 @@ function openAccount(first){$("#auAcctH").textContent=first?"What name should ot
   if(first){$("#auFind").checked=false;$("#auFindL").hidden=false}else loadFindable();renderPushBox(first);if(first)$("#auBlk").hidden=true;else renderBlocked();$("#auClose").hidden=first;$("#auSave").textContent=first?"Continue":"Save name";nameLock(!first);$("#auWho").hidden=!first;$("#auWhoL").hidden=first;authStep("auAcct");showAuth()}
 function renderAuthBtn(){$("#authBtn").innerHTML=ME?`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="currentColor"/><path d="M4.5 20c0-4 3.4-6.6 7.5-6.6s7.5 2.6 7.5 6.6z" fill="currentColor"/></svg></span> Account`:`<span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.4-3.9 3.4-6.4 7.2-6.4s6.8 2.5 7.2 6.4"/></svg></span> Sign in`;$("#frBtn").hidden=!(ME&&FR_OK);if(!ME&&frdlg.open)frdlg.close()}
 $("#authBtn").addEventListener("click",()=>{if(ME)openAccount(false);else askSignIn()});
-$("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(!em||!$("#auAdult").checked)return;
-  authMsg("#auEmailErr","");const c=await sbReady().catch(()=>null);if(!c)return authMsg("#auEmailErr","Sign-in couldn't load. Check your connection and try again.");const ct=tsToken();if(ct===null)return;btn.disabled=true;btn.textContent="Sending…";
+$("#auEmail").addEventListener("submit",async e=>{e.preventDefault();const btn=$("#auSend"),em=$("#auAddr").value.trim();if(btn.disabled||!adultOk())return;clearAuth();
+  if(!em||!$("#auAddr").checkValidity()){authMsg("#auEmailErr",em?"That doesn't look like an email address. Check it and try again.":"Type your email address first.");$("#auAddr").focus();return}
+  const c=await sbReady().catch(()=>null);if(!c)return authMsg("#auEmailErr","Sign-in couldn't load. Check your connection and try again.");const ct=tsToken();if(ct===null)return;btn.disabled=true;btn.textContent="Sending…";
   const{error}=await sb.auth.signInWithOtp({email:em,options:{shouldCreateUser:true,data:{adult_confirmed:true},...(ct?{captchaToken:ct}:{})}});
   btn.disabled=false;btn.textContent="Email me a code";
   if(error){const m=error.message||"";console.warn("Sign-in email failed:",error.status,error.code,m);authMsg("#auEmailErr",error.code==="captcha_failed"||/captcha/i.test(m)?"The sign-in check didn't go through. Wait for it to finish, then try again.":error.status===429||/rate limit|security purposes/i.test(m)?"Too many sign-in emails just now. Wait a little while and try again.":/not authorized/i.test(m)?"Sign-in email isn't open to this address yet. Please check back soon.":error.status>=500?"We couldn't send the email just now. Please try again in a few minutes.":"That didn't work. Check the address and try again.");return}
@@ -4221,22 +4228,25 @@ async function applySession(session){const uid=session&&session.user?session.use
   if(adlg.open)adlg.close();
   await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait(),loadSaved()]);loadNotifs();subNotifs();loadExtras();
   const fromG=takeGoogle();if(fromG){sb.auth.updateUser({data:{adult_confirmed:true}}).catch(()=>{});
-    if(/^#(trip|friend|chat)=/.test(fromG.hash)&&!location.hash)history.replaceState(history.state,"",fromG.hash);
+    backTo(fromG);const f=againDo(fromG.again);if(f)AFTER_SIGNIN=f;
     if(ME.name!=="New family")toast("You're signed in")}
   if(ME.name==="New family")openAccount(true);else runAfterSignIn();
   tripFromHash();friendFromHash();chatFromHash()}
 
 /* ---------- sign in with Google ---------- */
-/* The button only appears once Google is switched on in Supabase, so it can never lead to an error page. */
-const GKEY="fa.google.pending";
-if(SB_URL)fetch(SB_URL+"/auth/v1/settings",{headers:{apikey:SB_KEY}}).then(r=>r.json()).then(s=>{$("#auGoogleWrap").hidden=!(s&&s.external&&s.external.google)}).catch(()=>{});
-/* Google's own button (Google Identity Services) signs people in right here on the site, so Google's prompt names
-   freeafternoons.org instead of the database's address. Its code loads only when someone opens the sign-in box.
-   Each try carries a one-time nonce: Google seals its hash into the sign-in token and the database checks it, so a
-   captured token can't be replayed. Until the 18+ box is ticked, or if Google's code can't load, the plain button
-   below shows instead, and with the box ticked it falls back to the older redirect sign-in. */
-/* Sign-in check (Cloudflare Turnstile): with CAPTCHA protection on in Supabase, emailed codes and the Google
-   button each need a fresh token from this check. Usually it passes on its own without a puzzle. Tokens are
+/* The page goes to Google and comes back: no pop-up and none of Google's code here (owner, Dec 22: the pop-up button failed without a word).
+   What to come back to (site, open place, filters, a trip link, a plan being made) waits in this browser as GKEY for 30 minutes.
+   Two routes. GDIRECT true: straight to Google, whose screen then names freeafternoons.org. Google sends a sealed token to
+   /signed-in.html, which passes it on to the page that asked; state ties it to this browser and the nonce (Google seals its hash into
+   the token, the database checks it) keeps a captured token from being used again. It needs GRET listed under "Authorized redirect
+   URIs" in Google Cloud. GDIRECT false: through Supabase, which needs no setting, but Google's screen names the database's address.
+   The button only appears once Google is switched on in Supabase. */
+const GKEY="fa.google.pending",GLEFT="fa.google.left",GDIRECT=false,GRET=location.origin+"/signed-in.html",
+  GCLIENT="337111033477-t47ik9uln85utg0in3g170e3968gvsnv.apps.googleusercontent.com";
+const authSettings=()=>fetch(SB_URL+"/auth/v1/settings",{headers:{apikey:SB_KEY},signal:AbortSignal.timeout?AbortSignal.timeout(10000):undefined}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()});
+if(SB_URL)authSettings().then(s=>{$("#auGoogleWrap").hidden=!(s&&s.external&&s.external.google)}).catch(()=>{});
+/* Sign-in check (Cloudflare Turnstile): with CAPTCHA protection on in Supabase, each emailed code
+   needs a fresh token from this check (Google sign-ins too, if Supabase ever asks for one: see googleBack). Usually it passes on its own without a puzzle. Tokens are
    single-use, so the widget resets after each try. Empty TS_KEY = off (nothing loads, no token is sent). */
 const TS_KEY="0x4AAAAAAGqQirQz828FY3tF";
 let TS="",TSW=null,TSTOK="";
@@ -4248,30 +4258,54 @@ function tsRender(){const box=$("#auTs");if(TS!=="ok"||TSW!==null)return;box.hid
 /* the token for one sign-in try, or null (with a message shown) when the check isn't done yet */
 function tsToken(){if(!TS_KEY)return"";if(!TSTOK){authMsg("#auEmailErr",TS==="fail"?"The sign-in check couldn't load. Check your connection, then close this and try again.":"One moment: the quick check above isn't finished yet.");return null}
   const t=TSTOK;TSTOK="";try{if(TSW!==null)turnstile.reset(TSW)}catch(e){}return t}
-const GCLIENT="337111033477-t47ik9uln85utg0in3g170e3968gvsnv.apps.googleusercontent.com";
-let GSI="",GNONCE="";
-const hex=b=>Array.from(b,x=>x.toString(16).padStart(2,"0")).join("");
-function loadGsi(){if(GSI||$("#auGoogleWrap").hidden)return;GSI="loading";const sc=document.createElement("script");sc.src="https://accounts.google.com/gsi/client";sc.async=true;
-  sc.onload=()=>{GSI=window.google&&google.accounts&&google.accounts.id?"ok":"fail";syncGoogleBtn()};sc.onerror=()=>{sc.remove();GSI="fail";syncGoogleBtn()};document.head.appendChild(sc)}
-function syncGoogleBtn(){const on=GSI==="ok"&&$("#auAdult").checked,box=$("#auGsi");box.hidden=!on;$("#auGoogle").hidden=on;if(on&&!box.childElementCount)gsiRender()}
-async function gsiRender(){const box=$("#auGsi");try{
-  GNONCE=hex(crypto.getRandomValues(new Uint8Array(16)));const hashed=hex(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(GNONCE))));
-  google.accounts.id.initialize({client_id:GCLIENT,nonce:hashed,callback:gsiDone,ux_mode:"popup",context:"signin",itp_support:true});
-  box.innerHTML="";google.accounts.id.renderButton(box,{type:"standard",theme:"outline",size:"large",text:"continue_with",shape:"rectangular",logo_alignment:"center",width:Math.min(400,Math.max(220,box.clientWidth||300))})}
-  catch(e){console.warn("Google button failed:",e);GSI="fail";syncGoogleBtn()}}
-async function gsiDone(r){authMsg("#auEmailErr","");const c=await sbReady().catch(()=>null);if(!c)return authMsg("#auEmailErr","Sign-in couldn't load. Check your connection and try again.");const ct=tsToken();if(ct===null){$("#auGsi").innerHTML="";syncGoogleBtn();return}
-  try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
-  const{error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:GNONCE,...(ct?{options:{captchaToken:ct}}:{})});
-  $("#auGsi").innerHTML="";
-  if(error){takeGoogle();console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr",error.code==="captcha_failed"||/captcha/i.test(error.message||"")?"The sign-in check didn't go through. Wait for it to finish, then try again.":"Google sign-in didn't work just now. Try again, or use the emailed code.");syncGoogleBtn()}}
-$("#auAdult").addEventListener("change",()=>{authMsg("#auEmailErr","");syncGoogleBtn()});
-$("#auGoogle").addEventListener("click",async()=>{
-  if(!$("#auAdult").checked){authMsg("#auEmailErr","Please tick the box above first.");$("#auAdult").focus();return}
-  authMsg("#auEmailErr","");const c=await sbReady().catch(()=>null);if(!c)return authMsg("#auEmailErr","Sign-in couldn't load. Check your connection and try again.");try{sessionStorage.setItem(GKEY,JSON.stringify({hash:location.hash}))}catch(e){}
-  const{error}=await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}});
-  if(error){console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr","Google sign-in isn't working just now. Try the emailed code instead.")}});
-function takeGoogle(){try{const v=sessionStorage.getItem(GKEY);if(v)sessionStorage.removeItem(GKEY);return v?JSON.parse(v):null}catch(e){return null}}
-if(/[#&?]error=/.test(location.hash+location.search)){takeGoogle();setTimeout(()=>{history.replaceState(history.state,"",location.pathname);toast("Google sign-in didn't finish. Try again.")},500)}
+const hex=b=>Array.from(b,x=>x.toString(16).padStart(2,"0")).join(""),rnd=()=>hex(crypto.getRandomValues(new Uint8Array(16)));
+const GAGAIN="Google sign-in didn't work this time. Try it again, or type your email below and we'll send you a code.";
+let GWORK=false,GDONE=null,GNAV="",gT=0;/* GWORK: finishing a sign-in, so the page mustn't reload itself. GNAV: the screen they left, for the Back button block */
+$("#auAdult").addEventListener("change",()=>{adultMsg("");authMsg("#auEmailErr","")});
+function gBusy(on){clearTimeout(gT);$("#auGoogle").disabled=on;$("#auGoogleT").textContent=on?"Opening Google…":"Continue with Google"}
+function gMsg(m){authMsg("#auGErr",m);if(m)$("#auGErr").scrollIntoView({block:"nearest",behavior:GLIDE()})}
+$("#auGoogle").addEventListener("click",async()=>{if(!adultOk())return;clearAuth();gBusy(true);
+  try{const s=await authSettings();if(!s.external||!s.external.google)throw new Error("Google is off");/* no connection is found out here, not on a browser error page */
+    const p={state:rnd(),nonce:rnd(),direct:GDIRECT,path:location.pathname,hash:location.hash,nav:history.state,again:AGAIN,at:Date.now()};let url;
+    if(GDIRECT)url="https://accounts.google.com/o/oauth2/v2/auth?"+new URLSearchParams({client_id:GCLIENT,redirect_uri:GRET,response_type:"id_token",scope:"openid email profile",prompt:"select_account",state:p.state,
+      nonce:hex(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(p.nonce))))});
+    else{const c=await sbReady(),{data,error}=await c.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname,skipBrowserRedirect:true,queryParams:{prompt:"select_account"}}});if(error)throw error;url=data.url}
+    if(!adlg.open)return gBusy(false);/* closed while it was getting ready */
+    localStorage.setItem(GKEY,JSON.stringify(p));try{sessionStorage.setItem(GLEFT,"1")}catch(e){}
+    gT=setTimeout(()=>{gBusy(false);gMsg("Google's page isn't opening. Try again, or type your email below and we'll send you a code.")},15000);
+    /* Google takes the sign-in box's place in the history, so Back from Google returns to the page without the box */
+    if(history.state&&history.state.fa>0)location.replace(url);else location.assign(url)}
+  catch(e){console.warn("Google sign-in failed:",e);gBusy(false);gMsg("We couldn't reach Google sign-in. Check your connection and try again, or type your email below and we'll send you a code.")}});
+/* the sign-in that has just come back from Google, once */
+function takeGoogle(){const p=GDONE;GDONE=null;return p}
+const backTo=p=>{if(/^#(trip|friend|chat)=/.test(p.hash||"")&&!location.hash)history.replaceState(history.state,"",p.hash)};
+const againDo=a=>!Array.isArray(a)?null:a[0]==="plan"?()=>openPlan(a[1],a[2]):a[0]==="event"?()=>openPlanEv(a[1],a[2]):null;
+/* Back from Google: take the answer out of the address at once (before anything else reads or saves it), then finish */
+{let left=null,p=null;try{left=sessionStorage.getItem(GLEFT);sessionStorage.removeItem(GLEFT);p=JSON.parse(localStorage.getItem(GKEY)||"null");if(p&&!(Date.now()-p.at<18e5)){p=null;localStorage.removeItem(GKEY)}}catch(e){}
+  const h=new URLSearchParams(location.hash.slice(1)),q=new URLSearchParams(location.search),id=h.get("id_token"),at=h.get("access_token"),rt=h.get("refresh_token"),err=h.get("error")||q.get("error");
+  if(id||err||at&&rt&&p&&!p.direct){try{localStorage.removeItem(GKEY)}catch(e){}
+    GNAV=p&&p.nav&&p.nav.s||"";
+    /* a trip, friend or chat link waits until they are signed in (backTo) */
+    history.replaceState(null,"",location.pathname+(p&&!/^#(trip|friend|chat)=/.test(p.hash)?p.hash:""));
+    setTimeout(()=>googleBack({id,at,rt,err,state:h.get("state")},p))}
+  else if(left&&!at)setTimeout(()=>gLeft(),600)}
+/* came back without an answer (the Back button on Google's page) */
+function gLeft(){if(!ME&&!sbWanted())toast("Google sign-in didn't finish. You can try again, or sign in with an emailed code.",null,null,6000)}
+addEventListener("pageshow",e=>{if(!e.persisted)return;gBusy(false);let left=null;try{left=sessionStorage.getItem(GLEFT)}catch(x){}
+  /* a page kept from before the sign-in: catch up with it */
+  if(!ME&&sbWanted())sbReady().then(c=>c.auth.getSession()).then(r=>{if(r.data.session)applySession(r.data.session)}).catch(()=>{});else if(left)location.reload()/* the kept page still has the box open; a fresh one opens where they were and says it (gLeft) */});
+async function googleBack(r,p){GWORK=true;let q=null;
+  try{if(r.err)throw new Error(r.err);if(!p||r.id&&(!p.direct||r.state!==p.state)){if(sbWanted())return;/* an old page of ours, reopened after signing in */throw new Error("not asked for here")}
+    toast("Signing you in…",null,null,15000);const c=await sbReady();GDONE=p;
+    const go=o=>r.id?c.auth.signInWithIdToken({provider:"google",token:r.id,nonce:p.nonce,...o}):c.auth.setSession({access_token:r.at,refresh_token:r.rt});
+    q=await go();
+    if(q.error&&(q.error.code==="captcha_failed"||/captcha/i.test(q.error.message||""))){askSignIn("One quick check and you're in.",againDo(p.again),p.again);$("#auAdult").checked=true;
+      for(let i=0;i<240&&!TSTOK&&adlg.open;i++)await new Promise(f=>setTimeout(f,250));const ct=TSTOK&&tsToken();if(ct)q=await go({options:{captchaToken:ct}})}
+    if(q.error)throw q.error}
+  catch(e){GDONE=null;console.warn("Google sign-in failed:",e);for(let i=0;i<100&&!AUTH_READY;i++)await new Promise(f=>setTimeout(f,50));if(ME)return;
+    if(p)backTo(p);toastOff();askSignIn("",againDo(p&&p.again),p&&p.again);$("#auAdult").checked=!!p;
+    gMsg(r.err==="access_denied"?"Google sign-in was cancelled. Try it again, or type your email below and we'll send you a code.":GAGAIN)}
+  finally{GWORK=false}}
 
 /* ---------- share the site ---------- */
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-share]");if(!b)return;e.preventDefault();
@@ -4308,9 +4342,10 @@ function flushUndo(){const f=LATER;LATER=null;if(f)f()}
 /* over a sheet the toast has to sit inside it: anything outside an open dialog is covered and can't be tapped */
 let DSTK=[];const topDlg=()=>DSTK.filter(d=>d.open).pop();
 document.addEventListener("close",e=>{const t=$("#toast");if(e.target.contains(t))(topDlg()||document.body).append(t)},true);
-function toast(m,undo,label){const t=$("#toast");flushUndo();{const h=PHONE.matches&&topDlg()||document.body;if(t.parentNode!==h)h.append(t)}t.textContent=m;toastU=typeof undo==="function"?undo:null;t.classList.toggle("u",!!toastU);
+function toast(m,undo,label,ms){const t=$("#toast");flushUndo();{const h=PHONE.matches&&topDlg()||document.body;if(t.parentNode!==h)h.append(t)}t.textContent=m;toastU=typeof undo==="function"?undo:null;t.classList.toggle("u",!!toastU);
   if(toastU){const b=document.createElement("button");b.type="button";b.className="tundo";b.textContent=label||"Undo";b.onclick=()=>{const u=toastU;toastU=null;LATER=null;t.classList.remove("on","u");if(u)u()};t.append(b)}
-  t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove("on","u");toastU=null;flushUndo()},toastU?5000:2600)}
+  t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove("on","u");toastU=null;flushUndo()},ms||(toastU?5000:2600))}
+const toastOff=()=>{clearTimeout(toastT);$("#toast").classList.remove("on","u");toastU=null;flushUndo()};
 function undoable(m,commit,restore){toast(m,restore);LATER=commit}
 addEventListener("pagehide",flushUndo);
 /* a tap anywhere else puts the toast away (what it said is done, as when it times out) */
@@ -4470,7 +4505,7 @@ function renderSame(){const box=$("#plSame"),p=placeOf($("#plPlace").value),date
   box.innerHTML=`<p><b>${fam} ${fam===1?"family is":"families are"} already going here that day.</b> Join them, or post your own below.</p>`+l.map(t=>`<div class="row"><span>${fmtTT(t)} · ${t.n} going${t.host?" · "+esc(t.host):""}</span><button class="btn sm" type="button" data-trip="${t.id}">See trip</button></div>`).join("");box.hidden=false}
 $("#plDate").addEventListener("change",renderSame);$("#plDate").addEventListener("change",repOpts);$("#plPlace").addEventListener("change",renderSame);
 $("#plSame").addEventListener("click",e=>{if(e.target.closest("[data-trip]"))dlg.close()});
-function openPlan(pid,pick){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid,pick));if(HOSTWAIT&&HOSTWAIT>new Date())return toast("New accounts can host trips from "+HOSTWAIT.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+". You can join open trips now.");$("#plPlace").value=pid||"";$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plEnd").value="";$("#plEndL").hidden=!END_OK;$("#plMore").open=false;$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");PK.on=new Set(pick||[]);PK.box=null;PK.trip=null;PK.q="";$("#plInvL").hidden=!INV_OK;setPlanVis(PK.on.size&&INV_OK?"invited":planVisDefault());renderPlanWho();document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#planForm").hidden=false;$("#plDone").hidden=true;$("#plDone").innerHTML="";$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK||!FR_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();planMoreHint();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
+function openPlan(pid,pick){if(!ME)return askSignIn("Sign in to plan a trip.",()=>openPlan(pid,pick),["plan",pid||"",[...(pick||[])]]);if(HOSTWAIT&&HOSTWAIT>new Date())return toast("New accounts can host trips from "+HOSTWAIT.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+". You can join open trips now.");$("#plPlace").value=pid||"";$("#plDate").value=anyDay()?ymd(addDays(today(),1)):F.day;$("#plDate").min=ymd(today());const h=anyDay()||F.tod==="all"?10:F.s;$("#plTime").value=pad(Math.floor(h))+":"+pad(Math.round((h%1)*60));$("#plEnd").value="";$("#plEndL").hidden=!END_OK;$("#plMore").open=false;$("#plNote").value="";document.querySelectorAll('input[name="plvis"]').forEach(r=>r.checked=false);authMsg("#plVisErr","");PK.on=new Set(pick||[]);PK.box=null;PK.trip=null;PK.q="";$("#plInvL").hidden=!INV_OK;setPlanVis(PK.on.size&&INV_OK?"invited":planVisDefault());renderPlanWho();document.querySelectorAll("#plAges [data-age]").forEach(b=>b.setAttribute("aria-pressed",String(!b.dataset.age)));$("#planForm").hidden=false;$("#plDone").hidden=true;$("#plDone").innerHTML="";$("#plVisL").hidden=!FR_OK;$("#plRep").value="";$("#plRepL").hidden=!SERIES_OK;$("#plPrivL").hidden=!SERIES_OK||!FR_OK;repOpts();$("#plAllNote").hidden=FR_OK;renderSame();planMoreHint();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")}
 $("#plCancel").addEventListener("click",()=>dlg.close());
 $("#plDone").addEventListener("click",e=>{const b=e.target.closest("[data-pldone],[data-pltrip],[data-invite],[data-invlink],[data-invcopy]");if(!b)return;const d=b.dataset;if(d.invcopy){copyInvite(d.invcopy);return}const id=d.pltrip||d.invite||d.invlink;
   if(d.pldone){dlg.close();return}
@@ -5155,7 +5190,8 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
   const lastTab=()=>{let i=S.length-1;while(i>0&&S[i].t!=="t")i--;return i};
   /* what is open now, lowest first */
   const cards=()=>[...document.querySelectorAll("#list article.card .det:not([hidden])")].filter(d=>!d.closest(".pinned")).map(d=>d.closest("article.card").id);
-  function open(){const a=(HP||document.body.dataset.tab!=="plans"?cards():[]).concat(psd.open?[PSID]:[]).map(id=>({t:"c",id})),m=id=>a.push({t:"m",id});
+  /* not "open": a function's name in a block like this one also becomes window's, and that broke every pop-up (check.js guards it now) */
+  function opened(){const a=(HP||document.body.dataset.tab!=="plans"?cards():[]).concat(psd.open?[PSID]:[]).map(id=>({t:"c",id})),m=id=>a.push({t:"m",id});
     if(TI>=0){if(ACT)m("tour")}else if(FOPEN)m("filters");
     if(!$("#siteMenu").hidden)m("site");if(!$("#npanel").hidden)m("bell");if($("#smenu")&&!$("#smenu").hidden)m("star");if($("#calMenu"))m("cal");
     document.querySelectorAll("dialog[open]").forEach(d=>{if(d!==psd)a.push({t:"d",id:d.id})});return a}/* a place's sheet counts as its card */
@@ -5185,7 +5221,7 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
         const j=S.findIndex((x,i)=>i&&x.t==="t"&&x.k===K);if(j>0){let e=j+1;while(e<S.length&&S[e].t!=="t")e++;S.splice(j,e-j)}
         const z=S[S.length-1];if(!(z.t==="t"&&z.k===K))S.push({t:"t",k:K})}
       lt=lastTab()}
-    const now=open(),kept=S.slice(lt+1).filter(x=>now.some(o=>same(o,x))),add=now.filter(o=>!kept.some(x=>same(o,x)));
+    const now=opened(),kept=S.slice(lt+1).filter(x=>now.some(o=>same(o,x))),add=now.filter(o=>!kept.some(x=>same(o,x)));
     S=S.slice(0,lt+1).filter(x=>x.t==="t"||!add.some(o=>same(o,x))).concat(kept,add);
     const want=S.length-1;
     if(want>HI){SPARE=0;AHEAD=[];while(HI<want)push()}
@@ -5195,7 +5231,7 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
   /* put the screen back to what S says: close what is over it, return to its tab and scroll position, reopen the card that was open there */
   function show(gone){gone.slice().reverse().forEach(x=>{if(x.t!=="t")shut(x)});
     const i=lastTab(),t=S[i];if(t.k===key())return false;const[tab,view]=t.k.split("|");
-    open().forEach(shut);if(t.pin&&view==="places")PIN={id:t.pin,open:!PHONE.matches,key:null};
+    opened().forEach(shut);if(t.pin&&view==="places")PIN={id:t.pin,open:!PHONE.matches,key:null};
     setTab(tab);if(view!==VIEW)setView(view);if(t.lim>LIMIT&&view!=="events"){LIMIT=t.lim;render()}
     softIn();reopen(i);jump(t.y||0);requestAnimationFrame(()=>jump(t.y||0));return true}
   function reopen(i){S.slice(i+1).forEach(x=>{if(x.t!=="c")return;const c=document.getElementById(x.id);if(PHONE.matches?!psd.open:c&&c.querySelector(".det").hidden)openCard(x.id)})}
@@ -5222,11 +5258,13 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
   addEventListener("pagehide",()=>{if(BUSY<0){const t=S[lastTab()];if(t.k===key())Object.assign(t,snap())}save()});
   document.addEventListener("visibilitychange",()=>{if(document.hidden){const t=S[lastTab()];if(t.k===key())Object.assign(t,snap());save()}});
   /* start: a fresh visit begins a new list; a reload, or Back from another page, picks up where it was */
-  const st=history.state;let was=null;try{was=st&&st.s&&JSON.parse(sessionStorage.getItem(STO)||"{}")[st.s]}catch(e){}
+  const st=history.state;let was=null;try{const k=GNAV||st&&st.s;was=k&&JSON.parse(sessionStorage.getItem(STO)||"{}")[k]}catch(e){}
+  /* back from Google: what lies behind in the history is Google's page, so this is a first screen, with the tab and card they left */
+  if(GNAV&&was&&was.S){let i=was.S.length-1;while(i>0&&was.S[i].t!=="t")i--;was.S=was.S.slice(i)}
   if(st&&st.fa>=0&&st.s){SID=st.s;HI=st.fa}else{SID=Date.now().toString(36)+Math.random().toString(36).slice(2,6);HI=0;history.replaceState({fa:0,s:SID},"")}
   S=[{t:"t",k:key()}];
   if(!HP)history.scrollRestoration="manual";
-  if(was&&was.S&&Date.now()-was.at<KEEP){S=was.S.slice(0,HI+1);while(S.length>1&&!/[tc]/.test(S[S.length-1].t))S.pop();
+  if(was&&was.S&&Date.now()-was.at<KEEP){S=GNAV?was.S:was.S.slice(0,HI+1);while(S.length>1&&!/[tc]/.test(S[S.length-1].t))S.pop();
     const T0=ymd(today()),f=was.f||{};
     if(!HP&&!/^#(go|hsgo|subj|gift)=/.test(location.hash)){
       if(!f.day||f.day!=="any"&&f.day<T0){delete f.day;was.rg=null;was.wk=false}
@@ -5244,7 +5282,7 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
 {const SW="serviceWorker" in navigator?navigator.serviceWorker:null,ID=($('meta[name="fa-build"]')||{}).content||"",DAY0=ymd(today());
   let asked=0,fresh="",touch=0,since=Date.now();
   const ask=()=>{asked=Date.now();if(SW&&SW.controller&&ID)SW.controller.postMessage({current:ID})};
-  const busy=()=>document.querySelector("dialog[open]")||FOPEN||TI>=0||!$("#siteMenu").hidden||!$("#npanel").hidden||document.body.classList.contains("giftopen")||Object.values(CHATDRAFT).some(Boolean)
+  const busy=()=>GWORK||document.querySelector("dialog[open]")||FOPEN||TI>=0||!$("#siteMenu").hidden||!$("#npanel").hidden||document.body.classList.contains("giftopen")||Object.values(CHATDRAFT).some(Boolean)
     ||[...document.querySelectorAll("textarea,input[type=text],input:not([type])")].some(f=>f.id!=="q"&&f.id!=="fromIn"&&f.getClientRects().length&&f.value!==f.defaultValue)||!document.hidden&&/^(INPUT|TEXTAREA)$/.test((document.activeElement||{}).tagName);
   function swap(){if(!fresh||busy())return;
     /* one try per version: if the reload brings the same page again, leave it be */
