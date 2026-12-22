@@ -164,7 +164,7 @@ settled the doubt, so the detail was loosened or taken out.
 - Schooner Mini Golf (Saco): fixed
 - Lura Hoit Memorial Pool (Hampden): softened
 - Hosmer Field Complex (Rumford): fixed
-- Wonder Mountain Fun Park (Wells): softened
+- Wonder Mountain Fun Park (Wells): fixed
 - Gifford's Ice Cream and Mini Golf, Waterville (Waterville): fixed
 - Gifford's Ice Cream and Mini Golf, Skowhegan (Skowhegan): fixed
 - Kenneth E. Stoddard Shell Museum (Boothbay): fixed
