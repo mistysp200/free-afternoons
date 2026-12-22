@@ -9,7 +9,7 @@ const { PLACES } = new Function(src + ";return {PLACES}")();
 const txt = p => [p.ed, p.tip, p.hsp, ...(p.hu || [])].filter(x => typeof x === "string").join(" ");
 const has = (p, ...k) => k.some(x => (p.tp || []).includes(x));
 const sp = (p, k) => (p.sp || []).some(x => x[0] === k);
-const NOT = { math: new Set(["Goodie's Beach", "Cherryfield Public Library", "Thompson Free Library (Homeschool Drop-in)", "Strand Theatre"]), hlth: new Set() };
+const NOT = { math: new Set(["Goodie's Beach", "Cherryfield Public Library", "Thompson Free Library", "Strand Theatre"]), hlth: new Set() };
 const RULES = {
   ela: p => has(p, "lit") || /\b(literacy|poetry|poet|storytime|story time|writing workshops?|author talks?|summer reading|book club)\b/i.test(txt(p)),
   math: p => sp(p, "math") || !NOT.math.has(p.n) && (/\b(math|mathematics|mathematical|geometry|arithmetic|fractions|chess clubs?|robotics|coding)\b/i.test(txt(p)) || /\b(STEM|STEAM|LEGO|Lego|Legos)\b/.test(txt(p))),
