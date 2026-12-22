@@ -10,6 +10,8 @@ Research only. Nothing here is on the sites yet. Read against data commit 227ed4
 | `*-open.json` | Not settled: `blocked` = the site refused the reader or shows it only as a picture; `unread` = not finished |
 | `*-flags.json` | Things noticed along the way: closed, moved, pages that disagree, other card lines that look old |
 | `me-not-started.json` | Empty: nothing left unstarted |
+| `me-confirm.json` | Maine listings marked unconfirmed that an official page confirms, with a few card fixes. Apply after `me.json`, with `--file me-confirm.json` |
+| `me-not-confirmed.json` | The ones that still can't be confirmed, and why. Leave the flag on |
 | `apply.js` | Puts the answers on by name and town. Skips any card changed since the research. Try `--dry` first |
 
 ## Before applying
