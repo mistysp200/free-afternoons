@@ -6,8 +6,8 @@ bullets, apply.js, card.patch and HANDOFF.md don't depend on it and can be used 
 LOOKS-WRONG.md flags 287 listings. 290 are counted here, because three duplicate North Jersey listings are counted with the ones they repeat.
 
 - Settled: 73. Looked up on official pages and written, with sources.
-- Drafted: 92. Written, with sources, but not reread yet, so read each one against its source first.
-- Left: 125. Nothing usable was saved. Start these from LOOKS-WRONG.md.
+- Drafted: 139. Written, with sources, but not reread yet, so read each one against its source first.
+- Left: 78. Nothing usable was saved. Start these from LOOKS-WRONG.md.
 
 In corrections-UNFINISHED.json each line has the new ed, tip, wg and wt, the source, why, any lapsing rows (xt) and any other field to
 change (set), beside the text it replaces (was). A verdict of fine means the listing stays as it is. softened means nothing official
@@ -97,9 +97,9 @@ settled the doubt, so the detail was loosened or taken out.
 - Calgary Canoe Club canoe rentals and youth paddling camps (Calgary): fixed
 - Crossfield Municipal Library (Crossfield): fixed
 
-## Drafted (92)
+## Drafted (139)
 
-### Maine (62)
+### Maine (86)
 
 - Patten Free Library (Bath): fixed
 - Mitchell Field (Harpswell): fixed
@@ -124,22 +124,46 @@ settled the doubt, so the detail was loosened or taken out.
 - Pemaquid Pond Preserve (Bremen): fixed
 - Mantle Lake Park (Presque Isle): fixed
 - Sidney J. Watson Arena (Brunswick): fixed
+- Madison Public Library (Madison): fixed
 - New Portland Community Library (New Portland): fixed
 - Shaw Public Library (Mercer) (Mercer): fixed
 - Winter Harbor Public Library (Winter Harbor): fixed
 - Spruce Mountain Ski Slope (Jay): fixed
 - Morrison Hill Orchard (Farmington): fixed
+- Mill Brook Preserve South (Westbrook): fixed
+- Stockholm Landing and Trails (Stockholm): fixed
 - Sabattus Mountain (Lovell): fixed
 - Number 4 Mountain Trail (Greenville): fixed
 - Mosher Hill Falls (Kinney Family Forest) (Farmington): fixed
 - Hatch Preserve at Hawk Mountain (Waterford): fixed
 - Virgil Parris Forest: Lowell Trail (Buckfield): fixed
 - Tiger Hill Community Forest (Sebago): softened
+- Crescent Beach (Raymond) (Raymond): fixed
 - Powell Point Preserve (Freeport): fixed
 - Woodward Cove (Brunswick): fixed
 - Rines Forest (Cumberland): fixed
+- Royal River Park (Yarmouth): fixed
 - Frank Knight Forest (Yarmouth): fixed
 - Schoodic Bog Preserve (Sullivan): fixed
+- Ocean Path and Thunder Hole (Acadia National Park) (Bar Harbor): fixed
+- Olson Field Preserve (Cushing): fixed
+- Tip Toe Mountain (Vinalhaven): fixed
+- Boy Scout Point Town Park (Vinalhaven): fixed
+- Nequasset Park (Woolwich): fixed
+- Long Cove Headwaters Preserve (Searsport): fixed
+- South Bay Narrows (Cobscook Shores) (Lubec): fixed
+- Denbow Bluffs (Cobscook Shores) (Lubec): fixed
+- Pike Lands Preserve (Lubec): fixed
+- Ingersoll Point Preserve (Addison): fixed
+- Ogunquit Beach (Main Beach) (Ogunquit): fine
+- Footbridge Beach (Ogunquit): fine
+- Urban Air Adventure Park Bangor (Bangor): fixed
+- Schooner Mini Golf (Saco): fixed
+- Hosmer Field Complex (Rumford): fixed
+- Gifford's Ice Cream and Mini Golf, Waterville (Waterville): fixed
+- Gifford's Ice Cream and Mini Golf, Skowhegan (Skowhegan): fixed
+- Kenneth E. Stoddard Shell Museum (Boothbay): fixed
+- Rumford Public Library (Rumford): fixed
 - Pleasant Hill Woods Preserve (Falmouth): fixed
 - Gardiner Waterfront Park (Gardiner): fixed
 - Rolfe Hill Forest (Casco): fixed
@@ -164,8 +188,14 @@ settled the doubt, so the detail was loosened or taken out.
 - The Telling Room (Portland): fixed
 - MIKA Manchester (Manchester): fixed
 
-### North Jersey (17)
+### North Jersey (23)
 
+- Park Lake (Rockaway): remove
+- Memorial Park (Rockaway) (Rockaway): fixed
+- Memorial Field (Wanaque) (Wanaque): fixed
+- Memorial Field (Wanaque): remove
+- Memorial Park (Heady Field) (Rockaway): remove
+- Park Lake (Lombardo Park) (Rockaway): fixed
 - Saddle River County Park (Wild Duck Pond) (Ridgewood): fixed
 - Sourland Mountain Preserve (Hillsborough): softened
 - Stickley Museum at Craftsman Farms (Morris Plains): fixed
@@ -184,7 +214,7 @@ settled the doubt, so the detail was loosened or taken out.
 - Readington Township Library (Whitehouse Station): fixed
 - Three Bridges Library (Three Bridges): fixed
 
-### Central Alberta (13)
+### Central Alberta (30)
 
 - Maskepetoon Park (Red Deer): fixed
 - Homeschool Sports Sampler (Collicutt Centre) (Red Deer): fixed
@@ -199,40 +229,33 @@ settled the doubt, so the detail was loosened or taken out.
 - Koinonia@Home (Koinonia Christian School Red Deer) (Red Deer): fixed
 - Fort Heritage Precinct (NWMP Fort) (Fort Saskatchewan): fixed
 - Big Knife Provincial Park (Flagstaff County): fixed
+- Arrowwood Municipal Library (Arrowwood): fixed
+- Hussar Arena (Hussar): softened
+- Bibliothèque de Beaumont Library (Beaumont): fixed
+- Four Seasons Park (Beaumont): fixed
+- Chestermere Public Library (Chestermere): fixed
+- Sheep River Library (Diamond Valley): fixed
+- Breton Municipal Library (Breton): fixed
+- Evansburg Public Library (Evansburg): fixed
+- Wildwood Public Library (Wildwood): fixed
+- David Knipe Memorial Library (Bawlf): fixed
+- Veteran Municipal Library (Veteran): fixed
+- Keephills Public Library (Keephills): fixed
+- Seba Beach Public Library (Seba Beach): fixed
+- Goodwill Calgary Price Drop Shop (Calgary): fixed
+- Bissell Thrift Shop (Edmonton): fixed
+- BGC Camrose (Camrose): fixed
+- Bronx Bowling (Edmonton): fixed
 
-## Left (125)
+## Left (78)
 
-### Maine (52)
+### Maine (28)
 
-- Madison Public Library (Madison)
-- Mill Brook Preserve South (Westbrook)
-- Stockholm Landing and Trails (Stockholm)
-- Crescent Beach (Raymond) (Raymond)
-- Royal River Park (Yarmouth)
-- Ocean Path and Thunder Hole (Acadia National Park) (Bar Harbor)
-- Olson Field Preserve (Cushing)
-- Tip Toe Mountain (Vinalhaven)
-- Boy Scout Point Town Park (Vinalhaven)
-- Nequasset Park (Woolwich)
-- Long Cove Headwaters Preserve (Searsport)
 - Turtle Head Preserve (Islesboro)
-- South Bay Narrows (Cobscook Shores) (Lubec)
-- Denbow Bluffs (Cobscook Shores) (Lubec)
-- Pike Lands Preserve (Lubec)
-- Ingersoll Point Preserve (Addison)
-- Ogunquit Beach (Main Beach) (Ogunquit)
-- Footbridge Beach (Ogunquit)
 - Hilton-Winn Preserve (York)
 - Gardiner Public Library (Gardiner)
-- Urban Air Adventure Park Bangor (Bangor)
-- Schooner Mini Golf (Saco)
 - Lura Hoit Memorial Pool (Hampden)
-- Hosmer Field Complex (Rumford)
 - Wonder Mountain Fun Park (Wells)
-- Gifford's Ice Cream and Mini Golf, Waterville (Waterville)
-- Gifford's Ice Cream and Mini Golf, Skowhegan (Skowhegan)
-- Kenneth E. Stoddard Shell Museum (Boothbay)
-- Rumford Public Library (Rumford)
 - MIKA Skowhegan (Skowhegan)
 - Scarborough Soccer Club (Scarborough)
 - Kennebunkport Parks & Recreation (youth programs) (Kennebunkport)
@@ -290,14 +313,8 @@ settled the doubt, so the detail was loosened or taken out.
 - WeAre Home Educators Co-op (Goffstown)
 - Meredith Parks and Recreation (Meredith)
 
-### North Jersey (22)
+### North Jersey (16)
 
-- Park Lake (Rockaway)
-- Memorial Park (Rockaway) (Rockaway)
-- Memorial Field (Wanaque) (Wanaque)
-- Memorial Field (Wanaque)
-- Memorial Park (Heady Field) (Rockaway)
-- Park Lake (Lombardo Park) (Rockaway)
 - Brooklyn Botanic Garden (Brooklyn)
 - Stonerow Tree Farm (Branchville)
 - The Evergreen Farm (Lebanon)
@@ -315,26 +332,9 @@ settled the doubt, so the detail was loosened or taken out.
 - Calderone School of Music East Hanover (East Hanover)
 - Kinnelon Junior Football and Cheer (Kinnelon)
 
-### Central Alberta (21)
+### Central Alberta (4)
 
 - Muttart Conservatory (Edmonton)
 - Edmonton Valley Zoo (Edmonton)
 - Bow Habitat Station & Sam Livingston Fish Hatchery (Calgary)
 - Government House (Edmonton)
-- Arrowwood Municipal Library (Arrowwood)
-- Hussar Arena (Hussar)
-- Bibliothèque de Beaumont Library (Beaumont)
-- Four Seasons Park (Beaumont)
-- Chestermere Public Library (Chestermere)
-- Sheep River Library (Diamond Valley)
-- Breton Municipal Library (Breton)
-- Evansburg Public Library (Evansburg)
-- Wildwood Public Library (Wildwood)
-- David Knipe Memorial Library (Bawlf)
-- Veteran Municipal Library (Veteran)
-- Keephills Public Library (Keephills)
-- Seba Beach Public Library (Seba Beach)
-- Goodwill Calgary Price Drop Shop (Calgary)
-- Bissell Thrift Shop (Edmonton)
-- BGC Camrose (Camrose)
-- Bronx Bowling (Edmonton)
