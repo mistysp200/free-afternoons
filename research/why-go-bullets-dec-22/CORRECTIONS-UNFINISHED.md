@@ -220,7 +220,7 @@ settled the doubt, so the detail was loosened or taken out.
 
 - Jericho Mountain State Park (Berlin): fixed
 - Creek Farm (Portsmouth): fixed
-- Hoyt Wildlife Sanctuary (Madison): softened
+- Hoyt Wildlife Sanctuary (Madison): fixed
 - Ashuelot Recreational Rail Trail (Keene): fixed
 - Conway Branch Rail Trail (Ossipee): fixed
 - Contoocook Beach (Jaffrey): fixed
@@ -233,7 +233,7 @@ settled the doubt, so the detail was loosened or taken out.
 - Boutwell's Bowling Center (Concord): fixed
 - Eastman Cross Country Center (Grantham): fixed
 - Whitefield Public Library (Whitefield): fixed
-- Andover Public Library (Andover): softened
+- Andover Public Library (Andover): fine
 - Concord Public Library (Concord): fixed
 - Franklin Public Library (Franklin): fixed
 - Hill Public Library (Hill): softened
@@ -241,11 +241,11 @@ settled the doubt, so the detail was loosened or taken out.
 - Chesterfield Public Library (Chesterfield): fixed
 - Hanover Town Library (Etna Library) (Etna): fixed
 - Holderness Free Library (Holderness): fixed
-- Orozco Murals, Baker-Berry Library (Hanover): softened
+- Orozco Murals, Baker-Berry Library (Hanover): fixed
 - Brookdale Fruit Farm (Hollis): fixed
 - Ham Arena (Conway): fine
 - Conway Scenic Railroad (North Conway): fixed
-- Seacoast Repertory Theatre (Portsmouth): softened
+- Seacoast Repertory Theatre (Portsmouth): fixed
 - WeAre Home Educators Co-op (Goffstown): fixed
 - Meredith Parks and Recreation (Meredith): fixed
 
