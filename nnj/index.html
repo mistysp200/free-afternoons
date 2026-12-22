@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cismk1z5KdyS0yWpWREnQXBsSTrmCNwhmWcxGJeSfkg=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-XSEUL0MxMHHbjk7CQimT96HVJQlFVAqDH+6icIadkLA=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="8914ee9bc9"><meta name="fa-more" content="places-more.js?v=79d772a96e"><meta name="fa-rec" content="rec.js?v=2d6b0b6e02"><meta name="fa-build" content="93412d224cce">
+<meta name="fa-data" content="8914ee9bc9"><meta name="fa-more" content="places-more.js?v=79d772a96e"><meta name="fa-rec" content="rec.js?v=2d6b0b6e02"><meta name="fa-build" content="32adf8034dfe">
 <title>North Jersey Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="950+ places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/">
@@ -30,7 +30,7 @@
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=a0d30feb76" as="script">
+<link rel="preload" href="places-list.js?v=17c84619f7" as="script">
 <link rel="preload" href="eats.js?v=06544cb468" as="script">
 <link rel="preload" href="events.js?v=3724afa584" as="script">
 <link rel="preload" href="towns.js?v=b47b8f18de" as="script">
@@ -1704,7 +1704,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=a0d30feb76"></script>
+<script src="places-list.js?v=17c84619f7"></script>
 <script src="eats.js?v=06544cb468"></script>
 <script src="events.js?v=3724afa584"></script>
 <script src="towns.js?v=b47b8f18de"></script>
@@ -2300,8 +2300,8 @@ const SPK=`<svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 
 function facets(){const all=STALL,cur=all.filter(r=>passes(r.p,r.st));
   const off=(k,v)=>{const was=F[k];F[k]=v;const l=all.filter(r=>passes(r.p,r.st));F[k]=was;return l};
   const noTy=F.types.length?off("types",[]):cur,noTop=F.topics.length?off("topics",[]):cur,noSet=F.setting!=="any"?off("setting","any"):cur;
-  /* counted like the results total (nDrop): by-schedule places only count when nothing else matches */
-  const n=(l,f)=>{let c=0,x=0;for(const r of l)if(f(r.p,r.st)){if(r.st.k==="sched"&&!inXC())x++;else c++}return c||x};
+  /* counted like the results total (nDrop) */
+  const n=(l,f)=>{let c=0;for(const r of l)if(f(r.p,r.st))c++;return c};
   return{and:f=>n(cur,f),ty:t=>n(noTy,(p,st)=>tyIs(t,p,st)),top:t=>n(noTop,p=>p.tp.includes(t)||(p.cs||[]).includes(t)),set:v=>n(noSet,p=>p.s===v||p.s==="both"),cost:v=>n(off("cost",v),()=>true)}}
 /* on the Events tab only kind, homeschool, distance and search apply, so the sheet offers just those, counted in events on the chosen day */
 function evFacets(){const ds=anyDay()?null:RANGE?rangeDays():[parseYmd(F.day)],pool=EVENTS.filter(e=>!ds||ds.some(d=>evOn(e,d)));
@@ -2329,7 +2329,8 @@ function renderPlanner(){setTimes();
   $("#achips").innerHTML=ac.map(([k,l,ico])=>`<button type="button" class="ach" data-rm="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${ico||""}${esc(l)}<span aria-hidden="true">×</span></button>`).join("")+(ac.length>1?`<button type="button" class="clear" data-clearall="1">Clear all</button>`:"");
   if(document.activeElement!==$("#q"))$("#q").value=F.q;
   renderSheet()}
-const nDrop=()=>inXC()?SHOWN.length:SHOWN.filter(r=>r.st.k!=="sched").length||SHOWN.length;
+/* one count everywhere: what the list holds, by-schedule places at its end included, so the heading, Filters and "Showing 20 of N" agree */
+const nDrop=()=>SHOWN.length;
 /* Filters panel: whatever is applied floats to the top, the sections that hold a pick first and, inside a section, the picked chips first.
    The panel redraws on every tap, so each element's old position is kept and it glides (FLIP) to its new one; opening the panel just sets the order. */
 const SHKEY=el=>el.classList.contains("fsec")?"s:"+(el.dataset.sec||(el.querySelector("h3")||{}).id||""):"c:"+el.textContent.trim();
