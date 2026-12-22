@@ -165,7 +165,7 @@ async function read(url, opt = {}) {
   }
   return none("error", "too many redirects");
 }
-module.exports = { read, toText, parseRobots, allowed, refusal, CACHE, REFUSED, UA };
+module.exports = { read, toText, parseRobots, allowed, refusal, recordRefusal, CACHE, REFUSED, UA };
 
 if (require.main === module) (async () => {
   const args = process.argv.slice(2), opt = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };

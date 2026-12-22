@@ -43,8 +43,20 @@ const val = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] :
 
 const cache = new Map();
 async function getText(url, accept) { if (!cache.has(url)) cache.set(url, get(url, accept).then(r => r.text())); return cache.get(url); }
+const { refusal, recordRefusal, parseRobots, allowed, UA } = require('./read-page.js'); // a site that refused us is left alone here too
+// robots.txt is followed too. Google's public .ics addresses are calendar subscriptions the library hands out, so they are not treated as crawling.
+const robots = new Map();
+async function mayRead(u) {
+  if (u.hostname === 'calendar.google.com') return true;
+  if (!robots.has(u.origin)) robots.set(u.origin, fetch(u.origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) }).then(r => r.ok ? r.text() : '').catch(() => '').then(parseRobots));
+  return allowed((await robots.get(u.origin)).rules, u.pathname + u.search);
+}
 async function get(url, accept) {
+  const u = new URL(url), host = u.hostname, stop = refusal(host);
+  if (stop) throw new Error('refused us ' + stop.date + ', left alone');
+  if (!await mayRead(u)) throw new Error('robots.txt asks us not to read it');
   const r = await fetch(url, { redirect: 'follow', headers: { 'user-agent': 'FreeAfternoonsEventScan/1.0 (family adventure planner)', accept: accept || '*/*' }, signal: AbortSignal.timeout(20000) });
+  if (r.status === 403 || r.status === 429) await recordRefusal(host, r.status === 403 ? '403 to scripts' : '429 too many requests');
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r;
 }
