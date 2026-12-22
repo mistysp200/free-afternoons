@@ -933,7 +933,7 @@
   "s": "both",
   "f": "sched verify",
   "pk": "Strafford. We've checked but nowhere official lists this information.",
-  "ed": "Strafford kids can play soccer, basketball, baseball, softball and flag football, run track or join the ski and snowboard program. Each sport has its own page with a sign-up link.",
+  "ed": "Strafford kids can play soccer, basketball, baseball, softball and flag football, run track or join the ski and snowboard program. Each sport has its own page on the group's website.",
   "tip": "Baseball is run jointly with the Barrington Youth Association, so look there for teams. Start from the youth page and pick a sport.",
   "xc": "sport",
   "web": "www.straffordrecsports.org/youth",
@@ -1202,7 +1202,7 @@
    "Lee",
    "Madbury"
   ],
-  "_note": "Soccer details are from the spring 2025 page. Tibbetts Field is named without a street address, so check the pin and the town. Cross country and basketball are known from page titles only."
+  "_note": "Soccer details are from the spring 2025 page. Tibbetts Field is named without a street address, so check the pin and the town. Cross country is known from a page title only. Other sports may be offered but were not read."
  },
  {
   "n": "Rochester Recreation & Arena (youth programs)",
@@ -1265,7 +1265,7 @@
   "f": "sched verify",
   "pk": "12 River Road, Rollinsford. We've checked but nowhere official lists this information.",
   "ed": "A volunteer club with recreational soccer for boys and girls ages 5 to 11. Older or keener players can try the travel program, which has U10, U12 and U14 teams.",
-  "tip": "Somersworth families use this club too, and the city lists it on its youth sports page.",
+  "tip": "The City of Somersworth lists this club on its youth sports page too. Sign-up is through the club website.",
   "ag": "ages 5 to 14",
   "xc": "sport",
   "web": "roso-soccer-club.sportngin.com/recreation",
@@ -1545,6 +1545,80 @@
    "Merrimack"
   ],
   "_note": "No street address is given for the MYA Building, so the pin needs a town field. The youngest soccer groups played at Reeds Ferry Elementary School in 2024, the season shown on the soccer page."
+ },
+ {
+  "n": "Hillsborough Parks and Recreation (youth programs)",
+  "t": "Hillsborough",
+  "ll": null,
+  "addr": "29 Preston Street, Hillsborough, NH 03244",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Swim lessons and Camp Manahan in summer. Other programs run year-round.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "29 Preston Street, Hillsborough (Grimes Field). We've checked but nowhere official lists this information.",
+  "ed": "The town runs Red Cross swim lessons and Camp Manahan in summer, a volleyball club team for middle schoolers and a drop-in teen center for grades 7 to 12. Grimes Field has the ball fields and a gaga pit.",
+  "tip": "For soccer, basketball, baseball, softball and cheer, look to the Hillsboro Youth Athletic Association, which the town page links to. Town programs are booked on its RecDesk site.",
+  "xc": "sport",
+  "web": "hillsboroughnh.org/parks-and-recreation",
+  "src": [
+   "https://hillsboroughnh.org/parks-and-recreation/",
+   "https://hillsboroughnh.org/wp-content/uploads/2026/02/131480-Town-of-Hillsborough_Annual-Report_PROOF.pdf",
+   "https://hillsboro.recdesk.com/Community/Home"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Hillsborough"
+  ],
+  "_note": "Program facts are from the 2025 annual report. HYAA sports come from its page titles only, because its site blocks the reader. Pin is Grimes Field, not the office."
+ },
+ {
+  "n": "New Durham Parks and Recreation (youth programs)",
+  "t": "New Durham",
+  "ll": null,
+  "addr": "4 Main Street, New Durham, NH 03855",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Swimming lessons in summer. Check the website for other seasons.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "4 Main Street, New Durham. We've checked but nowhere official lists this information.",
+  "ed": "The department looks after the ball fields and the town beach and organizes the town's athletic programs. In summer 2025 it offered two sessions of swimming lessons.",
+  "tip": "Staff are often out running programs, so email or call before you stop by the office. The Parks and Rec website carries the current list and sign-ups.",
+  "xc": "sport",
+  "web": "www.ndparksandrec.com",
+  "src": [
+   "https://newdurhamnh.gov/pages/departments",
+   "https://newdurhamnh.gov/news/swimming-lessons",
+   "https://www.ndparksandrec.com/"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "New Durham"
+  ],
+  "_note": "Thin: no youth team sport was confirmed on a current page. Pin is the town office."
  },
  {
   "n": "Pelham Parks & Recreation (youth programs)",

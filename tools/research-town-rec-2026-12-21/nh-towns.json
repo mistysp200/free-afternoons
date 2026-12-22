@@ -1175,8 +1175,7 @@
   "serves_src": "https://oryarec.org/",
   "sports": [
    "soccer",
-   "cross country",
-   "basketball"
+   "cross country"
   ],
   "url": "https://oryarec.org/",
   "url_what": "program list and sign-up",
@@ -1255,8 +1254,7 @@
   "serves_src": "https://oryarec.org/",
   "sports": [
    "soccer",
-   "cross country",
-   "basketball"
+   "cross country"
   ],
   "url": "https://oryarec.org/",
   "url_what": "program list and sign-up",
@@ -1302,23 +1300,27 @@
   "town": "New Durham",
   "county": "Strafford",
   "pop": 2795,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
-  "looked": [
-   "search: New Durham NH recreation youth sports registration",
-   "https://www.newdurhamnh.us/node/42 (found in search, not read, fetch limit)",
-   "https://www.newdurhamnh.us/recreation/links/new-durham-recreation-website (found in search, not read, fetch limit)"
+  "kind": "own",
+  "run_by": "New Durham Parks and Recreation Department",
+  "serves": [
+   "New Durham"
   ],
-  "note": "Not reached: page-reading limit."
+  "serves_src": null,
+  "sports": [
+   "swimming"
+  ],
+  "url": "https://www.ndparksandrec.com/",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.ndparksandrec.com/",
+   "https://newdurhamnh.gov/pages/departments",
+   "https://newdurhamnh.gov/news/swimming-lessons"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The town says the department organizes athletic programs and sends families to this site for the list. The copy read was old and showed no youth team sports, so check the live page. The 2025 town report lists T-ball, baseball, soccer, football, basketball and skiing for youth without saying who runs them. The town site has moved to newdurhamnh.gov."
  },
  {
   "site": "nh",
@@ -1407,7 +1409,7 @@
   "src": [
    "https://www.somersworthnh.gov/parks-recreation/pages/community-youth-sports-contacts"
   ],
-  "listing": "p607",
+  "listing": null,
   "others": [
    {
     "n": "ROSO Soccer Club",
@@ -1431,7 +1433,7 @@
    }
   ],
   "looked": [],
-  "note": "p607 is the Y branch in town, not one of these leagues. The city page is the best single link for team sports. blocked: www.rososoccerclub.org (robots)."
+  "note": "The Y branch in town is already listed as p607. No league listing was written. The city page is the best single link for team sports. blocked: www.rososoccerclub.org (robots)."
  },
  {
   "site": "nh",
@@ -1514,21 +1516,28 @@
   "town": "Antrim",
   "county": "Hillsborough",
   "pop": 2738,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Antrim Parks and Recreation",
+  "serves": [
+   "Antrim"
+  ],
   "serves_src": null,
   "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "url": "https://www.antrimnh.gov/pages/parks-and-recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.antrimnh.gov/pages/parks-and-recreation",
+   "https://www.antrimnh.gov/pages/departments"
+  ],
   "listing": null,
   "others": [],
   "looked": [
-   "search: Antrim NH recreation youth sports registration"
+   "search: Antrim NH recreation youth soccer basketball registration",
+   "https://www.antrimnh.org/parks-recreation (would not open)",
+   "https://townofbennington.com/recreation/"
   ],
-  "note": "Not reached: page-reading limit."
+  "note": "The page has a programs registration link, but the reader could not see where it goes and no youth sports are named, so no listing was written. Worth a look in a browser. Lead: Bennington Baseball, for ages 5 to 12, runs next door, and its page does not mention Antrim."
  },
  {
   "site": "nh",
@@ -1707,9 +1716,11 @@
   "url_what": "program list and sign-up",
   "link_ok": "linked",
   "src": [
-   "https://hillsboroughnh.org/parks-and-recreation/"
+   "https://hillsboroughnh.org/parks-and-recreation/",
+   "https://hillsboroughnh.org/wp-content/uploads/2026/02/131480-Town-of-Hillsborough_Annual-Report_PROOF.pdf",
+   "https://hillsboro.recdesk.com/Community/Home"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [
    {
     "n": "Hillsborough Parks and Recreation",
@@ -1718,7 +1729,7 @@
    }
   ],
   "looked": [],
-  "note": "The town's Parks and Recreation page links to HYAA and to its own sign-up site. blocked: www.hyaanh.org (robots), so no listing was written; its sports are known only from its page titles. The town sign-up site was not read because of the page-reading limit."
+  "note": "The town's Parks and Recreation page links to HYAA and to its own sign-up site. blocked: www.hyaanh.org (robots), so its sports are known only from its page titles. The new listing is for the town department, which runs swim lessons, a middle school volleyball club and Camp Manahan."
  },
  {
   "site": "nh",
