@@ -2,266 +2,864 @@
  {
   "site": "reddeer",
   "town": "Red Deer",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p664",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "City of Red Deer Recreation",
+  "serves": [
+   "Red Deer"
+  ],
+  "serves_src": null,
+  "sports": [
+   "badminton",
+   "ball hockey",
+   "basketball",
+   "climbing",
+   "golf",
+   "skating",
+   "volleyball",
+   "flag rugby",
+   "baseball",
+   "sledge hockey"
+  ],
+  "url": "https://looknbook.reddeer.ca/RedDeer/public/category/browse/SPORTS",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://looknbook.reddeer.ca/RedDeer/public/category/browse/SPORTS",
+   "https://looknbook.reddeer.ca/RedDeer/public/category/browse/YOUTHP",
+   "https://looknbook.reddeer.ca/RedDeer/public/category/browse/PROGRAMS"
+  ],
+  "listing": "p669",
+  "others": [
+   {
+    "n": "Red Deer Minor Hockey",
+    "url": "https://reddeerminorhockey.com/content/2026-2027-registration-fees",
+    "what": "hockey"
+   },
+   {
+    "n": "Red Deer Minor Baseball",
+    "url": "https://reddeerminorbaseball.com/content/T-Ball-and-Rally-Cap-Registration-Information",
+    "what": "baseball"
+   }
+  ],
+  "looked": [],
+  "note": "The City runs lessons and camps; volunteer associations run the team leagues. Ages are only printed for some sports on the list. The two leagues come from existing listings, not from a City page: the City pages read name no leagues and link no directory."
  },
  {
   "site": "reddeer",
   "town": "Sylvan Lake",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p673",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "Town of Sylvan Lake (NexSource Centre)",
+  "serves": [
+   "Sylvan Lake"
+  ],
+  "serves_src": null,
+  "sports": [
+   "swimming",
+   "skating"
+  ],
+  "url": "https://townofsylvanlake.perfectmind.com/24459/Clients/BookMe4?widgetId=ae20488b-2895-4c55-b456-c1d0606a966d",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.sylvanlake.ca/explore-sylvan",
+   "https://www.sylvanlake.ca/public-services/community-program-guide"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Sylvan Lake Minor Hockey Association",
+    "url": "https://sylvanlakeminorhockey.ca/registration",
+    "what": "hockey"
+   },
+   {
+    "n": "Sylvan Lake Blizzard Soccer Club",
+    "url": "https://sylvanlakesoccer.ca",
+    "what": "soccer"
+   }
+  ],
+  "looked": [],
+  "note": "Town programs are mainly swimming and skating. Team sports are run by volunteer associations. The town pages read do not list the clubs; the two in others are existing listings."
  },
  {
   "site": "reddeer",
   "town": "Lacombe",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p655",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the City of Lacombe",
+  "serves": [
+   "Lacombe"
+  ],
+  "serves_src": null,
+  "sports": [
+   "hockey",
+   "ringette",
+   "lacrosse",
+   "curling",
+   "figure skating",
+   "baseball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://lacombe.ca/210/Youth-Adult-Sports-Groups",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://lacombe.ca/210/Youth-Adult-Sports-Groups",
+   "https://lacombe.ca/181/PerfectMind"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Lacombe Minor Hockey",
+    "url": "http://lacombeminorhockey.com/",
+    "what": "hockey"
+   },
+   {
+    "n": "Lacombe Minor Soccer",
+    "url": "http://lacombesoccerclub.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Lacombe Minor Baseball",
+    "url": "http://www.lacombeminorbaseball.ca/",
+    "what": "baseball"
+   },
+   {
+    "n": "Lacombe Ringette Association",
+    "url": "http://www.lacomberingette.ca/",
+    "what": "ringette"
+   }
+  ],
+  "looked": [],
+  "note": "The City itself runs swimming lessons at the Kinsmen Aquatic Centre and a youth recreation hockey program (existing listing p655)."
  },
  {
   "site": "reddeer",
   "town": "Blackfalds",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p738",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "Town of Blackfalds (Abbey Centre)",
+  "serves": [
+   "Blackfalds"
+  ],
+  "serves_src": null,
+  "sports": [
+   "swimming"
+  ],
+  "url": "https://blackfalds.ca/programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://blackfalds.ca/programs",
+   "https://blackfaldsabbey.ca/camps",
+   "https://blackfalds.ca/p/community-directory"
+  ],
+  "listing": "p741",
+  "others": [
+   {
+    "n": "Blackfalds Minor Hockey Association",
+    "url": "https://blackfaldsminorhockey.ca",
+    "what": "hockey"
+   },
+   {
+    "n": "Blackfalds Skating Club",
+    "url": "https://www.blackfaldsskateclub.com",
+    "what": "skating"
+   }
+  ],
+  "looked": [],
+  "note": "The Town runs camps, swim lessons and youth programs. The town directory lists Minor Ball, Minor Hockey and Minor Soccer without websites."
  },
  {
   "site": "reddeer",
   "town": "Ponoka",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p687",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the Town of Ponoka",
+  "serves": [
+   "Ponoka"
+  ],
+  "serves_src": null,
+  "sports": [
+   "hockey",
+   "soccer",
+   "baseball",
+   "swimming",
+   "gymnastics",
+   "lacrosse",
+   "skating"
+  ],
+  "url": "https://ponoka.ca/p/community-links-and-contacts",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://ponoka.ca/p/community-links-and-contacts",
+   "https://www.ponoka.ca/p/recreation-programming"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Ponoka Minor Hockey Association",
+    "url": "http://www.ponokaminorhockey.ca/",
+    "what": "hockey"
+   },
+   {
+    "n": "Ponoka Minor Soccer Association",
+    "url": "http://www.ponokasoccer.ca/",
+    "what": "soccer"
+   },
+   {
+    "n": "Ponoka Minor Ball Association",
+    "url": "http://ponokaminorball.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Ponoka Gymnastics and Trampoline Club",
+    "url": "https://ponokagymnastics.uplifterinc.com/",
+    "what": "gymnastics"
+   }
+  ],
+  "looked": [],
+  "note": "The Town itself runs swimming lessons and drop-in times, with sign-up at ponoka.ca/p/recreation-programming."
  },
  {
   "site": "reddeer",
   "town": "Innisfail",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p737",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "Town of Innisfail Recreation",
+  "serves": [
+   "Innisfail"
+  ],
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "badminton",
+   "climbing",
+   "swimming"
+  ],
+  "url": "https://innisfail.ca/community-recreation-programs/sports-rec/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://innisfail.ca/community-recreation-programs/sports-rec/",
+   "https://innisfail.ca/youth-activities/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Innisfail Minor Hockey Association",
+    "url": "https://innisfailminorhockey.com",
+    "what": "hockey"
+   },
+   {
+    "n": "Innisfail Minor Ball",
+    "url": "https://innisfailminorball.com",
+    "what": "baseball and softball"
+   }
+  ],
+  "looked": [],
+  "note": "The Town runs drop-in sports and youth activities. Team sports are run by volunteer associations, which the town pages read do not name; the two in others are from the batch file and were not opened."
  },
  {
   "site": "reddeer",
   "town": "Olds",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p676",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the Town of Olds",
+  "serves": [
+   "Olds"
+  ],
+  "serves_src": null,
+  "sports": [
+   "hockey",
+   "soccer",
+   "baseball",
+   "softball",
+   "lacrosse",
+   "volleyball",
+   "gymnastics",
+   "figure skating",
+   "curling",
+   "martial arts"
+  ],
+  "url": "https://www.olds.ca/living-in-olds/community-connection-centre/youth-groups-and-programs/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.olds.ca/living-in-olds/community-connection-centre/youth-groups-and-programs/",
+   "https://www.olds.ca/recreation-culture-events/"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Olds Minor Hockey Association",
+    "url": "https://www.oldsminorhockey.com/",
+    "what": "hockey"
+   },
+   {
+    "n": "Olds Minor Soccer",
+    "url": "https://oldsminorsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Olds Minor Baseball",
+    "url": "https://oldsminorbaseball.teamsnapsites.com/",
+    "what": "baseball"
+   },
+   {
+    "n": "Olds Minor Lacrosse",
+    "url": "http://oldslacrosse.ca/",
+    "what": "lacrosse"
+   }
+  ],
+  "looked": [],
+  "note": "The Town runs swimming lessons at the Olds Aquatic Centre and summer camps for ages 5 to 9."
  },
  {
   "site": "reddeer",
   "town": "Penhold",
+  "county": null,
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
+  "others": [],
+  "looked": [
+   "search: Penhold Alberta recreation youth sports"
+  ],
   "note": "Not looked at yet."
  },
  {
   "site": "reddeer",
   "town": "Rocky Mountain House",
+  "county": null,
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
+  "others": [],
+  "looked": [
+   "search: Rocky Mountain House Alberta recreation youth sports"
+  ],
   "note": "Not looked at yet."
  },
  {
   "site": "reddeer",
   "town": "Stettler",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p674",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the Town of Stettler",
+  "serves": [
+   "Stettler"
+  ],
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "hockey",
+   "lacrosse",
+   "soccer",
+   "badminton",
+   "gymnastics",
+   "figure skating",
+   "swimming",
+   "curling"
+  ],
+  "url": "https://www.stettler.net/play/sports-groups",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.stettler.net/play/sports-groups"
+  ],
+  "listing": null,
+  "others": [
+   {
+    "n": "Stettler Minor Hockey Association",
+    "url": "http://www.stettlerminorhockey.com/",
+    "what": "hockey"
+   },
+   {
+    "n": "Stettler Minor Soccer",
+    "url": "https://stettlerminorsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Stettler Minor Ball",
+    "url": "http://www.stettlerminorball.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Stettler Minor Lacrosse",
+    "url": "http://www.stettlerlacrosse.com/",
+    "what": "lacrosse"
+   }
+  ],
+  "looked": [],
+  "note": "The town page links every club. Minor hockey already has a listing (p674)."
  },
  {
   "site": "reddeer",
   "town": "Camrose",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p661",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "City of Camrose Community Services",
+  "serves": [
+   "Camrose"
+  ],
+  "serves_src": null,
+  "sports": [
+   "swimming",
+   "ball hockey",
+   "inline hockey",
+   "shinny",
+   "skating",
+   "lifesaving sport"
+  ],
+  "url": "https://www.camrose.ca/en/recreation-and-leisure/programs-and-courses.aspx",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.camrose.ca/en/recreation-and-leisure/programs-and-courses.aspx",
+   "https://camrosefcss.ca/resources/clubs-and-organizations/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Camrose Minor Hockey Association",
+    "url": "https://camrosehockey.com/content/registrations",
+    "what": "hockey"
+   },
+   {
+    "n": "Camrose and District Soccer Association",
+    "url": "https://camrosesoccer.com",
+    "what": "soccer"
+   },
+   {
+    "n": "Academy of Gymnastics",
+    "url": "https://www.academyofgymnastics.ca/",
+    "what": "gymnastics"
+   }
+  ],
+  "looked": [],
+  "note": "Volunteer associations run the team leagues. The city page sends families to a clubs directory at camrosefcss.ca. New online accounts are paused; new families fill in a request form first."
  },
  {
   "site": "reddeer",
   "town": "Wetaskiwin",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": "p675",
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "City of Wetaskiwin Recreation (Manluk Centre)",
+  "serves": [
+   "Wetaskiwin"
+  ],
+  "serves_src": null,
+  "sports": [
+   "swimming",
+   "pickleball"
+  ],
+  "url": "https://www.wetaskiwin.ca/recreation-community/manluk-centre-wetaskiwin-regional-aquatics-fitness/programs/dryland-programs/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.wetaskiwin.ca/recreation-community/manluk-centre-wetaskiwin-regional-aquatics-fitness/programs/dryland-programs/",
+   "https://www.county.wetaskiwin.ab.ca/762/Children-Youth-Programs"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Wetaskiwin Minor Hockey Association",
+    "url": "https://www.wetaskiwinminorhockey.com/registration-2",
+    "what": "hockey"
+   }
+  ],
+  "looked": [],
+  "note": "Volunteer clubs run team sports. The City holds a Parade of Programs each March and September where clubs take sign-ups in person. The pages read list no clubs."
  },
  {
   "site": "reddeer",
   "town": "Sundre",
+  "county": null,
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
-  "listing": "p740",
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
+  "listing": null,
+  "others": [],
+  "looked": [
+   "search: Sundre Alberta recreation youth sports"
+  ],
   "note": "Not looked at yet."
  },
  {
   "site": "reddeer",
   "town": "Didsbury",
+  "county": null,
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
-  "listing": "p683",
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
+  "listing": null,
+  "others": [],
+  "looked": [
+   "search: Didsbury Alberta recreation youth sports"
+  ],
   "note": "Not looked at yet."
  },
  {
   "site": "reddeer",
   "town": "Carstairs",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the Town of Carstairs",
+  "serves": [
+   "Carstairs"
+  ],
+  "serves_src": null,
+  "sports": [
+   "baseball",
+   "hockey",
+   "soccer",
+   "football",
+   "gymnastics",
+   "lacrosse"
+  ],
+  "url": "https://carstairs.ca/p/clubs-charities-organizations",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://carstairs.ca/p/clubs-charities-organizations"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Carstairs Minor Hockey",
+    "url": "http://carstairsminorhockey.ca/",
+    "what": "hockey"
+   },
+   {
+    "n": "Carstairs Minor Soccer",
+    "url": "http://carstairssoccer.ca/",
+    "what": "soccer"
+   },
+   {
+    "n": "Carstairs Minor Baseball",
+    "url": "http://www.carstairsminorbaseball.ca/",
+    "what": "baseball"
+   },
+   {
+    "n": "Mountain View Football Association",
+    "url": "http://www.mountainviewfootballassoc.ca",
+    "what": "football"
+   }
+  ],
+  "looked": [],
+  "note": "The page also links Chargers Lacrosse (didsburylacrosse.ca) and a gymnastics club."
  },
  {
   "site": "reddeer",
   "town": "Three Hills",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the Town of Three Hills",
+  "serves": [
+   "Three Hills"
+  ],
+  "serves_src": null,
+  "sports": [
+   "hockey",
+   "lacrosse",
+   "baseball",
+   "soccer",
+   "gymnastics",
+   "figure skating"
+  ],
+  "url": "https://threehills.ca/p/recreation-social-clubs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://threehills.ca/p/recreation-social-clubs"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Kneehill Minor Hockey",
+    "url": "http://www.kneehillminorhockey.ca/",
+    "what": "hockey"
+   },
+   {
+    "n": "Three Hills Soccer Association",
+    "url": "http://threehillssoccer.ca/",
+    "what": "soccer"
+   },
+   {
+    "n": "Kneehill Lacrosse Association",
+    "url": "http://www.kneehilllacrosse.com/",
+    "what": "lacrosse"
+   },
+   {
+    "n": "Three Hills Figure Skating Club",
+    "url": "https://threehillsfigureskatingclub.com/",
+    "what": "figure skating"
+   }
+  ],
+  "looked": [],
+  "note": "Three Hills Minor Ball and the gymnastics club are listed with Facebook pages only."
  },
  {
   "site": "reddeer",
   "town": "Drumheller",
+  "county": null,
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
+  "others": [],
+  "looked": [
+   "search: Drumheller Alberta recreation youth sports"
+  ],
   "note": "Not looked at yet."
  },
  {
   "site": "reddeer",
   "town": "Rimbey",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the Town of Rimbey",
+  "serves": [
+   "Rimbey"
+  ],
+  "serves_src": null,
+  "sports": [
+   "hockey",
+   "soccer",
+   "baseball",
+   "gymnastics"
+  ],
+  "url": "https://www.rimbey.com/living-in-rimbey/clubs-a-services/children-a-teens",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.rimbey.com/living-in-rimbey/clubs-a-services/children-a-teens"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Rimbey Gymnastics Club",
+    "url": "https://rimbeygymclub.uplifterinc.com/",
+    "what": "gymnastics"
+   }
+  ],
+  "looked": [],
+  "note": "The town page lists minor hockey (ages 5 to 18), minor soccer (ages 4 to 18), Bluffton/Rimbey minor ball and gymnastics, with contacts but no websites. The gymnastics address came from a search and was not opened. BGC Wolf Creek is listed with a Sportsball program for ages 6 to 12."
  },
  {
   "site": "reddeer",
   "town": "Crossfield",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "county": null,
+  "kind": "league",
+  "run_by": "Local volunteer clubs, listed by the Town of Crossfield",
+  "serves": [
+   "Crossfield"
+  ],
+  "serves_src": null,
+  "sports": [
+   "hockey",
+   "baseball",
+   "soccer",
+   "figure skating",
+   "tae kwon do"
+  ],
+  "url": "https://www.crossfieldalberta.civikit.com/living-crossfield/community-life/sports-recreation-programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.crossfieldalberta.civikit.com/living-crossfield/community-life/sports-recreation-programs"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Crossfield Minor Hockey",
+    "url": "https://crossfieldminorhockeyassociation.teamsnapsites.com/",
+    "what": "hockey"
+   },
+   {
+    "n": "Crossfield Minor Soccer Association",
+    "url": "https://crossfieldminorsoccer.ca/",
+    "what": "soccer"
+   },
+   {
+    "n": "Crossfield Minor Baseball",
+    "url": "http://www.crossfieldminorbaseball.com/",
+    "what": "baseball"
+   },
+   {
+    "n": "Crossfield Figure Skating Club",
+    "url": "https://crossfieldskatingclub.uplifterinc.com/",
+    "what": "skating"
+   }
+  ],
+  "looked": [],
+  "note": "The Town also runs Crossfield Escapes youth programs for ages 10 and up, with online sign-up linked from the same page."
  },
  {
   "site": "reddeer",
   "town": "Airdrie",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "City of Airdrie (Genesis Place)",
+  "serves": [
+   "Airdrie"
+  ],
+  "serves_src": null,
+  "sports": [
+   "swimming",
+   "skating",
+   "gymnastics",
+   "soccer",
+   "dodgeball",
+   "volleyball",
+   "strength training"
+  ],
+  "url": "https://www.airdrie.ca/index.cfm?serviceID=2165",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.airdrie.ca/index.cfm?serviceID=2165"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Rocky View County residents get the same early sign-up as Airdrie residents. The page names no team leagues beyond its skating and gymnastics partners."
  },
  {
   "site": "reddeer",
   "town": "Cochrane",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "SLS Centre (Spray Lake Sawmills Recreation Park Society)",
+  "serves": [
+   "Cochrane"
+  ],
+  "serves_src": null,
+  "sports": [
+   "multi-sport",
+   "volleyball",
+   "basketball",
+   "climbing",
+   "archery tag",
+   "karate",
+   "kickboxing"
+  ],
+  "url": "https://www.slscentre.com/programs/registered-programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.slscentre.com/programs/registered-programs"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The centre is run by a non-profit society, not a town department."
  },
  {
   "site": "reddeer",
   "town": "Leduc",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "City of Leduc (Leduc Recreation Centre)",
+  "serves": [
+   "Leduc"
+  ],
+  "serves_src": null,
+  "sports": [
+   "Sportball multi-sport"
+  ],
+  "url": "https://live.leduc.ca/leduc/public/category/browse/RECSCHOOLAGED",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://live.leduc.ca/leduc/public/category/browse/RECSCHOOLAGED"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "reddeer",
   "town": "Beaumont",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "county": null,
+  "kind": "own",
+  "run_by": "City of Beaumont Recreation",
+  "serves": [
+   "Beaumont"
+  ],
+  "serves_src": null,
+  "sports": [
+   "drop-in sports"
+  ],
+  "url": "https://www.beaumont.ab.ca/recreation-activities/recreational-programs/",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.beaumont.ab.ca/recreation-activities/recreational-programs/"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "reddeer",
   "town": "Devon",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "county": null,
+  "kind": "own",
+  "run_by": "Town of Devon",
+  "serves": [
+   "Devon"
+  ],
+  "serves_src": null,
   "sports": [],
-  "url": null,
+  "url": "https://www.devon.ca/programguide",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.devon.ca/programguide"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "reddeer",
