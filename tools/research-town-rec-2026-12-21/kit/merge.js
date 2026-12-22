@@ -1,15 +1,16 @@
-const fs=require('fs');const {load}=require('./load.js');const rd=f=>{try{return JSON.parse(fs.readFileSync(f))}catch(e){if(fs.existsSync(f))console.log('BAD',f,e.message);return[]}};
+const fs=require('fs');const {load}=require('./load.js');const rd=f=>{try{return JSON.parse(fs.readFileSync(f))}catch(e){if(fs.existsSync(f)){console.log('BAD',f,e.message);process.exit(3)}return[]}};
 const O='/home/claude/free-afternoons/tools/research-town-rec-2026-12-21/';fs.mkdirSync(O,{recursive:true});
 const plan={me:{batch:[1,2,3,4,5,6].map(i=>`me-${i}`),res:[1,2,3,4,5,6].map(i=>`me-${i}`).concat('me-g1','me-g2')},
- nh:{batch:[1,2,3,4].map(i=>`nh-${i}`),res:['nh-1','nh-2','nh-3','nh-4','nh-r1','nh-r2','nh-r3','nh-r4']},
- nnj:{batch:['nj-morris-1','nj-passaic-sussex-1','nj-bergen-1','nj-bergen-2','nj-essex-hudson-1','nj-union-west-1','nj-south-1'],res:['nj-morris-1','nj-passaic-sussex-1']},
- reddeer:{batch:['ab-1','ab-2'],res:['ab-1','ab-2']}};
+ nh:{batch:[1,2,3,4].map(i=>`nh-${i}`),res:['nh-1','nh-2','nh-3','nh-4','nh-r1','nh-r2','nh-r3','nh-r4','x-nh-1','x-nh-2','x-nh-3','x-nh-4']},
+ nnj:{batch:['nj-morris-1','nj-passaic-sussex-1','nj-bergen-1','nj-bergen-2','nj-essex-hudson-1','nj-union-west-1','nj-south-1'],res:['nj-morris-1','nj-passaic-sussex-1','x-morris-1','x-morris-2','x-bergen-1','x-bergen-2','x-bergen-3','x-esshud-1','x-esshud-2','x-uwh-1','x-uwh-2','x-south-1','x-south-2']},
+ reddeer:{batch:['ab-1','ab-2'],res:['ab-1','ab-2','x-ab-1']}};
 const S={};
 for(const s in plan){const all=plan[s].batch.flatMap(b=>rd(`in/${b}.json`));const cty=x=>s==='nnj'?(x.county||'').replace(/ County$/,''):'';const key=x=>x.town+'|'+cty(x);
  const M=new Map();for(const f of plan[s].res)for(const r of rd(`out/${f}-towns.json`)){const unread=/NOT REACHED|NOT FINISHED/.test(r.note||'')||r.kind==='notreached';const row={...r};if(unread)row.kind='notreached';const k=key(r),old=M.get(k);if(old&&old.kind!=='notreached'&&unread)continue;M.set(k,row)}
  const rows=all.map(b=>{const r=M.get(key(b));M.delete(key(b));return{site:s,town:b.town,county:b.county||undefined,town_page:b.town_page||undefined,pop:b.pop||undefined,...(r||{kind:'notreached',run_by:null,serves:[],sports:[],url:null,listing:(b.have[0]||{}).id||null,note:b.lead?'Lead: '+b.lead:'Not looked at yet.'}),site:s}});
  for(const r of M.values()){rows.push({...r,site:s});console.log(s,'extra row',r.town)}
  const news=new Map();for(const f of plan[s].res)for(const n of rd(`out/${f}-new.json`))news.set(n.n+'|'+n.t,n);
+ const LP=load(s==='me'?'':s).P;for(const [k,n] of [...news])if(LP.some(p=>p.n===n.n&&p.t===n.t&&!p.gone)){news.delete(k);const i=LP.findIndex(p=>p.n===n.n&&p.t===n.t);rows.forEach(r=>{if(r.listing==='new'&&r.town===n.t)r.listing='p'+i});console.log('  already listed',n.n)}
  const links=new Map();for(const f of plan[s].res)for(const l of rd(`out/${f}-links.json`)){const o=links.get(l.id);if(!o||l.opens!=null||l.better)links.set(l.id,{...(o||{}),...l})}
  fs.writeFileSync(O+`${s}-towns.json`,JSON.stringify(rows,null,1));fs.writeFileSync(O+`${s}-new-listings.json`,JSON.stringify([...news.values()],null,1));fs.writeFileSync(O+`${s}-links.json`,JSON.stringify([...links.values()],null,1));
  const c={};rows.forEach(r=>c[r.kind]=(c[r.kind]||0)+1);S[s]={towns:rows.length,...c,new:news.size,links:links.size,better:[...links.values()].filter(l=>l.better).length};
@@ -17,4 +18,4 @@ for(const s in plan){const all=plan[s].batch.flatMap(b=>rd(`in/${b}.json`));cons
  // checks
  const {P,T}=load(s==='me'?'':s);const TT=new Set(T.map(t=>t[0]));const N=new Set(P.map(p=>p.n));for(const n of news.values()){const e=[];if(!TT.has(n.t))e.push('town '+n.t);if(N.has(n.n))e.push('dupe');if(!n.addr)e.push('noaddr');if(!n.pk)e.push('nopk');for(const k of['ed','tip','ct','hs','pk'])if(/!|—|outing|unclear|unconfirmed/i.test(n[k]||''))e.push(k+' wording');if(n.ll)e.push('ll set');if(e.length)console.log('  chk',n.n,'|',e.join('; '))}
 }
-const txt=fs.readdirSync(O).map(f=>[f,fs.readFileSync(O+f,'utf8')]);for(const [f,t] of txt){const m=t.match(/[\w.+-]+@[\w-]+\.\w+|\(?\b[2-9]\d{2}\)?[ .-]\d{3}[.-]\d{4}\b/g);if(m)console.log('PII',f,[...new Set(m)].join(' '))}
+const txt=fs.readdirSync(O).filter(f=>f.endsWith('.json')).map(f=>[f,fs.readFileSync(O+f,'utf8')]);for(const [f,t] of txt){const m=t.match(/[\w.+-]+@[\w-]+\.\w+|\(?\b[2-9]\d{2}\)?[ .-]\d{3}[.-]\d{4}\b/g);if(m)console.log('PII',f,[...new Set(m)].join(' '))}

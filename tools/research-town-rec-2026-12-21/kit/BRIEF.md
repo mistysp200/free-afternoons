@@ -68,9 +68,12 @@ Save after every 6–8 towns. At the end validate all three with `node -e "for(c
 Final reply, under 120 words: counts by kind, new listings, links changed, towns not found, towns not reached, anything odd.
 
 ## Addendum (read this too): page-read limit and thrift
-- WebFetch is capped at about 400 reads per clock hour for ALL helpers together, and resets on the hour (:00 UTC). When a read is refused for the limit: save, then wait in Bash with `sleep` (at most 590 seconds per call, repeat) until 1–4 minutes past the next hour, then go on. You may wait through up to 3 resets. While waiting, do searches for the towns ahead so the reads are ready.
+- WebFetch allows about 400 reads an hour for ALL helpers together, refilling steadily (roughly one every 9 seconds). When a read is refused for the limit: save, `sleep 120` in Bash, and try again; repeat as often as needed, with searches for the towns ahead in between. Only stop early if reads stay refused for over an hour.
 - Aim for ONE good read per town, two at most. Skip a second read when the first names the sports and the way to sign up. Do not open an existing listing's page only to see whether it opens unless it is the town's main provider.
 - A batch row may carry `first_pass` or `lead`: start there.
 - Regional pages that name many towns (a Y's service area, a league's boundary list, a joint department) are worth a read: one page can settle several towns.
 - `town` names repeat in different counties in New Jersey; put `"county"` in every Output 1 row, and in `_note` of a new listing.
 - Write every town's row. A row you truly couldn't get to: kind "notreached" (not "notfound"), with leads in `looked`.
+
+- If a site's server blocks the reader (403, robots, challenge page), put "blocked: <host>" in the row's note.
+- Save after every 4 towns: the run can be cut off at any moment.
