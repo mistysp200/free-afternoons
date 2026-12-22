@@ -2646,22 +2646,28 @@
   "site": "nnj",
   "town": "Franklin",
   "county": "Sussex",
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Wallkill Valley youth leagues",
+  "serves": [
+   "Franklin",
+   "Hamburg",
+   "Hardyston"
+  ],
+  "serves_src": "https://wvrecsoccer.org",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://wvrecsoccer.org",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
   "src": [
-   "https://franklinborough.org/index.php/community/recreation/recreation-committee",
-   "https://franklinborough.org/index.php/community/whats-going-on-around-town",
-   "https://www.franklinborough.org/images/2025/Recreation/7-18_Minutes.pdf"
+   "https://wvrecsoccer.org",
+   "https://hamburgnj.org/community-information/local-sports/",
+   "https://franklinborough.org/index.php/community/recreation/recreation-committee"
   ],
   "listing": null,
   "others": [],
-  "note": "Strong lead: the Wallkill Valley leagues. Borough recreation minutes approve Franklin fields for Wallkill Valley Little League (2024 and again in August 2026) and Wallkill Valley Girls Softball (2024), but no official page read says in words that they serve Franklin. A 2022 local news story says the little league serves Hardyston, Hamburg, Ogdensburg and Franklin. Hamburg's Local Sports page lists contacts for all six leagues: https://hamburgnj.org/community-information/local-sports/",
+  "note": "Settled for soccer: Wallkill Valley Recreation Soccer says it serves Hardyston, Hamburg, Franklin and surrounding areas, ages 3 to U15. Hamburg's Local Sports page also lists Wallkill Valley leagues for baseball, softball, football and cheer, basketball and wrestling by email only; no page read names Franklin for those. Borough minutes approve Franklin fields for the little league (August 2026) and the girls softball league (2024). A soccer listing may already exist from the Hamburg and Hardyston batch; none written here because the page shows no year, fee or field address.",
   "looked": [
    "https://franklinborough.org/index.php/community/recreation/recreation-committee",
    "https://franklinborough.org/index.php/community/whats-going-on-around-town",
@@ -7243,37 +7249,109 @@
   "site": "nnj",
   "town": "Allamuchy",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "kind": "own",
+  "run_by": "Allamuchy Recreation Commission",
+  "serves": [
+   "Allamuchy"
+  ],
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://allamuchynj.org/recreationcommission",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://allamuchynj.org/recreationcommission",
+   "https://www.allamuchyrecreation.com/",
+   "https://independencenj.recdesk.com/Community"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Colonial Little League",
+    "url": "https://www.coloniallittleleague.org/",
+    "what": "baseball, ages 5 to 14"
+   },
+   {
+    "n": "Tiger Junior Lacrosse Club",
+    "url": "https://www.tigerjrlax.com/",
+    "what": "lacrosse, pre-K to grade 8"
+   },
+   {
+    "n": "Tiger Football Club",
+    "url": "https://www.tigerfootballclub.com/",
+    "what": "football"
+   },
+   {
+    "n": "Tiger Cheer Association",
+    "url": "https://www.tigercheerassociation.com/",
+    "what": "cheer"
+   }
+  ],
+  "looked": [],
+  "note": "Commission page says it offers programs 'for our school children and adults' and lists basketball and soccer among commissioners' areas, but no seasons or ages. It links allamuchyrecreation.com, a new site still being built; switch the link there once registration is up. Independence Recreation's page names the Tiger clubs and Colonial Little League as serving Allamuchy. No listing written: too thin."
  },
  {
   "site": "nnj",
   "town": "Belvidere",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "league",
+  "run_by": "Belvidere Youth Athletic Association",
+  "serves": [
+   "Belvidere"
+  ],
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "softball"
+  ],
+  "url": "https://clubs.bluesombrero.com/belvidereyaa",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://clubs.bluesombrero.com/belvidereyaa",
+   "https://www.belviderenj.net/recreation/page/youth-wrestling-youth-athletic-assn"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Belvidere Youth Wrestling",
+    "url": "https://belviderebraveswrestling.com/",
+    "what": "wrestling"
+   }
+  ],
+  "looked": [],
+  "note": "The town's Recreation Committee page sends families to this association and to the wrestling club."
  },
  {
   "site": "nnj",
   "town": "Blairstown",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "league",
+  "run_by": "North Warren Little League",
+  "serves": [
+   "Blairstown",
+   "Hardwick",
+   "Frelinghuysen",
+   "Knowlton"
+  ],
+  "serves_src": "https://tshq.bluesombrero.com/nwarrenllnj",
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://tshq.bluesombrero.com/nwarrenllnj",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://tshq.bluesombrero.com/nwarrenllnj"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "No page of a Blairstown recreation department with youth sports turned up in search. The league's page names its four towns. Two softball sites and a soccer club may exist but were not confirmed current."
  },
  {
   "site": "nnj",
@@ -7282,58 +7360,156 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
-  "listing": "p762",
-  "note": "Not looked at yet."
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
+  "listing": null,
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
   "town": "Independence",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Independence Township Recreation",
+  "serves": [
+   "Independence",
+   "Liberty"
+  ],
+  "serves_src": "https://independencenj.recdesk.com/Community",
+  "sports": [
+   "basketball",
+   "soccer",
+   "softball",
+   "field hockey"
+  ],
+  "url": "https://independencenj.recdesk.com/Community",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://independencenj.recdesk.com/Community"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Colonial Little League",
+    "url": "https://www.coloniallittleleague.org/",
+    "what": "baseball, ages 5 to 14"
+   },
+   {
+    "n": "Tiger Junior Lacrosse Club",
+    "url": "https://www.tigerjrlax.com/",
+    "what": "lacrosse, pre-K to grade 8"
+   },
+   {
+    "n": "Tiger Football Club",
+    "url": "https://www.tigerfootballclub.com/",
+    "what": "football"
+   },
+   {
+    "n": "Tiger Cheer Association",
+    "url": "https://www.tigercheerassociation.com/",
+    "what": "cheer"
+   }
+  ],
+  "looked": [],
+  "note": "Liberty children: soccer from grade 3 and softball are with Independence; pre-K to grade 2 soccer is with Liberty Recreation."
  },
  {
   "site": "nnj",
   "town": "Knowlton",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "league",
+  "run_by": "Knowlton Athletic Association",
+  "serves": [
+   "Knowlton"
+  ],
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "basketball",
+   "softball"
+  ],
+  "url": "https://knowlton-nj.com/recreation/knowlton-athletic-association/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://knowlton-nj.com/recreation/knowlton-athletic-association/"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "North Warren Little League",
+    "url": "https://tshq.bluesombrero.com/nwarrenllnj",
+    "what": "baseball for Blairstown, Hardwick, Frelinghuysen and Knowlton"
+   }
+  ],
+  "looked": [],
+  "note": "Volunteer nonprofit on the township site. No online sign-up; it says registrations are advertised in the elementary school newsletter."
  },
  {
   "site": "nnj",
   "town": "Mansfield",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Mansfield Township Recreation Committee",
+  "serves": [
+   "Mansfield"
+  ],
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "cheerleading",
+   "field hockey",
+   "football",
+   "soccer",
+   "softball",
+   "tennis",
+   "golf"
+  ],
+  "url": "https://mansfieldtownship-nj.gov/index.php/recreation/sports",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://mansfieldtownship-nj.gov/index.php/recreation/sports"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Online sign-up is at twpmansfield.recdesk.com, linked from this page. Not the Mansfield in Burlington County."
  },
  {
   "site": "nnj",
   "town": "Washington",
   "county": "Warren",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "league",
+  "run_by": "Washington Borough Youth Association Warren County",
+  "serves": [
+   "Washington"
+  ],
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "softball"
+  ],
+  "url": "https://clubs.bluesombrero.com/wbyawc",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://washingtonboro-nj.gov/168/Recreation",
+   "https://washingtonboro-nj.gov/297/WBYA",
+   "https://clubs.bluesombrero.com/wbyawc"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Washington Borough. The borough says its recreation sports are now run by this association. No page read says whether Washington Township (Warren) children may join."
  },
  {
   "site": "nnj",
@@ -7342,10 +7518,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7354,10 +7536,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7366,10 +7554,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7378,46 +7572,133 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
   "town": "Elizabeth",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Elizabeth Department of Recreation",
+  "serves": [
+   "Elizabeth"
+  ],
+  "serves_src": null,
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://elizabethnj.org/648/Basketball",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://elizabethnj.org/648/Basketball",
+   "https://www.elizabethnj.org/628/Recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Elmora Youth Little League",
+    "url": "https://www.elmorayouth.com/",
+    "what": "baseball"
+   },
+   {
+    "n": "Elizabeth Youth Soccer",
+    "url": "http://www.elizabethsoccer.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Merlin Soccer Club",
+    "url": "https://merlinsoccerclub.com/",
+    "what": "soccer"
+   },
+   {
+    "n": "Boys & Girls Club of Union County, Elizabeth Branch",
+    "url": "https://www.bgcuc.org/",
+    "what": "kids' club programs"
+   }
+  ],
+  "looked": [],
+  "note": "The city runs basketball itself; the same page lists the soccer and baseball clubs. The city's online catalog is secure.rec1.com/NJ/elizabeth-nj/catalog, but the main leagues sign up in person."
  },
  {
   "site": "nnj",
   "town": "Fanwood",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "kind": "league",
+  "run_by": "Scotch Plains-Fanwood youth leagues",
+  "serves": [
+   "Fanwood",
+   "Scotch Plains"
+  ],
+  "serves_src": "https://www.scotchplainsnj.gov/index.php/allied-association",
+  "sports": [
+   "baseball",
+   "soccer",
+   "flag rugby"
+  ],
+  "url": "https://www.scotchplainsnj.gov/index.php/allied-association",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.scotchplainsnj.gov/index.php/allied-association",
+   "https://fanwoodnj.org/departments/recreation/"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Scotch Plains-Fanwood Baseball League",
+    "url": "https://www.spfpalbaseball.org",
+    "what": "baseball, ages 5 to 18"
+   },
+   {
+    "n": "Scotch Plains-Fanwood Soccer Association",
+    "url": "http://www.spfsoccer.com/",
+    "what": "soccer, ages 4 to 17"
+   },
+   {
+    "n": "Scotch Plains-Fanwood Raider Flag Rugby",
+    "url": "https://www.mudturtlerfc.com/clubs/youth-flag/scotchplains/",
+    "what": "flag rugby"
+   }
+  ],
+  "looked": [],
+  "note": "Fanwood Recreation itself runs after-school and summer camp programs, not team sports, by its own page. The Scotch Plains page lists the shared leagues in words. Fanwood's page links the baseball league at an older address, spfbaseballleague.org."
  },
  {
   "site": "nnj",
   "town": "Garwood",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Garwood Recreation",
+  "serves": [
+   "Garwood"
+  ],
+  "serves_src": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "cheer",
+   "multi-sports"
+  ],
+  "url": "https://garwoodnj.myrec.com/info/activities/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://garwoodnj.myrec.com/info/activities/"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7426,10 +7707,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7438,22 +7725,41 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
   "town": "Linden",
   "county": "Union",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "City of Linden Parks & Recreation",
+  "serves": [
+   "Linden"
+  ],
+  "serves_src": null,
+  "sports": [
+   "soccer",
+   "self-defense"
+  ],
+  "url": "https://linden-nj.gov/category/parks-recreation/",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://linden-nj.gov/category/parks-recreation/"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "The page is the department's running list of programs, newest first, each with its own sign-up link. Baseball has been run by the Linden Police Athletic League per an older city post."
  },
  {
   "site": "nnj",
@@ -7462,10 +7768,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7474,10 +7788,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7486,10 +7808,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7498,10 +7828,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7510,10 +7848,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7522,10 +7868,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7534,10 +7888,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7546,10 +7908,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7558,10 +7928,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
-  "listing": "p719",
-  "note": "Not looked at yet."
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
+  "listing": null,
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7570,10 +7948,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7582,10 +7968,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
-  "listing": "p752",
-  "note": "Not looked at yet."
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
+  "listing": null,
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7594,10 +7988,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7606,10 +8008,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7618,10 +8028,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7630,10 +8048,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7642,10 +8068,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7654,10 +8088,18 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
@@ -7666,46 +8108,174 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [
+   "searches done, pages not yet read"
+  ],
+  "note": ""
  },
  {
   "site": "nnj",
   "town": "Bedminster",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Bedminster Township Recreation Department",
+  "serves": [
+   "Bedminster"
+  ],
+  "serves_src": "https://www.bedminsternj.gov/services/recreation_department/local_sports_organizations",
+  "sports": [
+   "basketball",
+   "baseball",
+   "softball",
+   "soccer",
+   "football",
+   "cheerleading",
+   "lacrosse",
+   "track"
+  ],
+  "url": "https://www.bedminsternj.gov/services/recreation_department/current_recreation_program_offerings",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.bedminsternj.gov/services/recreation_department/current_recreation_program_offerings",
+   "https://www.bedminsternj.gov/services/recreation_department/local_sports_organizations"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Somerset Hills Little League",
+    "url": "http://somersethillslittleleague.org/",
+    "what": "baseball and softball, ages 4 to 14"
+   },
+   {
+    "n": "FC Berna",
+    "url": "http://www.fcberna.com/",
+    "what": "recreational and travel soccer, ages 4 to 18"
+   },
+   {
+    "n": "Somerset Hills Mountaineers",
+    "url": "http://somersethillsfootball.com/",
+    "what": "football and cheerleading"
+   },
+   {
+    "n": "Somerset Hills Lacrosse Club",
+    "url": "http://somersethillslax.com/",
+    "what": "lacrosse, kindergarten to grade 8"
+   }
+  ],
+  "looked": [],
+  "note": "The town runs basketball itself and sends families to area leagues for the rest. The program list loads by script, so the reader saw the sign-up steps but not the individual programs. The town's page still names the ball league Somerset Hills Little League; Bernardsville links it as Somerset Hills Ball Club (shballclub.org)."
  },
  {
   "site": "nnj",
   "town": "Bernards",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "kind": "league",
+  "run_by": "Ridge Youth Sports, Ridge Baseball Club, FC Berna and other nonprofit leagues",
+  "serves": [
+   "Bernards"
+  ],
+  "serves_src": "https://bernards.org/recreation-page-list/256-area-sports-leagues-and-community-contacts",
+  "sports": [
+   "soccer",
+   "baseball",
+   "softball",
+   "basketball",
+   "football",
+   "flag football",
+   "cheerleading",
+   "lacrosse",
+   "ice hockey",
+   "speedskating"
+  ],
+  "url": "https://bernards.org/recreation-page-list/256-area-sports-leagues-and-community-contacts",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://bernards.org/recreation-page-list/256-area-sports-leagues-and-community-contacts",
+   "https://bernards.org/departments/recreation"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Ridge Youth Sports",
+    "url": "http://www.ridgeyouthsports.com",
+    "what": "flag and tackle football, cheerleading, lacrosse, travel basketball, softball"
+   },
+   {
+    "n": "FC Berna Soccer",
+    "url": "https://www.fcberna.com/",
+    "what": "recreational and travel soccer"
+   },
+   {
+    "n": "Ridge Baseball Club",
+    "url": "http://www.ridgebaseballclub.com",
+    "what": "baseball, ages 5 to 18"
+   },
+   {
+    "n": "Junior Red Devils Flag Football",
+    "url": "https://www.jrrdfootball.com",
+    "what": "flag football, grades 2 to 12"
+   }
+  ],
+  "looked": [],
+  "note": "The township recreation department runs a summer program, a ski and board club and adaptive programs. Team sports are run by the nonprofit leagues it lists on this page."
  },
  {
   "site": "nnj",
   "town": "Bernardsville",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Bernardsville Parks and Recreation",
+  "serves": [
+   "Bernardsville"
+  ],
+  "serves_src": "https://bernardsville.gov/departments/recreation",
+  "sports": [
+   "football",
+   "lacrosse",
+   "baseball",
+   "soccer"
+  ],
+  "url": "https://bernardsville.gov/departments/recreation",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://bernardsville.gov/departments/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Somerset Hills Ball Club",
+    "url": "http://www.shballclub.org/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "FC Berna Soccer",
+    "url": "https://www.fcberna.com/default.aspx",
+    "what": "soccer"
+   },
+   {
+    "n": "Somerset Hills Football",
+    "url": "https://shmfootball.com/",
+    "what": "football and cheer"
+   },
+   {
+    "n": "Somerset Hills LAX",
+    "url": "https://www.somersethillslax.com/",
+    "what": "lacrosse"
+   }
+  ],
+  "looked": [],
+  "note": "The borough offers preschool to middle school sports classes through USA Sport Group and after-school programs on CommunityPass. Team leagues are the area clubs in others. The four sports listed are the clubs' sports."
  },
  {
   "site": "nnj",
@@ -7714,10 +8284,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7726,34 +8302,78 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
   "town": "Bridgewater",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Bridgewater Township Recreation Department",
+  "serves": [
+   "Bridgewater"
+  ],
+  "serves_src": "https://bridgewaternj.gov/departments/recreation",
+  "sports": [
+   "soccer",
+   "basketball",
+   "wrestling",
+   "cheer and dance",
+   "flag rugby",
+   "rugby"
+  ],
+  "url": "https://brd.leagueapps.com/pages/registration",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://bridgewaternj.gov/departments/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Bridgewater In-Town Soccer sign-up",
+    "url": "https://bwtintownsoccer.leagueapps.com/",
+    "what": "in-town soccer"
+   },
+   {
+    "n": "Bridgewater United",
+    "url": "https://bridgewaterunited.leagueapps.com/",
+    "what": "travel soccer"
+   }
+  ],
+  "looked": [],
+  "note": ""
  },
  {
   "site": "nnj",
   "town": "Franklin Township",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Franklin Township Department of Recreation and Parks",
+  "serves": [
+   "Franklin Township"
+  ],
+  "serves_src": "https://www.franklintwpnj.org/departments/recreation-and-parks",
   "sports": [],
-  "url": null,
+  "url": "https://franklintwp.recdesk.com/Community/Home",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
+  "src": [
+   "https://www.franklintwpnj.org/departments/recreation-and-parks"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Sports not read yet: they sit in the RecDesk catalog."
  },
  {
   "site": "nnj",
@@ -7762,10 +8382,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7774,10 +8400,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7786,10 +8418,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7798,10 +8436,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7810,10 +8454,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7822,10 +8472,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7834,10 +8490,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7846,10 +8508,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7858,22 +8526,70 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
   "town": "Watchung",
   "county": "Somerset",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
+  "kind": "league",
+  "run_by": "Watchung Hills area leagues, listed by the Borough of Watchung",
+  "serves": [
+   "Watchung"
+  ],
+  "serves_src": "https://www.watchungnj.gov/resident/recreation-programs-events",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "basketball",
+   "wrestling",
+   "lacrosse",
+   "football",
+   "cheerleading",
+   "hockey",
+   "field hockey"
+  ],
+  "url": "https://www.watchungnj.gov/resident/recreation-programs-events",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.watchungnj.gov/resident/recreation-programs-events"
+  ],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [
+   {
+    "n": "Watchung Hills Soccer Association",
+    "url": "https://www.whsa.org",
+    "what": "soccer"
+   },
+   {
+    "n": "Watchung Hills Baseball and Softball Association",
+    "url": "https://watchunghillsbaseballsoftball.com/",
+    "what": "baseball, softball and T-ball"
+   },
+   {
+    "n": "Watchung Basketball",
+    "url": "https://www.watchunghoops.com",
+    "what": "basketball"
+   },
+   {
+    "n": "Watchung Hills Pop Warner",
+    "url": "https://www.whpw.org",
+    "what": "football and cheerleading"
+   }
+  ],
+  "looked": [],
+  "note": "Watchung, Warren, Green Brook and Long Hill Township have a cooperative agreement: each town's families may sign up for the others' programs and camps without an out-of-town fee, though the page says it may not apply to all programs."
  },
  {
   "site": "nnj",
@@ -7882,10 +8598,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7894,10 +8616,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7906,10 +8634,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7918,46 +8652,128 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
   "town": "Highland Park",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Highland Park Recreation Department",
+  "serves": [
+   "Highland Park"
+  ],
+  "serves_src": "https://hpboro.com/departments/community-services/recreation-programs",
+  "sports": [
+   "soccer",
+   "flag football",
+   "basketball",
+   "baseball",
+   "softball",
+   "track and field",
+   "tennis",
+   "table tennis"
+  ],
+  "url": "https://hpboro.com/departments/community-services/recreation-programs",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://hpboro.com/departments/community-services/recreation-programs"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Sign-up itself is at HighlandParkRec.com (a myrec site)."
  },
  {
   "site": "nnj",
   "town": "Metuchen",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "league",
+  "run_by": "Metuchen Recreation Department (page that lists the independent youth leagues)",
+  "serves": [
+   "Metuchen"
+  ],
+  "serves_src": "https://www.metuchennj.org/departments/recreation",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "basketball",
+   "football",
+   "cheerleading",
+   "wrestling",
+   "lacrosse",
+   "field hockey",
+   "track and field"
+  ],
+  "url": "https://www.metuchennj.org/departments/recreation",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.metuchennj.org/departments/recreation"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Metuchen Baseball and Softball",
+    "url": "https://www.metuchenbbsb.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Metuchen Soccer Club",
+    "url": "https://www.metuchensoccerclub.com/metuchensoccer",
+    "what": "soccer"
+   },
+   {
+    "n": "Metuchen Youth Basketball",
+    "url": "https://www.metuchenyouthbasketball.org/",
+    "what": "basketball"
+   },
+   {
+    "n": "Metuchen Youth Football & Cheer",
+    "url": "http://tshq.bluesombrero.com/metuchenpw",
+    "what": "football and cheerleading"
+   }
+  ],
+  "looked": [],
+  "note": "The borough has its own department, which runs lacrosse and field hockey clinics, a field hockey league and summer sports camps (sign-up at parksrec.egov.basgov.com/metuchen). The page says the big team sports are run by leagues independent of Recreation. A fifth league, Metuchen Grapplers Wrestling Club, is listed too."
  },
  {
   "site": "nnj",
   "town": "Middlesex",
   "county": "Middlesex",
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "sports": [],
-  "url": null,
-  "listing": null,
-  "note": "Not looked at yet."
+  "kind": "own",
+  "run_by": "Middlesex Borough Recreation Department",
+  "serves": [
+   "Middlesex"
+  ],
+  "serves_src": "https://www.middlesexboro-nj.gov/recreation",
+  "sports": [
+   "basketball",
+   "soccer",
+   "softball",
+   "wrestling"
+  ],
+  "url": "https://www.middlesexboro-nj.gov/recreation",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://www.middlesexboro-nj.gov/recreation"
+  ],
+  "listing": "new",
+  "others": [],
+  "looked": [],
+  "note": "Basketball is the current sign-up. Soccer, summer softball camp and wrestling appear as past 2026 flyers in the page's archive."
  },
  {
   "site": "nnj",
@@ -7966,10 +8782,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7978,10 +8800,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -7990,10 +8818,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8002,10 +8836,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8014,10 +8854,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8026,10 +8872,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8038,10 +8890,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8050,10 +8908,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8062,10 +8926,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8074,10 +8944,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8086,10 +8962,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8098,10 +8980,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8110,10 +8998,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8122,10 +9016,16 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  },
  {
   "site": "nnj",
@@ -8134,9 +9034,15 @@
   "kind": "notreached",
   "run_by": null,
   "serves": [],
+  "serves_src": null,
   "sports": [],
   "url": null,
+  "url_what": null,
+  "link_ok": null,
+  "src": [],
   "listing": null,
-  "note": "Not looked at yet."
+  "others": [],
+  "looked": [],
+  "note": "Not reached yet."
  }
 ]

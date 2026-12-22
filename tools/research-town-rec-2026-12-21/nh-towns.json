@@ -2691,51 +2691,54 @@
   "town": "Allenstown",
   "county": "Merrimack",
   "pop": 4947,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Suncook Little League",
+  "serves": [
+   "Allenstown"
+  ],
+  "serves_src": "https://www.allenstownnh.gov/parks-recreation-commission/links/suncook-little-league",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.allenstownnh.gov/parks-recreation-commission/links/suncook-little-league",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
   "src": [
+   "https://www.allenstownnh.gov/parks-recreation-commission/links/suncook-little-league",
    "https://www.allenstownnh.gov/print/2023"
   ],
   "listing": null,
   "others": [],
-  "looked": [
-   "https://www.allenstownnh.gov/print/2023",
-   "https://www.allenstownnh.gov/node/27383 (not opened: page-read limit)",
-   "search: Allenstown Pembroke NH youth sports recreation Suncook registration"
-  ],
-  "note": "The Parks and Recreation Commission page lists no youth sports. Lead, not opened: the town site has a Suncook Little League link page, https://www.allenstownnh.gov/parks-recreation-commission/links/suncook-little-league (search title mentions 2024 baseball and softball)."
+  "looked": [],
+  "note": "The town's Parks and Recreation Commission sends families to this league. The page's title is about spring 2024, and the league's own site was not found in search."
  },
  {
   "site": "nh",
   "town": "Boscawen",
   "county": "Merrimack",
   "pop": 4199,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Merrimack Valley Youth Baseball and Softball",
+  "serves": [
+   "Boscawen"
+  ],
+  "serves_src": "https://leagues.bluesombrero.com/mvybs",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://leagues.bluesombrero.com/mvybs",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
   "src": [
+   "https://leagues.bluesombrero.com/mvybs",
    "https://www.boscawennh.gov/node/93"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
-  "looked": [
-   "https://www.boscawennh.gov/node/93",
-   "https://mvybs.sportngin.com/ (not opened: page-read limit)",
-   "search: Boscawen Penacook NH youth sports recreation soccer basketball baseball registration Merrimack Valley",
-   "search: Boscawen NH parks recreation committee youth programs"
-  ],
-  "note": "The town page shows only a 2024 summer park program and field-use rules, no youth sports. Lead, not opened: https://mvybs.sportngin.com/, which came up in the search for Merrimack Valley youth sports. Whether it covers Boscawen is unchecked."
+  "looked": [],
+  "note": "The league says it serves the Merrimack Valley Region and keeps fields in Boscawen, Webster and Salisbury. It gives no list of member towns, so Webster and Salisbury are not put in serves. Page updated November 2025. The older site, mvybs.sportngin.com, stops at 2024."
  },
  {
   "site": "nh",
@@ -3203,25 +3206,29 @@
   "town": "Warner",
   "county": "Merrimack",
   "pop": 2889,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Warner Youth Sports Association",
+  "serves": [
+   "Warner"
+  ],
+  "serves_src": "https://warnersports.org/home",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer"
+  ],
+  "url": "https://warnersports.org/current-programs",
+  "url_what": "program list and sign-up",
+  "link_ok": "linked",
   "src": [
-   "https://warnernh.gov/parks"
+   "https://warnersports.org/home",
+   "https://warnersports.org/upcoming-programs",
+   "https://warnersports.org/locations"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
-  "looked": [
-   "https://warnernh.gov/parks",
-   "https://www.teamsideline.com/sites/WarnerYouthSports/home (not opened: page-read limit)",
-   "search: Warner NH parks and recreation youth sports registration soccer basketball"
-  ],
-  "note": "The town page lists no youth sports and points to http://warnerparksandrec.com/ (not opened). Strong lead, not opened: Warner Youth Sports Association, https://www.teamsideline.com/sites/WarnerYouthSports/home"
+  "looked": [],
+  "note": "The home page describes spring baseball and softball. Soccer, ski and snowboard appear only in the page's keywords. Upcoming programs was empty on December 22, 2026, which fits the season."
  },
  {
   "site": "nh",
@@ -3290,29 +3297,27 @@
   "town": "Belmont",
   "county": "Belknap",
   "pop": 7544,
-  "kind": "notfound",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
+  "kind": "league",
+  "run_by": "Belmont Baseball Organization",
+  "serves": [
+   "Belmont",
+   "Canterbury"
+  ],
+  "serves_src": "https://tshq.bluesombrero.com/belmontbaseballorganization",
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://tshq.bluesombrero.com/belmontbaseballorganization",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
   "src": [
-   "https://www.belmontnh.gov/departments/parks-and-recreation/",
-   "https://belmontnh.gov/resources/things-to-do/",
-   "https://bms.sau80.org/for_students/athletics"
+   "https://tshq.bluesombrero.com/belmontbaseballorganization",
+   "https://www.belmontnh.gov/departments/parks-and-recreation/"
   ],
-  "listing": null,
+  "listing": "new",
   "others": [],
-  "looked": [
-   "https://www.belmontnh.gov/departments/parks-and-recreation/",
-   "https://belmontnh.gov/resources/things-to-do/",
-   "https://bms.sau80.org/for_students/athletics",
-   "search: Belmont NH youth sports league",
-   "search: Belmont Youth soccer basketball baseball belmontnh.gov"
-  ],
-  "note": "Belmont has a Parks and Recreation Department, but its page lists a summer camp and no youth sports. Belmont Middle School has its own school teams."
+  "looked": [],
+  "note": "The league says it serves the children of Belmont and Canterbury. Baseball only; no town soccer or basketball program was found. The page shows no season dates. The town's Parks and Recreation Department runs a summer camp, not sports."
  },
  {
   "site": "nh",
