@@ -28,7 +28,7 @@ index 2d1ece5..14ce66b 100644
 +/* Why go: quick bullets (wg), the local tip last (wt). A place with no bullets yet shows its write-up as before.
 +   The bullets are linked as one text, so each place named still links once. */
 +function whyHTML(p){if(!p.wg||!p.wg.length)return`<div class="w why">${RLNK.html(lk(p.ed,p.id),p,"ed")}</div>${p.tip?`<div class="w"><b>Local tip</b>${RLNK.html(lk(p.tip,p.id),p,"tip")}</div>`:""}`;
-+  const L=lk(p.wg.concat(p.wt||p.tip||[]).join("\u0001"),p.id).split("\u0001").map((h,i)=>RLNK.html(h,p,i<p.wg.length?"ed":"tip"));
++  const L=lk(p.wg.concat(p.wt||(p.wt===""?[]:p.tip||[])).join("\u0001"),p.id).split("\u0001").map((h,i)=>RLNK.html(h,p,i<p.wg.length?"ed":"tip"));
 +  return`<ul class="w why wgo">${L.map((h,i)=>i<p.wg.length?`<li>${h}</li>`:`<li class="wtip"><b>Local tip</b> ${h}</li>`).join("")}</ul>`}
  function detHTML(p){
    const dy=dykHTML(p);

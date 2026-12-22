@@ -12,22 +12,27 @@ tell him the same day.
 - bullets-maine.json, bullets-new-hampshire.json, bullets-north-jersey.json, bullets-alberta.json: 4,724 places (2,368 / 646 / 781 / 929),
   one per line. key is region|name|town (unique). wg is the list of bullets. wt is the local tip as the last bullet, only where it was
   reworded; with no wt the card uses tip as it is. was holds the ed and tip the bullets were written from.
-- apply.js: puts wg and wt on each line of the four places.js files.
-- card.patch: the card change and four one-line tool changes, already tried on main at 1b6a5d8.
-- LOOKS-WRONG.md: originals that look wrong or out of date. Not part of this job; see the end.
+- corrections.json: the 287 write-ups that looked wrong or out of date, settled from official pages, plus three listings that repeat
+  one of them (290 lines). Each has the new ed and tip, matching wg and wt, any lapsing notes (xt), any other field it fixes (set), the
+  source, why, and the text it replaces (was). CORRECTIONS.md is the same thing for reading, old beside new.
+- apply.js: puts the bullets and the corrections on the four places.js files in one go.
+- card.patch: the card change and four one-line tool changes, tried on main at 3d3c083e.
+- LOOKS-WRONG.md: the list the corrections answer. Kept as the record; nothing left to do in it.
 
-ed and tip stay exactly as they are. Search, the small pop-up card, place pages, town pages, topic pages, page descriptions and the
+Outside the corrections, ed and tip stay exactly as they are. Search, the small pop-up card, place pages, town pages, topic pages, page descriptions and the
 homeschool page all still read them.
 
-## 1. Apply the bullets
+## 1. Apply the bullets and the corrections
 1. Bring this folder over: git fetch origin research/why-go-bullets-dec-22, then
    git checkout origin/research/why-go-bullets-dec-22 -- research/why-go-bullets-dec-22 (research/ is git-ignored, so unstage it after:
    git restore --staged research/why-go-bullets-dec-22). Never merge the branch into main.
 2. git apply --3way research/why-go-bullets-dec-22/card.patch. If index.html has moved on, make the same small edits by hand:
    lapse(), whyHTML(), one line in detHTML(), three lines of CSS.
-3. Do every other places.js change that is waiting first (hours, prices, parking, new listings), then run
-   node research/why-go-bullets-dec-22/apply.js (dry run). It lists any place whose ed or tip has changed since, and any place with no
-   bullets yet. Rewrite those few by hand in the same style: edit wg, wt and was in the JSON, or add a line for a new place.
+3. Do every other places.js change that is waiting first: hours, prices and parking from research/fill-gaps-dec-21, then new listings.
+   Then run node research/why-go-bullets-dec-22/apply.js (dry run). It should say 278 places with corrected text (134 / 28 / 52 / 64) and
+   3 double listings folded in. It lists any place whose ed or tip has changed since, any place with no bullets yet, and any extra field
+   it left alone because another job had filled it. Rewrite those few by hand in the same style: edit wg, wt and was in the JSON, or add
+   a line for a new place. The two jobs were tried together in this order with no clash.
 4. node research/why-go-bullets-dec-22/apply.js --write, then node tools/check.js.
 
 What the tool changes are for: build-list.js sends wg and wt to places-more.js, since only the open card uses them. set-field.js and
@@ -95,8 +100,9 @@ The owner finds a location icon at each end of the box confusing, and asked whet
    index.html, so check that their builds' exact-match replacements still pass.
 
 ## 4. What to test
-- Nobody has seen any of this in a browser: the cloud session had none that opens local pages. check.js gave All clear with the patch and
-  all bullets applied, and a script drew all 4,724 cards' Why go sections with every place link still there (417 before, 417 after).
+- Nobody has seen any of this in a browser: the cloud session had none that opens local pages. check.js gave All clear on
+  December 22 with the patch, all bullets and all corrections applied to main at 3d3c083e, both with and without the fill-gaps answers. A script
+  drew all 4,721 cards' Why go sections with every place link still there (422 before, 422 after), and ran every dated line past its end.
 - At 320px, 390px and desktop, light and dark: Reid State Park (five lines, links), Randolph Public Library in New Hampshire (one bullet, no
   tip), Discovery Canyon in Red Deer (rules), High Point State Park in North Jersey, Patten Free Library, and a place with "No dogs".
 - Bullets wrap under their own text, not under the dot. The gold tip dot shows on both themes.
@@ -109,6 +115,40 @@ The owner finds a location icon at each end of the box confusing, and asked whet
 - Chain stores and library branches with word-for-word the same write-up have word-for-word the same bullets.
 - Bullets have no period at the end; the tip does.
 
-## 6. Originals that look wrong
-LOOKS-WRONG.md lists them by site. Don't fix them as part of this job unless the owner says so, except that dates about to pass suit the site's
-own lapsing notes (xt). The first to look at are listed at the top of that file.
+## 6. The corrected write-ups
+All 287 flagged write-ups have an answer: 261 fixed (46 of them wording or expiry dates only), 17 softened (nothing official settled the
+doubt, so the detail was loosened or removed) and 9 fine as they were. Sources were the place's own page, its town, park service, land trust
+or library. No review sites and no Google data. Every original is in corrections.json under was, so any one can be put back.
+
+**Double listings.** Same place, listed twice. The extra one gets same:"the one to keep", so no place changes position and old links and
+saved stars still work.
+- Park Lake, Rockaway: keep "Park Lake (Lombardo Park)", fold in "Park Lake". Same address, owned by both towns. The kept one is fuller. Both
+  beach rules were true, so it now has both: members only, and a tag for everyone 5 and older.
+- Memorial Park, Rockaway: keep "Memorial Park (Rockaway)", fold in "Memorial Park (Heady Field)". Same address, fuller hours.
+- Memorial Field, Wanaque: keep "Memorial Field (Wanaque)", fold in "Memorial Field". The borough has one, and the extra one's pin is about
+  5 miles off.
+
+**Open these in a normal browser before December 28.** The reader couldn't confirm them the second time, and they matter that week.
+- Holiday closures: Shane Homes YMCA at Rocky Ridge, Flying Squirrel South Calgary, and the Drayton Valley, Vegreville, Thorsby, Bon Accord,
+  Bruderheim and Metro Kalyn libraries (Alberta). Bruderheim's January 1 end date is a guess, since no reopening day is posted.
+- Spruce Mountain (Jay, Maine): is it still opening December 26?
+- Merrill Park (North Jersey): its web link may open another park. The county's page for Merrill Park ends in 65, not 64.
+- Stickley Museum (North Jersey): its home page says tours run Friday to Sunday, its FAQ says Saturday and Sunday. The card points to the
+  tour calendar.
+- Meredith Parks and Recreation (New Hampshire): the pin may be at Town Hall, 41 Main Street. The Community Center is at 1 Circle Drive.
+
+**Look again in January**
+- Edmonton Valley Zoo, January 4: the festival prices and evening hours lapse in the text, but kc and ac are still the festival prices.
+- Muttart Conservatory, January 4: name the new show.
+- Evansburg library, January 5: move the pin to 4924 48 Street, if the move went ahead.
+- Brooklyn Botanic Garden, January 16: closing goes from 3:30 to 4:30, so h needs changing.
+- Red Mill, Clinton, in spring: h is set to the winter weekends.
+- Elnora Public Library: one page says it starts moving to 608 2 Avenue in mid-January. Confirm it, then change the address and pin.
+- Madison library, Maine: drop the heads up once the new ramp is in.
+- BGC Camrose, the Animal Welfare Society's volunteer page, and the 2027 sign-up dates for Scarborough Soccer and Massabesic Little League.
+
+**Calls that would settle something:** the Museum of Early Trades and Crafts (its pages disagree on price and the lower level), the Olson
+House parking (Georges River Land Trust), Hussar Arena's skating price, Hill Public Library's Children's Hour time, and East Hanover Soccer.
+
+Each correction's own edge case is in CORRECTIONS.md. What slowed the reading: no place's site matters here except ten small Alberta library
+sites that turn the reader away; the rest was a limit of 400 page reads an hour.

@@ -1,5 +1,7 @@
 # Originals that look wrong or out of date
 
+**Settled December 22.** Every one of these has an answer in corrections.json (CORRECTIONS.md for reading), and apply.js puts them on. This list is only the record.
+
 Found while writing the Why go bullets on December 22, 2026. Judged from reading the text; nothing here was looked up unless it says so.
 The bullets carry each one over as written, except where a line says otherwise. If you fix an original, fix its bullets (wg, wt) too. Dated lines suit a lapsing note (xt).
 
