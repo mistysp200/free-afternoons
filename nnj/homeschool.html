@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0ZE+/cyxFeRlF0BnjS93+2kwX2s23qGTDootTZv4idU=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4b0GZeQKCwH0f9XKvN0AjC+iDQ9SJoq1xZbhj+4r2mg=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="8914ee9bc9"><meta name="fa-more" content="places-more.js?v=79d772a96e"><meta name="fa-rec" content="rec.js?v=2d6b0b6e02"><meta name="fa-build" content="a06182c2acf8">
+<meta name="fa-data" content="8914ee9bc9"><meta name="fa-more" content="places-more.js?v=79d772a96e"><meta name="fa-rec" content="rec.js?v=2d6b0b6e02"><meta name="fa-build" content="c84ce9f0ce65">
 <title>Homeschooling in New Jersey: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in New Jersey, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/homeschool">
@@ -4228,7 +4228,7 @@ async function applySession(session){const uid=session&&session.user?session.use
    the token, the database checks it) keeps a captured token from being used again. It needs GRET listed under "Authorized redirect
    URIs" in Google Cloud. GDIRECT false: through Supabase, which needs no setting, but Google's screen names the database's address.
    The button only appears once Google is switched on in Supabase. */
-const GKEY="fa.google.pending",GLEFT="fa.google.left",GDIRECT=false,GRET=location.origin+"/signed-in.html",
+const GKEY="fa.google.pending",GLEFT="fa.google.left",GDIRECT=true,GRET=location.origin+"/signed-in.html",
   GCLIENT="337111033477-t47ik9uln85utg0in3g170e3968gvsnv.apps.googleusercontent.com";
 const authSettings=()=>fetch(SB_URL+"/auth/v1/settings",{headers:{apikey:SB_KEY},signal:AbortSignal.timeout?AbortSignal.timeout(10000):undefined}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()});
 if(SB_URL)authSettings().then(s=>{$("#auGoogleWrap").hidden=!(s&&s.external&&s.external.google)}).catch(()=>{});
