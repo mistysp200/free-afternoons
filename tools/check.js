@@ -26,6 +26,8 @@ try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inheri
 catch (e) { fail("build-hspage failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-places.js"], { stdio: "inherit" }); ok("place pages built"); }
 catch (e) { fail("build-places failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-towns.js"], { stdio: "inherit" }); ok("town pages built"); }
+catch (e) { fail("build-towns failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-sitemap.js"], { stdio: "inherit" }); ok("sitemap and robots.txt written"); }
 catch (e) { fail("build-sitemap failed (see above)"); }
 /* every sitemap address is a real page (GitHub Pages: a folder serves its index.html, /homeschool serves homeschool.html) and none is noindex */

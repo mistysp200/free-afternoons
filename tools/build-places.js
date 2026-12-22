@@ -53,6 +53,9 @@ function openingHours(p) {
 }
 
 if (!fs.existsSync(path.join(ROOT, "places.css"))) throw new Error("places.css is missing");
+/* Maine towns with their own page (tools/build-towns.js); the town name on a place page links to it */
+const TOWNF = path.join(__dirname, "town-pages.json"), TOWNS = fs.existsSync(TOWNF) ? new Set(Object.keys(JSON.parse(fs.readFileSync(TOWNF, "utf8")))) : new Set();
+const townSlug = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const slugs = fs.existsSync(SLUGF) ? JSON.parse(fs.readFileSync(SLUGF, "utf8")) : {};
 let written = 0, removed = 0;
 const write = (f, s) => { if (fs.existsSync(f) && fs.readFileSync(f, "utf8") === s) return; fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); written++; };
@@ -81,6 +84,7 @@ for (const S of SITES) {
   const dirOut = path.join(ROOT, S.dir, "places"), home = BASE + S.dir, icon = S.dir ? "icon.png" : "icon-192.png";
   const theme = (fs.readFileSync(path.join(ROOT, S.dir, "index.html"), "utf8").match(/name="theme-color" content="([^"]+)"/) || [])[1] || "#0f5c3f";
   const where = p => wide(p) ? p.t : `${p.t}, ${STATE[p.st || S.st] || S.region}`;
+  const townPage = p => S.key === "me" && !p.st && TOWNS.has(p.t);
   const keep = new Set();
   for (const p of live) {
     const slug = map[p.id], url = `${home}places/${slug}/`, kind = TYPES[p.ty] || "Place", fl = (p.f || "").split(" ");
@@ -124,7 +128,7 @@ ${/^\d{4}-\d{2}-\d{2}$/.test(p.checked || "") ? `<meta property="og:updated_time
 <body style="--acc:${theme}">
 <header><a class="brand" href="../../">Free Afternoons <span>· ${esc(S.region)}</span></a></header>
 <main>
-<p class="kind">${esc(kind)} · ${esc(where(p))}</p>
+<p class="kind">${esc(kind)} · ${townPage(p) ? `<a href="../../towns/${townSlug(p.t)}/">${esc(where(p))}</a>` : esc(where(p))}</p>
 <h1>${esc(p.n)}</h1>
 ${p.ed ? `<p class="lead">${esc(p.ed)}</p>\n` : ""}<p><a class="go" href="../../#go=${p.id}">Open in the planner</a></p>
 <dl>
@@ -158,7 +162,7 @@ ${near.length ? `<h2>Nearby</h2>\n<ul class="near">${near.map(({ q, d }) => `<li
 <header><a class="brand" href="../">Free Afternoons <span>· ${esc(S.region)}</span></a></header>
 <main class="az">
 <h1>All places, town by town</h1>
-<p class="lead">Every listing on Free Afternoons ${esc(S.region)}, ${n} in all. <a class="go" href="../">Open the planner</a> to see what's open on your day and how far each one is.</p>
+<p class="lead">Every listing on Free Afternoons ${esc(S.region)}, ${n} in all. <a class="go" href="../">Open the planner</a> to see what's open on your day and how far each one is.${S.key === "me" && TOWNS.size ? ` Or <a href="../towns/">start with a town</a>.` : ""}</p>
 <nav class="towns">${towns.map(([t], i) => `<a href="#t${i}">${esc(t.replace(/, [^,]+$/, ""))}</a>`).join(" ")}</nav>
 ${towns.map(([t, ps], i) => `<h2 id="t${i}">${esc(t)}</h2>\n<ul>${ps.sort((a, b) => a.n.localeCompare(b.n)).map(p => `<li><a href="${map[p.id]}/">${esc(p.n)}</a> <span>${esc(TYPES[p.ty] || "")}</span></li>`).join("")}</ul>`).join("\n")}
 </main>
