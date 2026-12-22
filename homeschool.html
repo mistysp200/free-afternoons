@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-jLEdQhwuUmIiKQBsNwWZakrlo2dSz9Xnm/caJJcQbwQ=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cZvsJElyKknB8U0SKYX1qBQ4kX0EWFfD5R7RChg98oY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="3b1d6e1097"><meta name="fa-more" content="places-more.js?v=18f8557e83"><meta name="fa-build" content="90e2cba596db">
+<meta name="fa-data" content="3b1d6e1097"><meta name="fa-more" content="places-more.js?v=18f8557e83"><meta name="fa-build" content="86a52f253a55">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -1377,6 +1377,7 @@ dialog form{padding:20px}
 .pempty,.howto{font-size:14px;line-height:1.5;color:var(--mute)}.pempty .link,.howto .link{color:var(--sea2);font-weight:600;text-decoration:none}
 @media(hover:hover){.pempty .link:hover,.howto .link:hover{text-decoration:underline;text-underline-offset:3px}}
 /* the dialog close X: small, round, line icon, pinned to the top corner while the dialog scrolls */
+dialog[data-kb] .pfoot{position:static}/* the keyboard is up (see vv below): a pinned button bar would cover the box */
 .dlgx{position:sticky;top:10px;float:right;z-index:40;margin:10px 10px 4px 12px;width:34px;height:34px;display:grid;place-items:center;padding:0;border:1px solid var(--hair);border-radius:999px;background:color-mix(in srgb,var(--card) 88%,transparent);color:var(--ink);cursor:pointer;box-shadow:var(--sh1);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .15s var(--ease),border-color .15s var(--ease)}
 .dlgx svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 @media(hover:hover){.dlgx:hover{background:color-mix(in srgb,var(--sea2) 10%,var(--card));border-color:color-mix(in srgb,var(--sea2) 45%,var(--card))}}
@@ -4343,6 +4344,34 @@ function sheetSwipe(d){let g=null,run=0;
     if(go&&!ask){d.style.pointerEvents="none";bd(0);slide(d.offsetHeight+20,180,()=>{if(d.open)d.close();else clear()})}
     else{bd(1);slide(0,200,()=>{clear();if(ask)tryClose(d)})}};
   d.addEventListener("touchend",end);d.addEventListener("touchcancel",end)}
+/* A phone's keyboard can cover the box being typed in, sideways above all: Safari never shrinks the page for it, Chrome only slides
+   the view. So when the box in a window can't be seen, fit the window into what is left above the keyboard and scroll the box into
+   it, with its send button if both fit. A box that is already in sight is left alone, so upright looks as it did.
+   (The viewport tag's interactive-widget setting would not reach iPhones, and would change upright too.) */
+{const vv=window.visualViewport;if(vv){let win=null,low=0,box=null,T=0;
+  const undo=()=>{if(win){["top","bottom","margin-top","margin-bottom","max-height"].forEach(p=>win.style.removeProperty(p));win.removeAttribute("data-kb");win=null}if(box){box.style.removeProperty("height");box.style.removeProperty("min-height");box=null}};
+  const fit=()=>{if(win&&(!win.open||vv.height>low+80))undo();/* closed, or the keyboard went away */
+    const f=document.activeElement,d=f&&f.closest&&f.closest("dialog[open]");
+    if(!d||!(f.tagName==="TEXTAREA"||f.tagName==="INPUT"&&/^(text|email|tel|url|search|password|number)$/.test(f.type))||vv.scale>1.05||!matchMedia("(pointer:coarse)").matches)return;
+    if(win&&win!==d)undo();
+    const top=vv.offsetTop,bot=top+vv.height,size=()=>{win.style.top=vv.offsetTop+"px";win.style.maxHeight=vv.height+"px";low=Math.min(low,vv.height)};
+    if(win)size();
+    const r=f.getBoundingClientRect(),dr=d.getBoundingClientRect();
+    const clear=y=>document.elementFromPoint(r.left+r.width/3,y)===f;/* not under a pinned button bar either */
+    if(r.top>=Math.max(top,dr.top)-2&&r.bottom<=Math.min(bot,dr.bottom)+2&&clear(r.top+4)&&clear(r.bottom-4))return;
+    if(!win){win=d;d.setAttribute("data-kb","");low=vv.height;d.style.bottom="auto";d.style.marginTop=d.style.marginBottom="0";size()}
+    if(f.offsetHeight>vv.height-8){box=f;f.style.minHeight="0";f.style.height=Math.max(36,vv.height-8)+"px"}
+    const row=f.closest(".chatf,.dmf,.tmform,.tipf"),send=row&&(row.querySelector(".tipgo")||row.querySelector("button"));
+    for(let n=f.parentElement;n&&d.contains(n);n=n.parentElement){if(n.scrollHeight<=n.clientHeight+1||!/auto|scroll/.test(getComputedStyle(n).overflowY))continue;
+      const q=f.getBoundingClientRect(),nr=n.getBoundingClientRect(),A=Math.max(top,nr.top)+4,Z=Math.min(bot,nr.bottom)-4;
+      let end=send?Math.max(q.bottom,send.getBoundingClientRect().bottom):q.bottom;if(end-q.top>Z-A)end=q.bottom;
+      if(end>Z)n.scrollTop+=Math.min(end-Z,q.top-A);else if(q.top<A)n.scrollTop-=A-q.top}};
+  const soon=ms=>{clearTimeout(T);T=setTimeout(fit,ms)};
+  vv.addEventListener("resize",()=>soon(120));addEventListener("resize",()=>soon(120));
+  vv.addEventListener("scroll",()=>{if(win&&win.open)win.style.top=vv.offsetTop+"px"});/* iPhone slides the view; keep the window in it, and leave the reading where it is */
+  document.addEventListener("focusin",e=>{if(e.target.closest&&e.target.closest("dialog"))soon(350)});
+  document.addEventListener("input",e=>{if(e.target.closest&&e.target.closest("dialog"))soon(60)});
+  document.addEventListener("close",e=>{if(e.target===win)undo()},true)}}
 {const P=HTMLDialogElement.prototype,sm=P.showModal,sh=P.show;
   const wrap=f=>function(){const x=addX(this),r=f.call(this);DSTK=DSTK.filter(d=>d!==this&&d.open).concat(this);if(document.activeElement===x){const n=[...this.querySelectorAll("button,[href],input,select,textarea,[tabindex]:not([tabindex='-1'])")].find(e=>e!==x&&!e.disabled&&e.getClientRects().length);if(n)n.focus({preventScroll:true})}return r};
   P.showModal=wrap(sm);P.show=wrap(sh)}
