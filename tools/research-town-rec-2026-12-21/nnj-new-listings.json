@@ -1985,7 +1985,7 @@
   "m": "all",
   "s": "both",
   "f": "sched",
-  "pk": "1 Everett Place, East Rutherford (Borough Hall). We've checked but nowhere official lists this information.",
+  "pk": "1 Everett Place, East Rutherford (recreation office). We've checked but nowhere official lists this information.",
   "ed": "East Rutherford kids can play baseball, softball, football, soccer, basketball or roller hockey, or join wrestling, track and cheer. Dance is on the list too.",
   "tip": "The page shows sign-up months for every sport, often a season ahead: May and June for football, September for basketball and wrestling. Contact the program directly to join.",
   "ag": "ages 4-14 for most sports",
@@ -2287,10 +2287,123 @@
   "_note": "Bergen County. Seasons, ages and fees are in a linked PDF, not read here."
  },
  {
-  "n": "Fair Lawn Recreation and All-Sports (youth programs)",
+  "n": "Fair Lawn All-Sports Association",
   "t": "Fair Lawn",
   "ll": null,
   "addr": "10-10 20th Street, Fair Lawn, NJ 07410",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Spring 2026 baseball and softball $125 for K-4 and $135 for grades 5-9, with a $310 family maximum.",
+  "hs": "Baseball and softball from about April 1 to early June. Check the website for other sports.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "10-10 20th Street, Fair Lawn (Fair Lawn Community Center). We've checked but nowhere official lists this information.",
+  "ed": "Fair Lawn kids play baseball and softball in spring, from kindergarten t-ball up through grade 9, and basketball too. The STARS program is for kids with special needs.",
+  "tip": "Spring baseball and softball sign-up closed January 31 in 2026, or earlier if teams filled, so look for it in winter.",
+  "ag": "kindergarten through grade 9 for baseball and softball",
+  "xc": "sport",
+  "web": "www.fairlawnallsports.com",
+  "src": [
+   "https://www.fairlawnallsports.com/",
+   "https://fairlawnallsports.sportngin.com/register/form/893487392",
+   "https://fairlawn.org/park-rec"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Fair Lawn"
+  ],
+  "_note": "Bergen County. Soccer and lacrosse pages exist on the site but were not read."
+ },
+ {
+  "n": "Fairview Recreation Department (youth programs)",
+  "t": "Fairview",
+  "ll": null,
+  "addr": "59 Anderson Avenue, Fairview, NJ 07022",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Soccer, football and cheer September to mid-November. Basketball practice starts in December, with games from January. Wrestling in winter. Baseball and softball in spring.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "59 Anderson Avenue, Fairview (recreation office). We've checked but nowhere official lists this information.",
+  "ed": "Fairview runs its own soccer in fall and basketball in winter. For football, cheer, wrestling, baseball and softball, kids join teams with Cliffside Park.",
+  "tip": "The page says who to contact for each sport. Wrestling sign-up goes through Cliffside Park's Community Pass site.",
+  "ag": "grades 1-8 for soccer and wrestling, grades 2-8 for basketball and football, ages 4-16 for baseball and softball",
+  "xc": "sport",
+  "web": "fairviewborough.com/departments/recreation",
+  "src": [
+   "https://fairviewborough.com/departments/recreation"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Fairview"
+  ],
+  "_note": "Bergen County. Office address as printed on the page. Fees not listed."
+ },
+ {
+  "n": "Cliffside Park Recreation Department (youth programs)",
+  "t": "Cliffside Park",
+  "ll": null,
+  "addr": "Grantwood Park, Oakdene Avenue, Cliffside Park, NJ 07010",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Football and cheer in fall. Wrestling in winter. Baseball and softball in spring, with games from April.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "Grantwood Park, Oakdene Avenue, Cliffside Park (recreation office, next to School 6). We've checked but nowhere official lists this information.",
+  "ed": "Football, cheer and wrestling here bring Cliffside Park and Fairview kids together. The Cliffside Park Fairview Little League covers baseball and softball for ages 4 to 16.",
+  "tip": "Football and wrestling sign-up is on Community Pass. Baseball and softball registration opens December 1 on the league's own site.",
+  "ag": "grades 2-8 for football and cheer, grades 1-8 for wrestling, ages 4-16 for baseball and softball",
+  "xc": "sport",
+  "web": "register.communitypass.net/CliffsideParkBorough",
+  "src": [
+   "https://fairviewborough.com/departments/recreation",
+   "https://cpfba.leagueapps.com/pages/FAQ",
+   "https://fairviewborough.com/index.php/departments/parks-recreation"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Cliffside Park",
+   "Fairview"
+  ],
+  "_note": "Bergen County. The borough's own sports page blocks readers, so facts come from Fairview's page and the league. Other sports, such as soccer and basketball, may exist and need a look in a browser. Check the pin: the page prints the park and street with no number."
+ },
+ {
+  "n": "Englewood Parks and Recreation (youth programs)",
+  "t": "Englewood",
+  "ll": null,
+  "addr": "130 West Englewood Avenue, Englewood, NJ 07631",
   "_approx": true,
   "ty": "lesson",
   "tp": [
@@ -2301,28 +2414,102 @@
   ],
   "kc": null,
   "ac": null,
-  "ct": "Spring 2026 baseball and softball $125 for K-4, $135 for grades 5-9, with a $310 family maximum. Summer basketball camp $75 to $95.",
-  "hs": "Baseball and softball April through early June. Basketball camp in summer.",
+  "ct": "Check the website for current fees.",
+  "hs": "Baseball and an indoor track clinic in fall. Raider summer baseball mid-June to mid-July. Check each program page for other dates.",
   "h": null,
   "m": "all",
   "s": "both",
   "f": "sched",
-  "pk": "10-10 20th Street, Fair Lawn (Fair Lawn Community Center, 2nd floor). We've checked but nowhere official lists this information.",
-  "ed": "Fair Lawn All-Sports runs spring baseball and softball, from kindergarten t-ball up through grade 9. The recreation department joins them for a summer basketball camp.",
-  "tip": "Spring baseball and softball sign-up closed January 31 in 2026, so look for it in winter. The borough's recreation page has the summer camp and classes.",
-  "ag": "kindergarten through grade 9",
+  "pk": "130 West Englewood Avenue, Englewood (The Gatehouse, in front of Mackay Park). We've checked but nowhere official lists this information.",
+  "ed": "Englewood kids can join junior football, cheer, soccer, track, tennis and baseball. Swim lessons are at the Mackay pool.",
+  "tip": "Each program has its own page, and sign-up is online. The Raider summer baseball teams took residents and non-residents in 2026, and sign-up closed in late May.",
   "xc": "sport",
-  "web": "fairlawn.org/rec-programs",
+  "web": "www.cityofenglewood.org/161/Parks-Recreation",
   "src": [
-   "https://fairlawn.org/rec-programs",
-   "https://fairlawn.org/basketball",
-   "https://fairlawnallsports.sportngin.com/register/form/893487392"
+   "https://www.cityofenglewood.org/161/Parks-Recreation",
+   "https://www.epsd.org/article/2910045"
   ],
   "checked": "2026-12-22",
   "_serves": [
-   "Fair Lawn"
+   "Englewood"
   ],
-  "_note": "Bergen County. Camp fees come from an undated borough page."
+  "_note": "Bergen County. Ages and fees are on each program's own page, not read."
+ },
+ {
+  "n": "Hackensack Recreation Department (youth programs)",
+  "t": "Hackensack",
+  "ll": null,
+  "addr": "116 Holt Street, Hackensack, NJ 07601",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Junior wrestling $125, plus a $100 volunteer payment you get back once you help out. Check the website for other fees.",
+  "hs": "Junior wrestling mid-November to February. Check the website for other sports.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "116 Holt Street, Hackensack (M&M Recreation Center). We've checked but nowhere official lists this information.",
+  "ed": "Youth sports include basketball, football, soccer, t-ball and wrestling. Junior wrestling is for boys and girls in grades 1-8, with practice twice a week and Saturday matches.",
+  "tip": "See what's open and sign up on the recreation site. Programs can fill, as wrestling did for this winter. Wrestling also takes kids from South Hackensack, Maywood and Rochelle Park.",
+  "ag": "ages 6-14 for wrestling",
+  "xc": "sport",
+  "web": "hackensack.recdesk.com/Community/Program",
+  "src": [
+   "https://hackensack.recdesk.com/Community/Program",
+   "https://hackensack.recdesk.com/Community/Program/Detail?programId=282",
+   "https://hackensack.recdesk.com/Community/League",
+   "https://hackensack.recdesk.com/Community/Facility/Detail?facilityId=3"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Hackensack"
+  ],
+  "_note": "Bergen County. The neighboring towns are named for wrestling only, so _serves is just Hackensack."
+ },
+ {
+  "n": "Fort Lee youth sports leagues",
+  "t": "Fort Lee",
+  "ll": null,
+  "addr": "309 Main Street, Fort Lee, NJ 07024",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Seasons vary by sport. Check the website for dates.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "309 Main Street, Fort Lee (Borough Hall). We've checked but nowhere official lists this information.",
+  "ed": "Independent local leagues run soccer, baseball, girls softball, football, and boys and girls basketball in Fort Lee.",
+  "tip": "The borough keeps one list with a website for each league, and you sign up with the league itself. The recreation department runs separate classes and posts a new brochure each season.",
+  "xc": "sport",
+  "web": "www.fortleenj.org/BusinessDirectoryII.aspx?lngBusinessCategoryID=25",
+  "src": [
+   "https://www.fortleenj.org/BusinessDirectoryII.aspx?lngBusinessCategoryID=25",
+   "https://www.fortleenj.org/197/Sports-Leagues-Organizations",
+   "https://www.fortleenj.org/193/Recreation"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Fort Lee"
+  ],
+  "_note": "Bergen County. The name is descriptive, not an organization. Pin is Borough Hall. Ages, fees and seasons are on each league's site, not read."
  },
  {
   "n": "Hasbrouck Heights Recreation Department (youth programs)",
@@ -3465,10 +3652,160 @@
   "_note": "Bergen County. Address is Borough Hall. Ages and fees sit on PDF flyers that were not opened."
  },
  {
-  "n": "Little Ferry/South Hackensack (LFSH) Recreation Soccer",
-  "t": "South Hackensack",
+  "n": "Ridgewood Parks and Recreation (youth programs)",
+  "t": "Ridgewood",
   "ll": null,
-  "addr": "227 Phillips Avenue, South Hackensack, NJ 07606",
+  "addr": "259 N Maple Avenue, Ridgewood, NJ 07450",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Fees vary by program. Kids from outside Ridgewood pay $15 more.",
+  "hs": "After-school programs in fall, mini-camps over the winter, tennis and golf in spring, and day camp and swim lessons in summer.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "259 N Maple Avenue, Ridgewood. We've checked but nowhere official lists this information.",
+  "ed": "After-school classes, school break camps, spring tennis, golf camp, fishing and multisport, then summer day camp and swim lessons.",
+  "tip": "Sign up through Community Pass. Spring registration opens in mid-February and summer opens April 1. Team sports like soccer and baseball run through the village's volunteer clubs, listed on the Village Athletic Organizations page.",
+  "xc": "sport",
+  "web": "www.ridgewoodnj.net/186/Recreation",
+  "src": [
+   "https://www.ridgewoodnj.net/186/Recreation",
+   "https://www.ridgewoodnj.net/187/Village-Athletic-Organizations"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Ridgewood"
+  ],
+  "_note": "Bergen County. Dates are from the 2027 season text. Address is the recreation office at The Stable. Ages are only given for some programs."
+ },
+ {
+  "n": "Ridgefield Recreation and Parks Department (youth programs)",
+  "t": "Ridgefield",
+  "ll": null,
+  "addr": "565 Walnut Street, Ridgefield, NJ 07657",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Recreation basketball $50 for 2026-27. Skills classes were $40 and track $40 in 2024.",
+  "hs": "Basketball starts in December, with the youngest kids beginning in January. Track, tennis and skills classes in spring. Playground program in summer.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "565 Walnut Street, Ridgefield. We've checked but nowhere official lists this information.",
+  "ed": "Recreation basketball for kindergarten to grade 8, plus spring track, tennis and beginner classes in soccer, basketball and baseball.",
+  "tip": "Sign up online through Community Pass or in person at the recreation office. The 2024 guide sent soccer, football and cheer sign-ups to Cliffside Park Recreation, so call the office first for those.",
+  "ag": "ages 3 to 14",
+  "xc": "sport",
+  "web": "www.ridgefieldnj.gov/?SEC=2EAFB4BB-9D49-4F39-A20D-6104144E16CE",
+  "src": [
+   "https://www.ridgefieldnj.gov/?SEC=2EAFB4BB-9D49-4F39-A20D-6104144E16CE",
+   "https://www.ridgefieldnj.gov/vertical/sites/%7BB4066A45-ED3A-4321-9A1B-3898EDEEE668%7D/uploads/2024_Seasonal(1).pdf",
+   "https://ridgefieldnj.gov/index.asp?DE=4E966820-2ADA-4543-96E6-D6C667CD20B7&SEC=D65B283A-52AF-4984-8223-FDC4DDC65359"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Ridgefield"
+  ],
+  "_note": "Bergen County. Office is in the Veterans Memorial Park pool building. Spring and summer facts come from the 2024 guide. Age range covers skills classes and track; the street ZIP is taken from the mailing address."
+ },
+ {
+  "n": "Rochelle Park Recreation (youth programs)",
+  "t": "Rochelle Park",
+  "ll": null,
+  "addr": "151 West Passaic Street, Rochelle Park, NJ 07662",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Soccer September to November. Baseball starts in April.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "151 West Passaic Street, Rochelle Park. We've checked but nowhere official lists this information.",
+  "ed": "Fall soccer for pre-K kids through teens, spring baseball that starts with T-ball, and town basketball.",
+  "tip": "Pick a sport on the recreation page to see its sign-up steps. Baseball registration has opened in January.",
+  "ag": "pre-K to high school",
+  "xc": "sport",
+  "web": "rochelleparknj.gov/recreation-2/",
+  "src": [
+   "https://rochelleparknj.gov/recreation-2/",
+   "https://rochelleparknj.gov/soccer/",
+   "https://rochelleparknj.gov/recreation/baseball/"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Rochelle Park"
+  ],
+  "_note": "Bergen County. Address is Town Hall. Baseball facts come from a 2022 page."
+ },
+ {
+  "n": "Rutherford Recreation Department (youth programs)",
+  "t": "Rutherford",
+  "ll": null,
+  "addr": "176 Park Avenue, Rutherford, NJ 07070",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Soccer starts in mid-September. Tennis lessons in fall. Day camp in summer.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "176 Park Avenue, Rutherford. We've checked but nowhere official lists this information.",
+  "ed": "Fall soccer for kindergarten to grade 8, a town basketball league, fall tennis lessons and a summer day camp.",
+  "tip": "Sign up on RecDesk. Soccer is for Rutherford residents, and registration has run from May 1 into June. Summer day camp opens April 1 and has limited spots.",
+  "ag": "kindergarten to grade 8",
+  "xc": "sport",
+  "web": "rutherfordnj.recdesk.com/Community/Home",
+  "src": [
+   "https://rutherfordboronj.com/departments/recreation",
+   "https://rutherfordnj.recdesk.com/Community/Home",
+   "https://rutherfordboronj.com/departments/recreation/2024/04/25/fall-soccer"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Rutherford"
+  ],
+  "_note": "Bergen County. Soccer dates and ages come from the fall 2024 post. Office is on the lower level of Borough Hall."
+ },
+ {
+  "n": "Waldwick Soccer Association",
+  "t": "Waldwick",
+  "ll": null,
+  "addr": "63 Franklin Turnpike, Waldwick, NJ 07463",
   "_approx": true,
   "ty": "game",
   "tp": [
@@ -3479,28 +3816,213 @@
   ],
   "kc": null,
   "ac": null,
-  "ct": "$15 a player with the uniform included in spring 2024. Check the website for current fees.",
-  "hs": "Spring soccer runs 8 weeks, starting in April.",
+  "ct": "Check the website for current fees.",
+  "hs": "Fall soccer.",
+  "h": null,
+  "m": "9-11",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "63 Franklin Turnpike, Waldwick. We've checked but nowhere official lists this information.",
+  "ed": "Town soccer for kids from kindergarten all the way through high school.",
+  "tip": "Open to all Waldwick residents. Sign up on the association's website. Parent volunteers are always needed, and they register too.",
+  "ag": "kindergarten to grade 12",
+  "xc": "sport",
+  "web": "www.waldwicksoccer.org/",
+  "src": [
+   "https://www.waldwicknj.gov/CommunityLinks",
+   "https://waldwicknj.gov/media/Events/Soccer Registration 2024 FLYER.pdf"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Waldwick"
+  ],
+  "_note": "Bergen County. Facts come from the 2024 flyer on the borough site; the league's own site blocks the reader. Address is Borough Hall, not the field, so the pin needs a real field."
+ },
+ {
+  "n": "Wallington Recreation Department (youth programs)",
+  "t": "Wallington",
+  "ll": null,
+  "addr": "50 Spring Street, Wallington, NJ 07057",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Spring soccer was $140 in 2026, with a jersey included.",
+  "hs": "Spring soccer from late April, Mondays and Wednesdays from 6 to 7 pm. Kids' jiu jitsu in spring.",
+  "h": null,
+  "m": "4-6",
+  "s": "both",
+  "f": "sched",
+  "pk": "50 Spring Street, Wallington. We've checked but nowhere official lists this information.",
+  "ed": "Spring soccer sessions twice a week with coaches from Legia Warsaw's program, along with jiu jitsu for kids.",
+  "tip": "Watch the borough's recreation page for each season's sign-up. Spring soccer registration ran from late March to mid-April in 2026, online only.",
+  "ag": "about age 5 and up",
+  "xc": "sport",
+  "web": "www.wallingtonnj.org/recreation-department",
+  "src": [
+   "https://www.wallingtonnj.org/home/news/wallington-recreation-presents-legia-warsaw-spring-rec-soccer-boys-and-girls-born-between",
+   "https://www.wallingtonnj.org/recreation-department/events/40421",
+   "https://www.wallingtonnj.org/recreation-department"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Wallington"
+  ],
+  "_note": "Bergen County. Address is Centennial Field, where soccer is held. ZIP not printed on the page read. Ages come from a 2021 or earlier birth year in the 2026 notice."
+ },
+ {
+  "n": "Washington Township Baseball and Softball",
+  "t": "Washington Township",
+  "ll": null,
+  "addr": "350 Hudson Avenue, Township of Washington, NJ 07676",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Recreation season in spring.",
   "h": null,
   "m": "4-6",
   "s": "both",
   "f": "sched verify",
-  "pk": "227 Phillips Avenue, South Hackensack. We've checked but nowhere official lists this information.",
-  "ed": "An 8-week spring soccer season for the youngest kids up to grade 8, shared by the two towns.",
-  "tip": "For kids in Little Ferry and South Hackensack. Sign up through Little Ferry's Community Pass page. Registration opens in January, and the 2024 deadline was March 1.",
-  "ag": "pre-K to grade 8",
+  "pk": "350 Hudson Avenue, Township of Washington. We've checked but nowhere official lists this information.",
+  "ed": "Spring recreation baseball and softball for township kids.",
+  "tip": "Sign up online over the winter. For spring 2025, registration was open until March 1.",
   "xc": "sport",
-  "web": "register.communitypass.net/littleferry",
+  "web": "www.hometeamsonline.com/teams/Default.asp?u=WTBBSB&s=baseball",
   "src": [
-   "https://www.southhackensacknj.org/wordpress/wp-content/uploads/2024/01/2024-LFSH-Spring-Flyer.pdf",
-   "https://www.southhackensacknj.org/news/2026/01/18/lfsh-spring-soccer-season-registration-now-open/"
+   "https://www.hometeamsonline.com/teams/Default.asp?u=WTBBSB&s=baseball",
+   "https://www.twpofwashington.us/page/180006394/180016377/Recreation"
   ],
   "checked": "2026-12-22",
   "_serves": [
-   "South Hackensack",
-   "Little Ferry"
+   "Washington Township"
   ],
-  "_note": "Bergen County. Address is the South Hackensack municipal building, spelled Philips on one page and Phillips on another. Field not named. Little Ferry may have its own recreation listing from another batch."
+  "_note": "Bergen County. The Bergen County township near Westwood, not the one in Morris. Address is Town Hall, not the field. League page last updated for spring 2025."
+ },
+ {
+  "n": "River Vale Baseball and Softball Association",
+  "t": "River Vale",
+  "ll": null,
+  "addr": "406 Rivervale Road, River Vale, NJ 07675",
+  "_approx": true,
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Spring 2025 was $175 for baseball and $130 for the kindergarten clinic, with $35 off for a sibling.",
+  "hs": "Recreation season April to June.",
+  "h": null,
+  "m": "4-6",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "406 Rivervale Road, River Vale. We've checked but nowhere official lists this information.",
+  "ed": "Spring baseball and softball, starting with a kindergarten clinic and moving up by grade to grade 8.",
+  "tip": "Sign up over the winter. Spring 2025 closed on March 1, with a late fee from mid-February. You'll need proof of residency.",
+  "ag": "kindergarten to grade 8",
+  "xc": "sport",
+  "web": "leagues.bluesombrero.com/Default.aspx?tabid=1933382",
+  "src": [
+   "https://leagues.bluesombrero.com/Default.aspx?tabid=1933382",
+   "https://rivervalenj.org/page/recreation-department"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "River Vale"
+  ],
+  "_note": "Bergen County. Address is Town Hall, not the field. Prices and dates are from spring 2025."
+ },
+ {
+  "n": "Teaneck Recreation Department (youth programs)",
+  "t": "Teaneck",
+  "ll": null,
+  "addr": "250 Colonial Court, Teaneck, NJ 07666",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Classes and activities run all year.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched verify",
+  "pk": "250 Colonial Court, Teaneck. We've checked but nowhere official lists this information.",
+  "ed": "The department runs classes, activities and open gym sports for kids. Volunteer leagues cover soccer, basketball, baseball, football and wrestling.",
+  "tip": "Sign up for classes online, by phone or in person at the Rodda Community Center. For team sports, the town's youth sports page links to each league.",
+  "xc": "sport",
+  "web": "www.teanecknj.gov/parks-and-recreation/recreation-programs/",
+  "src": [
+   "https://www.teanecknj.gov/parks-and-recreation/recreation-programs/",
+   "https://www.teanecknj.gov/parks-and-recreation/youth-sports-organizations"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Teaneck"
+  ],
+  "_note": "Bergen County. The program page names no single classes, ages or fees."
+ },
+ {
+  "n": "Tenafly Recreation Department (youth programs)",
+  "t": "Tenafly",
+  "ll": null,
+  "addr": "100 Riveredge Road, Tenafly, NJ 07670",
+  "_approx": true,
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "kc": null,
+  "ac": null,
+  "ct": "Check the website for current fees.",
+  "hs": "Classes run by the season, each with its own guide. Winter sign-up for residents starts in mid-November, and the spring guide comes out in mid-February.",
+  "h": null,
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "100 Riveredge Road, Tenafly. We've checked but nowhere official lists this information.",
+  "ed": "Borough teams in football, cheerleading, wrestling, lacrosse and girls softball. Kids can also take clinics and lessons in basketball, tennis, swimming, golf, gymnastics and table tennis.",
+  "tip": "Sign up online through Community Pass once the season's guide is posted. Preschoolers from age 3 have their own classes, like multisport and track.",
+  "ag": "age 3 to grade 8",
+  "xc": "sport",
+  "web": "www.tenaflynj.gov/360/Registration",
+  "src": [
+   "https://www.tenaflynj.gov/360/Registration",
+   "https://www.tenaflynj.gov/199/Youth-Sports",
+   "https://www.tenaflynj.gov/225/Youth-Programs",
+   "https://www.tenaflynj.gov/374/Recreation-Department"
+  ],
+  "checked": "2026-12-22",
+  "_serves": [
+   "Tenafly"
+  ],
+  "_note": "Bergen County. Borough guide is a PDF that was not opened, so fees are not listed."
  },
  {
   "n": "Belleville Recreation & Cultural Affairs Department (youth programs)",
@@ -4077,17 +4599,18 @@
   "kc": null,
   "ac": null,
   "ct": "Check the website for current fees.",
-  "hs": "Baseball sign-up closes at the end of January. Winter basketball and youth volleyball start in January.",
+  "hs": "Spring baseball signs up in January. Winter basketball and youth volleyball start in January.",
   "h": null,
   "m": "all",
   "s": "both",
   "f": "sched verify",
   "pk": "5 Mead Street, South Orange. We've checked but nowhere official lists this information.",
-  "ed": "Village baseball, basketball and volleyball, with tennis groups from Squirts up to advanced players.",
-  "tip": "Sign up online, or in person at the Baird Center on Mead Street. Soccer is through Cougar Soccer Club.",
+  "ed": "Village basketball, volleyball and baseball, with tennis groups from Squirts up to advanced players and field hockey in fall.",
+  "tip": "Sign up online, or in person at the Baird Center on Mead Street. Recreation soccer signs up through Cougar Soccer Club.",
   "xc": "sport",
   "web": "secure.rec1.com/NJ/south-orange-village-township-nj/catalog",
   "src": [
+   "https://www.southorange.org/CivicSend/ViewMessage/message/179119",
    "https://www.southorange.org/145/Recreation-And-Arts-Leisure",
    "https://www.southorange.org/CivicSend/ViewMessage/message/278832",
    "https://southorange.org/CivicSend/ViewMessage/message/192506"
@@ -4096,7 +4619,7 @@
   "_serves": [
    "South Orange Village"
   ],
-  "_note": "Essex County. Program ages and fees sit in the online catalog, which was not readable in time."
+  "_note": "Essex County. Program ages and fees sit in the online catalog, which the reader could not show. Baseball, tennis and field hockey facts are from 2022 and 2023 messages."
  },
  {
   "n": "Verona Recreation Department (youth programs)",
@@ -4188,20 +4711,22 @@
   "kc": null,
   "ac": null,
   "ct": "Check the website for current fees.",
-  "hs": "Basketball starts the week of December 1, with sign-up closing in early November. Check the site for soccer, softball and hockey dates.",
+  "hs": "Basketball starts the week of December 1, with sign-up closing in early November. Soccer runs in spring, summer and fall. Check the site for softball and hockey dates.",
   "h": null,
   "m": "all",
   "s": "both",
   "f": "sched",
   "pk": "Practices are at West Orange elementary and middle schools. We've checked but nowhere official lists this information.",
   "ed": "A volunteer league that has run kids' sports in West Orange since 1959. Basketball has elementary and middle school divisions for boys and girls, and there's soccer, softball, street hockey and TOPSoccer too.",
-  "tip": "Make an account on the league site to register and get on the mailing list. Basketball takes no new players once sign-up closes.",
+  "tip": "Make an account on the league site to register and get on the mailing list. Basketball takes no new players once sign-up closes. Football, cheerleading and travel baseball are with West Orange PAL.",
   "ag": "elementary and middle school for basketball",
   "xc": "sport",
   "web": "mountaintopleague.com/",
   "src": [
    "https://mountaintopleague.com/",
-   "https://mountaintopleague.com/basketball/"
+   "https://mountaintopleague.com/basketball/",
+   "https://mountaintopleague.com/soccer/",
+   "https://www.wopal.org/"
   ],
   "checked": "2026-12-22",
   "_serves": [
@@ -4224,28 +4749,28 @@
   ],
   "kc": null,
   "ac": null,
-  "ct": "Buddy Baseball is free. Summer 2025 swim lessons were $175 for the first child, $125 for the second and free for the third.",
-  "hs": "Buddy Baseball Saturdays, May to mid-June. Swim lessons start at the end of June. Other sports are announced through the year.",
+  "ct": "Buddy Baseball is free. Kickball was $35 in 2024. Summer 2025 swim lessons were $175 for the first child, $125 for the second and free for the third.",
+  "hs": "Kickball starts in March. Buddy Baseball is on Saturdays, May to mid-June. Swim lessons start at the end of June. Other sports are announced through the year.",
   "h": null,
   "m": "all",
   "s": "both",
   "f": "sched",
   "pk": "630 Avenue C, Bayonne. We've checked but nowhere official lists this information.",
-  "ed": "Swim lessons for grades 1-8 at the 16th Street Pool, and Buddy Baseball, a Saturday league where players with physical or developmental challenges all bat and take the field with trained buddies.",
+  "ed": "Coed kickball leagues for grades K-8, swim lessons for grades 1-8 at the 16th Street Pool, and Buddy Baseball, a Saturday league where players with physical or developmental challenges all bat and take the field with trained buddies.",
   "tip": "Everything signs up through the city's online registration page. Add your child's name to the account first. Programs are for Bayonne residents, and Buddy Baseball applications close in early March.",
-  "ag": "grades 1-8 for swim lessons; Buddy Baseball from age 4",
+  "ag": "kindergarten through grade 8; Buddy Baseball from age 4",
   "xc": "sport",
   "web": "register.capturepoint.com/CityofBayonne",
   "src": [
    "https://www.bayonnenj.org/News/View/12204/division-of-recreation-announces-registration-for-the-11th-season-of-the-special-needs-baseball-league-buddy-baseball",
    "https://www.bayonnenj.org/News/View/12028/division-of-recreation-announces-swim-lessons-at-16th-street-pool-for-youth-in-grades-1st-through-8th-grade",
-   "https://www.bayonnenj.org/News/View/10087/upcoming-recreation-programs/"
+   "https://www.bayonnenj.org/News/View/11722/registration-for-division-of-recreation-kickball-2024-season"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Bayonne"
   ],
-  "_note": "Hudson County. Address is City Hall."
+  "_note": "Hudson County. Address is City Hall. Kickball facts are from the 2024 post."
  },
  {
   "n": "Guttenberg Recreation (youth programs)",
@@ -4363,7 +4888,7 @@
   "n": "Jersey City Department of Recreation (youth programs)",
   "t": "Jersey City",
   "ll": null,
-  "addr": "Jersey City, NJ",
+  "addr": "1 Chapel Avenue, Jersey City, NJ 07305",
   "_approx": true,
   "ty": "lesson",
   "tp": [
@@ -4380,7 +4905,7 @@
   "m": "all",
   "s": "both",
   "f": "sched verify",
-  "pk": "Jersey City. We've checked but nowhere official lists this information.",
+  "pk": "1 Chapel Avenue, Jersey City. We've checked but nowhere official lists this information.",
   "ed": "City clinics and leagues in soccer, basketball, track, boxing, tennis and football, plus learn-to-skate and ice hockey at Pershing Field.",
   "tip": "Register through the city's RecDesk site. Most programs are open to Jersey City residents only.",
   "xc": "sport",
@@ -4388,13 +4913,14 @@
   "src": [
    "https://jcrec.recdesk.com/Community/Program",
    "https://www.jerseycitynj.gov/Rec",
-   "https://www.jerseycitynj.gov/cityhall/deptofparksrecreationyouthdevelopment/youth"
+   "https://www.jerseycitynj.gov/cityhall/deptofparksrecreationyouthdevelopment/youth",
+   "https://www.jerseycitynj.gov/cityhall/recreation/division_of_recreation"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Jersey City"
   ],
-  "_note": "Hudson County. No office address on the pages read."
+  "_note": "Hudson County. Ages, fees and dates on RecDesk came up blank to the reader."
  },
  {
   "n": "Kearny Recreation Department (youth programs)",
@@ -4448,8 +4974,8 @@
   ],
   "kc": null,
   "ac": null,
-  "ct": "Soccer $35 in 2026. Check the website for other current fees.",
-  "hs": "Basketball and wrestling sign up in October. Soccer, baseball, softball and T-ball sign up in January and February for spring. Football and cheerleading run in fall.",
+  "ct": "Soccer, football and cheerleading $35 each in 2026. Check the website for other current fees.",
+  "hs": "Basketball and wrestling sign up in October. Soccer, baseball, softball and T-ball sign up in January and February for spring. Football and cheerleading sign up in summer for fall.",
   "h": null,
   "m": "all",
   "s": "both",
@@ -4463,7 +4989,8 @@
   "src": [
    "https://www.northbergen.org/Departments/parks-and-recreation",
    "https://www.northbergen.org/_Content/pdf/Rec-programs-and-events.pdf",
-   "https://www.northbergen.org/News/View/11407/soccer-registration-opens-jan-22-for-ages-5-to-16"
+   "https://www.northbergen.org/News/View/11407/soccer-registration-opens-jan-22-for-ages-5-to-16",
+   "http://www.northbergen.org/News/View/11849/register-for-youth-cheerleading-and-football"
   ],
   "checked": "2026-12-22",
   "_serves": [
@@ -4475,7 +5002,7 @@
   "n": "Secaucus Recreation Department (youth programs)",
   "t": "Secaucus",
   "ll": null,
-  "addr": "1200 Koelle Boulevard, Secaucus, NJ",
+  "addr": "1200 Koelle Boulevard, Secaucus, NJ 07094",
   "_approx": true,
   "ty": "lesson",
   "tp": [
@@ -4501,13 +5028,14 @@
   "src": [
    "https://secaucus.recdesk.com/Community/Program",
    "https://www.secaucusrecreation.org/page/show/4656899-soccer",
-   "https://www.secaucusrecreation.org/"
+   "https://www.secaucusrecreation.org/",
+   "https://secaucus.recdesk.com/Community/Facility/Detail?facilityId=4"
   ],
   "checked": "2026-12-22",
   "_serves": [
    "Secaucus"
   ],
-  "_note": "Hudson County. Address is from the town's notice that the recreation offices moved there, seen in search results. Soccer details are from an undated page on the department's older site."
+  "_note": "Hudson County. Soccer details are from an undated page on the department's older site."
  },
  {
   "n": "Union City Youth Sports",
@@ -4599,19 +5127,20 @@
   "kc": null,
   "ac": null,
   "ct": "Check the website for current fees.",
-  "hs": "Football and cheerleading sign-up opens in early summer. In-house basketball runs in winter. A new activity calendar is posted each month.",
+  "hs": "Football and cheerleading sign-up opens in early summer. Summer soccer sign-up opened in April in 2026. In-house basketball runs in winter. A new activity calendar is posted each month.",
   "h": null,
   "m": "all",
   "s": "both",
   "f": "sched verify",
   "pk": "428 60th Street, West New York. We've checked but nowhere official lists this information.",
-  "ed": "Football and cheerleading for grades 2-8, in-house basketball leagues, and soccer and softball in their seasons.",
+  "ed": "Football and cheerleading for grades 2-8, in-house basketball leagues, and summer soccer for ages 7-17.",
   "tip": "Register for everything at wnyrec.recdesk.com. The recreation office is in Room 7 at 428 60th Street, open Monday to Friday, 9 am to 5 pm.",
   "xc": "sport",
   "web": "www.westnewyorknj.org/departments/recreation/",
   "src": [
    "https://www.westnewyorknj.org/departments/recreation/",
-   "https://www.westnewyorknj.org/2026-youth-football-cheerleading-program/"
+   "https://www.westnewyorknj.org/2026-youth-football-cheerleading-program/",
+   "https://www.westnewyorknj.org/registration-for-summer-youth-soccer-is-now-available/"
   ],
   "checked": "2026-12-22",
   "_serves": [
