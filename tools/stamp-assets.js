@@ -1,11 +1,11 @@
-/* Cache-busting for all three sites. Each page loads places.js, eats.js, events.js and towns.js as
-   "places.js?v=<fingerprint of the file>", and fetches road drive times as "drive/N.json?v=<fingerprint of
+/* Cache-busting for all four sites. Each page loads places-list.js, eats.js, events.js and towns.js as
+   "events.js?v=<fingerprint of the file>" (places-more.js, fetched after the list is up, from <meta name="fa-more">), and fetches road drive times as "drive/N.json?v=<fingerprint of
    the drive folder>" (from <meta name="fa-data">). A publish that changes a file changes its address, so no
    browser or cache can pair a new page with an old data file. check.js runs this after the builds. */
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const ROOT = path.join(__dirname, "..");
 const fp = bufs => { const h = crypto.createHash("sha256"); bufs.forEach(b => h.update(b.toString("utf8").replace(/\r\n?/g, "\n"))); return h.digest("hex").slice(0, 10); };
-const DATA = ["places.js", "eats.js", "events.js", "towns.js"];
+const DATA = ["places-list.js", "eats.js", "events.js", "towns.js"];
 let changed = 0;
 for (const dir of ["", "reddeer", "nnj", "nh"]) {
   const f = path.join(ROOT, dir, "index.html"), label = path.join(dir, "index.html");
@@ -27,6 +27,9 @@ for (const dir of ["", "reddeer", "nnj", "nh"]) {
   const mre = /<meta name="fa-data" content="[0-9a-f]*">/g;
   if ((s.match(mre) || []).length !== 1) throw new Error(`${label}: expected one <meta name="fa-data">`);
   s = s.replace(mre, `<meta name="fa-data" content="${dv}">`);
+  const pre = /<meta name="fa-more" content="places-more\.js\?v=[0-9a-f]*">/g;
+  if ((s.match(pre) || []).length !== 1) throw new Error(`${label}: expected one <meta name="fa-more">`);
+  s = s.replace(pre, `<meta name="fa-more" content="places-more.js?v=${fp([fs.readFileSync(path.join(ROOT, dir, "places-more.js"))])}">`);
   if (s !== before) { fs.writeFileSync(f, s); changed++; }
 }
 console.log(`Asset fingerprints ${changed ? "updated on " + changed + " page(s)" : "already current"}.`);

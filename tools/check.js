@@ -4,7 +4,7 @@
    3. checks both data sets: every event's host place exists, places parse, food parses
    4. runs the search tests (tools/search-tests.js), the place-link tests (tools/link-tests.js) and the wording check (tools/lint.js), printing only new kinds of wording problems
    Exits non-zero if anything is broken, so nothing broken gets published. */
-const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
+const fs = require("fs"), path = require("path"), { execFileSync, spawn } = require("child_process");
 const ROOT = path.join(__dirname, ".."); process.chdir(ROOT);
 let bad = 0; const fail = m => { bad++; console.log("✗ " + m); }, ok = m => console.log("✓ " + m);
 
@@ -20,6 +20,8 @@ try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" 
 catch (e) { fail("build-nnj failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-nh.js"], { stdio: "inherit" }); ok("New Hampshire page built"); }
 catch (e) { fail("build-nh failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-list.js"], { stdio: "inherit" }); ok("places.js split for the pages (list and card details), and the two add up"); }
+catch (e) { fail("build-list failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
 catch (e) { fail("stamp-assets failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inherit" }); ok("Homeschool Resources pages built"); }
@@ -30,6 +32,9 @@ try { execFileSync(process.execPath, ["tools/build-towns.js"], { stdio: "inherit
 catch (e) { fail("build-towns failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-sitemap.js"], { stdio: "inherit" }); ok("sitemap and robots.txt written"); }
 catch (e) { fail("build-sitemap failed (see above)"); }
+/* the slow tests that only read the built files run side by side with everything below; their results are read further down */
+const later = f => new Promise(res => { const c = spawn(process.execPath, [f]); let out = "", err = ""; c.stdout.on("data", d => out += d); c.stderr.on("data", d => err += d); c.on("close", code => res({ code, out: out.trim(), err: err.trim() })); });
+const LINKS = later("tools/link-tests.js"), DYK = later("tools/dyk-tests.js"), LINT = later("tools/lint.js");
 /* every sitemap address is a real page (GitHub Pages: a folder serves its index.html, /homeschool serves homeschool.html) and none is noindex */
 { const urls = [...fs.readFileSync("sitemap.xml", "utf8").matchAll(/<loc>https:\/\/freeafternoons\.org\/([^<]*)<\/loc>/g)].map(m => m[1]), bad = [];
   for (const u of urls) { const f = u === "" || u.endsWith("/") ? u + "index.html" : /\.\w+$/.test(u) ? u : u + ".html";
@@ -180,12 +185,11 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
 try { const r = require("./search-tests.js").run(); r.bad ? fail(`search: ${r.bad} of ${r.n} tests fail:\n` + r.out.join("\n")) : ok(`search (${r.n} tests on the three sites)`); }
 catch (e) { fail("search tests: " + e.message); }
 /* place links: names of listed places in listing, event and food text link to their small card (tools/link-tests.js) */
-try { const out = execFileSync(process.execPath, ["tools/link-tests.js"], { encoding: "utf8" }).trim(); ok(out.replace(/^✓ /, "")); }
-catch (e) { fail("place links:\n" + String(e.stdout || e.message).trim()); }
+(async () => {
+{ const r = await LINKS; r.code ? fail("place links:\n" + (r.out || r.err)) : ok(r.out.replace(/^✓ /, "")); }
 
 /* Did you know: the fact picker rotates every 3 days and rests shown facts (tools/dyk-tests.js) */
-try { ok(execFileSync(process.execPath, ["tools/dyk-tests.js"], { encoding: "utf8" }).trim()); }
-catch (e) { fail(String(e.stderr || e.stdout || e.message).trim()); }
+{ const r = await DYK; r.code ? fail("did you know: " + (r.err || r.out)) : ok(r.out); }
 
 /* listed-places SQL: each file may delete only its own region's rows, never the whole table, never TRUNCATE (the database refuses cross-region deletes) */
 { const want = { maine: "me", nnj: "nj", reddeer: "ab", nh: "nh" };
@@ -202,7 +206,8 @@ catch (e) { fail(String(e.stderr || e.stdout || e.message).trim()); }
 }
 
 /* wording: known, accepted hits are proper names (Theatre, Centre in Maine names; SING!, MAROONED!) */
-const out = execFileSync(process.execPath, ["tools/lint.js"]).toString().split("\n")
+const lint = await LINT; if (lint.code) fail("lint: " + (lint.err || lint.out));
+const out = lint.out.split("\n")
   .filter(l => (/ \| /.test(l) || /missing ed\/tip/.test(l)) && !/CA spelling|US spelling/.test(l) && !/SING!|MAROONED!|Omu!|POPS!|Outing Club/.test(l));
 out.length ? console.log("! wording to look at:\n" + out.join("\n")) : ok("wording check");
 
@@ -218,3 +223,4 @@ if (fs.existsSync("privacy.html") && fs.readFileSync("privacy.html", "utf8").inc
   else { A.backup(); ok("AGENDA.md backup"); } }
 console.log(bad ? `\n${bad} problem(s): fix before publishing.` : "\nAll clear. Preview, then publish.");
 process.exit(bad ? 1 : 0);
+})();

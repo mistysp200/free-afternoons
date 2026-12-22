@@ -17,7 +17,7 @@ function load(k) {
   const SRCH = new Function(page.slice(a, b) + "\nreturn SRCH")();
   const dm = page.match(/const driveMin=(mi=>[^;]+);/);
   const driveMin = new Function("return " + dm[1])();
-  const { P, TOP } = new Function(fs.readFileSync(path.join(ROOT, R.dir, "places.js"), "utf8") + ";return{P:PLACES,TOP}")();
+  const { P, TOP } = new Function(fs.readFileSync(path.join(ROOT, R.dir, "places-list.js") /* what the page has when it searches */, "utf8") + ";return{P:PLACES,TOP}")();
   const T = new Function(fs.readFileSync(path.join(ROOT, R.dir, "towns.js"), "utf8") + ";return " + R.towns)();
   const L = P.filter(p => !p.same && !p.gone).map(p => Object.assign({}, p, { fl: p.f ? p.f.split(" ") : [] }));
   const E = new Function(fs.readFileSync(path.join(ROOT, R.dir, "events.js"), "utf8").replace("window.EVENTS", "var EVENTS") + ";return EVENTS")()
