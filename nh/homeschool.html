@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3Mvuqo9enEtVrd3tCylgF7kqk8UjhbXciIgD3lBs9WY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Feg0IVT7tc2vUJj/mxA/KLbzOSN7AOMlzKNf5uhvErE=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="933a2ea7c7"><meta name="fa-more" content="places-more.js?v=bd8f385c6b"><meta name="fa-build" content="74169da0d0d9">
+<meta name="fa-data" content="933a2ea7c7"><meta name="fa-more" content="places-more.js?v=bd8f385c6b"><meta name="fa-build" content="ad1382ce0d9b">
 <title>Homeschooling in New Hampshire: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in New Hampshire, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/nh/homeschool">
@@ -1383,6 +1383,26 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 .gm svg.cpic{width:18px;height:18px;margin:-2px 7px -2px -3px}.ach svg.cpic{width:17px;height:17px;margin:-2px 0 -2px -4px}
 .chip[aria-pressed=true] svg.cpic,.ach svg.cpic{color:inherit}
 @media(max-width:600px){.hero .days{min-height:105px}.hero .dayswrap{min-height:115px}}
+/* phones: every dialog, and a place's details, is a sheet that slides up from the bottom, with a grab bar; a swipe down closes it
+   (sheetSwipe). "still" keeps the slide from playing again once a finger has moved the sheet. The :is() lends the rule an id's weight. */
+#psheet{max-width:min(620px,calc(100vw - 24px))}
+.psh{padding:18px 16px 12px}.psh h3{font-size:22px;line-height:1.2;margin:0 40px 8px 0;outline:none}.psh .sts{margin:0 0 6px}.psh .meta{color:var(--mute)}
+#psBody .tstrip{padding:0 16px 12px}#psBody .tags{padding:0 16px 12px}
+@media(max-width:600px){
+ dialog:is(dialog,#x):modal{width:100%;max-width:none;height:fit-content;max-height:calc(100dvh - 28px);margin:auto 0 0;border-width:1px 0 0;border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom,0px);overscroll-behavior:contain}
+ dialog:is(dialog,#x):modal::before{content:"";display:block;position:sticky;top:7px;z-index:501;width:38px;height:4px;margin:7px auto -11px;border-radius:999px;background:color-mix(in srgb,var(--ink) 32%,var(--card));pointer-events:none}
+ /* the X takes no room of its own, so what is under it keeps the full width; the heading beside it leaves space */
+ dialog:modal>.dlgx{margin-bottom:-44px}dialog:modal>*>:is(h2,h3):first-child,dialog:modal .thanks>h3,dialog:modal .xt-h,dialog:modal .pmh,dialog:modal .lrow,dialog:modal .rgh,dialog:modal .rdbar{padding-right:44px}
+ .toast{width:max-content}
+ #tripd:modal::before{background:rgb(255 255 255/.6)}
+ dialog.xtra:is(dialog,#x):modal{height:100dvh}
+ #psheet:modal{min-height:55dvh}
+ dialog[open]{animation:sheetUp .28s var(--ease)}
+ dialog::backdrop{-webkit-backdrop-filter:none;backdrop-filter:none;opacity:var(--bd,1);animation:bdIn .2s linear}
+ dialog.still[open]{animation:none}
+}
+@keyframes sheetUp{from{transform:translateY(100%)}}@keyframes bdIn{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){dialog[open],dialog::backdrop{animation:none}}
 /* and a same-size stand-in for the cover's Homeschool Resources link, which the script adds a moment later */
 .hsres{visibility:hidden;pointer-events:none}.hspill:not(.hsres)+.hsres{display:none}
 </style>
@@ -1557,6 +1577,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
   <div class="rgg" id="rgGrid" role="grid"></div>
   <div class="rgf"><span class="rgs" id="rgSum" aria-live="polite"></span><button type="button" class="btn sea" id="rgGo">Show</button></div></div></dialog>
 <dialog id="pmini" aria-labelledby="pmT"><form method="dialog" id="pmBody"></form></dialog>
+<dialog id="psheet" aria-labelledby="psT"><div id="psBody"></div></dialog>
 <dialog id="about" aria-labelledby="aboutTitle">
   <form method="dialog">
     <h3 style="font-size:22px" id="aboutTitle">About Free Afternoons</h3>
@@ -1732,7 +1753,7 @@ let MOREOK=false,MORES=null;
 function loadMore(){if(MOREOK||MORES)return;const m=$('meta[name="fa-more"]');if(!m)return;const s=MORES=document.createElement("script");s.src=m.content;s.fetchPriority="low";
   s.onerror=()=>{s.remove();MORES=null};
   s.onload=()=>{const M=window.PMORE;if(!M)return;PLACES.forEach(p=>{const x=M[+p.id.slice(1)];if(!x)return;Object.assign(p,x);lapse(p,x)});window.PMORE=null;MOREOK=true;
-    document.querySelectorAll(".card .det:not([hidden])").forEach(d=>{const c=d.closest(".card"),p=c&&PLACES.find(q=>q.id===c.id),a=document.activeElement;if(p&&!(d.contains(a)&&/^(TEXTAREA|INPUT)$/.test(a.tagName)))fillDet(p,d)})};
+    document.querySelectorAll(".card .det:not([hidden])").forEach(d=>{const c=d.closest(".card"),p=c&&PLACES.find(q=>q.id===c.id),a=document.activeElement;if(p&&!(d.contains(a)&&/^(TEXTAREA|INPUT)$/.test(a.tagName)))fillDet(p,d)});freshSheet()};
   document.head.appendChild(s)}
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
 const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(p.gone){PLACES.splice(i,1);continue}if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
@@ -2332,7 +2353,7 @@ function renderSheet(){const s=$("#sheet"),prev=shotSheet(s);
 let PIN=null;
 const pinKey=()=>JSON.stringify([VIEW,XC,F.q,F.day,RANGE,F.tod,F.maxMin,F.cost,F.setting,F.topics,F.types,F.hs,F.lt,F.deal,F.dog,F.pg,F.pyo,F.want,F.fav,F.prac,F.incCheck,F.showSeason,F.showClosed,F.sort]);
 function goPlace(id){id=SAMEAS[id]||id;if(!PLACES.some(p=>p.id===id))return;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}
-  FOPEN=false;PIN={id,open:true,key:null};$("#list").innerHTML="";render();toResults(false)}
+  FOPEN=false;PIN={id,open:!PHONE.matches,key:null};$("#list").innerHTML="";render();toResults(false);if(PHONE.matches)openSheet(id)}
 document.addEventListener("click",e=>{if(!e.target.closest("[data-unpin]"))return;PIN=null;render();toResults(false)});
 function render(){setTimes();
   if(HOME.unset&&F.sort==="dist")F.sort="suggested";$("#sort option[value=dist]").disabled=!!HOME.unset;
@@ -2377,7 +2398,7 @@ function render(){setTimes();
   $("#list").innerHTML=(pr?`<div class="pinh"><span>From your link</span><button type="button" class="link" data-unpin="1">Back to the full list</button></div><div class="pinned">${cardHTML(pr)}</div>`:"")+(rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favorites yet. Tap a saved <b>★</b> and choose Favorite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`);
   if(pr&&PIN.open)openCard(PIN.id);
   $("#mapwrap").hidden=!F.map;$("#mapBtn").setAttribute("aria-pressed",F.map);$("#mapBtnT").textContent=F.map?"Hide map":"Map";$("#sort").value=F.sort;
-  if(F.map)drawMap();renderCal();renderSoon();renderBell();updateFbar()}
+  if(F.map)drawMap();renderCal();renderSoon();renderBell();updateFbar();freshSheet()}
 /* ---------- Filters bar: sits right above the results and sticks under the header while scrolling; the panel drops down from it ---------- */
 let FBT=-1;
 function fbarTop(){const tabs=$(".tabs"),cs=getComputedStyle(tabs);return $(".top").offsetHeight+(cs.display==="none"||cs.position==="fixed"?0:tabs.offsetHeight)}
@@ -2449,6 +2470,7 @@ function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ri
   return`<span class="tag pyo">Pick your own${r.length?": "+esc(r.join(", ").toLowerCase()):""}</span>`}
 const monSpan=spec=>{const[a,b]=String(spec).split("-").map(Number);return isNaN(b)||a===b?MN[a-1]:MN[a-1]+"–"+MN[b-1]};
 const costLbl=p=>p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc.toFixed(2):"Fee varies";
+const PHONE=matchMedia("(max-width:600px)");
 function cardHTML({p,st}){
   const cost=costLbl(p);
   const hs=p.fl.includes("hsprog"),wantT=(p.cs||[]).filter(t=>F.topics.includes(t)).concat(p.tp.filter(t=>F.topics.includes(t)),p.tp.filter(t=>!F.topics.includes(t)));
@@ -2458,7 +2480,7 @@ function cardHTML({p,st}){
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=savedOf(p);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
-  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}"><button class="chead" type="button" aria-expanded="false" data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${fr?`<span class="st st-free${fr==="FREE"?"":" kf"}">${fr}</span>`:`<span class="st st-free st-cost" title="Has a fee" aria-label="Has a fee">$</span>`}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">See hours, parking &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}"><button class="chead" type="button" ${PHONE.matches?'aria-haspopup="dialog"':'aria-expanded="false"'} data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${fr?`<span class="st st-free${fr==="FREE"?"":" kf"}">${fr}</span>`:`<span class="st st-free st-cost" title="Has a fee" aria-label="Has a fee">$</span>`}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">See hours, parking &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 /* the star: tap ☆ to save to Want to go; tap a saved ★ or pink outline for a small menu (Want to go, Favorite, Remove) */
 /* a favorite is a little pink outline of the region (the builds swap in each region's shape) */
 const FAVSHAPE="M15.3 1.4L15.8 3.9L15.8 8.9L16.1 13.0L16.1 15.5L17.5 19.8L16.8 21.6L14.3 23.0L7.0 23.0L7.2 19.7L7.5 16.4L7.9 14.3L9.1 11.8L11.8 8.9L12.3 6.0L12.8 3.9L12.8 1.4Z";
@@ -2631,7 +2653,7 @@ function liveMap(el,p){if(LSTATE==="fail")return;if(LSTATE!=="ok"){LWAIT.push(()
   L.marker(p.ll,{interactive:false,keyboard:false,icon:L.divIcon({className:"mplpin",html:'<svg viewBox="0 0 26 36" width="26" height="36" aria-hidden="true">'+MPINP+'</svg>',iconSize:[26,36],iconAnchor:[13,36]})}).addTo(m);
   el._lm=m;el._ld=d;el.classList.add("live")}
 let MFOCUS=null;const mfSig=()=>JSON.stringify(F)+VIEW;
-document.addEventListener("click",e=>{const b=e.target.closest("[data-mapat]");if(!b)return;e.preventDefault();e.stopPropagation();const dl=$("#pmini");if(dl.open)dl.close();
+document.addEventListener("click",e=>{const b=e.target.closest("[data-mapat]");if(!b)return;e.preventDefault();e.stopPropagation();const dl=$("#pmini");if(dl.open)dl.close();if(psd.open)psd.close();
   setTab("places");if(VIEW!=="places")setView("places");F.map=true;MFOCUS={id:b.dataset.mapat,sig:mfSig()};render();
   $("#mapwrap").scrollIntoView({behavior:"smooth",block:"center"})});
 /* At-a-glance: small line icons for setting, amenities, dogs, ages and visit length; a week strip for hours and a month strip for seasons and crops */
@@ -2934,7 +2956,21 @@ function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll)
   if(NEARROWS.has(i))return go(NEARROWS.get(i));
   getJSON(drvURL(i)).then(j=>{if(j&&Array.isArray(j.m)){NEARROWS.set(i,j);go(j)}}).catch(()=>{})}
 function fillDet(p,d){d.innerHTML=detHTML(p);fillPrev(d);const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}
-function openCard(id,scroll){loadMore();const c=document.getElementById(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
+/* phones: a place's details in a sheet over whatever screen they are on (#psheet), headed like its card in the list. The list
+   stays put underneath, and redrawing it doesn't close the sheet. A #go link opens the sheet too, with its card waiting at the top of the list. */
+const psd=$("#psheet");let PSID=null,PSIG="";
+const psig=()=>JSON.stringify([PSID,MOREOK,ME&&ME.id,HOME.label,upTrips().filter(x=>x.pid===PSID).map(x=>[x.id,x.date,x.time,x.n,x.vis,x.going])]);
+function fillSheet(){const p=PLACES.find(x=>x.id===PSID),t=document.createElement("div");t.innerHTML=cardHTML({p,st:status(p)});const h=t.querySelector(".chead"),tg=t.querySelector(".tags"),ts=t.querySelector(".tstrip"),n=h.querySelector("h3");
+  n.id="psT";n.tabIndex=-1;tg.querySelectorAll(".cmore,.wstar").forEach(x=>x.remove());
+  $("#psBody").innerHTML=`<div class="psh">${h.innerHTML}</div>${tg.textContent.trim()?tg.outerHTML:""}${ts?ts.outerHTML:""}<div class="det"></div>`;PSIG=psig();if(psd.open)fillDet(p,$("#psBody .det"))}
+function openSheet(id){id=SAMEAS[id]||id;if(!PLACES.some(x=>x.id===id))return false;loadMore();PSID=id;fillSheet();
+  if(!psd.open){psd.showModal();fillDet(PLACES.find(x=>x.id===id),$("#psBody .det"))}psd.scrollTop=0;$("#psT").focus({preventScroll:true});return true}
+/* sign-in, a trip joined or the rest of the listing arriving: bring an open sheet up to date, unless something is being typed in it */
+function freshSheet(){if(!psd.open||psig()===PSIG||[...psd.querySelectorAll("textarea,input")].some(f=>f===document.activeElement||f.value.trim()&&/^text/.test(f.type)))return;const y=psd.scrollTop,f=document.activeElement===$("#psT");fillSheet();psd.scrollTop=y;if(f)$("#psT").focus({preventScroll:true})}
+psd.addEventListener("close",()=>{const id=PSID;PSID=null;$("#psBody").innerHTML="";
+  /* the list may have been redrawn meanwhile: put the focus back on the card */
+  if(document.activeElement===document.body){const c=document.getElementById(id),h=c&&c.querySelector(".chead");if(h)h.focus({preventScroll:true})}});
+function openCard(id,scroll){loadMore();const c=document.getElementById(id);if(PHONE.matches&&(!c||c.querySelector(".det").hidden))return openSheet(id);if(!c)return false;const b=c.querySelector(".chead"),d=c.querySelector(".det"),p=PLACES.find(x=>x.id===id);
   if(d.hidden){d.hidden=false;fillDet(p,d);b.setAttribute("aria-expanded","true")}else if(!scroll){d.hidden=true;b.setAttribute("aria-expanded","false")}
   if(scroll){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),1600)}return true}
 /* Small place card, opened from a place named in listing, event or food text ([data-plink], see PLNK). "See full listing"
@@ -2949,7 +2985,7 @@ function openMini(id){id=SAMEAS[id]||id;const p=PLACES.find(x=>x.id===id),dl=$("
   if(!dl.open)dl.showModal();fillPrev(dl);$("#pmini [data-pmfull]").focus()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-plink],[data-pmfull]");if(!b)return;e.preventDefault();e.stopPropagation();
   if(b.dataset.plink)openMini(b.dataset.plink);else{$("#pmini").close();showPlace(b.dataset.pmfull)}});
-function showPlace(id){id=SAMEAS[id]||id;setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
+function showPlace(id){id=SAMEAS[id]||id;if(PHONE.matches){openSheet(id);return}setTab("places");if(VIEW!=="places"){VIEW="places";document.body.dataset.view="places";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view==="places")));syncTabs()}if(!openCard(id,true)){const at=SHOWN.findIndex(r=>r.p.id===id);if(at>=0){LIMIT=Math.max(LIMIT,Math.ceil((at+1)/PAGE_SIZE)*PAGE_SIZE);render();openCard(id,true);return}const p=PLACES.find(x=>x.id===id);Object.assign(F,DEF,{q:p.n,day:"any",sort:F.sort});FOPEN=false;render();openCard(id,true)}}
 function renderHints(){let h="";
   if(WX&&!anyDay()&&F.setting!=="in"){const i=WX.time.indexOf(F.day);if(i>=0&&WX.precipitation_probability_max[i]>=60)h=`<div class="hint"><span>Rain is ${WX.precipitation_probability_max[i]}% likely ${esc(relDay(parseYmd(F.day)))}.</span><button type="button" data-hint="in">Show indoor places</button></div>`}
   if(HOME.unset)h+=`<div class="hint"><span>Showing all of New Hampshire.</span><button type="button" class="hloc" data-fromfocus="1">Choose your starting location</button></div>`;
@@ -3160,7 +3196,7 @@ const near=(ll,r)=>!ll||HOME.unset||miles(HOME.ll,ll)<=r;
 const inView=x=>isFr(x)||near((placeOf(x.pid)||{}).ll,TRIP_RADIUS);
 const frTrip=x=>isFr(x)||(x.members||[]).some(m=>isFriend(m.id));
 const inPlan=x=>TV==="friends"&&FR_OK?frTrip(x):inView(x);
-document.addEventListener("click",e=>{if(e.target.closest("[data-soonall]")){SOON_ALL=!SOON_ALL;renderSoon()}if(e.target.closest("[data-soonlater]")){SOON_LATER=!SOON_LATER;renderSoon()}if(e.target.closest("[data-findplace]")){setTab("places");const q=$("#q");q.scrollIntoView({behavior:"smooth",block:"center"});q.focus({preventScroll:true})}const o=e.target.closest("[data-cardopen]");if(o){e.stopPropagation();const c=document.getElementById(o.dataset.cardopen),d=c&&c.querySelector(".det");if(d&&!d.hidden){c.querySelector(".det .ptrips")?.scrollIntoView({behavior:"smooth",block:"center"})}else openCard(o.dataset.cardopen,false)}});
+document.addEventListener("click",e=>{if(e.target.closest("[data-soonall]")){SOON_ALL=!SOON_ALL;renderSoon()}if(e.target.closest("[data-soonlater]")){SOON_LATER=!SOON_LATER;renderSoon()}if(e.target.closest("[data-findplace]")){setTab("places");const q=$("#q");q.scrollIntoView({behavior:"smooth",block:"center"});q.focus({preventScroll:true})}const o=e.target.closest("[data-cardopen]");if(o){e.stopPropagation();if(psd.open){$("#psBody .ptrips")?.scrollIntoView({block:"center"});return}const c=document.getElementById(o.dataset.cardopen),d=c&&c.querySelector(".det");if(d&&!d.hidden){c.querySelector(".det .ptrips")?.scrollIntoView({behavior:"smooth",block:"center"})}else openCard(o.dataset.cardopen,false)}});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-tv]");if(!b)return;TV=b.dataset.tv==="friends"?"friends":"all";store.set("fa.tv.v1",TV);renderSoon();renderCal()});
 
 const AGEL={"0-4":[0,4],"5-8":[5,8],"9-12":[9,12],"13+":[13,99]};
@@ -4231,7 +4267,10 @@ function renderSocial(){renderSoon();renderCal()}
    only when the toast ends (or the page closes), so Undo can still take it back. */
 let toastT,toastU=null,LATER=null;
 function flushUndo(){const f=LATER;LATER=null;if(f)f()}
-function toast(m,undo,label){const t=$("#toast");flushUndo();t.textContent=m;toastU=typeof undo==="function"?undo:null;t.classList.toggle("u",!!toastU);
+/* over a sheet the toast has to sit inside it: anything outside an open dialog is covered and can't be tapped */
+let DSTK=[];const topDlg=()=>DSTK.filter(d=>d.open).pop();
+document.addEventListener("close",e=>{const t=$("#toast");if(e.target.contains(t))(topDlg()||document.body).append(t)},true);
+function toast(m,undo,label){const t=$("#toast");flushUndo();{const h=PHONE.matches&&topDlg()||document.body;if(t.parentNode!==h)h.append(t)}t.textContent=m;toastU=typeof undo==="function"?undo:null;t.classList.toggle("u",!!toastU);
   if(toastU){const b=document.createElement("button");b.type="button";b.className="tundo";b.textContent=label||"Undo";b.onclick=()=>{const u=toastU;toastU=null;LATER=null;t.classList.remove("on","u");if(u)u()};t.append(b)}
   t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove("on","u");toastU=null;flushUndo()},toastU?5000:2600)}
 function undoable(m,commit,restore){toast(m,restore);LATER=commit}
@@ -4242,9 +4281,36 @@ document.addEventListener("pointerdown",e=>{const t=$("#toast");if(!t.classList.
    Added on first open (so dialogs built later get it too); focus still lands where it did before, not on the X. */
 const DLGX='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>';
 const addX=d=>{let x=d.querySelector(":scope>.dlgx");if(x)return x;x=document.createElement("button");x.type="button";x.className="dlgx";
-  x.setAttribute("aria-label","Close");x.title="Close";x.innerHTML=DLGX;x.onclick=()=>d.close();d.prepend(x);return x};
+  x.setAttribute("aria-label","Close");x.title="Close";x.innerHTML=DLGX;x.onclick=()=>d.close();d.prepend(x);sheetSwipe(d);return x};
+/* Phones: swipe a sheet down to close it. Only when the sheet itself is scrolled to its top (or from the grab bar), and never over
+   something that scrolls or drags by itself, so it can't fight with reading. With a trip form or a message begun, it asks first. */
+const TOUCHED=new WeakSet();
+function halfDone(d){const v=[...d.querySelectorAll("textarea,input,select")].filter(f=>f.getClientRects().length&&f.type!=="search"&&f.id!=="frQ");
+  if(v.some(f=>f.tagName==="TEXTAREA"&&f.value.trim()&&(f.value!==f.defaultValue||/^(chatIn|dmIn)$/.test(f.id))))return true;
+  return TOUCHED.has(d)&&(/^(plan|sugg)$/.test(d.id)?v.length>0:v.some(f=>/^(text|email|tel|url)$/.test(f.type)&&f.value.trim()))}
+function sheetSwipe(d){let g=null,run=0;
+  const touched=()=>TOUCHED.add(d),bd=o=>o==null?d.style.removeProperty("--bd"):d.style.setProperty("--bd",o.toFixed(2)),calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const clear=()=>{run++;d.style.transition=d.style.transform=d.style.pointerEvents="";bd()};
+  const slide=(y,ms,then)=>{const k=++run;if(calm())return then();d.style.transition="transform "+ms+"ms cubic-bezier(.2,.75,.25,1)";d.style.transform="translateY("+y+"px)";setTimeout(()=>{if(k===run)then()},ms+20)};
+  d.addEventListener("input",e=>{if(/^(plan|sugg)$/.test(d.id)||!/^(checkbox|radio)$/.test(e.target.type))touched()});
+  d.addEventListener("click",e=>{if(e.target.closest("#plAges button,#plWho button"))touched()});
+  d.addEventListener("close",()=>{TOUCHED.delete(d);g=null;clear();d.classList.remove("still")});
+  d.addEventListener("touchstart",e=>{if(g&&g.on)return;g=null;if(!PHONE.matches||e.touches.length>1)return;const t=e.touches[0],top=d.getBoundingClientRect().top,el=e.target;if(t.clientY<top)return;
+    if(t.clientY-top>30){if(d.scrollTop>0||el.closest("textarea,select,input[type=range],iframe,.leaflet-container,.smenu,.toast"))return;
+      for(let n=el;n&&n!==d;n=n.parentElement)if(n.scrollHeight>n.clientHeight+1&&/auto|scroll/.test(getComputedStyle(n).overflowY))return;
+      const s=getSelection();if(s&&!s.isCollapsed)return}
+    g={x:t.clientX,y:t.clientY,on:false,dy:0,v:0,at:e.timeStamp}},{passive:true});
+  d.addEventListener("touchmove",e=>{if(!g)return;const t=e.touches[0],dx=t.clientX-g.x,dy=t.clientY-g.y;
+    if(!g.on){if(Math.abs(dx)<2&&Math.abs(dy)<2)return;if(e.touches.length>1||!e.cancelable||dy<=Math.abs(dx)*1.2){g=null;return}
+      g.on=true;g.y=t.clientY;run++;d.classList.add("still");d.style.transition="none";e.preventDefault();return}
+    e.preventDefault();const y=Math.max(0,dy),dt=Math.max(1,e.timeStamp-g.at);g.v=.6*(y-g.dy)/dt+.4*g.v;g.dy=y;g.at=e.timeStamp;d.style.transform="translateY("+y+"px)";bd(1-Math.min(1,y/d.offsetHeight)*.8)},{passive:false});
+  const end=e=>{const q=g;g=null;if(!q||!q.on)return;if(e.timeStamp-q.at>90)q.v=0;
+    const go=e.type==="touchend"&&(q.dy>Math.min(140,d.offsetHeight*.3)||q.v>.5&&q.dy>24),ask=go&&halfDone(d);
+    if(go&&!ask){d.style.pointerEvents="none";bd(0);slide(d.offsetHeight+20,180,()=>{if(d.open)d.close();else clear()})}
+    else{bd(1);slide(0,200,()=>{clear();if(ask&&d.open&&confirm("Close this? What you've written hasn't been sent."))d.close()})}};
+  d.addEventListener("touchend",end);d.addEventListener("touchcancel",end)}
 {const P=HTMLDialogElement.prototype,sm=P.showModal,sh=P.show;
-  const wrap=f=>function(){const x=addX(this),r=f.call(this);if(document.activeElement===x){const n=[...this.querySelectorAll("button,[href],input,select,textarea,[tabindex]:not([tabindex='-1'])")].find(e=>e!==x&&!e.disabled&&e.getClientRects().length);if(n)n.focus({preventScroll:true})}return r};
+  const wrap=f=>function(){const x=addX(this),r=f.call(this);DSTK=DSTK.filter(d=>d!==this&&d.open).concat(this);if(document.activeElement===x){const n=[...this.querySelectorAll("button,[href],input,select,textarea,[tabindex]:not([tabindex='-1'])")].find(e=>e!==x&&!e.disabled&&e.getClientRects().length);if(n)n.focus({preventScroll:true})}return r};
   P.showModal=wrap(sm);P.show=wrap(sh)}
 /* a tap outside any dialog closes it, unless something was typed in it (so a stray tap can't lose it) */
 document.querySelectorAll("dialog").forEach(d=>{d.addEventListener("input",()=>{d.dataset.typed="1"});d.addEventListener("close",()=>{delete d.dataset.typed});
@@ -4463,7 +4529,7 @@ document.addEventListener("change",e=>{const t=e.target;
   function openRange(){A=RANGE?RANGE.a:null;B=RANGE?RANGE.b:null;if(A&&parseYmd(A)<t0()){A=null;B=null}const m=A?parseYmd(A):t0();M=new Date(m.getFullYear(),m.getMonth(),1);draw();dlg.showModal()}
   document.addEventListener("click",e=>{if(e.target.closest("[data-range]")){e.preventDefault();openRange()}});
   dlg.addEventListener("click",e=>{const b=e.target.closest("[data-rgd]");
-    if(e.target===dlg||e.target.closest("[data-rgclose]")){dlg.close();return}
+    if(e.target.closest("[data-rgclose]")){dlg.close();return}
     const mv=e.target.closest("[data-rgmon]");if(mv&&!mv.disabled){M=new Date(M.getFullYear(),M.getMonth()+ +mv.dataset.rgmon,1);draw();return}
     if(b&&!b.disabled){const k=b.dataset.rgd;
       if(!A||B||k<A){A=k;B=null}else if(k===A){B=null;go();return}
@@ -4558,7 +4624,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     const D=$("#rdDlg");if(D){
       document.addEventListener("click",e=>{const b=e.target.closest(".rdin[data-rdk]");if(!b)return;const r=seq[+b.dataset.rdk];
         $("#rdBody").innerHTML=`<div class="rdbar"><span class="rdk">${esc(R.title)}</span></div>`+piece(r,300);D.showModal()});
-      D.addEventListener("click",e=>{if(e.target===D||e.target.closest("[data-plink]"))D.close()},true)}}
+      D.addEventListener("click",e=>{if(e.target.closest("[data-plink]"))D.close()},true)}}
   /* stop where the place list ends (always keep the first piece) */
   const fit=()=>{if(C.classList.contains("off"))return;const end=$("#results").getBoundingClientRect().bottom;let first=true,cut=false;
     for(const a of L.children){a.hidden=cut;if(!cut&&!first&&a.getBoundingClientRect().bottom>end+40)a.hidden=cut=true;first=false}};
@@ -4995,12 +5061,13 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
   const lastTab=()=>{let i=S.length-1;while(i>0&&S[i].t!=="t")i--;return i};
   /* what is open now, lowest first */
   const cards=()=>[...document.querySelectorAll("#list article.card .det:not([hidden])")].filter(d=>!d.closest(".pinned")).map(d=>d.closest("article.card").id);
-  function open(){const a=HP||document.body.dataset.tab!=="plans"?cards().map(id=>({t:"c",id})):[],m=id=>a.push({t:"m",id});
+  function open(){const a=(HP||document.body.dataset.tab!=="plans"?cards():[]).concat(psd.open?[PSID]:[]).map(id=>({t:"c",id})),m=id=>a.push({t:"m",id});
     if(TI>=0){if(ACT)m("tour")}else if(FOPEN)m("filters");
     if(!$("#siteMenu").hidden)m("site");if(!$("#npanel").hidden)m("bell");if($("#smenu")&&!$("#smenu").hidden)m("star");if($("#calMenu"))m("cal");
-    document.querySelectorAll("dialog[open]").forEach(d=>a.push({t:"d",id:d.id}));return a}
+    document.querySelectorAll("dialog[open]").forEach(d=>{if(d!==psd)a.push({t:"d",id:d.id})});return a}/* a place's sheet counts as its card */
   function shut(x){
     if(x.t==="d"){const d=document.getElementById(x.id);if(d&&d.open)d.close()}
+    else if(x.t==="c"&&psd.open&&PSID===x.id)psd.close();
     else if(x.t==="c"){const c=document.getElementById(x.id),d=c&&c.querySelector(".det");if(!d||d.hidden)return;d.hidden=true;c.querySelector(".chead").setAttribute("aria-expanded","false");
       const y=c.getBoundingClientRect().top-fbarTop()-62;if(y<0)jump(window.scrollY+y)}/* read far down the card: come back to its heading */
     else if(x.id==="tour"){TI=-1;tourShow()}
@@ -5034,10 +5101,10 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
   /* put the screen back to what S says: close what is over it, return to its tab and scroll position, reopen the card that was open there */
   function show(gone){gone.slice().reverse().forEach(x=>{if(x.t!=="t")shut(x)});
     const i=lastTab(),t=S[i];if(t.k===key())return false;const[tab,view]=t.k.split("|");
-    open().forEach(shut);if(t.pin&&view==="places")PIN={id:t.pin,open:true,key:null};
+    open().forEach(shut);if(t.pin&&view==="places")PIN={id:t.pin,open:!PHONE.matches,key:null};
     setTab(tab);if(view!==VIEW)setView(view);if(t.lim>LIMIT&&view!=="events"){LIMIT=t.lim;render()}
     reopen(i);jump(t.y||0);requestAnimationFrame(()=>jump(t.y||0));return true}
-  function reopen(i){S.slice(i+1).forEach(x=>{const c=x.t==="c"&&document.getElementById(x.id);if(c&&c.querySelector(".det").hidden)openCard(x.id)})}
+  function reopen(i){S.slice(i+1).forEach(x=>{if(x.t!=="c")return;const c=document.getElementById(x.id);if(PHONE.matches?!psd.open:c&&c.querySelector(".det").hidden)openCard(x.id)})}
   function adopt(){/* a #link followed on this page: the browser has added an entry of its own */
     if(history.state)return;HI++;SPARE++;AHEAD=[];history.replaceState({fa:HI,s:SID},"");later()}
   addEventListener("popstate",e=>{const st=e.state;if(!st||st.fa==null)return adopt();
@@ -5068,7 +5135,7 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
     if(!HP&&!/^#(go|hsgo|subj|gift)=/.test(location.hash)){
       if(!f.day||f.day!=="any"&&f.day<T0){delete f.day;was.rg=null;was.wk=false}
       Object.keys(DEF).forEach(k=>{if(k in f&&k!=="map")F[k]=f[k]});XC=was.xc||"";RANGE=was.rg||null;WKND=!!was.wk;$("#q").value=F.q;dayChanged();
-      const i=lastTab(),t=S[i],[tab,view]=t.k.split("|");if(t.pin&&view==="places")PIN={id:t.pin,open:true,key:null};
+      const i=lastTab(),t=S[i],[tab,view]=t.k.split("|");if(t.pin&&view==="places")PIN={id:t.pin,open:!PHONE.matches,key:null};
       setTab(tab);if(view!==VIEW)setView(view);else render();if(t.lim>LIMIT&&view!=="events"){LIMIT=t.lim;render()}
       reopen(i);const back=()=>{if(!ACT)jump(t.y||0)};back();requestAnimationFrame(back);addEventListener("load",back,{once:true})}}
   SPARE=Math.max(0,HI-(S.length-1));later()}
