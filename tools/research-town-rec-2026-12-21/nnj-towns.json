@@ -85,26 +85,48 @@
   "site": "nnj",
   "town": "Butler",
   "county": "Morris",
-  "kind": "own",
-  "run_by": "Butler Recreation Department",
+  "kind": "neighbor",
+  "run_by": "Bloomingdale Recreation (Bloomingdale/Butler Youth Basketball), with shared Tri-Boro leagues",
   "serves": [
-   "Butler"
+   "Butler",
+   "Bloomingdale"
   ],
-  "serves_src": "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
+  "serves_src": "https://parksrec.egov.basgov.com/bloomingdalenj/Search?TagId=725",
   "sports": [
-   "cross country",
-   "skiing",
-   "table tennis"
+   "basketball",
+   "baseball",
+   "softball",
+   "tee ball"
   ],
-  "url": "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
-  "url_what": "department page",
+  "url": "https://parksrec.egov.basgov.com/bloomingdalenj/Search?TagId=725",
+  "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
-   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415"
+   "https://parksrec.egov.basgov.com/bloomingdalenj/Search?TagId=725",
+   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
+   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17416",
+   "https://www.butlerborough.com/cn/webpage.cfm?tpid=17413",
+   "https://www.bloomingdalenj.net/Documents/2015%5FTriboro%5FRegistration%2Epdf"
   ],
   "listing": null,
-  "others": [],
-  "note": "draft"
+  "others": [
+   {
+    "n": "Triboro Little League",
+    "url": "https://www.triborolittleleague.com/",
+    "what": "baseball and softball"
+   },
+   {
+    "n": "Butler Recreation Department",
+    "url": "https://www.butlerborough.com/cn/webpage.cfm?tpid=17415",
+    "what": "borough programs, cross country, skiing and summer recreation"
+   },
+   {
+    "n": "Butler Recreation sign-up",
+    "url": "https://register.communitypass.net/butler",
+    "what": "borough registration"
+   }
+  ],
+  "note": "Bloomingdale Recreation's program list titles its K to 8 league Bloomingdale/Butler Youth Basketball for 2026-27, but does not spell out rules for Butler residents. Triboro Little League says it serves Bloomingdale, Butler and Kinnelon on a 2015 form on the Bloomingdale borough site; the league's own site would not open. Butler's own recreation department names cross country, skiing and table tennis without details, and its page is mostly adult programs. Bloomingdale is in Passaic County, so any listing belongs in that batch."
  },
  {
   "site": "nnj",
@@ -555,11 +577,18 @@
   "url_what": "program list and sign-up",
   "link_ok": "opened",
   "src": [
-   "http://htra.info"
+   "http://htra.info",
+   "https://www.madisonhardingsoccer.com/about-us/"
   ],
-  "listing": null,
-  "others": [],
-  "note": "draft"
+  "listing": "new",
+  "others": [
+   {
+    "n": "Madison Harding Soccer Club",
+    "url": "https://www.madisonhardingsoccer.com/about-us/",
+    "what": "soccer, ages 5 to 15, Madison and Harding Township"
+   }
+  ],
+  "note": "A volunteer-style recreation association, not clearly a town department. Girls lacrosse has merged with Madison's program, and soccer and ice hockey are shared with Madison too, per the association's site. The association's site also points to Madison Little League and Softball."
  },
  {
   "site": "nnj",

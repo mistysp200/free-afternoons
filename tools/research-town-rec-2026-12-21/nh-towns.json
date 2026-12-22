@@ -174,21 +174,27 @@
   "town": "Deerfield",
   "county": "Rockingham",
   "pop": 4999,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Deerfield Parks & Recreation",
+  "serves": [
+   "Deerfield"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://deerfield.recdesk.com/Community/Program?category=3",
+  "url_what": "program list and sign-up",
+  "link_ok": "opened",
+  "src": [
+   "https://deerfield.recdesk.com/Community",
+   "https://deerfield.recdesk.com/Community/Program?category=3"
+  ],
   "listing": null,
   "others": [],
-  "looked": [
-   "townofdeerfieldnh.com/parks-recreation/links/online-registration"
-  ],
-  "note": "Not reached: page-reading limit."
+  "looked": [],
+  "note": "The Youth Sports category shows four current programs, but their names did not load for the reader. Soccer and basketball are known from the titles of older town flyers (2019). No listing written because no program facts could be read."
  },
  {
   "site": "nh",
@@ -267,19 +273,32 @@
   "town": "Fremont",
   "county": "Rockingham",
   "pop": 4958,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Fremont Athletic Association",
+  "serves": [
+   "Fremont"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://fremont-athletic-association.sportngin.com/",
+  "url_what": "youth sports page",
+  "link_ok": "refused",
+  "src": [
+   "https://www.fremont.nh.gov/node/1747",
+   "https://sanborncommunitybasketball.teamsnapsites.com"
+  ],
   "listing": null,
-  "others": [],
+  "others": [
+   {
+    "n": "Sanborn Community Basketball",
+    "url": "https://sanborncommunitybasketball.teamsnapsites.com",
+    "what": "basketball for Kingston, Newton and Fremont, K to grade 8"
+   }
+  ],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "blocked: fremont-athletic-association.sportngin.com. The town lists the Athletic Association among its Fremont organizations. Baseball is known from the title of a page on the association's own site."
  },
  {
   "site": "nh",
@@ -305,19 +324,28 @@
   "town": "Hampstead",
   "county": "Rockingham",
   "pop": 9144,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "league",
+  "run_by": "Greater Hampstead Civic Club",
+  "serves": [
+   "Hampstead"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
+  "sports": [
+   "basketball",
+   "soccer",
+   "golf"
+  ],
+  "url": "https://hampsteadcivicclub.org/",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://hampsteadcivicclub.org/",
+   "https://hampsteadcivicclub.org/basketball"
+  ],
+  "listing": "new",
   "others": [],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "The volunteer civic club runs kids' soccer and basketball. High school boys from nearby towns may play basketball too; the page names no towns."
  },
  {
   "site": "nh",
@@ -368,19 +396,28 @@
   "town": "Kingston",
   "county": "Rockingham",
   "pop": 6387,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "kind": "league",
+  "run_by": "Sanborn Community Basketball",
+  "serves": [
+   "Kingston",
+   "Newton",
+   "Fremont"
+  ],
+  "serves_src": "https://sanborncommunitybasketball.teamsnapsites.com",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://sanborncommunitybasketball.teamsnapsites.com",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://sanborncommunitybasketball.teamsnapsites.com",
+   "https://www.kingstonnh.gov/recreation"
+  ],
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "KINGSTON_NOTE"
  },
  {
   "site": "nh",
@@ -467,19 +504,28 @@
   "town": "Newton",
   "county": "Rockingham",
   "pop": 4830,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
-  "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
+  "kind": "league",
+  "run_by": "Sanborn Community Basketball",
+  "serves": [
+   "Kingston",
+   "Newton",
+   "Fremont"
+  ],
+  "serves_src": "https://sanborncommunitybasketball.teamsnapsites.com",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://sanborncommunitybasketball.teamsnapsites.com",
+  "url_what": "youth sports page",
+  "link_ok": "opened",
+  "src": [
+   "https://sanborncommunitybasketball.teamsnapsites.com",
+   "https://leagues.bluesombrero.com/newtonbsa"
+  ],
   "listing": null,
   "others": [],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "NEWTON_NOTE"
  },
  {
   "site": "nh",
@@ -521,19 +567,34 @@
   "town": "Northwood",
   "county": "Rockingham",
   "pop": 4757,
-  "kind": "notreached",
-  "run_by": null,
-  "serves": [],
+  "kind": "own",
+  "run_by": "Northwood Recreation Department",
+  "serves": [
+   "Northwood"
+  ],
   "serves_src": null,
-  "sports": [],
-  "url": null,
-  "url_what": null,
-  "link_ok": null,
-  "src": [],
-  "listing": null,
-  "others": [],
+  "sports": [
+   "skiing",
+   "snowboarding",
+   "baseball"
+  ],
+  "url": "https://www.northwoodnh.org/entity/-25",
+  "url_what": "department page",
+  "link_ok": "opened",
+  "src": [
+   "https://www.northwoodnh.org/entity/-25",
+   "https://leagues.bluesombrero.com/northwoodyouthbaseball"
+  ],
+  "listing": "new",
+  "others": [
+   {
+    "n": "Northwood Youth Baseball",
+    "url": "https://leagues.bluesombrero.com/northwoodyouthbaseball",
+    "what": "baseball and T-ball, ages 4 to 12"
+   }
+  ],
   "looked": [],
-  "note": "Not reached: page-reading limit."
+  "note": "NORTHWOOD_NOTE"
  },
  {
   "site": "nh",
