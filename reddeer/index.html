@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BcB3TbgfWK+DJ3vDu3EznYqeaqzkogBQp76tfNEpG7g=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TRDm4tD3YEypLdbJoEZNDxhc0deRYBMBK76Wpa5AQck=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fa-data" content="261baa2ca4"><meta name="fa-more" content="places-more.js?v=afdc72c7fd">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
@@ -3419,11 +3419,11 @@ async function sendChat(){const x=S.trips.find(t=>t.id===TRIP),inp=$("#chatIn");
   delete CHATDRAFT[x.id];const now=$("#chatIn");if(now){now.value="";now.focus()}await addIncoming(x.id,data)}
 function openTrip(id){const x=S.trips.find(t=>t.id===id);if(!x||!placeOf(x.pid)){toast("That trip isn't available");return}TRIP=id;markTripNotes(id);$("#tripBody").innerHTML=tripHTML(x);renderChat(x);if(ME&&x.hostId===ME.id)loadRemoved(id);
   if(!tdlg.open){if(tdlg.showModal)tdlg.showModal();else tdlg.setAttribute("open","")}
-  try{history.replaceState(null,"","#trip="+id)}catch(e){}fillTripWx(x);syncChat(x)}
+  try{history.replaceState(history.state,"","#trip="+id)}catch(e){}fillTripWx(x);syncChat(x)}
 function refreshTrip(){if(!tdlg.open||!TRIP)return;const x=S.trips.find(t=>t.id===TRIP);if(!x)return;const keep=$("#tripWx")?$("#tripWx").innerHTML:"",inp=$("#chatIn"),typing=inp&&document.activeElement===inp,pos=inp&&inp.selectionStart,ib=$("#invBox"),pk=ib&&!ib.hidden&&PK.trip===TRIP;
   $("#tripBody").innerHTML=tripHTML(x);$("#tripWx").innerHTML=keep;$("#tripWx").hidden=!keep;renderChat(x);syncChat(x);if(pk&&canPick(x))pkMount($("#invBox"));
   const n=$("#chatIn");if(typing&&n){n.focus();n.setSelectionRange(pos,pos)}}
-tdlg.addEventListener("close",()=>{TRIP=null;dropChatSub();try{history.replaceState(null,"",location.href.split("#")[0])}catch(e){}});
+tdlg.addEventListener("close",()=>{TRIP=null;dropChatSub();try{history.replaceState(history.state,"",location.href.split("#")[0])}catch(e){}});
 tdlg.addEventListener("submit",e=>{if(e.target.id==="chatForm"){e.preventDefault();sendChat()}});
 tdlg.addEventListener("change",async e=>{const cb=e.target.closest("[data-tvis]");if(!cb)return;const id=cb.dataset.tvis,vis=cb.value,x=S.trips.find(t=>t.id===id);cb.disabled=true;
   const q=sb.from("trips").update({visibility:vis}),{error}=await(x&&x.series?q.eq("series_id",x.series).gte("trip_date",ymd(today())):q.eq("id",id));cb.disabled=false;
@@ -3666,7 +3666,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-dmopen],[d
   if(b.dataset.dmopen)openFriends(b.dataset.dmopen,true);else if(ORG){openFriends();RPVIEW=true;loadDMReports();renderFriends()}});
 /* a phone notification for a message opens #chat=<friend> */
 function chatFromHash(){const m=location.hash.match(/^#chat=([\w-]+)$/);if(!m||!AUTH_READY)return;if(!ME)return askSignIn("Sign in to read your messages.",chatFromHash);
-  try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}openFriends(m[1],true)}
+  try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}openFriends(m[1],true)}
 window.addEventListener("hashchange",chatFromHash);
 const siteURL=()=>location.origin+location.pathname;
 const touchDevice=()=>matchMedia("(pointer:coarse)").matches;
@@ -3694,7 +3694,7 @@ async function addByLink(code,why,dead){const{data:nm,error}=await sb.rpc("frien
   toast("Friend request sent to "+nm+(why?". You'll see the trip once they accept.":". You'll be friends once they accept."));return false}
 async function friendFromHash(){const m=location.hash.match(/^#friend=(\w+)$/);if(!m||!AUTH_READY)return;
   if(!ME)return askSignIn("Sign in to add your friend.",friendFromHash);
-  try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}
+  try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}
   if(MYCODE&&m[1]===MYCODE)return toast("That's your own friend link. Send it to someone else.");
   await addByLink(m[1])}
 window.addEventListener("hashchange",friendFromHash);
@@ -4132,7 +4132,7 @@ async function applySession(session){const uid=session&&session.user?session.use
   if(adlg.open)adlg.close();
   await Promise.all([loadTrips(),loadFriends(),loadBlocks(),loadHostWait(),loadSaved()]);loadNotifs();subNotifs();loadExtras();
   const fromG=takeGoogle();if(fromG){sb.auth.updateUser({data:{adult_confirmed:true}}).catch(()=>{});
-    if(/^#(trip|friend|chat)=/.test(fromG.hash)&&!location.hash)history.replaceState(null,"",fromG.hash);
+    if(/^#(trip|friend|chat)=/.test(fromG.hash)&&!location.hash)history.replaceState(history.state,"",fromG.hash);
     if(ME.name!=="New family")toast("You're signed in")}
   if(ME.name==="New family")openAccount(true);else runAfterSignIn();
   tripFromHash();friendFromHash();chatFromHash()}
@@ -4182,7 +4182,7 @@ $("#auGoogle").addEventListener("click",async()=>{
   const{error}=await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}});
   if(error){console.warn("Google sign-in failed:",error.status,error.code,error.message);authMsg("#auEmailErr","Google sign-in isn't working just now. Try the emailed code instead.")}});
 function takeGoogle(){try{const v=sessionStorage.getItem(GKEY);if(v)sessionStorage.removeItem(GKEY);return v?JSON.parse(v):null}catch(e){return null}}
-if(/[#&?]error=/.test(location.hash+location.search)){takeGoogle();setTimeout(()=>{history.replaceState(null,"",location.pathname);toast("Google sign-in didn't finish. Try again.")},500)}
+if(/[#&?]error=/.test(location.hash+location.search)){takeGoogle();setTimeout(()=>{history.replaceState(history.state,"",location.pathname);toast("Google sign-in didn't finish. Try again.")},500)}
 
 /* ---------- share the site ---------- */
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-share]");if(!b)return;e.preventDefault();
@@ -4573,13 +4573,13 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     document.addEventListener("click",e=>{const b=e.target.closest("[data-hsopen]");if(b){e.preventDefault();goHS(b.dataset.hsopen)}});
     $("#hsBtn").addEventListener("click",()=>goHS("start"));
     const fromHash=()=>{let m=location.hash.match(/^#homeschool(?:=(\w+))?$/);if(m)return location.replace(HSU+(m[1]&&m[1]!=="start"?"#"+m[1]:""));
-      m=location.hash.match(/^#hsgo=(places|events)$/);if(m){setTab("places");Object.assign(F,{hs:true});if(VIEW!==m[1])setView(m[1]);else render();setTimeout(()=>toResults(true));setTimeout(()=>{if(/^#hsgo=/.test(location.hash))history.replaceState(null,"",location.pathname+location.search)},1500);return}
-      m=location.hash.match(/^#subj=([\w-]+)$/);if(m){const ts=[...new Set(m[1].split("-"))].filter(t=>TOPN[t]);if(!ts.length)return history.replaceState(null,"",location.pathname+location.search);
+      m=location.hash.match(/^#hsgo=(places|events)$/);if(m){setTab("places");Object.assign(F,{hs:true});if(VIEW!==m[1])setView(m[1]);else render();setTimeout(()=>toResults(true));setTimeout(()=>{if(/^#hsgo=/.test(location.hash))history.replaceState(history.state,"",location.pathname+location.search)},1500);return}
+      m=location.hash.match(/^#subj=([\w-]+)$/);if(m){const ts=[...new Set(m[1].split("-"))].filter(t=>TOPN[t]);if(!ts.length)return history.replaceState(history.state,"",location.pathname+location.search);
         RANGE=null;F=Object.assign({},DEF,{sort:F.sort,map:F.map,day:"any",maxMin:ANYMIN,topics:ts});setTab("places");setView("places");SUBSIG=PAGESIG;
         /* stop at the filter chips just above the list, so the subject is in view */
         setTimeout(()=>{toResults(false);const c=$("#achips");if(c.offsetHeight)window.scrollBy(0,c.getBoundingClientRect().top-fbarTop()-$("#fbar").offsetHeight-10)});return}
-      m=location.hash.match(/^#go=(p\d+)$/);if(m){history.replaceState(null,"",location.pathname+location.search);goPlace(m[1])}};
-    let SUBSIG="";document.addEventListener("click",()=>setTimeout(()=>{if(/^#subj=/.test(location.hash)&&PAGESIG!==SUBSIG)history.replaceState(null,"",location.pathname+location.search)}));
+      m=location.hash.match(/^#go=(p\d+)$/);if(m){history.replaceState(history.state,"",location.pathname+location.search);goPlace(m[1])}};
+    let SUBSIG="";document.addEventListener("click",()=>setTimeout(()=>{if(/^#subj=/.test(location.hash)&&PAGESIG!==SUBSIG)history.replaceState(history.state,"",location.pathname+location.search)}));
     addEventListener("hashchange",fromHash);setTimeout(fromHash);
   }
   if(PAGE){
@@ -4658,7 +4658,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     return{ev:(k,h)=>ev.length?`<h3>${h||"Coming up"}</h3>`+ev.slice(0,k).map(({e,d})=>`<div class="hsev"><span class="evd"><b>${DOWS[d.getDay()]}</b>${esc(MN[d.getMonth()])} ${d.getDate()}</span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),btn(e.p),esc(e.p.t),HOME.unset||!Number.isFinite(e.p.min)?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></div>`).join(""):"",
       libs:id=>libs.length?`<h3 id="${id}">Library ${HW} programs</h3><ul>${libs.map(e=>`<li>${btn(e.p)}${e.p.n.includes(e.p.t)?"":` (${esc(e.p.t)})`}: ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).replace(/^./,c=>c.toLowerCase())):""}</li>`).join("")}</ul>`:""}};
   const hh=()=>document.documentElement.style.setProperty("--hh",(($(".top")||{}).offsetHeight||56)+"px");hh();addEventListener("resize",hh);
-  const hash=(t,k)=>{const want=t==="start"&&!k?"":"#"+t+(k?":"+k:"");if(location.hash!==want)history.replaceState(null,"",location.pathname+location.search+want)};
+  const hash=(t,k)=>{const want=t==="start"&&!k?"":"#"+t+(k?":"+k:"");if(location.hash!==want)history.replaceState(history.state,"",location.pathname+location.search+want)};
   /* a tab change brings the top of the tab's text back under the sticky tab row (only when the reader has scrolled past it) */
   /* drive minutes are worked out by render() on the planner; this page never runs it, so do the same here */
   const hsMins=()=>{if(HOME.unset||!HOME.ll)return;PLACES.forEach(p=>{if(!p.ll)return;const mi=miles(HOME.ll,p.ll),j=+p.id.slice(1),m=DROW?DROW.m[j]:null;p.mi=mi;p.min=m!=null?Math.max(3,m):driveMin(mi)})};
@@ -4854,10 +4854,10 @@ document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))re
 {const ab=$("#footAbout"),ad=$("#about");if(ab&&ad){ab.addEventListener("click",e=>{e.preventDefault();if(ad.showModal)ad.showModal();else ad.setAttribute("open","")});$("#aboutContact").addEventListener("click",()=>{ad.close();openSugg("idea")});$("#aboutPriv").addEventListener("click",e=>{e.preventDefault();ad.close();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")})}}
 /* freeafternoons.org/#privacy opens the privacy notice directly (Google's sign-in screen links here) */
 function privFromHash(){if(location.hash!=="#privacy")return;const d=$("#priv");if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute("open","")}
-$("#priv").addEventListener("close",()=>{if(location.hash==="#privacy")history.replaceState(null,"",location.pathname+location.search)});
+$("#priv").addEventListener("close",()=>{if(location.hash==="#privacy")history.replaceState(history.state,"",location.pathname+location.search)});
 window.addEventListener("hashchange",privFromHash);privFromHash();
 /* freeafternoons.org/#contact opens the contact form (the privacy page links here) */
-function contactFromHash(){if(location.hash!=="#contact")return;history.replaceState(null,"",location.pathname+location.search);openSugg("idea")}
+function contactFromHash(){if(location.hash!=="#contact")return;history.replaceState(history.state,"",location.pathname+location.search);openSugg("idea")}
 window.addEventListener("hashchange",contactFromHash);contactFromHash();
 async function tripFromHash(){const m=location.hash.match(/^#trip=([\w-]+)(?:&fr=(\w+))?$/);if(!m||!AUTH_READY)return;if(!ME)return askSignIn("Sign in to see this trip.",tripFromHash);if(TRIP===m[1])return;
   if(m[2]&&m[2]!==MYCODE&&!S.trips.some(x=>x.id===m[1])){if(!await addByLink(m[2]," to see this trip","This invite has expired. Ask the family who sent it for a new one."))return;await loadTrips()}
@@ -4958,13 +4958,105 @@ if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||""
     if(!calm)for(let k=0;k<30;k++){const f=document.createElement("i");f.className="gfl";f.style.left=Math.random()*100+"%";f.style.setProperty("--dx",(Math.random()*80-40)+"px");f.style.animationDuration=(6+Math.random()*4)+"s";f.style.animationDelay=(Math.random()*1.2)+"s";n.appendChild(f)}
     n.querySelector("[data-giftdone]").focus({preventScroll:true})};
   g.addEventListener("click",e=>{
-    if(e.target.closest("[data-giftdone]")){store.set("fa.gift.v1",1);g.classList.add("bye");history.replaceState(null,"",location.pathname+location.search);
+    if(e.target.closest("[data-giftdone]")){store.set("fa.gift.v1",1);g.classList.add("bye");history.replaceState(history.state,"",location.pathname+location.search);
       setTimeout(()=>{g.remove();document.body.classList.remove("giftopen");if(!store.get("fa.tour.v1",0)&&HOME.unset&&TI<0){TI=0;tourShow()}},450);return}
     if(g.classList.contains("torn")){if(e.target.closest("[data-gelev]")&&!g.classList.contains("shake")){clearTimeout(gT);rip()}return}
     g.classList.add("torn");gT=setTimeout(rip,(calm?300:1800)+120000)});
   let gT=0;const rip=()=>{if(g.classList.contains("shake"))return;g.classList.add("shake");setTimeout(()=>{g.classList.add("torn2");setTimeout(reveal,calm?300:1700)},calm?0:550)}}}
 /* nobody signed in here: start as a visitor, without the accounts library */
 if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>{});else setTimeout(()=>applySession(null));
+/* ---------- the Back button ----------
+   What the person has opened sits in one ordered list, S: the tab they are on, then whatever is open over it (a card, Filters,
+   a menu, a dialog), then the next tab, and so on. Browser history holds one entry per item, so each Back undoes exactly
+   one thing, and from the first screen it leaves as usual. sync() runs after every tap and lines history up with S: opening something adds an
+   entry, closing it with its own X takes the entry away again. A tab is listed once (the first screen aside), however often it is tapped, so nobody has to
+   press Back through a long trail. Entries are only numbered slots ({fa: position, s: list id}); what each one means lives in S, kept in
+   sessionStorage for a reload or a return from another page, with the filters and scroll position. */
+{const HP=!!document.body.dataset.page,KEEP=6*36e5,STO="fa.nav.v1";
+  const key=()=>HP?"page":(document.body.dataset.tab||"places")+"|"+VIEW;
+  const snap=()=>({y:window.scrollY,lim:LIMIT,pin:PIN?PIN.id:0});
+  const jump=y=>window.scrollTo({top:y,behavior:"instant"});
+  let SID="",S=[],AHEAD=[],HI=0,SPARE=0,BUSY=-1,busyT,ACT=false,CLK=snap(),HOLD=0,T;
+  const lastTab=()=>{let i=S.length-1;while(i>0&&S[i].t!=="t")i--;return i};
+  /* what is open now, lowest first */
+  const cards=()=>[...document.querySelectorAll("#list article.card .det:not([hidden])")].filter(d=>!d.closest(".pinned")).map(d=>d.closest("article.card").id);
+  function open(){const a=HP||document.body.dataset.tab!=="plans"?cards().map(id=>({t:"c",id})):[],m=id=>a.push({t:"m",id});
+    if(TI>=0){if(ACT)m("tour")}else if(FOPEN)m("filters");
+    if(!$("#siteMenu").hidden)m("site");if(!$("#npanel").hidden)m("bell");if($("#smenu")&&!$("#smenu").hidden)m("star");if($("#calMenu"))m("cal");
+    document.querySelectorAll("dialog[open]").forEach(d=>a.push({t:"d",id:d.id}));return a}
+  function shut(x){
+    if(x.t==="d"){const d=document.getElementById(x.id);if(d&&d.open)d.close()}
+    else if(x.t==="c"){const c=document.getElementById(x.id),d=c&&c.querySelector(".det");if(!d||d.hidden)return;d.hidden=true;c.querySelector(".chead").setAttribute("aria-expanded","false");
+      const y=c.getBoundingClientRect().top-fbarTop()-62;if(y<0)jump(window.scrollY+y)}/* read far down the card: come back to its heading */
+    else if(x.id==="tour"){TI=-1;tourShow()}
+    else if(x.id==="filters"){if(FOPEN){FOPEN=false;renderPlanner()}}
+    else if(x.id==="site"){$("#siteMenu").hidden=true;$("#siteSw").setAttribute("aria-expanded","false")}
+    else if(x.id==="bell")closeBell();else if(x.id==="star")closeStarMenu(1);
+    else if(x.id==="cal"){const m=$("#calMenu");if(m)m.remove();document.querySelectorAll("[data-ics]").forEach(n=>n.setAttribute("aria-expanded","false"))}}
+  const same=(a,b)=>a.t===b.t&&a.id===b.id;
+  function save(){try{const m=JSON.parse(sessionStorage.getItem(STO)||"{}");delete m[SID];const ks=Object.keys(m);while(ks.length>5)delete m[ks.shift()];
+    m[SID]={S,at:Date.now(),f:Object.assign({},F,{map:undefined}),xc:XC,rg:RANGE,wk:WKND};sessionStorage.setItem(STO,JSON.stringify(m))}catch(e){}}
+  const later=()=>{clearTimeout(T);T=setTimeout(sync,HOLD>Date.now()?HOLD-Date.now():0)};
+  /* a trip or privacy link's address belongs to the entry with that dialog, not the screen under it */
+  function push(){const u=location.href,h=location.hash,top=S[S.length-1];
+    if(top.t==="d"&&(top.id==="tripd"&&/^#trip=/.test(h)||top.id==="priv"&&h==="#privacy"))history.replaceState(history.state,"",location.pathname+location.search);
+    history.pushState({fa:++HI,s:SID},"",u)}
+  function sync(){if(HOLD>Date.now())return later();if(BUSY>=0)return;
+    let lt=lastTab();const K=key();
+    if(S[lt].k!==K){
+      if(!ACT)S[lt]={t:"t",k:K};/* a link opened straight onto this tab: it is the first screen */
+      else{Object.assign(S[lt],CLK);const c=S.slice(lt+1).filter(x=>x.t==="c");S=S.slice(0,lt+1).concat(c);
+        const j=S.findIndex((x,i)=>i&&x.t==="t"&&x.k===K);if(j>0){let e=j+1;while(e<S.length&&S[e].t!=="t")e++;S.splice(j,e-j)}
+        const z=S[S.length-1];if(!(z.t==="t"&&z.k===K))S.push({t:"t",k:K})}
+      lt=lastTab()}
+    const now=open(),kept=S.slice(lt+1).filter(x=>now.some(o=>same(o,x))),add=now.filter(o=>!kept.some(x=>same(o,x)));
+    S=S.slice(0,lt+1).filter(x=>x.t==="t"||!add.some(o=>same(o,x))).concat(kept,add);
+    const want=S.length-1;
+    if(want>HI){SPARE=0;AHEAD=[];while(HI<want)push()}
+    else if(want<HI-SPARE){SPARE=0;AHEAD=[];BUSY=want;clearTimeout(busyT);busyT=setTimeout(()=>{BUSY=-1;const st=history.state;if(st&&st.s===SID)HI=st.fa;sync()},1200);history.go(want-HI)}
+    else SPARE=HI-want;
+    save()}
+  /* put the screen back to what S says: close what is over it, return to its tab and scroll position, reopen the card that was open there */
+  function show(gone){gone.slice().reverse().forEach(x=>{if(x.t!=="t")shut(x)});
+    const i=lastTab(),t=S[i];if(t.k===key())return false;const[tab,view]=t.k.split("|");
+    open().forEach(shut);if(t.pin&&view==="places")PIN={id:t.pin,open:true,key:null};
+    setTab(tab);if(view!==VIEW)setView(view);if(t.lim>LIMIT&&view!=="events"){LIMIT=t.lim;render()}
+    reopen(i);jump(t.y||0);requestAnimationFrame(()=>jump(t.y||0));return true}
+  function reopen(i){S.slice(i+1).forEach(x=>{const c=x.t==="c"&&document.getElementById(x.id);if(c&&c.querySelector(".det").hidden)openCard(x.id)})}
+  function adopt(){/* a #link followed on this page: the browser has added an entry of its own */
+    if(history.state)return;HI++;SPARE++;AHEAD=[];history.replaceState({fa:HI,s:SID},"");later()}
+  addEventListener("popstate",e=>{const st=e.state;if(!st||st.fa==null)return adopt();
+    const k=st.fa;if(BUSY>=0){const mine=BUSY===k;BUSY=-1;clearTimeout(busyT);if(mine){HI=k;later();return}}
+    if(k===HI)return;clearTimeout(T);const tab=S[lastTab()];Object.assign(tab,snap());
+    if(k<HI){const gone=S.slice(k+1);S=S.slice(0,k+1);gone.forEach((x,i)=>AHEAD[k+1+i]=x);HI=k;SPARE=Math.max(0,HI-(S.length-1));
+      show(gone);save();if(!gone.length)history.back()/* nothing was open there any more: don't make them press twice */}
+    else{const was=S.length;for(let i=HI+1;i<=k;i++){const x=AHEAD[i];if(x&&!SPARE&&(x.t==="t"||x.t==="c"))S.push(x);else SPARE++}
+      HI=k;if(!show([]))reopen(Math.max(lastTab(),was-1));save()}});
+  addEventListener("hashchange",()=>adopt());
+  /* before any other handler runs: what the screen looked like when it was tapped */
+  addEventListener("click",e=>{if(e.isTrusted)ACT=true;CLK=snap();later();
+    const a=e.target.closest&&e.target.closest("a[href]");if(a&&!a.target&&!a.hasAttribute("download")&&!/^(#|mailto:|sms:|tel:)/.test(a.getAttribute("href"))&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)
+      setTimeout(()=>{if(!e.defaultPrevented){HOLD=Date.now()+1500;later()}})},true);
+  addEventListener("keydown",e=>{if(e.isTrusted&&!["Shift","Control","Alt","Meta"].includes(e.key))ACT=true;CLK=snap();later()},true);
+  document.addEventListener("close",later,true);addEventListener("scroll",()=>{if(S[S.length-1].id==="star")later()},{passive:true});
+  new MutationObserver(later).observe($("#list"),{childList:true});
+  {const P=HTMLDialogElement.prototype,f=P.showModal;P.showModal=function(){const r=f.call(this);sync();return r}}
+  addEventListener("pagehide",()=>{if(BUSY<0){const t=S[lastTab()];if(t.k===key())Object.assign(t,snap())}save()});
+  document.addEventListener("visibilitychange",()=>{if(document.hidden){const t=S[lastTab()];if(t.k===key())Object.assign(t,snap());save()}});
+  /* start: a fresh visit begins a new list; a reload, or Back from another page, picks up where it was */
+  const st=history.state;let was=null;try{was=st&&st.s&&JSON.parse(sessionStorage.getItem(STO)||"{}")[st.s]}catch(e){}
+  if(st&&st.fa>=0&&st.s){SID=st.s;HI=st.fa}else{SID=Date.now().toString(36)+Math.random().toString(36).slice(2,6);HI=0;history.replaceState({fa:0,s:SID},"")}
+  S=[{t:"t",k:key()}];
+  if(!HP)history.scrollRestoration="manual";
+  if(was&&was.S&&Date.now()-was.at<KEEP){S=was.S.slice(0,HI+1);while(S.length>1&&!/[tc]/.test(S[S.length-1].t))S.pop();
+    const T0=ymd(today()),f=was.f||{};
+    if(!HP&&!/^#(go|hsgo|subj|gift)=/.test(location.hash)){
+      if(!f.day||f.day!=="any"&&f.day<T0){delete f.day;was.rg=null;was.wk=false}
+      Object.keys(DEF).forEach(k=>{if(k in f&&k!=="map")F[k]=f[k]});XC=was.xc||"";RANGE=was.rg||null;WKND=!!was.wk;$("#q").value=F.q;dayChanged();
+      const i=lastTab(),t=S[i],[tab,view]=t.k.split("|");if(t.pin&&view==="places")PIN={id:t.pin,open:true,key:null};
+      setTab(tab);if(view!==VIEW)setView(view);else render();if(t.lim>LIMIT&&view!=="events"){LIMIT=t.lim;render()}
+      reopen(i);const back=()=>{if(!ACT)jump(t.y||0)};back();requestAnimationFrame(back);addEventListener("load",back,{once:true})}}
+  SPARE=Math.max(0,HI-(S.length-1));later()}
 if(!document.body.dataset.page)loadMore();
 }
 </script>
