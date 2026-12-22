@@ -1,0 +1,1555 @@
+{
+ "today": "2026-12-22",
+ "commit": "227ed4b3 2026-12-21T21:10:03-05:00",
+ "line": {
+  "hoursMissing": {
+   "max": 1,
+   "pct": true,
+   "say": "hours blank or \"check the website\""
+  },
+  "costMissing": {
+   "max": 1,
+   "pct": true,
+   "say": "cost blank or \"check the website\""
+  },
+  "parkingMissing": {
+   "max": 0,
+   "pct": true,
+   "say": "parking blank or \"check the website\""
+  },
+  "verify": {
+   "max": 1,
+   "pct": true,
+   "say": "listings still marked unconfirmed"
+  },
+  "pinsBad": {
+   "max": 0,
+   "pct": true,
+   "say": "pins rough and not marked approximate"
+  },
+  "foodFar": {
+   "max": 20,
+   "pct": true,
+   "say": "listings with no food pick within 6 miles"
+  },
+  "thinAreas": {
+   "max": 0,
+   "pct": false,
+   "say": "counties or areas under 25 places to visit"
+  },
+  "noEvents": {
+   "max": 0,
+   "pct": false,
+   "say": "counties or areas under 5 upcoming events"
+  },
+  "quietDays": {
+   "max": 0,
+   "pct": false,
+   "say": "days in the next 30 with under 3 family events (holidays aside)"
+  }
+ },
+ "areaMin": 25,
+ "eventMin": 5,
+ "regions": [
+  {
+   "region": "Maine",
+   "dir": ".",
+   "listings": 2369,
+   "todo": 545,
+   "visit": 1990,
+   "clubs": 379,
+   "hours": {
+    "filled": 2008,
+    "words": 183,
+    "checked": 132,
+    "missing": 46
+   },
+   "cost": {
+    "filled": 2007,
+    "checked": 25,
+    "missing": 337
+   },
+   "parking": {
+    "filled": 1318,
+    "address": 804,
+    "checked": 67,
+    "missing": 180,
+    "vague": 122
+   },
+   "restrooms": {
+    "filled": 489,
+    "checked": 359,
+    "missing": 1156,
+    "na": 365
+   },
+   "pins": {
+    "exact": 2043,
+    "approx": 305,
+    "rough": 21
+   },
+   "verify": 66,
+   "food": {
+    "picks": 183,
+    "within6": 2043,
+    "beyond6": 326,
+    "beyond8": 193
+   },
+   "facts": {
+    "none": 410,
+    "generalOnly": 38,
+    "one": 425,
+    "two": 300,
+    "threePlus": 1196
+   },
+   "tips": {
+    "filled": 2268,
+    "missing": 101
+   },
+   "events": {
+    "upcoming": 639,
+    "hosts": 159,
+    "next30": 936,
+    "medianDay": 34,
+    "quiet": []
+   },
+   "kinds": {
+    "museum": 108,
+    "historic": 98,
+    "rec": 161,
+    "trail": 896,
+    "farm": 51,
+    "beach": 28,
+    "swim": 129,
+    "play": 201,
+    "skate": 29,
+    "library": 228,
+    "volunteer": 15,
+    "lesson": 156,
+    "arts": 63,
+    "group": 39,
+    "game": 79,
+    "market": 45,
+    "camp": 20,
+    "thrift": 23
+   },
+   "areas": [
+    {
+     "area": "Androscoggin",
+     "listings": 76,
+     "visit": 58,
+     "notLib": 50,
+     "kinds": 11,
+     "towns": 14,
+     "townsWith": 12,
+     "hours": 0,
+     "cost": 8,
+     "parking": 8,
+     "verify": 4,
+     "food": 5,
+     "events": 60
+    },
+    {
+     "area": "Aroostook",
+     "listings": 111,
+     "visit": 97,
+     "notLib": 82,
+     "kinds": 12,
+     "towns": 90,
+     "townsWith": 31,
+     "hours": 3,
+     "cost": 30,
+     "parking": 21,
+     "verify": 7,
+     "food": 52,
+     "events": 0
+    },
+    {
+     "area": "Cumberland",
+     "listings": 516,
+     "visit": 393,
+     "notLib": 371,
+     "kinds": 14,
+     "towns": 28,
+     "townsWith": 27,
+     "hours": 6,
+     "cost": 36,
+     "parking": 22,
+     "verify": 13,
+     "food": 14,
+     "events": 237
+    },
+    {
+     "area": "Franklin",
+     "listings": 72,
+     "visit": 63,
+     "notLib": 51,
+     "kinds": 10,
+     "towns": 40,
+     "townsWith": 16,
+     "hours": 6,
+     "cost": 13,
+     "parking": 10,
+     "verify": 2,
+     "food": 19,
+     "events": 1
+    },
+    {
+     "area": "Hancock",
+     "listings": 191,
+     "visit": 174,
+     "notLib": 157,
+     "kinds": 12,
+     "towns": 43,
+     "townsWith": 28,
+     "hours": 3,
+     "cost": 14,
+     "parking": 9,
+     "verify": 3,
+     "food": 16,
+     "events": 39
+    },
+    {
+     "area": "Kennebec",
+     "listings": 132,
+     "visit": 98,
+     "notLib": 84,
+     "kinds": 11,
+     "towns": 29,
+     "townsWith": 22,
+     "hours": 2,
+     "cost": 33,
+     "parking": 12,
+     "verify": 0,
+     "food": 16,
+     "events": 57
+    },
+    {
+     "area": "Knox",
+     "listings": 145,
+     "visit": 125,
+     "notLib": 111,
+     "kinds": 12,
+     "towns": 19,
+     "townsWith": 17,
+     "hours": 2,
+     "cost": 9,
+     "parking": 4,
+     "verify": 0,
+     "food": 13,
+     "events": 24
+    },
+    {
+     "area": "Lincoln",
+     "listings": 132,
+     "visit": 122,
+     "notLib": 114,
+     "kinds": 10,
+     "towns": 20,
+     "townsWith": 18,
+     "hours": 4,
+     "cost": 5,
+     "parking": 3,
+     "verify": 1,
+     "food": 3,
+     "events": 17
+    },
+    {
+     "area": "Oxford",
+     "listings": 105,
+     "visit": 97,
+     "notLib": 80,
+     "kinds": 12,
+     "towns": 45,
+     "townsWith": 29,
+     "hours": 4,
+     "cost": 20,
+     "parking": 10,
+     "verify": 1,
+     "food": 40,
+     "events": 4
+    },
+    {
+     "area": "Penobscot",
+     "listings": 147,
+     "visit": 105,
+     "notLib": 88,
+     "kinds": 13,
+     "towns": 85,
+     "townsWith": 28,
+     "hours": 2,
+     "cost": 50,
+     "parking": 17,
+     "verify": 7,
+     "food": 25,
+     "events": 78
+    },
+    {
+     "area": "Piscataquis",
+     "listings": 51,
+     "visit": 48,
+     "notLib": 41,
+     "kinds": 10,
+     "towns": 47,
+     "townsWith": 11,
+     "hours": 1,
+     "cost": 24,
+     "parking": 12,
+     "verify": 4,
+     "food": 22,
+     "events": 3
+    },
+    {
+     "area": "Sagadahoc",
+     "listings": 91,
+     "visit": 77,
+     "notLib": 72,
+     "kinds": 14,
+     "towns": 10,
+     "townsWith": 10,
+     "hours": 0,
+     "cost": 6,
+     "parking": 8,
+     "verify": 4,
+     "food": 0,
+     "events": 16
+    },
+    {
+     "area": "Somerset",
+     "listings": 80,
+     "visit": 74,
+     "notLib": 59,
+     "kinds": 11,
+     "towns": 76,
+     "townsWith": 22,
+     "hours": 3,
+     "cost": 30,
+     "parking": 16,
+     "verify": 0,
+     "food": 18,
+     "events": 3
+    },
+    {
+     "area": "Waldo",
+     "listings": 107,
+     "visit": 100,
+     "notLib": 87,
+     "kinds": 14,
+     "towns": 26,
+     "townsWith": 23,
+     "hours": 0,
+     "cost": 8,
+     "parking": 2,
+     "verify": 7,
+     "food": 23,
+     "events": 19
+    },
+    {
+     "area": "Washington",
+     "listings": 137,
+     "visit": 133,
+     "notLib": 115,
+     "kinds": 10,
+     "towns": 68,
+     "townsWith": 35,
+     "hours": 6,
+     "cost": 33,
+     "parking": 12,
+     "verify": 6,
+     "food": 48,
+     "events": 0
+    },
+    {
+     "area": "York",
+     "listings": 276,
+     "visit": 226,
+     "notLib": 200,
+     "kinds": 13,
+     "towns": 29,
+     "townsWith": 27,
+     "hours": 4,
+     "cost": 18,
+     "parking": 14,
+     "verify": 7,
+     "food": 12,
+     "events": 81
+    }
+   ],
+   "line": [
+    {
+     "k": "hoursMissing",
+     "say": "hours blank or \"check the website\"",
+     "now": 46,
+     "allow": 23,
+     "left": 23,
+     "pass": false
+    },
+    {
+     "k": "costMissing",
+     "say": "cost blank or \"check the website\"",
+     "now": 337,
+     "allow": 23,
+     "left": 314,
+     "pass": false
+    },
+    {
+     "k": "parkingMissing",
+     "say": "parking blank or \"check the website\"",
+     "now": 180,
+     "allow": 0,
+     "left": 180,
+     "pass": false
+    },
+    {
+     "k": "verify",
+     "say": "listings still marked unconfirmed",
+     "now": 66,
+     "allow": 23,
+     "left": 43,
+     "pass": false
+    },
+    {
+     "k": "pinsBad",
+     "say": "pins rough and not marked approximate",
+     "now": 21,
+     "allow": 0,
+     "left": 21,
+     "pass": false
+    },
+    {
+     "k": "foodFar",
+     "say": "listings with no food pick within 6 miles",
+     "now": 326,
+     "allow": 473,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "thinAreas",
+     "say": "counties or areas under 25 places to visit",
+     "now": 0,
+     "allow": 0,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "noEvents",
+     "say": "counties or areas under 5 upcoming events",
+     "now": 6,
+     "allow": 0,
+     "left": 6,
+     "pass": false
+    },
+    {
+     "k": "quietDays",
+     "say": "days in the next 30 with under 3 family events (holidays aside)",
+     "now": 0,
+     "allow": 0,
+     "left": 0,
+     "pass": true
+    }
+   ],
+   "thin": [],
+   "noEvents": [
+    "Aroostook 0",
+    "Franklin 1",
+    "Oxford 4",
+    "Piscataquis 3",
+    "Somerset 3",
+    "Washington 0"
+   ]
+  },
+  {
+   "region": "New Hampshire",
+   "dir": "nh",
+   "listings": 645,
+   "todo": 180,
+   "visit": 584,
+   "clubs": 61,
+   "hours": {
+    "filled": 510,
+    "words": 59,
+    "checked": 0,
+    "missing": 76
+   },
+   "cost": {
+    "filled": 573,
+    "checked": 0,
+    "missing": 72
+   },
+   "parking": {
+    "filled": 187,
+    "address": 410,
+    "checked": 48,
+    "missing": 0,
+    "vague": 0
+   },
+   "restrooms": {
+    "filled": 85,
+    "checked": 0,
+    "missing": 499,
+    "na": 61
+   },
+   "pins": {
+    "exact": 572,
+    "approx": 40,
+    "rough": 33
+   },
+   "verify": 1,
+   "food": {
+    "picks": 69,
+    "within6": 520,
+    "beyond6": 125,
+    "beyond8": 68
+   },
+   "facts": {
+    "none": 157,
+    "generalOnly": 0,
+    "one": 113,
+    "two": 239,
+    "threePlus": 136
+   },
+   "tips": {
+    "filled": 538,
+    "missing": 107
+   },
+   "events": {
+    "upcoming": 224,
+    "hosts": 54,
+    "next30": 390,
+    "medianDay": 10,
+    "quiet": [
+     "2027-01-17",
+     "2027-01-18"
+    ]
+   },
+   "kinds": {
+    "beach": 25,
+    "trail": 126,
+    "historic": 22,
+    "swim": 15,
+    "rec": 44,
+    "camp": 5,
+    "farm": 14,
+    "play": 47,
+    "museum": 41,
+    "skate": 14,
+    "library": 221,
+    "market": 1,
+    "game": 18,
+    "thrift": 16,
+    "group": 20,
+    "arts": 6,
+    "lesson": 10
+   },
+   "areas": [
+    {
+     "area": "Belknap",
+     "listings": 30,
+     "visit": 28,
+     "notLib": 18,
+     "kinds": 8,
+     "towns": 12,
+     "townsWith": 10,
+     "hours": 3,
+     "cost": 4,
+     "parking": 0,
+     "verify": 0,
+     "food": 2,
+     "events": 23
+    },
+    {
+     "area": "Carroll",
+     "listings": 60,
+     "visit": 58,
+     "notLib": 43,
+     "kinds": 9,
+     "towns": 25,
+     "townsWith": 16,
+     "hours": 11,
+     "cost": 7,
+     "parking": 0,
+     "verify": 0,
+     "food": 12,
+     "events": 19
+    },
+    {
+     "area": "Cheshire",
+     "listings": 61,
+     "visit": 54,
+     "notLib": 30,
+     "kinds": 10,
+     "towns": 25,
+     "townsWith": 25,
+     "hours": 7,
+     "cost": 8,
+     "parking": 0,
+     "verify": 0,
+     "food": 20,
+     "events": 12
+    },
+    {
+     "area": "Coos",
+     "listings": 43,
+     "visit": 39,
+     "notLib": 25,
+     "kinds": 8,
+     "towns": 45,
+     "townsWith": 16,
+     "hours": 3,
+     "cost": 6,
+     "parking": 0,
+     "verify": 0,
+     "food": 31,
+     "events": 5
+    },
+    {
+     "area": "Grafton",
+     "listings": 97,
+     "visit": 90,
+     "notLib": 56,
+     "kinds": 12,
+     "towns": 44,
+     "townsWith": 35,
+     "hours": 13,
+     "cost": 11,
+     "parking": 0,
+     "verify": 1,
+     "food": 25,
+     "events": 25
+    },
+    {
+     "area": "Hillsborough",
+     "listings": 109,
+     "visit": 95,
+     "notLib": 65,
+     "kinds": 11,
+     "towns": 35,
+     "townsWith": 29,
+     "hours": 15,
+     "cost": 12,
+     "parking": 0,
+     "verify": 0,
+     "food": 5,
+     "events": 55
+    },
+    {
+     "area": "Merrimack",
+     "listings": 76,
+     "visit": 68,
+     "notLib": 39,
+     "kinds": 11,
+     "towns": 29,
+     "townsWith": 27,
+     "hours": 7,
+     "cost": 6,
+     "parking": 0,
+     "verify": 0,
+     "food": 14,
+     "events": 10
+    },
+    {
+     "area": "Rockingham",
+     "listings": 103,
+     "visit": 93,
+     "notLib": 55,
+     "kinds": 12,
+     "towns": 39,
+     "townsWith": 37,
+     "hours": 14,
+     "cost": 11,
+     "parking": 0,
+     "verify": 0,
+     "food": 2,
+     "events": 37
+    },
+    {
+     "area": "Strafford",
+     "listings": 40,
+     "visit": 34,
+     "notLib": 21,
+     "kinds": 7,
+     "towns": 15,
+     "townsWith": 13,
+     "hours": 1,
+     "cost": 4,
+     "parking": 0,
+     "verify": 0,
+     "food": 1,
+     "events": 25
+    },
+    {
+     "area": "Sullivan",
+     "listings": 26,
+     "visit": 25,
+     "notLib": 11,
+     "kinds": 7,
+     "towns": 16,
+     "townsWith": 13,
+     "hours": 2,
+     "cost": 3,
+     "parking": 0,
+     "verify": 0,
+     "food": 13,
+     "events": 13
+    }
+   ],
+   "line": [
+    {
+     "k": "hoursMissing",
+     "say": "hours blank or \"check the website\"",
+     "now": 76,
+     "allow": 6,
+     "left": 70,
+     "pass": false
+    },
+    {
+     "k": "costMissing",
+     "say": "cost blank or \"check the website\"",
+     "now": 72,
+     "allow": 6,
+     "left": 66,
+     "pass": false
+    },
+    {
+     "k": "parkingMissing",
+     "say": "parking blank or \"check the website\"",
+     "now": 0,
+     "allow": 0,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "verify",
+     "say": "listings still marked unconfirmed",
+     "now": 1,
+     "allow": 6,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "pinsBad",
+     "say": "pins rough and not marked approximate",
+     "now": 33,
+     "allow": 0,
+     "left": 33,
+     "pass": false
+    },
+    {
+     "k": "foodFar",
+     "say": "listings with no food pick within 6 miles",
+     "now": 125,
+     "allow": 129,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "thinAreas",
+     "say": "counties or areas under 25 places to visit",
+     "now": 0,
+     "allow": 0,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "noEvents",
+     "say": "counties or areas under 5 upcoming events",
+     "now": 0,
+     "allow": 0,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "quietDays",
+     "say": "days in the next 30 with under 3 family events (holidays aside)",
+     "now": 2,
+     "allow": 0,
+     "left": 2,
+     "pass": false
+    }
+   ],
+   "thin": [],
+   "noEvents": []
+  },
+  {
+   "region": "North Jersey",
+   "dir": "nnj",
+   "listings": 765,
+   "todo": 128,
+   "visit": 643,
+   "clubs": 122,
+   "hours": {
+    "filled": 639,
+    "words": 113,
+    "checked": 0,
+    "missing": 13
+   },
+   "cost": {
+    "filled": 684,
+    "checked": 0,
+    "missing": 81
+   },
+   "parking": {
+    "filled": 407,
+    "address": 267,
+    "checked": 59,
+    "missing": 32,
+    "vague": 106
+   },
+   "restrooms": {
+    "filled": 209,
+    "checked": 141,
+    "missing": 302,
+    "na": 113
+   },
+   "pins": {
+    "exact": 671,
+    "approx": 87,
+    "rough": 7
+   },
+   "verify": 2,
+   "food": {
+    "picks": 69,
+    "within6": 738,
+    "beyond6": 27,
+    "beyond8": 11
+   },
+   "facts": {
+    "none": 218,
+    "generalOnly": 18,
+    "one": 162,
+    "two": 99,
+    "threePlus": 268
+   },
+   "tips": {
+    "filled": 748,
+    "missing": 17
+   },
+   "events": {
+    "upcoming": 764,
+    "hosts": 110,
+    "next30": 872,
+    "medianDay": 31,
+    "quiet": []
+   },
+   "kinds": {
+    "trail": 142,
+    "beach": 16,
+    "historic": 33,
+    "museum": 39,
+    "game": 55,
+    "swim": 24,
+    "market": 14,
+    "arts": 12,
+    "library": 108,
+    "rec": 87,
+    "farm": 53,
+    "play": 109,
+    "skate": 8,
+    "camp": 8,
+    "lesson": 19,
+    "group": 17,
+    "thrift": 21
+   },
+   "areas": [
+    {
+     "area": "Bergen",
+     "listings": 81,
+     "visit": 69,
+     "notLib": 52,
+     "kinds": 12,
+     "towns": 70,
+     "townsWith": 35,
+     "hours": 2,
+     "cost": 7,
+     "parking": 4,
+     "verify": 1,
+     "food": 0,
+     "events": 160
+    },
+    {
+     "area": "Essex",
+     "listings": 51,
+     "visit": 43,
+     "notLib": 34,
+     "kinds": 11,
+     "towns": 30,
+     "townsWith": 16,
+     "hours": 1,
+     "cost": 1,
+     "parking": 7,
+     "verify": 0,
+     "food": 0,
+     "events": 131
+    },
+    {
+     "area": "Hudson",
+     "listings": 15,
+     "visit": 13,
+     "notLib": 13,
+     "kinds": 6,
+     "towns": 12,
+     "townsWith": 5,
+     "hours": 0,
+     "cost": 0,
+     "parking": 1,
+     "verify": 0,
+     "food": 0,
+     "events": 20
+    },
+    {
+     "area": "Hunterdon",
+     "listings": 37,
+     "visit": 33,
+     "notLib": 29,
+     "kinds": 8,
+     "towns": 16,
+     "townsWith": 13,
+     "hours": 1,
+     "cost": 1,
+     "parking": 0,
+     "verify": 0,
+     "food": 3,
+     "events": 0
+    },
+    {
+     "area": "Middlesex",
+     "listings": 34,
+     "visit": 33,
+     "notLib": 25,
+     "kinds": 9,
+     "towns": 28,
+     "townsWith": 18,
+     "hours": 1,
+     "cost": 1,
+     "parking": 2,
+     "verify": 0,
+     "food": 0,
+     "events": 20
+    },
+    {
+     "area": "Monmouth",
+     "listings": 5,
+     "visit": 5,
+     "notLib": 3,
+     "kinds": 4,
+     "towns": 7,
+     "townsWith": 4,
+     "hours": 0,
+     "cost": 0,
+     "parking": 2,
+     "verify": 0,
+     "food": 1,
+     "events": 0
+    },
+    {
+     "area": "Morris",
+     "listings": 203,
+     "visit": 153,
+     "notLib": 124,
+     "kinds": 11,
+     "towns": 70,
+     "townsWith": 46,
+     "hours": 1,
+     "cost": 33,
+     "parking": 2,
+     "verify": 0,
+     "food": 2,
+     "events": 306
+    },
+    {
+     "area": "Passaic",
+     "listings": 88,
+     "visit": 65,
+     "notLib": 57,
+     "kinds": 10,
+     "towns": 25,
+     "townsWith": 14,
+     "hours": 2,
+     "cost": 6,
+     "parking": 4,
+     "verify": 1,
+     "food": 1,
+     "events": 45
+    },
+    {
+     "area": "Somerset",
+     "listings": 42,
+     "visit": 40,
+     "notLib": 27,
+     "kinds": 7,
+     "towns": 49,
+     "townsWith": 19,
+     "hours": 1,
+     "cost": 0,
+     "parking": 2,
+     "verify": 0,
+     "food": 0,
+     "events": 21
+    },
+    {
+     "area": "Sussex",
+     "listings": 53,
+     "visit": 45,
+     "notLib": 39,
+     "kinds": 9,
+     "towns": 32,
+     "townsWith": 19,
+     "hours": 2,
+     "cost": 11,
+     "parking": 4,
+     "verify": 0,
+     "food": 2,
+     "events": 17
+    },
+    {
+     "area": "Union",
+     "listings": 33,
+     "visit": 27,
+     "notLib": 25,
+     "kinds": 8,
+     "towns": 23,
+     "townsWith": 14,
+     "hours": 1,
+     "cost": 2,
+     "parking": 0,
+     "verify": 0,
+     "food": 0,
+     "events": 11
+    },
+    {
+     "area": "Warren",
+     "listings": 47,
+     "visit": 45,
+     "notLib": 41,
+     "kinds": 10,
+     "towns": 36,
+     "townsWith": 14,
+     "hours": 0,
+     "cost": 7,
+     "parking": 3,
+     "verify": 0,
+     "food": 5,
+     "events": 0
+    }
+   ],
+   "line": [
+    {
+     "k": "hoursMissing",
+     "say": "hours blank or \"check the website\"",
+     "now": 13,
+     "allow": 7,
+     "left": 6,
+     "pass": false
+    },
+    {
+     "k": "costMissing",
+     "say": "cost blank or \"check the website\"",
+     "now": 81,
+     "allow": 7,
+     "left": 74,
+     "pass": false
+    },
+    {
+     "k": "parkingMissing",
+     "say": "parking blank or \"check the website\"",
+     "now": 32,
+     "allow": 0,
+     "left": 32,
+     "pass": false
+    },
+    {
+     "k": "verify",
+     "say": "listings still marked unconfirmed",
+     "now": 2,
+     "allow": 7,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "pinsBad",
+     "say": "pins rough and not marked approximate",
+     "now": 7,
+     "allow": 0,
+     "left": 7,
+     "pass": false
+    },
+    {
+     "k": "foodFar",
+     "say": "listings with no food pick within 6 miles",
+     "now": 27,
+     "allow": 153,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "thinAreas",
+     "say": "counties or areas under 25 places to visit",
+     "now": 1,
+     "allow": 0,
+     "left": 1,
+     "pass": false
+    },
+    {
+     "k": "noEvents",
+     "say": "counties or areas under 5 upcoming events",
+     "now": 2,
+     "allow": 0,
+     "left": 2,
+     "pass": false
+    },
+    {
+     "k": "quietDays",
+     "say": "days in the next 30 with under 3 family events (holidays aside)",
+     "now": 0,
+     "allow": 0,
+     "left": 0,
+     "pass": true
+    }
+   ],
+   "thin": [
+    "Hudson"
+   ],
+   "noEvents": [
+    "Hunterdon 0",
+    "Warren 0"
+   ]
+  },
+  {
+   "region": "Central Alberta",
+   "dir": "reddeer",
+   "listings": 929,
+   "todo": 271,
+   "visit": 819,
+   "clubs": 110,
+   "hours": {
+    "filled": 685,
+    "words": 162,
+    "checked": 44,
+    "missing": 38
+   },
+   "cost": {
+    "filled": 855,
+    "checked": 3,
+    "missing": 71
+   },
+   "parking": {
+    "filled": 301,
+    "address": 360,
+    "checked": 86,
+    "missing": 182,
+    "vague": 45
+   },
+   "restrooms": {
+    "filled": 281,
+    "checked": 154,
+    "missing": 388,
+    "na": 106
+   },
+   "pins": {
+    "exact": 713,
+    "approx": 214,
+    "rough": 2
+   },
+   "verify": 34,
+   "food": {
+    "picks": 96,
+    "within6": 746,
+    "beyond6": 183,
+    "beyond8": 157
+   },
+   "facts": {
+    "none": 332,
+    "generalOnly": 22,
+    "one": 301,
+    "two": 124,
+    "threePlus": 150
+   },
+   "tips": {
+    "filled": 865,
+    "missing": 64
+   },
+   "events": {
+    "upcoming": 434,
+    "hosts": 88,
+    "next30": 745,
+    "medianDay": 24,
+    "quiet": []
+   },
+   "kinds": {
+    "museum": 76,
+    "arts": 26,
+    "lesson": 28,
+    "trail": 103,
+    "historic": 37,
+    "play": 154,
+    "skate": 29,
+    "rec": 82,
+    "swim": 52,
+    "farm": 20,
+    "library": 138,
+    "volunteer": 11,
+    "beach": 18,
+    "group": 14,
+    "game": 39,
+    "market": 23,
+    "camp": 15,
+    "thrift": 64
+   },
+   "areas": [
+    {
+     "area": "Red Deer and Lacombe",
+     "listings": 245,
+     "visit": 183,
+     "notLib": 167,
+     "kinds": 14,
+     "towns": null,
+     "townsWith": 24,
+     "hours": 7,
+     "cost": 21,
+     "parking": 18,
+     "verify": 8,
+     "food": 10,
+     "events": 121
+    },
+    {
+     "area": "Olds, Didsbury and Sundre",
+     "listings": 50,
+     "visit": 42,
+     "notLib": 36,
+     "kinds": 11,
+     "towns": null,
+     "townsWith": 12,
+     "hours": 2,
+     "cost": 1,
+     "parking": 8,
+     "verify": 3,
+     "food": 8,
+     "events": 25
+    },
+    {
+     "area": "Rocky Mountain House and Nordegg",
+     "listings": 22,
+     "visit": 21,
+     "notLib": 18,
+     "kinds": 8,
+     "towns": null,
+     "townsWith": 4,
+     "hours": 0,
+     "cost": 1,
+     "parking": 1,
+     "verify": 2,
+     "food": 8,
+     "events": 3
+    },
+    {
+     "area": "Stettler, Hanna and Drumheller",
+     "listings": 87,
+     "visit": 82,
+     "notLib": 59,
+     "kinds": 14,
+     "towns": null,
+     "townsWith": 35,
+     "hours": 5,
+     "cost": 8,
+     "parking": 27,
+     "verify": 6,
+     "food": 38,
+     "events": 24
+    },
+    {
+     "area": "Camrose, Wetaskiwin and east",
+     "listings": 76,
+     "visit": 56,
+     "notLib": 32,
+     "kinds": 12,
+     "towns": null,
+     "townsWith": 30,
+     "hours": 5,
+     "cost": 16,
+     "parking": 23,
+     "verify": 0,
+     "food": 36,
+     "events": 24
+    },
+    {
+     "area": "Calgary",
+     "listings": 102,
+     "visit": 96,
+     "notLib": 95,
+     "kinds": 10,
+     "towns": null,
+     "townsWith": 2,
+     "hours": 0,
+     "cost": 1,
+     "parking": 14,
+     "verify": 3,
+     "food": 0,
+     "events": 84
+    },
+    {
+     "area": "Calgary's ring",
+     "listings": 78,
+     "visit": 78,
+     "notLib": 59,
+     "kinds": 13,
+     "towns": null,
+     "townsWith": 23,
+     "hours": 5,
+     "cost": 4,
+     "parking": 24,
+     "verify": 0,
+     "food": 13,
+     "events": 3
+    },
+    {
+     "area": "Banff, Canmore and Kananaskis",
+     "listings": 34,
+     "visit": 31,
+     "notLib": 28,
+     "kinds": 9,
+     "towns": null,
+     "townsWith": 6,
+     "hours": 0,
+     "cost": 1,
+     "parking": 1,
+     "verify": 0,
+     "food": 6,
+     "events": 4
+    },
+    {
+     "area": "Edmonton",
+     "listings": 62,
+     "visit": 60,
+     "notLib": 59,
+     "kinds": 11,
+     "towns": null,
+     "townsWith": 1,
+     "hours": 0,
+     "cost": 2,
+     "parking": 3,
+     "verify": 4,
+     "food": 0,
+     "events": 56
+    },
+    {
+     "area": "Edmonton's ring",
+     "listings": 131,
+     "visit": 128,
+     "notLib": 107,
+     "kinds": 12,
+     "towns": null,
+     "townsWith": 29,
+     "hours": 11,
+     "cost": 9,
+     "parking": 45,
+     "verify": 6,
+     "food": 29,
+     "events": 87
+    },
+    {
+     "area": "Parkland, Drayton Valley and west",
+     "listings": 31,
+     "visit": 31,
+     "notLib": 14,
+     "kinds": 8,
+     "towns": null,
+     "townsWith": 17,
+     "hours": 3,
+     "cost": 5,
+     "parking": 16,
+     "verify": 1,
+     "food": 27,
+     "events": 0
+    },
+    {
+     "area": "Lethbridge and southwest",
+     "listings": 0,
+     "visit": 0,
+     "notLib": 0,
+     "kinds": 0,
+     "towns": null,
+     "townsWith": 0,
+     "hours": 0,
+     "cost": 0,
+     "parking": 0,
+     "verify": 0,
+     "food": 0,
+     "events": 0
+    },
+    {
+     "area": "Medicine Hat, Brooks and southeast",
+     "listings": 11,
+     "visit": 11,
+     "notLib": 7,
+     "kinds": 6,
+     "towns": null,
+     "townsWith": 8,
+     "hours": 0,
+     "cost": 2,
+     "parking": 2,
+     "verify": 1,
+     "food": 8,
+     "events": 3
+    },
+    {
+     "area": "Jasper, Hinton and Edson",
+     "listings": 0,
+     "visit": 0,
+     "notLib": 0,
+     "kinds": 0,
+     "towns": null,
+     "townsWith": 0,
+     "hours": 0,
+     "cost": 0,
+     "parking": 0,
+     "verify": 0,
+     "food": 0,
+     "events": 0
+    },
+    {
+     "area": "Whitecourt, Slave Lake and Athabasca",
+     "listings": 0,
+     "visit": 0,
+     "notLib": 0,
+     "kinds": 0,
+     "towns": null,
+     "townsWith": 0,
+     "hours": 0,
+     "cost": 0,
+     "parking": 0,
+     "verify": 0,
+     "food": 0,
+     "events": 0
+    },
+    {
+     "area": "Lakeland, Cold Lake and Lloydminster",
+     "listings": 0,
+     "visit": 0,
+     "notLib": 0,
+     "kinds": 0,
+     "towns": null,
+     "townsWith": 0,
+     "hours": 0,
+     "cost": 0,
+     "parking": 0,
+     "verify": 0,
+     "food": 0,
+     "events": 0
+    },
+    {
+     "area": "Grande Prairie and Peace Country",
+     "listings": 0,
+     "visit": 0,
+     "notLib": 0,
+     "kinds": 0,
+     "towns": null,
+     "townsWith": 0,
+     "hours": 0,
+     "cost": 0,
+     "parking": 0,
+     "verify": 0,
+     "food": 0,
+     "events": 0
+    },
+    {
+     "area": "Fort McMurray and Wood Buffalo",
+     "listings": 0,
+     "visit": 0,
+     "notLib": 0,
+     "kinds": 0,
+     "towns": null,
+     "townsWith": 0,
+     "hours": 0,
+     "cost": 0,
+     "parking": 0,
+     "verify": 0,
+     "food": 0,
+     "events": 0
+    }
+   ],
+   "line": [
+    {
+     "k": "hoursMissing",
+     "say": "hours blank or \"check the website\"",
+     "now": 38,
+     "allow": 9,
+     "left": 29,
+     "pass": false
+    },
+    {
+     "k": "costMissing",
+     "say": "cost blank or \"check the website\"",
+     "now": 71,
+     "allow": 9,
+     "left": 62,
+     "pass": false
+    },
+    {
+     "k": "parkingMissing",
+     "say": "parking blank or \"check the website\"",
+     "now": 182,
+     "allow": 0,
+     "left": 182,
+     "pass": false
+    },
+    {
+     "k": "verify",
+     "say": "listings still marked unconfirmed",
+     "now": 34,
+     "allow": 9,
+     "left": 25,
+     "pass": false
+    },
+    {
+     "k": "pinsBad",
+     "say": "pins rough and not marked approximate",
+     "now": 2,
+     "allow": 0,
+     "left": 2,
+     "pass": false
+    },
+    {
+     "k": "foodFar",
+     "say": "listings with no food pick within 6 miles",
+     "now": 183,
+     "allow": 185,
+     "left": 0,
+     "pass": true
+    },
+    {
+     "k": "thinAreas",
+     "say": "counties or areas under 25 places to visit",
+     "now": 1,
+     "allow": 0,
+     "left": 1,
+     "pass": false
+    },
+    {
+     "k": "noEvents",
+     "say": "counties or areas under 5 upcoming events",
+     "now": 4,
+     "allow": 0,
+     "left": 4,
+     "pass": false
+    },
+    {
+     "k": "quietDays",
+     "say": "days in the next 30 with under 3 family events (holidays aside)",
+     "now": 0,
+     "allow": 0,
+     "left": 0,
+     "pass": true
+    }
+   ],
+   "thin": [
+    "Rocky Mountain House and Nordegg"
+   ],
+   "noEvents": [
+    "Rocky Mountain House and Nordegg 3",
+    "Calgary's ring 3",
+    "Banff, Canmore and Kananaskis 4",
+    "Parkland, Drayton Valley and west 0"
+   ]
+  }
+ ]
+}
