@@ -79,7 +79,12 @@ a{color:var(--sea2)}
 .lbar[hidden]{display:none}.lbar svg{display:block;color:var(--buoy)}.lbar .link{font-weight:600}.lbar .lx{border:0;background:none;color:var(--mute);font-size:16px;cursor:pointer;padding:4px 6px;margin-inline-start:4px}
 .lrow{display:flex;flex-wrap:wrap;gap:8px}.lclose{flex:none;min-width:40px;padding-inline:10px}
 /* small phones, signed in: the header is full, so Language lives in the footer (and the banner) there */
-@media(max-width:400px){.top:has(.notif:not([hidden])) .lbtn{display:none}}
+/* signed in, five controls share the row with the name: phones drop the globe (Language stays in the footer), then the name shrinks, then it takes two lines */
+@media(max-width:500px){.top:has(.notif:not([hidden])) .lbtn{display:none}}
+@media(max-width:440px){.top:has(.notif:not([hidden])) .bn{font-size:17px}}
+@media(max-width:409px){.top:has(.notif:not([hidden])) .bn{font-size:15.5px;line-height:1.05;white-space:normal}.top:has(.notif:not([hidden])) .bn :is(.w1,.w2){display:block}}
+@media(max-width:335px){.top:has(.notif:not([hidden])) .bn{font-size:14px}}
+@media(min-width:601px) and (max-width:760px){.top:has(.notif:not([hidden])) .lbtn{display:none}.top:has(.notif:not([hidden])) .bn{font-size:19px}}
 .lhow{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--soft);font-size:15px;line-height:1.5}.lhow h4{margin:0 0 6px;font-size:16px}.lhow ul{margin:0;padding-inline-start:20px}.lhow li{margin:3px 0}.lhow p{margin:8px 0 0;color:var(--mute);font-size:14px}
 .mybtn svg{width:15px;height:15px;vertical-align:-2px}
 .mlist .mt .who{display:block;font-size:13px;color:var(--mute)}
