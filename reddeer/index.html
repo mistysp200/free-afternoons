@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7dry6glFyfEKytTtcNUQ6YtUUn+RzAu/jlDDwRRNis4=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5xs11EuYnYsxeg21CBr8n6XwNlCM67Fe2OCSuCdvN34=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="261baa2ca4"><meta name="fa-more" content="places-more.js?v=afdc72c7fd"><meta name="fa-build" content="7d5a8c0cde83">
+<meta name="fa-data" content="261baa2ca4"><meta name="fa-more" content="places-more.js?v=afdc72c7fd"><meta name="fa-build" content="1b2166319413">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
 <meta name="description" content="900+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/">
@@ -4307,6 +4307,10 @@ document.querySelectorAll("dialog").forEach(d=>{d.addEventListener("input",()=>{
   d.addEventListener("click",e=>{if(e.target!==d||d.dataset.typed)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})});
 /* the phone tabs: Places and Events are both the list column, Trips is the trips column */
 function syncTabs(){const t=document.body.dataset.tab||"places";document.querySelectorAll("[data-tabbtn]").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tabbtn===t&&(!b.dataset.tview||b.dataset.tview===VIEW))))}
+/* phones: a soft fade as another tab's content comes in. It starts after the new screen is drawn and runs beside the page, so it never holds up a tap */
+const CALM=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+function softIn(){if(!PHONE.matches||CALM()||!document.body.animate)return;
+  (document.body.dataset.tab==="plans"?["#plans"]:["#achips","#hints",".lhead","#evrow","#list","#pager"]).forEach(q=>{const e=$(q);if(e&&!e.hidden)e.animate([{opacity:.25},{opacity:1}],{duration:180,easing:"ease-out"})})}
 function setTab(t){document.body.dataset.tab=t;syncTabs();if(t==="places"&&F.map)drawMap();syncFbar()}
 
 /* ---------- plan dialog ---------- */
@@ -4490,7 +4494,7 @@ document.addEventListener("click",e=>{
   else if(d.cal){CSEL=CSEL===d.cal?null:d.cal;renderCal()}
   else if(d.calback){CSEL=null;renderCal()}
   else if(d.findday){RANGE=null;F.day=d.findday;dayChanged();FOPEN=false;render();setTab("places");$(".hero").scrollIntoView({behavior:"smooth"})}
-  else if(d.tabbtn){setTab(d.tabbtn);if(d.tview&&d.tview!==VIEW)setView(d.tview);
+  else if(d.tabbtn){const on=el.getAttribute("aria-selected")==="true";setTab(d.tabbtn);if(d.tview&&d.tview!==VIEW)setView(d.tview);if(!on)softIn();
     /* the bottom tab bar on phones: open the tab at the top of its content */
     if(el.closest(".tabs")&&getComputedStyle(el.parentNode).position==="fixed")window.scrollTo({top:$(".cols").getBoundingClientRect().top+window.scrollY-$(".top").offsetHeight})}
   else if(d.join)joinTrip(d.join)});
@@ -5093,7 +5097,7 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
     const i=lastTab(),t=S[i];if(t.k===key())return false;const[tab,view]=t.k.split("|");
     open().forEach(shut);if(t.pin&&view==="places")PIN={id:t.pin,open:!PHONE.matches,key:null};
     setTab(tab);if(view!==VIEW)setView(view);if(t.lim>LIMIT&&view!=="events"){LIMIT=t.lim;render()}
-    reopen(i);jump(t.y||0);requestAnimationFrame(()=>jump(t.y||0));return true}
+    softIn();reopen(i);jump(t.y||0);requestAnimationFrame(()=>jump(t.y||0));return true}
   function reopen(i){S.slice(i+1).forEach(x=>{if(x.t!=="c")return;const c=document.getElementById(x.id);if(PHONE.matches?!psd.open:c&&c.querySelector(".det").hidden)openCard(x.id)})}
   function adopt(){/* a #link followed on this page: the browser has added an entry of its own */
     if(history.state)return;HI++;SPARE++;AHEAD=[];history.replaceState({fa:HI,s:SID},"");later()}
