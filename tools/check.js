@@ -75,7 +75,7 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
   const badCx = P.filter(p => p.cx && !(Array.isArray(p.cx) && p.cx.every(okCx)));
   if (badCx.length) fail(`${dir}/places.js: closed dates (cx) must be [from, to?, note?]: ` + badCx.map(p => p.n).join(", "));
   /* lapsing text (xt): [[until "YYYY-MM-DD", field, exact text, replacement?], ...]; the text must really be in the field, so a reworded listing cannot leave a dead note */
-  const badXt = P.filter(p => p.xt && !(Array.isArray(p.xt) && p.xt.every(x => Array.isArray(x) && /^20\d\d-\d\d-\d\d$/.test(x[0]) && typeof p[x[1]] === "string" && x[2] && p[x[1]].includes(x[2]))));
+  const badXt = P.filter(p => p.xt && !(Array.isArray(p.xt) && p.xt.every(x => Array.isArray(x) && /^20\d\d-\d\d-\d\d$/.test(x[0]) && x[2] && [].concat(p[x[1]] || []).some(v => typeof v === "string" && v.includes(x[2])))));
   if (badXt.length) fail(`${dir}/places.js: lapsing text (xt) must be [until, field, exact text in that field, replacement?]: ` + badXt.map(p => p.n).join(", "));
   try { const F = {}; new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F); ok(`${dir}: ${F.EATS.length} food spots`); }
   catch (e) { fail(`${dir}/eats.js: ` + e.message); }
@@ -88,6 +88,11 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
     for (const [text] of p.dy) { const k = text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       if (seen.has(k)) twice.push(`${seen.get(k)} and ${p.n}`); else seen.set(k, p.n); } }
   if (twice.length) fail("Did you know facts must not repeat: " + twice.slice(0, 8).join("; ")); else ok(`Did you know: ${seen.size} facts, no repeats`); }
+
+/* Why go bullets out of step with the write-up they came from (tools/why-go.js): a warning, never a failure */
+{ const L = require("./why-go.js").stale();
+  if (L.length) { console.log(`! Why go: ${L.length} places need their bullets (wg, wt) looked at, then node tools/why-go.js --accept "Name"`); L.slice(0, 15).forEach(x => console.log(`    ${x.reg}  ${x.p.n} (${x.p.t}): ${x.why}`)); if (L.length > 15) console.log("    … node tools/why-go.js lists them all"); }
+  else ok("Why go: every write-up matches its bullets"); }
 
 /* gap warnings (tools/gaps-log.md); they never block All clear. `node tools/check.js --gaps` lists them.
    (a) pins with under 4 decimals (read from the source text, so 44.1230 counts as 4); (a2) pins far from their town

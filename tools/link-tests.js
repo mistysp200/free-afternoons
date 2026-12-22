@@ -56,7 +56,7 @@ function load(k) {
 function texts(D) {
   const out = [];
   for (const p of D.live) {
-    for (const f of ["ed", "hs", "tip", "hsp", "pk"]) if (typeof p[f] === "string") out.push([p.n + " · " + f, p[f], p.id]);
+    for (const f of ["ed", "hs", "tip", "wg", "wt", "hsp", "pk"]) { const v = Array.isArray(p[f]) ? p[f].join(" ") : p[f]; if (typeof v === "string") out.push([p.n + " · " + f, v, p.id]); }
     if (p.hu && p.hu.length) out.push([p.n + " · hu", p.hu.join(" · "), p.id]);
   }
   for (const e of D.EV) if (e.ed) { const h = D.byName.get(e.at); out.push([e.n + " (event) · ed", e.ed, h && h.id]); }

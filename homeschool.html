@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cZvsJElyKknB8U0SKYX1qBQ4kX0EWFfD5R7RChg98oY=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Z+roKEnyx0P1AcRRxnM2t7dF+Gi/nRbTE8JXyYQ0izw=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="fcb7729d27"><meta name="fa-more" content="places-more.js?v=c703e349f2"><meta name="fa-build" content="ead30bfa8b33">
+<meta name="fa-data" content="fcb7729d27"><meta name="fa-more" content="places-more.js?v=9834ccd8f8"><meta name="fa-build" content="238150a55faf">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -30,7 +30,7 @@
 <link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=cbafff2d15" as="script">
+<link rel="preload" href="places-list.js?v=b3ac73c735" as="script">
 <link rel="preload" href="eats.js?v=85d1eb2cc3" as="script">
 <link rel="preload" href="events.js?v=25cde296a2" as="script">
 <link rel="preload" href="towns.js?v=cb69dd2523" as="script">
@@ -531,6 +531,10 @@ dialog.tcdlg{max-width:min(640px,calc(100vw - 24px))}
 .det div b{display:block;font-size:13px;color:var(--mute);font-weight:600}
 .det .sech{grid-column:1/-1;margin:14px 0 2px;padding-top:16px;border-top:2px solid color-mix(in srgb,var(--sea2) 45%,transparent);font:800 17px Archivo,sans-serif;color:var(--sea2)}
 .det .why{font-size:16px;line-height:1.5}
+.det .wwait{min-height:7em}
+.det .wgo{margin:0;padding:0;list-style:none;display:grid;gap:7px;line-height:1.4}
+.det .wgo li{position:relative;padding-left:18px}.det .wgo li::before{content:"";position:absolute;left:3px;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--sea2)}
+.det .wgo .wtip::before{background:light-dark(#c8962a,#e3bb55)}.det .wgo .wtip b{display:inline;margin-right:4px}
 .gt{display:grid;gap:10px}@container (min-width:720px){.det .gt{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.det .gt:has(.mprev.big){grid-template-columns:minmax(0,1fr)}}
 .det .sea .mo{margin-top:8px}
 .more>summary{list-style:none;cursor:pointer}.more>summary::-webkit-details-marker{display:none}
@@ -1714,7 +1718,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=cbafff2d15"></script>
+<script src="places-list.js?v=b3ac73c735"></script>
 <script src="eats.js?v=85d1eb2cc3"></script>
 <script src="events.js?v=25cde296a2"></script>
 <script src="towns.js?v=cb69dd2523"></script>
@@ -1759,15 +1763,15 @@ const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 /* summer camps (p.cm): [[name,ages,when,cost,url,until],…]; a camp row drops the day after its optional until date */
 {const T=ymd(new Date());PLACES.forEach(p=>{if(p.cm){p.cm=p.cm.filter(c=>!c[5]||T<=c[5]);if(!p.cm.length)delete p.cm}})}
 /* dated text that lapses by itself (p.xt): [[until,field,find,replacement?],…]. After "until" (a date, shown through that day) the exact text "find" in that field is swapped for the replacement, or dropped. Use it for holiday hours, "next session Dec 18" and the like */
-const lapse=(p,only)=>{if(!p.xt)return;const T=ymd(new Date());for(const[u,k,f,r]of p.xt)if((!only||k in only)&&T>u&&typeof p[k]==="string"&&p[k].includes(f))p[k]=p[k].replace(f,r||"").replace(/\s+([.,;:])/g,"$1").replace(/\s{2,}/g," ").trim()};
+const lapse=(p,only)=>{if(!p.xt)return;const T=ymd(new Date());for(const[u,k,f,r]of p.xt){if((only&&!(k in only))||T<=u)continue;const fix=s=>s.includes(f)?s.replace(f,r||"").replace(/\s+([.,;:])/g,"$1").replace(/\s{2,}/g," ").trim():s;if(typeof p[k]==="string")p[k]=fix(p[k]);else if(Array.isArray(p[k]))p[k]=p[k].map(fix).filter(Boolean)}};
 PLACES.forEach(p=>lapse(p));
 /* what only an open card shows (facts, sources, parking, links, date checked) comes in a second file, places-more.js, fetched as soon
    as the list is up (tools/build-list.js splits places.js). A card opened before it lands fills in when it does. */
 let MOREOK=false,MORES=null;
 function loadMore(){if(MOREOK||MORES)return;const m=$('meta[name="fa-more"]');if(!m)return;const s=MORES=document.createElement("script");s.src=m.content;s.fetchPriority="low";
-  s.onerror=()=>{s.remove();MORES=null};
-  s.onload=()=>{const M=window.PMORE;if(!M)return;PLACES.forEach(p=>{const x=M[+p.id.slice(1)];if(!x)return;Object.assign(p,x);lapse(p,x)});window.PMORE=null;MOREOK=true;
-    document.querySelectorAll(".card .det:not([hidden])").forEach(d=>{const c=d.closest(".card"),p=c&&PLACES.find(q=>q.id===c.id),a=document.activeElement;if(p&&!(d.contains(a)&&/^(TEXTAREA|INPUT)$/.test(a.tagName)))fillDet(p,d)});freshSheet()};
+  const refill=()=>{document.querySelectorAll(".card .det:not([hidden])").forEach(d=>{const c=d.closest(".card"),p=c&&PLACES.find(q=>q.id===c.id),a=document.activeElement;if(p&&!(d.contains(a)&&/^(TEXTAREA|INPUT)$/.test(a.tagName)))fillDet(p,d)});freshSheet()};
+  s.onerror=()=>{s.remove();MORES=null;PSIG="";refill()};
+  s.onload=()=>{const M=window.PMORE;if(!M)return;PLACES.forEach(p=>{const x=M[+p.id.slice(1)];if(!x)return;Object.assign(p,x);lapse(p,x)});window.PMORE=null;MOREOK=true;refill()};
   document.head.appendChild(s)}
 PLACES.forEach((p,i)=>{p.id="p"+i;p.fl=p.f?p.f.split(" "):[]});
 const SAMEAS={},SAMENAME={};for(let i=PLACES.length;i--;){const p=PLACES[i];if(p.gone){PLACES.splice(i,1);continue}if(!p.same)continue;const k=PLACES.find(q=>q.n===p.same&&!q.same);if(k){SAMEAS[p.id]=k.id;SAMENAME[p.n]=k.id;PLACES.splice(i,1)}}
@@ -2741,10 +2745,17 @@ const sec=(t,h)=>h.trim()?`<div class="w sech">${t}</div>${h}`:"";
 /* long hours, cost or parking text: the first sentence shows, a quiet "more" opens the rest */
 function lkMore(t,p,field){t=String(t||"");const id=p.id,k=t.indexOf(". ",40),ref=h=>RLNK.html(h,p,field);if(t.length<170||k<0||k>150)return ref(lk(t,id));
   return`<details class="more"><summary>${ref(lk(t.slice(0,k+1),id))} <span class="mlink">more</span></summary>${ref(lk(t.slice(k+2),id))}</details>`}
+/* Why go: quick bullets (wg), the local tip last (wt). A place with no bullets shows its write-up.
+   While the bullets are still on their way (places-more.js) the space is held blank, so text never swaps under a reader.
+   The bullets are linked as one text, so each place named still links once. */
+function whyHTML(p){if(!p.wg&&MORES&&!MOREOK)return`<div class="w why wwait"></div>`;
+  if(!p.wg||!p.wg.length)return`<div class="w why">${RLNK.html(lk(p.ed,p.id),p,"ed")}</div>${p.tip?`<div class="w"><b>Local tip</b>${RLNK.html(lk(p.tip,p.id),p,"tip")}</div>`:""}`;
+  const L=lk(p.wg.concat(p.wt||(p.wt===""?[]:p.tip||[])).join("\u0001"),p.id).split("\u0001").map((h,i)=>RLNK.html(h,p,i<p.wg.length?"ed":"tip"));
+  return`<ul class="w why wgo">${L.map((h,i)=>i<p.wg.length?`<li>${h}</li>`:`<li class="wtip"><b>Local tip</b> ${h}</li>`).join("")}</ul>`}
 function detHTML(p){
   const dy=dykHTML(p);
   const trips=(()=>{const all=ME?upTrips().filter(x=>x.pid===p.id&&inView(x)):[];const first=new Set((groupTrips(all).sort((a,b)=>a[0].date.localeCompare(b[0].date)||a[0].time.localeCompare(b[0].time))[0])||[]);const l=all.filter(t=>!first.has(t));if(!l.length)return"";return`<div class="w"><b>More trips here</b><div class="ptrips">${l.slice(0,6).map(t=>{const d=parseYmd(t.date),fd=fmtDay(d);return`<button class="link" type="button" data-trip="${t.id}">${esc(fd==="Today"||fd==="Tomorrow"?fd:DN[d.getDay()]+" "+MN[d.getMonth()]+" "+d.getDate())}, ${fmtTT(t)} · ${t.n} going</button>`}).join(" · ")}${l.length>6?` · ${l.length-6} more on the calendar`:""}</div></div>`})();
-  const why=`<div class="w why">${RLNK.html(lk(p.ed,p.id),p,"ed")}</div>${p.tip?`<div class="w"><b>Local tip</b>${RLNK.html(lk(p.tip,p.id),p,"tip")}</div>`:""}${dy}`;
+  const why=whyHTML(p)+dy;
   const plan=`${p.res&&p.res.length?`<div class="w res"><b>Before you go</b><ul>${p.res.filter(r=>/^https:\/\//.test(r[1])).map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join("")}</ul></div>`:""}
   ${tideBox(p)}<div><b>Hours</b>${weekHTML(p)}${lkMore(p.hs,p,"hs")}${p.m&&p.m!=="all"?`<span class="sea">${monHTML(p.m)}</span>`:""}</div>
   <div><b>Cost</b>${lkMore(p.ct,p,"ct")}</div>${hasDeal(p)?`<div class="w res deals"><b>Family deals</b><ul>${(p.dl||[]).map(d=>`<li>${esc(d[0])}${/^https:\/\//.test(d[1]||"")?` <a class="dsrc" href="${esc(d[1])}" target="_blank" rel="noopener">source</a>`:""}</li>`).join("")}${lpHTML(p)}</ul></div>`:""}${p.cm&&p.cm.length?`<div class="w res cmps"><b>Summer camps</b><ul>${p.cm.map(c=>`<li>${/^https:\/\//.test(c[4]||"")?`<a href="${esc(c[4])}" target="_blank" rel="noopener">${esc(c[0])}</a>`:esc(c[0])}${[c[1],c[2],c[3]].filter(Boolean).length?` <span class="cmw">· ${[c[1],c[2],c[3]].filter(Boolean).map(esc).join(" · ")}</span>`:""}</li>`).join("")}</ul></div>`:""}${lendsHTML(p)}
