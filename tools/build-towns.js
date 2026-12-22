@@ -143,25 +143,26 @@ for (const x of towns) {
   const { t, ps, slug } = x, url = `${BASE}towns/${slug}/`, title = `Things to do with kids in ${t}, Maine`;
   const picks = x.picks.map(k => { const id = k.split(":")[0], p = at.get(id); if (!p || !index(p) || p.t !== t) { note.push(`${t}: pick ${id}${p ? ` (${p.n})` : ""} is closed, merged or in another town; skipped`); return null; } return p; }).filter(Boolean);
   if (picks.length < 4) bad.push(`${t}: only ${picks.length} usable picks; choose more in tools/town-pages.json`);
+  const rest = ps.filter(p => !picks.includes(p));                   // "More in X" leaves out the places already under "Good places to start"
   const free = ps.filter(isFree).length, hs = ps.filter(p => p.hsp).sort(byName);
   const eats = (c.window.EATS || []).filter(e => e.t === t && e.web).sort((a, b) => miles(x.ll, a.ll) - miles(x.ll, b.ll));
   eats.filter(e => e.bo).forEach(e => { const i = eats.indexOf(e); if (i > 1) { eats.splice(i, 1); eats.splice(1, 0, e); } });   // a nudged spot (bo) moves up to second, never first
-  const near = towns.filter(o => o !== x).map(o => ({ o, d: miles(x.ll, o.ll) })).sort((a, b) => a.d - b.d).slice(0, 5).map(v => v.o);
+  const near = towns.filter(o => o !== x).map(o => ({ o, d: miles(x.ll, o.ll) })).sort((a, b) => a.d - b.d).filter(v => v.d <= 40).slice(0, 5).map(v => v.o);   // within 40 miles, or no section
   const eatLink = e => { const p = ps.find(q => q.n === e.n); return p ? link(p) : `<a href="https://${esc(e.web.replace(/^https?:\/\//, ""))}" rel="nofollow">${esc(e.n)}</a>`; };
   const desc = `${ps.length} checked places for families in ${t}, Maine${free > 4 ? `, ${free} of them free to visit` : ""}, with hours, cost and parking. Start with ${list(picks.slice(0, 3).map(p => p.n.replace(/\s*\([^)]*\)/g, "")))}.`;
   const body = `<p class="kind"><a href="../">Maine towns</a> · ${esc(x.county)} County</p>
 <h1>${esc(title)}</h1>
 <p class="lead">${intro(x)}</p>
-<p class="tally"><b>${ps.length}</b> places in ${esc(t)}${free ? `, <b>${free}</b> of them free to visit` : ""}. Latest check: ${month(newest(ps))}.</p>
+<p class="tally"><b>${ps.length}</b> checked places in ${esc(t)}${free ? `, <b>${free}</b> of them free to visit` : ""}. Latest check: ${month(newest(ps))}.</p>
 <p><a class="go" href="../../">See what's open on your day</a></p>
 <h2>Good places to start</h2>
 <ul class="picks">
 ${picks.map(p => { const f = facts(p); return `<li><h3>${link(p)}</h3>${f ? `<p class="fx">${esc(f)}</p>` : ""}<p>${esc(lead(tips.has(p.id) ? p.tip : p.ed || p.tip))}</p></li>`; }).join("\n")}
 </ul>
-<h2>Everything in ${esc(t)}</h2>
-${SECTIONS.map(([h, f]) => { const a = ps.filter(f).sort(byName); return a.length ? `<h3>${h === "Library" && a.length > 1 ? "Libraries" : h}</h3>\n<ul class="near">${a.map(li).join("")}</ul>` : ""; }).filter(Boolean).join("\n")}
-${hs.length ? `<h2>Homeschool programs</h2>\n<p>Classes, meetups or group visits for homeschoolers: ${list(hs.map(p => link(p)))}.</p>\n` : ""}${eats.length ? `<h2>Where to eat</h2>\n<ul class="near">${eats.map(e => `<li>${eatLink(e)} <span>${esc([e.k, months(e.m)].filter(Boolean).join(" · "))}</span><br>${esc(e.w)}</li>`).join("")}</ul>\n` : ""}<h2>Nearby towns</h2>
-<ul class="chips">${near.map(o => `<li><a href="../${o.slug}/">${esc(o.t)}</a> <span>${o.ps.length} places</span></li>`).join("")}</ul>`;
+<h2>More in ${esc(t)}</h2>
+${SECTIONS.map(([h, f]) => { const a = rest.filter(f).sort(byName); return a.length ? `<h3>${h === "Library" && a.length > 1 ? "Libraries" : h}</h3>\n<ul class="near">${a.map(li).join("")}</ul>` : ""; }).filter(Boolean).join("\n")}
+${hs.length ? `<h2>Homeschool programs</h2>\n<p>Classes, meetups or group visits for homeschoolers: ${list(hs.map(p => link(p)))}.</p>\n` : ""}${eats.length ? `<h2>Where to eat</h2>\n<ul class="near">${eats.map(e => `<li>${eatLink(e)} <span>${esc([e.k, months(e.m)].filter(Boolean).join(" · "))}</span><br>${esc(e.w)}</li>`).join("")}</ul>\n` : ""}${near.length ? `<h2>Nearby towns</h2>
+<ul class="chips">${near.map(o => `<li><a href="../${o.slug}/">${esc(o.t)}</a> <span>${o.ps.length} places</span></li>`).join("")}</ul>` : ""}`;
   const ld = { "@context": "https://schema.org", "@graph": [crumbs([["Free Afternoons", BASE], ["Maine towns", BASE + "towns/"], [t, url]]),
     { "@type": "CollectionPage", name: title, url, description: desc, about: { "@type": "City", name: t, containedInPlace: { "@type": "State", name: "Maine" } },
       mainEntity: { "@type": "ItemList", itemListElement: picks.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.n, url: `${BASE}places/${SLUGS[p.id]}/` })) } }] };
@@ -173,7 +174,7 @@ ${hs.length ? `<h2>Homeschool programs</h2>\n<p>Classes, meetups or group visits
   const desc = `Family places in ${towns.length} Maine towns, from ${[...towns].sort((a, b) => b.ps.length - a.ps.length).slice(0, 3).map(x => x.t).join(", ")} to ${towns.some(x => x.t === "Presque Isle") ? "Presque Isle" : towns[0].t}: trails, playgrounds, museums, beaches and libraries, with hours, cost and parking checked.`;
   const body = `<p class="kind">Maine</p>
 <h1>${esc(title)}</h1>
-<p class="lead">Pick a town for a few good places to start, then everything else we've checked there. These are the towns with the most to choose from; smaller ones are in the <a href="../places/">full list of places</a>.</p>
+<p class="lead">Pick a town for a few good places to start, then more we've checked there. These are the towns with the most to choose from; places in smaller ones are in the <a href="../places/">list of places</a>.</p>
 ${[...by].sort((a, b) => a[0].localeCompare(b[0])).map(([k, a]) => `<h2>${esc(k)} County</h2>\n<ul class="chips">${a.sort((p, q) => p.t.localeCompare(q.t)).map(x => `<li><a href="${x.slug}/">${esc(x.t)}</a> <span>${x.ps.length} places</span></li>`).join("")}</ul>`).join("\n")}`;
   files.set(path.join(OUT, "index.html"), page({ url, up: "../", title, desc, ld: { "@context": "https://schema.org", ...crumbs([["Free Afternoons", BASE], ["Maine towns", url]]) }, body, updated: newest(towns.flatMap(x => x.ps)) }));
 }
