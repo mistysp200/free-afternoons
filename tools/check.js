@@ -26,6 +26,8 @@ try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inheri
 catch (e) { fail("stamp-assets failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inherit" }); ok("Homeschool Resources pages built"); }
 catch (e) { fail("build-hspage failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/stamp-build.js"], { stdio: "inherit" }); ok("build ids stamped, one service worker on all four sites"); }
+catch (e) { fail("stamp-build failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-places.js"], { stdio: "inherit" }); ok("place pages built"); }
 catch (e) { fail("build-places failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-towns.js"], { stdio: "inherit" }); ok("town pages built"); }

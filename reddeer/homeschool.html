@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TRDm4tD3YEypLdbJoEZNDxhc0deRYBMBK76Wpa5AQck=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MWOaER/nNr5oA9vqebHLPeIe21q0n7+k7IvWBcvUt0s=' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/client https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com https://accounts.google.com/gsi/style; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="261baa2ca4"><meta name="fa-more" content="places-more.js?v=afdc72c7fd">
+<meta name="fa-data" content="261baa2ca4"><meta name="fa-more" content="places-more.js?v=afdc72c7fd"><meta name="fa-build" content="a133b73d6e77">
 <title>Home Education in Alberta: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about home education in Alberta, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/homeschool">
@@ -2511,7 +2511,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-inst
 const VAPID="BFpGPio5EVQm_hcYQVmyEjUrYZGWgbmGaqrqErRojC1jkuWwOR62IFkJGTl-DDLJacreb83obYf3UEkmm3zREQo";
 const PUSHOK="serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
 let PUSHST="unsupported";   /* on, off, blocked, ios (needs the home-screen app first), unsupported */
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{});/* sw.js also keeps an offline copy */
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{});/* sw.js also opens the site from a saved copy, online or off */
 /* in the Android app (start.html, or opened from the app): remember this region so the app opens here next time, and hide the Ko-fi link (Play policy) */
 try{if(document.referrer.startsWith("android-app://"))sessionStorage.setItem("faApp","1");if(sessionStorage.getItem("faApp"))document.body.classList.add("inapp");if(sessionStorage.getItem("faApp")||installed())localStorage.setItem("faSite",location.pathname.replace(/[^/]*$/,""))}catch(_){}
 if("serviceWorker" in navigator)navigator.serviceWorker.addEventListener("message",e=>{const h=e.data&&e.data.hash;if(!h)return;if(location.hash===h)window.dispatchEvent(new HashChangeEvent("hashchange"));else location.hash=h});
@@ -5061,6 +5061,29 @@ if(!SB_URL){AUTH_READY=true;renderSoon()}else if(sbWanted())sbReady().catch(()=>
       setTab(tab);if(view!==VIEW)setView(view);else render();if(t.lim>LIMIT&&view!=="events"){LIMIT=t.lim;render()}
       reopen(i);const back=()=>{if(!ACT)jump(t.y||0)};back();requestAnimationFrame(back);addEventListener("load",back,{once:true})}}
   SPARE=Math.max(0,HI-(S.length-1));later()}
+/* ---------- a newer version of the site ----------
+   sw.js opens the page from its saved copy, so the page asks it whether that is still current: on opening, on coming back to the
+   screen, and when the connection returns. If not (or when the date has changed since it was drawn), the page reloads itself from
+   the new copy, with the tab, scroll position, filters and open card put back by the code above. Only at a moment nobody would mind: straight away
+   if the screen hasn't been touched since it opened or came back, otherwise once it is out of sight or has been left alone for three
+   minutes; never with a dialog, Filters or a menu open, or with something half typed. */
+{const SW="serviceWorker" in navigator?navigator.serviceWorker:null,ID=($('meta[name="fa-build"]')||{}).content||"",DAY0=ymd(today());
+  let asked=0,fresh="",touch=0,since=Date.now();
+  const ask=()=>{asked=Date.now();if(SW&&SW.controller&&ID)SW.controller.postMessage({current:ID})};
+  const busy=()=>document.querySelector("dialog[open]")||FOPEN||TI>=0||!$("#siteMenu").hidden||!$("#npanel").hidden||document.body.classList.contains("giftopen")||Object.values(CHATDRAFT).some(Boolean)
+    ||[...document.querySelectorAll("textarea,input[type=text],input:not([type])")].some(f=>f.id!=="q"&&f.id!=="fromIn"&&f.getClientRects().length&&f.value!==f.defaultValue)||!document.hidden&&/^(INPUT|TEXTAREA)$/.test((document.activeElement||{}).tagName);
+  function swap(){if(!fresh||busy())return;
+    /* one try per version: if the reload brings the same page again, leave it be */
+    try{const k=sessionStorage.getItem("fa.swap");if(k===ID+">"+fresh)return;sessionStorage.setItem("fa.swap",ID+">"+fresh)}catch(e){return}
+    location.reload()}
+  const look=()=>{if(fresh&&(document.hidden||(touch<since?Date.now()-since<15000:Date.now()-touch>18e4)))swap()};
+  const day=()=>{if(!fresh&&ymd(today())!==DAY0&&(SW&&SW.controller||navigator.onLine))fresh=ymd(today());look()};
+  if(SW)SW.addEventListener("message",e=>{if(e.data&&e.data.fresh){fresh=e.data.fresh;look()}});
+  for(const t of["pointerdown","keydown","wheel","touchmove"])addEventListener(t,()=>{touch=Date.now()},{passive:true,capture:true});
+  const back=()=>{since=Date.now();day();if(Date.now()-asked>3e5)ask()};
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)look();else back()});
+  addEventListener("pageshow",e=>{if(e.persisted)back()});addEventListener("online",ask);
+  setInterval(()=>{if(!document.hidden)day()},3e4);ask()}
 if(!document.body.dataset.page)loadMore();
 }
 </script>
