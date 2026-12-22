@@ -1,14 +1,20 @@
 /* Free Afternoons service worker: phone notifications, plus an offline copy of the site.
    Everything is fetched fresh from the network first, so online visitors always get current
    events and places. The saved copy is used only when the network can't be reached. */
-const SCOPE = self.registration.scope, PATH = new URL(SCOPE).pathname, CACHE = "fa-v2:" + PATH;
-const SHELL = ["./", "places.js", "eats.js", "events.js", "towns.js", "manifest.webmanifest", "logo.svg", "icon-192.png"];
+const SCOPE = self.registration.scope, PATH = new URL(SCOPE).pathname, CACHE = "fa-v3:" + PATH;
+const SHELL = ["./", "manifest.webmanifest", "logo.svg", "icon-192.png"];
 /* libraries and fonts from other sites that the page needs to draw itself */
 const LIBS = ["https://cdn.jsdelivr.net/", "https://unpkg.com/"];
 
 self.addEventListener("install", e => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: "no-cache" })).catch(() => {})))));
+  e.waitUntil(caches.open(CACHE).then(async c => {
+    await Promise.all(SHELL.map(u => c.add(new Request(u, { cache: "no-cache" })).catch(() => {})));
+    /* the data files, at the very addresses (?v=…) the page has just loaded, so the browser hands over its copy instead of downloading them twice */
+    const page = await c.match(SCOPE), html = page ? await page.text() : "";
+    await Promise.all([...html.matchAll(/(?:src|content)="([a-z-]+\.js)(\?v=[0-9a-f]+)"/g)].map(m =>
+      fetch(new URL(m[1] + m[2], SCOPE)).then(r => r.ok ? c.put(new URL(m[1], SCOPE).href, r) : 0).catch(() => {})));
+  }));
 });
 self.addEventListener("activate", e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.endsWith(":" + PATH) && k !== CACHE) await caches.delete(k);
