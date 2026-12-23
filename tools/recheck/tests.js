@@ -1,0 +1,24 @@
+"use strict";
+/* node tools/recheck/tests.js (check.js runs it) */
+const M = require("./match.js"); let bad = 0, n = 0; const is = (what, got, want) => { n++; const a = JSON.stringify(got), b = JSON.stringify(want); if (a !== b) { bad++; console.log(`${what}\n  want ${b}\n  got  ${a}`); } };
+is("days", M.days("Mon - Thu"), [1, 2, 3, 4]); is("days 2", M.days("Friday, Saturday and Sunday"), [5, 6, 0]); is("wrap", M.days("Sat-Mon"), [6, 0, 1]);
+for (const [s, w] of [["10-8", [10, 20]], ["9:30 - 5", [9.5, 17]], ["1-5 pm", [13, 17]], ["9-5 pm", [9, 17]], ["10 a.m. to 4 p.m.", [10, 16]], ["noon - 4", [12, 16]], ["10am-12pm", [10, 12]], ["12-4", [12, 16]], ["9 am - 12 am", [9, 24]], ["11 - 2 pm", [11, 14]], ["7-9 pm", [19, 21]], ["12 pm-6 pm", [12, 18]], ["10:00 AM - 5:00 PM", [10, 17]]]) is("range " + s, M.range(s), w);
+const lib = { n: "Smith Public Library", hs: "Mon–Thu 10–8, Fri 10–5; closed Sat and Sun", h: "1-4 10-20;5 10-17", ct: "Free", ty: "library" }, o = { shared: false, year: 2026 };
+const H = (t, p = lib, x = o) => { const r = M.hours(p, t, x); return r.q ? (r.whole ? "whole" : "part") : null; };
+is("table", H("Hours\nMonday\n10:00 am - 8:00 pm\nTuesday\n10:00 am - 8:00 pm\nWednesday\n10:00 am - 8:00 pm\nThursday\n10:00 am - 8:00 pm\nFriday\n10:00 am - 5:00 pm\nSaturday\nClosed"), "whole");
+is("prose", H("We are open Monday through Thursday from 10 a.m. to 8 p.m. and Friday 10 a.m. to 5 p.m. Come in!"), "whole");
+is("one day off", H("Mon-Thu 10-8, Fri 10-6"), null); is("an extra day", H("Mon-Thu 10-8, Fri-Sat 10-5"), null); is("a missing day", H("Mon-Thu 10-8"), null);
+is("summer", H("Summer hours: Mon-Thu 10-8, Fri 10-5"), null); is("office", H("Office hours Mon-Thu 10-8, Fri 10-5"), null); is("old year", H("2024 hours: Mon-Thu 10-8, Fri 10-5"), null);
+is("two sets of hours", H("Mon-Thu 10-8, Fri 10-5. Our friends across the road in the big blue building keep other hours. Mon-Fri 9-4"), null);
+is("two sets, named", H("Smith Public Library Mon-Thu 10-8, Fri 10-5. Our friends across the road in the big blue building keep other hours. Mon-Fri 9-4"), "whole");
+is("shared page", H("Mon-Thu 10-8, Fri 10-5", lib, { shared: true, year: 2026 }), null);
+is("times first", H("10 am-4 pm, Tuesday-Saturday", { n: "X", hs: "Tue–Sat 10–4", h: "2-6 10-16" }), "whole");
+is("lunch break", H("Mon-Fri 9-12, 1-5", { n: "X", hs: "Mon–Fri 9–5", h: "1-5 9-17" }), null);
+is("closed Saturdays in summer", H("Mon-Thu 10-8, Fri 10-5, Sunday closed. Closed Saturdays when school is out, in July and August", { ...lib, hs: "Mon–Thu 10–8, Fri 10–5" }), "part"); is("closed Sundays, as on the card", H("Mon-Thu 10-8, Fri 10-5 Closed Sundays", { ...lib, hs: "Mon–Thu 10–8, Fri 10–5; closed Sun" }), "whole");
+is("card says more", H("Mon-Thu 10-8, Fri 10-5", { ...lib, hs: "Mon–Thu 10–8, Fri 10–5; storytime Tuesdays at 10:30" }), "part");
+const P = (ct, t, x = o) => { const r = M.price({ n: "Hill Museum", ct }, t, x); return r.q ? (r.whole ? "whole" : "part") : null; };
+is("price", P("Adults $15, children $10", "Admission: Adults $15 Seniors $12 Children (5-12) $10"), "whole"); is("price moved", P("Adults $15, children $10", "Admission: Adults $10 Children $15"), null);
+is("price changed", P("Adults $15, children $10", "Admission: Adults $16 Children $10"), null); is("under 5", P("Adults $15, under 5 free", "Adults $15. Seniors $10"), "part");
+is("free", P("Free", "The museum is open all year. Admission is free."), "whole"); is("free for members", P("Free", "Free admission for members."), null); is("free day", P("Free", "Free admission on the first Friday of the month"), null);
+is("alert", M.alerts("Welcome. The museum is closed for renovations through May. Gifts.").length, 1); is("quote kept", M.has("Mon – Thu\n10–8", "mon - thu 10-8"), true);
+console.log(bad ? `${bad} of ${n} rechecker tests failed` : `${n} rechecker tests passed`); process.exit(bad ? 1 : 0);
