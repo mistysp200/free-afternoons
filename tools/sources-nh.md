@@ -56,3 +56,7 @@ Tier 1 of the public-calendar survey (`tools/research-public-calendars-2026-12-2
 - **Tier 2 not tested yet** (20): mostly Assabet libraries, New Boston, Whitefield, Belknap Mill, Laconia rec, the Lebanon farmers' market, Davis rec, Hanover Conservancy.
 - **Dropped** (errors, private, empty, or town meetings): Dummer-Milan and Exeter town calendars, Gorham library and town, Lee (two of three), Pillsbury and Silsby town meetings, Weeks, Chesterfield, Conway Arena (403), Kensington, Hurzeler, Hanover, Newmarket.
 - **Lead:** Waterville Valley Ice Arena's Google calendar has public skate times.
+
+## Tier 2 (Dec 23): 120 New Hampshire feeds now
+- **Kept (11 of 20), all Assabet library calendars:** Barrington, Dover, Epsom, Goffstown, Kingston, Leach (Londonderry), Nesmith (Windham), Plaistow, Rochester, Rye, Wiggin (Stratham).
+- **Dropped:** New Boston and Whitefield town calendars, City of Laconia (two), City of Lebanon (empty), Davis Public Library's recreation feed, Belknap Mill (nothing for children), Hanover Conservancy (not a listed place; five walks and talks in January are worth adding with the place).

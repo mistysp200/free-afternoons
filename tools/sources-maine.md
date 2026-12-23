@@ -113,3 +113,7 @@ Tier 1 of the public-calendar survey (`tools/research-public-calendars-2026-12-2
 - **Dropped, nothing for families** (empty, or only pantries, holidays, pools or adult groups): the town calendars of Millinocket, Otisfield, Falmouth, Hollis, Casco and Wiscasset; Gibbs Library; UMaine Presque Isle (three); Weld (two); Great Pond Mountain; Boothbay Region Historical; North Gorham.
 - **Refused scripts Dec 23** (leave 4 weeks): Norway Memorial Library, Alfond Youth & Community Center, Lost Valley, Penobscot Theatre, and umaine.edu (Page Farm, Maine Bound, Zillman, Orono Bog and the UMaine calendar feeds; check by hand in a browser).
 - **robots.txt says no:** Canton Historical Society, Newport Cultural Center.
+
+### Tier 2 (Dec 23, later): 165 Maine feeds now
+- **Kept (3 of 22):** Raymond Village Library (one of the Town of Raymond's six unnamed calendars), Wells Public Library, Eastern Trail Alliance.
+- **Dropped:** the other town calendars (meetings, closures or empty), Titcomb (race schedule), North Haven, Westport Island, Yarmouth History Center, Wiggins YMCA, Gallison, Whitman, Saco River Theatre; Greater Lovell Land Trust and Margaret Chase Smith Library (robots.txt closes the data address).

@@ -242,3 +242,9 @@ Markets are their own kind of place (`ty:"market"`, the Markets chip). Recheck s
 ## Dec 23: shared library sites, and calendars still to add
 - **New feed type `mugo`** reads the event pages of the shared Alberta library site design. In: Thorsby, Drumheller, Nanton, Duffield (with Entwistle, Keephills, Tomahawk, Wabamun). About 30 libraries use that design; test each `/Events` page for `mugo-calendar-event-details` and add the ones that have it (Okotoks does).
 - The public-calendar survey (`tools/research-public-calendars-2026-12-23/`) has 13 tier 1 calendars for Alberta, plus tier 2. None tested yet: `apply.js --region reddeer --tier 1`.
+
+## Dec 23: tier 1 and the shared library sites added (70 feeds now)
+- The `mugo` reader works on most Marigold, Yellowhead, Northern Lights and Chinook Arch library sites; those with upcoming events are in the feed list.
+- **Closure banners:** these calendars keep listing weekly programs through holiday closures. Read the banner on the event page before adding (Dec 23: Rich Valley closed to Jan 5, Strathmore to Jan 1, Wainwright to Jan 3).
+- **Not listed places, leads only:** the town calendars of Beaumont, Leduc (New Year's Eve fireworks), Coronation and Hardisty, and Eagle Point park.
+- **Dropped:** Standard (Google 404), Museum of the Highwood (robots.txt), City of Chestermere (401, recorded as refused), Beaumont library's /Events (404), and calendars with nothing upcoming.
