@@ -269,3 +269,6 @@ The scanner reads whatever a site's robots.txt allows and nothing else.
 - Library calendars closed to scripts (librarycalendar.com): Montville, Parsippany, Mahwah, Chathams, Sparta.
 - Google calendars are now read by the scanner (Butler, Pompton Lakes, Bloomingdale). Public Google calendars are read through Google's Calendar API (feed type `gcal`: the calendar id from the library's own embed). The key is in `%LOCALAPPDATA%\FreeAfternoonsKeys\google-calendar-key.txt` on the owner's PC, never in the repo; without it those calendars are skipped with a note. calendar.google.com itself stays off, as its robots.txt asks.
 - Sterling Hill and Midland Park (Squarespace) are read from their event pages.
+
+## Public calendars still to add (Dec 23)
+The public-calendar survey (`tools/research-public-calendars-2026-12-23/`, `HANDOFF.md`) has 65 tier 1 calendars for North Jersey, plus tier 2. None tested yet: `node tools/research-public-calendars-2026-12-23/apply.js --region nnj --tier 1`, then `node tools/events-scan.js nnj --only "<the new ones>" --days 45`.

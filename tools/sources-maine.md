@@ -106,3 +106,10 @@ The scanner reads whatever a site's robots.txt allows and nothing else.
 - Google calendars are now read by the scanner (Thompson Free, Windham, Carver Memorial, New Gloucester). Public Google calendars are read through Google's Calendar API (feed type `gcal`: the calendar id from the library's own embed). The key is in `%LOCALAPPDATA%\FreeAfternoonsKeys\google-calendar-key.txt` on the owner's PC, never in the repo; without it those calendars are skipped with a note. calendar.google.com itself stays off, as its robots.txt asks.
 - Squarespace pages with no event list to read: Jesup Memorial Library, Kennebec Estuary Land Trust, Quarry Road Trails.
 - The server was not answering for robots.txt on Dec 22 (try again next time): UMaine 4-H Learning Center, Zillman Art Museum.
+
+## Public calendars added Dec 23
+Tier 1 of the public-calendar survey (`tools/research-public-calendars-2026-12-23/`) is in `tools/event-feeds.json`: 162 Maine feeds now. Tier 2 is not tested yet.
+- **Added with a skip rule** (the calendar also shows private bookings or board meetings): Guilford Memorial Library, Northeast Harbor Library, Town of Old Orchard Beach, South Portland Land Trust.
+- **Dropped, nothing for families** (empty, or only pantries, holidays, pools or adult groups): the town calendars of Millinocket, Otisfield, Falmouth, Hollis, Casco and Wiscasset; Gibbs Library; UMaine Presque Isle (three); Weld (two); Great Pond Mountain; Boothbay Region Historical; North Gorham.
+- **Refused scripts Dec 23** (leave 4 weeks): Norway Memorial Library, Alfond Youth & Community Center, Lost Valley, Penobscot Theatre, and umaine.edu (Page Farm, Maine Bound, Zillman, Orono Bog and the UMaine calendar feeds; check by hand in a browser).
+- **robots.txt says no:** Canton Historical Society, Newport Cultural Center.

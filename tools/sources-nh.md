@@ -50,3 +50,9 @@ for every source you check.
 ## Do not use
 
 - Sites that refused this PC are listed in `tools/refused-hosts.json` (`node tools/read-page.js --refused`). Leave them for 4 weeks.
+
+## Public calendars added Dec 23
+Tier 1 of the public-calendar survey (`tools/research-public-calendars-2026-12-23/`) is in `tools/event-feeds.json`: 109 New Hampshire feeds now.
+- **Tier 2 not tested yet** (20): mostly Assabet libraries, New Boston, Whitefield, Belknap Mill, Laconia rec, the Lebanon farmers' market, Davis rec, Hanover Conservancy.
+- **Dropped** (errors, private, empty, or town meetings): Dummer-Milan and Exeter town calendars, Gorham library and town, Lee (two of three), Pillsbury and Silsby town meetings, Weeks, Chesterfield, Conway Arena (403), Kensington, Hurzeler, Hanover, Newmarket.
+- **Lead:** Waterville Valley Ice Arena's Google calendar has public skate times.

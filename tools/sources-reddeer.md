@@ -238,3 +238,7 @@ Markets are their own kind of place (`ty:"market"`, the Markets chip). Recheck s
 - **By hand:** Westerner Park calendar (Westerner Days 2027 dates not out yet), Southern and Northern Alberta Jubilee Auditoriums.
 - **Facebook-only:** The Market at Red Deer, Rocky Mountain House, Wetaskiwin, Ponoka (Christmas markets, Market on Main), Crossfield.
 - **Not yet added:** Millarville (left out: no exact location, and far), Innisfail, Airdrie, Drumheller, Edmonton markets (Bountiful, Downtown, 124 Grand, City list), Salisbury (Sherwood Park), Camrose's Rose City and Mirror Lake markets, Calgary community markets (Bearspaw, Cambrian Heights, Cranston, Dalhousie, Haysboro), Strathmore; BMO Centre / Stampede Park, Edmonton EXPO Centre, and the Camrose, Ponoka, Stettler, Wetaskiwin, Rocky Mountain House and Drumheller grounds; Stampede and K-Days 2027 dates.
+
+## Dec 23: shared library sites, and calendars still to add
+- **New feed type `mugo`** reads the event pages of the shared Alberta library site design. In: Thorsby, Drumheller, Nanton, Duffield (with Entwistle, Keephills, Tomahawk, Wabamun). About 30 libraries use that design; test each `/Events` page for `mugo-calendar-event-details` and add the ones that have it (Okotoks does).
+- The public-calendar survey (`tools/research-public-calendars-2026-12-23/`) has 13 tier 1 calendars for Alberta, plus tier 2. None tested yet: `apply.js --region reddeer --tier 1`.
