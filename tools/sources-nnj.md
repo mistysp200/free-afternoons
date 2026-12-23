@@ -270,5 +270,8 @@ The scanner reads whatever a site's robots.txt allows and nothing else.
 - Google calendars are now read by the scanner (Butler, Pompton Lakes, Bloomingdale). Public Google calendars are read through Google's Calendar API (feed type `gcal`: the calendar id from the library's own embed). The key is in `%LOCALAPPDATA%\FreeAfternoonsKeys\google-calendar-key.txt` on the owner's PC, never in the repo; without it those calendars are skipped with a note. calendar.google.com itself stays off, as its robots.txt asks.
 - Sterling Hill and Midland Park (Squarespace) are read from their event pages.
 
-## Public calendars still to add (Dec 23)
-The public-calendar survey (`tools/research-public-calendars-2026-12-23/`, `HANDOFF.md`) has 65 tier 1 calendars for North Jersey, plus tier 2. None tested yet: `node tools/research-public-calendars-2026-12-23/apply.js --region nnj --tier 1`, then `node tools/events-scan.js nnj --only "<the new ones>" --days 45`.
+## Public calendars added (Dec 23)
+Of the survey's 65 tier 1 calendars (`tools/research-public-calendars-2026-12-23/`), 26 were kept and 39 dropped. Tier 2 is not tried (not part of the current order of work).
+- Kept and giving events: Bernardsville, Clarence Dillon, Riverdale, Whippanong, Sayreville, South River, Sussex County (branches filed by `venues`), Woodbridge (Main only: Inman, Iselin and Fords are not listed places), Museum of Early Trades & Crafts, NJ Botanical Garden, Raritan Valley Planetarium, Visual Arts Center, Palisades (State Line Lookout), Teaneck Creek.
+- Kept for checking and later: Mendham Borough, Mendham Township, Pequannock, Lincoln Park, Rockaway Township and Madison libraries (their family events were already listed), Tuxedo Park, Pocono EEC, Historic Richmond Town, The Raptor Trust, Thomas Edison Center, Closter Nature Center (Squarespace; nothing upcoming).
+- Dropped: town and borough calendars (meetings, taxes, holidays, adult classes), Morris County 4-H and Vernon PAL (next to nothing for families), Closter gcal (empty), Visit Somerset (county tourism, not a listed place), Hudson Highlands (no readable events).
