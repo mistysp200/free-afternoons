@@ -23,8 +23,8 @@ for every source you check.
 | Kind | Hosts | Notes |
 |---|---|---|
 | Libraries (LibCal) | ★ Hollis Social, ★ Pelham, ★ Manchester City, ★ Howe (Hanover), ★ Durham, ★ Kilton/Lebanon, ★ Concord, Meredith, Keene, Jaffrey | Post one to three months ahead. Concord posts about a month at a time |
-| Libraries (other) | Portsmouth (robots), Taylor (robots), Newbury, Canaan, Frost Free, Paul Memorial, Wilton, Dunbar, Lincoln | Tracy refused this PC |
-| Museums and nature | ★ Squam Lakes Natural Science Center, Children's Museum of NH, Enfield Shaker, Remick, Jackson Ski Touring, Strawbery Banke (robots), Mt. Kearsarge Indian Museum (robots), Woodman (refused) | |
+| Libraries (other) | Seabrook (tribe), Portsmouth (robots), Taylor (robots), Newbury, Canaan, Frost Free, Paul Memorial, Wilton, Dunbar, Lincoln | Tracy refused this PC |
+| Museums and nature | ★ Squam Lakes Natural Science Center, Children's Museum of NH, Enfield Shaker, Remick, Jackson Ski Touring, Strawbery Banke, Mt. Kearsarge Indian Museum (both read from their event pages), Woodman (refused) | |
 | Google Calendar | Gilford, Hopkinton, Littleton, Cook (Tamworth), Bethlehem, Holderness, Blaisdell, Langdon, Philbrick-James, Rollinsford, Chamberlin | Google's robots.txt asks scripts not to read these, so the scanner leaves them. Check each library's own page |
 
 ## No feed: check by hand (monthly)

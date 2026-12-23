@@ -263,3 +263,9 @@ Markets are their own kind of place (`ty:"market"`, the Markets chip). Recheck s
 - **Not yet added:** Summit (only a stale 2025 page on a non-official address), Ridgewood, Glen Rock, Nutley (check nutleynj.org/farmersmarket in January), Maplewood, Sparta, Newton, Boonton, Morris Plains, Riverdale, Hoboken, Jersey City; Hunterdon 4-H Fair, Morris County Fair, Wellmont Theater, Meadowlands Expo; touring circuses (Garden Bros, Zerbini, UniverSoul).
 
 **Dec 17, 2026 review:** the three Assabet library calendars (Kinnelon, Ridgewood, Jefferson) now read their next two month pages too (`"months": 2`), since the upcoming page covers only about a week. Their event pages refuse browsers and generic fetchers but answer the scanner's own client name (curl -A with the scanner's user agent). Ridgewood children's programs are open to Ridgewood cardholders only and fill fast, so none are listed. 162 events added across the sweep (agents plus Jefferson).
+
+## Calendars the scanner can't read: check by hand (Dec 22)
+The scanner reads whatever a site's robots.txt allows and nothing else.
+- Library calendars closed to scripts (librarycalendar.com): Montville, Parsippany, Mahwah, Chathams, Sparta.
+- Google Calendar (closed to scripts): Butler, Pompton Lakes (four calendars), Bloomingdale. Check each library's own page.
+- Sterling Hill and Midland Park (Squarespace) are read from their event pages.

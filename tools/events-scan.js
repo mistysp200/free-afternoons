@@ -14,7 +14,8 @@
    Feeds live in tools/event-feeds.json: {at, type, url, skip?, only?, note?}. skip/only are regexes (only also checks the
    event's location and the start of its description), for calendars that cover many venues or many non-family events.
    Feed types:
-     squarespace  page URL; ?format=json is added      (Squarespace event collections)
+     squarespace  page URL; ?format=json is added      (Squarespace event collections; where robots.txt closes that
+                    address, the page's own event cards are read instead)
      ical         a .ics URL                           (WordPress "Events Calendar" ?ical=1, Google Calendar, and library platforms:
                     LibCal  https://NAME.libcal.com/ical_subscribe.php?src=p&cid=ID   (ID is in the library's embed/calendar links)
                     LibraryMarket  https://SITE/events/feed/ical   (Drupal; sites like NAME.librarycalendar.com or a library's own domain))
@@ -47,7 +48,7 @@ const { refusal, recordRefusal, parseRobots, allowed, UA } = require('./read-pag
 // robots.txt is followed too, as read-page.js does (Dec 22: that includes calendar.google.com)
 const robots = new Map();
 async function mayRead(u) {
-  if (!robots.has(u.origin)) robots.set(u.origin, fetch(u.origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) }).then(r => r.ok ? r.text() : '').catch(() => '').then(parseRobots));
+  if (!robots.has(u.origin)) robots.set(u.origin, fetch(u.origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) }).then(r => r.status >= 500 ? 'User-agent: *\nDisallow: /' : r.ok ? r.text() : '').catch(() => '').then(parseRobots));
   return allowed((await robots.get(u.origin)).rules, u.pathname + u.search);
 }
 async function get(url, accept) {
@@ -74,8 +75,32 @@ function wall(y, mo, d, h, mi, tz) {
   return guess;
 }
 
-async function readSquarespace(f) {
-  const j = JSON.parse(await getText(f.url + (f.url.includes('?') ? '&' : '?') + 'format=json'));
+// The event cards on a Squarespace collection page (times are the site's local clock), for sites whose robots.txt
+// closes the ?format=json address but leaves the page itself open (most of them)
+function squarespaceCards(html, base, tz) {
+  const out = [], at = (d, t) => { const m = String(d).match(/^(\d{4})-(\d\d)-(\d\d)/); if (!m) return null;
+    const x = String(t || '').match(/(\d\d?):(\d\d)\s*([AP]M)?/i); let h = x ? +x[1] : 0; if (x && x[3]) h = h % 12 + (/p/i.test(x[3]) ? 12 : 0);
+    return wall(+m[1], +m[2], +m[3], h, x ? +x[2] : 0, tz); };
+  for (const c of html.split(/<article class="eventlist-event[ "]/).slice(1)) {
+    const card = c.split('</article>')[0];
+    const title = card.match(/<a href="([^"]+)" class="eventlist-title-link"[^>]*>([\s\S]*?)<\/a>/); if (!title) continue;
+    const days = [...card.matchAll(/<time class="event-date" datetime="([^"]+)"/g)].map(m => m[1]);
+    const clock = (k) => (card.match(new RegExp('<time class="event-time-(?:localized|12hr|24hr)-' + k + '"[^>]*>([^<]+)<')) || [])[1];
+    const s = clock('start'), e = clock('end'); if (!days.length) continue;
+    const place = card.match(/eventlist-meta-address[^>]*>\s*([^<]+?)\s*<a /);
+    const desc = card.match(/class="eventlist-(?:description|excerpt)"[^>]*>([\s\S]*)/);
+    out.push({ n: strip(title[2]), start: at(days[0], s), end: at(days[days.length - 1], e || s), allday: !s, url: new URL(title[1], base).href, desc: strip(desc ? desc[1] : '').slice(0, 1000), loc: place ? strip(place[1]) : '' });
+  }
+  return out.filter(e => e.start);
+}
+async function readSquarespace(f, tz) {
+  const json = f.url + (f.url.includes('?') ? '&' : '?') + 'format=json';
+  if (!await mayRead(new URL(json))) {
+    const evs = squarespaceCards(await getText(f.url, 'text/html'), f.url, tz);
+    if (!evs.length) throw new Error('no event cards on the page, and robots.txt closes the data address');
+    return evs;
+  }
+  const j = JSON.parse(await getText(json));
   return [...(j.upcoming || []), ...(j.items || [])].map(e => ({ n: strip(e.title), start: e.startDate, end: e.endDate, url: e.fullUrl ? new URL(e.fullUrl, f.url).href : f.url, desc: strip(e.excerpt || e.body), loc: e.location ? strip([e.location.addressTitle, e.location.addressLine1].filter(Boolean).join(', ')) : '' }));
 }
 async function readTribe(f) {
@@ -289,7 +314,7 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'squarespace' ? await readSquarespace(f, cfg.tz) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
     // one calendar, several listed places: file each event under the place its location (or title) names
     const parts = [];

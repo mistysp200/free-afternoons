@@ -99,3 +99,10 @@ Markets are their own kind of place (`ty:"market"`, the Markets chip). Most 2027
 - **Facebook-only or unreachable markets (check by hand):** Bangor European Market, Bath winter market, Rockland (farmers' and makers'), Ellsworth, South Portland, Scarborough, Farmington and Wilton, Bethel, Bridgton, Presque Isle, Belgrade Lakes, Gorham winter market, Hampden, Greenwood, Dover Cove, Blue Hill winter market, United Farmers' Market (Belfast), Harraseeket Grange (Freeport).
 - **Not yet researched:** Topsham, Hallowell, Gardiner, Biddeford, York (summer), Cape Elizabeth, Caribou; Wayne (left out: no exact location); the Gracie, The Grand (Ellsworth) and Lincoln Theater.
 - Use rss feeds only where items carry `ev:startdate`; `--probe` finds them.
+
+## Calendars the scanner can't read: check by hand (Dec 22)
+The scanner reads whatever a site's robots.txt allows and nothing else.
+- Library calendars closed to scripts: Portland Public Library, Saco (Dyer) Museum, York, Rice (Kittery), Falmouth Memorial (all librarycalendar.com), Auburn Public Library, William Fogg (Tockify).
+- Google Calendar (closed to scripts): Thompson Free, Windham, Carver Memorial, New Gloucester. Check each library's own page.
+- Squarespace pages with no event list to read: Jesup Memorial Library, Kennebec Estuary Land Trust, Quarry Road Trails.
+- The server was not answering for robots.txt on Dec 22 (try again next time): UMaine 4-H Learning Center, Zillman Art Museum.
