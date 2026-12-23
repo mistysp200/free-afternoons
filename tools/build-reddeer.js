@@ -164,7 +164,7 @@ rep(`No Maine town or ZIP matches`, `No central Alberta town matches`);
 rep(`Not listed? Type any Maine town or ZIP.`, `Not listed? Type any town near you.`);
 rep(`/* snaps to the nearest Maine town,`, `/* snaps to the nearest Alberta town,`);
 rep(`if(!best||bd>50){toast("That looks outside Maine. Type a Maine town or ZIP instead.");return}`, `if(!best||bd>50){toast("That looks outside central Alberta. Type a town near you instead.");return}`);
-rep(`toast("Couldn't get your location. Type your town or ZIP instead.")`, `toast("Couldn't get your location. Type your town instead.")`);
+rep(`or type your town or ZIP.`, `or type your town.`, 4);
 rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of central Alberta,`);
 rep(`(Mainers drive)`, `(Albertans drive)`);
 

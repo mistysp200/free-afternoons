@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bnZXew3IgHezbzXG6yY606GAX3NQgjE5RvklRJB+A0Q=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hf5GxVajtQUczItphw8J1ZnuenOuHxhK+EzAWWHfAUA=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="609a496966"><meta name="fa-more" content="places-more.js?v=3d570a9b19"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="ff70ff928d45">
+<meta name="fa-data" content="609a496966"><meta name="fa-more" content="places-more.js?v=3d570a9b19"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="4753b931e6b7">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
 <meta name="description" content="950+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/">
@@ -171,7 +171,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .geo{flex:none;width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.3);border-radius:8px;background:rgba(255,255,255,.12);color:#fff;cursor:pointer}
 .geo[hidden]{display:none}
 @media(hover:hover){.geo:hover{background:rgba(255,255,255,.2)}}
-.geo:disabled{opacity:.5;cursor:default}
+.geo[aria-busy=true]{cursor:progress}.geo[aria-busy=true] svg{animation:geolook 1s ease-in-out infinite alternate}@keyframes geolook{to{opacity:.25}}
 .geo:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .geo svg{width:18px;height:18px}
 .from.need #fromIn{border-color:var(--hlB,var(--gold))}
@@ -800,10 +800,11 @@ form[hidden]{display:none}
 .calm span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .chatf{display:flex;gap:8px;align-items:flex-end;margin-bottom:6px}
 .chatf textarea{flex:1;min-width:0;min-height:88px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--sea);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:70;max-width:calc(100vw - 32px)}
+body.fkb :is(.top,.fbar,.hstabs){top:-300px}@media(max-width:600px){body.fkb .tabs{visibility:hidden}}/* the town list is open in a tight spot (see fitFrom): the pinned bars let go */
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--sea);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:70;max-width:min(560px,100vw - 32px)}
 .toast.on{opacity:1}
 .toast.on.u{pointer-events:auto;display:flex;gap:12px;align-items:center}
-.toast .tundo{background:none;border:0;color:inherit;font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:2px 4px}
+.toast .tundo{background:none;border:0;color:inherit;font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:2px 4px;white-space:nowrap;flex:none}
 .pkhead{display:flex;flex-direction:column;gap:6px;margin-bottom:6px}
 .pkhead input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);font:inherit}
 .pkchips,.frchips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 8px}
@@ -954,7 +955,7 @@ form[hidden]{display:none}
 .tour{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(400px,calc(100% - 24px));z-index:60;color:var(--ink);border:2px solid transparent;border-radius:18px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,#e6b84f 0%,#ffc2ea 40%,#9cc7ff 70%,#e6b84f 100%) border-box;box-shadow:0 22px 50px -14px rgba(0,0,0,.4),0 0 24px -10px rgba(217,107,189,.5);padding:18px 20px 14px;animation:tourIn .25s ease-out}
 @media (min-width:1000px){.tour{bottom:clamp(16px,11vh,110px)}}
 .tour.welcome{bottom:50%;transform:translate(-50%,50%);padding:24px 22px 16px}
-body:has(#fbarBtn[aria-expanded=true]) .tour.welcome{display:none}
+body:has(#fbarBtn[aria-expanded=true]) .tour.welcome,body:has(#fromIn[aria-expanded=true]) .tour.welcome{display:none}@media(pointer:coarse){body:has(#fromIn[aria-expanded=true]) .tour{display:none}}/* never over the open town list */
 @keyframes tourIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
 .tour.placed{position:absolute;transform:none;bottom:auto;width:min(360px,calc(100% - 24px))}.tour.placed.fx{position:fixed}
 .tour .tarw{position:absolute;width:52px;height:44px;color:#e0a52e;pointer-events:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25));animation:tbob 1.3s ease-in-out infinite}
@@ -1348,7 +1349,7 @@ dialog form{padding:20px}
 }
 /* small phones: the Filters sheet's two buttons share the row evenly ("Clear all" drops "filters") */
 @media(max-width:372px){.sfoot{gap:8px}.sfoot .btn,.sfoot .link{flex:1 1 0;padding:8px 10px;font-size:14px;white-space:nowrap}.sfw{display:none}}
-/* the × that clears the starting location, inside the box at its right end */
+/* the × that clears the starting location, inside the box at its right end, there only while the box is being used */
 .fclr{position:relative;flex:none;align-self:center;width:30px;height:30px;margin:0 6px 0 -44px;padding:0;display:grid;place-items:center;border:0;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;z-index:1}
 .fclr::after{content:"";position:absolute;inset:-7px}.fclr[hidden]{display:none}.fclr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 @media(hover:hover){.fclr:hover{background:rgba(255,255,255,.3)}}
@@ -3103,8 +3104,8 @@ function clusterPins(){if(!LMAP||!CLAY)return;CLAY.clearLayers();if(!SPR.length)
   /* a lone pin that would sit under a count joins it, so every pin you can see answers */
   const cen=g=>g.reduce((a,i)=>a.add(pts[i]),L.point(0,0)).divideBy(g.length),big=out.filter(g=>g.length>1).map(g=>[g,cen(g)]);
   out.forEach(g=>{if(g.length!==1)return;const p=pts[g[0]],h=big.find(([b,c])=>p.distanceTo(c)<(b.length<10?14:b.length<100?16:18)+10);if(h){h[0].push(g[0]);g.length=0}});
-  /* zoomed out, a stray lone pin beside a count looks like an oddball: it joins the nearest count within reach */
-  if(z<11)out.forEach(g=>{if(g.length!==1)return;const p=pts[g[0]];let h=null,dm=3*G;for(const x of big){const d=p.distanceTo(x[1]);if(d<dm){dm=d;h=x}}if(h){h[0].push(g[0]);g.length=0}});
+  /* zoomed out, a stray lone pin right beside a count looks like an oddball: it joins the nearest count. Any farther off (Jackman, Moxie Falls) it stays where it is */
+  if(z<11)out.forEach(g=>{if(g.length!==1)return;const p=pts[g[0]];let h=null,dm=G;for(const x of big){const d=p.distanceTo(x[1]);if(d<dm){dm=d;h=x}}if(h){h[0].push(g[0]);g.length=0}});
   /* your town pin covers a stroke from its tip up to its head: anything under it moves just clear, sideways */
   const ht=HOME.unset?null:LMAP.project(HOME.ll,z),clear=(p,r)=>{if(!ht)return p;const y=Math.max(ht.y-27,Math.min(ht.y-4,p.y)),c=L.point(ht.x,y),v=p.subtract(c),d=Math.hypot(v.x,v.y),R=(y<ht.y-14?13:8)+r;
     return d>=R?p:c.add(d>.5?v.multiplyBy(R/d):L.point(R,0))};
@@ -4547,13 +4548,29 @@ function fromMatches(q){q=q.trim().toLowerCase().replace(/[.,]+$/,"").replace(/[
   if(/^\d/.test(q))return MZ.filter(z=>z[0].startsWith(q)).slice(0,8).map(z=>({label:z[0],sub:"ZIP · near "+nearTown([z[1],z[2]]),ll:[z[1],z[2]],near:nearTown([z[1],z[2]])}));
   const a=MT.filter(t=>t[0].toLowerCase().startsWith(q)),b=MT.filter(t=>!t[0].toLowerCase().startsWith(q)&&t[0].toLowerCase().includes(q));
   return a.concat(b).slice(0,8).map(t=>({label:t[0],sub:t[1],ll:[t[2],t[3]]}))}
-function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<li class="none">No central Alberta town matches</li>`;ul.hidden=false;return}
+function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<li class="none">No central Alberta town matches</li>`;ul.hidden=false;fitFrom(false);return}
   ul.innerHTML=FOPTS.map((o,i)=>o.geo?`<li class="fgeo" role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${$("#geoBtn").innerHTML}${esc(o.label)}</li>`:`<li role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${esc(o.label)}<span>${esc(o.sub)}</span></li>`).join("")+(FOPTS===FALL?`<li class="none" role="presentation">Not listed? Type any town near you.</li>`:"");ul.hidden=false;
-  $("#fromIn").setAttribute("aria-expanded","true");$("#fromIn").setAttribute("aria-activedescendant",FACT>=0?"fo"+FACT:"");
+  fitFrom(false);$("#fromIn").setAttribute("aria-expanded","true");$("#fromIn").setAttribute("aria-activedescendant",FACT>=0?"fo"+FACT:"");
   const a=FACT>=0&&$("#fo"+FACT);if(a){if(a.offsetTop<ul.scrollTop)ul.scrollTop=a.offsetTop;else if(a.offsetTop+a.offsetHeight>ul.scrollTop+ul.clientHeight)ul.scrollTop=a.offsetTop+a.offsetHeight-ul.clientHeight}}
-function closeFrom(){$("#fromList").hidden=true;$("#fromIn").setAttribute("aria-expanded","false");$("#fromIn").value=HOME.label;syncClr()}
-/* the × inside the box shows while it holds text; clearing (× or emptying the box and leaving it) means no starting location, remembered */
-function syncClr(){$("#fromClr").hidden=!$("#fromIn").value.trim()}
+function closeFrom(){$("#fromList").hidden=true;unfitFrom();$("#fromIn").setAttribute("aria-expanded","false");$("#fromIn").value=HOME.label;syncClr()}
+/* the × inside the box shows while the box is being used and holds text; clearing (× or emptying the box and leaving it) means no starting location, remembered */
+function syncClr(){const a=document.activeElement;$("#fromClr").hidden=!($("#fromIn").value.trim()&&(a===$("#fromIn")||a===$("#fromClr")))}
+/* The open list fits what can really be seen: above the phone keyboard and the tab bar. Where that is too short for "Use my location"
+   and a few towns, the page scrolls the box up (the pinned bars let go meanwhile) and goes back when the list closes. */
+let FFIT=null;
+function unfitFrom(){if(!FFIT)return;const f=FFIT;FFIT=null;clearTimeout(f.t);$("#fromList").style.maxHeight="";document.body.classList.remove("fkb");if(f.to!=null&&Math.abs(scrollY-f.to)<3)scrollTo(0,f.from)}
+function fitFrom(move){const ul=$("#fromList"),vv=window.visualViewport;if(ul.hidden)return;if(!FFIT)FFIT={h:vv?vv.height:innerHeight,at:Date.now(),t:0,from:0,to:null};
+  if(vv&&vv.scale>1.05){ul.style.maxHeight="";return}
+  const touch=touchDevice(),top=vv?vv.offsetTop:0,tabs=$(".tabs"),box=$("#fromIn").getBoundingClientRect();let h=vv?vv.height:innerHeight;
+  if(touch&&INAPP&&h>FFIT.h-80&&Date.now()-FFIT.at>550)h*=.5;/* some in-app browsers never say the keyboard is up: count on half the screen */
+  const room=()=>{let b=top+h;const t=tabs&&getComputedStyle(tabs);if(t&&t.position==="fixed"&&t.visibility!=="hidden"&&t.display!=="none")b=Math.min(b,tabs.getBoundingClientRect().top);return b-ul.getBoundingClientRect().top-8};
+  ul.style.maxHeight="";const want=Math.min(ul.scrollHeight+2,230);
+  if(move&&touch&&room()<want){document.body.classList.add("fkb");const by=Math.min(want-room(),box.top-top-6);
+    if(by>1){if(FFIT.to==null)FFIT.from=scrollY;scrollBy({top:by,behavior:"instant"});FFIT.to=scrollY}}
+  ul.style.maxHeight=Math.max(84,Math.min(340,room()))+"px"}
+{const again=(ms,mv)=>{if(!FFIT)return;clearTimeout(FFIT.t);FFIT.t=setTimeout(()=>fitFrom(mv),ms)},vv=window.visualViewport;
+  if(vv){vv.addEventListener("resize",()=>again(100,true));vv.addEventListener("scroll",()=>again(150,false))}
+  addEventListener("resize",()=>again(100,true));$("#fromIn").addEventListener("focus",()=>setTimeout(()=>{if(FFIT)fitFrom(true)},600))}
 function clearHome(){const was=!HOME.unset;HOME={...HOMEU};store.set("fa.home.v2",HOME);$("#fromIn").value="";closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));if(was)toast("Starting location cleared")}
 /* road drive times: one small file per town, made by tools/build-drive.js from OpenStreetMap roads.
    Until it loads, and for any place it does not cover yet, the straight-line estimate stands in. */
@@ -4565,20 +4582,35 @@ function pickFrom(o){if(o.geo){closeFrom();$("#fromIn").blur();$("#geoBtn").clic
   HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));toast("Drive times now from "+HOME.label)}
 $("#fromIn").value=HOME.label;syncClr();
 $("#fromClr").addEventListener("mousedown",e=>e.preventDefault());
-$("#fromClr").addEventListener("click",()=>{clearHome();$("#fromIn").blur()});
+$("#fromClr").addEventListener("click",e=>{const k=e.detail===0;clearHome();if(k)$("#fromIn").focus();else $("#fromIn").blur()});/* by keyboard, focus goes back to the box */
+$("#fromClr").addEventListener("blur",()=>setTimeout(syncClr,0));
 $("#geoBtn").hidden=!navigator.geolocation;
 /* snaps to the nearest Alberta town, so only a town is ever saved or sent to the weather service */
-$("#geoBtn").addEventListener("click",()=>{const b=$("#geoBtn");b.disabled=true;
-  navigator.geolocation.getCurrentPosition(pos=>{b.disabled=false;const ll=[pos.coords.latitude,pos.coords.longitude];let best=null,bd=1e9;
+/* The browser's own timeout starts only once location is allowed, and some never answer the question at all (Facebook's), so this has a
+   clock of its own. An answer that comes after it still counts, unless a town was picked or is being typed by then. */
+const INAPP=/FBAN|FBAV|FB_IAB|Instagram|Messenger|Snapchat|Pinterest|TikTok|musical_ly|Bytedance|LinkedInApp|Twitter|MicroMessenger|\bLine\/|; wv\)/i.test(navigator.userAgent)||/iPhone|iPad|iPod/.test(navigator.userAgent)&&!/Safari\//.test(navigator.userAgent)&&!navigator.standalone;
+const GEOWAIT="Finding your location. If your browser asks, choose Allow.";
+let GEOQ=null;
+function geoDone(q){clearTimeout(q.t);if(GEOQ===q)GEOQ=null;$("#geoBtn").removeAttribute("aria-busy");if($("#toast").textContent===GEOWAIT)toastOff()}
+function geoFail(q,why){if(q.over||GEOQ!==q)return;q.over=true;geoDone(q);
+  toast((INAPP?(why===1?"This app's browser didn't allow location.":why===2?"This app's browser couldn't find your location.":"Location may not work in this app's browser.")+" Open this site in your phone's own browser to use it, or type your town here."
+    :why===1?"Location isn't allowed for this site. Allow it in your browser's settings, or type your town."
+    :why===2?"Your device couldn't find where you are. Check that location is turned on, or type your town."
+    :why===3?"Finding your location took too long. Try again, or type your town."
+    :"Your browser hasn't answered. Choose Allow if it asks for location, or type your town."),()=>$("#fromIn").focus(),"Type it",12000)}
+document.addEventListener("fa-home",()=>{if(GEOQ&&HOME!==GEOQ.home)geoDone(GEOQ)});
+$("#geoBtn").addEventListener("click",()=>{if(GEOQ)return;const q=GEOQ={home:HOME,over:false,t:0};$("#geoBtn").setAttribute("aria-busy","true");toast(GEOWAIT,null,"",30000);
+  q.t=setTimeout(()=>geoFail(q,0),INAPP?10000:20000);
+  const ok=pos=>{const f=$("#fromIn");if(HOME!==q.home||GEOQ&&GEOQ!==q)return;geoDone(q);if(document.activeElement===f&&f.value!==HOME.label)return;const ll=[pos.coords.latitude,pos.coords.longitude];let best=null,bd=1e9;
     for(const t of MT){const d=miles(ll,[t[2],t[3]]);if(d<bd){bd=d;best=t}}
     if(!best||bd>50){toast("That looks outside central Alberta. Type a town near you instead.");return}
-    pickFrom({label:best[0],ll:[best[2],best[3]]})},
-  ()=>{b.disabled=false;toast("Couldn't get your location. Type your town instead.")},{timeout:10000,maximumAge:600000})});
+    pickFrom({label:best[0],ll:[best[2],best[3]]})};
+  try{navigator.geolocation.getCurrentPosition(ok,e=>geoFail(q,e&&e.code||2),{timeout:10000,maximumAge:600000})}catch(_){geoFail(q,2)}});
 {const dy=$("#days");dy.addEventListener("scroll",fadeDays,{passive:true});window.addEventListener("resize",layoutDays);const dstep=k=>{const c=dy.querySelector(".dc");if(c)dy.scrollBy({left:k*(c.offsetWidth+6)*(+dy.style.getPropertyValue("--dn")||1),behavior:GLIDE()})};$("#dPrev").addEventListener("click",()=>dstep(-1));$("#dNext").addEventListener("click",()=>dstep(1));
   if(window.IntersectionObserver)new IntersectionObserver(e=>document.body.classList.toggle("fromvis",e[0].isIntersecting),{threshold:.6}).observe($(".from"))}
 $("#hints").addEventListener("click",e=>{if(e.target.closest("[data-fromfocus]")){window.scrollTo({top:0});$("#fromIn").focus()}});
 $("#fromIn").addEventListener("focus",e=>{e.target.select();FOPTS=fromMatches("");FACT=FOPTS.findIndex(o=>o.label===HOME.label);renderFrom();
-  const ul=$("#fromList"),a=FACT>=0&&$("#fo"+FACT);if(a)ul.scrollTop=a.offsetTop-ul.clientHeight/2+a.offsetHeight/2});
+  syncClr();const ul=$("#fromList"),a=FACT>=0&&$("#fo"+FACT);if(a&&!touchDevice())ul.scrollTop=a.offsetTop-ul.clientHeight/2+a.offsetHeight/2;else ul.scrollTop=0});/* on a phone the list opens at "Use my location" */
 $("#fromIn").addEventListener("input",e=>{FOPTS=fromMatches(e.target.value);FACT=FOPTS.length&&FOPTS!==FALL?0:-1;renderFrom();syncClr()});
 /* Enter (or a phone keyboard's Go) picks the highlighted town, or the top match for what was typed */
 let FENT=0;
@@ -4594,7 +4626,7 @@ $("#fromIn").addEventListener("keydown",e=>{if(e.key==="Enter"||e.keyCode===13){
   if(e.key==="ArrowDown"){e.preventDefault();FACT=Math.min(FOPTS.length-1,FACT+1);renderFrom()}
   else if(e.key==="ArrowUp"){e.preventDefault();FACT=Math.max(0,FACT-1);renderFrom()}
   else if(e.key==="Escape"){closeFrom();e.target.blur()}});
-$("#fromList").addEventListener("mousedown",e=>{const li=e.target.closest("[data-fi]");if(li){e.preventDefault();pickFrom(FOPTS[+li.dataset.fi])}});
+$("#fromList").addEventListener("mousedown",e=>{const li=e.target.closest("[data-fi]");if(li){e.preventDefault();pickFrom(FOPTS[+li.dataset.fi]);$("#fromIn").blur()}});
 $("#fromIn").addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement===$("#fromIn"))return;if(!$("#fromIn").value.trim()&&!HOME.unset)clearHome();else closeFrom()},120));
 
 /* ---------- events ---------- */
@@ -5127,13 +5159,13 @@ function tourPlace(noScroll,again){const box=$("#tour");if(!box||TI<1)return;con
   if(side==="up"||side==="dn")a.style.left=clamp(cx-x-26,10,bw-62)+"px";else a.style.top=clamp(cy-y-22,8,bh-52)+"px";box.appendChild(a);
 }
 addEventListener("resize",()=>{if(TI>0)tourPlace(true)});
-/* a family that has already picked a town or started a search doesn't need the welcome card any more */
-{const go=()=>{if(TI===0){TI=-1;tourShow()}};document.addEventListener("fa-home",go);$("#q").addEventListener("input",go)}
+/* a family that has already picked a town, asked for its location or started a search doesn't need the welcome card any more */
+{const go=()=>{if(TI===0){TI=-1;tourShow()}};document.addEventListener("fa-home",go);$("#q").addEventListener("input",go);$("#geoBtn").addEventListener("click",go)}
 {let q=0;addEventListener("scroll",()=>{if(TI>0&&!q)q=requestAnimationFrame(()=>{q=0;tourPlace(true)})},{passive:true})}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-tour],[data-tournext],[data-tourback],[data-tourend]");if(!t)return;e.preventDefault();
   if(t.dataset.tour){TI=0;window.scrollTo({top:0})}else if(t.dataset.tournext)TI++;else if(t.dataset.tourback)TI=Math.max(0,TI-1);else TI=-1;tourShow()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&TI>=0){TI=-1;tourShow()}});
-if(!store.get("fa.tour.v1",0)&&HOME.unset&&!location.hash&&!document.body.dataset.page)setTimeout(()=>{if(TI<0&&!document.querySelector("dialog[open]")){TI=0;tourShow()}},900);
+if(!store.get("fa.tour.v1",0)&&HOME.unset&&!location.hash&&!document.body.dataset.page)setTimeout(()=>{if(TI<0&&!document.querySelector("dialog[open]")&&document.activeElement!==$("#fromIn")){TI=0;tourShow()}},900);/* not while a town is being typed: it would take the focus */
 /* ---------- gift link: #gift=Name shows wrapping paper that tears open to a note, once per device. The name lives only in the link. ---------- */
 {const gm=location.hash.match(/^#gift(?:=([^&]*))?$/);
 if(gm&&!store.get("fa.gift.v1",0)){let nm="";try{nm=decodeURIComponent(gm[1]||"").replace(/[+_]/g," ").trim().slice(0,40).replace(/(^|[\s-])(\p{L})/gu,(m,p,c)=>p+c.toUpperCase())}catch(e){}
