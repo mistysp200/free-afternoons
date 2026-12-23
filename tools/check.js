@@ -40,7 +40,7 @@ try { execFileSync(process.execPath, ["tools/build-sitemap.js"], { stdio: "inher
 catch (e) { fail("build-sitemap failed (see above)"); }
 /* the slow tests that only read the built files run side by side with everything below; their results are read further down */
 const later = f => new Promise(res => { const c = spawn(process.execPath, [f]); let out = "", err = ""; c.stdout.on("data", d => out += d); c.stderr.on("data", d => err += d); c.on("close", code => res({ code, out: out.trim(), err: err.trim() })); });
-const LINKS = later("tools/link-tests.js"), DYK = later("tools/dyk-tests.js"), HOL = later("tools/holiday-tests.js"), RCK = later("tools/recheck/tests.js"), LINT = later("tools/lint.js");
+const LINKS = later("tools/link-tests.js"), DYK = later("tools/dyk-tests.js"), HOL = later("tools/holiday-tests.js"), RCK = later("tools/recheck/tests.js"), LINT = later("tools/lint.js"), EVC = later("tools/event-check-tests.js");
 /* every sitemap address is a real page (GitHub Pages: a folder serves its index.html, /homeschool serves homeschool.html) and none is noindex */
 { const urls = [...fs.readFileSync("sitemap.xml", "utf8").matchAll(/<loc>https:\/\/freeafternoons\.org\/([^<]*)<\/loc>/g)].map(m => m[1]), bad = [];
   for (const u of urls) { const f = u === "" || u.endsWith("/") ? u + "index.html" : /\.\w+$/.test(u) ? u : u + ".html";
@@ -210,6 +210,8 @@ catch (e) { fail("search tests: " + e.message); }
   bad.length ? fail("parking hint (run tools/parking-hint.js --write): " + bad.slice(0, 5).join("; ")) : ok("parking hints match"); }
 /* the listing rechecker's matching rules (tools/recheck/match.js) */
 { const r = await RCK; r.code ? fail("rechecker: " + (r.err || r.out)) : ok(r.out); }
+/* the events-against-calendars comparison (tools/event-check.js) */
+{ const r = await EVC; r.code ? fail("event check: " + (r.err || r.out)) : ok(r.out); }
 /* Did you know: the fact picker rotates every 3 days and rests shown facts (tools/dyk-tests.js) */
 { const r = await DYK; r.code ? fail("did you know: " + (r.err || r.out)) : ok(r.out); }
 

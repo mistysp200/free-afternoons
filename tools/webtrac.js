@@ -110,7 +110,9 @@ async function read(f, tz, days, get, wall, note) {
   if (live) return toEvents(live, origin, tz, wall);
   const file = rowsFile(origin), host = new URL(origin).host;
   if (!fs.existsSync(file)) throw new Error(`${host} answered with a Cloudflare "Verify you are human" check (${why}), and no rows have been read in a browser yet: node tools/webtrac.js snippet ${f.region || 'nnj'}`);
-  const saved = JSON.parse(fs.readFileSync(file, 'utf8')), age = Math.max(0, Math.floor((Date.now() - Date.parse(saved.read + 'T12:00:00')) / 864e5));
+  const saved = JSON.parse(fs.readFileSync(file, 'utf8'));
+  f.saved = saved.read; // --check can't call anything missing from saved rows
+  const age = Math.max(0, Math.floor((Date.now() - Date.parse(saved.read + 'T12:00:00')) / 864e5));
   note(`   (${host} blocks scripts with a Cloudflare "Verify you are human" check (${why}). Using ${saved.rows.length} rows (${saved.skipped || 0} skipped by the feed's skip list) read in a browser on ${saved.read}, ${age} day${age === 1 ? '' : 's'} ago, through ${saved.to}.${age > 14 ? ' STALE: refresh with node tools/webtrac.js snippet nnj' : ''}${saved.warnings && saved.warnings.length ? ' Warnings then: ' + saved.warnings.join('; ') : ''})`);
   return toEvents(saved.rows.map(r => { const x = {}; if (typeof r === 'string') r = r.split('~'); saved.cols.forEach((c, i) => { x[c] = r[i] == null ? '' : String(r[i]); }); const g = saved.groups[+x.g] || ['', '']; x.group = g[0]; x.about = g[1]; return x; }), origin, tz, wall);
 }

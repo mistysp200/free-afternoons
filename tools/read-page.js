@@ -18,7 +18,11 @@ const fs = require("fs"), path = require("path"), os = require("os"), crypto = r
 
 const UA = "FreeAfternoonsReader/1.0 (+https://freeafternoons.org)";
 const CACHE = process.env.FA_PAGE_CACHE || path.join(process.env.LOCALAPPDATA || os.homedir(), "FreeAfternoonsPageCache");
-const REFUSED = process.env.FA_REFUSED || path.join(__dirname, "refused-hosts.json");
+/* The weekly scheduled scan touches no tracked file: it sets FA_REFUSED_LOCAL and its refusals go to the git-ignored
+   _scan folder. Everyone reads both lists. A session copies new ones into tools/refused-hosts.json. */
+const TRACKED = path.join(__dirname, "refused-hosts.json"), LOCAL = path.join(__dirname, "..", "_scan", "refused-hosts.json");
+const REFUSED = process.env.FA_REFUSED || (process.env.FA_REFUSED_LOCAL ? LOCAL : TRACKED);
+const allRefused = () => (process.env.FA_REFUSED ? [REFUSED] : [TRACKED, LOCAL]).flatMap(f => readJSON(f, []));
 const PAUSE = +(process.env.FA_PAUSE_MS || 5000);
 const FRESH_DAYS = 30, SKIP_DAYS = 28, TIMEOUT = 25000, DAY = 864e5;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -41,12 +45,13 @@ async function locked(name, fn) {
 /* ---- refusals ---- */
 function refusal(host) {
   const h = bare(host);
-  return readJSON(REFUSED, []).find(r => (h === r.host || h.endsWith("." + r.host)) && (r.until ? Date.now() < Date.parse(r.until) : Date.now() < Date.parse(r.date) + SKIP_DAYS * DAY));
+  return allRefused().find(r => (h === r.host || h.endsWith("." + r.host)) && (r.until ? Date.now() < Date.parse(r.until) : Date.now() < Date.parse(r.date) + SKIP_DAYS * DAY));
 }
 const recordRefusal = (host, reason) => locked("refused", () => {
   const list = readJSON(REFUSED, []).filter(r => r.host !== bare(host));
   list.push({ host: bare(host), date: new Date().toISOString().slice(0, 10), reason });
   list.sort((a, b) => a.host.localeCompare(b.host));
+  fs.mkdirSync(path.dirname(REFUSED), { recursive: true });
   fs.writeFileSync(REFUSED, "[\n" + list.map(r => " " + JSON.stringify(r)).join(",\n") + "\n]\n");
 });
 const botCheck = (status, headers, body) => headers.get("cf-mitigated") === "challenge" ||
@@ -169,7 +174,7 @@ module.exports = { read, toText, parseRobots, allowed, refusal, recordRefusal, C
 
 if (require.main === module) (async () => {
   const args = process.argv.slice(2), opt = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
-  if (args[0] === "--refused") { for (const r of readJSON(REFUSED, [])) console.log(`${refusal(r.host) ? "skip " : "lapsed"}  ${r.date}  ${r.host}  ${r.reason}`); return; }
+  if (args[0] === "--refused") { for (const r of allRefused()) console.log(`${refusal(r.host) ? "skip " : "lapsed"}  ${r.date}  ${r.host}  ${r.reason}`); return; }
   const r = await read(args[0], opt("--days") != null ? { days: +opt("--days") } : {});
   console.log(`STATUS ${r.status} ${r.final}${r.cached ? " (saved copy)" : ""}${r.skipped ? " SKIPPED " + r.skipped + ": " + r.why : ""}`);
   let text = r.text; const grep = opt("--grep");

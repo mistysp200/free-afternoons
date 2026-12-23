@@ -10,6 +10,8 @@
    A feed with "floating": true reads iCal times that end in Z as local time (for calendars that label local times as UTC).
    node tools/events-scan.js --days 45        change the window
    node tools/events-scan.js --all            also show events we already have
+   node tools/events-scan.js --check          after the leads, compare our listed events with their calendars and report
+                                              any that vanished, moved or were cancelled (tools/event-check.js; read-only)
    node tools/events-scan.js --probe site.org [more.org]   find which feed type a site offers
    Feeds live in tools/event-feeds.json: {at, type, url, skip?, only?, note?}. skip/only are regexes (only also checks the
    event's location and the start of its description), for calendars that cover many venues or many non-family events.
@@ -46,6 +48,7 @@ const val = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] :
 
 const cache = new Map();
 async function getText(url, accept) { if (!cache.has(url)) cache.set(url, get(url, accept).then(r => r.text())); return cache.get(url); }
+const { check, report, CANCEL } = require('./event-check.js');
 const { refusal, recordRefusal, parseRobots, allowed, UA } = require('./read-page.js'); // a site that refused us is left alone here too
 // robots.txt is followed too, as read-page.js does (Dec 22: that includes calendar.google.com)
 const robots = new Map();
@@ -53,12 +56,21 @@ async function mayRead(u) {
   if (!robots.has(u.origin)) robots.set(u.origin, fetch(u.origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) }).then(r => r.status >= 500 ? 'User-agent: *\nDisallow: /' : r.ok ? r.text() : '').catch(() => '').then(parseRobots));
   return allowed((await robots.get(u.origin)).rules, u.pathname + u.search);
 }
+// One request at a time per site, 5 seconds apart (more if its robots.txt asks), as read-page.js does
+const lastAsk = new Map();
+async function pace(u) {
+  const gap = Math.max(+(process.env.FA_PAUSE_MS || 5000), ((await robots.get(u.origin)) || {}).delay * 1000 || 0);
+  const at = Math.max(Date.now(), (lastAsk.get(u.hostname) || 0) + gap); lastAsk.set(u.hostname, at);
+  if (at > Date.now()) await new Promise(r => setTimeout(r, at - Date.now()));
+}
 async function get(url, accept) {
   const u = new URL(url), host = u.hostname, stop = refusal(host);
   if (stop) throw new Error('refused us ' + stop.date + ', left alone');
   if (!await mayRead(u)) throw new Error('robots.txt asks us not to read it');
+  await pace(u);
   const r = await fetch(url, { redirect: 'follow', headers: { 'user-agent': 'FreeAfternoonsEventScan/1.0 (family adventure planner)', accept: accept || '*/*' }, signal: AbortSignal.timeout(20000) });
   if (r.status === 403 || r.status === 429) await recordRefusal(host, r.status === 403 ? '403 to scripts' : '429 too many requests');
+  else if (r.headers.get('cf-mitigated') === 'challenge') { await recordRefusal(host, 'bot check (' + r.status + ')'); throw new Error('bot check'); }
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r;
 }
@@ -152,7 +164,7 @@ async function readIcal(f, tz) {
       return wall(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), zone && /^[A-Za-z]+\/[A-Za-z_]+$/.test(zone) && !OLD_ZONES.has(zone) ? zone : tz);
     };
     const un = (s) => s.replace(/\\n/g, ' ').replace(/\\,/g, ',').replace(/\\;/g, ';').replace(/\\\\/g, '\\');
-    out.push({ n: strip(un(line('SUMMARY').replace(/^[;:]/, ''))), start: t('DTSTART'), end: t('DTEND'), url: (line('URL').match(/https?:.*$/) || [f.url])[0], desc: strip(un(line('DESCRIPTION').replace(/^[;:]/, ''))), loc: strip(un(line('LOCATION').replace(/^[;:]/, ''))), allday: /VALUE=DATE[:;]/.test(line('DTSTART')) || !/T/.test(line('DTSTART')) });
+    out.push({ n: strip(un(line('SUMMARY').replace(/^[;:]/, ''))), start: t('DTSTART'), end: t('DTEND'), url: (line('URL').match(/https?:.*$/) || [f.url])[0], desc: strip(un(line('DESCRIPTION').replace(/^[;:]/, ''))), loc: strip(un(line('LOCATION').replace(/^[;:]/, ''))), allday: /VALUE=DATE[:;]/.test(line('DTSTART')) || !/T/.test(line('DTSTART')), cancelled: /CANCELLED/.test(line('STATUS')), series: !!line('RRULE') });
   }
   return out.filter(e => e.start);
 }
@@ -183,11 +195,12 @@ function jsonldEvents(html, base, tz) {
   tz = tz || 'America/New_York';
   const out = [];
   for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
-    let j; try { j = JSON.parse(m[1].trim()); } catch (e) { continue; }
+    let j; // some library pages leave raw line breaks inside the text, which JSON doesn't allow (they cost 22 of 126 events at one library)
+    try { j = JSON.parse(m[1].replace(/[\u0000-\u001f]+/g, ' ').trim()); } catch (e) { continue; }
     const walk = (x) => { if (!x || typeof x !== 'object') return; if (Array.isArray(x)) return x.forEach(walk);
       const t = [].concat(x['@type'] || []); if (t.some(y => /Event$/.test(y)) && x.startDate) { const st = ldTime(x.startDate, x.doorTime, tz), dur = String(x.duration || '').match(/^PT(\d+)S$/);
         const en = /T/.test(x.endDate || '') ? Date.parse(x.endDate) : x.doorTime && dur ? st + dur[1] * 1000 : x.endDate ? ldTime(x.endDate, null, tz) : null;
-        out.push({ n: strip(x.name), start: st, end: en, url: x.url ? new URL(x.url, base).href : base, desc: strip(x.description), loc: strip([].concat(x.location || []).map(l => typeof l === 'string' ? l : [l.name, l.address && (l.address.streetAddress || l.address.addressLocality || (typeof l.address === 'string' ? l.address : ''))].filter(Boolean).join(', ')).join('; ')), allday: !/T/.test(x.startDate) && !x.doorTime }); }
+        out.push({ n: strip(x.name), start: st, end: en, url: x.url ? new URL(x.url, base).href : base, desc: strip(x.description), loc: strip([].concat(x.location || []).map(l => typeof l === 'string' ? l : [l.name, l.address && (l.address.streetAddress || l.address.addressLocality || (typeof l.address === 'string' ? l.address : ''))].filter(Boolean).join(', ')).join('; ')), allday: !/T/.test(x.startDate) && !x.doorTime, cancelled: /Cancelled|Postponed|Rescheduled/.test(String(x.eventStatus || '')) }); }
       for (const k of ['@graph', 'itemListElement', 'item', 'subEvent']) walk(x[k]); };
     walk(j);
   }
@@ -216,7 +229,7 @@ async function readAddevent(f, tz) {
   const max = Math.max(1, ...[...first.matchAll(/\/page\/(\d+)\//g)].map(m => +m[1]));
   for (let p = 2; p <= Math.min(max, 12); p++) pages.push(f.url.replace(/\/?$/, '/') + 'page/' + p + '/');
   const seen = new Set(), out = [];
-  for (const u of pages) { let h; try { h = await getText(u, 'text/html'); } catch (e) { break; }
+  for (const u of pages) { let h; try { h = await getText(u, 'text/html'); } catch (e) { f.partial = 'a later page did not load'; break; }
     for (const e of addeventEvents(h, u, tz)) { const k = e.n + '|' + e.start + '|' + e.loc; if (!seen.has(k)) { seen.add(k); out.push(e); } } }
   return out;
 }
@@ -229,10 +242,10 @@ async function readBiblio(f, days) {
     const j = await (await get(u.href, 'application/json')).json(), en = j.entities || {};
     const pg = (j.events && j.events.pagination) || {}; pages = Math.ceil((pg.count || 0) / 50) || 1; // the gateway returns at most 50 a page, whatever limit says
     const lib = (u.pathname.match(/libraries\/([^/]+)/) || [])[1];
-    for (const ev of Object.values(en.events || {})) { const d = ev.definition || {}; if (d.isCancelled) continue;
+    for (const ev of Object.values(en.events || {})) { const d = ev.definition || {}; 
       const aud = (d.audienceIds || []).map(a => (en.eventAudiences[a] || {}).name).filter(Boolean).join(', ');
       const loc = d.branchLocationId ? ((en.locations || {})[d.branchLocationId] || {}).name || d.branchLocationId : '';
-      out.push({ n: strip(d.title), start: wallIso(d.start, f.tz), end: d.end ? wallIso(d.end, f.tz) : null, url: `https://${lib}.bibliocommons.com/v2/events/${ev.id}`, desc: (aud ? 'For: ' + aud + '. ' : '') + strip(d.description), loc }); }
+      out.push({ n: strip(d.title), start: wallIso(d.start, f.tz), end: d.end ? wallIso(d.end, f.tz) : null, url: `https://${lib}.bibliocommons.com/v2/events/${ev.id}`, desc: (aud ? 'For: ' + aud + '. ' : '') + strip(d.description), loc, cancelled: !!d.isCancelled }); }
   }
   return out;
 }
@@ -243,7 +256,7 @@ async function readPrl(f, days) {
   const out = [], seen = new Set(), d0 = new Date(), months = Math.ceil(days / 30) + 1;
   for (let i = 0; i < months; i++) {
     const d = new Date(d0.getFullYear(), d0.getMonth() + i, i ? 1 : d0.getDate()), u = new URL(f.url);
-    u.searchParams.set('startDate', `${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}/${d.getFullYear()}`); u.searchParams.set('view', 'list');
+    u.searchParams.set('startDate', `${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}/${d.getFullYear()}`); u.searchParams.set('view', 'month'); // "list" gives only the first date of a repeating event
     const j = await (await get(u.href, 'application/json')).json();
     for (const ev of j.eventList || []) for (const x of ev.eventDateList || []) {
       const k = ev.eventGuid + x.eventDateStart; if (seen.has(k)) continue; seen.add(k);
@@ -260,7 +273,7 @@ async function readJsonld(f, tz) {
   if (f.months) { const base = f.url.replace(/upcoming-events\/?$/, ''), d = new Date();
     for (let i = 0; i <= f.months; i++) { const m = new Date(d.getFullYear(), d.getMonth() + i, 1); urls.push(base + m.getFullYear() + '-' + m.toLocaleString('en-US', { month: 'long' }).toLowerCase() + '/'); } }
   const seen = new Set(), out = [];
-  for (const u of urls) { let h; try { h = await getText(u, 'text/html'); } catch (e) { if (u === f.url) throw e; continue; }
+  for (const u of urls) { let h; try { h = await getText(u, 'text/html'); } catch (e) { if (u === f.url) throw e; if (!/HTTP 404/.test(e.message)) f.partial = 'a month page did not load'; continue; }
     for (const e of jsonldEvents(h, u, tz)) { const k = e.n + '|' + e.start; if (!seen.has(k)) { seen.add(k); out.push(e); } } }
   return out;
 }
@@ -343,10 +356,14 @@ async function probe(sites) {
   const placeNames = new Set(pctx.window.P.filter(p => !p.gone && !p.same).map(p => p.n));
   const days = +val('--days', 90), now = Date.now(), until = now + days * 864e5;
   let newCount = 0, total = 0;
-  for (const f of cfg.feeds) {
+  const seenFeeds = []; // what each calendar said, for --check
+  const dumpFile = path.join(root, '_scan', 'calendars-' + region + '.json');
+  const feeds = flag('--from-dump') ? [] : cfg.feeds; // --from-dump re-runs --check on what the last scan read, asking no site anything
+  for (const f of feeds) {
     let evs;
     try { evs = f.type === 'gcal' ? await googleEvents(f.id, cfg.tz, now - 864e5, until) : f.type === 'squarespace' ? await readSquarespace(f, cfg.tz) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
-    catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url || f.id}`); continue; }
+    catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url || f.id}`); seenFeeds.push({ f, items: null, error: e.message }); continue; }
+    seenFeeds.push({ f, items: evs, error: f.partial || (f.saved ? 'only rows read in a browser on ' + f.saved : '') });
     // one calendar, several listed places: file each event under the place its location (or title) names
     const parts = [];
     if (f.venues) { const left = [];
@@ -357,7 +374,7 @@ async function probe(sites) {
     } else parts.push([f.at, evs]);
     for (const [at, evs] of parts) {
     const mineHere = mine.filter(m => m.at === at);
-    const rows = evs.filter(e => e.start >= now - 864e5 && e.start <= until).sort((a, b) => a.start - b.start)
+    const rows = evs.filter(e => e.start >= now - 864e5 && e.start <= until && !e.cancelled && !CANCEL.test(e.n)).sort((a, b) => a.start - b.start)
       .filter(e => !(f.skip && new RegExp(f.skip, 'i').test(e.n)))
       .filter(e => !f.only || new RegExp(f.only, 'i').test(e.n + ' | ' + (e.loc || '') + ' | ' + (e.desc || '').slice(0, 300)));
     // Small calendars (nature centers, museums) show everything but obvious adult items: their titles rarely say "family"
@@ -380,4 +397,20 @@ async function probe(sites) {
     }
   }
   console.log(`\n${newCount} candidate event(s) not in ${evFile} across ${cfg.feeds.length} feeds (${total} upcoming in feeds). Candidates are leads only: confirm on the official page, then add with tools/add-events.js.`);
+  if (flag('--from-dump')) seenFeeds.push(...JSON.parse(fs.readFileSync(dumpFile, 'utf8')));
+  else { fs.mkdirSync(path.dirname(dumpFile), { recursive: true }); fs.writeFileSync(dumpFile, JSON.stringify(seenFeeds)); }
+  if (flag('--check') || flag('--from-dump')) {
+    const key = { maine: 'me', nnj: 'nj', nh: 'nh', reddeer: 'ab' }[region];
+    const okFile = path.join(__dirname, 'event-check-ok.json');
+    const ok = fs.existsSync(okFile) ? JSON.parse(fs.readFileSync(okFile, 'utf8')).filter(o => o.region === region) : [];
+    const r = check({ events: mine, feeds: seenFeeds, local: (ms) => local(ms, cfg.tz), today: local(now + 864e5, cfg.tz).date, until: local(until, cfg.tz).date, isHoliday: holidays(key), ok });
+    console.log('\n' + report(r, region));
+  }
 })();
+// The region's public holidays, from index.html (as tools/holiday-tests.js reads them)
+function holidays(key) {
+  const s = fs.readFileSync(path.join(root, 'index.html'), 'utf8'), a = s.indexOf('const HOLN='), b = s.indexOf('const holDay=');
+  if (a < 0 || b < a) return null;
+  const holOn = new Function('REGION', `const pad=n=>String(n).padStart(2,"0"),ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()),addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};${s.slice(a, b)};return holOn`)(key);
+  return (day) => !!holOn(new Date(+day.slice(0, 4), +day.slice(5, 7) - 1, +day.slice(8)), key);
+}

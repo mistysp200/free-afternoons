@@ -1,0 +1,46 @@
+"use strict";
+/* Planted faults for tools/event-check.js (the events-scan --check comparison). Run by check.js. */
+const { check, datesOf, sameName } = require('./event-check.js');
+const local = (ms) => { const s = new Date(ms).toISOString(); return { date: s.slice(0, 10), time: s.slice(11, 16) }; };
+const at = (d, t = '10:00') => Date.parse(d + 'T' + t + ':00Z');
+const URL1 = 'https://lib.libcal.com/event/1';
+const ours = { n: 'Toddler Storytime', at: 'Lib', d: ['2027-01-05'], s: '10:00', web: 'lib.libcal.com/event/1', src: [URL1] };
+const item = (o) => ({ n: 'Toddler Storytime', start: at('2027-01-05'), url: URL1, ...o });
+const later = { n: 'Chess Night', start: at('2027-03-01'), url: 'https://lib.libcal.com/event/9' }; // the calendar reaches March
+const run = (items, ev = ours, more = {}) => check({ events: [ev], feeds: [{ f: { at: 'Lib', url: 'https://lib.libcal.com/ical' }, items, error: '' }], local, today: '2027-01-01', until: '2027-03-31', ...more });
+const kinds = (r) => r.flags.map(f => f.kind).join() + (r.unsure.length ? ' unsure' : '');
+let n = 0, bad = 0;
+const want = (name, got, exp) => { n++; if (got !== exp) { bad++; console.log(`${name}: want "${exp}", got "${got}"`); } };
+
+want('still there', kinds(run([item(), later])), '');
+want('small wording change', kinds(run([item({ n: 'Toddler Story Time', url: 'https://lib.libcal.com/event/2' }), later])), '');
+want('missing', kinds(run([later])), 'vanished');
+want('new time', kinds(run([item({ start: at('2027-01-05', '11:30') }), later])), 'moved');
+want('new date, same link', kinds(run([item({ start: at('2027-01-12') }), later])), 'moved');
+want('marked cancelled', kinds(run([item({ cancelled: true }), later])), 'cancelled');
+want('cancelled in the name', kinds(run([item({ n: 'CANCELLED: Toddler Storytime' }), later])), 'cancelled');
+want('calendar down', kinds(run(null, ours, {})), ' unsure');
+want('calendar empty', kinds(run([])), ' unsure');
+want('calendar stops short', kinds(run([{ ...later, start: at('2027-01-03') }])), ' unsure');
+want('partly read', kinds(check({ events: [ours], feeds: [{ f: { at: 'Lib', url: 'https://lib.libcal.com/ical' }, items: [later], error: 'a month page did not load' }], local, today: '2027-01-01', until: '2027-03-31' })), ' unsure');
+want('repeating series', kinds(run([item({ start: at('2026-12-01'), series: true, url: 'https://lib.libcal.com/event/7' }), later])), ' unsure');
+want('weekly, one week gone', kinds(run([item({ url: '' }), item({ url: '', start: at('2027-01-19') }), later], { n: 'Toddler Storytime', at: 'Lib', r: 'Tue', s: '10:00', until: '2027-01-19', web: 'lib.libcal.com/event/1' })), 'vanished');
+want('not from this calendar', kinds(run([later], { n: 'Fun Run', at: 'Lib', d: ['2027-01-05'], web: 'lib.org/about.html' })), '');
+want('another place', kinds(run([later], { ...ours, at: 'Elsewhere' })), '');
+want('checked and fine', kinds(run([later], ours, { ok: [{ n: ours.n, at: 'Lib', date: '2027-01-05' }] })), '');
+want('a month feed link is not an ID', kinds(run([{ n: 'Art Hour', start: at('2027-01-05'), url: 'https://lib.libcal.com/ical' }, later])), 'vanished');
+want('room number on the name', kinds(run([item({ n: 'Toddler Storytime: RM 4', url: 'https://lib.libcal.com/event/3' }), later])), '');
+want('same time, telling word', kinds(run([item({ n: 'STREAM: RM 4', url: '' }), later], { ...ours, n: 'STREAM Class' })), '');
+want('same time, only common words', kinds(run([item({ n: 'Baby Storytime', url: '' }), later])), 'vanished');
+want('midnight means no time', kinds(run([item({ start: at('2027-01-05', '00:00') }), later])), '');
+want('one of several dates gone is not a move', kinds(run([item({ start: at('2027-01-19') }), later], { ...ours, d: ['2027-01-05', '2027-01-19'] })), 'vanished');
+want('ages on the name', kinds(run([item({ n: 'Toddler Storytime (Ages 1 to 3)', url: '' }), later])), '');
+want('our short name, their longer one', kinds(run([item({ n: 'Storytime with Taylor', url: '' }), later], { ...ours, n: 'Storytime' })), '');
+want('inside a multi-day run', kinds(run([item({ start: at('2027-01-01'), end: at('2027-01-09', '16:00') }), later])), '');
+want('sourced from another website', kinds(run([item({ start: at('2027-01-12'), url: '' }), later], { ...ours, web: 'other.org/storytime', src: [] })), '');
+want('another venue of a shared calendar', kinds(check({ events: [ours], feeds: [{ f: { at: 'Lib', url: 'https://lib.libcal.com/ical', venues: { Lib: 'Lib' } }, items: [item({ url: '' }), later], error: '' }], local, today: '2027-01-01', until: '2027-03-31' })), 'vanished');
+want('accents', String(sameName('Pokémon Club', 'Pokemon Club')), 'true');
+want('2nd Thursday', datesOf({ r: '2Thu' }, '2027-01-01', '2027-02-28').join(), '2027-01-14,2027-02-11');
+want('last Saturday, months', datesOf({ r: '-1Sat', m: '12-1' }, '2027-01-01', '2027-03-31').join(), '2027-01-30');
+want('different programs', String(sameName('Toddler Storytime', 'Baby Storytime')), 'false');
+console.log(bad ? `${bad} of ${n} event checks failed` : `${n} event checks passed`); process.exit(bad ? 1 : 0);
