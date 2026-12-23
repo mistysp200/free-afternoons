@@ -25,7 +25,7 @@ for every source you check.
 | Libraries (LibCal) | ★ Hollis Social, ★ Pelham, ★ Manchester City, ★ Howe (Hanover), ★ Durham, ★ Kilton/Lebanon, ★ Concord, Meredith, Keene, Jaffrey | Post one to three months ahead. Concord posts about a month at a time |
 | Libraries (other) | Seabrook (tribe), Portsmouth (robots), Taylor (robots), Newbury, Canaan, Frost Free, Paul Memorial, Wilton, Dunbar, Lincoln | Tracy refused this PC |
 | Museums and nature | ★ Squam Lakes Natural Science Center, Children's Museum of NH, Enfield Shaker, Remick, Jackson Ski Touring, Strawbery Banke, Mt. Kearsarge Indian Museum (both read from their event pages), Woodman (refused) | |
-| Google Calendar | Gilford, Hopkinton, Littleton, Cook (Tamworth), Bethlehem, Holderness, Blaisdell, Langdon, Philbrick-James, Rollinsford, Chamberlin | Google's robots.txt asks scripts not to read these, so the scanner leaves them. Check each library's own page |
+| Google Calendar (API) | Gilford, Hopkinton, Littleton, Cook (Tamworth), Bethlehem, Holderness, Blaisdell, Langdon, Philbrick-James, Rollinsford, Chamberlin, Gorham, Gilman, Ashland | Public Google calendars are read through Google's Calendar API (feed type `gcal`: the calendar id from the library's own embed). The key is in `%LOCALAPPDATA%\FreeAfternoonsKeys\google-calendar-key.txt` on the owner's PC, never in the repo; without it those calendars are skipped with a note. calendar.google.com itself stays off, as its robots.txt asks. Brown Memorial and Thornton don't show a calendar id on their pages: check by hand |
 
 ## No feed: check by hand (monthly)
 

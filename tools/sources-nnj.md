@@ -267,5 +267,5 @@ Markets are their own kind of place (`ty:"market"`, the Markets chip). Recheck s
 ## Calendars the scanner can't read: check by hand (Dec 22)
 The scanner reads whatever a site's robots.txt allows and nothing else.
 - Library calendars closed to scripts (librarycalendar.com): Montville, Parsippany, Mahwah, Chathams, Sparta.
-- Google Calendar (closed to scripts): Butler, Pompton Lakes (four calendars), Bloomingdale. Check each library's own page.
+- Google calendars are now read by the scanner (Butler, Pompton Lakes, Bloomingdale). Public Google calendars are read through Google's Calendar API (feed type `gcal`: the calendar id from the library's own embed). The key is in `%LOCALAPPDATA%\FreeAfternoonsKeys\google-calendar-key.txt` on the owner's PC, never in the repo; without it those calendars are skipped with a note. calendar.google.com itself stays off, as its robots.txt asks.
 - Sterling Hill and Midland Park (Squarespace) are read from their event pages.

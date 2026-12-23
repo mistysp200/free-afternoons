@@ -19,6 +19,8 @@
      ical         a .ics URL                           (WordPress "Events Calendar" ?ical=1, Google Calendar, and library platforms:
                     LibCal  https://NAME.libcal.com/ical_subscribe.php?src=p&cid=ID   (ID is in the library's embed/calendar links)
                     LibraryMarket  https://SITE/events/feed/ical   (Drupal; sites like NAME.librarycalendar.com or a library's own domain))
+     gcal         "id": the public calendar's id (the src= in the library's embed), read through Google's Calendar API with
+                  the key in %LOCALAPPDATA%\FreeAfternoonsKeys (never in the repo); "url" is the library's own calendar page
      tribe        site origin; uses /wp-json/tribe/events/v1/events  (WordPress "Events Calendar")
      jsonld       an events page that embeds schema.org Event data (many Wix, Squarespace and ticketing pages);
                     "months": 2 also reads the next month pages of an Assabet library calendar (/calendar/2027-january/)
@@ -75,6 +77,35 @@ function wall(y, mo, d, h, mi, tz) {
   return guess;
 }
 
+// Public Google calendars, through Google's Calendar API (calendar.google.com's robots.txt keeps scripts off its .ics files).
+// The key lives in a file outside the repo (the repo is public). It is sent in a header, so it is never part of an
+// address, and it is cut out of any error text. Errors here don't go on the refused list: one private calendar
+// must not shut off all the others.
+const KEYFILE = path.join(process.env.LOCALAPPDATA || '', 'FreeAfternoonsKeys', 'google-calendar-key.txt');
+let gkey;
+function googleKey() {
+  if (gkey === undefined) { try { gkey = fs.readFileSync(KEYFILE, 'utf8').replace(/^\uFEFF|\0/g, '').trim(); } catch (e) { gkey = ''; } }
+  if (!gkey) throw new Error('skipped: no Google Calendar key at %LOCALAPPDATA%\\FreeAfternoonsKeys\\google-calendar-key.txt');
+  return gkey;
+}
+async function googleEvents(id, tz, from, to) {
+  const key = googleKey(), out = []; let page = '';
+  do {
+    const u = new URL('https://www.googleapis.com/calendar/v3/calendars/' + encodeURIComponent(id) + '/events');
+    for (const [k, v] of Object.entries({ singleEvents: 'true', orderBy: 'startTime', maxResults: '250', timeMin: new Date(from).toISOString(), timeMax: new Date(to).toISOString() })) u.searchParams.set(k, v);
+    if (page) u.searchParams.set('pageToken', page);
+    let j;
+    try {
+      const r = await fetch(u, { headers: { 'x-goog-api-key': key, 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
+      j = await r.json();
+      if (!r.ok) throw new Error('Google API ' + r.status + ': ' + ((j.error && j.error.message) || 'no message'));
+    } catch (e) { throw new Error(String(e.message).split(key).join('[key]')); }
+    const at = (d) => { if (!d) return null; if (d.dateTime) return Date.parse(d.dateTime); const m = String(d.date).match(/^(\d{4})-(\d\d)-(\d\d)/); return m ? wall(+m[1], +m[2], +m[3], 0, 0, tz) : null; };
+    for (const e of j.items || []) if (e.status !== 'cancelled' && at(e.start)) out.push({ n: strip(e.summary), start: at(e.start), end: at(e.end), allday: !e.start.dateTime, url: e.htmlLink || '', desc: strip(e.description).slice(0, 1000), loc: strip(e.location) });
+    page = j.nextPageToken || '';
+  } while (page);
+  return out;
+}
 // The event cards on a Squarespace collection page (times are the site's local clock), for sites whose robots.txt
 // closes the ?format=json address but leaves the page itself open (most of them)
 function squarespaceCards(html, base, tz) {
@@ -271,7 +302,7 @@ async function probeOne(s) {
   if (lc) return `✓ ${s}: ical  https://${lc[1]}/ical_subscribe.php?src=p&cid=${lc[2]}   (LibCal)  [${title}]`;
   // Google Calendar embed
   const gc = all.match(/calendar\.google\.com\/calendar\/(?:u\/\d\/)?embed\?[^"']*?src=([^&"']+)/i);
-  if (gc) { const id = decodeURIComponent(gc[1].replace(/&amp;/g, '')); const u = `https://calendar.google.com/calendar/ical/${encodeURIComponent(id)}/public/basic.ics`; const n = await tryIcs(u); if (n >= 0) return `✓ ${s}: ical  ${u}   (Google Calendar, ${n} events)  [${title}]`; }
+  if (gc) { const id = decodeURIComponent(gc[1].replace(/&amp;/g, '')); try { const n = (await googleEvents(id, 'UTC', Date.now(), Date.now() + 90 * 864e5)).length; return `✓ ${s}: gcal  "id": "${id}"   (Google Calendar, ${n} events in 90 days)  [${title}]`; } catch (e) {} }
   // Tockify
   const tk = all.match(/tockify\.com\/(?:embed\/|api\/feeds\/ics\/)?([a-z0-9_-]+)/i) || all.match(/data-tockify-calendar="([^"]+)"/i);
   if (tk) { const u = `https://tockify.com/api/feeds/ics/${tk[1]}`; const n = await tryIcs(u); if (n >= 0) return `✓ ${s}: ical  ${u}   (Tockify, ${n} events)  [${title}]`; }
@@ -314,8 +345,8 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   for (const f of cfg.feeds) {
     let evs;
-    try { evs = f.type === 'squarespace' ? await readSquarespace(f, cfg.tz) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
-    catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url}`); continue; }
+    try { evs = f.type === 'gcal' ? await googleEvents(f.id, cfg.tz, now - 864e5, until) : f.type === 'squarespace' ? await readSquarespace(f, cfg.tz) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
+    catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url || f.id}`); continue; }
     // one calendar, several listed places: file each event under the place its location (or title) names
     const parts = [];
     if (f.venues) { const left = [];

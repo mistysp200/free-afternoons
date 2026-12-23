@@ -103,6 +103,6 @@ Markets are their own kind of place (`ty:"market"`, the Markets chip). Most 2027
 ## Calendars the scanner can't read: check by hand (Dec 22)
 The scanner reads whatever a site's robots.txt allows and nothing else.
 - Library calendars closed to scripts: Portland Public Library, Saco (Dyer) Museum, York, Rice (Kittery), Falmouth Memorial (all librarycalendar.com), Auburn Public Library, William Fogg (Tockify).
-- Google Calendar (closed to scripts): Thompson Free, Windham, Carver Memorial, New Gloucester. Check each library's own page.
+- Google calendars are now read by the scanner (Thompson Free, Windham, Carver Memorial, New Gloucester). Public Google calendars are read through Google's Calendar API (feed type `gcal`: the calendar id from the library's own embed). The key is in `%LOCALAPPDATA%\FreeAfternoonsKeys\google-calendar-key.txt` on the owner's PC, never in the repo; without it those calendars are skipped with a note. calendar.google.com itself stays off, as its robots.txt asks.
 - Squarespace pages with no event list to read: Jesup Memorial Library, Kennebec Estuary Land Trust, Quarry Road Trails.
 - The server was not answering for robots.txt on Dec 22 (try again next time): UMaine 4-H Learning Center, Zillman Art Museum.
