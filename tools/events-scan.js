@@ -9,6 +9,7 @@
    node tools/events-scan.js nh               scan New Hampshire feeds
    A feed with "floating": true reads iCal times that end in Z as local time (for calendars that label local times as UTC).
    node tools/events-scan.js --days 45        change the window
+   node tools/events-scan.js --only "mugo|lee"    scan just the calendars whose name, type or address matches
    node tools/events-scan.js --all            also show events we already have
    node tools/events-scan.js --check          after the leads, compare our listed events with their calendars and report
                                               any that vanished, moved or were cancelled (tools/event-check.js; read-only)
@@ -34,6 +35,7 @@
                     add &locations=CODE for one branch). Pair with "venues" to file branches under their listings.
      prl          https://prl.ab.ca/api/prl/eventcalendarapi/get (Parkland Regional Library, all member libraries; add
                     &audience=GUID to narrow). Each event's location is its library name, so pair with "venues".
+     mugo         a library's /Events (or /programs) page on the shared Alberta design; reads one month page at a time
      webtrac      https://SITE.myvscloud.com plus "keywords" (WebTrac activity search has no feed and needs a keyword);
                     when Cloudflare blocks scripts it says so and uses rows read in a browser (tools/webtrac.js)
    "venues": {"regex": "Place name", ...} files each event under the listed place its location (or title) matches, for one
@@ -267,6 +269,42 @@ async function readPrl(f, days) {
   }
   return out;
 }
+// Alberta library sites on one shared design (Marigold, Yellowhead, Chinook Arch and others): the /Events page, one month per
+// ?month=&year= page. List pages give each date ("Date:"/"Time:"); card pages give a series' first and last day ("Start:"/"End:"),
+// so a series shows once with its range and the page says which days it meets.
+function mugoEvents(html, base, tz) {
+  const out = [], text = (s) => strip(s).replace(/&#0?39;|&#x27;/g, "'").replace(/&quot;/g, '"'), parts = html.split('class="mugo-calendar-event-details"');
+  const day = (s) => { const m = String(s).match(/(January|February|March|April|May|June|July|August|September|October|November|December) (\d\d?), (\d{4})/); return m ? [+m[3], ['January','February','March','April','May','June','July','August','September','October','November','December'].indexOf(m[1]) + 1, +m[2]] : null; };
+  const clock = (s) => { const m = String(s).match(/(\d\d?):(\d\d)\s*([ap])\.?m/i); return m ? [+m[1] % 12 + (/p/i.test(m[3]) ? 12 : 0), +m[2]] : null; };
+  const last = (s, re) => [...s.matchAll(re)].pop();
+  for (let i = 1; i < parts.length; i++) {
+    const before = parts[i - 1].slice(-4000), body = parts[i].split(/<div class="col-12 mb-3|class="btn-share"|class="btn-link"/)[0];
+    const h = last(before, /class="h4[^"]*"[^>]*>([\s\S]*?)<\/div>/g); if (!h) continue;
+    const link = last(before, /<a[^>]+href="(\/(?:events|programs)\/[^"]+)"/gi), cat = last(before, /item-cat[^"]*"[^>]*>([\s\S]*?)<\/div>/g);
+    const when = text(body.split(/<\/div>/)[0].replace(/^[^>]*>/, ''));
+    const a = when.match(/(?:Date|Start):\s*(.*?)(?:Time:|End:|$)/), z = when.match(/End:\s*(.*)$/), t = when.match(/Time:\s*(.*)$/);
+    const d = a && day(a[1]); if (!d) continue;
+    const d2 = z && day(z[1]), t1 = clock(t ? t[1] : a[1]), t2 = t ? clock(t[1].split(/\s-\s/)[1]) : z && clock(z[1]);
+    const at = (x, c) => wall(x[0], x[1], x[2], c ? c[0] : 0, c ? c[1] : 0, tz);
+    const series = d2 && at(d2) - at(d) > 864e5, start = at(d, t1);
+    const loc = body.match(/Location:\s*<\/?strong>\s*(?:<strong>)?([^<]+)/), cost = body.match(/Cost:\s*<\/?strong>\s*(?:<strong>)?([^<]+)/), desc = body.match(/<p class="(?:mb-0 text-body|my-2)">([\s\S]*?)<\/p>/);
+    out.push({ n: text(h[1]), start, end: series ? null : (d2 || t2) ? at(d2 || d, t2) : null, allday: !t1, url: link ? new URL(link[1], base).href : base,
+      desc: (series ? 'Series ' + a[1].split(' - ')[0].trim() + ' to ' + z[1].split(' - ')[0].trim() + '; the page gives the days. ' : '') + (cat ? 'For: ' + text(cat[1]) + '. ' : '') + text(desc ? desc[1] : ''),
+      loc: loc ? text(loc[1]) : '', cost: cost ? text(cost[1]) : '', series });
+  }
+  return out;
+}
+async function readMugo(f, days) {
+  const out = [], seen = new Set(), d0 = new Date(), months = Math.ceil(days / 30) + 1;
+  for (let i = 0; i < months; i++) {
+    const d = new Date(d0.getFullYear(), d0.getMonth() + i, 1), u = f.url + (i ? `?month=${String(d.getMonth() + 1).padStart(2, '0')}&year=${d.getFullYear()}` : '');
+    for (const e of mugoEvents(await getText(u, 'text/html'), f.url, f.tz)) {
+      if (e.series && e.start < Date.now()) e.start = Date.now(); // still running: list it, the range is in the description
+      const k = e.n + '|' + (e.series ? e.url : e.start); if (!seen.has(k)) { seen.add(k); out.push(e); }
+    }
+  }
+  return out;
+}
 // "months": N also reads the next N month pages (Assabet library sites: /calendar/2027-january/), since their upcoming page covers about a week
 async function readJsonld(f, tz) {
   const urls = [f.url];
@@ -358,10 +396,11 @@ async function probe(sites) {
   let newCount = 0, total = 0;
   const seenFeeds = []; // what each calendar said, for --check
   const dumpFile = path.join(root, '_scan', 'calendars-' + region + '.json');
-  const feeds = flag('--from-dump') ? [] : cfg.feeds; // --from-dump re-runs --check on what the last scan read, asking no site anything
+  const only = val('--only', '') && new RegExp(val('--only', ''), 'i'); // just the calendars whose name or address matches
+  const feeds = flag('--from-dump') ? [] : cfg.feeds.filter(f => !only || only.test(f.at + ' ' + f.type + ' ' + (f.id || '') + ' ' + (f.url || ''))); // --from-dump re-runs --check on what the last scan read, asking no site anything
   for (const f of feeds) {
     let evs;
-    try { evs = f.type === 'gcal' ? await googleEvents(f.id, cfg.tz, now - 864e5, until) : f.type === 'squarespace' ? await readSquarespace(f, cfg.tz) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
+    try { evs = f.type === 'gcal' ? await googleEvents(f.id, cfg.tz, now - 864e5, until) : f.type === 'squarespace' ? await readSquarespace(f, cfg.tz) : f.type === 'tribe' ? await readTribe(f) : f.type === 'jsonld' ? await readJsonld(f, cfg.tz) : f.type === 'rss' ? await readRss(f, cfg.tz) : f.type === 'addevent' ? await readAddevent(f, cfg.tz) : f.type === 'bibliocommons' ? await readBiblio({ ...f, tz: cfg.tz }, days) : f.type === 'prl' ? await readPrl({ ...f, tz: cfg.tz }, days) : f.type === 'mugo' ? await readMugo({ ...f, tz: cfg.tz }, days) : f.type === 'webtrac' ? await require('./webtrac').read(f, cfg.tz, days, get, wall, (m) => console.log('\n' + m)) : await readIcal(f, cfg.tz); }
     catch (e) { console.log(`\n!! ${f.at}: could not read feed (${e.message}) ${f.url || f.id}`); seenFeeds.push({ f, items: null, error: e.message }); continue; }
     seenFeeds.push({ f, items: evs, error: f.partial || (f.saved ? 'only rows read in a browser on ' + f.saved : '') });
     // one calendar, several listed places: file each event under the place its location (or title) names
@@ -398,7 +437,7 @@ async function probe(sites) {
   }
   console.log(`\n${newCount} candidate event(s) not in ${evFile} across ${cfg.feeds.length} feeds (${total} upcoming in feeds). Candidates are leads only: confirm on the official page, then add with tools/add-events.js.`);
   if (flag('--from-dump')) seenFeeds.push(...JSON.parse(fs.readFileSync(dumpFile, 'utf8')));
-  else { fs.mkdirSync(path.dirname(dumpFile), { recursive: true }); fs.writeFileSync(dumpFile, JSON.stringify(seenFeeds)); }
+  else if (!only) { fs.mkdirSync(path.dirname(dumpFile), { recursive: true }); fs.writeFileSync(dumpFile, JSON.stringify(seenFeeds)); }
   if (flag('--check') || flag('--from-dump')) {
     const key = { maine: 'me', nnj: 'nj', nh: 'nh', reddeer: 'ab' }[region];
     const okFile = path.join(__dirname, 'event-check-ok.json');
