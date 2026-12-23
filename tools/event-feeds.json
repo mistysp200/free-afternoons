@@ -689,7 +689,10 @@
    {"at":"South Portland Land Trust","type":"squarespace","url":"https://www.southportlandlandtrust.org/upcoming-events", "skip": "committee meeting|board meeting"},
    {"at":"The Telling Room","type":"squarespace","url":"https://www.tellingroom.org/upcoming-events"},
    {"at":"Town of Old Orchard Beach events","type":"tribe","url":"https://www.oobmaine.com", "skip": "meeting|board of appeals|committee"},
-   {"at":"Victoria Mansion","type":"tribe","url":"https://victoriamansion.org"}
+   {"at":"Victoria Mansion","type":"tribe","url":"https://victoriamansion.org"},
+   {"at":"Raymond Village Library","type":"gcal","id":"d48320820a4880edd930110f8f0915142dd99b7e7b117be62baba99d85dee938@group.calendar.google.com","url":"https://www.raymondvillagelibrary.org/","skip":"bridge|mahjong|book group|zoom|polar express|santa"},
+   {"at":"Eastern Trail Alliance","type":"tribe","url":"https://easterntrail.org"},
+   {"at":"Wells Public Library","type":"jsonld","url":"https://wellslibrary.assabetinteractive.com/calendar/upcoming-events/","months":2,"skip":"\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"}
     ]
   },
   "reddeer": {
