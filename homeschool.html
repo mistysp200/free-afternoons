@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-xESyLlI4DwwgN2cb3KfEX/bsTKYrQnxjJT02IRvu+WE=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-M31xY+UihZOGow2eBG6o85KVNJMOKcrL4W6sNeXrIbk=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="8ee58d03f3"><meta name="fa-more" content="places-more.js?v=b75f87ea43"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="6f70e7b1a5fe">
+<meta name="fa-data" content="8ee58d03f3"><meta name="fa-more" content="places-more.js?v=b75f87ea43"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="dcb002723d09">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -4749,7 +4749,9 @@ document.addEventListener("change",e=>{const t=e.target;
   function go(){if(!A)return;WKND=false;F.day=A;RANGE=B&&B>A?{a:A,b:B}:null;dayChanged();dlg.close();render()}
 }
 $("#q").addEventListener("input",e=>{clearTimeout(qT);qT=setTimeout(()=>{F.q=e.target.value.trim();render()},200)});
-$("#sform").addEventListener("submit",e=>{e.preventDefault();clearTimeout(qT);F.q=$("#q").value.trim();render();$("#q").blur()});
+$("#sform").addEventListener("submit",e=>{e.preventDefault();clearTimeout(qT);F.q=$("#q").value.trim();render();$("#q").blur();
+  /* the results can sit below the screen (on a phone, under the cover): bring them up, or Search seems to do nothing */
+  if(F.q)setTimeout(()=>{if($("#sform").getBoundingClientRect().bottom>innerHeight*.35)toResults(true)},60)});
 $("#sort").addEventListener("change",e=>{F.sort=e.target.value;render()});
 $("#mapBtn").addEventListener("click",()=>{F.map=!F.map;render()});
 $("#mPrev").addEventListener("click",()=>{CM=new Date(CM.getFullYear(),CM.getMonth()-1,1);renderCal()});
