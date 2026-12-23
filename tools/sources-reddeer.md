@@ -3,6 +3,9 @@
 Where Central Alberta family events come from: each organization's own calendar, never an aggregator.
 Feeds live in `tools/event-feeds.json` (the `reddeer` block, 10 feeds, Dec 17 2026). Researched Dec 13, 2026; feeds re-tested from the PC Dec 12.
 
+**What each source gave is recorded in `tools/source-checks.json`** (started Dec 22, 2026; includes the ones that gave nothing). Look there before
+checking a source again, and add a row for every source you check.
+
 ## How to keep events current (the routine)
 
 **Every 2 weeks:** `node tools/upkeep.js`, then `node tools/events-scan.js reddeer` (10 feeds). Confirm each lead on its own page,

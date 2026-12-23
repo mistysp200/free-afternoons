@@ -5,6 +5,9 @@ Feeds live in `tools/event-feeds.json` (the `nnj` block, 31 feeds, Dec 17, 2026)
 First full scan (Dec 17, 45 days): 1,119 upcoming events in the feeds, 292 family-looking leads not yet in `nnj/events.js`.
 The NJ Audubon feeds use `"floating": true` (they stamp local times with a Z). Both showed nothing upcoming on Dec 12; recheck.
 
+**What each source gave is recorded in `tools/source-checks.json`** (started Dec 22, 2026; includes the ones that gave nothing). Look there before
+checking a source again, and add a row for every source you check.
+
 ## How to keep events current (the routine)
 
 **Every 2 weeks:** `node tools/upkeep.js`, then `node tools/events-scan.js nnj` (31 feeds; `--days 45` keeps it to a workable list). Confirm each lead on its own page,

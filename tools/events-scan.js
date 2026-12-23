@@ -44,10 +44,9 @@ const val = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] :
 const cache = new Map();
 async function getText(url, accept) { if (!cache.has(url)) cache.set(url, get(url, accept).then(r => r.text())); return cache.get(url); }
 const { refusal, recordRefusal, parseRobots, allowed, UA } = require('./read-page.js'); // a site that refused us is left alone here too
-// robots.txt is followed too. Google's public .ics addresses are calendar subscriptions the library hands out, so they are not treated as crawling.
+// robots.txt is followed too, as read-page.js does (Dec 22: that includes calendar.google.com)
 const robots = new Map();
 async function mayRead(u) {
-  if (u.hostname === 'calendar.google.com') return true;
   if (!robots.has(u.origin)) robots.set(u.origin, fetch(u.origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) }).then(r => r.ok ? r.text() : '').catch(() => '').then(parseRobots));
   return allowed((await robots.get(u.origin)).rules, u.pathname + u.search);
 }

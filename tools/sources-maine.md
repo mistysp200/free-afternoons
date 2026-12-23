@@ -7,6 +7,9 @@ This file is the map around it: what each feed covers, and the important sources
 Built Dec 12, 2026 by probing ~180 likely organizations plus the official website of every Maine place in `places.js`
 (`node tools/events-scan.js --probe --file list.txt`). "Posts" is how much each calendar held for the next 90 days at that time.
 
+**What each source gave is recorded in `tools/source-checks.json`** (started Dec 22, 2026; includes the ones that gave nothing). Look there before
+checking a source again, and add a row for every source you check.
+
 ## How to keep events current (the routine)
 
 **Every 2 weeks (about 20 minutes with Claude):**
