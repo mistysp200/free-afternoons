@@ -1,13 +1,13 @@
 /* Search tests: real searches on each site with the results that must come out on top, so search can't quietly get worse.
    Run by tools/check.js (it tests the built pages), or on its own:
      node tools/search-tests.js                      run every test
-     node tools/search-tests.js --show me "skate park" [town]   print the top results (me, ab or nj) to write a new test
+     node tools/search-tests.js --show me "skate park" [town]   print the top results (me, ab, nj or nh) to write a new test
    Each test: [search, from town, names that must all be in the top n results, n (default 3), extra]
    extra: {none:1} nothing matches · {sounds:1} answered by sound-alikes · {not:/re/} no name in the top 10 matches re ·
           {first:1} the names come first, in this order · {all:1} every result is one of the names */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const REG = { me: { dir: ".", towns: "ME_TOWNS", home: "Wiscasset" }, ab: { dir: "reddeer", towns: "AB_TOWNS", home: "Red Deer" }, nj: { dir: "nnj", towns: "NJ_TOWNS", home: "Kinnelon" } };
+const REG = { me: { dir: ".", towns: "ME_TOWNS", home: "Wiscasset" }, ab: { dir: "reddeer", towns: "AB_TOWNS", home: "Red Deer" }, nj: { dir: "nnj", towns: "NJ_TOWNS", home: "Kinnelon" }, nh: { dir: "nh", towns: "NH_TOWNS", home: "Concord" } };
 
 /* the search block and drive estimate from a built page, and that region's places and towns */
 function load(k) {
@@ -56,6 +56,33 @@ function worstRun(rows, skip = new Set()) {
 const MIXED = ["free", "indoor", "history", "kids", "rainy day", "outdoor", "animals"];
 
 const CASES = require("./search-cases.js");
+/* A winter day (SRCH.seasonal): places closed for the season come after every good open match, and a place searched for by name stays on top.
+   by "m" alone (months open), as the page does before it looks at hours. [search, a closed place that must still be first] */
+const inMonth = (p, mon) => { if (!p.m || p.m === "all") return true; const [a, b] = String(p.m).split("-").map(Number); return isNaN(b) ? mon === a : a <= b ? mon >= a && mon <= b : mon >= a || mon <= b; };
+const COLDQ = ["swimming", "mini golf", "beach", "splash pad", "farm", "garden", "boat", "camping", "museum", "ice cream", "zoo"];
+const COLDNAME = { me: [["Funtown", "Funtown Splashtown USA"], ["Boothbay Railway Village", "Boothbay Railway Village"], ["Coastal Maine Botanical Gardens", "Coastal Maine Botanical Gardens"], ["the maine wildlife park", "Maine Wildlife Park"], ["palace playland", "Palace Playland"]],
+  ab: [["Calaway Park", "Calaway Park"], ["discovery wildlife park", "Discovery Wildlife Park"]], nj: [["land of make believe", "The Land of Make Believe"], ["Space Farms", "Space Farms Zoo & Museum"]], nh: [["Charmingfare Farm", "Charmingfare Farm"]] };
+const NOTNAME = ["swimming", "mini golf", "water park", "pumpkin", "strawberry", "corn maze", "zoo", "beach", "ice cream", "petting zoo"];
+function winter(D, q, mon) {
+  const base = search(D, q), nm = D.SRCH.named(q, D.L), off = r => !inMonth(r.p, mon);
+  const g = D.SRCH.seasonal(base, { v: r => r.v * (D.SRCH.org(r.p) ? 2 : 1), off, sched: r => r.p.fl.includes("sched"), icy: r => D.SRCH.icy(q, r.p, mon), keep: r => nm.has(r.p) });
+  return { base, g, rows: g ? [0, 1, 4, 2, 3].flatMap(i => g[i]) : base };
+}
+function cold(k, D, out) {
+  let bad = 0, n = 0; const chk = (ok, msg) => { n++; if (!ok) { bad++; out.push(`  ${k} winter: ${msg}`); } };
+  for (const q of COLDQ) { const { base, g, rows } = winter(D, q, 1); chk(rows.length === base.length && new Set(rows).size === rows.length, `"${q}" lost or repeated a place`);
+    if (!g) continue;
+    chk(!g[0].concat(g[1], g[3]).some(r => !inMonth(r.p, 1)), `"${q}": a place closed for the season isn't with the closed ones`);
+    chk(g[2].every(r => !inMonth(r.p, 1)), `"${q}": an open place is listed as closed`);
+    chk(!g[3].some(r => r.v >= 2), `"${q}": a good open match comes after the closed ones`);
+    chk(!base.some(r => inMonth(r.p, 1)) || g[0].length + g[1].length > 0, `"${q}": open places match, but a closed one leads`); }
+  { const { g } = winter(D, "swimming", 1), s = winter(D, "swimming", 7); chk(g && !g[0].concat(g[1]).some(r => r.p.s === "out"), '"swimming" in January leads with a lake or beach'); chk(g && g[0].length + g[1].length > 2, '"swimming" in January finds no pools'); chk(!s.g || !s.g[4].length, '"swimming" in July holds back a beach'); }
+  for (const [q, want] of COLDNAME[k]) { const got = winter(D, q, 1).rows[0]; chk(got && got.p.n === want, `"${q}" should still lead with ${want}, got ${got && got.p.n}`); }
+  for (const q of NOTNAME) chk(!D.SRCH.named(q, D.L).size, `"${q}" is read as a place's name: ${[...D.SRCH.named(q, D.L)].map(p => p.n).join("; ")}`);
+  /* back up again once the season opens: nothing closed, nothing moved */
+  { const { base, g } = winter(D, "mini golf", 7); chk(!g || !g[2].some(r => inMonth(r.p, 7)), '"mini golf" in July holds back an open place'); }
+  return { bad, n };
+}
 /* searches for the Want to go tests: the two farthest matches get starred and must then lead */
 const WANTQ = { me: ["playground", "library", "beach"], ab: ["playground", "library"], nj: ["playground", "library"] };
 
@@ -97,6 +124,7 @@ function run(only) {
   for (const k of Object.keys(REG)) {
     if (only && k !== only) continue;
     const D = load(k);
+    { const w = cold(k, D, out); bad += w.bad; n += w.n; if (!CASES[k]) continue; }
     { const u = units(k, D, out); bad += u.bad; n += u.n; }
     for (const [q, town, want, top = 3, x = {}] of CASES[k]) {
       if (!want.length && !x.none && !x.free && !x.indoor && !x.flag && !x.not) throw new Error(k + ' "' + q + '": a test needs names or a check');

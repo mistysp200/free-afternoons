@@ -35,7 +35,7 @@ PLAN ADVENTURES TOGETHER (optional free account)
 • Chat with the families who are going
 • Share tips about places and keep a Want to go list
 
-Every listing is checked against the place's own website. There are no ads and no trackers, and nothing about you is ever sold. Browsing needs no account.
+Every listing is checked against official pages, usually the place's own website. There are no ads and no trackers, and nothing about you is ever sold. Browsing needs no account.
 
 Also inside: Central Alberta, North Jersey and New Hampshire, a tap away in the region menu.
 ```

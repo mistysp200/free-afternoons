@@ -159,7 +159,7 @@ rep(`/* ---------- starting point: any Maine town or ZIP (Census list in towns.j
 rep(`const MT=typeof ME_TOWNS!=="undefined"?ME_TOWNS:[],MZ=typeof ME_ZIPS!=="undefined"?ME_ZIPS:[];`, `const MT=typeof AB_TOWNS!=="undefined"?AB_TOWNS:[],MZ=[];`);
 rep(`const COMMON=["Augusta","Bangor","Bath","Belfast","Biddeford","Boothbay Harbor","Brunswick","Camden","Damariscotta","Ellsworth","Falmouth","Freeport","Gardiner","Harpswell","Lewiston","Phippsburg","Portland","Richmond","Rockland","Topsham","Waldoboro","Waterville","Wiscasset","Yarmouth"];`,
   `const COMMON=["Blackfalds","Calgary","Camrose","Didsbury","Drumheller","Eckville","Edmonton","Innisfail","Lacombe","Olds","Penhold","Ponoka","Red Deer","Rocky Mountain House","Stettler","Sundre","Sylvan Lake","Three Hills","Wetaskiwin"];`);
-rep(`sub:t[1]+" County"`, `sub:t[1]`);
+rep(`sub:x[0][1]+" County"`, `sub:x[0][1]`);
 rep(`No Maine town or ZIP matches`, `No central Alberta town matches`);
 rep(`Not listed? Type any Maine town or ZIP.`, `Not listed? Type any town near you.`);
 rep(`/* snaps to the nearest Maine town,`, `/* snaps to the nearest Alberta town,`);

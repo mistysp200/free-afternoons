@@ -20,11 +20,11 @@ async function table(from, to) {
 (async () => {
   const a = process.argv.slice(2), k = a[0], g = REGIONS[k]; if (!g || g.dir == null) throw new Error("Say which region: " + Object.keys(REGIONS).filter(k => REGIONS[k].dir != null).join(", "));
   const i = a.indexOf("--in"), rows = JSON.parse(fs.readFileSync(i < 0 ? path.join(L.ROOT, "research", "pins", "local", k + ".json") : a[i + 1], "utf8")).filter(r => r.ok === true && r.new && r.moved_m > 0);
-  const P = L.loadJs(path.join(L.ROOT, g.dir, "places.js"), "PLACES"), T = L.loadJs(path.join(L.ROOT, g.dir, "towns.js"), TOWNS[k] || k.toUpperCase() + "_TOWNS"), want = [];
+  const P = L.loadJs(path.join(L.ROOT, g.dir, "places.js"), "PLACES"), { list: T, key } = require("../drive-starts.js")(path.join(L.ROOT, g.dir), TOWNS[k] || k.toUpperCase() + "_TOWNS"), want = [];
   for (const r of rows) { const at = P.findIndex(p => p.n === r.n && p.t === r.t); if (at >= 0 && P[at].ll[0] === +r.new[0].toFixed(5) && P[at].ll[1] === +r.new[1].toFixed(5)) want.push(at); else console.log(`  left out, its pin isn't the looked-up one: ${r.n} (${r.t})`); }
   if (!want.length) return console.log("No moved pins to route.");
   console.log(`${g.name}: ${want.length} moved places from ${T.length} towns`);
-  const file = i => path.join(L.ROOT, g.dir, "drive", i + ".json"), files = T.map((_, i) => JSON.parse(fs.readFileSync(file(i), "utf8")));
+  const file = i => path.join(L.ROOT, g.dir, "drive", key(i) + ".json"), files = T.map((_, i) => JSON.parse(fs.readFileSync(file(i), "utf8")));
   for (let t = 0; t < T.length; t += 10) for (let c = 0; c < want.length; c += 150) {
     const b = T.slice(t, t + 10), w = want.slice(c, c + 150), j = await table(b.map(x => [x[2], x[3]]), w.map(p => P[p].ll));
     b.forEach((_, x) => w.forEach((p, d) => { const s = j.durations[x][d], m = j.distances[x][d], none = s == null || m == null; files[t + x].m[p] = none ? null : Math.max(1, Math.round(s / 60)); files[t + x].k[p] = none ? null : Math.round(m / 1000); }));

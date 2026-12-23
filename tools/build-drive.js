@@ -43,10 +43,10 @@ async function table(srcs, dsts) {
 (async () => {
   for (const R of REGIONS) {
     const places = load(path.join(R.dir, "places.js"), "PLACES");
-    const towns = load(path.join(R.dir, "towns.js"), R.towns);
+    const { list: towns, key } = require("./drive-starts.js")(R.dir, R.towns);
     const out = path.join(R.dir, "drive");
     fs.mkdirSync(out, { recursive: true });
-    const file = i => path.join(out, i + ".json");
+    const file = i => path.join(out, key(i) + ".json");
     const rows = towns.map((_, i) => {
       if (ALL || !fs.existsSync(file(i))) return { m: [], k: [] };
       return JSON.parse(fs.readFileSync(file(i), "utf8"));

@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rX45m1j1bwLQ20cp8Nj0CHgzhAm++kpNEh47og6TF3A=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LaEQXCppRe6DtzqrVMzv42yZlLEObyOjqdIfXoGKF9c=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="8ee58d03f3"><meta name="fa-more" content="places-more.js?v=b75f87ea43"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="c7c3814f5530">
+<meta name="fa-data" content="fb2fe4d4d0"><meta name="fa-more" content="places-more.js?v=b75f87ea43"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="441b4ff52090">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -33,7 +33,7 @@
 <link rel="preload" href="places-list.js?v=d94e43cc9d" as="script">
 <link rel="preload" href="eats.js?v=85d1eb2cc3" as="script">
 <link rel="preload" href="events.js?v=8488e76c24" as="script">
-<link rel="preload" href="towns.js?v=7b2ad9b011" as="script">
+<link rel="preload" href="towns.js?v=2f80e31f53" as="script">
 <link rel="preload" href="homeschool.js?v=728cb8846b" as="script">
 <link rel="preload" href="reading.js?v=66312015ea" as="script">
 <style>
@@ -1605,7 +1605,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <p><img src="about-maine.jpg" width="480" height="600" alt="A hiker on the Knife Edge of Katahdin, Baxter State Park" loading="lazy" style="float:right;width:min(34%,140px);height:auto;border-radius:10px;margin:2px 0 8px 14px">Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through Facebook and Yelp to get there.</p>
     <p>Free Afternoons doesn't cost anything to use. There are no ads and no trackers, and nothing about you is ever sold or shared. The site keeps only what an account needs to work, and the only emails it sends are the sign-in codes you ask for.</p>
     <p class="note kofi"><a href="https://ko-fi.com/freeafternoons" target="_blank" rel="noopener">Help keep this running</a></p>
-    <p class="note">We check listings against each place's own website and mark any we're still confirming. Hours and prices change, so check before you go. Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
+    <p class="note">We check listings against official pages, usually the place's own website, and mark any we're still confirming. Hours and prices change, so check before you go. Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. <a href="#" id="aboutPriv">Privacy &amp; terms</a></p>
     <div style="display:flex;justify-content:flex-end;gap:8px"><button class="btn" type="button" id="aboutContact">Get in touch</button><button class="btn pri" value="ok">Close</button></div>
   </form>
 </dialog>
@@ -1723,7 +1723,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <script src="places-list.js?v=d94e43cc9d"></script>
 <script src="eats.js?v=85d1eb2cc3"></script>
 <script src="events.js?v=8488e76c24"></script>
-<script src="towns.js?v=7b2ad9b011"></script>
+<script src="towns.js?v=2f80e31f53"></script>
 <script src="homeschool.js?v=728cb8846b"></script>
 <script src="reading.js?v=66312015ea"></script>
 <script>
@@ -2251,6 +2251,27 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
       let pick=0;if(!ok(h))for(let i=1;i<rest.length;i++){const x=rest[i];if(x.t!==h.t||h.s-x.s>o.gap)break;if(ok(x)){pick=i;break}}
       out.push(rest.splice(pick,1)[0])}
     return out.map(x=>x.r)}
+  /* Places searched for by name ("Funtown", "Boothbay Railway Village", "Pumpkin Valley"): the whole name (with or without "The", a note in
+     brackets, or its town), or the start of a name few others share. The start of a name made only of everyday search words ("pumpkin",
+     "swimming hole") is a kind of place, not a name, unless hardly any other listing says it ("Space Farms"); a town's name isn't one either. */
+  const bare=s=>fold(s).replace(/^the /,"");
+  const common=new Set([...SYN.flat(),...Object.keys(ALSO),...Object.values(ALSO).flatMap(x=>x.split("|")),...Object.values(KIND),...Object.values(TOPIC),...Object.values(AMEN)].flatMap(t=>fold(t).split(" ")).map(stem));
+  let NMQ=null;
+  function named(q,list){if(NMQ&&NMQ.q===q&&NMQ.list===list)return NMQ.out;const p=bare(lean(q)),out=new Set();NMQ={q,list,out};if(!p)return out;const start=[],full=bare(q);let town=false;
+    for(const x of list){const n=bare(x.n),t=fold(x.t||""),cut=bare(x.n.replace(/\s*\([^)]*\)/g,"")),f=[n,cut,bare(x.n.split(",")[0])];if(t===p)town=true;
+      if(f.some(y=>y===p||y===full||t&&y+" "+t===p))out.add(x);else if(n.startsWith(p+" "))start.push(x)}
+    const plain=p.split(" ").every(w=>STOP.has(stem(w))||common.has(stem(w)));
+    if(p.length>3&&!town&&start.length&&start.length<=3&&(!plain||start.length===1&&p.includes(" ")&&list.filter(x=>x!==start[0]&&(" "+fold(placeF(x).slice(0,3).join(" "))+" ").includes(" "+p+" ")).length<3))start.forEach(x=>out.add(x));
+    return out}
+  /* A dated search puts places closed for the season after the ones a family could go to. Rows come sorted best first; o: {v(r) how well it
+     matches, off(r) closed for the season, sched(r) set dates only, keep(r) stays where it is (searched by name, starred), icy(r) open but
+     not for this: a lake in a December search for swimming}. Returns null when nothing is off or icy, else five groups, each in the order
+     it came: [good matches, good matches on set dates, closed for the season, looser matches, icy], shown with icy third. A good match has the word in its name, town, description or kind (2 or more), or is as good as any open one:
+     a label or a related word alone doesn't put a place ahead of what was asked for. */
+  function seasonal(rows,o){const off=r=>o.off(r)&&!o.keep(r),icy=r=>!!o.icy&&o.icy(r)&&!off(r)&&!o.keep(r);if(!rows.some(r=>off(r)||icy(r)))return null;
+    const cut=Math.min(2,Math.max(0,...rows.filter(r=>!off(r)&&!icy(r)).map(o.v))),g=[[],[],[],[],[]],late=[];
+    for(const r of rows){if(off(r))g[2].push(r);else if(icy(r))g[4].push(r);else if(o.v(r)<cut&&!o.keep(r))(o.sched(r)?late:g[3]).push(r);else g[o.sched(r)?1:0].push(r)}
+    g[3].push(...late);return g}
   /* Card label for a place open o–c (hours) when the chosen window is s–e. Open for (most of) the window: "Open 10am–4pm",
      or "Closes at 3pm" / "Opens at 2pm" when it shuts or opens partway through. Open less than an hour of it (or none): it
      counts as closed, and the label says when it opens, that it closes soon, or what its hours are. h.dawn / h.dusk: sun times, named as such. */
@@ -2262,7 +2283,8 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
     if(o>s+eps)return{k:"closed",label:"Opens at "+O};if(c>s+eps)return{k:"closed",label:"Closes at "+C};return{k:"closed",label:"Closed then · open "+O+"–"+C}}
   /* tips: Solid ones (2+ helpful votes) first, most votes leading; the rest keep their order */
   const tipSort=(list,yes)=>list.map((x,i)=>({x,i,y:yes(x)})).sort((a,b)=>((b.y>=2)-(a.y>=2))||(a.y>=2&&b.y>=2?b.y-a.y:0)||a.i-b.i).map(r=>r.x);
-  return{dl,season,ripe,hoursLabel,tipSort,places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,asked,fold,stem,sound}})();
+  const icy=(q,p,mon)=>/\bswim/.test(fold(q))&&(mon>10||mon<5)&&p.s==="out";
+  return{icy,dl,season,ripe,hoursLabel,tipSort,places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,named,seasonal,org,asked,fold,stem,sound}})();
 /* dogs: p.dg = [yes|leash|no, note, source] from an official page; welcome or leashed counts as dog-friendly */
 const dogOK=p=>!!(p.dg&&(p.dg[0]==="yes"||p.dg[0]==="leash")),DOGT={yes:"Dogs welcome",leash:"Leashed dogs welcome",no:"No dogs"};
 function passes(p,st,wide){
@@ -2301,6 +2323,7 @@ let RECS=null;
 function loadRec(){const m=$('meta[name="fa-rec"]');if(RECS||!m)return;const s=RECS=document.createElement("script");s.src=m.content;s.onload=()=>{if(inXC())render()};s.onerror=()=>{RECS=null};document.head.append(s)}
 function myRec(){if(!window.REC||HOME.unset||F.q||!["","town","sport"].includes(XC))return null;
   let t=null,bd=1e9;for(const x of MT){const d=(x[2]-HOME.ll[0])**2+((x[3]-HOME.ll[1])*.72)**2;if(d<bd){bd=d;t=x}}
+  if(HOME.town)t=MT.find(x=>x[0]===HOME.town)||t;
   const r=t&&(REC[t[0]+" ("+t[1]+")"]||REC[t[0]]&&MT.filter(x=>x[0]===t[0]).length===1&&REC[t[0]]);
   return r?{town:t[0],who:r[0],sports:r[1],url:r[2],listing:r[3]}:null}
 /* ---------- planner: days, time, one Filters sheet ---------- */
@@ -2445,8 +2468,10 @@ function render(){setTimes();
   else if(F.sort==="name")rows.sort((a,b)=>a.p.n.localeCompare(b.p.n));
   else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
-  {const sch=rows.filter(r=>r.st.k==="sched");if(!inXC()&&sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
-  if(F.sort==="suggested"&&!inXC())mixKinds(rows);
+  const G=F.sort==="suggested"&&!inXC()?seasonGroups(rows):null;
+  if(G){G.forEach((g,i)=>{mixKinds(g);g.forEach(r=>{r.g=i})});rows.length=0;rows.push(...[0,1,4,2,3].flatMap(i=>G[i]))}
+  else{const sch=rows.filter(r=>r.st.k==="sched");if(!inXC()&&sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
+  if(!G&&F.sort==="suggested"&&!inXC())mixKinds(rows);
   SHOWN=rows;renderPlanner();renderXC();
   if(PIN){const k=pinKey();if(PIN.key==null)PIN.key=k;else if(PIN.key!==k){PIN=null;const x=$("#list .pinned");if(x){x.previousElementSibling.remove();x.remove()}}}
   renderEvRow();
@@ -2528,14 +2553,22 @@ function mixKinds(rows){const n=rows.findIndex(r=>r.st.k==="sched"),m=n<0?rows.l
     skip=F.q?SRCH.asked(F.q,PLACES,TOP):new Set(),rk=F.q?SRCH.places(F.q,PLACES,TOP):null;
   const out=SRCH.mix(rows.slice(0,m),{kind:r=>r.p.ty,score:r=>r.score,tier:r=>tr.has(r.p.id)?1:0,gap:rk?1025:25,skip});
   out.forEach((r,i)=>{rows[i]=r})}
+/* A search on a chosen day: places closed for the season come after the open ones (SRCH.seasonal), except one searched for by name, or
+   one with a light show running under the Holiday lights filter. A posted closing "for the season", or of two months or more, counts as closed for the season.
+   From November to April a search for swimming also puts beaches and lakes that are open all year after the pools (SRCH.icy). */
+function offSeason({p,st}){if(st.k==="season"||/^closed for the season/i.test(st.label||""))return true;if(st.k!=="closed"||RANGE)return false;
+  const d=F.day;return(p.cx||[]).some(c=>c[1]&&c[1].length>5&&!c[2]&&c[0]<=d&&d<=c[1]&&parseYmd(c[1])-parseYmd(c[0])>=60*864e5)}
+function seasonGroups(rows){if(!F.q||anyDay())return null;const m=SRCH.places(F.q,PLACES,TOP),nm=SRCH.named(F.q,PLACES);
+  const off=new Set(rows.filter(offSeason).map(r=>r.p));const mon=parseYmd(F.day).getMonth()+1;
+  return SRCH.seasonal(rows,{v:r=>(m.get(r.p)||0)*(SRCH.org(r.p)?2:1),/* clubs and swim schools rank at half strength (SRCH.org), which doesn't make them a loose match */off:r=>off.has(r.p),sched:r=>r.st.k==="sched",icy:r=>SRCH.icy(F.q,r.p,mon),keep:r=>nm.has(r.p)||(off.has(r.p)?F.lt&&LTON&&LTP.has(r.p.n):!!ME&&isSaved(r.p))})}
 function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p,wet,warm);
   return SRCH.browseRank(p,st.k,c,HOME.unset)}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 /* Phones: a slim "Know your <region>" strip (reading.js, RDIN) after the 6th and the 20th card, never as the last item; tap opens the piece in a sheet (#rdDlg). Not in search or Sports & clubs. Hidden above 600px. */
 let RDIN=null;const RDAT=[6,20];
 const rdAfter=i=>{const j=RDAT.indexOf(i+1);return RDIN&&!F.q&&!inXC()&&j>=0&&i+1<SHOWN.length?RDIN(j):""};
-function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched").length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j;return(!inXC()&&r.st.k==="sched"&&i>0&&SHOWN[i-1].st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+(PIN&&PIN.id===r.p.id?"":cardHTML(r))+rdAfter(i)}).join("")}
+function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched"&&!(r.g>1)).length;
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j,q=i?SHOWN[i-1]:null;return(q&&r.g>1&&q.g!==r.g?r.g===2?`<div class="schedh"><h3>Closed for the season</h3><p>Not open on ${RANGE?"those days":"the day you chose"}. Each card shows its months.</p></div>`:r.g===4?`<div class="schedh"><h3>Outdoor swimming spots</h3><p>Open to visit, but it isn’t swimming season.</p></div>`:`<div class="schedh"><h3>Looser matches</h3></div>`:!inXC()&&r.st.k==="sched"&&!(r.g>1)&&q&&q.st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+(PIN&&PIN.id===r.p.id?"":cardHTML(r))+rdAfter(i)}).join("")}
 /* "Pick your own" on a card, with what's usually ready on the chosen day */
 function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ripe(p,chosenMon());
   return`<span class="tag pyo">Pick your own${r.length?": "+esc(r.join(", ").toLowerCase()):""}</span>`}
@@ -4578,6 +4611,8 @@ $("#planForm").addEventListener("submit",async e=>{e.preventDefault();if(!ME)ret
 /* ---------- starting point: any Maine town or ZIP (Census list in towns.js) ---------- */
 const hourOpts=()=>{let o="";for(let h=6;h<=22;h+=.5)o+=`<option value="${h}">${fmtH(h)}</option>`;return o};
 const MT=typeof ME_TOWNS!=="undefined"?ME_TOWNS:[],MZ=typeof ME_ZIPS!=="undefined"?ME_ZIPS:[];
+/* villages, in a region whose towns.js lists them: offered under the town's name, with drive times of their own */
+const MV=typeof VILLAGES!=="undefined"?VILLAGES:[];
 const nearTown=ll=>{let best=null,bd=1e9;for(const t of MT){const d=(t[2]-ll[0])**2+((t[3]-ll[1])*0.72)**2;if(d<bd){bd=d;best=t}}return best?best[0]:""};
 const COMMON=["Augusta","Bangor","Bath","Belfast","Biddeford","Boothbay Harbor","Brunswick","Camden","Damariscotta","Ellsworth","Falmouth","Freeport","Gardiner","Harpswell","Lewiston","Phippsburg","Portland","Richmond","Rockland","Topsham","Waldoboro","Waterville","Wiscasset","Yarmouth"];
 const MCOM=COMMON.map(n=>{const t=MT.find(x=>x[0]===n);return t?{label:n,sub:"",ll:[t[2],t[3]]}:TOWNS[n]?{label:n,sub:"",ll:TOWNS[n]}:null}).filter(Boolean);
@@ -4591,13 +4626,16 @@ function zipOpt(z){const t=z[3]&&MT.find(x=>x[0]===z[3]),near=t?t[0]:nearTown([z
 /* a ZIP typed in the search box: offer it as the starting location */
 function zipAsk(){const z=MZ.find(z=>z[0]===F.q.trim());return z?`That’s a ZIP code. <button type="button" class="link" data-setzip="${z[0]}">See what’s closest to ${esc(zipOpt(z).near)}</button>`:""}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-setzip]");if(!b)return;const z=MZ.find(z=>z[0]===b.dataset.setzip);F.q="";$("#q").value="";pickFrom(zipOpt(z));toResults(false)});
-function fromMatches(q){q=q.trim().toLowerCase().replace(/[.,]+$/,"").replace(/[,\s]+(maine|me|alberta|ab|new jersey|nj)$/,"").trim();
+function fromMatches(q){q=q.trim().toLowerCase().replace(/\s*\([^)]*\)$/,"").replace(/[.,]+$/,"").replace(/[,\s]+(maine|me|alberta|ab|new jersey|nj)$/,"").trim();
   if(!q)return FALL;
   if(/^\d/.test(q))return MZ.filter(z=>z[0].startsWith(q)).slice(0,8).map(zipOpt);
   q=tnorm(q);if(!q)return[];
-  const N=MT.map(t=>[t,tnorm(t[0])]),a=N.filter(x=>x[1].startsWith(q)),b=N.filter(x=>!x[1].startsWith(q)&&x[1].includes(q));let hit=a.concat(b);
-  if(!hit.length&&q.length>3){const lim=q.length>6?2:1;hit=N.map(x=>[...x,SRCH.dl(q,x[1],lim)]).filter(x=>x[2]<=lim&&x[1][0]===q[0]).sort((x,y)=>x[2]-y[2])}
-  return hit.slice(0,8).map(x=>x[0]).map(t=>({label:t[0],sub:t[1]+" County",ll:[t[2],t[3]]}))}
+  /* towns first (up to 8), then villages (up to 5): names that start with it before names that hold it, and a whole name on top of both */
+  const find=L=>{const N=L.map(t=>[t,tnorm(t[0])]),h=N.filter(x=>x[1].includes(q)).map(x=>[...x,x[1]===q?0:x[1].startsWith(q)?1:2]);
+      if(h.length||q.length<4)return h;const lim=q.length>6?2:1;return N.map(x=>[...x,2+SRCH.dl(q,x[1],lim)]).filter(x=>x[2]<=2+lim&&x[1][0]===q[0])},
+    top=(L,n)=>find(L).sort((x,y)=>x[2]-y[2]).slice(0,n),W=top(MT,8),V=top(MV,5).filter(x=>x[2]<3||!W.some(w=>w[2]<3));
+  return W.map(x=>[x[2],{label:x[0][0],sub:x[0][1]+" County",ll:[x[0][2],x[0][3]]}]).concat(V.map(x=>[x[2],{label:x[0][0],sub:"in "+x[0][1],near:x[0][1],vil:1,ll:[x[0][2],x[0][3]]}]))
+    .sort((x,y)=>x[0]-y[0]).map(x=>x[1])}
 function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<li class="none">No Maine town or ZIP matches</li>`;ul.hidden=false;fitFrom(false);return}
   ul.innerHTML=FOPTS.map((o,i)=>o.geo?`<li class="fgeo" role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${$("#geoBtn").innerHTML}${esc(o.label)}</li>`:`<li role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${esc(o.label)}<span>${esc(o.sub)}</span></li>`).join("")+(FOPTS===FALL?`<li class="none" role="presentation">Not listed? Type any Maine town or ZIP.</li>`:"");ul.hidden=false;
   fitFrom(false);$("#fromIn").setAttribute("aria-expanded","true");$("#fromIn").setAttribute("aria-activedescendant",FACT>=0?"fo"+FACT:"");
@@ -4625,11 +4663,11 @@ function clearHome(){const was=!HOME.unset;HOME={...HOMEU};store.set("fa.home.v2
 /* road drive times: one small file per town, made by tools/build-drive.js from OpenStreetMap roads.
    Until it loads, and for any place it does not cover yet, the straight-line estimate stands in. */
 function loadDrive(){if(HOME.unset){DROW=null;DTOWN=-1;return}let bi=-1,bd=1e9;
-  MT.forEach((t,i)=>{const d=(t[2]-HOME.ll[0])**2+((t[3]-HOME.ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}});
-  if(bi<0||bi===DTOWN)return;DTOWN=bi;DROW=null;
+  const at=(t,i)=>{const d=(t[2]-HOME.ll[0])**2+((t[3]-HOME.ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}};MT.forEach(at);MV.forEach((t,i)=>at(t,"v"+i));
+  if(bi===-1||bi===DTOWN)return;DTOWN=bi;DROW=null;
   getJSON(drvURL(bi)).then(j=>{if(DTOWN===bi&&j&&Array.isArray(j.m)&&Array.isArray(j.k)){DROW=j;render();document.dispatchEvent(new Event("fa-home"))}}).catch(()=>{})}
 function pickFrom(o){if(o.geo){closeFrom();$("#fromIn").blur();$("#geoBtn").click();return}
-  HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));toast("Drive times now from "+HOME.label)}
+  HOME={label:o.near?o.label+" ("+o.near+")":o.label,ll:o.ll};if(o.vil)HOME.town=o.near;store.set("fa.home.v2",HOME);closeFrom();loadDrive();render();loadWx();document.dispatchEvent(new Event("fa-home"));toast("Drive times now from "+HOME.label)}
 $("#fromIn").value=HOME.label;syncClr();
 $("#fromClr").addEventListener("mousedown",e=>e.preventDefault());
 $("#fromClr").addEventListener("click",e=>{const k=e.detail===0;clearHome();if(k)$("#fromIn").focus();else $("#fromIn").blur()});/* by keyboard, focus goes back to the box */
@@ -5171,12 +5209,12 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-orgh
 loadDrive();render();renderSocial();loadWx();renderAuthBtn();
 /* ---------- first-visit tour: a welcome and the key features (town, search, map, filters and deals, events, Want to go, trips), shown once, replayable from the footer ---------- */
 const TOUR=[
-  [null,"Welcome to Free Afternoons","Find somewhere wonderful to go this afternoon. We check hours and prices with each place, and time every drive from your town. Here's the one-minute tour."],
+  [null,"Welcome to Free Afternoons","Find somewhere wonderful to go this afternoon. We check hours and prices on official pages, usually the place's own, and time every drive from your town. Here's the one-minute tour."],
   ["#fromIn","Start with your town","Tell us where you're starting from, and every drive time and forecast falls into place."],
   ["#sform","Search for anything","A place, a town, or just a whim: playground, horses, rainy day."],
   ["#mapBtn","See it on a map","Find what's close to home, or near wherever you're already headed. Tap a cluster to zoom in, then a dot to meet the place."],
   ["#fbarBtn","Narrow it down","Tap Filters, just above the results, for price, indoors or out, kinds of places, topics or homeschool programs. Anything that costs nothing wears a FREE tag. Tap Family deals for places with free days, library passes or EBT discounts."],
-  ['[data-view="events"][aria-pressed]',"See what's on","Storytimes, festivals, nature walks and more, each one confirmed on the host's own calendar."],
+  ['[data-view="events"][aria-pressed]',"See what's on","Storytimes, festivals, nature walks and more, each one checked on an official calendar or event page."],
   ["#list .card .wstar","Save the ones you like","Tap ☆ to add a place to Want to go, and tap again to make it a favorite. Sign in and your lists follow you to every device, with a heads-up when someone plans a trip to a place you've saved."],
   ["#plans","Plan a trip","Pick a place and a time, then keep it in the family or invite friends along. Signing in takes a moment, and there's no password to remember."]];
 let TI=-1;

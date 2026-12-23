@@ -196,12 +196,15 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
 }
 
 /* search: real searches on each built page must still put the right places on top (tools/search-tests.js, cases in search-cases.js) */
-try { const r = require("./search-tests.js").run(); r.bad ? fail(`search: ${r.bad} of ${r.n} tests fail:\n` + r.out.join("\n")) : ok(`search (${r.n} tests on the three sites)`); }
+try { const r = require("./search-tests.js").run(); r.bad ? fail(`search: ${r.bad} of ${r.n} tests fail:\n` + r.out.join("\n")) : ok(`search (${r.n} tests on the four sites)`); }
 catch (e) { fail("search tests: " + e.message); }
 /* place links: names of listed places in listing, event and food text link to their small card (tools/link-tests.js) */
 (async () => {
 { const r = await LINKS; r.code ? fail("place links:\n" + (r.out || r.err)) : ok(r.out.replace(/^✓ /, "")); }
 
+/* the starting-location box: every town, village and ZIP finds itself (tools/from-tests.js) */
+try { const r = require("./from-tests.js").run(); r.bad ? fail(`starting location: ${r.bad} of ${r.n} tests fail:\n` + r.out.slice(0, 20).join("\n")) : ok(`starting location (${r.n} tests on the four sites)`); }
+catch (e) { fail("starting-location tests: " + e.message); }
 /* public holidays, each region's own (tools/holiday-tests.js) */
 { const r = await HOL; r.code ? fail("holidays: " + (r.err || r.out)) : ok(r.out); }
 /* the parking hint reads the same on the cards and the place pages, and stands only where nothing official is known */
