@@ -103,7 +103,7 @@ ${hs.length ? `<h2>Homeschool programs</h2>\n<p>Classes, meetups or group visits
 { /* the list of towns, by county */
   const by = new Map(); towns.forEach(x => { if (!by.has(x.county)) by.set(x.county, []); by.get(x.county).push(x); });
   const url = BASE + "towns/", title = "Things to do with kids in Maine, town by town";
-  const desc = `Family places in ${towns.length} Maine towns, from ${[...towns].sort((a, b) => b.ps.length - a.ps.length).slice(0, 3).map(x => x.t).join(", ")} to ${towns.some(x => x.t === "Presque Isle") ? "Presque Isle" : towns[0].t}: trails, playgrounds, museums, beaches and libraries, with hours, cost and parking checked.`;
+  const desc = `Family places in ${towns.length} Maine towns, from ${[...towns].sort((a, b) => b.ps.length - a.ps.length).slice(0, 3).map(x => x.t).join(", ").replace(/, ([^,]*)$/, " and $1")} to ${towns.some(x => x.t === "Presque Isle") ? "Presque Isle" : towns[0].t}: trails, playgrounds, museums, beaches and libraries, with hours, cost and parking checked.`;
   const body = `<p class="kind">Maine</p>
 <h1>${esc(title)}</h1>
 <p class="lead">Pick a town for a few good places to start, then more we've checked there. These are the towns with the most to choose from; places in smaller ones are in the <a href="../places/">list of places</a>.</p>

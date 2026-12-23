@@ -205,6 +205,11 @@ catch (e) { fail("search tests: " + e.message); }
 /* public holidays, each region's own (tools/holiday-tests.js) */
 { const r = await HOL; r.code ? fail("holidays: " + (r.err || r.out)) : ok(r.out); }
 /* the parking hint reads the same on the cards and the place pages, and stands only where nothing official is known */
+/* machine hours (h) must be written the way hoursOn reads them ("1-5 9-17;6 9-12,13-16", "* 9-dusk"): anything else shows as closed or as NaN */
+{ const R = /^(\*|[0-6](-[0-6])?(,[0-6](-[0-6])?)*)( (dawn|\d+(\.\d+)?)-(dusk|\d+(\.\d+)?)(,\d+(\.\d+)?-(dusk|\d+(\.\d+)?))*)?$/, bad = [];
+  for (const d of [".", "nh", "nnj", "reddeer"]) for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")())
+    for (const h of p.h && typeof p.h === "object" ? Object.values(p.h) : [p.h]) if (h != null && !String(h).split(";").every(g => R.test(g.trim()))) bad.push(d + ": " + p.n + " " + JSON.stringify(h));
+  bad.length ? fail("hours (h) the page can't read:\n  " + bad.join("\n  ")) : ok("machine hours are readable"); }
 { const H = require("./parking-hint.js"), bad = []; for (const d of [".", "nh", "nnj", "reddeer"]) { if (!fs.readFileSync(path.join(d, "index.html"), "utf8").includes(JSON.stringify(H.PKM))) bad.push(d + "/index.html words differ");
     for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")()) if (p.pkm && (p.pa || !H.NONE.test(p.pk || ""))) bad.push(p.n); }
   bad.length ? fail("parking hint (run tools/parking-hint.js --write): " + bad.slice(0, 5).join("; ")) : ok("parking hints match"); }

@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-sA4Lwf3xFuJ5va2+Eg0GLsUTiChik3108G7cJl69MCE=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vMc6JTF2TuzUN7C9ytzC0CiHRA212kkQP7048/gSrhM=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="5aef2dfe48"><meta name="fa-more" content="places-more.js?v=ca3aed6818"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="bb08de874f0c">
+<meta name="fa-data" content="5aef2dfe48"><meta name="fa-more" content="places-more.js?v=ca3aed6818"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="a6d1a1b5aeaf">
 <title>North Jersey Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="950+ places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/">
@@ -30,7 +30,7 @@
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=8fc96717af" as="script">
+<link rel="preload" href="places-list.js?v=8a731f21b6" as="script">
 <link rel="preload" href="eats.js?v=06544cb468" as="script">
 <link rel="preload" href="events.js?v=e999135665" as="script">
 <link rel="preload" href="towns.js?v=b47b8f18de" as="script">
@@ -1391,6 +1391,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 .gm svg.cpic{width:18px;height:18px;margin:-2px 7px -2px -3px}.ach svg.cpic{width:17px;height:17px;margin:-2px 0 -2px -4px}
 .chip[aria-pressed=true] svg.cpic,.ach svg.cpic{color:inherit}
 @media(max-width:600px){.hero .days{min-height:105px}.hero .dayswrap{min-height:115px}}
+@media(min-width:601px){.hero .dayswrap:has(.days:empty){min-height:136px}}/* same on a wide screen: the list below doesn't jump when the day cards arrive */
 /* phones: every dialog, and a place's details, is a sheet that slides up from the bottom, with a grab bar; a swipe down closes it
    (sheetSwipe). "still" keeps the slide from playing again once a finger has moved the sheet. The :is() lends the rule an id's weight. */
 #psheet{max-width:min(620px,calc(100vw - 24px))}
@@ -1708,7 +1709,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=8fc96717af"></script>
+<script src="places-list.js?v=8a731f21b6"></script>
 <script src="eats.js?v=06544cb468"></script>
 <script src="events.js?v=e999135665"></script>
 <script src="towns.js?v=b47b8f18de"></script>
@@ -1733,7 +1734,7 @@ const relDay=d=>{const f=fmtDay(d);return f==="Today"||f==="Tomorrow"?f.toLowerC
 function dayList(s){if(s==="*")return[0,1,2,3,4,5,6];const o=[];s.split(",").forEach(p=>{const[a,b]=p.split("-").map(Number);for(let i=a;i<=(isNaN(b)?a:b);i++)o.push(i)});return o}
 function inRange(spec,mon){const[a,b]=spec.split("-").map(Number);return a<=b?mon>=a&&mon<=b:(mon>=a||mon<=b)}
 const inSeason=(p,mon)=>!p.m||p.m==="all"||inRange(p.m,mon);
-function seasonText(p){if(!p.m||p.m==="all")return"Year-round";const[a,b]=p.m.split("-").map(Number);return MN[a-1]+"–"+MN[b-1]}
+function seasonText(p){if(!p.m||p.m==="all")return"Year-round";const[a,b]=p.m.split("-").map(Number);return a===b||!b?MN[a-1]:MN[a-1]+"–"+MN[b-1]}
 function specFor(p,mon){let h=p.h;if(h&&typeof h==="object"){const e=Object.entries(h).find(([k])=>inRange(k,mon));h=e?e[1]:null}return h}
 /* closed dates (p.cx): ["12-25"] every year, ["2026-12-24","2026-12-26"] just then, a third value when only part is closed. They lapse by themselves. */
 function shutOn(p,date){if(!p.cx)return null;const z=n=>String(n).padStart(2,"0"),md=z(date.getMonth()+1)+"-"+z(date.getDate()),day=date.getFullYear()+"-"+md;
@@ -1763,7 +1764,10 @@ const holOn=(()=>{
 const holDay=d=>!!holOn(d),holUnsure=(p,d)=>p.s!=="out"&&holDay(d);
 function hoursOn(p,date){const shut=shutOn(p,date);if(shut)return shut.part?{unknown:true,shut}:{open:false,shut};const mon=date.getMonth()+1,dow=date.getDay(),spec=specFor(p,mon);if(spec==null)return{unknown:true};
   for(const seg of spec.split(";")){const[ds,ts]=seg.trim().split(" ");if(!dayList(ds).includes(dow))continue;if(!ts)return{open:true,times:null};
-    const[a,b]=ts.split("-");return{open:true,times:[a==="dawn"?DAWN[mon-1]:+a,b==="dusk"?DUSK[mon-1]:+b],dawn:a==="dawn",dusk:b==="dusk"}}
+    /* two or more spells in a day ("9-12,16-19"): the one that covers most of the chosen hours, else the next one; all of them are kept for the label */
+    const T=ts.split(",").map(t=>{const[a,b]=t.split("-");return{open:true,times:[a==="dawn"?DAWN[mon-1]:+a,b==="dusk"?DUSK[mon-1]:+b],dawn:a==="dawn",dusk:b==="dusk"}});if(T.length<2)return T[0];
+    const ov=x=>Math.min(F.e,x.times[1])-Math.max(F.s,x.times[0]),best=T.reduce((a,b)=>ov(b)>Math.max(ov(a),0)?b:a),pick=ov(best)>0?best:T.find(x=>x.times[0]>=F.s)||T[T.length-1];
+    return{...pick,all:T.map(x=>x.times)}}
   return{open:false}}
 function miles(a,b){const R=3958.8,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(x))}
 const driveMin=mi=>Math.max(3,Math.round(mi*1.3/32*60));
@@ -1914,6 +1918,7 @@ function status(p){
     if(ss.every(x=>x.k==="season"))return ss[0];
     return{k:"closed",label:"Closed those days"}}
   return statusOn(p,parseYmd(F.day))}
+const spells=h=>(h.all||[h.times]).map(t=>fmtH(t[0])+"–"+fmtH(t[1])).join(", ");
 function statusOn(p,d){
   const mon=d.getMonth()+1;
   if(!inSeason(p,mon))return{k:"season",label:"Out of season · "+seasonText(p)};
@@ -1925,7 +1930,7 @@ function statusOn(p,d){
   if(holUnsure(p,d))return{k:"check",label:"Check holiday hours"};
   if(!h.times)return{k:"likely",label:"Open "+DN[d.getDay()]+", hours unconfirmed"};
   const[o,c]=h.times;if(o===0&&c===24)return{k:"open",label:"Open 24 hrs"};
-  return SRCH.hoursLabel(o,c,F.s,F.e,h,fmtH)}
+  const L=SRCH.hoursLabel(o,c,F.s,F.e,h,fmtH);return h.all&&L.k==="open"?{k:"open",label:"Open "+spells(h)}:L}
 /* ---------- search: one matcher for places and events. It touches nothing on the page, so tools/check.js can test it ----------
    Words are compared whole, with plurals folded (museums = museum) and accents dropped. Any two words that a listing
    also writes as one match each other both ways (skate park = skatepark, disc golf = discgolf). SYN groups mean the
@@ -2098,7 +2103,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
     stream:"river|brook",ocean:"beach|sea|coast",sea:"beach|ocean|coast",coast:"beach|shore",shore:"beach",sand:"beach"};
   /* words that only narrow a search when a listing has them ("museum for kids" is about museums) */
   const STOP=new Set("the a an and or of in at on for to with near by my me our your kid child children family place spot thing do go where what some any best good nice cool great around fun stuff activity open today things".split(" ").map(stem));
-  const MIS={liberry:"library",libery:"library",librery:"library",libarary:"library",lybrary:"library",musium:"museum",museaum:"museum",playgrnd:"playground",lite:"light",nite:"night",thru:"through"};
+  const MIS={musuem:"museum",musuems:"museums",musem:"museum",meuseum:"museum",liberry:"library",libery:"library",librery:"library",libarary:"library",lybrary:"library",musium:"museum",museaum:"museum",playgrnd:"playground",lite:"light",nite:"night",thru:"through"};
   /* what the labels on a card mean, for search: just the kind itself, not the whole label ("beach", not "State park & beach") */
   const KIND={museum:"museum",historic:"historic site",trail:"trail preserve",beach:"beach",farm:"farm garden",market:"market",thrift:"thrift store shop secondhand consignment resale",play:"park",swim:"swimming",
     skate:"skating",game:"game sports",rec:"attraction",library:"library",arts:"music dance theater",lesson:"class lesson",group:"group coop",volunteer:"volunteer"};
@@ -2178,11 +2183,23 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   /* every item that matches q, as a Map item -> rank (higher is better). Sound-alikes only if nothing else matches. */
   /* Sports & clubs organizations (xc, on set dates) that are teams, clubs, camps or rec-department programs rather than a class match at half strength, so "swimming" or "hockey" shows pools and rinks first; a club's own name still finds it */
   const org=x=>!!x.xc&&(x.fl||String(x.f||"").split(" ")).includes("sched")&&(x.ty!=="lesson"||/\b(club|association|league|recreation|youth sports|youth programs)\b/i.test(x.n));
-  function run(q,list,f,TOP){const m=memo.get(list);if(m&&m.q===q)return m.res;
+  /* everyday filler: "things to do near me", "what's open today", "bowling this weekend". The day, hours and drive are set outside the
+     search, so these words say nothing to match on; a search of nothing else shows everything. */
+  const FILL=/\b(things? to do|(what|where) (to|can (we|i)) (do|go)|somewhere to go|whats (open|on|happening|going on)|(near|close to|around) (me|us|here)|near ?by|(places? |open )?(right now|now|today|tonight|tomorrow)|this (week ?end|week|morning|afternoon|evening))\b/g;
+  const lean=q=>{const w=fold(q),r=w.replace(FILL," ").replace(/\s+/g," ").trim();return r===w?q:r.split(" ").every(x=>!x||STOP.has(stem(x))||/^(what|whats|is|are|there|places?)$/.test(x))?"":r};
+  /* nothing found, and the search names a town ("bowling near Bangor"): the same search without the town, marked res.near */
+  const NEAR=/^(.+?) (?:near|in|around|by|at|close to) (.+)$/;
+  function run(q,list,f,TOP){const m=memo.get(list);if(m&&m.q===q)return m.res;const keep=res=>{memo.set(list,{q,res});return res};
+    const nm=" "+fold(q)+" ",named=FILL.test(nm)&&list.some(x=>(" "+fold(x.n)+" ").includes(nm));FILL.lastIndex=0;
+    const l=named?q:lean(q);if(!l&&fold(q)){const res=new Map(list.map(x=>[x,1]));res.sounds=false;return keep(res)}
+    let res=find(l,list,f,TOP);
+    if(!res.size){const n=fold(l).match(NEAR);const at=n&&list.map(x=>x.t||x.p&&x.p.t).find(t=>fold(t)===n[2]);if(at){const r=find(n[1],list,f,TOP);if(r.size){res=r;res.near=at}}}
+    return keep(res)}
+  function find(q,list,f,TOP){
     const fx=x=>f(x,TOP),V=vocab(list,fx),go=snd=>{const Q=compile(q,V,snd),r=new Map();if(!Q.C.length)return r;const rq=Q.C.some(c=>c.m.has("#rec"));
       for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,f===placeF&&org(x)&&!(rq&&x.rec)?v/2:v)}return r};
     let res=go(false),sounds=false;if(!res.size){res=go(true);sounds=res.size>0}
-    res.sounds=sounds;memo.set(list,{q,res});return res}
+    res.sounds=sounds;return res}
   /* Browsing (no search): drive time leads. Score = -(minutes of driving + minutes for not being open then, rain on an outdoor
      place, an unconfirmed listing) + a bonus worth at most a fifth of the drive and never more than 10 minutes, so no bonus
      lifts a place over one that is clearly closer. With no home town set there is no drive, and the bonus decides. */
@@ -2234,7 +2251,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
     if(o>s+eps)return{k:"closed",label:"Opens at "+O};if(c>s+eps)return{k:"closed",label:"Closes at "+C};return{k:"closed",label:"Closed then · open "+O+"–"+C}}
   /* tips: Solid ones (2+ helpful votes) first, most votes leading; the rest keep their order */
   const tipSort=(list,yes)=>list.map((x,i)=>({x,i,y:yes(x)})).sort((a,b)=>((b.y>=2)-(a.y>=2))||(a.y>=2&&b.y>=2?b.y-a.y:0)||a.i-b.i).map(r=>r.x);
-  return{season,ripe,hoursLabel,tipSort,places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,asked,fold,stem,sound}})();
+  return{dl,season,ripe,hoursLabel,tipSort,places:(q,list,TOP)=>run(q,list,placeF,TOP),events:(q,list,TOP)=>run(q,list,eventF,TOP),bonus,pen,score,searchRank,browseRank,wantFits,mix,asked,fold,stem,sound}})();
 /* dogs: p.dg = [yes|leash|no, note, source] from an official page; welcome or leashed counts as dog-friendly */
 const dogOK=p=>!!(p.dg&&(p.dg[0]==="yes"||p.dg[0]==="leash")),DOGT={yes:"Dogs welcome",leash:"Leashed dogs welcome",no:"No dogs"};
 function passes(p,st,wide){
@@ -2288,14 +2305,15 @@ function wxIcon(c){const sun='<circle cx="16" cy="14" r="6" fill="#ffc94a"/>',cl
   const rain='<path d="M11 26l-1 3M16 26l-1 3M21 26l-1 3" stroke="#4aa8e8" stroke-width="2" stroke-linecap="round"/>',snow='<g fill="#9fc7e6"><circle cx="11" cy="28" r="1.6"/><circle cx="16" cy="29" r="1.6"/><circle cx="21" cy="28" r="1.6"/></g>';
   const b=c<=1?sun:c===2?'<g transform="translate(5 -3)">'+sun+'</g>'+cloud:c<=48?cloud:(c>=71&&c<=77)||c===85||c===86?cloud+snow:cloud+rain;return`<svg viewBox="0 0 32 32" aria-hidden="true">${b}</svg>`}
 const wxWord=c=>c<=1?"Sunny":c===2?"Partly cloudy":c===3?"Cloudy":c<=48?"Fog":c<=67?"Rain":c<=77?"Snow":c<=82?"Showers":c<=86?"Snow showers":"Storms";
-const wxText=i=>`${wxWord(WX.weather_code[i])}, ${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°, ${WX.precipitation_probability_max[i]??0}% chance of ${(c=>c>=71&&c<=77||c===85||c===86)(WX.weather_code[i])?"snow":"rain"}`;
+const wxText=i=>`${wxWord(WX.weather_code[i])}, ${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°, ${WX.precipitation_probability_max[i]??0}% chance of ${wxFall(WX.weather_code[i],WX.temperature_2m_max[i])}`;
 function fadeDays(){const d=$("#days"),more=d.scrollWidth-d.clientWidth-d.scrollLeft>4;d.classList.toggle("more",more);$("#dPrev").classList.toggle("off",d.scrollLeft<=4);$("#dNext").classList.toggle("off",!more)}
+const wxFall=(c,hi)=>c>=71&&c<=77||c===85||c===86?hi>=(REGION==="ab"?7:45)?"rain and snow":"snow":"rain";/* a mild high on a snow day means it turns over */
 /* when the day cards do not all fit, they show as whole cards (same width, even margins) with arrows to page through them */
 function layoutDays(){const d=$("#days"),w=$("#dayswrap");w.classList.remove("paged");d.classList.remove("paged");d.style.removeProperty("--dn");
   if(d.scrollWidth>d.clientWidth+1){w.classList.add("paged");d.style.setProperty("--dn",Math.max(2,Math.min(6,Math.floor((d.clientWidth+8)/(innerWidth<=600?76:86)))));d.classList.add("paged");
     const on=d.querySelector(".dc[aria-pressed=true]");if(on&&(on.offsetLeft<d.scrollLeft||on.offsetLeft+on.offsetWidth>d.scrollLeft+d.clientWidth))d.scrollLeft=on.offsetLeft-2}
   fadeDays()}
-const dayNums=i=>{const c=WX.weather_code[i],snow=c>=71&&c<=77||c===85||c===86,p=WX.precipitation_probability_max[i]??0;return`<div class="dt">${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°</div><div class="dp">${p}% ${snow?"snow":"rain"}</div>`};
+const dayNums=i=>{const f=wxFall(WX.weather_code[i],WX.temperature_2m_max[i]),p=WX.precipitation_probability_max[i]??0;return`<div class="dt">${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°</div><div class="dp">${p}% ${f.length>4?"mix":f}</div>`};
 function renderDays(){const t=today();let h="";
   /* Date range comes first, then the next ten days, then Any day */
   const later=!anyDay()&&!RANGE&&parseYmd(F.day)>addDays(t,9);
@@ -2423,7 +2441,7 @@ function render(){setTimes();
   renderEvRow();
   if(VIEW==="events"){renderEvents();$("#mapwrap").hidden=true;renderCal();renderSoon();renderBell();updateFbar();return}
   if(inXC()){$("#rh").textContent=F.q?"Sports & clubs search":"Sports & clubs";$("#count").textContent=nDrop()+" listing"+(nDrop()===1?"":"s")}
-  else if(F.q){$("#rh").textContent=SRCH.places(F.q,PLACES,TOP).sounds?"Closest matches":"Search results";$("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
+  else if(F.q){const r=SRCH.places(F.q,PLACES,TOP);$("#rh").textContent=r.near?"None in "+r.near+", so here are others":r.sounds?"Closest matches":"Search results";$("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   else if(anyDay()){$("#rh").textContent="Places, any day";$("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   else if(RANGE){$("#rh").textContent="Places open "+rangeText();$("#count").textContent=nDrop()+" place"+(nDrop()===1?"":"s")}
   else{const rd=relDay(parseYmd(F.day));
@@ -2436,7 +2454,7 @@ function render(){setTimes();
   renderPager(rows.length);
   const pr=PIN&&STALL.find(r=>r.p.id===PIN.id);
   if(PIN){const d=$("#list .pinned .det");if(d)PIN.open=!d.hidden}
-  $("#list").innerHTML=(pr?`<div class="pinh"><span>From your link</span><button type="button" class="link" data-unpin="1">Back to the full list</button></div><div class="pinned">${cardHTML(pr)}</div>`:"")+(rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favorites yet. Tap a saved <b>★</b> and choose Favorite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`);
+  $("#list").innerHTML=(pr?`<div class="pinh"><span>From your link</span><button type="button" class="link" data-unpin="1">Back to the full list</button></div><div class="pinned">${cardHTML(pr)}</div>`:"")+(rows.length?cardsHTML(0,LIMIT):(F.want||F.fav)&&!(F.want&&WANT.size||F.fav&&FAV.size)?`<div class="empty">${F.fav&&!F.want?"No favorites yet. Tap a saved <b>★</b> and choose Favorite.":"Your Want to go list is empty. Tap <b>☆</b> on any place to save it."}</div>`:inXC()?`<div class="empty">${F.q?zipAsk()||"No sports or clubs match that yet. Try another word, or suggest one.":"Nothing matches yet. Try another kind, a longer drive or fewer filters."}</div>`:`<div class="empty">${F.q?zipAsk()||"Nothing nearby matches that. Try another word.":"Nothing matches. Try a longer drive in Filters, or another day or time."}</div>`);
   if(pr&&PIN.open)openCard(PIN.id);
   $("#mapwrap").hidden=!F.map;$("#mapBtn").setAttribute("aria-pressed",F.map);$("#mapBtnT").textContent=F.map?"Hide map":"Map";$("#sort").value=F.sort;
   if(F.map)drawMap();renderCal();renderSoon();renderBell();updateFbar();freshSheet()}
@@ -2727,7 +2745,7 @@ function cardIcons(p){const o=[];if(p.fl.includes("bath")&&PRAC.bath)o.push(ic("
 /* the chosen day's week, Sunday first: filled on open days, ringed on the chosen day */
 function weekHTML(p){const base=anyDay()?today():parseYmd(F.day),sun=addDays(base,-base.getDay()),c=[];
   for(let i=0;i<7;i++){const d=addDays(sun,i),h=inSeason(p,d.getMonth()+1)?hoursOn(p,d):{open:false};if(h.unknown)return"";
-    c.push(`<span class="${h.open?"on":""}${i===base.getDay()?" now":""}" title="${DN[i]}: ${h.open?(h.times?fmtH(h.times[0])+"–"+fmtH(h.times[1]):"open"):"closed"}">${"SMTWTFS"[i]}</span>`)}
+    c.push(`<span class="${h.open?"on":""}${i===base.getDay()?" now":""}" title="${DN[i]}: ${h.open?(h.times?spells(h):"open"):"closed"}">${"SMTWTFS"[i]}</span>`)}
   return c.some(x=>x.includes('"on'))?`<div class="wk" aria-hidden="true">${c.join("")}</div>`:""}
 const monHTML=spec=>{spec=String(spec);if(!spec.includes("-"))spec+="-"+spec;const now=chosenMon();return`<div class="mo" aria-hidden="true">${"JFMAMJJASOND".split("").map((l,i)=>`<span class="${inRange(spec,i+1)?"on":""}${i+1===now?" now":""}" title="${MN[i]}">${l}</span>`).join("")}</div>`};
 /* sunset for a pin and a date, no network (NOAA solar equations, good to about a minute here): "Light until 4:05 PM" for outdoor places.
@@ -2856,7 +2874,7 @@ const QEXM=(m=>QEX.map(x=>x.split(":")).filter(([,r])=>{if(!r)return true;const[
 {let qi=0;const qb=$("#q");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
   /* the plain wording stays about 10 seconds first, then each example about 6 */
   const tick=()=>{if(!(VIEW!=="places"||document.hidden||qb.value||document.activeElement===qb)){qi=(qi+1)%(QEXM.length+1);qb.placeholder=qi?"Try \u201C"+QEXM[qi-1]+"\u201D":QPH}setTimeout(tick,qi?6000:20000)};setTimeout(tick,20000)}}
-const DOWS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],NTH=["","1st","2nd","3rd","4th"];
+const DOWS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],NTH=["","1st","2nd","3rd","4th","5th"];
 const EVENTS=(window.EVENTS||[]).map((e,i)=>Object.assign({},e,{id:"e"+i,p:PLACES.find(q=>q.n===e.at)||null})).filter(e=>e.p&&e.p.ll);
 /* "Holiday lights" chip: events flagged lt:1 (light displays, zoo and garden lights, lantern walks). It shows only while one is still on: each event ends on its own last date (d or until); LTEND only caps a lights event that has neither */
 const LTEND="2027-01-03",LTNOW=ymd(new Date()),evLast=e=>e.d?e.d.reduce((a,b)=>a>b?a:b):e.until||"9999";
@@ -2879,7 +2897,7 @@ function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)ret
     if(ds.length===7)return"Every day";if(k==="12345")return"Every weekday";if(k==="60")return"Every weekend";
     const w=ds.map(i=>DOWL[i]);return"Every "+(w.length>2?w.slice(0,-1).join(", ")+" and "+w[w.length-1]:w.join(" and "))}
   if(parts.length>1&&parts.every(m=>m[1]&&m[1]!=="-1"&&m[2]===parts[0][2]))return"Every "+parts.map(m=>NTH[+m[1]]).join(" and ")+" "+DOWL[DOWS.indexOf(parts[0][2])];
-  return parts.map(m=>(m[1]==="-1"?"Last ":"Every "+NTH[+m[1]]+" ")+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
+  return parts.map((m,i)=>(m[1]==="-1"?i?"last ":"Last ":(i?"":"Every ")+(m[1]?NTH[+m[1]]+" ":""))+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
 const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):e.ad?"All day":"";
 /* the time column on an event card: start, then end where known; "All day" (ad: 1); otherwise point to the event page */
 const evClock=e=>e.s?`<b>${fmtH(hNum(e.s))}</b>${e.e?`<span>to ${fmtH(hNum(e.e))}</span>`:""}`:e.ad?"<b>All day</b>":`<span>Times on the ${e.web?"event page":"host's site"}</span>`;
@@ -2924,7 +2942,7 @@ function renderEvents(){if(WKND)return renderWeekend();if(RANGE)return renderRan
   $("#list").innerHTML=wkChip()+(onW.length?`<h3 class="evday">${esc(h1)}${nEv(onW.length)}</h3>`+onW.map(e=>evCard(e,from)).join(""):"")
     +(onX.length?`<h3 class="evday">${esc(onW.length?(F.tod==="now"?"Later today":"Also "+dn):cap(dn)+", other times")}${nEv(onX.length)}</h3>`+onX.map(e=>evCard(e,from)).join(""):"")
     +(later.length?`<h3 class="evh">${on.length||!anyDay()?"Later on":"Next 60 days"}</h3>`+byDay.map(g=>`<h4 class="evday">${esc(dayH(g.d))}${nEv(g.l.length)}</h4>`+g.l.map(e=>evCard(e,g.d)).join("")).join(""):"")
-    +(n?"":`<div class="empty">${F.q?`No events match “${esc(F.q)}”. <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
+    +(n?"":`<div class="empty">${F.q?`${zipAsk()||`No events match “${esc(F.q)}”.`} <button type="button" class="link" data-qclear="1">Clear the search</button>.`:EVENTS.length?"No events match. Try another day or a longer drive.":"Events are on their way."} Know a homeschool program, class or family event that should be here? Use <b>Suggest an event</b> below.</div>`)}
 /* Places search: the next few matching events (soonest first, 3 at most) in a box above the places; each opens the Events tab.
    Not shown for sound-alike matches, which are too loose for a box of their own. */
 const EVROW_MAX=3;
@@ -3309,7 +3327,7 @@ async function fillTripWx(x){const box=$("#tripWx");if(!box)return;const p=place
   if(n<0||n>15)return;
   try{const w=await placeWx(p),i=w.time.indexOf(x.date);if(TRIP!==x.id)return;if(i<0)throw 0;
     const pp=w.precipitation_probability_max[i]??0;box.hidden=false;
-    box.innerHTML=`${wxIcon(w.weather_code[i])}<span><b>${Math.round(w.temperature_2m_max[i])}° / ${Math.round(w.temperature_2m_min[i])}°</b> · ${esc(wxWord(w.weather_code[i]))}${pp>=20?" · "+pp+"% chance of "+((c=>c>=71&&c<=77||c===85||c===86)(w.weather_code[i])?"snow":"rain"):""}${n>7?` <span class="mu">(early forecast)</span>`:""}</span>`}
+    box.innerHTML=`${wxIcon(w.weather_code[i])}<span><b>${Math.round(w.temperature_2m_max[i])}° / ${Math.round(w.temperature_2m_min[i])}°</b> · ${esc(wxWord(w.weather_code[i]))}${pp>=20?" · "+pp+"% chance of "+wxFall(w.weather_code[i],w.temperature_2m_max[i]):""}${n>7?` <span class="mu">(early forecast)</span>`:""}</span>`}
   catch(e){}}
 const REMOVED={};
 const VISOPT=[["all","Open to all members"],["friends","My friends and people I invite"],["invited","Only people I invite"],["private","Only me"]];
@@ -3317,7 +3335,7 @@ const VISNOTE={friends:"Your friends and the people you invite can see this trip
 const hostCtl=x=>{const r=REMOVED[x.id]||[];return`<div class="hostc"><label class="hvis"><b>Who can see it${x.series?" (all upcoming dates)":""}</b><select data-tvis="${x.id}">${VISOPT.filter(o=>(o[0]!=="private"||SERIES_OK)&&(o[0]!=="invited"||INV_OK||x.vis==="invited")).map(o=>`<option value="${o[0]}"${x.vis===o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label><span class="note">${VISNOTE[x.vis]||VISNOTE.all}</span>${INV_OK&&GUEST_OK&&(x.vis==="friends"||x.vis==="invited")?`<label class="hguest"><input type="checkbox" data-tguest="${x.id}"${x.guests?" checked":""}> Let the families going invite their friends too</label>`:""}${r.length?`<p class="note">Removed: ${r.map(p=>`${esc(p.display_name||"A family")} <button type="button" class="link" data-letback="${p.user_id}">Let back</button>`).join(" · ")}</p>`:""}</div>`};
 async function loadRemoved(id){if(!sb)return;const{data,error}=await sb.rpc("trip_removed_people",{trip:id});if(error)return;REMOVED[id]=data||[];if(TRIP===id)refreshTrip()}
 function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=parseYmd(x.date),me=x.going.includes("You"),h=hoursOn(p,d),mon=d.getMonth()+1;
-  const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:h.open&&holUnsure(p,d)?"Check holiday hours. Usually: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
+  const hrs=!inSeason(p,mon)?"Out of season that day ("+seasonText(p)+")":h.unknown?"Check ahead: "+p.hs:h.open&&holUnsure(p,d)?"Check holiday hours. Usually: "+p.hs:!h.open?"Usually closed "+DFULL[d.getDay()]+"s. Check with the host.":h.all?"Open "+spells(h):h.times?"Open "+(h.dawn?"dawn":fmtH(h.times[0]))+"–"+(h.dusk?"dusk":fmtH(h.times[1])):"Open, hours unconfirmed";
   const st=tideSt(p),tfl=p.fl.includes("tide"),lt=st?tideText(st,x.date,tfl):"",lu=lightUntil(p,d);
   if(st&&!TIDEC[st+"|"+x.date])tideLoad(st,x.date).then(()=>{if(TRIP===x.id&&TIDEC[st+"|"+x.date])refreshTrip()});
   const sub=[esc(DFULL[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate())+" · "+fmtTT(x)].concat(x.rule?[esc(repLabel(x.rule,d))]:[]).join(" · ");
@@ -4555,11 +4573,20 @@ const MCOM=COMMON.map(n=>{const t=MT.find(x=>x[0]===n);return t?{label:n,sub:"",
 /* the list as it opens: "Use my location" first (it does just what the arrow button does), then the common towns */
 const FALL=navigator.geolocation?[{geo:1,label:"Use my location"}].concat(MCOM):MCOM;
 let FOPTS=[],FACT=-1;
+/* "Saint George", "Mt Desert" and "Ft. Kent" all match; a small typo ("Portlnd") finds the nearest names when nothing else does */
+const tnorm=s=>fold2(s).replace(/['’.]/g,"").replace(/[^a-z0-9]+/g," ").replace(/\bsaint\b/g,"st").replace(/\bmount\b/g,"mt").replace(/\bfort\b/g,"ft").trim(),fold2=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+/* a ZIP's town: named in the list (z[3]) where most of its addresses are in another town than the nearest one */
+function zipOpt(z){const t=z[3]&&MT.find(x=>x[0]===z[3]),near=t?t[0]:nearTown([z[1],z[2]]);return{label:z[0],sub:"ZIP · near "+near,ll:t?[t[2],t[3]]:[z[1],z[2]],near}}
+/* a ZIP typed in the search box: offer it as the starting location */
+function zipAsk(){const z=MZ.find(z=>z[0]===F.q.trim());return z?`That’s a ZIP code. <button type="button" class="link" data-setzip="${z[0]}">See what’s closest to ${esc(zipOpt(z).near)}</button>`:""}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-setzip]");if(!b)return;const z=MZ.find(z=>z[0]===b.dataset.setzip);F.q="";$("#q").value="";pickFrom(zipOpt(z));toResults(false)});
 function fromMatches(q){q=q.trim().toLowerCase().replace(/[.,]+$/,"").replace(/[,\s]+(maine|me|alberta|ab|new jersey|nj)$/,"").trim();
   if(!q)return FALL;
-  if(/^\d/.test(q))return MZ.filter(z=>z[0].startsWith(q)).slice(0,8).map(z=>({label:z[0],sub:"ZIP · near "+nearTown([z[1],z[2]]),ll:[z[1],z[2]],near:nearTown([z[1],z[2]])}));
-  const a=MT.filter(t=>t[0].toLowerCase().startsWith(q)),b=MT.filter(t=>!t[0].toLowerCase().startsWith(q)&&t[0].toLowerCase().includes(q));
-  return a.concat(b).slice(0,8).map(t=>({label:t[0],sub:t[1]+" County",ll:[t[2],t[3]]}))}
+  if(/^\d/.test(q))return MZ.filter(z=>z[0].startsWith(q)).slice(0,8).map(zipOpt);
+  q=tnorm(q);if(!q)return[];
+  const N=MT.map(t=>[t,tnorm(t[0])]),a=N.filter(x=>x[1].startsWith(q)),b=N.filter(x=>!x[1].startsWith(q)&&x[1].includes(q));let hit=a.concat(b);
+  if(!hit.length&&q.length>3){const lim=q.length>6?2:1;hit=N.map(x=>[...x,SRCH.dl(q,x[1],lim)]).filter(x=>x[2]<=lim&&x[1][0]===q[0]).sort((x,y)=>x[2]-y[2])}
+  return hit.slice(0,8).map(x=>x[0]).map(t=>({label:t[0],sub:t[1]+" County",ll:[t[2],t[3]]}))}
 function renderFrom(){const ul=$("#fromList");if(!FOPTS.length){ul.innerHTML=`<li class="none">No North Jersey town or ZIP matches</li>`;ul.hidden=false;fitFrom(false);return}
   ul.innerHTML=FOPTS.map((o,i)=>o.geo?`<li class="fgeo" role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${$("#geoBtn").innerHTML}${esc(o.label)}</li>`:`<li role="option" id="fo${i}" data-fi="${i}" aria-selected="${i===FACT}">${esc(o.label)}<span>${esc(o.sub)}</span></li>`).join("")+(FOPTS===FALL?`<li class="none" role="presentation">Not listed? Type any New Jersey town or ZIP.</li>`:"");ul.hidden=false;
   fitFrom(false);$("#fromIn").setAttribute("aria-expanded","true");$("#fromIn").setAttribute("aria-activedescendant",FACT>=0?"fo"+FACT:"");

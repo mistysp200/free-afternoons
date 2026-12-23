@@ -6,6 +6,9 @@
 const NOPARK = /^(?!.*\bpark\b)/i;
 module.exports = {
   me: [
+    /* everyday filler and town names (Dec 23): never a dead end */
+    ["bowling near bangor","Bangor",["Big 20 Bowling Center"],10],["library this weekend","Brunswick",["Curtis Memorial Library"],3],
+    ["childrens musuem","Portland",["Children's Museum & Theatre of Maine"],1],["things to do near me","Bangor",["Bangor Public Library"],20],["what's open today","Bangor",["Bangor Public Library"],20],
     ["ferry", "Portland", ["Casco Bay Lines: Peaks Island Ferry", "Casco Bay Lines: Ferries to Long, Chebeague, Cliff and the Diamond Islands"], 3],
     ["ferry", "Rockland", ["Vinalhaven Ferry (Maine State Ferry Service)", "North Haven Ferry (Maine State Ferry Service)"], 3],
     ["ferry boat", "Bar Harbor", ["Bar Harbor-Winter Harbor Ferry (Downeast Windjammer)"], 3],
