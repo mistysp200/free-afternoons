@@ -41,6 +41,12 @@ for (const r of REGIONS) {
 <title>Free help for families · Free Afternoons${r.dir ? " · " + r.place : ""}</title>
 <meta name="description" content="${esc(desc)}">${hidden ? `\n<meta name="robots" content="noindex">` : ""}
 <link rel="canonical" href="https://freeafternoons.org/${r.dir}help.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Afternoons">
+<meta property="og:title" content="Free help for families in ${r.place}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="https://freeafternoons.org/${r.dir}help.html">
+<meta property="og:image" content="https://freeafternoons.org/${r.dir}preview.jpg">
 <link rel="icon" href="${r.dir ? "icon.png" : "logo.svg"}" type="${r.dir ? "image/png" : "image/svg+xml"}">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>${style}

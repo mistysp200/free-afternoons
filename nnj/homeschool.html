@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QooqRD1kYGdBrX8zB7D4MCGbS7KKvi05XBwQY+ByrOE=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-1Yn/rXrskM39KSfNSQjRtiWqloKzdur3T7wXQgOTUC4=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="5aef2dfe48"><meta name="fa-more" content="places-more.js?v=ca3aed6818"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="35c7723e1b4d">
+<meta name="fa-data" content="5aef2dfe48"><meta name="fa-more" content="places-more.js?v=ca3aed6818"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="776705b15316">
 <title>Homeschooling in New Jersey: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in New Jersey, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/homeschool">
@@ -1762,8 +1762,8 @@ const holOn=(()=>{
   return(d,r=REGION)=>{const y=d.getFullYear(),k=ymd(d),get=z=>Y[r+z]||(Y[r+z]=year(z,r));return get(y)[k]||k.slice(5)==="12-31"&&get(y+1)[k]||null}})();
 const holDay=d=>!!holOn(d),holUnsure=(p,d)=>p.s!=="out"&&holDay(d);
 function hoursOn(p,date){const shut=shutOn(p,date);if(shut)return shut.part?{unknown:true,shut}:{open:false,shut};const mon=date.getMonth()+1,dow=date.getDay(),spec=specFor(p,mon);if(spec==null)return{unknown:true};
-  for(const seg of spec.split(";")){const[ds,ts]=seg.trim().split(" ");if(!dayList(ds).includes(dow))continue;if(!ts)return{open:true,times:null};
-    /* two or more spells in a day ("9-12,16-19"): the one that covers most of the chosen hours, else the next one; all of them are kept for the label */
+  const day=spec.split(";").map(s=>s.trim().split(" ")).filter(([ds])=>dayList(ds).includes(dow));if(day.length){if(day.some(x=>!x[1]))return{open:true,times:null};const ts=day.map(x=>x[1]).join(",");
+    /* two or more spells in a day ("9-12,16-19", or the day named twice): the one that covers most of the chosen hours, else the next one; all of them are kept for the label */
     const T=ts.split(",").map(t=>{const[a,b]=t.split("-");return{open:true,times:[a==="dawn"?DAWN[mon-1]:+a,b==="dusk"?DUSK[mon-1]:+b],dawn:a==="dawn",dusk:b==="dusk"}});if(T.length<2)return T[0];
     const ov=x=>Math.min(F.e,x.times[1])-Math.max(F.s,x.times[0]),best=T.reduce((a,b)=>ov(b)>Math.max(ov(a),0)?b:a),pick=ov(best)>0?best:T.find(x=>x.times[0]>=F.s)||T[T.length-1];
     return{...pick,all:T.map(x=>x.times)}}
@@ -2895,7 +2895,7 @@ function evRule(e){if(e.d)return e.d.length>1?e.d.length+" dates":"";if(!e.r)ret
   if(parts.every(m=>!m[1])){const ds=[...new Set(parts.map(m=>DOWS.indexOf(m[2])))].sort((x,y)=>(x+6)%7-(y+6)%7),k=ds.join("");
     if(ds.length===7)return"Every day";if(k==="12345")return"Every weekday";if(k==="60")return"Every weekend";
     const w=ds.map(i=>DOWL[i]);return"Every "+(w.length>2?w.slice(0,-1).join(", ")+" and "+w[w.length-1]:w.join(" and "))}
-  if(parts.length>1&&parts.every(m=>m[1]&&m[1]!=="-1"&&m[2]===parts[0][2]))return"Every "+parts.map(m=>NTH[+m[1]]).join(" and ")+" "+DOWL[DOWS.indexOf(parts[0][2])];
+  if(parts.length>1&&parts.every(m=>m[1]&&m[1]!=="-1"&&m[2]===parts[0][2]))return"Every "+parts.map(m=>NTH[+m[1]]).join(", ").replace(/, ([^,]*)$/," and $1")+" "+DOWL[DOWS.indexOf(parts[0][2])];
   return parts.map((m,i)=>(m[1]==="-1"?i?"last ":"Last ":(i?"":"Every ")+(m[1]?NTH[+m[1]]+" ":""))+DOWL[DOWS.indexOf(m[2])]).join(" and ")}
 const evTime=e=>e.s?fmtH(hNum(e.s))+(e.e?"–"+fmtH(hNum(e.e)):""):e.ad?"All day":"";
 /* the time column on an event card: start, then end where known; "All day" (ad: 1); otherwise point to the event page */

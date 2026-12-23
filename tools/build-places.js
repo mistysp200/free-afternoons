@@ -154,6 +154,12 @@ ${near.length ? `<h2>Nearby</h2>\n<ul class="near">${near.map(({ q, d }) => `<li
 <title>${esc(t2)}</title>
 <meta name="description" content="${esc(`${n} places for family adventures and ${S.key === "ab" ? "home-ed" : "homeschool"} field trips around ${S.region}, town by town.`)}">
 <link rel="canonical" href="${home}places/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Afternoons">
+<meta property="og:title" content="${esc(t2)}">
+<meta property="og:description" content="${n} places for family adventures around ${S.region}, town by town.">
+<meta property="og:url" content="${home}places/">
+<meta property="og:image" content="${home}preview.jpg">
 <meta name="theme-color" content="${theme}">
 <link rel="icon" href="../${icon}" type="image/png">
 <link rel="stylesheet" href="/places.css">
