@@ -204,6 +204,10 @@ catch (e) { fail("search tests: " + e.message); }
 
 /* public holidays, each region's own (tools/holiday-tests.js) */
 { const r = await HOL; r.code ? fail("holidays: " + (r.err || r.out)) : ok(r.out); }
+/* the parking hint reads the same on the cards and the place pages, and stands only where nothing official is known */
+{ const H = require("./parking-hint.js"), bad = []; for (const d of [".", "nh", "nnj", "reddeer"]) { if (!fs.readFileSync(path.join(d, "index.html"), "utf8").includes(JSON.stringify(H.PKM))) bad.push(d + "/index.html words differ");
+    for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")()) if (p.pkm && (p.pa || !H.NONE.test(p.pk || ""))) bad.push(p.n); }
+  bad.length ? fail("parking hint (run tools/parking-hint.js --write): " + bad.slice(0, 5).join("; ")) : ok("parking hints match"); }
 /* the listing rechecker's matching rules (tools/recheck/match.js) */
 { const r = await RCK; r.code ? fail("rechecker: " + (r.err || r.out)) : ok(r.out); }
 /* Did you know: the fact picker rotates every 3 days and rests shown facts (tools/dyk-tests.js) */

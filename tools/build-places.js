@@ -132,7 +132,7 @@ ${/^\d{4}-\d{2}-\d{2}$/.test(p.checked || "") ? `<meta property="og:updated_time
 <h1>${esc(p.n)}</h1>
 ${p.ed ? `<p class="lead">${esc(p.ed)}</p>\n` : ""}<p><a class="go" href="../../#go=${p.id}">Open in the planner</a></p>
 <dl>
-${row("Hours", esc(p.hs || "") + (season ? `${p.hs ? "<br>" : ""}Open ${esc(season)}` : ""))}${row("Cost", esc(p.ct || "") + (deals.length ? `<br>${deals.join("<br>")}` : ""))}${row("Parking", esc(p.pk || ""))}${row("Dogs", dog)}${row("Good to know", esc(amen.join(" · ")))}${row("Best ages", esc((p.ag || "").replace(/^ages? (?=\d)/i, "").replace(/(\d)-(\d)/g, "$1–$2").replace(/^[a-z]/, c => c.toUpperCase())))}
+${row("Hours", esc(p.hs || "") + (season ? `${p.hs ? "<br>" : ""}Open ${esc(season)}` : ""))}${row("Cost", esc(p.ct || "") + (deals.length ? `<br>${deals.join("<br>")}` : ""))}${row("Parking", esc(require("./parking-hint.js").text(p)))}${row("Dogs", dog)}${row("Good to know", esc(amen.join(" · ")))}${row("Best ages", esc((p.ag || "").replace(/^ages? (?=\d)/i, "").replace(/(\d)-(\d)/g, "$1–$2").replace(/^[a-z]/, c => c.toUpperCase())))}
 </dl>
 ${p.tip ? `<h2>Local tip</h2>\n<p>${esc(p.tip)}</p>\n` : ""}${(p.hu || []).length ? `<h2>Heads up</h2>\n<ul>${p.hu.map(x => `<li>${esc(x)}</li>`).join("")}</ul>\n` : ""}${p.hsp ? `<h2>${S.hs}</h2>\n<p>${esc(p.hsp)}</p>\n` : ""}<p class="meta">${p.web ? `<a href="https://${esc(p.web.replace(/^https?:\/\//, ""))}" rel="nofollow">${esc(host(p.web))}</a> · ` : ""}${srcs.length ? `Sources: ${srcs.map(esc).join(", ")} · ` : ""}Checked ${esc(checked(p.checked))}</p>
 ${near.length ? `<h2>Nearby</h2>\n<ul class="near">${near.map(({ q, d }) => `<li><a href="../${map[q.id]}/">${esc(q.n)}</a> <span>${esc(q.t)} · ${dist(d)}</span></li>`).join("")}</ul>\n` : ""}</main>

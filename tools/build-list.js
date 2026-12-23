@@ -6,7 +6,7 @@
    Before moving another field here, make sure the page reads it only in an open card (detHTML, dykHTML, RLNK).
    Run from the project folder:  node tools/build-list.js */
 const fs = require("fs"), path = require("path"), zlib = require("zlib");
-const ROOT = path.join(__dirname, ".."), MORE = ["dy", "src", "pk", "res", "checked", "wg", "wt"];
+const ROOT = path.join(__dirname, ".."), MORE = ["dy", "src", "pk", "pkm", "res", "checked", "wg", "wt"];
 const NOTE = "/* Free Afternoons: built from places.js by tools/build-list.js. Don't edit this file; edit places.js. */\n";
 const obj = o => "{" + Object.entries(o).map(([k, v]) => (/^[a-z]\w*$/i.test(k) ? k : JSON.stringify(k)) + ":" + JSON.stringify(v)).join(",") + "}";
 const kb = s => Math.round(zlib.gzipSync(s).length / 1024);

@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vfc541/tSggSy6v5vES9zp4g3zSoj3HOCm9EiaZOVjo=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nS9UDu3ibeN98GlqXtp1zcQssk3pjTNkjmgW+68p0xw=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="736798a1e9"><meta name="fa-more" content="places-more.js?v=71cbbbd18c"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="bea36e6f8e90">
+<meta name="fa-data" content="736798a1e9"><meta name="fa-more" content="places-more.js?v=d6277c7132"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="0877ce84c363">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -2771,7 +2771,9 @@ const sec=(t,h,end="")=>h.trim()?`<div class="w sech${end?" send":""}">${t}${end
 function lkMore(t,p,field){t=String(t||"");const id=p.id,k=t.indexOf(". ",40),ref=h=>RLNK.html(h,p,field);if(t.length<170||k<0||k>150)return ref(lk(t,id));
   return`<details class="more"><summary>${ref(lk(t.slice(0,k+1),id))} <span class="mlink">more</span></summary>${ref(lk(t.slice(k+2),id))}</details>`}
 /* Parking & access. Places marked free parking say so in words when their text doesn't */
-const pkText=p=>p.fl.includes("freepark")&&!/(?<!-)\bfree\b(?! (?:EV|strollers?|wheelchairs?|shuttles?)\b)/i.test(p.pk||"")?("Free parking. "+(p.pk||"").replace(/\s*We've checked but nowhere official lists this information\./,"")).trim():p.pk;
+/* pkm: the map files show a lot by the pin (tools/parking-hint.js); a map hint, so it names the map and never sounds official */
+const PKM="The map (OpenStreetMap) shows a parking lot nearby, but we found nothing official about parking here.";
+const pkText=p=>p.fl.includes("freepark")&&!/(?<!-)\bfree\b(?! (?:EV|strollers?|wheelchairs?|shuttles?)\b)/i.test(p.pk||"")?("Free parking. "+(p.pk||"").replace(/\s*We've checked but nowhere official lists this information\./,"")).trim():p.pkm?(p.pk||"").replace("We've checked but nowhere official lists this information.",PKM):p.pk;
 /* Why go: quick bullets (wg), the local tip last (wt). A place with no bullets shows its write-up.
    While the bullets are still on their way (places-more.js) the space is held blank, so text never swaps under a reader.
    The bullets are linked as one text, so each place named still links once. */
