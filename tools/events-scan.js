@@ -437,7 +437,7 @@ async function probe(sites) {
   }
   console.log(`\n${newCount} candidate event(s) not in ${evFile} across ${cfg.feeds.length} feeds (${total} upcoming in feeds). Candidates are leads only: confirm on the official page, then add with tools/add-events.js.`);
   if (flag('--from-dump')) seenFeeds.push(...JSON.parse(fs.readFileSync(dumpFile, 'utf8')));
-  else if (!only) { fs.mkdirSync(path.dirname(dumpFile), { recursive: true }); fs.writeFileSync(dumpFile, JSON.stringify(seenFeeds)); }
+  else { const to = only ? dumpFile.replace('.json', '-only.json') : dumpFile; fs.mkdirSync(path.dirname(dumpFile), { recursive: true }); fs.writeFileSync(to, JSON.stringify(seenFeeds)); }
   if (flag('--check') || flag('--from-dump')) {
     const key = { maine: 'me', nnj: 'nj', nh: 'nh', reddeer: 'ab' }[region];
     const okFile = path.join(__dirname, 'event-check-ok.json');
