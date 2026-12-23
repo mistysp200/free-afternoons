@@ -164,7 +164,7 @@ async function read(url, opt = {}) {
     if (s >= 300 && s < 400 && to) { at = new URL(to, at).href; continue; }
     if (s >= 500) return none("error", "server error " + s, s);
     const type = q.res.headers.get("content-type") || "", pdf = /pdf/i.test(type) || q.buf.slice(0, 4).toString() === "%PDF";
-    const body = s !== 200 ? "" : pdf ? pdfText(q.buf) : /html|text|xml|json|calendar/i.test(type) || !type ? q.buf.slice(0, 3e6).toString("utf8") : "";
+    const body = s !== 200 ? "" : pdf ? pdfText(q.buf) : /html|text|xml|json|calendar/i.test(type) || !type ? q.buf.slice(0, 40e6).toString("utf8") : "";
     const m = { url, final: at, status: s, pdf, body, at: Date.now(), etag: q.res.headers.get("etag"), modified: q.res.headers.get("last-modified") };
     writeJSON(file, m); return shape(url, m, false);
   }
