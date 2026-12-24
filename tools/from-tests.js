@@ -13,7 +13,8 @@ function load(k, html, towns) {
     return{MT,MZ,MV:typeof MV==="undefined"?[]:MV,go:fromMatches}`)();
 }
 const TYPED = { me: [["northeast harbor", "Northeast Harbor"], ["East Boothbay, Maine", "East Boothbay"], ["orr's island", "Orrs Island"], ["northeast harbr", "Northeast Harbor"], ["Portlnd", "Portland"], ["Saint George", "St. George"],
-  ["Mt Desert", "Mount Desert"], ["Ft. Kent", "Fort Kent"], ["boothbay", "Boothbay"], ["york", "York"], ["Wiscaset", "Wiscasset"], ["Northeast Harbor (Mount Desert)", "Northeast Harbor"]] };
+  ["Mt Desert", "Mount Desert"], ["Ft. Kent", "Fort Kent"], ["boothbay", "Boothbay"], ["york", "York"], ["Wiscaset", "Wiscasset"], ["Northeast Harbor (Mount Desert)", "Northeast Harbor"]],
+  nh: [["Concord, NH", "Concord"], ["Concord New Hampshire", "Concord"], ["portsmouth nh", "Portsmouth"]], nj: [["Kinnelon, NJ", "Kinnelon"], ["West Milford New Jersey", "West Milford"]], ab: [["Red Deer, AB", "Red Deer"], ["Edmonton alberta", "Edmonton"]] };
 function run() {
   const out = []; let n = 0; const chk = (ok, m) => { n++; if (!ok) out.push("  " + m); };
   for (const k in SITES) { const D = load(k), names = new Set(D.MT.map(t => t[0]));

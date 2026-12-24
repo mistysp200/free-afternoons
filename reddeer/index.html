@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UH2ofZeztnWiARNMDg9ib6csIkLXg+RXTFEDmYLD2mg=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4DTOkntLIVW1/clLAZZmWR/+gXwsyKLfAlTx5rS+0vg=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="5770230ad7"><meta name="fa-more" content="places-more.js?v=9fcecab479"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="1962f2d03b51">
+<meta name="fa-data" content="5770230ad7"><meta name="fa-more" content="places-more.js?v=9fcecab479"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="82c2dd8e8cd4">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
 <meta name="description" content="950+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/">
@@ -2324,7 +2324,7 @@ function wxIcon(c){const sun='<circle cx="16" cy="14" r="6" fill="#ffc94a"/>',cl
 const wxWord=c=>c<=1?"Sunny":c===2?"Partly cloudy":c===3?"Cloudy":c<=48?"Fog":c<=67?"Rain":c<=77?"Snow":c<=82?"Showers":c<=86?"Snow showers":"Storms";
 const wxText=i=>`${wxWord(WX.weather_code[i])}, ${Math.round(WX.temperature_2m_max[i])}° / ${Math.round(WX.temperature_2m_min[i])}°, ${WX.precipitation_probability_max[i]??0}% chance of ${wxFall(WX.weather_code[i],WX.temperature_2m_max[i])}`;
 function fadeDays(){const d=$("#days"),more=d.scrollWidth-d.clientWidth-d.scrollLeft>4;d.classList.toggle("more",more);$("#dPrev").classList.toggle("off",d.scrollLeft<=4);$("#dNext").classList.toggle("off",!more)}
-const wxFall=(c,hi)=>c>=71&&c<=77||c===85||c===86?hi>=(REGION==="ab"?7:45)?"rain and snow":"snow":"rain";/* a mild high on a snow day means it turns over */
+const wxFall=(c,hi)=>c>=71&&c<=77||c===85||c===86?hi>=(REGION==="ab"?7:45)?"rain and snow":"snow":!(c>=51&&c<=82)&&hi<=(REGION==="ab"?0:32)?"snow":"rain";/* a mild high on a snow day means it turns over; a dry day that stays below freezing could only bring snow */
 /* when the day cards do not all fit, they show as whole cards (same width, even margins) with arrows to page through them */
 function layoutDays(){const d=$("#days"),w=$("#dayswrap");w.classList.remove("paged");d.classList.remove("paged");d.style.removeProperty("--dn");
   if(d.scrollWidth>d.clientWidth+1){w.classList.add("paged");d.style.setProperty("--dn",Math.max(2,Math.min(6,Math.floor((d.clientWidth+8)/(innerWidth<=600?76:86)))));d.classList.add("paged");
@@ -2451,9 +2451,11 @@ function render(){setTimes();
   else if(F.sort==="name")rows.sort((a,b)=>a.p.n.localeCompare(b.p.n));
   else if(F.sort==="cost")rows.sort((a,b)=>cost(a.p)-cost(b.p)||a.p.min-b.p.min||tie(a,b));
   else rows.sort((a,b)=>a.p.min-b.p.min||a.p.mi-b.p.mi||tie(a,b));
+  /* a place on set dates that was searched for by name ("Banff Gondola") keeps its spot too: r.up */
+  {const nm=F.q&&!inXC()?SRCH.named(F.q,PLACES):null;rows.forEach(r=>{r.up=!!nm&&r.st.k==="sched"&&nm.has(r.p)})}
   const G=F.sort==="suggested"&&!inXC()?seasonGroups(rows):null;
   if(G){G.forEach((g,i)=>{mixKinds(g);g.forEach(r=>{r.g=i})});rows.length=0;rows.push(...[0,1,4,2,3].flatMap(i=>G[i]))}
-  else{const sch=rows.filter(r=>r.st.k==="sched");if(!inXC()&&sch.length&&sch.length<rows.length){const rest=rows.filter(r=>r.st.k!=="sched");rows.length=0;rows.push(...rest,...sch)}}
+  else{const late=r=>r.st.k==="sched"&&!r.up,sch=rows.filter(late);if(!inXC()&&sch.length&&sch.length<rows.length){const rest=rows.filter(r=>!late(r));rows.length=0;rows.push(...rest,...sch)}}
   if(!G&&F.sort==="suggested"&&!inXC())mixKinds(rows);
   SHOWN=rows;renderPlanner();renderXC();
   if(PIN){const k=pinKey();if(PIN.key==null)PIN.key=k;else if(PIN.key!==k){PIN=null;const x=$("#list .pinned");if(x){x.previousElementSibling.remove();x.remove()}}}
@@ -2545,15 +2547,15 @@ function offSeason({p,st}){if(st.k==="season"||/^closed for the season/i.test(st
   const d=F.day;return(p.cx||[]).some(c=>c[1]&&c[1].length>5&&!c[2]&&c[0]<=d&&d<=c[1]&&parseYmd(c[1])-parseYmd(c[0])>=60*864e5)}
 function seasonGroups(rows){if(!F.q||anyDay())return null;const m=SRCH.places(F.q,PLACES,TOP),nm=SRCH.named(F.q,PLACES);
   const off=new Set(rows.filter(offSeason).map(r=>r.p));const mon=parseYmd(F.day).getMonth()+1;
-  return SRCH.seasonal(rows,{v:r=>(m.get(r.p)||0)*(SRCH.org(r.p)?2:1),/* clubs and swim schools rank at half strength (SRCH.org), which doesn't make them a loose match */off:r=>off.has(r.p),sched:r=>r.st.k==="sched",icy:r=>SRCH.icy(F.q,r.p,mon),keep:r=>nm.has(r.p)||(off.has(r.p)?F.lt&&LTON&&LTP.has(r.p.n):!!ME&&isSaved(r.p))})}
+  return SRCH.seasonal(rows,{v:r=>(m.get(r.p)||0)*(SRCH.org(r.p)?2:1),/* clubs and swim schools rank at half strength (SRCH.org), which doesn't make them a loose match */off:r=>off.has(r.p),sched:r=>r.st.k==="sched"&&!r.up,icy:r=>SRCH.icy(F.q,r.p,mon),keep:r=>nm.has(r.p)||(off.has(r.p)?F.lt&&LTON&&LTP.has(r.p.n):!!ME&&isSaved(r.p))})}
 function suggest(p,st,wet,warm){if(F.q)return searchScore(p,st);const c=sugCtx(p,wet,warm);
   return SRCH.browseRank(p,st.k,c,HOME.unset)}
 /* cards from SHOWN[from..to), with a heading before the first schedule-only place */
 /* Phones: a slim "Know your <region>" strip (reading.js, RDIN) after the 6th and the 20th card, never as the last item; tap opens the piece in a sheet (#rdDlg). Not in search or Sports & clubs. Hidden above 600px. */
 let RDIN=null;const RDAT=[6,20];
 const rdAfter=i=>{const j=RDAT.indexOf(i+1);return RDIN&&!F.q&&!inXC()&&j>=0&&i+1<SHOWN.length?RDIN(j):""};
-function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched"&&!(r.g>1)).length;
-  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j,q=i?SHOWN[i-1]:null;return(q&&r.g>1&&q.g!==r.g?r.g===2?`<div class="schedh"><h3>Closed for the season</h3><p>Not open on ${RANGE?"those days":"the day you chose"}. Each card shows its months.</p></div>`:r.g===4?`<div class="schedh"><h3>Outdoor swimming spots</h3><p>Open to visit, but it isn’t swimming season.</p></div>`:`<div class="schedh"><h3>Looser matches</h3></div>`:!inXC()&&r.st.k==="sched"&&!(r.g>1)&&q&&q.st.k!=="sched"?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+(PIN&&PIN.id===r.p.id?"":cardHTML(r))+rdAfter(i)}).join("")}
+function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched"&&!r.up&&!(r.g>1)).length;
+  return SHOWN.slice(from,to).map((r,j)=>{const i=from+j,q=i?SHOWN[i-1]:null;return(q&&r.g>1&&q.g!==r.g?r.g===2?`<div class="schedh"><h3>Closed for the season</h3><p>Not open on ${RANGE?"those days":"the day you chose"}. Each card shows its months.</p></div>`:r.g===4?`<div class="schedh"><h3>Outdoor swimming spots</h3><p>Open to visit, but it isn’t swimming season.</p></div>`:`<div class="schedh"><h3>Looser matches</h3></div>`:!inXC()&&r.st.k==="sched"&&!r.up&&!(r.g>1)&&q&&(q.st.k!=="sched"||q.up)?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+(PIN&&PIN.id===r.p.id?"":cardHTML(r))+rdAfter(i)}).join("")}
 /* "Pick your own" on a card, with what's usually ready on the chosen day */
 function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ripe(p,chosenMon());
   return`<span class="tag pyo">Pick your own${r.length?": "+esc(r.join(", ").toLowerCase()):""}</span>`}
@@ -4614,7 +4616,7 @@ function zipOpt(z){const t=z[3]&&MT.find(x=>x[0]===z[3]),near=t?t[0]:nearTown([z
 /* a ZIP typed in the search box: offer it as the starting location */
 function zipAsk(){const z=MZ.find(z=>z[0]===F.q.trim());return z?`That’s a ZIP code. <button type="button" class="link" data-setzip="${z[0]}">See what’s closest to ${esc(zipOpt(z).near)}</button>`:""}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-setzip]");if(!b)return;const z=MZ.find(z=>z[0]===b.dataset.setzip);F.q="";$("#q").value="";pickFrom(zipOpt(z));toResults(false)});
-function fromMatches(q){q=q.trim().toLowerCase().replace(/\s*\([^)]*\)$/,"").replace(/[.,]+$/,"").replace(/[,\s]+(maine|me|alberta|ab|new jersey|nj)$/,"").trim();
+function fromMatches(q){q=q.trim().toLowerCase().replace(/\s*\([^)]*\)$/,"").replace(/[.,]+$/,"").replace(/[,\s]+(maine|me|new hampshire|nh|vermont|vt|massachusetts|ma|new jersey|nj|new york|ny|pennsylvania|pa|alberta|ab)$/,"").trim();
   if(!q)return FALL;
   if(/^\d/.test(q))return MZ.filter(z=>z[0].startsWith(q)).slice(0,8).map(zipOpt);
   q=tnorm(q);if(!q)return[];
@@ -5161,7 +5163,7 @@ mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-pl
 
 {const top=$(".top"),setTop=()=>document.documentElement.style.setProperty("--toph",top.offsetHeight+"px");setTop();if(window.ResizeObserver)new ResizeObserver(setTop).observe(top)}
 /* phones: the header is see-through while it sits over the cover photo */
-{const mq=matchMedia("(max-width:600px)"),hero=$(".hero"),top=$(".top"),f=()=>document.body.classList.toggle("ontop",mq.matches&&hero.getBoundingClientRect().bottom>top.offsetHeight+24);addEventListener("scroll",f,{passive:true});addEventListener("resize",f);f()}
+{const mq=matchMedia("(max-width:600px)"),h1=$(".hero h1"),top=$(".top"),/* the header goes solid once the title reaches it, so nothing shows through its buttons */f=()=>document.body.classList.toggle("ontop",mq.matches&&h1.getBoundingClientRect().top>top.offsetHeight-6);addEventListener("scroll",f,{passive:true});addEventListener("resize",f);f()}
 $("#suggBtn").addEventListener("click",()=>openSugg());
 document.addEventListener("click",e=>{const b=e.target.closest("[data-sketch]");if(!b)return;e.preventDefault();const p=PLACES.find(x=>x.id===b.dataset.sketch);if(!p)return;
   const w=b.closest(".nearby");let box=w.querySelector(".skbox");if(box){box.remove();b.textContent="Sketch the day";return}
