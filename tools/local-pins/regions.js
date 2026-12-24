@@ -63,6 +63,13 @@ module.exports = {
     areas: [{ label: "Parks and Protected Areas of Alberta", layer: "https://geospatial.alberta.ca/titan/rest/services/boundary/parks_protected_areas_alberta/FeatureServer/0", where: "1=1", json: true,
       f: { name: ["OC_NAME", "NAME"] }, credit: "Alberta Parks, Government of Alberta", terms: "Read Dec 22, 2026: Open Government Licence - Alberta. No pin uses it yet; if one does, add: 'Contains information licensed under the Open Government Licence – Alberta.'" }] },
 
+  /* New York and Pennsylvania only serve North Jersey's listings with st:"NY" or "PA": no site of their own, so use
+     lookup.js ny --file new.json (or --find). OpenStreetMap files only; its own addresses stand in for state ones. */
+  ny: { name: "New York (for North Jersey)", dir: null, towns: null, st: "NY", levels: [5, 7, 8, 9], ruralKm: 0,
+    osm: ["north-america/us/new-york"], addr: null, areas: [] },
+  pa: { name: "Pennsylvania (for North Jersey)", dir: null, towns: null, st: "PA", levels: [7, 8, 9], ruralKm: 0,
+    osm: ["north-america/us/pennsylvania"], addr: null, areas: [] },
+
   /* Vermont is ready to go but has no site yet: set `dir` once vt/places.js and vt/towns.js exist. */
   vt: { name: "Vermont", dir: null, towns: "VT_TOWNS", st: "VT", levels: [7, 8, 9], ruralKm: 0,
     osm: ["north-america/us/vermont"],
