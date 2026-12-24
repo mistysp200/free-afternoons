@@ -1,0 +1,29 @@
+# pq1 (southern and central Piscataquis): held
+
+- Low's Covered Bridge | Guilford and Sangerville | www.maine.gov/dot/programs-services/bridges/covered-bridges/lowes-bridge | Real and worth a card (the site already lists five other covered bridges from the same state pages), but maine.gov is on the do-not-fetch list. Settle: one browser read of that page.
+- Milo Farm Pond (Harris Pond), kids-only stocked fishing | Milo | www.maine.gov/ifw/fishing-boating/fishing/special-opportunity-waters.html | A newspaper section says 179 Park Street, children only. The official list is on maine.gov. Settle: one browser read. Strong family pick if confirmed.
+- Veterans Park (gazebo, Sebec River, fishing, boating) | Milo | milomaine.org | Only a newspaper section describes it; the town site refuses automated reads. Settle: a browser read of the town's recreation page.
+- Penquis Valley Community Playground and nature trail | Milo | msad41.us | Behind the school; only news stories describe it, and none says the public may use it. Settle: a school page giving public hours.
+- Morton Avenue playground and Dot Warren's SeDoMoCha Nature Trail | Dover-Foxcroft | sedomocha.org | Playground beside the town office (48 Morton Avenue) and a 0.3-mile trail with a storybook walk to the school. Only a hiking blog and news stories describe them. Settle: a town or school page.
+- Low-key loop: Mayo Regional Hospital's Community Walking Trail | Dover-Foxcroft | mainetrailfinder.com/trails/trail/mayo-regional-hospital-s-community-walking-trail | Official and open, but it is a path around a hospital campus. Its best stop, Kiwanis Park, has its own card.
+- Four Seasons Adventure Trail (Newport to Dover-Foxcroft rail trail) | Dover-Foxcroft | state-run | No official page outside maine.gov found, and it is not on Maine Trail Finder. Settle: a state page with the Dover-Foxcroft trailhead and winter use (snowmobiles).
+- Earley's Falls | Willimantic | www.willimanticme.com/earleys-falls/ | Seen only from a road bridge, no parking on Airport Road, posted land all around.
+- Harriman School Museum | Sebec | www.sebechistoricalsociety.com | Site gives no address, hours or season. Settle: one call or a page with open days.
+- Norton's Corner School (Willimantic's library) | Willimantic | www.willimanticme.com/norton-corner/ | 2373 Elliotsville Road, an 1880s schoolhouse on the National Register. No library hours given. Settle: open hours.
+- Brownville-Brownville Junction Historical Society Parish House Museum | Brownville | www.threeriverscommunity.me/brownvillehistorical/ | 72 Church Street. The page would not load for the reader. Settle: months and hours.
+- Guilford Historical Society Museum | Guilford | no site found | North Main Street per a 2019 chamber guide. Settle: open days.
+- Sangerville Historical Society | Sangerville | no site found | Settle: a page with open days.
+- Central Hall Commons | Dover-Foxcroft | www.centralhallcommons.org | 152 East Main Street, open Mon, Wed, Thu, Fri 9 to 4 per the chamber. No kids' programs seen; the readable copy of its events page is old. Settle: a current kids' or family program.
+- Greeley's Landing beach and boat ramp | Dover-Foxcroft | 1013 Greeley's Landing Road | A 2019 chamber map marks a beach; no official page describes it.
+- Sebec Village boat ramp | Sebec | 11 Cove Road | Ramp only, no page describing a beach.
+- Manhanock Pond boat ramp and Center Pond | Sangerville | sangervilleme.com/pages/about-us | Town mentions a ramp off Route 23 and calls Center Pond a recreational area; no beach or day-use details.
+- Davis Field | Brownville | www.brownville.org/recreation | 21 Davis Street, but "All events and activities MUST be approved and scheduled in advance."
+- Black Stream Disc Golf | Sangerville | facebook.com/blackstreamdiscgolfllc | 249 Burrough Road. Facebook only and not readable. Settle: price, season, kids' welcome.
+- Ranch 1853 | Sangerville | ranch1853.com | 3 Frenchs Mill Road. A basic horsemanship class for ages 8 and up ($50), but the site says it can't offer its full riding services for 2026. Look again in spring.
+- Bear Point Marina and Campground | Bowerbank | www.sebeclakevacations.com | Campground and marina, nothing for day visitors.
+- Spacious Skies Balsam Woods | Abbot | spaciousskiescampgrounds.com/balsam-woods | 112 Pond Road, May to October, heated pool, playground, gem mining. A private overnight campground with no day use; owner's call.
+- Merrill's Marina boat rentals (Tim Merrill & Co) | Dover-Foxcroft | www.timmerrillandco.com/Boat-Rentals/ | Kayaks, canoes and pontoon boats near Peaks-Kenny. No season or price read yet.
+- Stutzman's Farm | Sangerville | Facebook only | Farm stand, bakery and cafe at 891 Doughty Hill Road. Food; no pick-your-own words on a readable official page.
+- Finestkind Tree Farms | Dover-Foxcroft | www.finestkindtreefarms.com | Held before (site unreachable); nothing new found.
+- Johnston Christmas Trees | Parkman | no site | Held before; nothing new found.
+- Rocket Lanes | Dover-Foxcroft | no site | Old directory name only; no sign it is open.

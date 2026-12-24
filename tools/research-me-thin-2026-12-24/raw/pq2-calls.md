@@ -1,0 +1,11 @@
+- Red Cross Beach, Greenville Junction Wharf, Monson Public Beach: details rest on the regional tourism office (2026 guidebook and swimming page); town minutes confirm the first two, a town notice the third.
+- Greenville Town Ice Rink: open in January 2026 per town minutes; put at the school fields on the tourism page's word. Nothing for this winter, so the card tells people to call.
+- Big Moose Mountain Nordic Ski Trails: own card, though the ski area is live, because of its own donation, manager and page.
+- Eveleth-Crafts-Sheridan House and Lumbermen's Museum: one card for the shared address, separate from the live downtown museum.
+- Monson Appalachian Trail Visitor Center: own card though it shares a building with the live Monson Museum. Hours are 2026's.
+- Six Baxter cards, the limit: Togue Pond Beach, Cranberry Pond, Little Abol Falls, Kidney Pond, Ledge Falls, South Branch Falls. Baxter gate prices left in words.
+- Ledge Falls: no page gives a lot or township, so the town is a best guess for the pin to settle.
+- Moosehead Junction bikes: 14 miles on one page, over 20 on the club's; written as more than 14.
+- Little Wilson Falls: 2.4 miles on one official page, 3.0 on another; both kept in the note.
+- Maine Woods Explorers: summer day camp listed from its 2026 form; 2027 dates still to come.
+- Monson Arts Gallery: hours from the town page, since the gallery's own page shows 2024.

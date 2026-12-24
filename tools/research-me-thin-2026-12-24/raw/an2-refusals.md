@@ -1,0 +1,4 @@
+- greeneyouthathletics.com: robots file disallows readers. Not retried.
+- livermoremaine.org (no www): robots file unreachable, a site error and not a refusal. The www address answers.
+- sabattus.org/home/news/martins-point-closure: robots file unreachable on that one call; other pages on the site load.
+- maine.gov, visitmaine.com, umaine.edu: on the refused list already, not tried.
