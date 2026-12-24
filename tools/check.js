@@ -73,6 +73,8 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
   const missing = W.EVENTS.filter(e => !live.has(e.at));
   missing.length ? fail(`${dir}/events.js: ${missing.length} events at unknown places: ` + missing.map(e => e.at).join(", "))
                  : ok(`${dir}: ${live.size} places, ${W.EVENTS.length} events, all hosts found`);
+  const badEv = W.EVENTS.filter(e => !e.ed || !e.web || /\s/.test(e.web) || !/\./.test(e.web) || (e.src || []).some(u => !/^https?:\/\/\S+$/.test(u)));
+  if (badEv.length) fail(`${dir}/events.js: needs a description (ed), a real web address and source: ` + badEv.map(e => e.n + " @ " + e.at).join(", "));
   const badM = P.filter(p => !p.same && !p.gone && p.m && !/^(all|\d{1,2}-\d{1,2})$/.test(p.m));
   if (badM.length) fail(`${dir}/places.js: months must be "all" or a range: ` + badM.map(p => p.n).join(", "));
   const okCx = c => { if (!Array.isArray(c) || c.length < 1 || c.length > 3) return false; const [a, b = a] = c;
