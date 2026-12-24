@@ -8,6 +8,7 @@
            node tools/build-drive.js --all      recompute everything (about once a year)
            node tools/build-drive.js rd         Alberta only ("me" Maine, "nj" North Jersey)
 
+   It finishes with tools/build-near.js: minutes from each new or moved place to its neighbors (drive/n<number>.json).
    Run it whenever places are added, before publishing. It uses the public OSRM demo server,
    politely (one request a second), so a full Maine build takes a few minutes. */
 const fs = require("fs"), path = require("path");
@@ -88,4 +89,7 @@ async function table(srcs, dsts) {
     }
     console.log(`\n${R.key}: done`);
   }
+  /* then the minutes from each place to its neighbors (Explore nearby, Make a day of it, Sketch the day): new places and moved pins */
+  const N = require("./build-near.js");
+  for (const R of REGIONS) await N.build(N.DIRS[R.key], ALL);
 })().catch(e => { console.error(e.message); process.exit(1) });

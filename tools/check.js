@@ -40,7 +40,7 @@ try { execFileSync(process.execPath, ["tools/build-sitemap.js"], { stdio: "inher
 catch (e) { fail("build-sitemap failed (see above)"); }
 /* the slow tests that only read the built files run side by side with everything below; their results are read further down */
 const later = f => new Promise(res => { const c = spawn(process.execPath, [f]); let out = "", err = ""; c.stdout.on("data", d => out += d); c.stderr.on("data", d => err += d); c.on("close", code => res({ code, out: out.trim(), err: err.trim() })); });
-const LINKS = later("tools/link-tests.js"), DYK = later("tools/dyk-tests.js"), HOL = later("tools/holiday-tests.js"), RCK = later("tools/recheck/tests.js"), LINT = later("tools/lint.js"), EVC = later("tools/event-check-tests.js");
+const LINKS = later("tools/link-tests.js"), DYK = later("tools/dyk-tests.js"), HOL = later("tools/holiday-tests.js"), RCK = later("tools/recheck/tests.js"), LINT = later("tools/lint.js"), EVC = later("tools/event-check-tests.js"), NEAR = later("tools/near-tests.js");
 /* every sitemap address is a real page (GitHub Pages: a folder serves its index.html, /homeschool serves homeschool.html) and none is noindex */
 { const urls = [...fs.readFileSync("sitemap.xml", "utf8").matchAll(/<loc>https:\/\/freeafternoons\.org\/([^<]*)<\/loc>/g)].map(m => m[1]), bad = [];
   for (const u of urls) { const f = u === "" || u.endsWith("/") ? u + "index.html" : /\.\w+$/.test(u) ? u : u + ".html";
@@ -201,6 +201,9 @@ catch (e) { fail("search tests: " + e.message); }
 /* place links: names of listed places in listing, event and food text link to their small card (tools/link-tests.js) */
 (async () => {
 { const r = await LINKS; r.code ? fail("place links:\n" + (r.out || r.err)) : ok(r.out.replace(/^✓ /, "")); }
+
+/* Explore nearby, Make a day of it, Sketch the day: minutes measured from the place itself, none impossible for its distance (tools/near-tests.js) */
+{ const r = await NEAR; r.code ? fail("nearby times: " + (r.err || r.out)) : r.out.split("\n").forEach(l => l.startsWith("!") ? console.log(l) : ok(l)); }
 
 /* the starting-location box: every town, village and ZIP finds itself (tools/from-tests.js) */
 try { const r = require("./from-tests.js").run(); r.bad ? fail(`starting location: ${r.bad} of ${r.n} tests fail:\n` + r.out.slice(0, 20).join("\n")) : ok(`starting location (${r.n} tests on the four sites)`); }

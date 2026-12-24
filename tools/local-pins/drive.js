@@ -31,4 +31,5 @@ async function table(from, to) {
     await sleep(1100);
   }
   files.forEach((f, i) => fs.writeFileSync(file(i), JSON.stringify(f))); console.log(`Done: ${T.length} files written.`);
+  await require("../build-near.js").build(g.dir || ".");   // minutes to and from the neighbors of each moved pin
 })().catch(e => { console.error(e.message); process.exit(1); });

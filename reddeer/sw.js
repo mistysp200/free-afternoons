@@ -19,7 +19,8 @@ const files = html => [...html.matchAll(/(?:src|content)="([\w-]+\.js\?v=[0-9a-f
 const driveV = html => (html.match(/<meta name="fa-data" content="([0-9a-f]+)"/) || [])[1] || "";
 const buildId = html => (html.match(/<meta name="fa-build" content="([0-9a-f]+)"/) || [])[1] || "";
 const vOf = u => (u.match(/\?v=([0-9a-f]+)/) || [])[1] || "";
-const isDrive = u => /\/drive\/\d+\.json$/.test(new URL(u).pathname);
+/* a town (12), a village (v12) or places' neighbors (n12); only the first two are carried over to a new version */
+const isDrive = u => /\/drive\/[nv]?\d+\.json$/.test(new URL(u).pathname), isStart = u => isDrive(u) && !/\/n\d+\.json$/.test(new URL(u).pathname);
 /* the same fingerprint tools/stamp-assets.js puts in the address */
 async function matches(r, u) {
   const b = new TextEncoder().encode((await r.clone().text()).replace(/\r\n?/g, "\n")), h = new Uint8Array(await crypto.subtle.digest("SHA-256", b));
@@ -46,7 +47,7 @@ async function update(key) {
   const got = await Promise.all(files(html).map(async u => { if (await c.match(u)) return null; const f = await exact(u); if (!f) throw new Error("not all here yet: " + u); return [u, f]; }));
   for (const g of got) if (g) await c.put(g[0], g[1]);
   /* drive times for the towns already used on this device, so they keep working offline */
-  const dv = driveV(html), have = (await c.keys()).map(q => q.url).filter(isDrive);
+  const dv = driveV(html), have = (await c.keys()).map(q => q.url).filter(isStart);
   await Promise.all([...new Set(have.map(u => u.split("?")[0]))].slice(0, 4).map(async u => { const to = u + "?v=" + dv; if (dv && !have.includes(to)) try { const f = await fetch(to); if (f.ok) await c.put(to, f); } catch (_) {} }));
   if (was) await c.put(key + "?__old", new Response(JSON.stringify([...files(was), driveV(was)])));
   await c.put(key, r); await stamp(); await prune(c);

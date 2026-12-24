@@ -8,4 +8,6 @@ const pi=places.findIndex(p=>p.n===name);if(pi<0)throw 'no place';const ll=place
  const j=await (await fetch(`https://router.project-osrm.org/table/v1/driving/${pts}?sources=${b.map((_,i)=>i).join(';')}&destinations=${b.length}&annotations=duration,distance`,{headers:{'User-Agent':'free-afternoons-drive-table'}})).json();
  if(j.code!=='Ok')throw j.code;b.forEach((_,i)=>{const f=path.join(dir,'drive',key(t+i)+'.json'),r=JSON.parse(fs.readFileSync(f,'utf8'));const s=j.durations[i][0],m=j.distances[i][0];
  r.m[pi]=s==null?null:Math.max(1,Math.round(s/60));r.k[pi]=m==null?null:Math.round(m/1000);fs.writeFileSync(f,JSON.stringify(r))});await new Promise(r=>setTimeout(r,1100))}
- console.log('rerouted',name,'index',pi,'for',towns.length,'towns')})();
+ console.log('rerouted',name,'index',pi,'for',towns.length,'towns');
+ /* and its minutes to and from its neighbors */
+ const N=require('./build-near.js');await N.build(Object.values(N.DIRS).find(d=>path.resolve(d)===path.resolve(dir)))})();

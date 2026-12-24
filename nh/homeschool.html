@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fUHlgRFJ6sYEqgCtJGUmjEKOOyn4+vGDRfk4ItceWmI=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-kXH7Ki7PXXkrzPOXafWKZ45FJSD6aYfZWJAnYa1CzKQ=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="12d6ae8980"><meta name="fa-more" content="places-more.js?v=f891d7673f"><meta name="fa-rec" content="rec.js?v=723ff6d49f"><meta name="fa-build" content="b1ad4dbe6eb0">
+<meta name="fa-data" content="b5ca2df755"><meta name="fa-more" content="places-more.js?v=f891d7673f"><meta name="fa-rec" content="rec.js?v=723ff6d49f"><meta name="fa-build" content="87feaf002fef">
 <title>Homeschooling in New Hampshire: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in New Hampshire, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/nh/homeschool">
@@ -2891,14 +2891,16 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-tipp
     toast(r.error?(r.error.code==="23505"?"You've already reported this tip.":"Couldn't send the report. Try again."):"Thanks. It's been reported.");if(r.error)return}
   else{r=await sb.rpc("set_tip_hidden",{tip:+b.dataset.tiphide,hide:b.dataset.h==="1"});if(r.error)return toast("Couldn't change that tip.")}
   loadTips(pid,box)});
-/* "Explore nearby": the closest places by road, using the drive-time row of the town nearest this place
-   (tools/build-drive.js). Until that loads, or where it has no answer, straight-line distance orders them. */
-const NEARROWS=new Map();
-function townIdx(ll){let bi=-1,bd=1e9;MT.forEach((t,i)=>{const d=(t[2]-ll[0])**2+((t[3]-ll[1])*0.72)**2;if(d<bd){bd=d;bi=i}});return bi}
-function nearHTML(p,row){const at=q=>+q.id.slice(1);
-  /* road minutes (from this place's town) rule out places that are close only across the water; distance orders the rest */
-  const l=PLACES.filter(q=>q!==p&&q.ll&&!q.sched).map(q=>{const m=row?row.m[at(q)]:null,d=miles(p.ll,q.ll);return{q,d,ok:m!=null?m<=25:d<=12}})
-    .filter(x=>x.ok).sort((a,b)=>a.d-b.d).slice(0,8);
+/* "Explore nearby", "Make a day of it" and "Sketch the day" use road minutes from this very place to its neighbors
+   (drive/n….json, made by tools/build-near.js, twenty places to a file), never from its town: the pin can be many miles from there.
+   nearRow gives a Map of place id to minutes, holding only what is within 25 minutes by road; it is empty where the pin is too far
+   from any road (an island, say), and null until the file loads or for a place it doesn't cover yet. No row, no minutes shown. */
+const NEARF=new Map(),nearKey=p=>Math.floor(+p.id.slice(1)/20);
+function nearRow(p){const f=NEARF.get(nearKey(p)),r=f&&f[p.id.slice(1)];if(!Array.isArray(r)&&r!==0)return null;const m=new Map();m.off=r===0;for(let i=0;i<r.length;i+=2)m.set("p"+r[i],r[i+1]);return m}
+function nearHTML(p,row){
+  /* by road where the row is there, which leaves out places that are close only across the water; off the road network, just what is within a walk; before the row loads, by distance */
+  const by=row&&!row.off,l=PLACES.filter(q=>q!==p&&q.ll&&!q.sched&&foodSide(q.t)===foodSide(p.t)).map(q=>{const d=miles(p.ll,q.ll);return{q,d,m:by?row.get(q.id):0,ok:by?row.has(q.id):d<=(row?1.5:12)}})
+    .filter(x=>x.ok).sort((a,b)=>a.m-b.m||a.d-b.d).slice(0,8);
   if(!l.length)return`<span class="note">Nothing else listed close by.</span>`;
   return l.map(({q})=>`<button type="button" class="ncard" data-place="${q.id}"><b>${esc(q.n)}</b><span>${esc(TYPES[q.ty]||"")}${q.t!==p.t?" · "+esc(q.t):""}</span></button>`).join("")}
 /* ---------- Events: things someone runs at a set time (a library homeschool social, a family concert, a kids-free day),
@@ -3010,7 +3012,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[d
 const EATS=(window.EATS||[]).filter(e=>e.ll);
 const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";
 const foodMap=p=>`https://www.openstreetmap.org/search?query=restaurant#map=14/${p.ll[0]}/${p.ll[1]}`;
-/* North Jersey: food over the Hudson or the harbor looks close on a map but is a long drive, so each side keeps to its own (1 New York City and Yonkers, 2 Staten Island, 0 everywhere else). */
+/* North Jersey: food over the Hudson or the harbor looks close on a map but is a long drive, so each side keeps to its own, for food and for places nearby alike: the road minutes over the bridges and through the tunnels know nothing of tolls and traffic (1 New York City and Yonkers, 2 Staten Island, 0 everywhere else). */
 const foodSide=t=>/^(Manhattan|Bronx|Brooklyn|Queens|Yonkers|New York, NY)/.test(t||"")?1:/^Staten Island/.test(t||"")?2:0;
 function foodNear(p,n){const mon=(anyDay()?today():parseYmd(F.day)||today()).getMonth()+1,kc={},out=[];
   for(const x of EATS.filter(e=>inSeason(e,mon)&&foodSide(e.t)===foodSide(p.t)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>(a.d-Math.min(a.e.bo||0,.5))-(b.d-Math.min(b.e.bo||0,.5)))){
@@ -3024,7 +3026,7 @@ function foodHTML(p){const l=foodNear(p,4);
 /* "Make a day of it": one or two other places open the same day, within about 20 minutes by road, preferring a different kind of place. */
 function dayOfHTML(p,row){
   if(!row)return"";
-  const DEST=["museum","historic","trail","beach","farm","market","play","swim","skate","rec"],st=status(p),c=PLACES.filter(q=>q!==p&&q.ll&&!q.sched&&DEST.includes(q.ty)&&!/YMCA|Community Cent|Youth &/i.test(q.n)).map(q=>{const m=row.m[+q.id.slice(1)];if(m==null||m>20)return null;const k=status(q).k;if(!["open","likely","any"].includes(k))return null;
+  const DEST=["museum","historic","trail","beach","farm","market","play","swim","skate","rec"],st=status(p),c=PLACES.filter(q=>q!==p&&q.ll&&!q.sched&&foodSide(q.t)===foodSide(p.t)&&DEST.includes(q.ty)&&!/YMCA|Community Cent|Youth &/i.test(q.n)).map(q=>{const m=row.get(q.id);if(m==null||m>20)return null;const k=status(q).k;if(!["open","likely","any"].includes(k))return null;
       return{q,m,score:m+(q.ty===p.ty?25:0)+(k==="likely"?6:0)+(q.s&&p.s&&q.s===p.s?3:0)}}).filter(Boolean).sort((a,b)=>a.score-b.score);
   const pick=[];for(const x of c){if(pick.length===2)break;if(!pick.some(y=>y.q.ty===x.q.ty))pick.push(x)}
   if(!pick.length||st.k==="season"||st.k==="closed")return"";
@@ -3036,7 +3038,6 @@ function dayOfHTML(p,row){
 /* "Allow about 1½ hours": the place's own stated length (vt) when it has one, otherwise the usual for its kind, labeled as such.
    Nothing for kinds that run on a schedule (classes, groups, volunteering, shows) or have no usual length. */
 const VISIT={museum:2,historic:1.5,trail:2,beach:2.5,swim:2.5,farm:1.5,market:1,thrift:1,play:1.25,skate:1.5,game:2.5,rec:1.5,library:1};
-function rowFor(p){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);return NEARROWS.get(i)||null}
 function hoursFit(q,d){if(!inSeason(q,d.getMonth()+1))return null;const h=hoursOn(q,d);if(h.unknown||(h.open&&!h.times))return{o:10,c:16,guess:true};if(!h.open)return null;return{o:h.times[0],c:h.times[1]}}
 function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
   if(!d){for(let k=0;k<14;k++){const x=addDays(today(),k);if(hoursFit(p,x)){d=x;break}}}
@@ -3045,7 +3046,7 @@ function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
   const t1=Math.max(hp.o,anyDay()?10:F.s,9.5);if(hp.c-t1<0.75)return`<p class="note">${esc(p.n)} closes too soon after your start time that day. Try an earlier start or another day.</p>`;
   const e1=Math.min(t1+(p.vt||VISIT[p.ty]||1.5),hp.c),lunch=t1<12.5&&e1>=11.25&&e1<=13.75,t2base=e1+(lunch?0.75:0.25);
   const DEST=["museum","historic","trail","beach","farm","market","play","swim","skate","rec"];let two=null;
-  if(row)for(const q of PLACES){if(q===p||!q.ll||q.sched||!DEST.includes(q.ty)||q.ty===p.ty||/YMCA|Community Cent|Youth &/i.test(q.n))continue;const m=row.m[+q.id.slice(1)];if(m==null||m>20)continue;
+  if(row)for(const q of PLACES){if(q===p||!q.ll||q.sched||foodSide(q.t)!==foodSide(p.t)||!DEST.includes(q.ty)||q.ty===p.ty||/YMCA|Community Cent|Youth &/i.test(q.n))continue;const m=row.get(q.id);if(m==null||m>20)continue;
     const hq=hoursFit(q,d);if(!hq)continue;const t2=Math.ceil(Math.max(t2base+m/60,hq.o)*12)/12;if(hq.c-t2<0.75)continue;
     const score=m+(rain&&q.s==="out"?30:0)+(hq.guess?8:0)+(t2-(t2base+m/60))*20;if(!two||score<two.score)two={q,m,t2,e2:Math.min(t2+(q.vt||VISIT[q.ty]||1.5),hq.c,t2+2),guess:hq.guess,score}}
   const fl=foodNear(p,4),ln=fl.find(x=>x.e.k!=="brewery")||fl[0],food=ln?`Lunch at <a href="${eatUrl(ln.e)}" target="_blank" rel="noopener">${esc(ln.e.n)}</a> (${esc(ln.e.k)}, ${fdist(ln.d)}${ln.e.pa?", approximate pin":""})`:`Find <a href="${foodMap(p)}" target="_blank" rel="noopener">lunch nearby</a>`,dur=h=>fmtMin(Math.round(h*4)*15);
@@ -3056,10 +3057,10 @@ function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
   if(two)h+=li(two.t2,`<button type="button" class="link" data-place="${two.q.id}">${esc(two.q.n)}</button>, about ${dur(two.e2-two.t2)} (${two.m<=5?"a few":two.m} min away)${two.guess?" (check hours)":""}`);
   const end=two?two.e2:e1;if(!HOME.unset&&two&&two.q.min!=null)h+=li(Math.ceil((end+two.q.min/60)*12)/12,"Home");else if(!HOME.unset)h+=li(Math.ceil((end+p.min/60)*12)/12,"Home");
   return`<p class="skh">${esc(fmtDay(d))}${rain?" · rain likely, so the second stop is indoors where possible":""}</p><ol class="sketch">${h}</ol><p class="note" style="margin:4px 0 0">A rough guide: times are estimates, and hours can change.</p>`}
-function fillNear(p,el){let i=MT.findIndex(t=>t[0]===p.t);if(i<0)i=townIdx(p.ll);if(i<0)return;
-  const go=row=>{if(el.isConnected&&row){el.innerHTML=nearHTML(p,row);const d=el.parentElement.querySelector("[data-dayof]");if(d)d.innerHTML=dayOfHTML(p,row)}};
-  if(NEARROWS.has(i))return go(NEARROWS.get(i));
-  getJSON(drvURL(i)).then(j=>{if(j&&Array.isArray(j.m)){NEARROWS.set(i,j);go(j)}}).catch(()=>{})}
+function fillNear(p,el){const k=nearKey(p);
+  const go=()=>{const row=nearRow(p);if(el.isConnected&&row){el.innerHTML=nearHTML(p,row);const d=el.parentElement.querySelector("[data-dayof]");if(d)d.innerHTML=dayOfHTML(p,row)}};
+  if(NEARF.has(k))return go();
+  getJSON(drvURL("n"+k)).then(j=>{if(j&&typeof j==="object"){NEARF.set(k,j);go()}}).catch(()=>{})}
 function fillDet(p,d){d.innerHTML=detHTML(p);fillPrev(d);const n=d.querySelector("[data-near]");if(n)fillNear(p,n);const tp=d.querySelector("[data-tips]");if(tp)loadTips(p.id,tp)}
 /* phones: a place's details in a sheet over whatever screen they are on (#psheet), headed like its card in the list. The list
    stays put underneath, and redrawing it doesn't close the sheet. A #go link opens the sheet too, with its card waiting at the top of the list. */
@@ -5174,7 +5175,7 @@ mdlg.addEventListener("click",e=>{const b=e.target.closest("[data-trip],[data-pl
 $("#suggBtn").addEventListener("click",()=>openSugg());
 document.addEventListener("click",e=>{const b=e.target.closest("[data-sketch]");if(!b)return;e.preventDefault();const p=PLACES.find(x=>x.id===b.dataset.sketch);if(!p)return;
   const w=b.closest(".nearby");let box=w.querySelector(".skbox");if(box){box.remove();b.textContent="Sketch the day";return}
-  box=document.createElement("div");box.className="skbox";box.innerHTML=sketchHTML(p,rowFor(p));b.closest(".dayof").after(box);b.textContent="Hide the sketch"});
+  box=document.createElement("div");box.className="skbox";box.innerHTML=sketchHTML(p,nearRow(p));b.closest(".dayof").after(box);b.textContent="Hide the sketch"});
 $("#auPriv").addEventListener("click",e=>{e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 document.addEventListener("click",e=>{if(!e.target.closest("[data-privopen]"))return;e.preventDefault();const d=$("#priv");if(d.showModal)d.showModal();else d.setAttribute("open","")});
 /* the Alberta footer has a Contact us link in place of About */
