@@ -217,7 +217,7 @@ catch (e) { fail("starting-location tests: " + e.message); }
     for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")()) if (p.pkm && (p.pa || !H.NONE.test(p.pk || ""))) bad.push(p.n); }
   bad.length ? fail("parking hint (run tools/parking-hint.js --write): " + bad.slice(0, 5).join("; ")) : ok("parking hints match"); }
 /* would a parent say "how did you miss that?" (tools/region-check.js): a region with a list of big names must have every kind of outing and every big name */
-try { ok("big attractions: " + execFileSync(process.execPath, ["tools/region-check.js", "me", "nh", "ab", "--fail"], { encoding: "utf8" }).trim().split("\n").map(l => l.split(":")[0]).join(" and ") + " have every kind of outing and every big name"); }
+try { ok("big attractions: " + execFileSync(process.execPath, ["tools/region-check.js", "me", "nh", "nj", "ab", "--fail"], { encoding: "utf8" }).trim().split("\n").map(l => l.split(":")[0]).join(" and ") + " have every kind of outing and every big name"); }
 catch (e) { fail("big attractions missing (add them, or a written reason in tools/region-check.json):\n" + (e.stdout || e.message)); }
 /* the listing rechecker's matching rules (tools/recheck/match.js) */
 { const r = await RCK; r.code ? fail("rechecker: " + (r.err || r.out)) : ok(r.out); }

@@ -205,7 +205,7 @@ module.exports = {
     ["zoo", 0, ["Essex County Turtle Back Zoo", "Bergen County Zoo"], 2, { first: 1 }],
     ["turtleback zoo", 0, ["Essex County Turtle Back Zoo"], 1],
     ["turtle", 0, ["Essex County Turtle Back Zoo"], 1],
-    ["aquarium", 0, ["SEA LIFE New Jersey Aquarium at American Dream", "Essex County Turtle Back Zoo"], 2],
+    ["aquarium", 0, ["SEA LIFE New Jersey Aquarium at American Dream", "Jenkinson's Aquarium", "Essex County Turtle Back Zoo"], 3],
     ["library", 0, ["Kinnelon Public Library"], 1, { first: 1 }],
     ["libraries", 0, ["Kinnelon Public Library"], 1],
     ["liberry", 0, ["Kinnelon Public Library"], 1],
