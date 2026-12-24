@@ -18,7 +18,7 @@ const SITES = [
   { dir: "nnj/", key: "nj", region: "North Jersey", st: "NJ", country: "US", hs: "Homeschool programs", km: false },
   { dir: "reddeer/", key: "ab", region: "Central Alberta", st: "AB", country: "CA", hs: "Home-ed programs", km: true },
 ];
-const STATE = { ME: "Maine", NH: "New Hampshire", NJ: "New Jersey", NY: "New York", PA: "Pennsylvania", AB: "Alberta" };
+const STATE = { ME: "Maine", NH: "New Hampshire", NJ: "New Jersey", NY: "New York", PA: "Pennsylvania", MA: "Massachusetts", VT: "Vermont", AB: "Alberta" };
 const SCHEMA = { museum: "Museum", historic: "LandmarksOrHistoricalBuildings", trail: "Park", beach: "Park", camp: "Campground", farm: "TouristAttraction",
   market: "TouristAttraction", thrift: "Store", play: "Park", swim: "TouristAttraction", skate: "SportsActivityLocation", game: "SportsActivityLocation",
   rec: "TouristAttraction", library: "Library", arts: "TouristAttraction", lesson: "Place", group: "Place", volunteer: "Place" };
