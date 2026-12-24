@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4DTOkntLIVW1/clLAZZmWR/+gXwsyKLfAlTx5rS+0vg=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-I6QUkxMLnzeECpDfaH1wdlmYehriUmrOFlKrIfofjRs=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="5770230ad7"><meta name="fa-more" content="places-more.js?v=9fcecab479"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="82c2dd8e8cd4">
+<meta name="fa-data" content="5770230ad7"><meta name="fa-more" content="places-more.js?v=9fcecab479"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="0dd50c7da9fc">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
 <meta name="description" content="950+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/">
@@ -30,7 +30,7 @@
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=78455697c0" as="script">
+<link rel="preload" href="places-list.js?v=9ddfeb44b1" as="script">
 <link rel="preload" href="eats.js?v=4e3a6f1b6c" as="script">
 <link rel="preload" href="events.js?v=81836d65f2" as="script">
 <link rel="preload" href="towns.js?v=e991f9ff0a" as="script">
@@ -1703,7 +1703,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=78455697c0"></script>
+<script src="places-list.js?v=9ddfeb44b1"></script>
 <script src="eats.js?v=4e3a6f1b6c"></script>
 <script src="events.js?v=81836d65f2"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
@@ -2189,9 +2189,11 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
     let res=find(l,list,f,TOP);
     if(!res.size){const n=fold(l).match(NEAR);const at=n&&list.map(x=>x.t||x.p&&x.p.t).find(t=>fold(t)===n[2]);if(at){const r=find(n[1],list,f,TOP);if(r.size){res=r;res.near=at}}}
     return keep(res)}
-  function find(q,list,f,TOP){
+  /* "ice skating", "ice rink": a skateboard park or roller rink that never mentions ice is only a loose match */
+  const wheels=x=>{const s=x.n+" "+(x.ed||"");return/skate ?park|skateboard|roller/i.test(s)&&!/\bice\b/i.test(s)};
+  function find(q,list,f,TOP){const ice=f===placeF&&/\bice (skat|rink)/.test(fold(q));
     const fx=x=>f(x,TOP),V=vocab(list,fx),go=snd=>{const Q=compile(q,V,snd),r=new Map();if(!Q.C.length)return r;const rq=Q.C.some(c=>c.m.has("#rec"));
-      for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,f===placeF&&org(x)&&!(rq&&x.rec)?v/2:v)}return r};
+      for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,f===placeF&&(org(x)&&!(rq&&x.rec)||ice&&wheels(x))?v/2:v)}return r};
     let res=go(false),sounds=false;if(!res.size){res=go(true);sounds=res.size>0}
     res.sounds=sounds;return res}
   /* Browsing (no search): drive time leads. Score = -(minutes of driving + minutes for not being open then, rain on an outdoor
