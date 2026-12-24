@@ -139,7 +139,11 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
   }
   /* (c) food coverage: places with no eats.js pick within 6 miles in a straight line (about 10 minutes by road),
      and within 8 miles (beyond that the card says "No picks close by yet"). Counted per county (Maine, North Jersey;
-     NY/PA places by state) or per town (Alberta, whose town list has no counties). --gaps lists the worst areas. */
+     NY/PA places by state) or per town (Alberta, whose town list has no counties). --gaps lists the worst areas.
+     Then the same again for January and July, counting only picks open that month (and on the place's own side of New York, as the
+     card does): a summer ice cream stand is no help in January. "While they're open" leaves out places closed that month themselves. */
+  const inMon = (e, M) => { if (!e.m || e.m === "all") return true; const [a, b = a] = e.m.split("-").map(Number); return a <= b ? M >= a && M <= b : M >= a || M <= b; };
+  const side = new Function(fs.readFileSync("index.html", "utf8").match(/^const foodSide=.*$/m)[0] + ";return foodSide")();
   const mi = (a, b) => { const r = Math.PI / 180, dl = (b[0] - a[0]) * r, dg = (b[1] - a[1]) * r, x = Math.sin(dl / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dg / 2) ** 2; return 7917.6 * Math.asin(Math.sqrt(x)); };
   for (const [dir, tv] of [[".", "ME_TOWNS"], ["nnj", "NJ_TOWNS"], ["nh", "NH_TOWNS"], ["reddeer", null]]) {
     const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")().filter(p => !p.same && !p.gone && Array.isArray(p.ll));
@@ -159,6 +163,12 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
     console.log(`! ${dir}: ${g6} of ${P.length} places have no food pick within ~10 min (6 mi), ${g8} none within 8 mi` + (list ? "" : " (--gaps to list by area)"));
     if (list) [...by].filter(([, r]) => r.g6).sort((a, b) => b[1].g6 - a[1].g6 || b[1].n - a[1].n)
       .forEach(([a, r]) => console.log(`    food ${a}: ${r.g6} of ${r.n} without (${r.g8} beyond 8 mi)`));
+    for (const [name, M] of [["January", 1], ["July", 7]]) {
+      const O = E.filter(e => inMon(e, M)), R = P.map(p => ({ p, d: O.reduce((m, e) => side(e.t) === side(p.t) ? Math.min(m, mi(p.ll, e.ll)) : m, 1e9) })).filter(x => x.d > 6);
+      const up = R.filter(x => inMon(x.p, M)), lost = up.filter(x => near(x.p) <= 6);
+      console.log(`! ${dir}: in ${name}, ${R.length} have no pick open within 6 mi, ${R.filter(x => x.d > 8).length} none within 8 mi; ${up.length} of them while they're open themselves` + (list ? "" : " (--gaps to list by area)"));
+      if (list) { const c = new Map(); lost.forEach(x => { const a = area(x.p); c.set(a, (c.get(a) || 0) + 1); }); [...c].sort((a, b) => b[1] - a[1]).slice(0, 15).forEach(([a, n]) => console.log(`    food ${name}, ${a}: ${n} open places whose only nearby picks are closed`)); }
+    }
   }
 }
 
