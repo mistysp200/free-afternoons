@@ -168,5 +168,16 @@ window.EATS=[
 {n:"Putnam Pantry",t:"Danvers, MA",ll:[42.57945,-70.96774],k:"ice cream",w:"Homemade ice cream with a make-your-own sundae bar, candy, and a cafe with a kids' menu",m:"all",web:"putnampantry.com"},
 {n:"Daniella's Cafe & Market",t:"Danvers, MA",ll:[42.56071,-70.94757],k:"italian",w:"Italian cafe and market with sandwiches, pasta, take-home family dinners and a kids' menu",m:"all",web:"toast.app/r/daniellas-cafe-market/order"},
 {n:"The 1761 Old Mill",t:"Westminster, MA",ll:[42.54921,-71.88599],k:"american",w:"Burgers, sandwiches, seafood and classic entrees, with a kids' menu",m:"all",web:"1761oldmill.com"},
-{n:"Fireside at Great Wolf Lodge",t:"Fitchburg, MA",ll:[42.54627,-71.85402],k:"american",w:"Sit-down spot in the lodge with kid-friendly favorites; its restaurants are open to the public",m:"all",web:"greatwolf.com/new-england/dining"}
+{n:"Fireside at Great Wolf Lodge",t:"Fitchburg, MA",ll:[42.54627,-71.85402],k:"american",w:"Sit-down spot in the lodge with kid-friendly favorites; its restaurants are open to the public",m:"all",web:"greatwolf.com/new-england/dining"},
+{n:"Odd Duck Diner",t:"Claremont",ll:[43.3662,-72.32119],pa:1,k:"diner",w:"Local diner with smoked meats, sandwiches, sides and desserts",m:"all",web:"toast.app/r/odd-duck-diner-314-washington-st/order"},
+{n:"Henniker House of Coffee Cafe",t:"Henniker",ll:[43.17863,-71.8218],pa:1,k:"cafe",w:"All-day breakfast and lunch sandwiches, plus a kids' menu with grilled cheese and PB&J",m:"all",web:"toast.app/r/henniker-house-of-coffee-17-bridge-st/order"},
+{n:"Frisky Cow Gelato",t:"Keene",ll:[42.92571,-72.26981],pa:1,k:"ice cream",w:"Scoop shop for locally made gelato, at the maker's own dairy plant",m:"4-9",web:"friskycowgelato.com"},
+{n:"Blooms and Brews Cafe",t:"Deerfield",ll:[43.14062,-71.23513],pa:1,k:"cafe",w:"Breakfast, sandwiches and wraps, with a kids' menu of grilled cheese and quesadillas",m:"all",web:"toast.app/r/blooms-and-brews-cafe-38-north-road/order"},
+{n:"The Rustic Table",t:"Winchester",ll:[42.79407,-72.37297],pa:1,k:"family restaurant",w:"American comfort food classics in a family-friendly dining room",m:"all",web:"facebook.com/RusticTableWinchester"},
+{n:"Balthazar's Ice Shack",t:"Goshen",ll:[43.28418,-72.1375],pa:1,k:"ice cream",w:"Ice cream and hot food stand with kid-size cones and seating by the brook",m:"5-9",web:"balthazarsiceshack.com"},
+{n:"Fired on the Mountain Cafe",t:"Lincoln",ll:[44.06881,-71.68605],pa:1,k:"cafe",w:"Vegetarian cafe and bakery with bagels, grilled cheese and paint-your-own pottery",m:"all",web:"firedonthemountain.com/cafe-menu"},
+{n:"Friendly Diner",t:"Pittsfield",ll:[43.30475,-71.32729],pa:1,k:"diner",w:"Family-run downtown diner serving all-American food",m:"all",web:"facebook.com/p/Friendly-Diner-61564388679815"},
+{n:"Mill Village Country Store",t:"Stoddard",ll:[43.07603,-72.09275],pa:1,k:"country store and deli",w:"Country store deli with breakfast burritos, burgers, grilled cheese and hand-tossed pizza",m:"all",web:"mill-village.square.site"},
+{n:"Miggy's",t:"Lancaster",ll:[44.49598,-71.57534],pa:1,k:"breakfast",w:"Breakfast sandwiches, burritos, chicken and waffles, and hot chocolate",m:"all",web:"miggyslancaster.com"},
+{n:"Ray's Corner Country Store",t:"Milan",ll:[44.5939,-71.30026],pa:1,k:"country store and deli",w:"Family-owned country store with grinders, pizza, breakfast sandwiches and daily soup",m:"all",web:"rayscornercountrystore.com"}
 ];
