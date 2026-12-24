@@ -125,5 +125,18 @@ window.EATS=[
 {n:"CJ's Deli and Restaurant",t:"Forestburg",ll:[52.58377,-112.06266],k:"deli",w:"Homemade soups and sandwiches with gluten-free options, in Forestburg since 1985",m:"all",web:"flagstaff.ca/explore-discover/things-to-do/dining"},
 {n:"The Table",t:"Onoway",ll:[53.70282,-114.19557],k:"café",w:"Café and general store with hearty sandwiches and lattes, to eat in or take out",web:"facebook.com/thetableonoway"},
 {n:"Chelsea's Pub & Family Restaurant",t:"Bon Accord",ll:[53.83635,-113.41078],k:"family restaurant",w:"Family-friendly pub restaurant with pizza, burgers and wings, open every day",web:"chelseaspub.ca"},
-{n:"Rainbow Wok & Grill",t:"Redwater",ll:[53.94979,-113.11082],k:"family restaurant",w:"Chinese dishes, burgers and wings, with family dining in the restaurant, open since 1986",web:"rainbowwokandgrill.com"}
+{n:"Rainbow Wok & Grill",t:"Redwater",ll:[53.94979,-113.11082],k:"family restaurant",w:"Chinese dishes, burgers and wings, with family dining in the restaurant, open since 1986",web:"rainbowwokandgrill.com"},
+{n:"Castle Mountain Coffee Co.",t:"Banff",ll:[51.14452,-115.57503],k:"cafe",w:"Coffee and quick grab-and-go bites in the gondola's summit building",m:"all",web:"www.pursuit.com/experiences/banff-gondola"},
+{n:"Melissa's Missteak",t:"Banff",ll:[51.17671,-115.57121],k:"family restaurant",w:"Breakfast, lunch and dinner at a locally owned downtown spot with a kids' menu",m:"all",web:"www.melissasmissteak.com"},
+{n:"The Scoop",t:"Banff",ll:[51.17686,-115.57202],k:"ice cream",w:"The original Banff ice cream shop, with scoops, soft serve and a chocolate dip",m:"all",web:"thescoopbanff.com"},
+{n:"Chalet",t:"Jasper National Park",ll:[52.2203,-117.2242],k:"cafeteria",w:"Grab-and-go soups and sandwiches with window and patio views of the Athabasca Glacier",m:"5-10",web:"www.pursuit.com/dining/chalet"},
+{n:"Java Station",t:"Banff",ll:[51.11504,-115.76412],k:"cafe",w:"Hot chocolate and quick bites at the base lodge, before you board the gondola",m:"11-9",web:"www.skibanff.com/dining/java-station"},
+{n:"Alpine Grill",t:"Banff",ll:[51.07939,-115.78271],k:"cafeteria",w:"Pizza by the slice, hot dogs and chicken tenders at the top of the gondola",m:"11-5",web:"www.skibanff.com/dining/alpine-grill"},
+{n:"Nakiska Day Lodge Cafeteria",t:"Kananaskis",ll:[50.9424,-115.15244],k:"cafeteria",w:"Breakfast, grilled sandwiches, wraps and snacks right in the day lodge",m:"12-4",web:"skinakiska.com/discover-nakiska/restaurants"},
+{n:"The Black Anchor",t:"Banff",ll:[51.24744,-115.49725],k:"snack bar",w:"Sandwiches, snacks and ice cream at the edge of the lake, before or after the cruise",m:"5-10",web:"www.pursuit.com/experiences/lake-minnewanka"},
+{n:"The Aspen Crossing Tavern",t:"Mossleigh",ll:[50.71716,-113.34869],k:"family restaurant",w:"House-made pizza, a kids' menu and scoops of ice cream in a 100-year-old prairie home",m:"5-12",web:"aspencrossing.com/dining/bergquist-tavern"},
+{n:"Aspen Outpost",t:"Mossleigh",ll:[50.71738,-113.32633],k:"family restaurant",w:"Burgers, fish and chips and a kids' menu, with breakfast on weekend mornings",m:"all",web:"aspencrossingoutpost.com"},
+{n:"Phil's Restaurant",t:"Cochrane",ll:[51.19186,-114.47372],pa:1,k:"diner",w:"A diner with stacks of pancakes, and mini ones on the kids' menu",m:"all",web:"phils.ca"},
+{n:"Cochrane Coffee Traders",t:"Cochrane",ll:[51.19061,-114.46887],k:"cafe",w:"Cow cookies filled with whipped cream, cinnamon buns and hot chocolate by the fire",m:"all",web:"www.coffeetraderscommunity.com"},
+{n:"Blackfoot Crossing Cafeteria",t:"Siksika Nation",ll:[50.783,-112.8459],k:"cafeteria",w:"Frybread tacos, bison burgers and chicken fingers in the park, open weekdays only",m:"all",web:"blackfootcrossing.ca/our-facility/cafeteria"}
 ];
