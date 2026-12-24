@@ -1,0 +1,16 @@
+diff --git a/index.html b/index.html
+index 9c9fcbc6..ce1f8547 100644
+--- a/index.html
++++ b/index.html
+@@ -3016,8 +3016,10 @@ document.addEventListener("click",ev=>{const b=ev.target.closest("[data-view],[d
+ const EATS=(window.EATS||[]).filter(e=>e.ll);
+ const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi";
+ const foodMap=p=>`https://www.openstreetmap.org/search?query=restaurant#map=14/${p.ll[0]}/${p.ll[1]}`;
++/* North Jersey: food over the Hudson or the harbor looks close on a map but is a long drive, so each side keeps to its own (1 New York City and Yonkers, 2 Staten Island, 0 everywhere else). */
++const foodSide=t=>/^(Manhattan|Bronx|Brooklyn|Queens|Yonkers|New York, NY)/.test(t||"")?1:/^Staten Island/.test(t||"")?2:0;
+ function foodNear(p,n){const mon=(anyDay()?today():parseYmd(F.day)||today()).getMonth()+1,kc={},out=[];
+-  for(const x of EATS.filter(e=>inSeason(e,mon)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>(a.d-Math.min(a.e.bo||0,.5))-(b.d-Math.min(b.e.bo||0,.5)))){
++  for(const x of EATS.filter(e=>inSeason(e,mon)&&foodSide(e.t)===foodSide(p.t)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>(a.d-Math.min(a.e.bo||0,.5))-(b.d-Math.min(b.e.bo||0,.5)))){
+     if(out.length===n)break;if((kc[x.e.k]||0)>=2)continue;kc[x.e.k]=(kc[x.e.k]||0)+1;out.push(x)}
+   return out}
+ const eatUrl=e=>e.web?"https://"+e.web:`https://www.openstreetmap.org/?mlat=${e.ll[0]}&mlon=${e.ll[1]}#map=18/${e.ll[0]}/${e.ll[1]}`;
