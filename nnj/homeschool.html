@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QxBp/CLuyYRTfEbYVQNCjH5hT9VxnKHO+CHbyjWbU8c=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wcmMZUipDm+WUAmGoT3xQVX3lRb3HHX/va4LoctTFMY=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="84693d5c74"><meta name="fa-more" content="places-more.js?v=1138b0b06d"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="0af7fbb38175">
+<meta name="fa-data" content="84693d5c74"><meta name="fa-more" content="places-more.js?v=1138b0b06d"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="562b6135ca11">
 <title>Homeschooling in New Jersey: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in New Jersey, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/homeschool">
@@ -341,7 +341,7 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 #results .ach{border-color:var(--edge);background:color-mix(in srgb,var(--sea2) 10%,var(--card));color:var(--ink)}#results .ach span{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}@media(hover:hover){#results .ach:hover{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}}
 /* the open panel is exactly as wide as the results column (measured in syncFbar), and everything under the Filters bar steps out of sight
    until it closes, so no card shows beside, above or below it. The hidden results keep their space, so nothing moves. */
-.sheet.float{position:fixed;z-index:26;box-sizing:border-box;width:var(--fw,calc(100vw - 2*max(3vw,16px)));left:var(--fl,max(3vw,16px));top:var(--fsheet,120px);margin:0;padding-top:0;animation:fsheetin .18s ease-out;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
+.sheet.float{position:fixed;z-index:26;box-sizing:border-box;width:var(--fw,calc(100vw - 2*max(3vw,16px)));left:var(--fl,max(3vw,16px));top:var(--fsheet,120px);margin:0;padding-top:0;animation:fsheetin .18s ease-out;max-height:calc(100dvh - var(--fsheet,120px) - var(--ftabs,0px) - 12px);overflow:auto;overscroll-behavior:contain}
 .sheet.float .sfoot{top:0;margin-top:0}/* no padding above it: chips would scroll through the gap */
 @keyframes fsheetin{from{opacity:0;transform:translateY(-6px)}}
 #fbar~*{transition:opacity .16s ease,visibility 0s}
@@ -2492,7 +2492,7 @@ function render(){setTimes();
 let FBT=-1;
 function fbarTop(){const tabs=$(".tabs"),cs=getComputedStyle(tabs);return $(".top").offsetHeight+(cs.display==="none"||cs.position==="fixed"?0:tabs.offsetHeight)}
 function syncFbar(){const t=fbarTop(),bar=$("#fbar");bar.classList.toggle("stuck",!FOPEN&&window.scrollY>0&&bar.getBoundingClientRect().top<=t+1);if(t!==FBT){FBT=t;document.documentElement.style.setProperty("--fbartop",t+"px")}
-  if(FOPEN&&FFLOAT){const r=$("#fbar").getBoundingClientRect(),st=document.documentElement.style;st.setProperty("--fsheet",Math.round(r.bottom+6)+"px");st.setProperty("--fl",r.left+"px");st.setProperty("--fw",r.width+"px")}}
+  if(FOPEN&&FFLOAT){const r=$("#fbar").getBoundingClientRect(),st=document.documentElement.style;st.setProperty("--fsheet",Math.round(r.bottom+6)+"px");st.setProperty("--fl",r.left+"px");st.setProperty("--fw",r.width+"px");/* phones: stop above the bottom tab bar */const tb=$(".tabs");st.setProperty("--ftabs",(getComputedStyle(tb).position==="fixed"?tb.offsetHeight:0)+"px")}}
 function updateFbar(){renderDchips();const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length,n=$("#fbarN");n.hidden=!nf;n.textContent=" ("+nf+")";$("#fbarC").textContent=$("#count").textContent;const sc=$("#sheet [data-close]");if(sc&&VIEW==="events")sc.textContent="Show "+($("#count").textContent||"events");$("#fbarClear").hidden=!ac.length;syncFbar()}
 /* what the results depend on; compared when the panel closes. Unchanged: wider screens go back to where the page was (FBACK). Changed: to the top of the new results */
 const filtSig=()=>JSON.stringify([VIEW,XC,F,RANGE,HOME.ll]);
