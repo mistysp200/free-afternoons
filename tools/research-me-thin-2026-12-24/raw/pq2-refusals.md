@@ -1,3 +1,0 @@
-- destinationmooseheadlake.com: one page (destination-moosehead-annual-events) was refused by robots rules. Other pages on the site and the 2026 guidebook had answered normally before that; I stopped reading the site after it.
-- maine.gov and its mirrors: not tried, already on refused.txt.
-- The shared hourly read limit ran out four times. That is our tool's limit, not a site block.

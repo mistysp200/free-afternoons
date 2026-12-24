@@ -1,0 +1,102 @@
+# Pins to look up
+
+Name | town | address | where to put it
+
+- Just-In-Time Recreation | Lewiston | 24 Mollison Way, Lewiston, ME 04240 | The building at 24 Mollison Way
+- Mechanic Falls Community Skate Park | Mechanic Falls | 108 Lewiston St, Mechanic Falls, ME 04256 | Behind the Mechanic Falls municipal building
+- Minot Community Trails | Minot | 329 Woodman Hill Rd, Minot, ME 04258 | Parking behind the Town Office; Maine Trail Finder gives 44.11346, -70.32660
+- Bragdon Hill Conservation Area | Poland | North Raymond Rd, Poland, ME 04274 | Kiosk lot on North Raymond Rd; Maine Trail Finder gives 44.01920610312743, -70.41690856803320
+- Mount David | Lewiston | Mountain Ave at College St, Lewiston, ME 04240 | Trailhead at the edge of the field at College St and Mountain Ave; Maine Trail Finder gives 44.10721588134766, -70.20770263671875
+- Auburn Riverwalk & StoryWalk | Auburn | Great Falls Plaza (behind the Hilton Garden Inn), Auburn, ME 04210 | Riverwalk entrance behind the Hilton Garden Inn at Great Falls Plaza
+- West Pitch Park | Auburn | Great Falls Plaza (behind the Hilton Garden Inn), Auburn, ME 04210 | Overlook up the hill behind the falls
+- Poland Community Ice Rink | Poland | Municipal property by the A.B. Ricker Memorial Library, Maine St, Poland, ME 04274 | The front of the town's municipal property, behind and beside the A.B. Ricker library on Maine St; the town office is 1231 Maine St
+- Waterhouse Brook Trail | Poland | Poland Corner Rd, near the dam, Poland, ME 04274 | Trailhead kiosk on Poland Corner Rd near the dam at Waterhouse Brook
+- Tripp Lake Town Beach | Poland | Route 11, Poland, ME 04274 | The town beach on Tripp Lake along Route 11
+- Goss Berry Farm | Mechanic Falls | 311 Elm St, Mechanic Falls, ME 04256 | The farm at 311 Elm St
+- Androscoggin Historical Society | Lewiston | 93 Lisbon St, Lewiston, ME 04240 | The building at 93 Lisbon St
+- West Auburn School | Auburn | 740 West Auburn Rd, Auburn, ME 04210 | The schoolhouse at 740 West Auburn Rd
+- Lewiston MAINEiacs hockey at The Colisée | Lewiston | 190 Birch St, Lewiston, ME 04240 | The Colisée at 190 Birch St
+- Beaver Park | Lisbon | 37 Cotton Road, Lisbon, ME 04250 | The entrance gate, first right on Cotton Road off Pinewoods Road. Maine Trail Finder gives 44.03085708618164, -70.12473297119141.
+- Lisbon Library | Lisbon Falls | 28 Main Street, Lisbon Falls, ME 04252 | The library building at 28 Main Street
+- Monument Hill | Leeds | North Road, 2.4 miles from Route 219 or just under a mile from Church Hill Road, Leeds, ME 04263 | The trailhead pullout on North Road. Maine Trail Finder gives 44.31280899047852, -70.13623046875.
+- Wales Municipal Park and Ice Rink | Wales | 175 Centre Road, Wales, ME 04280 | The park behind the Wales Town Office
+- Livermore Falls Recreation Area and Foundry Trail | Livermore Falls | Mill Street, Livermore Falls, ME 04254 | The parking by the tennis courts on Mill Street. Maine Trail Finder gives 44.46890640258789, -70.18485260009766 for the trail.
+- Runaround Pond Recreation Area | Durham | 315 Runaround Pond Road, Durham, ME 04222 | The recreation area parking lot. Maine Trail Finder gives 43.95099998435279, -70.16809498005921.
+- Turner Historical Museum | Turner | 98 Matthews Way, 4th floor, Turner, ME 04282 | The Leavitt Institute Building in Turner village
+- MTM Center Ice Rink and Park | Lisbon Falls | 18 School Street, Lisbon Falls, ME 04252 | MTM Community Center, 18 School Street
+- Summer Street Park Trails | Lisbon Falls | Summer Street, about 0.25 mile from Route 196 (Lisbon Street), Lisbon Falls, ME 04252 | The kiosk on the right side of Summer Street
+- Martin's Point Park and Beach | Sabattus | 72 Lake Street, Sabattus, ME 04280 | The park lot and boat launch at 72 Lake Street
+- Peps Pure Maple Syrup | Sabattus | 170 Lisbon Road, Sabattus, ME 04280 | 170 Lisbon Road
+- Maple Rush Sugar House | Sabattus | 123 Webster Corner Road, Sabattus, ME 04280 | 123 Webster Corner Road
+- Jillson's Farm and Sugar House | Sabattus | 143 Jordan Bridge Road, Sabattus, ME 04280 | 143 Jordan Bridge Road
+- Guilford Playground and Water Street Courts | Guilford | Water Street, Guilford, ME 04443 | The playground on Water Street, downtown Guilford
+- Alder Stream Wilderness Preserve | Atkinson Township | Maple Street, Atkinson, ME | Preserve entrance lot on Maple Street (former town sand and salt storage area) | approximate is fine (pa: 1)
+- Dover Cove Farmers' Market | Dover-Foxcroft | 1049 West Main Street, Dover-Foxcroft, ME 04426 | Piscataquis County Ice Arena entrance and lot
+- Observer Building Museum | Dover-Foxcroft | Union Square (East Main and Pleasant Streets), Dover-Foxcroft, ME 04426 | Observer Building, wedge at East Main and Pleasant Streets
+- Piscataquis County Ice Arena | Dover-Foxcroft | 1049 West Main Street, Dover-Foxcroft, ME 04426 | Arena entrance and lot, 1049 West Main Street
+- Kiwanis Park | Dover-Foxcroft | 48 Park Street, Dover-Foxcroft, ME 04426 | The park behind the Piscataquis Area Community Center at 48 Park Street (Dunham Brook ponds)
+- Red Cross Beach | Greenville | 303 Pritham Avenue, Greenville, ME 04441 | the beach and park on Center Cove, downtown Greenville | approximate is fine (pa: 1)
+- Greenville Junction Wharf | Greenville Junction | Greenville Junction Wharf, Greenville Junction, ME 04442 | the wharf parking area and playground | approximate is fine (pa: 1)
+- Monson Public Beach | Monson | Blanchard Road, Monson, ME 04464 (shore of Lake Hebron) | the beach on Blanchard Road | approximate is fine (pa: 1)
+- Eveleth-Crafts-Sheridan House and Lumbermen's Museum | Greenville | 444 Pritham Avenue, Greenville, ME 04441 | the house and carriage house at 444 Pritham Avenue
+- A Fierce Chase Ski and Snowshoe Trails | Monson | 246 Elliottsville Road, Monson, ME 04464 | the ski trail parking lot at 246 Elliottsville Road
+- Big Moose Mountain Nordic Ski Trails | Big Moose Township | 447 Ski Resort Road, Greenville Junction, ME 04442 | the lower parking lot at the ski area
+- Little Wilson Falls | Elliottsville Township | Little Wilson Falls trailhead, off Elliottsville Road, Elliottsville Township, ME | the trailhead lot 0.3 mile up the left spur | approximate is fine (pa: 1)
+- Baxter State Park: Togue Pond Beach | T2 R9 WELS (Baxter State Park, Togue Pond) | Togue Pond Beach, Baxter Park Road, T2 R9 WELS (north of Millinocket) | the beach lot near the Togue Pond visitor center | approximate is fine (pa: 1)
+- Baxter State Park: Cranberry Pond Trail | T2 R9 WELS (Baxter State Park, Togue Pond) | Cranberry Pond Trail, Togue Pond Gatehouse, Park Tote Road, T2 R9 WELS | the lot just before the Togue Pond Gatehouse | approximate is fine (pa: 1)
+- Baxter State Park: Kidney Pond and Rocky Ponds Trail | T3 R10 WELS (Baxter State Park) | Kidney Pond Campground, off the Park Tote Road, T3 R10 WELS | the first parking area at Kidney Pond Campground | approximate is fine (pa: 1)
+- Greenville Town Ice Rink | Greenville | Greenville Consolidated School, 130 Pritham Avenue, Greenville, ME 04441 | the rink on the school athletic fields, not the school door | approximate is fine (pa: 1)
+- Baxter State Park: South Branch Falls Trail | T5 R9 WELS (Baxter State Park) | South Branch Falls Trailhead, South Branch Pond Road, T5 R9 WELS | the small lot on the west side of South Branch Pond Road | approximate is fine (pa: 1)
+- Baxter State Park: Little Abol Falls Trail | T3 R10 WELS (Baxter State Park) | Abol Campground, Park Tote Road, Baxter State Park | the parking lot near the road at Abol Campground | approximate is fine (pa: 1)
+- Baxter State Park: Ledge Falls | T4 R10 WELS (Baxter State Park) | Ledge Falls, Park Tote Road near Nesowadnehunk Field Campground, Baxter State Park | the pull-off at Ledge Falls on the Tote Road | approximate is fine (pa: 1)
+- Pearl Ponds and Grassy Pond Trails | Bowdoin College Grant West Township (near Greenville) | Mountain Brook Trail parking lot, Upper Valley Road, Bowdoin College Grant West Township | the Mountain Brook Trail lot on Upper Valley Road | approximate is fine (pa: 1)
+- Henderson Brook Trail | Bowdoin College Grant East Twp (near Greenville) | Chairback Mountain Road, off the KI Road, Bowdoin College Grant East Township | the small lot on Chairback Mountain Road | approximate is fine (pa: 1)
+- Moosehead Junction Mountain Bike Trails | Greenville | Little Moose Mountain Trailhead parking, Route 6/15 (Pritham Avenue), Greenville, ME | the trailhead lot on Route 6/15, 2.1 miles west of downtown
+- Monson Appalachian Trail Visitor Center | Monson | 6 Tenney Hill Road, Monson, ME 04464 | the Monson Historical Society building at 6 Tenney Hill Road
+- Monson Arts Gallery | Monson | 8 Greenville Road, Monson, ME 04464 | the gallery at 8 Greenville Road
+- UMF Fitness and Recreation Center (indoor pool and track) | Farmington | 152 Quebec Street, Farmington, ME 04938 | Main entrance of the Fitness and Recreation Center on Quebec Street
+- Tree of Life Trail | Farmington | Medical Arts Building, Hospital Drive, off Routes 2 and 4, Farmington, ME 04938 | Lot beside the Medical Arts Building. Earlier research quotes Maine Trail Finder's point as 44.62466,-70.16714
+- Bass Park | Wilton | Bass Park, foot of Wilson Lake, downtown Wilton, ME 04294 | Gazebo and playground at the outlet end of Wilson Lake in downtown Wilton | approximate is fine (pa: 1)
+- Western Maine Play Museum | Wilton | 561 Main Street, Wilton, ME 04294 | Front entrance at 561 Main Street
+- Walton's Mill Park | Farmington | 206 Temple Road, West Farmington, ME 04938 | Park lot at 206 Temple Road (Route 43) on Temple Stream
+- Happy Snowman Alpaca Farm | Farmington | 253 Knowlton Corner Road, Farmington, ME 04938 | Farm store at 253 Knowlton Corner Road
+- Titcomb House Museum and Octagon House (Farmington Historical Society) | Farmington | 118 Academy Street, Farmington, ME 04938 (Titcomb House); 125 High Street (Octagon House) | Titcomb House, 118 Academy Street
+- Village View Park | Wilton | Village View Street, Dryden, Wilton, ME 04294 | Playground on Village View Street | approximate is fine (pa: 1)
+- Farmington Fair | Farmington | 292 High Street, Farmington, ME 04938 | Main gate of the fairgrounds, 292 High Street
+- Farmington Farmers' Market | Farmington | St. Joseph's Parish Hall, corner of Quebec and Middle Streets, Farmington, ME 04938 | Parish hall at Quebec and Middle Streets
+- Bald Mountain Trail (near Weld) | Perkins Township | Route 156, about 9 miles from Wilton, Perkins Township / Washington Township, ME | Roadside trailhead; Maine Trail Finder gives 44.647274, -70.348739
+- Doubling Point Lighthouse | Arrowsic | 140 Doubling Point Road, Arrowsic, ME 04530 | The visitor parking area or the light itself; the Friends' visiting page prints 43 52 57 N, 69 48 25 W for the lighthouse
+- Robert P. Tristram Coffin Wild Flower Reservation | Woolwich | Route 128 (River Road), Woolwich, ME 04579, just north of Chopps Cross Road | Small parking area on the west side of Route 128 immediately north of the blue sign for Chops Crossing (Chopps Cross Road)
+- Maine's First Ship and the Bath Freight Shed | Bath | 27 Commercial Street, Bath, ME 04530 | Bath Freight Shed, 27 Commercial Street (same building as the winter Bath Farmers' Market)
+- Whiskeag Trail | Bath | Bath Area Family YMCA, 303 Centre Street, Bath, ME 04530 (south end) | South trailhead by the Bath Area Family YMCA lot, or McMann Fields, 181 Congress Avenue; not Thorne Head or Sewall Woods, which have their own cards
+- Ecology Center at Cathance River Nature Preserve | Topsham | Cathance River Nature Preserve, Evergreen Circle, Topsham, ME 04086 | The center building, or the preserve lot on Evergreen Circle just past Junco Drive (shared with the live Cathance River Nature Preserve card)
+- Topsham Transfer Station Trails and Pump Track | Topsham | Townsend Way, off Foreside Road, Topsham, ME 04086 | Trailhead past the transfer station on Townsend Way, just before the pond; Trail Finder's own pin was noted in an earlier pass as 43.93597, -69.92132
+- Phippsburg Historical Society Museum | Phippsburg | Parker Head Road, Phippsburg Center, Phippsburg, ME 04562 (third building on the left from Route 209) | The 1859 Phippsburg Center schoolhouse, third building on the left on Parker Head Road from Route 209
+- Southard House Museum | Richmond | 75 Main Street, Richmond, ME 04357 | 75 Main Street, corner of Main and Hathorn Streets
+- Linwood E. Temple Waterfront Park | Bath | 61 Commercial Street, Bath, ME 04530 | 61 Commercial Street; an earlier pass noted the city page's pin as 43.91412, -69.81296
+- Stone Soup Gardens and Trails | Farmington | 482 Farmington Falls Road, Farmington, ME 04938 (LEAP's own page says 487) | Parking area at the gardens, at the end of the dirt road off Farmington Falls Road
+- Nina's Woods | Farmington | 162 Learning Lane, Farmington, ME 04938 | North trailhead by the red equipment barn at the Cascade Brook School parking lot
+- East Wilton Park | Wilton | Across the street from the East Wilton Post Office, East Wilton village, Wilton, ME | The playground across from the East Wilton Post Office | approximate is fine (pa: 1)
+- Mount Blue State Park: Ski and Snowshoe Trails | Weld | 299 Center Hill Road, Weld, ME 04285 | Center Hill parking area next to the Mount Blue State Park headquarters
+- Clifford Woods | Farmington | Near 264 Titcomb Hill Road, Farmington, ME 04938 | Clifford Woods parking area near 264 Titcomb Hill Road
+- Scott B. Paul Veterans' Memorial Park | Strong | Burbank Hill, Strong, ME 04983 (no street number on the town page) | The memorial park on Burbank Hill in Strong village | approximate is fine (pa: 1)
+- Haley Pond Skating Rink | Rangeley | Pond Street, Rangeley, ME 04970 | Haley Pond shore at Haley Pond Park, behind Rangeley Adventure Company on Pond Street
+- Hatchery Brook Preserve | Rangeley | Rangeley Manor Drive, Rangeley, ME 04970 | Trailhead lot on Rangeley Manor Drive; Maine Trail Finder gives 44.964329, -70.656957
+- Rangeley River Trail | Rangeley | Hatchery Road, Oquossoc (Rangeley), ME 04964 | Main lot on Hatchery Road, 0.2 mile north of the Oquossoc Grocery (trust gives 44.967829, -70.775952)
+- Bonney Point Trail | Rangeley | Bonney Point Road, Rangeley, ME 04970 | Parking area on Bonney Point Road; Maine Trail Finder gives 44.961712, -70.737953
+- Orgonon Trails | Rangeley | Dodge Pond Road, Rangeley, ME 04970 (museum: 19 Orgonon Circle) | Trailhead lot with kiosk on Dodge Pond Road
+- Piazza Rock (Appalachian Trail) | Sandy River plantation | Route 4 at the Appalachian Trail crossing, Sandy River Plantation, ME 04970 | Appalachian Trail lot on the west side of Route 4, 9 miles south of Rangeley (a visitor comment on Maine Trail Finder gives 44.88686, -70.54057)
+- Anti-Gravity Complex | Carrabassett Valley | 3207 Carrabassett Drive, Carrabassett Valley, ME 04947 | Anti-Gravity Complex building on Route 27
+- Riverside Park (Carrabassett Valley) | Carrabassett Valley | 1001 Carriage Road, Carrabassett Valley, ME 04947 | Riverside Park playground at 1001 Carriage Road
+- Samantha Wright Memorial Pool | Carrabassett Valley | 1001 Carriage Road, Carrabassett Valley, ME 04947 | Pool building at Riverside Park
+- Phillips Historical Society Museum | Phillips | 8 Pleasant Street, Phillips, ME 04966 | The museum house at 8 Pleasant Street
+- Kingfield Historical Society House | Kingfield | 45 High Street, Kingfield, ME 04947 | The society's house at 45 High Street
+- Rangeley Farmers' Market | Rangeley | Depot Street, Rangeley, ME 04970 (Thursdays); South Shore Drive, Rangeley (Tuesdays) | Depot Street lot off Main Street (the Thursday market)
+- Blanchard Park | Eustis | Blanchard Park, Stratton (Eustis), ME 04982 | Blanchard Park rink and tennis court, Stratton village; no street address found on an official page | approximate is fine (pa: 1)
+- The SugarBowl | Carrabassett Valley | 1242 Carrabassett Drive, Carrabassett Valley, ME 04947 | The building at 1242 Carrabassett Drive
+- Rangeley History Museum | Rangeley | 2472 Main Street, Rangeley, ME 04970 | The old bank building at 2472 Main Street
+- Quill Hill Overlook | Dallas plantation | Quill Hill road, off Route 16, Dallas Plantation, ME 04970 | The summit parking area; the trust gives 45.040909, -70.583939 (check whether that's the hilltop or the turn off Route 16) | approximate is fine (pa: 1)
+- West Mountain Falls | Carrabassett Valley | Road to the Sugarloaf Golf Club, Carrabassett Valley, ME 04947 | Trail entrance on the left just before the Sugarloaf Golf Club parking lot
+- Maine Huts & Trails: Stratton Brook Hut | Carrabassett Valley | Route 27/Stratton Brook Trailhead, Route 27, Carrabassett Valley, ME 04947 | Route 27/Stratton Brook Trailhead lot (its own page: mainehuts.org/trailhead/rt-27-stratton-brook-trailhead/)
+- Six Mile Lake | Marshfield | Marshfield town boat launch, Route 192, Marshfield, ME 04654 | The town boat launch on Six Mile Lake, off Route 192 | approximate is fine (pa: 1)
+- UMaine Machias Pool (Murdock Fitness & Aquatics Center) | Machias | 116 O'Brien Avenue, Machias, ME 04654 | The Reynolds Center / Murdock Fitness & Aquatics Center building on the UMaine Machias campus, not the campus centre point.

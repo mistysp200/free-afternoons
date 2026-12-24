@@ -1,5 +1,0 @@
-- pcia.finnlyconnect.com: robots.txt disallows automated reading (Piscataquis County Ice Arena's session calendar). Needs a person's look.
-- www.facebook.com/blackstreamdiscgolfllc: robots disallowed.
-- www.threeriverscommunity.me/brownvillehistorical/: robots.txt could not be read (site error, not a clear refusal).
-- www.maineopenfarmday.com: robots.txt could not be read (site error, not a clear refusal).
-- Not fetched because already on refused.txt: maine.gov (and its www1, www5, www11 copies), milomaine.org, umaine.edu, foxcroftacademy.org, visitmaine.com, mainememory.net, digitalmaine.com.
