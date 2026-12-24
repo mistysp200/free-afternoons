@@ -19,7 +19,7 @@ Four more looked covered but weren't: the only picks for Central Park Zoo, Circl
 - `food-side.patch`: a one-rule change to `index.html`, needed before the New York picks go live (next section).
 
 ## Apply the patch first
-The card measures in a straight line, so without it about 85 New Jersey cards would offer food across the Hudson or the harbor: a Harlem ice cream shop for Fort Lee, Coney Island for Sandy Hook. It already happened the other way round, with Hoboken pizza on the Manhattan cards. The patch keeps New York City (with Yonkers), Staten Island and everywhere else to their own side, for the food list and for the "Lunch at" line. No card that had food loses all of it. It is a behavior change, so by the owner's rule it goes to an Opus session. If it is not applied, leave out the New York City and Staten Island picks (the 14 in `lookup-ny.json` and the 5 cafes inside New York attractions).
+The card measures in a straight line, so without it about 85 New Jersey cards would offer food across the Hudson or the harbor: a Harlem ice cream shop for Fort Lee, Coney Island for Sandy Hook. It already happened the other way round, with Hoboken pizza on the Manhattan cards. The patch keeps New York City (with Yonkers), Staten Island and everywhere else to their own side, for the food list and for the "Lunch at" line. No card that had food loses all of it. It is a behavior change, so by the owner's rule it goes to an Opus session. If it is not applied, leave out the New York City and Staten Island picks (the 14 in `lookup-ny.json` and the 6 cafes inside New York attractions).
 
 ## Steps
 1. Read `CLAUDE.md`. `git pull`, then `node tools/agenda-backup.js`. Change `AGENDA.md` only by adding at the end or replacing exact text.
