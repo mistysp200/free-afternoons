@@ -1,0 +1,36 @@
+{
+"why":"Story Land was missed because nobody walked the kinds list for New Hampshire. This fails when a kind has no place, or a big name isn't listed, unless there is a written reason.",
+"kinds":{
+"amusement park":"amusement park|theme park|(family|christmas|storybook)[^.]{0,30} park with|roller coaster|thrill rides",
+"outdoor water park":"water ?park|water slides|splashtown|aquaboggan",
+"indoor water park":"indoor (water ?park|splash park)",
+"zoo or animal park":"\\bzoo\\b|wildlife (park|center)|animal park|bear show",
+"aquarium or touch tank":"aquarium|touch (tank|pool)|discovery tank",
+"scenic train or trolley":"scenic rail|railroad|railway|\\btrolley",
+"boat trip":"cruise|boat (tour|ride|trip)|ferry|steamship|schooner",
+"whale watch":"whale watch",
+"cave or gorge":"\\bcaves?\\b|\\bgorge\\b",
+"mini golf":"mini(ature)?[ -]?golf|adventure golf",
+"go-karts or fun park":"go-?karts?|fun ?park|family fun center",
+"trampoline park":"trampoline",
+"indoor play center":"indoor play|play (caf[eé]|center|space|cafe)|soft play",
+"bowling":"bowl(ing)?\\b|candlepin",
+"arcade":"arcade",
+"climbing gym":"climbing (gym|center|wall)|bouldering",
+"ropes or zipline":"zip ?lines?|ropes course|treetop|aerial (challenge|adventure)",
+"downhill ski hill":"ski (area|resort|hill|mountain)|skiing and (snowboarding|riding)|downhill",
+"snow tubing":"tubing",
+"roller or ice rink":"roller|ice (arena|rink)|public skat",
+"pool open to visitors":"\\bpool\\b",
+"pick-your-own farm":"pick[- ]your[- ]own",
+"corn maze":"corn maze",
+"drive-in movie":"drive-?in",
+"kids' museum or science center":"children'?s museum|science (center|museum)|discovery museum",
+"escape room":"escape"
+},
+"names":{
+"nh":["Story Land","Santa's Village","Canobie Lake Park","Water Country","Whale's Tale","Clark's Bears","Living Shores","Kahuna Laguna","Polar Caves","Lost River","Flume Gorge","Conway Scenic","Cog Railway","Auto Road","Mount Washington Cruises","Winnipesaukee","Funspot","Castle in the Clouds","Squam Lakes Natural Science","McAuliffe","SEE Science","Children's Museum of New Hampshire","Seacoast Science","Strawbery Banke","Whale Watch","Ice Castles","Chuckster's","Loon Mountain","Cannon Mountain","Gunstock","Cranmore","Bretton Woods","Attitash","Waterville Valley","Pats Peak","King Pine","McIntyre","Mount Sunapee"],
+"me":["Funtown Splashtown","Aquaboggan","Palace Playland","York's Wild Kingdom","Maine Wildlife Park","Children's Museum & Theatre","Maine Discovery Museum","Boothbay Railway Village","Coastal Maine Botanical","Seashore Trolley","Narrow Gauge","Maine State Aquarium","Whale Watch","Casco Bay Lines","Desert of Maine","Sunday River","Sugarloaf","Saddleback","Shawnee Peak|Pleasant Mountain","Lost Valley","Camden Snow Bowl","Sand Beach","Cadillac","Fort Knox","Portland Head Light","L.L.Bean|Discovery School","Owls Head Transportation","Wild Acadia","Lumberjack"]
+},
+"reasons":{"nh":{},"me":{"indoor water park":"none open to the public in Maine (checked Dec 23, 2026)"},"nj":{},"ab":{}}
+}

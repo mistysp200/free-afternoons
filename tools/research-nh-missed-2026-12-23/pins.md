@@ -1,0 +1,168 @@
+# Pins to look up
+
+Name | town | address | where to put it. Only Andres Institute of Art has a pin, from its own page.
+
+### 1-big-attractions.json
+
+- Story Land | Glen | 850 NH Route 16, Glen, NH 03838 | Main entrance on Route 16. The official page prints only a rough 'Lat 44.1 north, Long 71.1 west', too coarse to pin, so ll is null
+- Living Shores Aquarium | Glen | 850 Pinkham Notch Rd (Route 16), Glen, NH 03838 | Aquarium building, next door to Story Land
+- Clark's Bears | Lincoln | 110 Daniel Webster Highway (Route 3), Lincoln, NH 03251 | Main entrance on Route 3
+- Whale's Tale Waterpark | Lincoln | 481 Daniel Webster Highway (Route 3), Lincoln, NH 03251 | Main lot / entrance on Route 3
+- Mount Washington Auto Road | Gorham | Route 16, Pinkham Notch, Gorham, NH 03581 | Toll House at the base on Route 16, not the summit
+- Granite State Railway (formerly the Hobo Railroad) | Lincoln | 64 Railroad Street, Lincoln, NH 03251 | Lincoln depot, 64 Railroad Street
+- Ice Castles New Hampshire | North Woodstock | 24 Clark Farm Road, North Woodstock, NH 03262 | Entrance lot off Clark Farm Road
+- Pirate's Cove Adventure Golf, North Conway | North Conway | 2001 White Mountain Highway, North Conway, NH 03860 | Course lot on Route 16
+- Pirate's Cove Adventure Golf of Hobo Hills | Lincoln | 127 Main Street, Lincoln, NH 03251 | Course on Main Street (Route 112)
+- Alpine Adventures | Lincoln | 41 Main Street, Lincoln, NH 03251 | Headquarters lot on Main Street
+- Mount Washington Cruises | Laconia | Weirs Beach, Laconia, NH (official pages print only a PO box) | Weirs Beach dock and ticket office
+- Winnipesaukee Railway (Winnipesaukee Scenic Railroad) | Meredith | 154 Main Street, Meredith, NH 03253 (also boards at 211 Lakeside Avenue, Weirs Beach, NH 03247) | Meredith Station; the site gives map links, no street address
+- Pirate's Cove Adventure Golf, Weirs Beach | Meredith | 3253 US Route 3, Meredith, NH 03253 | course entrance on Route 3
+- Pirate's Cove Adventure Golf, Winnisquam | Winnisquam | 4 Daniel Webster Highway, Winnisquam, NH 03289 | course entrance
+- Weirs Drive-In Theater | Laconia | 76 Endicott Street North, Laconia, NH 03246 | box office entrance
+- Water Country | Portsmouth | 2300 Lafayette Road, Portsmouth, NH 03801 | main parking lot entrance on Lafayette Road
+- Granite State Whale Watch | Rye | 1870 Ocean Boulevard (Route 1A), Rye, NH 03870 | Rye Harbor state parking lot
+- Al Gauron Deep Sea Fishing and Whale Watching | Hampton | 1 Ocean Boulevard, Hampton, NH 03842 | the pier at 1 Ocean Boulevard; the company says to enter its name in GPS, not the street address
+- Isles of Shoals Steamship Company | Portsmouth | 315 Market Street, Portsmouth, NH 03801 | the dock and lot at 315 Market Street
+- Portsmouth Harbor Cruises | Portsmouth | 64 Ceres Street, Portsmouth, NH 03801 | the dock on Ceres Street next to the tugboats
+- Gundalow Company | Portsmouth | 60 Marcy Street, Portsmouth, NH 03801 | the dock at Prescott Park
+- Great Bay Discovery Center | Greenland | 89 Depot Road, Greenland, NH 03840 | main parking lot
+- Captain's Cove Adventure Golf | Hampton | 814 Lafayette Road, Hampton, NH 03842 | course entrance
+- Canobie Lake Park | Salem | 85 N. Policy Street, Salem, NH 03079 | Main entrance complex off North Policy Street
+- Chuckster's Family Fun Park | Chichester | Route 4, Chichester, NH | Park entrance on Route 4 (page gives no street number)
+- Chuckster's Mini Golf Hooksett | Hooksett | 53 Hackett Hill Road, Hooksett, NH 03106 | Entrance on Hackett Hill Road, off I-93 exit 11
+- Krazy Kids | Pembroke | 60 Sheep Davis Road, Pembroke, NH 03275 | Building entrance
+- SkyVenture and Surf's Up New Hampshire | Nashua | 100 Adventure Way, Nashua, NH 03060 | Building entrance
+- New Hampshire Fisher Cats at Delta Dental Stadium | Manchester | 75 S. Commercial Street, Manchester, NH | Ballpark main gate
+- Sunapee Cruises (MV Mount Sunapee II) | Sunapee | 1 Lake Avenue, Sunapee, NH 03782 | public docks at Sunapee Harbor
+- Ruggles Mine | Grafton | 286 Underhill Rd, Grafton, NH 03240 | parking area at the mine, top of Isinglass Mountain
+- Montshire Museum of Science | Norwich, VT | 1 Montshire Road, Norwich, VT 05055 | museum parking lot
+- VINS Nature Center | Quechee, VT | 149 Natures Way, Quechee, VT 05059 | main entrance parking lot
+- Cannon Mountain | Franconia | 260 Tramway Drive, Franconia, NH 03580 | Peabody base lodge lot (the main ski base); 260 Tramway Drive is the mailing/tramway address, so check the pin
+- Attitash Mountain Resort | Bartlett | 775 Route 302, Bartlett, NH 03812 | free lot across Route 302 from the Attitash base lodge
+- Wildcat Mountain | Gorham | 542 NH-16, Gorham, NH 03581 | main lot in front of the base lodge, Route 16 in Pinkham Notch
+- Waterville Valley Resort | Waterville Valley | Waterville Valley, NH 03215 | ski area lots 1-9 (not the village lots); no street address on the pages read
+- King Pine Ski Area | Madison | 1251 Eaton Road, Route 153, Madison, NH 03849 | ski area main lot off Route 153
+- Pats Peak Ski Area | Henniker | 686 Flanders Road, Henniker, NH 03242 | main lot at 686 Flanders Road
+- Crotched Mountain Ski and Ride | Bennington | 615 Francestown Road, Bennington, NH 03442 | lot by the base lodge at 615 Francestown Road
+- Ragged Mountain Resort | Danbury | 620 Ragged Mountain Rd, Danbury, NH 03230 | lot by the Meetinghouse Lodge (white four-story lodge with the green roof)
+- Tenney Mountain Resort | Plymouth | 151 Tenney Mountain Rd, Plymouth, NH 03264 | main lodge lot at 151 Tenney Mountain Rd
+- Kahuna Laguna Indoor Water Park | North Conway | 2251 White Mountain Hwy, North Conway, NH 03860 | Water park entrance, 2251 White Mountain Highway (the Red Jacket Mountain View property)
+- Great Wolf Lodge New England Water Park | Fitchburg, MA | 150 Great Wolf Drive, Fitchburg, MA 01420 | Lodge main entrance and lot
+- Water Park of New England | Danvers, MA | 50 Ferncroft Rd, Danvers, MA 01923 | Water park entrance beside the DoubleTree hotel
+- Jay Peak Pump House Indoor Waterpark | Jay, VT | 830 Jay Peak Road, Jay, VT 05859 | Pump House entrance
+- Loon Mountain Resort | Lincoln | 60 Loon Mountain Rd, Lincoln, NH 03251 | main lot by the Octagon Lodge at 60 Loon Mountain Rd
+- Gunstock Mountain Resort | Gilford | 719 Cherry Valley Road, Gilford, NH 03249 | main lodge lot at the end of the resort access road; Nordic Center is on the right along that road
+- Mount Sunapee Resort | Newbury | 1398 Route 103, Newbury, NH 03255 | Main Lot 1 by the base lodge. The resort's own Getting Here page links Apple Maps at 43.330627,-72.080413
+- Remix Skate and Event Center | Manchester | 725 Huse Road, Manchester, NH 03103 | building entrance at 725 Huse Road
+- Upper Valley Aquatic Center Splash Park | White River Junction, VT | 100 Arboretum Ln, White River Junction, VT 05001 | Main entrance and lot
+- Bretton Woods Ski Area | Carroll | 99 Ski Area Rd, Bretton Woods, NH 03575 | ski area base lodge lot at 99 Ski Area Rd (Nordic Center is separate: 210 Mount Washington Hotel Rd)
+- Cranmore Mountain Resort | North Conway | 239 Skimobile Road, North Conway, NH 03860 | main base lot at 239 Skimobile Road, North Conway
+- Sky Zone Manchester | Manchester | 365 Lincoln St, Manchester, NH 03103 | Building entrance
+- Altitude Trampoline Park Merrimack | Merrimack | 360 Daniel Webster Highway, Merrimack, NH 03054 | Building entrance
+- Altitude Trampoline Park Concord | Concord | 270 Loudon Road, Concord, NH 03301 | Building entrance
+
+### 2-more-places.json
+
+- Saco Canoe Rental Company River Tubing | Conway | 558 White Mountain Highway, Conway, NH 03818 | Office and check-in on Route 16
+- Laconia Rail Bikes | Laconia | Laconia Station, 15 Veterans Square, Laconia, NH 03246 | Laconia Station
+- Moulton Farm | Meredith | 18 Quarry Road, Meredith, NH 03253 | farm stand entrance
+- Beans & Greens Farm | Gilford | 245 Intervale Road, Gilford, NH | farm stand entrance
+- Highland Mountain Bike Park | Northfield | 75 Ski Hill Drive, Northfield, NH | main lot
+- Millie B Boat Ride | Wolfeboro | Wolfeboro Town Docks, Cate Park, Wolfeboro, NH 03894 | Wolfeboro Town Docks by Cate Park
+- Squam Lake Cruises | Holderness | 23 Science Center Road, Holderness, NH 03245 | Lake Cruise Headquarters across Route 113 from the Science Center lots
+- Stone Mountain Farm | Belmont | 522 Laconia Road, Belmont, NH 03220 | farm entrance
+- Pop Whalen Ice and Arts Center | Wolfeboro | Wolfeboro, NH (street address not on the page read) | arena entrance; take the address from the town site
+- Blue Ocean Discovery Center | Hampton | 180 Ocean Boulevard, Hampton, NH 03842 | building entrance on Ocean Boulevard
+- Peirce Island Outdoor Pool | Portsmouth | 99 Peirce Island Road, Portsmouth, NH 03801 | pool entrance
+- Dover Indoor Pool | Dover | 9 Henry Law Avenue, Dover, NH 03820 | pool entrance on Henry Law Avenue
+- Jenny Thompson Outdoor Pool | Dover | 140 Portland Avenue, Dover, NH 03820 | pool entrance next to the Dover Ice Arena
+- Bowl-O-Rama Family Fun Center | Portsmouth | 599 Lafayette Road, Portsmouth, NH 03801 | main lot
+- Coppal House Farm | Lee | 118 North River Road (Route 155), Lee, NH 03861 | farm stand parking
+- Prescott Park Arts Festival | Portsmouth | Prescott Park, Marcy Street, Portsmouth, NH 03801 | Prescott Park stage
+- Rochester Opera House | Rochester | 31 Wakefield Street, Rochester, NH 03867 | City Hall, Wakefield Street
+- Butternut Farm | Farmington | 195 Meaderboro Road, Farmington, NH 03835 | farm entrance
+- Lakeside Lanes | Manchester | 2171 Candia Road, Manchester, NH 03109 | Building entrance
+- Andres Institute of Art | Brookline | 106 Route 13, Brookline, NH 03033 | Coordinates 42.727320, -71.669065 come from the OpenStreetMap link on the official visit page; pin should be the lot at 106 Route 13
+- New Hampshire State House and Visitor Center | Concord | 107 North Main Street, Concord, NH 03301 | State House main entrance
+- Nashua Silver Knights at Holman Stadium | Nashua | 67 Amherst Street, Nashua, NH 03064 | Holman Stadium gate
+- Joppa Hill Educational Farm | Bedford | 174 Joppa Hill Road, Bedford, NH 03110 | Small lot beside the barnyard
+- Beech Hill Farm and Ice Cream Barn | Hopkinton | 107 Beech Hill Road, Hopkinton, NH | Farm entrance
+- J & F Farms | Derry | 124 Chester Road, Derry, NH 03038 | Farm entrance
+- Billings Farm & Museum | Woodstock, VT | 69 Old River Road, Woodstock, VT 05091 | main lot next to the Visitor Center
+- Riverview Farm | Plainfield | 141 River Road, Plainfield, NH 03781 | farm parking by the barn store
+- Alyson's Orchard | Walpole | 57 Alyson's Lane, Walpole, NH 03608 | farm store parking
+- Muster Field Farm Museum | Sutton | Harvey Road, North Sutton, NH 03260 | farm entrance on Harvey Road
+- Claremont Savings Bank Community Center | Claremont | 152 South Street, Claremont, NH 03743 | community center main entrance
+- Swanzey Covered Bridges | Swanzey | West Swanzey Bridge: Main Street, east of Route 10, West Swanzey | West Swanzey (Thompson) Bridge, the walkable one; the other two are on Westport Village Road and Sawyer's Crossing Road
+- Cornish-Windsor Covered Bridge | Cornish | Connecticut River crossing between Cornish, NH and Windsor, VT | New Hampshire end of the bridge
+- Mt. Eustis Ski Hill | Littleton | 188 Mt. Eustis Road, Littleton, NH 03561 | base of the rope tow at 188 Mt. Eustis Road
+- The Vets (Veterans Memorial Recreation Area) | Franklin | 266 Flaghole Road, Franklin, NH 03235 | ski hill lot at 266 Flaghole Road
+- Campton Mountain Ski Area | Campton | 24 Parker Rd, Campton, NH 03223 | ski hill lot at 24 Parker Rd
+- Mt. Washington Valley Ski Touring and Snowshoe Center | Conway | 279 Route 16/302, Intervale, NH 03845 | Touring Center building, 279 Route 16/302, Intervale
+- Nansen Ski Club Trails | Milan | 427 Milan Hill Rd, Milan, NH 03588 | trail lot and kiosk at Milan Hill State Park, 427 Milan Hill Rd
+- Little Hearts Playroom | Amherst | 141 Route 101A, Unit L1-1, Amherst, NH 03031 | Unit entrance behind Shooter's Outpost
+- Merrimack Ten Pin Center | Merrimack | 698 Daniel Webster Highway, Merrimack, NH 03054 | Building entrance
+- Block Party Social | Hooksett | 51 Zapora Drive, Hooksett, NH 03106 | Building entrance
+- Village Play Cafe | Manchester | 589 2nd Street, Manchester, NH 03102 | Building entrance
+- Chuck E. Cheese Manchester | Manchester | 1525 South Willow Street, Manchester, NH 03103 | Building entrance
+- Escape Room Concord | Concord | 240 Airport Road, Concord, NH 03301 | Building entrance
+- Washburn's Windy Hill Orchard | Greenville | 66 Mason Road, Greenville, NH 03048 | Orchard entrance and farm stand
+- Sunnycrest Farm | Londonderry | 59 High Range Road, Londonderry, NH | Farm market on High Range Road; the animals are across the street
+- Lull Farm | Hollis | 65 Broad Street (Route 130), Hollis, NH 03049 | Farm market on Broad Street
+- Apple Hill Farm | Concord | 580 Mountain Road (Route 132), Concord, NH 03301 | Farm store on Mountain Road
+- Trombly Gardens | Milford | 150 North River Road, Milford, NH 03055 | Farm stand on North River Road
+- The Pierce Manse | Concord | 14 Horseshoe Pond Lane, Concord, NH | House entrance on Horseshoe Pond Lane
+- Keyes Memorial Park and Pool | Milford | 45 Elm Street, Milford, NH 03055 | Pool building and playground off Elm Street
+- Lyons Memorial Park | Pelham | 6 Village Green, Pelham, NH 03076 | Park behind the town offices and police station
+- McLeod Bros. Orchards | Milford | 735 North River Road, Milford, NH | Farm stand on North River Road
+- Miles Smith Farm | Loudon | 55 Whitehouse Road, Loudon, NH 03307 | Farm entrance on Whitehouse Road
+- Old Sandown Depot Museum | Sandown | 6 Depot Road, Sandown, NH | The depot, beside the rail trail
+- Hanson Park Playgrounds | Bow | Albin Road, Bow, NH 03304 | Playgrounds beside the ball fields on Albin Road
+- Salt Pump Climbing Portsmouth | Portsmouth | 199 Constitution Avenue, Portsmouth, NH 03801 | building entrance at 199 Constitution Avenue
+- Daniel R. Healy Memorial Pool | Exeter | 10 Hampton Road, Exeter, NH 03833 | pool entrance in the Recreation Park at 10 Hampton Road
+- Aqua Land Splash Pad | Newmarket | 1 Terrace Drive, Newmarket, NH 03857 | splash pad beside the Newmarket Community Center
+- Stratham Hill Park | Stratham | 270 Portsmouth Avenue, Stratham, NH 03885 | main entrance lot at 270 Portsmouth Avenue
+- Stevens Park | Stratham | 68 Bunker Hill Avenue, Stratham, NH 03885 | park entrance at 68 Bunker Hill Avenue
+- Bow Lake Swimming Areas | Strafford | Bow Lake dam, Bow Lake Village, Strafford, NH | public swimming areas on each side of the Bow Lake dam (the town gives no street number)
+- Warner House | Portsmouth | 150 Daniel Street, Portsmouth, NH 03801 | front door at 150 Daniel Street
+- Black Heritage Trail of New Hampshire | Portsmouth | 222 Court Street, Portsmouth, NH 03801 | visitor center at 222 Court Street
+- Berrybogg Farm | Strafford | 650 Province Road, Strafford, NH 03884 | farm parking lot, across from Fire Lane #4
+- McKenzie's Farm | Milton | 71 Northeast Pond Road, Milton, NH 03851 | farm entrance at 71 Northeast Pond Road
+- Riverside Park | Raymond | End of Sundeen Parkway, off Langford Road, Raymond, NH 03077 | park entrance at the end of Sundeen Parkway
+- Jackson's Landing | Durham | 10 Old Piscataqua Road, Durham, NH 03824 | parking area at 10 Old Piscataqua Road
+- Portsmouth Escape Room | Portsmouth | 95 Brewery Lane, #13, Portsmouth, NH 03801 | entrance at 95 Brewery Lane, unit 13
+- Weathervane Theatre | Whitefield | 389 Lancaster Road, Whitefield, NH 03598 | theatre entrance and lot
+- Griffin Beach | Franklin | 346 Webster Avenue, Franklin, NH 03235 | beach parking lot
+- Lagace Beach | Franklin | 187 Webster Lake Road, Franklin, NH 03235 | beach parking lot
+- Odell Park | Franklin | 125 Memorial Street, Franklin, NH 03235 | playground
+- Franklin Skate Park at River's Edge Park | Franklin | 82 East Bow Street, Franklin, NH 03235 | skate park
+- L. W. Packard Ballfield and Ice Rink | Ashland | L. W. Packard Ballfield, Ashland, NH 03217 | playground and rink just below the Booster Club
+- Waukewan Beach | Meredith | Waukewan Town Beach, Lake Waukewan, Meredith, NH 03253 | beach lot on Lake Waukewan; town page gives no street number
+- Railroad Square Park and Alton Bay Bandstand | Alton | 58 Mount Major Highway (Route 11), Alton Bay, NH 03810 | waterfront beside the Alton Bay Community Center
+- Liberty Tree Park | Alton | 65 and 67 Frank C. Gilman Highway (Route 140), Alton, NH 03809 | park behind the Central Fire Station
+- B&M Railroad Park | Alton | 13 Depot Street, Alton, NH 03809 | park behind Town Hall
+- Kraine Meadow Park | Moultonborough | Playground Drive, Moultonborough, NH 03254 | park lot by the upper pavilion
+- Heritage Park Railroad Museum and Freight House | Wakefield | 1 Chapel Street, Union, NH 03887 | museum in Union village
+- Gorham Historical Society and Railroad Museum | Gorham | 25 Railroad Street, Gorham, NH 03581 | 1907 depot
+- Fadden's General Store and Maple Sugarhouse | Woodstock | 109 Main Street, North Woodstock, NH 03262 | store entrance
+- Babe Smith Memorial Ice Rink | Lancaster | Babe Smith Memorial Park, Lancaster, NH 03584 | rink at Babe Smith Memorial Park; the town gives no street address, so find the park on OSM first
+- Keene Family YMCA | Keene | 200 Summit Road, Keene, NH 03431 | main entrance and lot at 200 Summit Road
+- CCBA Witherell Recreation Center | Lebanon | 1 Taylor Street, Lebanon, NH 03766 | main entrance at 1 Taylor Street
+- Ice House Museum (William F. Kidder) | New London | 91 Pleasant Street, New London, NH 03257 | museum buildings at 91 Pleasant Street
+- New London Historical Society Village | New London | 179 Little Lake Sunapee Road, New London, NH 03257 | village entrance at 179 Little Lake Sunapee Road
+- Monadnock Speedway | Winchester | Winchester, NH 03470 (street address not on the page read) | main gate; find in OSM by name
+- Andy's Summer Playhouse | Wilton | 582 Isaac Frye Highway, Wilton, NH 03086 | theater at 582 Isaac Frye Highway
+- Lebanon Opera House | Lebanon | 51 North Park Street, Lebanon, NH 03766 | front entrance at 51 North Park Street
+- Ware's Grove Beach | Spofford | 11 Wares Grove Beach, Route 9A, Spofford, NH 03462 | beach on Spofford Lake off Route 9A
+- Williams Field Playground | Canaan | 1206 US Route 4, Canaan, NH 03741 | playground at Williams Field, 1206 US Route 4
+- Arrowhead Recreation Area | Claremont | 18 Robert Easter Way, Claremont, NH 03743 | lodge/lift lot at 18 Robert Easter Way
+
+### 3-maine.json
+
+- Bar Harbor Whale Watch Company | Bar Harbor | 1 West Street, Bar Harbor, ME 04609 | Ticket office and pier at 1 West Street
+- First Chance Whale Watch | Kennebunk | 2 Harbor Lane (Route 9), Kennebunk, ME 04043 | Docks and ticket office at 2 Harbor Lane
+- Odyssey Whale Watch and Seal Watch | Portland | 170 Commercial St, Portland, ME 04101 | Ticket office at 170 Commercial Street
+- Portland Discovery Trolley Tours and Lighthouse Cruises | Portland | 170 Commercial St, Portland, ME 04101 | Ticket office at 170 Commercial Street
+- Great Maine Lumberjack Show | Trenton | 127 Bar Harbor Rd, Trenton, ME | Show grounds at 127 Bar Harbor Road
+- Bold Coast Charter: Puffin Tours to Machias Seal Island | Cutler | Cutler Harbor, Cutler, ME | Boarding spot at Cutler Harbor; see the company's map page
+- Cadillac Mountain Summit (Acadia National Park) | Bar Harbor | Cadillac Summit Road, Acadia National Park, Bar Harbor, ME | Main summit lot
