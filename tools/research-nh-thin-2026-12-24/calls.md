@@ -17,6 +17,37 @@
 - Seasons (5-10) on trails, parks and playgrounds are inferred unless a note says otherwise.
 - Dates for the Lancaster Fair belong with events; the fairgrounds has nothing for families the rest of the year.
 
+## Events, Coos and Sullivan: calls made (Dec 24, 2026)
+- All 17 earlier events re-read on their own pages. Changed: Lancaster Fair now sits on the new Lancaster Fair record; the three after-school art classes now carry every 2027 session through early April, not just January; the art sled rally lost its prize names (the page now says prizes are still being decided) and gained the 12:15 start.
+- Homeschool Group, Plainfield: the blurb says "September 2025 to June 2026", but the library's calendar has it every Tuesday through December 2027. Kept.
+- First Night, Claremont (already on the site): the parks home page now gives 6 pm and a $1 button, at the community center and Arrowhead. Worth adding to the card before December 31.
+- Newport Winter Carnival: dates official (February 9 to 14, 2027), no schedule yet. Listed as all-day on the Newport Recreation card, and the price line says so.
+- Guided Snowshoe Tour, Great Glen: every Saturday at 1 with no season dates on the page. Stopped at March 6; depends on snow and booking.
+- Elementary Wrestling, Lancaster: held at the regional high school in Whitefield, filed under Colonel Town Recreation since that's who runs it. Ages 6 to 10 only. Martin Luther King Jr. Day taken out; winter vacation week is not (see held list).
+- Gather & Grow Playgroup: the chamber's calendar has a page for each date, so all six Fridays through March 19 are listed.
+- French's Ledges snowshoe walk: the sign-up page shows two advance prices for the story walk ($5 and $10), so both are given. RunSignup is the organizers' own page; nothing else exists.
+- Richards Free Library: the site already had its little-kid events for January; the teen and kid-and-teen ones were missing, so they're added. The weekly teen crafts are one card, not four.
+- Whitefield guitar-building workshop December 28: sign-up closed December 12, so left off.
+- Santa's Village New Year's Eve party (December 31, 4 to 9): sold out on the park's page, so left off.
+- Muster in the Mountains: 2027 dates are official; hours are not out, so it's an all-day entry.
+- Bretton Woods hotel holiday week (family movies, bingo, New Year's fireworks at 10 pm): dates and times are posted, but no page says day visitors may come, and the New Year's buffet is for guests and club members only. Held, not listed.
+- NH's free fishing day should be Saturday, January 16, 2027 (third Saturday in January), a statewide day with no host in these counties. Not listed.
+- Left out on purpose: tribute concerts at both opera houses, Wildcat and Great Glen adult races and demo days, cribbage, yoga, the $25 5K in Claremont on February 14, and the Bretton Woods family fun week page, which is last year's (its December 26 is a Friday).
+
+## Events south: edge-case calls (Dec 24, 2026)
+- Four hosts aren't on the site and need a card or a stand-in: The Colonial Theatre (95 Main Street, Keene), Paul Creative Arts Center (UNH, Durham), Hamel Recreation Center (UNH, 5 Edgewood Road, Durham), and the sled dog derby start (corner of Old North Main Street and Route 106, Laconia). Downtown Keene is a fifth, for the ice festival. All are marked _new_host.
+- Peter Panto: day-by-day times come from the regional tourism calendar, since the Playhouse page gives only the run. Split into morning, afternoon and evening records because each record holds one start time.
+- The public radio community calendar was used only where the organizer wrote the listing (Stonewall Farm workshops, Barrington trips) and its own page doesn't show the date.
+- Ingalls Memorial Library, Rindge: the page has twelve standing monthly programs and only two were on the site, so all the kids' ones were added through March 31. The page is undated.
+- Toddler Playgroup replaces Family Story Time on six dates; the listed story time should skip January 11 and 13, February 8 and 10, March 8 and 10.
+- Gilmanton library: only the posted December dates were used, not carried into January.
+- Winter Carnival at Gunstock kept as three days though Friday is only the box racer display.
+- Sweets on Snow kept, but it's thin: free donuts for people already skiing.
+- Granite Gorge lessons sit on the card named for its tubing; one record at the 4pm start, other slots in the text.
+- Prescott Farm maple tours: weekday and Saturday split because the hours differ.
+- Dover weekday skate lists every weekday through January 29 as dates, from the city's monthly sheets.
+- Comedy nights, tribute bands, murder mystery and paint nights skipped as grown-up.
+
 ## Edge-case calls (kinds)
 - Fairs are written as place cards with `ty` market, `_kind` fair, `sched`, the month of the 2027 fair, and `h` null. Only fairs whose own site shows 2027 dates. Prices are 2026's where 2027 prices aren't up, and `ct` says so.
 - Seacoast Eat Local's Stratham page heads its dates "2025-2026 season", but every date listed is a Saturday only in 2026-27 and matches its 2026-2027 listing, so used as 2027.

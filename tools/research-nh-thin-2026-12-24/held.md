@@ -1,6 +1,22 @@
 # Held, ruled out and walked, area by area
 
-Nothing here goes on the site as it stands.
+Nothing here goes on the site as it stands. The first list has full facts in `held-with-facts.json`.
+
+## Written up, then held on the second reading
+
+- Swasey Park, Meredith (Belknap): One line on a town page: wooded trails, benches, water views. No address, trail length or parking, so it can't be pinned well.
+- Jones Farm Conservation Area, Gilmanton (Belknap): No page gives a trailhead, road or parking, and the land is still a working farm with only 98 of 121 acres open. Hold unless the town's 2026 map (a picture, no readable text) shows where to park.
+- Tilton Island Park, Tilton (Belknap): The footbridge onto the island closed in 2021 and was craned out for repair in August 2025, due back by fall 2026. Nothing found says it's back. Hold until Tilton or Northfield says it reopened.
+- Schoolhouse Park, Rindge (Cheshire): Matches, but the page gives one line: a 0.3-mile trail to a brook.
+- Swanzey Historical Museum, West Swanzey (Cheshire): Real, but the page names no exhibits, no price and no kids' angle. Page's hours table adds Mondays 1 to 4; founded in 1987, 'entirely by volunteers' not stated. Bath flag added under the staffed museum rule.
+- Cohos Historical Society Depot Museum, North Stratford (Coos): The Railroad Room is part of Stratford Public Library, already on the site; the historical society's own museum, elsewhere in town, is closed for renovations. Add to the library card instead: small railroad museum and a working O-scale model railroad, open library hours (https://stratfordnh.gov/about/).
+- Randolph Community Forest and Pond of Safety, Randolph (Coos): A drive down a forest road to a fishing pond, with no marked family walk or facilities described; the Randolph walks already carded are better picks
+- Mechanic Street Covered Bridge, Lancaster (Coos): A 94-foot bridge with live traffic and nothing else there; works better as a line on the Lancaster Farmers' Market card
+- Dry River Campground, Harts Location (Carroll): Part of Crawford Notch State Park, already listed, with nothing just for kids
+- Milne Nature Sanctuary, Durham (Strafford): Real and open, but 1.5 acres with benches and no trail. Garden is known only from the gift terms, so it moved to the fact.
+- Scoutland, Rollinsford (Strafford): Hold. Only source is a past registered walk (July 30, 2026). No official page gives a trailhead, parking or says it's open for walk-ins; the road name isn't on the page either. A town or SELT property page would settle it.
+- Broad Street Park, Claremont (Sullivan): Every fact matches, but it's a 3/4-acre green with monuments; the winter light display is the only real family reason to go.
+- Prentiss Covered Bridge, Langdon (Sullivan): Facts match, but the only official source is a 1973 form that already said beams and planks needed repair; nothing newer shows it's safe to walk. Suggest folding it into the Cold River Covered Bridge card.
 
 ## Cheshire County: held, ruled out, and walked with nothing found (Dec 24, 2026)
 
@@ -43,6 +59,85 @@ Nothing here goes on the site as it stands.
 - Mascot Pond, Gorham: no official page of its own (state site refuses). Libby Memorial Pool, Gorham: only a newspaper piece; nothing on the town site.
 - Upper Falls of the Ammonoosuc and Bretton Arboretum: managers' sites refuse (fs.usda.gov, nhdfl.dncr.nh.gov, omnihotels.com).
 - Whitefield: Burns Pond and Mirror Lake have boat access listings only, no town beach page.
+
+## Events, Coos and Sullivan: held, walked, and when to look again (Dec 24, 2026)
+
+## Held, with what would settle it
+- Bretton Woods holiday week, https://www.brettonwoods.com/events/christmas/ and https://www.brettonwoods.com/events/new-years/ : family movies December 26 to 30 (6 to 8 pm), bingo Tuesday December 29 (4 to 6), New Year's Eve family bingo (3 to 5) and fireworks at 10 pm. No page says whether people not staying at the hotel can come. One call to the resort settles it. February vacation week is still last year's page; look again in late January.
+- Newport Winter Carnival day-by-day schedule, https://www.newportrec.com/ : dates are in (February 9 to 14, 2027); the schedule up is 2026's. Look again January 20 to 31 for the parade, egg hunt and ski day.
+- Newport Recreation holiday gym hours for kids, https://www.newportrec.com/index.php?n=after_school_holiday_gym_hours : a picture only. Someone with a browser can read it now; it may cover December 26 to January 3.
+- NH Maple Weekend, March 20 and 21, 2027, https://nhmapleproducers.com : statewide dates are official, but no Coos or Sullivan sugarhouse names its hours yet. Look again March 1.
+- Elementary Wrestling, Lancaster: runs "any Monday that school is in session", so take out the Monday of winter vacation once the school calendar is confirmed.
+- Medallion Opera House, Gorham, https://www.medallionoperahouse.org : one grown-up concert January 9; the rest have no dates. Look again in March.
+- Weathervane Theatre, Whitefield, https://weathervanenh.org/season/ : children's shows and Windsock Camp still show 2026 dates. Look again in April.
+- Cornish Fair, https://cornishfair.org : "2027 Schedule Coming Soon". Look again in April.
+- Muster in the Mountains hours, https://mt-washington.com/muster-in-the-mountains : page is from 2023. Look again in July.
+- 24 Hours of Great Glen, July 31 to August 1, 2027, https://greatglentrails.com/24-hours/ : mentions kids' events, no times. Look again in June.
+- Peeps Diorama Contest, Library Arts Center, https://libraryartscenter.org/peeps/ : lovely for families, still 2026's dates (it was late March). Look again February 15. Free drop-in art days there also show 2026 dates.
+- Washington ice fishing derby: only 2024 and 2026 pages turned up. Look again late January.
+- Eastman Spike Hike & Soup, Grantham, Tuesdays January 5 to February 16, https://eastmannh.org/ski : no times, cost, or word on whether it's for families or open to nonresidents.
+- Grantham Recreation, https://granthamnh.gov/recreation : after school ski and ride is open for sign-up and "Wintertime Scrambles" and an egg hunt are named, with no dates. Look again mid January and mid March.
+
+## Pictures or script-only calendars someone with a browser could read
+- Berlin Public Library: January 2027 newsletter https://www.berlinnh.gov/DocumentCenter/View/4187/2027-Jan-NL and spring programs https://www.berlinnh.gov/DocumentCenter/View/4188/BL-Spring-2027 . Best one to chase: both are posted and new.
+- Silsby Free Library, Charlestown, https://www.silsbyfpl.org/events-1 : Friday Fun Day and Tween Time are flyer pictures.
+- Shedd Free Library, Washington, https://www.sheddfreelibrary.org/ : monthly calendar is a picture.
+- Claremont community calendar, https://communitycalendar.claremontnh.com/ClaremontNH/calendar , and the Charlestown and Grantham town calendars: entries load by script.
+- Gorham Parks and Recreation: its calendar is a Google Drive folder, not opened.
+
+- Richards Free Library, Newport: February calendar not up yet. Look again January 25 for February, the best library calendar in the county that no scanner reads.
+- Whitefield Public Library: newsletter is still December's. Look again January 2.
+
+## Walked, nothing dated for families
+- Libraries: Fiske (Claremont), Stowell (Cornish), Meriden (cribbage and grown-up talks), Libbie Cass (Springfield), Colebrook, Bremer Pond (Pittsburg), Errol, Northumberland (Groveton), Gorham (feed already scanned).
+- Also re-read, nothing for kids: Dalton, Randolph, Miner (Lempster, now at https://www.lempsterlibrary.org), Unity, Acworth Silsby, Dummer-Milan. Dalton, Dummer and Unity town calendars load by script.
+- Newport schools' first news page and the town calendar: board meetings only.
+- Abbott, Dunbar, Weeks, Hurzeler and Claremont recreation are read by the weekly scanner, so not redone.
+- Tillotson Center, Colebrook: yoga, fly tying, puzzles and history talks. The history talk January 15 says all ages, but it isn't a kids' event.
+- Town of Carroll (Twin Mountain): cribbage and paint and sip only. Berlin Recreation: last summer's programs. Berlin city calendar: meetings only.
+- Pittsburg Ridge Runners, Pittsburg: club suppers only. Pittsburg's March parade of lights has no 2027 date; look again in February.
+- Winter carnivals in Berlin, Lancaster, Colebrook and Pittsburg, and kids' ice fishing derbies and sled dog races in either county: no official 2027 page came up.
+- Arrowhead, Claremont: home page has no winter dates yet; opens when there's snow and volunteers.
+- First Day Hikes: Milan Hill is the only one in the two counties and is already on the site. Sign-up is required ahead, and it still showed open.
+- The Fort at No. 4, Saint-Gaudens, Newport Opera House, Wildcat: nothing for kids posted for winter.
+- UNH Extension: only the February 6 4-H day is in either county.
+
+## Events south: held, and walked with nothing found (Dec 24, 2026)
+## Look again, with a date
+- Peter Panto prices, Meredith: ticket site would not load. Call the box office, 603-279-0333. Show ends January 3.
+- MLK Day Community Celebration (free, family-friendly song program, 5-6pm), Park Theatre, 19 Main Street, Jaffrey: the listing says Tuesday, January 19, 2027 but the holiday is Monday, January 18. Settle the day with the organizers or the theater by January 8. The Park Theatre isn't on the site yet and would make a good card. https://www.nhpr.org/community-calendar/event/mlk-day-community-celebration-love-in-action-a-celebration-in-song-06-12-2026-09-44-26
+- Swanzey Snow Fest: ran in 2026 (sponsor logos on the town page), no 2027 date yet. https://swanzeynh.myrec.com/info/activities/default.aspx . Look again January 5.
+- Gilmanton Year-Round Library: January story time, Saturday Storybook Lady and LEGO & Build Club dates. https://www.gyrla.org/childrens-home.html . Look again January 2.
+- Gordon-Nash Library, New Hampton: January newsletter not posted; closed until January 2. Look again January 5.
+- Prescott Farm, Laconia: calendar shows one month at a time; January family programs beyond the ones listed. https://prescottfarm.org/calendar/ . Look again January 1.
+- Alton Bay Winter Carnival: no 2027 date (usually the Sunday in mid-February). Look again January 15. https://alton.nh.gov/category/recreation-post/
+- Rochester Winter Festival on the Common (January or February in past years): the city's site refuses. Needs another official source.
+- Laconia sled dog derby: start times are in a schedule download not yet readable. https://www.lrsdc.org/spectators . Look again February 1.
+- Kids' Ice Fishing Clinic, Meredith (free, by Hesky Park): page still shows 2025. Expect Saturday, February 13. https://icefishingnh.com/kids-ice-fishing-clinic/ . Look again January 25.
+- The Wind in the Willows, Winnipesaukee Playhouse, April 2-4, 2027, kids' cast: no times yet; tickets go on sale January 19. Look again then. Same for The Musical Adventures of Flat Stanley, October 16, 2027.
+- Treasure Island, Powerhouse Theatre, February vacation, free at area libraries: only Laconia (25th) and Meredith (26th) are known, both already listed. https://www.powerhousenh.org/showstickets . Look again February 1 for more stops. Also Prescott Farm Play Festival May 29-30 (free) and The Wonderful Oz September 11-12, and Mary Poppins August 6-8 at the Colonial, Laconia: dates but no times.
+- Keene Lions Club Winter Musical, February 12-14 ($35-$40, Colonial Theatre): title is secret until January 4. List it then if it suits kids. https://www.thecolonial.org/event/lionsclubwintermusical
+- Paul Taylor Dance Company, Colonial Theatre, Keene, March 19: tagged family, but no time read and grown-up in tone.
+- ELMM Community Center, Winchester: Nerf Night January 29, Baby Rave March 12, Cake Social April 25. Dates posted, times only in pictures. Call 603-239-4316. https://www.elmmcenter.org/events.html
+- Shamrock Shenanigans at Gunstock (kids hunt green shamrocks on the trails): page says both March 17 and March 18. Look again March 1.
+- Safety Sundays with ski patrol, Gunstock, Sundays in January: no times.
+- NH Maple Weekend is March 20-21, 2027 (nhmapleproducers.com). The list of open sugarhouses isn't up; look again March 1. Stonewall Farm's sap gathering contest usually falls then, nothing posted.
+- New Hampshire Farm Museum, Milton: nothing dated after December 5. Look again February 1 (winter carnival and maple).
+- Granite State Fair, Rochester, and Belknap County 4-H Fair, Belmont: no 2027 dates. Look again April.
+- Keene Recreation: January and February program sheet not up; events list ends in December. https://keenenh.gov/parks-trails-recreation/events/ . Look again January 4.
+- Meredith Parks and Recreation: winter newsletter not posted (last winter had a first-Friday climbing wall and a daddy daughter dance). https://www.meredithnh.gov/292/Brochures-Newsletters . Look again January 5.
+- Dover Float Nights at the Indoor Pool: sheet is still 2026. Look again January 10. February public skate sheet by February 1.
+- Barrington youth basketball sessions and martial arts: league sign-ups, left out. Wee Flip January session is full or closed.
+- 4-H Animal Science Bonanza, January 9 in Langdon: sign-up closed December 18.
+- Mt. Caesar Union Library, Swanzey: monthly Friday movie and family game night; 2027 dates not up. Youth Book Club is monthly on a Wednesday, week not said.
+- Milton Free Public Library: calendar empty until January.
+- Alton: Tinkergarten and basketball already listed; the free trial class is January 15.
+## Walked, nothing for families from December 26
+- Towns: Barnstead, Belmont, Tilton (Pines gives no dates), Sanbornton, Center Harbor, Farmington (after school care only), New Durham, Strafford (arts council page is minutes), Somersworth, Rollinsford town, Lee, Madbury, Chesterfield, Hinsdale (sends people to Facebook), Winchester outside ELMM, Rindge recreation, Troy, Marlborough, Harrisville, Dublin, Westmoreland, Fitzwilliam, Stoddard.
+- Hosts: Belknap Mill (adult events), Colonial Theatre Laconia (comedy and tribute acts), Granite Gorge events page (stale), Rochester Opera House camps page (2025), Monadnock Conservancy (fall walks), Distant Hill (only the January 10 program), Historical Society of Cheshire County (past), Stonewall Farm's own events page (its workshops are on the radio calendar), MoCo Arts site (old copy), Redfern (nothing for kids), Keene State (ball games only), 4-H county pages, Children's Museum of New Hampshire vacation week (regular programs).
+- Harris Center snowshoe hikes: adult pace, or full. Its two family programs in Hancock and the homeschool series are already listed under Hillsborough or in the feed; Winter Wild Night, March 5, 5:30-6:30pm, Hancock, is new and could go on that card.
+- Squam Lakes Natural Science Center Wild Winter Walks (Holderness, Sundays, ages 7 and up, $18): Grafton county, read by the feed.
+- No New Year's Eve fireworks or First Night found in these three counties on an official page.
 
 ## Strafford County: held or ruled out, Dec 24 (places)
 - Mendums Pond Recreation Area (UNH), Barrington, https://campusrec.unh.edu/facilities/mendums-pond : closed for the rest of 2026 for low water, no lifeguard, public use and prices not on the page. Recheck in June 2027.

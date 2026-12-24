@@ -14,6 +14,23 @@
 - www.randolphmountainclub.org/trailsinfo/recommendedhikes.html, 2026-12-24: client error (old page). Not a refusal; the club's PDF at randolphmountainclub.org opened fine.
 - No new site refused. The shared WebFetch hourly budget ran out at 16:59, 17:08 and 18:02 UTC on 2026-12-24.
 
+## Events, Coos and Sullivan: refusals (Dec 24, 2026)
+- No new site refused.
+- Not opened because they're already on the refused list: sunapeenh.gov (Sunapee recreation), canva.com (the Shedd Free Library's full schedule is a Canva link), locable.com (Claremont chamber calendar), visitnh.gov, omnihotels.com.
+- Our own shared page-reading limit (400 an hour across all helpers) ran out twice between 21:20 and 23:00 UTC.
+- Pages that errored, not refusals: berlinnh.gov DocumentCenter files 4187 (January newsletter) and 4188 (spring library programs), server error on several tries; brettonwoods.com/events/ (old address, use /experiences/events/).
+- townofcolebrook.org is Colebrook, Connecticut. Don't use it for our Colebrook.
+
+## Events south: refusals and blocks (Dec 24, 2026)
+- winnipesaukeeplayhouse.ludus.com, Dec 24: ticket site returned a client error, nothing read. No price for Peter Panto because of it.
+- barringtonnh.myrec.com, Dec 24: program pages hit the fetch service's own cap several times (not a refusal by the town).
+- ticketsignup.io (Stonewall Farm tickets), Dec 24: page loads by script, no events readable.
+- Known refusers left alone, not fetched: rochesternh.gov (and its news subdomain), somersworthnh.gov, walpolenh.us, woodmanmuseum.org, miltonnh-us.com.
+- keene.finnlyconnect.com (Keene ice schedule), Dec 24: robots rules bar it. No Keene skating dates.
+- oscarfoss.org story time page, Dec 24: its robots file could not be read, twice. Home page opened fine; no dates there.
+- www.visitnh.gov, Dec 24: one address was requested by mistake (it is on the refused list). The fetch service stopped it before the site answered; nothing read, not tried again.
+- WebFetch hourly limit reached three times; waited each time.
+
 ## Refusals and failures (kinds)
 - www.bcfairnh.org (Belknap County 4-H Fair), 2026-12-24: robots_disallowed, nothing retrieved. Stopped.
 - WebFetch shared budget (400 an hour for all helpers) ran out repeatedly from 16:59 UTC on 2026-12-24.
