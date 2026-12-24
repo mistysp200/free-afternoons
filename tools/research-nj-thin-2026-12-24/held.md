@@ -24,16 +24,19 @@
 - **Kunkel Park; Dorsett Park; Pulsch Park traffic garden** (Middletown): All three are in design for new playground or traffic garden work. Look again once built. https://www.middletownnj.org/934/Park-Improvements
 - **Union Beach waterfront** (Union Beach): Borough beach page has only a parking permit link: no swimming, hours or playground facts, and parks are not described. https://www.unionbeachnj.gov/ubnj/How%20Do%20I%3F/Beach%20Information/
 - **Fiorendo Sigismondi Community Center** (Cliffwood Beach): Programs and rentals only. https://aberdeennj.org/273
-- **Monmouth Museum, Dunellen site** (Dunellen): Outside this batch (Middlesex). 266 North Avenue, Dunellen 08812, Thursday to Sunday 10 to 4, has its own WonderWing. Good find for the Middlesex batch. https://www.monmouthmuseum.org/admission
+- **Monmouth Museum, Dunellen site** (Dunellen): STRONG LEAD for Middlesex, ready to write up: admission and all programs are free "until further notice", opened May 2, 2026. 266 North Avenue, Dunellen 08812, Thursday to Sunday 10 to 4 (one line on its page says Tuesday to Sunday). Free weekend workshops and weekday story time. https://www.monmouthmuseum.org/dunellen
 - **Strauss Mansion Museum** (Atlantic Highlands): LEAD, not checked (budget). No official page came up in search.
 - **Bell Works** (Holmdel): Not checked (budget). Mostly shops, food and offices; only a dated family event would belong.
 - **Atlantic Highlands harbor and borough parks** (Atlantic Highlands): LEAD, not checked (budget). No borough page came up in search.
 - **Matawan borough parks** (Matawan): LEAD, not checked (budget). Borough site is matawanborough.com. https://www.matawanborough.com/
 - **Leonardo beach** (Leonardo): LEAD, not checked (budget). No official page came up in search.
+- **Cedar Street Park and Benjamin Terry Park** (Keyport): Second reader: dropped. Two ordinary neighborhood parks, each only a line in the borough's list (playgrounds, courts, ballfield). Beach Park and Main Street Park cover Keyport better. https://www.keyportonline.com/parks
+- **James Sidoti Skatepark** (Keansburg): Second reader: dropped. The borough's page gives only the name and St. John's Place: no hours, size, rules or features. https://keansburgnj.gov/residents/park-recreation/
+- **Freedom Park** (Hazlet): Second reader: dropped. The township page only says it opened the park at 8th Street and Brown Avenue in 2023, with no features named; the playground was a guess. https://www.hazlettwp.org/501/Parks-Playgrounds
+- **Keyport Historical Society Museum** (Keyport): Second reader: dropped for now. Open two hours a week, Sundays 1 to 3 pm, April to October, so closed until spring, and its site gives no admission price. Ask or look again in April. https://keyporthistoricalsociety.com/visit
 
 ### Hudson
 
-- **Harrison Public Library** (Harrison): Real public library at 415 Harrison Ave (973-483-2366), ready to list once hours are read. The town's Hours page and the hours news item both hit the fetch service's limit twice (the site did not refuse). Not a judgment on the place. Read these first: townofharrison.com/316/Hours and townofharrison.com/CivicAlerts.aspx?AID=928. Search titles show the hours have changed more than once. https://townofharrison.com/316/Hours
 - **Union City Public Library, Main Library** (Union City): Closed for construction, every day, no reopening date given. 1905 Carnegie building at 324 43rd Street. List when it reopens. https://uclibrary.org/contact-us/
 - **North Bergen Public Library, 81st Street Library** (North Bergen): The library's own page says CURRENTLY CLOSED (510 81st Street). https://nbpl.org/
 - **Jersey City Free Public Library, Creative Arts Center** (Jersey City): For ages 12 and up, Mondays 10 to 4 only (242 10th Street). https://jclibrary.org/about/branch-hours-locations/
@@ -41,14 +44,15 @@
 - **Jersey City Free Public Library, Learning Center at PGML** (Jersey City): Classes office inside the Main Library, which is listed. https://jclibrary.org/branch/priscilla-gardner-main-library-departments/
 - **Jersey City Free Public Library Bookmobile** (Jersey City): Not a fixed place. Runs Monday to Friday on two routes; worth an event or a line on the Main Library later. https://jclibrary.org/bookmobile/
 - **East Newark library** (East Newark): No library of its own turned up in two searches or on the BCCLS member list. Borough site not read. https://www.boroughofeastnewark.com/contactus
+- **Hoboken Public Library, Main Library** (Hoboken): Closed for works since November 4, 2026. The library expects to reopen the upper floors February 1, 2027. List it then with the new hours (500 Park Avenue; Open Play in the 3rd floor Story Time Room; renovated kids and teens floor). https://www.hobokenlibrary.org/
+- **Hoboken Public Library, Learning Center at HHA** (Hoboken): Open Mon-Sat 10-5 at 401 Harrison Street, but no official page read shows anything for kids; only adult computer use. https://hobokenlibrary.org/location-hours/
 - **Leonard Gordon Park** (Jersey City): City page gives address (Manhattan Avenue and Kennedy Boulevard) and hours (8am-10pm) but names no playground or any other draw. https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=136
-- **Secaucus Ice Rink** (Secaucus): Open this season (town page has Thanksgiving 2026 public skates) but regular times, prices and resident rules were not read: the fetch service, not the site, was at its limit for secaucus.recdesk.com. Good lead: retry this page. https://secaucus.recdesk.com/Community/Facility/Detail?facilityId=7
+- **Secaucus Ice Rink** (Secaucus): Second try: the town booking page (facilityId=7) now opens but gives only the address (150 Plaza Center) and a default 8am-5pm, no skating times, prices or resident rules. The town ice rink page hit the fetch service limit six times (the site did not refuse). Newest hours sheet a search shows is for 2023-24, too old. Read secaucusnj.gov/resident/calendar/secaucus-ice-rink next. https://secaucusnj.gov/resident/calendar/secaucus-ice-rink
 - **Secaucus Swim Club** (Secaucus): Non-residents only as guests of a resident ($20 a day, 2 per resident). https://secaucusnj.gov/government/news/1427-secaucus-swim-club-2026
 - **16th Street Pool** (Bayonne): Bayonne residents only (city notice, June 2021). https://www.bayonnenj.org/News/View/8862/important-information-regarding-entry-into-the-16th-street-pool
 - **West New York Swim Club** (West New York): Town page names it (6600 Anthony M. Defino Way) with no hours, prices or who may enter. https://www.westnewyorknj.org/departments/parks-and-public-property/
 - **Kids Empire North Bergen** (North Bergen): Chain announced the opening May 26, 2026, but no page read gives the address or local hours and price. General page: children $17.90-$24.90 by location, 2 adults free per child, socks required. Good lead: find the park page. https://www.kidsempire.com/blog/events/kids-empire-announces-grand-opening-of-new-indoor-playground-location-in-north-bergen-nj
 - **Funlot** (Bayonne): No official site found, a map directory title says closed, county tourism page gives no prices. https://www.visithudson.org/?p=20512
-- **Kearny Museum** (Kearny): County page gives address (318 Kearny Avenue) and collection but no hours or admission; no museum or town page found. https://www.visithudson.org/?p=10760
 - **Afro-American Historical and Cultural Society Museum** (Jersey City): County page gives address (1841 Kennedy Boulevard, second floor of the Greenville library) but no hours or admission. https://www.visithudson.org/?p=10676
 - **Mercer Park** (Jersey City and Bayonne): County page would not open; the FAQ says only that it is the one county park with public grills. https://www.hcnj.us/parks/mercer-park/
 - **Stephen R. Gregg Park** (Bayonne): County page would not open; no other official page with details found. https://www.hcnj.us/parks/stephen-r-gregg-park/

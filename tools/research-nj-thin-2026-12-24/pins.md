@@ -7,20 +7,20 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Big Brook Park | Marlboro | 80 Boundary Road, Marlboro, NJ 07746 (Activity Center and fossil hunting lot); main entrance 521 Route 520 | Boundary Road parking lot, the access for fossil hunting
 - Deep Cut Gardens | Middletown | 152 Red Hill Road, Middletown, NJ 07748 | garden entrance by the Horticultural Center
 - Hartshorne Woods Park | Highlands | 1402 Portland Road, Highlands, NJ 07732 (Rocky Point entrance) | Rocky Point entrance on Portland Road
-- Historic Longstreet Farm | Holmdel | 44 Longstreet Road, Holmdel, NJ 07733 | farm visitor center inside Holmdel Park | 40.369229, -74.185519 from https://www.monmouthcountyparks.com/page.aspx?ID=2530
-- Holmdel Park | Holmdel | 44 Longstreet Road, Holmdel, NJ 07733 | main park entrance on Longstreet Road | 40.3692, -74.1855 from https://www.monmouthcountyparks.com/page.aspx?ID=2526
+- Historic Longstreet Farm | Holmdel | 44 Longstreet Road, Holmdel, NJ 07733 | farm entrance and visitor center inside Holmdel Park (use the embedded county point for the farm, not for the park) | 40.369229, -74.185519 from https://www.monmouthcountyparks.com/page.aspx?ID=2530
+- Holmdel Park | Holmdel | 44 Longstreet Road, Holmdel, NJ 07733 | main parking area off the main entrance on Longstreet Road, by Pond View. Not the point embedded on the county page: that one is used for Longstreet Farm (approximate is fine)
 - Huber Woods Park and Environmental Center | Middletown | 25 Brown's Dock Road, Locust (Middletown Township), NJ 07760 | Environmental Center
 - Matawan-Aberdeen Public Library | Matawan | 165 Main Street, Matawan, NJ 07747 | library building
 - Monmouth Museum | Middletown | 765 Newman Springs Road, Lincroft, NJ 07738 (Brookdale Community College, Building 10) | museum building by Parking Lot 1 on the Brookdale campus
 - Mount Mitchill Scenic Overlook | Atlantic Highlands | 460 Ocean Boulevard, Atlantic Highlands, NJ 07716 | overlook parking area
-- Poricy Park Nature Center and Fossil Beds | Middletown | 345 Oak Hill Road, Red Bank, NJ 07701 (in Middletown) | Nature Center; the Fossil Beds have their own lot on Middletown-Lincroft Road
+- Poricy Park Nature Center and Fossil Beds | Middletown | 345 Oak Hill Road, Middletown, NJ 07748 (GPS: 345 Oak Hill Road, Red Bank) | Nature Center; the Fossil Beds have their own lot on Middletown-Lincroft Road
 - Snug Harbor Recreation Complex and Beach | Highlands | 22 Snug Harbor Avenue, Highlands, NJ 07732 | community center at 22 Snug Harbor Avenue
 - Twin Lights State Historic Site | Highlands | 2 Lighthouse Road, Highlands, NJ 07732 | lighthouse and museum building
 - Veterans Memorial Park and Splash Pad | Cliffwood Beach | Ocean Boulevard and Lakeshore Drive, Cliffwood Beach, NJ 07735 | park at Ocean Boulevard and Lakeshore Drive (approximate is fine)
 - Atlantic Highlands Branch, Monmouth County Library | Atlantic Highlands | 100 First Avenue, Atlantic Highlands, NJ 07716 | library at 100 First Avenue
 - Croydon Hall Park | Middletown | 900 Leonardville Road, Port Monmouth, NJ 07758 | playground at Croydon Hall (approximate is fine)
 - Freneau Woods Park | Aberdeen | 360 Monastery Lane, Aberdeen Township, NJ 07747 | parking area next to the Visitor Center
-- Keansburg Beach and Pavilion Playground | Keansburg | 1 Beachway, Keansburg, NJ 07734 (corner of Main Street and Beachway) | beach pavilion at Main Street and Beachway
+- Keansburg Beach and Pavilion Playground | Keansburg | Beachway and Main Street, Keansburg, NJ 07734 | beach pavilion at Main Street and Beachway
 - Keyport Beach Park | Keyport | Bayfront at First Street, Keyport, NJ 07735 | park at the foot of First Street (approximate is fine)
 - Keyport Waterfront Park and Fishing Pier | Keyport | Bayfront, by American Legion Drive, Keyport, NJ 07735 | fishing pier by American Legion Drive (approximate is fine)
 - Marie Cottrell Main Street Park | Keyport | Main Street, Keyport, NJ 07735 | park on Main Street (approximate is fine)
@@ -30,11 +30,7 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Tindall Park | Middletown | Tindall Road, Middletown, NJ 07748 | park entrance on Tindall Road (approximate is fine)
 - Union Beach Memorial Library | Union Beach | 810 Union Avenue, Union Beach, NJ 07735 | library building
 - Veterans Park, Hazlet | Hazlet | 1776 Union Avenue, Hazlet, NJ 07730 | park beside the Cullen Center and town hall
-- Cedar Street Park and Benjamin Terry Park | Keyport | Bayfront at Cedar Street, Keyport, NJ 07735 | parks at the bay end of Cedar Street (approximate is fine)
-- Freedom Park | Hazlet | 8th Street and Brown Avenue, Hazlet, NJ 07730 | corner of 8th Street and Brown Avenue (approximate is fine)
-- James Sidoti Skatepark | Keansburg | St. John's Place, Keansburg, NJ 07734 | skatepark by the St. John's playing fields (approximate is fine)
 - Keansburg Waterfront Public Library | Keansburg | 55 Shore Boulevard, Keansburg, NJ 07734 | library building
-- Keyport Historical Society Museum | Keyport | 34 Main Street, Keyport, NJ 07735 | museum building at 34 Main Street
 
 ### Hudson
 
@@ -62,11 +58,11 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Church Square Park | Hoboken | 400 Garden Street, Hoboken, NJ 07030 | Playground, Garden Street side
 - Columbus Park | Hoboken | 10th Street & Clinton Street, Hoboken, NJ 07030 | Clinton Street side, between 9th and 10th (approximate is fine)
 - Donnelly Park | West New York | 54th to 60th Streets, John F. Kennedy Boulevard East, West New York, NJ | Playgrounds (approximate is fine)
-- G. Thomas DiDomenico Park | Bayonne | G. Thomas DiDomenico Park, West 16th Street, Bayonne, NJ 07002 | Playground / parking area by the 16th Street pool (approximate is fine)
-- Guttenberg Resource Center (North Bergen Public Library) | Guttenberg | 7002 Boulevard East, Unit 115, Guttenberg, NJ 07093 | building at 7002 Boulevard East (Unit 115)
+- G. Thomas DiDomenico Park | Bayonne | G. Thomas DiDomenico Park, 16th Street, Bayonne, NJ 07002 | Playground / parking area by the 16th Street pool (approximate is fine)
+- Guttenberg Resource Center (North Bergen Public Library) | Guttenberg | 7002 Boulevard East, Unit 115, Guttenberg, NJ 07093 | Galaxy Towers Mall, 7002 Boulevard East
 - Hamilton Park | Jersey City | 25 West Hamilton Place, Jersey City, NJ 07302 | Playground, West Hamilton Place side (approximate is fine)
+- Harrison Public Library | Harrison | 415 Harrison Ave, Harrison, NJ 07029 | building entrance
 - Hoboken Public Library, Grand Street Branch | Hoboken | 124 Grand Street, Second Floor, Hoboken, NJ 07030 | Multi-Service Center entrance
-- Hoboken Public Library, Main Library | Hoboken | 500 Park Avenue, Hoboken, NJ 07030 | building entrance
 - Jersey City Free Public Library, Communipaw Branch | Jersey City | 295 Johnston Ave, Jersey City, NJ 07304 | building entrance
 - Jersey City Free Public Library, Five Corners Branch | Jersey City | 678 Newark Ave, Jersey City, NJ 07306 | building entrance
 - Jersey City Free Public Library, Heights Branch | Jersey City | 14 Zabriskie St, Jersey City, NJ 07307 | building entrance
@@ -80,10 +76,10 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Richard A. Rutkowski Park | Bayonne | Richard A. Rutkowski Park, Bayonne, NJ 07002 | Parking area / walkway start (approximate is fine)
 - Richard Korpi Ice Rink | Bayonne | Bayonne High School, 28th Street and Avenue A, Bayonne, NJ 07002 | Rink at Bayonne High School
 - Secaucus Public Library, Katherine Steffens Annex | Secaucus | 1007 Riverside Station Blvd, Secaucus, NJ 07094 | storefront entrance
-- Hoboken Public Library, Learning Center at HHA | Hoboken | 401 Harrison Street, Hoboken, NJ 07030 | building entrance
 - Jersey City Free Public Library, Lafayette Branch | Jersey City | 307 Pacific Ave, Jersey City, NJ 07304 | building entrance
 - Jersey City Free Public Library, Marion Branch | Jersey City | 1017 West Side Ave, Jersey City, NJ 07306 | building entrance
 - Jersey City Free Public Library, West Bergen Branch | Jersey City | 546 West Side Ave, Jersey City, NJ 07304 | building entrance
+- Kearny Museum | Kearny | 318 Kearny Avenue, Kearny, NJ 07032 | Kearny Public Library entrance
 - Kearny Public Library, Branch Library | Kearny | 759 Kearny Avenue, Kearny, NJ 07032 | building entrance
 - Patricia McEldowney Park Skate Park | West New York | 61st to 62nd Streets, John F. Kennedy Boulevard East, West New York, NJ | Skate park (approximate is fine)
 - Van Vorst Park | Jersey City | 257-287 Montgomery Street, Jersey City, NJ 07302 | Playground
