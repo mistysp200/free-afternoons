@@ -86,31 +86,93 @@ Name | town | address | where to put it | pin printed on an official page, if an
 
 ### Union
 
+- A. Paul Mallery Model Railroad Center | Union | 295 Jefferson Avenue, Union, NJ 07083 | club building behind the Home Depot
+- Clark Public Library | Clark | 303 Westfield Avenue, Clark, NJ 07066 | library building
+- Fanwood Memorial Library | Fanwood | 5 Forest Road, Fanwood, NJ 07023 | library building
 - Kenilworth Public Library | Kenilworth | 548 Boulevard, Kenilworth, NJ 07033 | library building
+- Kids Empire Linden | Linden | 860 West Edgar Road, Linden, NJ 07036 | storefront
+- Mabie Playground | Summit | 30 Summit Avenue, Summit, NJ 07901 | playground
 - Miller-Cory House Museum | Westfield | 614 Mountain Avenue, Westfield, NJ 07090 | museum entrance
+- Plainfield Public Library | Plainfield | 800 Park Avenue, Plainfield, NJ 07060 | library building
 - Roselle Park Veterans Memorial Library | Roselle Park | 404 Chestnut Street, Roselle Park, NJ 07204 | library building
+- Small Town Play Cafe | Westfield | 278 North Avenue East, Westfield, NJ 07090 | storefront
 - Springfield Free Public Library | Springfield | 66 Mountain Avenue, Springfield, NJ 07081 | library building
+- Tamaques Park | Westfield | Lamberts Mill Road, Westfield, NJ 07090 | main entrance on Lamberts Mill Road (approximate is fine)
+- Tatlock Playground | Summit | 89 Butler Parkway, Summit, NJ 07901 | playground beside the Tatlock athletic complex (approximate is fine)
+- The Westfield Rink | Westfield | 650 Fourth Avenue, Westfield, NJ 07090 | rink at Gumbert Park
+- Union County Performing Arts Center | Rahway | 1601 Irving Street, Rahway, NJ 07065 | Main Stage entrance on Irving Street
 - Union Public Library | Union | 1980 Morris Avenue, Union, NJ 07083 | library building
+- Veterans Memorial Waterfront Park | Elizabeth | 115 Front Street, Elizabeth, NJ 07206 | gate at Front Street and Elizabeth Avenue (approximate is fine)
+- Walter E. Ulrich Memorial Pool | Rahway | Rahway River Park, St. Georges Avenue, Rahway, NJ 07065 | pool building in Rahway River Park
+- Warinanco Park | Roselle | 2499 East St. Georges Avenue, Roselle, NJ 07203 | boathouse and lake area (approximate is fine)
 - Westfield Memorial Library | Westfield | 550 East Broad Street, Westfield, NJ 07090 | library building
+- Wheeler Park and Spray Park | Linden | 248 West Stimpson Avenue, Linden, NJ 07036 | spray park entrance on West Stimpson Avenue
 - William Miller Sperry Observatory | Cranford | 1033 Springfield Avenue, Cranford, NJ 07016 | observatory on the Union College campus, not the main campus building
 - Berkeley Heights Public Library | Berkeley Heights | 29 Park Avenue, Berkeley Heights, NJ 07922 | library building
 - Crane-Phillips House Museum | Cranford | 124 North Union Avenue, Cranford, NJ | museum
 - Drake House Museum | Plainfield | 602 West Front Street, Plainfield, NJ 07060 | museum; parking entrance is at the traffic light
 - Elizabeth Public Library | Elizabeth | 11 South Broad Street, Elizabeth, NJ 07202 | library building
-- Fanwood Memorial Library | Fanwood | 5 Forest Road, Fanwood, NJ 07023 | library building
 - Hillside Public Library | Hillside | 1409 Liberty Avenue, Hillside, NJ 07205 | library building
+- Jefferson Park | Elizabeth | 441-487 Jefferson Avenue, Elizabeth, NJ | playground on Jefferson Avenue (approximate is fine)
 - Linden Free Public Library | Linden | 31 East Henry Street, Linden, NJ 07036 | library building
+- Lions Park | New Providence | 23 Constance Road, New Providence, NJ 07974 | playground (approximate is fine)
 - Merchants & Drovers Tavern Museum | Rahway | 1632 St. Georges Avenue, Rahway, NJ 07065 | tavern at St. Georges and Westfield Avenues; lot behind
+- Mindowaskin Park | Westfield | East Broad Street, Westfield, NJ 07090 | park entrance on East Broad Street (approximate is fine)
 - Mountainside Public Library | Mountainside | 1 Constitution Plaza, Mountainside, NJ 07092 | library building
-- New Providence Memorial Library | New Providence | 377 Elkwood Avenue, New Providence, NJ 07974 | library building
-- Osborn Cannonball House Museum | Scotch Plains | 1840 Front Street, Scotch Plains, NJ | museum on Front Street; parking is behind the Municipal Building around the corner
-- Plainfield Public Library | Plainfield | 800 Park Avenue, Plainfield, NJ 07060 | library building
+- O'Brien Playground | Elizabeth | 201-299 Christine Street, Elizabeth, NJ | playground gate on Christine Street (approximate is fine)
+- Oak Ridge Park | Clark | 136 Oak Ridge Road, Clark, NJ 07066 | main park entrance on Oak Ridge Road (approximate is fine)
+- Osborn Cannonball House Museum | Scotch Plains | 1840 East Front Street, Scotch Plains, NJ 07076 | museum on Front Street; parking is behind the Municipal Building around the corner
 - Rahway Public Library | Rahway | 2 City Hall Plaza, Rahway, NJ 07065 | library building
+- Reverend Dr. Denison D. Harrield Jr. Playground | Summit | 100 Morris Avenue, Summit, NJ 07901 | playground downhill from the Community Center, near the end of Morris Court (approximate is fine)
 - Roselle Free Public Library | Roselle | 104 West 4th Avenue, Roselle, NJ 07203 | library building
 - Scotch Plains Public Library | Scotch Plains | 1927 Bartle Avenue, Scotch Plains, NJ 07076 | library building
-- Woodruff House and Eaton Store Museum | Hillside | 111 Conant Street, Hillside, NJ | house
-- Elizabeth Public Library: Elizabethport Branch | Elizabeth | 102-110 3rd Street, Elizabeth, NJ | library building
-- Elizabeth Public Library: Elmora Branch | Elizabeth | 740 West Grand Street, Elizabeth, NJ | library building
-- Elizabeth Public Library: LaCorte Branch | Elizabeth | 418-424 Palmer Street, Elizabeth, NJ | library building
+- Veterans Park and Harmony Park | New Providence | 100 South Street, New Providence, NJ 07974 | Harmony Park musical instruments (approximate is fine)
+- Woodruff House and Eaton Store Museum | Hillside | 111 Conant Street, Hillside, NJ 07205 | house
+- Elizabeth Public Library: Elizabethport Branch | Elizabeth | 102-110 3rd Street, Elizabeth, NJ 07206 | library building
+- Elizabeth Public Library: Elmora Branch | Elizabeth | 740 West Grand Street, Elizabeth, NJ 07202 | library building
+- Elizabeth Public Library: LaCorte Branch | Elizabeth | 418-424 Palmer Street, Elizabeth, NJ 07202 | library building
 - Garwood Free Public Library | Garwood | 411 Third Avenue, Garwood, NJ 07027 | library building
+- Kellogg Park | Elizabeth | 1145 Fanny Street, Elizabeth, NJ | park at Fanny Street and Madison Avenue (approximate is fine)
+- Oakwood Park | New Providence | 1 Park Place, New Providence, NJ 07974 | playground (approximate is fine)
 - Union Public Library: Vauxhall Branch | Union | 123 Hilton Avenue, Vauxhall, NJ 07088 | library building
+
+### Middlesex
+
+- Buccleuch Park | New Brunswick | 321 Easton Avenue, New Brunswick, NJ 08901 | park entrance by the playground; confirm between the Easton Avenue and College Avenue sides (approximate is fine)
+- Crystal Springs Family Waterpark | East Brunswick | 380 Dunhams Corner Road, East Brunswick, NJ 08816 | entrance and parking lot
+- East Brunswick Ice Arena | East Brunswick | 1 Arena Drive, East Brunswick, NJ 08816 | arena building
+- Great Oak Park and Butterfly Park | East Brunswick | 260 Rues Lane, East Brunswick, NJ 08816 | parking lot off Rues Lane (approximate is fine)
+- Metuchen Public Library | Metuchen | 480 Middlesex Avenue, Metuchen, NJ 08840 | library building
+- Monmouth Museum, Dunellen | Dunellen | 266 North Avenue, Dunellen, NJ 08812 | building
+- New Brunswick Free Public Library | New Brunswick | 60 Livingston Avenue, New Brunswick, NJ 08901 | library building
+- Old Bridge John Piccolo Ice Arena | Old Bridge | 1 Old Bridge Plaza, Old Bridge, NJ 08857 | ice arena building in the municipal complex
+- Old Bridge Public Library, Central Branch | Old Bridge | One Old Bridge Plaza, Old Bridge, NJ 08857 | library building
+- Papaianni Park and Splash Park | Edison | 100 Municipal Boulevard, Edison, NJ 08817 | splash park by the lake, next to the municipal complex (approximate is fine)
+- Recreation Park | New Brunswick | 7 Pine Street, New Brunswick, NJ 08901 | parking lot off Pine Street (approximate is fine)
+- State Theatre New Jersey | New Brunswick | 15 Livingston Avenue, New Brunswick, NJ 08901 | theater entrance on Livingston Avenue
+- Woodbridge Community Center Ice and Roller Rinks | Woodbridge | 600 Main Street, Woodbridge, NJ 07095 | community center building
+- Babbage Park | North Brunswick | Laurel Place, North Brunswick, NJ 08902 | parking lot off Laurel Place (approximate is fine)
+- Barron Arts Center | Woodbridge | 582 Rahway Avenue, Woodbridge, NJ 07095 | building entrance
+- Bicentennial Park | East Brunswick | 180 Hardenburg Lane, East Brunswick, NJ 08816 | main parking lot off Hardenburg Lane (approximate is fine)
+- Carteret Public Library | Carteret | 100 Cooke Avenue, Carteret, NJ 07008 | library building
+- Carteret Waterfront Park | Carteret | Carteret waterfront, Carteret, NJ 07008 | fishing pier and municipal marina on the Arthur Kill (approximate is fine)
+- East Brunswick Public Library | East Brunswick | 2 Jean Walling Civic Center Drive, East Brunswick, NJ 08816 | library building
+- Elmer B. Boyd Park | New Brunswick | Route 18 North and Paul Robeson Boulevard, New Brunswick, NJ 08901 | riverfront park between Route 18 North and the Raritan River (approximate is fine)
+- Heavenly Farms | East Brunswick | 440 Dunhams Corner Road, East Brunswick, NJ 08816 | main parking lot off Dunhams Corner Road (approximate is fine)
+- Henry Inman Branch Library | Colonia | 607 Inman Avenue, Colonia, NJ 07067 | library building
+- Highland Park Native Plant Sanctuary | Highland Park | 50 River Road, Highland Park, NJ 08904 | sanctuary entrance on River Road (approximate is fine)
+- Highland Park Public Library | Highland Park | 31 North 5th Avenue, Highland Park, NJ 08904 | library building
+- Iselin Branch Library | Iselin | 1081 Green Street, Iselin, NJ 08830 | library building
+- Kids Empire East Brunswick | East Brunswick | 300 NJ-18, East Brunswick, NJ 08816 | Kids Empire storefront at 300 Route 18
+- Kids Empire Woodbridge | Woodbridge | 465 Green Street, Woodbridge, NJ 07095 | Kids Empire storefront in Woodbridge Crossing Plaza
+- Mill Pond Park | Milltown | Main Street, next to the Rescue Squad, Milltown, NJ 08850 | park on Main Street beside the Rescue Squad building (approximate is fine)
+- Mountain View Park | Middlesex | John F. Kennedy Drive, Middlesex, NJ 08846 | main lot on John F. Kennedy Drive (approximate is fine)
+- North Brunswick Public Library | North Brunswick | 880 Hermann Road, North Brunswick, NJ 08902 | library building
+- North Edison Branch Library | Edison | 777 Grove Avenue, Edison, NJ 08820 | library building
+- Rutgers Ecological Preserve | Piscataway | 83 Rockafeller Road, Piscataway, NJ 08854 | trailhead by the preserve lot off Road 3, Livingston Campus (approximate is fine)
+- Victor Crowell Park | Middlesex | Willow Drive, Middlesex, NJ 08846 | park entrance on Willow Drive by the pond (approximate is fine)
+- Willow Park | South Plainfield | 2480 Plainfield Avenue, South Plainfield, NJ 07080 | playground behind Borough Hall (approximate is fine)
+- Clara Barton Branch Library | Edison | 141 Hoover Avenue, Edison, NJ 08837 | library building
+- Joyce Kilmer Park | New Brunswick | 143 Joyce Kilmer Avenue, New Brunswick, NJ 08901 | playground and spray pad (approximate is fine)
+- Metlar-Bodine House Museum | Piscataway | 1281 River Road, Piscataway, NJ 08854 | museum building; visitors drive in from Hillcrest Drive and Logan Lane at the top of the hill
+- Sadie Pope Dowdell Library | South Amboy | 100 Harold G. Hoffman Plaza, South Amboy, NJ 08879 | library building

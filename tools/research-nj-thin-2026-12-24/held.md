@@ -75,7 +75,6 @@
 
 ### Union
 
-- **Clark Public Library** (Clark): Open and active at 303 Westfield Avenue, Clark, NJ 07066 (732-388-5999), but its hours load by script and never came through on the home or about page; no other official page prints them. Only the hours are missing. Offers Library of Things, Vox Talking Books, Tonies, 3D printing, museum pass. Read clarklibrary.org in a real browser, then list. https://clarklibrary.org/
 - **Dr. William Robinson Plantation Museum** (Clark): Own site stops at a 2015 event schedule and states no regular hours. Active for the county history weekend each October (593 Madison Hill Road). https://drrobinsonmuseum.org/
 - **Boxwood Hall State Historic Site** (Elizabeth): State-run; the owner's site is nj.gov, which refuses. County guide (Oct 2025) says a ramp is under construction and to call 908-282-7617. No regular hours readable. https://ucnj.org/wp-content/uploads/2025/10/Four-Centuries-Weekend-Guide-2025R.pdf
 - **Belcher-Ogden Mansion and Bonnell House** (Elizabeth): Open only for announced events; no regular hours on the society's site. https://visithistoricalelizabethnj.org/
@@ -99,3 +98,90 @@
 - **duCret Center of Art** (Plainfield): Art school; galleries only for the October weekend. https://ucnj.org/wp-content/uploads/2025/10/Four-Centuries-Weekend-Guide-2025R.pdf
 - **Linden library branch** (Linden): No branch on the library's current site. https://lindenlibrary-nj.gov/
 - **Union College MacKay Library** (Cranford): College library, no family draw. https://luccnj.org/
+- **New Providence Memorial Library** (New Providence): Library site and calendar ask automated readers to stay out, and the library system table (Sep 10: until 8:30 on long days, closed Sunday) disagrees with the hours first read (until 9, Sunday 1 to 5). Open newprovlibrary.org by hand for the hours; the rest of the card is ready in _card https://newprovlibrary.org/
+- **Rahway River Park** (Rahway): County park with a splash pad, running track, picnic pavilions and fishing, but no playground on the county list. Covered in the Walter E. Ulrich pool entry instead of a second card. https://ucnj.org/parks-activities/
+- **Lenape Park** (Cranford): County lists only a walking path. Sledding designation is from a 2016 release, not confirmed since. https://ucnj.org/parks-activities/
+- **Briant Park** (Summit): County lists fishing, a fitness trail and first-come picnic tables. No playground; 2016 sledding designation not confirmed since. https://ucnj.org/parks-activities/
+- **Meisel Avenue Park** (Springfield): Fields, running track, fitness trail, restrooms. No playground on the county list; 2016 sledding designation not confirmed since. https://ucnj.org/parks-activities/
+- **Black Brook Park** (Kenilworth): Ball fields and fishing only. https://ucnj.org/parks-activities/
+- **Milton Lake Park** (Rahway): Fishing and a walking path only. https://ucnj.org/parks-activities/
+- **Wheatena Park** (Rahway): Fishing, a walking path and a wetlands observation area at 1850 Elizabeth Avenue. The best of the small county nature spots; list it if a detail page turns up. https://ucnj.org/parks-activities/
+- **Passaic River Park** (Berkeley Heights): Nature trails, fishing and soccer at 152 Springfield Avenue. No trail map, length or parking on the page read. https://ucnj.org/parks-activities/
+- **Ash Brook Reservation** (Scotch Plains): Nature trails at 1776 Raritan Road; nothing on length, parking or family use on the page read. https://ucnj.org/parks-activities/
+- **MacConnell Park** (Cranford): Fishing only. https://ucnj.org/parks-activities/
+- **Sperry Park and Sperry Pond** (Cranford): Fishing, walking path, basketball. No playground. https://ucnj.org/parks-activities/
+- **Madison Avenue Park** (Rahway): Ball fields and restrooms only. https://ucnj.org/parks-activities/
+- **Kawameeh Park** (Union): Ball fields, pickleball and tennis. No playground on the county list. https://ucnj.org/parks-activities/
+- **Washington Avenue Park** (Springfield): Basketball and softball only. https://ucnj.org/parks-activities/
+- **Learning Center at Galloping Hill** (Kenilworth): 1 Golf Drive. Driving range and 9-hole practice course; its page mentions no mini golf, children's price or ages. https://learningcenterghgc.com/
+- **Union County Archery Range** (Clark): Needs a county ID card and safety course; covered in the Oak Ridge Park entry. https://ucnj.org/parks-recreation/archery/
+- **Watchung Reservation Loop playground and splash pad** (Mountainside): Part of the Watchung Reservation listing. Worth adding there: splash pad, restrooms, playground and a Story Trail. https://ucnj.org/storytrail/
+- **Summit Family Aquatic Center** (Summit): No day passes: members and their guests only. Non-residents can buy a season membership ($830 family, $350 individual) in limited numbers. https://summitcommunityprograms.com/163/Fees-Registration-Info
+- **Soldiers Memorial Field** (Summit): Has a playground, but it is planned for replacement and the page gives no address or status. https://summitcommunityprograms.com/257/Soldiers-Memorial-Field
+- **Rahway Spray Park** (Rahway): City spray park needs a season badge after registration (opens May 1, 2027). No address, and nothing on whether non-residents can join. https://cityofrahway.org/491/Spray-Park
+- **Jaycees Park** (New Providence): Playground and restrooms at 1378 Springfield Avenue, by the community pool; thin next to Lions Park. https://www.newprov.us/DocumentCenter/View/276/Borough-Playgrounds-PDF
+- **Lincoln Park** (New Providence): Small fenced playground (ages 5-12) and one basketball court; the borough prints two different street numbers. https://www.newprov.us/DocumentCenter/View/276/Borough-Playgrounds-PDF
+- **Peppertown Park** (Berkeley Heights): Township page gives only the corner (Sherman and Plainfield Avenues), no features. https://www.berkeleyheights.gov/facilities/facility/details/Peppertown-Park-33
+- **Cranford Canoe Club** (Cranford): Good lead: canoe rentals on the Rahway River, weekends 9am with last boat out at 5pm, life vests supplied. Page read has no address, price, season or year. List once those are confirmed in spring (908-482-2400). https://www.cranfordcanoeclub.com/
+- **Jackson Park** (Elizabeth): Two playgrounds at 201-243 Broadway; nothing else stated. Weaker than the Elizabeth parks listed. https://www.elizabethnj.org/630/All-Parks-Playgrounds
+- **Green Acres Park** (Elizabeth): Playground and spray park at 169 Bellevue Street. Next in line if more Elizabeth parks are wanted. https://www.elizabethnj.org/630/All-Parks-Playgrounds
+- **Lynch Memorial Playground** (Elizabeth): Playground, basketball and spray fountain at 1151 Fairmount Avenue. Next in line. https://www.elizabethnj.org/630/All-Parks-Playgrounds
+- **Miller Playfield** (Elizabeth): Two playgrounds and a spray park at 715-732 Court Street, but the city prints odd hours (none for weekends). https://www.elizabethnj.org/630/All-Parks-Playgrounds
+- **Other Elizabeth playgrounds (Carteret, Charles Harris, Coach Singley, Florida Street, Grier, Kopnicki, Masnicki, Van Arsdale, Wilson)** (Elizabeth): Single playgrounds, some with a basketball court; pocket parks. https://www.elizabethnj.org/630/All-Parks-Playgrounds
+- **Biertuempfel Park and other township parks** (Union): uniontownship.com refused the reader (access denied). https://www.uniontownship.com/Facilities?mobile=ON
+- **Neverland Fun** (Berkeley Heights): Ruled out earlier (conflicting hours, no open-play price); not re-read. https://neverlandfunnj.com/
+
+### Middlesex
+
+- **Proprietary House** (Perth Amboy): Closed now: "We are closed until further notice. We hope to be open early Spring". When it reopens: Sundays 1 to 4, tours at 1, 2 and 3, $10 adults, $5 students, 12 and under free, 149 Kearny Avenue 08861. Look again in March. https://www.theproprietaryhouse.org/tours
+- **Buccleuch Mansion Museum** (New Brunswick): Open houses only on designated Sundays, 1 to 4 pm; the 2026 dates ran April 19 to December 6 and no 2027 dates are out. Suggested donation, 321 Easton Avenue 08901. Look again in March. https://www.jerseybluedar.org/visit.html
+- **Dunellen Public Library** (Dunellen): READY except Thursday and Friday hours. The hours box showed the holiday week (Thu and Fri closed Dec 24-25), yet Toddler Time is set for Thursdays Jan 14 and 21 at 10:30 and a teen event for Friday Jan 15. Re-read the week of Jan 4. Have: 100 New Market Road 08812; Mon-Wed 10-8, Sat 10-3, Sun closed; 'Parking at the Library is Free for all patrons!' (second entrance, lot on the right); museum passes; borough library since 1911, own building 1974. https://dunellenlibrary.org/directions-and-parking/
+- **South Plainfield Public Library** (South Plainfield): READY except Thursday to Sunday hours. The hours table replaces those days with the holiday closings this week and next. Re-read the week of Jan 4. Have: 2484 Plainfield Avenue 07080; Mon-Wed 10-8; LEGO drop-in play, family game time; 16 museum passes for residents with a card (Liberty Science Center, Intrepid, Crayola Experience). https://southplainfield.lib.nj.us/hours-holidays/
+- **Milltown Public Library** (Milltown): Needs hours: its hours page prints only the holiday list (the table is probably an image), and the events site would not load. Have: 20 W. Church Street 08850; Thursday story times (ages 0-3 at 10:30 then playgroup, all ages 11:30); drop-in play 2nd and 4th Tuesday 10:30, ages 0-24 months; seed library; Library of Things. A phone call would settle it. https://www.milltownlibrary.org/kids
+- **Westergard Library** (Piscataway): Needs hours. Branch is active (Tot Time, art workshops) at 20 Murray Avenue 08854, but no readable page gives its hours; piscatawaylibrary.org/hours is barred by the site's robots rules. https://www.piscatawaylibrary.org/services/children
+- **Middlesex Public Library** (Middlesex): No readable page of its own found; the borough page that came up is from 2021. Address on the library system's list: 1300 Mountain Avenue 08846. https://www.stellanj.org/member-libraries/
+- **Avenel Free Public Library** (Avenel): No official page came up in two searches, and it is not on the library system's list. The Woodbridge township library lists only Main, Fords, Henry Inman and Iselin. https://woodbridgelibrary.org/1181/Library-Locations-Hours
+- **Sayreville Historical Society Museum** (Sayreville): First and third Sundays 1:30 to 4, 425 Main Street, an 1885 brick schoolhouse. No price given, and its home page shows photos of inside and outside damage to the building and an October 2026 statement about a council meeting. Ask or re-read before listing. https://www.sayrevillehistory.com
+- **Kearny Cottage** (Perth Amboy): Only a state page (refused host) and directories came up; no official hours read.
+- **American Hungarian Foundation Museum** (New Brunswick): No official page came up in search; not checked further.
+- **Old Franklin Schoolhouse** (Metuchen): No official page with visiting hours came up in search.
+- **Raritan Bay firehouse museum** (South Amboy): No official page came up in search.
+- **Cheesequake State Park** (Old Bridge): STRONG LEAD. Only nj.gov runs a page for it and that host is off limits. The Trail Conference page now says it keeps no park pages. Needs a reader that may open nj.gov. https://www.nynjtc.org/park/print/911
+- **Johnson Park (with animal haven)** (Piscataway): STRONG LEAD. County park; county site refuses. The township list only gives 1050 River Road and dawn to dusk, no features. https://www.piscatawaynj.org/departments/recreation/township_parks_and_playgrounds.php
+- **Spring Lake Park, Thompson Park, John A. Phillips Preserve, Ambrose-Doty's Brook, Ireland Brook, William Warren Park, Middlesex Greenway, Davidson's Mill Pond** (Middlesex County): County-run; the county site refuses and no town page read describes them. Davidson's Mill Pond has a Rutgers extension garden, page not looked for (budget). https://www.middlesexcountynj.gov/
+- **Highland Grove Pool and Spray Park** (Fords): Members only by the day: guest passes ($12 adult, $10 child weekdays) need a member with you. Nonresidents can buy a season membership ($580 family in 2026). Look again in spring if season memberships are wanted. https://njwcc.com/wp-content/uploads/2026/05/2026-hg-member-packet.pdf
+- **Springwood Swim Club** (Colonia): Township pool with season memberships; packet not read, looks like the same members-only plan as Highland Grove. https://www.twp.woodbridge.nj.us/1054/Woodbridge-Township-Pools
+- **Woodbridge Community Center pool, mini golf and batting cages** (Woodbridge): Covered in the rinks record. No public swim hours or price found; mini golf shut until spring 2027. https://njwcc.com/mini-golf/
+- **South Plainfield Community Pool** (South Plainfield): Day passes exist, but residency proof is asked of all adults and no price or nonresident rule is given. Opens late May. https://southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Community%20Pool
+- **Metuchen Municipal Pool** (Metuchen): Membership pool; guest passes are bought ahead by members. Nothing for nonresidents on the page. https://metuchennj.org/resident/pool
+- **Metuchen parks (Oakland, Charles, Edgar)** (Metuchen): Borough recreation page has only court lights and permit notes, no features or hours. Edgar Field note about construction dates from 2023. https://metuchennj.org/departments/recreation
+- **Milltown Borough Pool, Gloria Bradford Borough Park** (Milltown): Pool named but no rules for visitors; park is mainly Little League fields. https://www.milltownnj.org/349/Borough-Parks
+- **Ariella Hopkins Little Park; Michelin Field; Janet Court; Joffre Pocket Park** (Milltown): Playground only. https://www.milltownnj.org/349/Borough-Parks
+- **Putnam Park** (South Plainfield): Ordinary town park: playground, courts, fitness path; bathrooms by reservation only. Backup if more are wanted. https://www.southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Parks
+- **Veterans Memorial, Cotton Street, Walnut Street, Shadyside parks** (South Plainfield): Ordinary neighborhood playgrounds. https://www.southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Parks
+- **Community Park (Dallenbach Trail)** (East Brunswick): Backup: 1-mile trail, lake with fishing and small boats, restrooms, courts. No playground. https://www.eastbrunswick.org/406/Parks-Facilities
+- **Country Lane, Dideriksen, Pine Ridge, Welsh, Lenape, Sadowski, Crandall, Washington Heights parks** (East Brunswick): Ordinary playground and ball field parks. Welsh also has trails. https://www.eastbrunswick.org/406/Parks-Facilities
+- **Beaver Dam Park; Keystone Park; Frost Woods; Volunteer and Veterans Park** (East Brunswick): Trails only. The township guide marks Beaver Dam as a Superfund site. https://www.eastbrunswick.org/406/Parks-Facilities
+- **Tammany Park and Campground** (East Brunswick): Closed for public and permit use. https://www.eastbrunswick.org/406/Parks-Facilities
+- **Playhouse 22** (East Brunswick): Community theater in the Community Arts Center; its own site not read, so no family show facts. https://www.eastbrunswick.org/406/Parks-Facilities
+- **Liberty Park** (New Brunswick): Opened September 2025, one acre, dog park plus one small climbing rope and slide. Too small. https://www.cityofnewbrunswick.org/residents/things_to_do/parks___gardens.php
+- **Feaster Park** (New Brunswick): Rebuilt in 2024 per photos, but the page names no features. https://www.cityofnewbrunswick.org/residents/things_to_do/parks___gardens.php
+- **Alec E. Baker Park** (New Brunswick): Page says it will soon be fully renovated. Look again after. https://www.cityofnewbrunswick.org/residents/things_to_do/parks___gardens.php
+- **Alice Jennings Archibald, Kossuth, Murphy, Welton Street, Simplex, Quentin parks** (New Brunswick): Neighborhood playgrounds. https://www.cityofnewbrunswick.org/residents/things_to_do/parks___gardens.php
+- **Oak Tree Pond** (Edison): Pond and walking trail are all the township says. https://www.edisonnj.org/how_do_i/find_the_perfect_park.php
+- **Minnie B. Veal, Yelencsics, Thomas Swales, Hale, Lindquist, Dwyer parks and other Edison parks** (Edison): Playground and court parks; township gives counts only, no hours or restrooms. Veal and Swales have the most in them. https://www.edisonnj.org/how_do_i/find_the_perfect_park.php
+- **Piscataway town parks** (Piscataway): 28 parks by name and address, dawn to dusk, no features on the page. The linked map was not opened. https://www.piscatawaynj.org/departments/recreation/township_parks_and_playgrounds.php
+- **Haverstick Park, Simchock Park, Hazelwood and Watchung fields** (Middlesex): Ball fields with a jungle gym. https://www.middlesexboro-nj.gov/recreation-department-parks-and-fields
+- **Highland Park Recreation Complex** (Highland Park): ADA-accessible play structure and a track, but open only from 3 pm on weekdays. Backup. https://www.hpboro.com/departments/public-works/borough-parks
+- **Molimock-Graff Park; Felton Avenue Tot Lot** (Highland Park): One play structure each; tot lot due for renovation. https://www.hpboro.com/departments/public-works/borough-parks
+- **Highland Park Environmental Education Center** (Highland Park): No official page came up in two searches. https://www.hpboro.com/departments/public-works/borough-parks
+- **Woodbridge township parks (Avenel Butterfly Garden, Boynton Park, Eric LeGrand Park, Strawberry Hill and about 50 more)** (Woodbridge): List gives names only; single pages not read (budget). The butterfly garden, /816/Butterfly-Garden, is the best one to open next. https://www.twp.woodbridge.nj.us/775/Parks
+- **Evergreen Skate Park** (Colonia): Ruled out earlier for want of hours, rules and street number; nothing new. https://www.twp.woodbridge.nj.us/775/Parks
+- **Sayreville parks (Kennedy, Burkes, War Memorial, Waterfront and 24 more)** (Sayreville): Borough list has names and streets only, no features. https://www.sayreville.com/documents/public_works/listofparks.pdf
+- **Perth Amboy waterfront, Bayview Park, Rudyk Park, Borinqueneers Park** (Perth Amboy): City page covers only planned work, some of it years old; no features, hours or opening dates. https://www.perthamboynj.org/government/departments/economic_community_development/park_developement
+- **Mannino Park and spray park; Geick Park** (Old Bridge): Township page has a Spray Park Rules heading with nothing readable under it; Geick is ball fields. No address for the spray park. Good spring lead. https://www.oldbridge.com/page/recreation/
+- **Veterans Park, Community Park and other North Brunswick parks** (North Brunswick): Directory shows five parks a page and only the first page could be read; Boyd, Brunswick Knolls and Colonial Gardens are small. https://www.northbrunswicknj.gov/Facilities
+- **Other Carteret parks** (Carteret): Names only on borough pages. Medwick Park is already listed. https://www.carteret.net/parks/
+- **Chuck E. Cheese Edison** (Edison): Chain restaurant and arcade; left for the owner to call. Not read. https://chuckecheese.com/edison-nj/adventurezone
+- **Activate Games Woodbridge; Playland on 34** (Woodbridge / Old Bridge area): Seen only in news and directory results; own sites not read. https://www.kidsempire.com/park/woodbridge
+- **South Amboy, Dunellen, South River, Spotswood parks** (Several): No parks page came up in search. Monmouth Museum in Dunellen belongs to batch X1. https://www.monmouthmuseum.org/dunellen
