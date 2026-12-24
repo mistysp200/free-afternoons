@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-XHQIkueLK4Q76h0AMIPk44xEuUAUAfe+1tAyljy+nh0=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CY4Dil8pQPLWKdyE4rmIujhngvVUYYP8pKkZIp9HQL0=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="9c1b2c0c5a"><meta name="fa-more" content="places-more.js?v=8210c9356b"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="a350b229c8f1">
+<meta name="fa-data" content="9c1b2c0c5a"><meta name="fa-more" content="places-more.js?v=8210c9356b"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="949ad31f62b5">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
 <meta name="description" content="950+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/">
@@ -330,8 +330,14 @@ fieldset.pf legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
 .fbar.stuck .fbarb{align-self:center;box-shadow:0 3px 10px rgba(0,0,0,.16)}}
 #results>.achips:not(:empty){margin:-2px 0 12px;justify-content:flex-start}#results>.achips .clear{color:var(--sea2)}
 #results .ach{border-color:var(--edge);background:color-mix(in srgb,var(--sea2) 10%,var(--card));color:var(--ink)}#results .ach span{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}@media(hover:hover){#results .ach:hover{background:color-mix(in srgb,var(--sea2) 18%,var(--card))}}
-.sheet.float{--fw:min(860px,100vw - 2*max(3vw,16px));position:fixed;z-index:26;box-sizing:border-box;width:var(--fw);left:clamp(max(3vw,16px),var(--fcx,50vw) - var(--fw)/2,100vw - var(--fw) - max(3vw,16px));top:var(--fsheet,120px);margin:0;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
-.sheet.float .sfoot{top:0}
+/* the open panel is exactly as wide as the results column (measured in syncFbar), and everything under the Filters bar steps out of sight
+   until it closes, so no card shows beside, above or below it. The hidden results keep their space, so nothing moves. */
+.sheet.float{position:fixed;z-index:26;box-sizing:border-box;width:var(--fw,calc(100vw - 2*max(3vw,16px)));left:var(--fl,max(3vw,16px));top:var(--fsheet,120px);margin:0;padding-top:0;animation:fsheetin .18s ease-out;max-height:calc(100dvh - var(--fsheet,120px) - 12px);overflow:auto;overscroll-behavior:contain}
+.sheet.float .sfoot{top:0;margin-top:0}/* no padding above it: chips would scroll through the gap */
+@keyframes fsheetin{from{opacity:0;transform:translateY(-6px)}}
+#fbar~*{transition:opacity .16s ease,visibility 0s}
+#fbar:has(#fbarBtn[aria-expanded=true])~*{opacity:0;visibility:hidden;transition:opacity .12s ease,visibility 0s .12s}
+@media(prefers-reduced-motion:reduce){.sheet.float{animation:none}#fbar~*,#fbar:has(#fbarBtn[aria-expanded=true])~*{transition:none}}
 .chip{border:1.5px solid var(--edge);background:var(--card);border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer;min-height:38px;white-space:nowrap}
 @media(hover:hover){.chip:hover{border-color:var(--sea2)}}
 .chip[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
@@ -1861,7 +1867,7 @@ let HOME=store.get("fa.home.v2",null);
 if(!HOME||!Array.isArray(HOME.ll)||typeof HOME.label!=="string"){const old=store.get("fa.home.v1",null);HOME=old&&TOWNS[old]?{label:old,ll:TOWNS[old]}:{...HOMEU}}
 /* on a desktop every filter section shows unfolded when Filters opens; phones keep the long ones folded */
 const FDESK=matchMedia("(min-width:1000px) and (pointer:fine)").matches;
-let DROW=null,DTOWN=-1,WX=null,FOPEN=false,SHOWN=[],STALL=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="";const PAGE_SIZE=20;
+let DROW=null,DTOWN=-1,WX=null,FOPEN=false,SHOWN=[],STALL=[],LIMIT=20,PAGESIG="",FFLOAT=false,FLOATSIG="",FBACK=null;const PAGE_SIZE=20;
 /* which filter sections are folded (true = collapsed); like the filters themselves, this resets each visit */
 /* a region's required subjects (CORE, in its places.js) lead the topic chips; regions without CORE show none */
 const CORE_T=typeof CORE!=="undefined"?CORE:{},TOPN={...CORE_T,...TOP};
@@ -2394,7 +2400,7 @@ function floatActive(s,prev){
     for(let i=act.length-1;i>=0;i--)g.prepend(act[i])}
   if(prev&&prev.size&&!matchMedia("(prefers-reduced-motion: reduce)").matches)s.querySelectorAll(".fsec,.chip,.checks label").forEach(el=>{const o=prev.get(SHKEY(el));if(!o)return;const n=el.getBoundingClientRect(),dx=o.left-n.left,dy=o.top-n.top;if(Math.abs(dx)<1&&Math.abs(dy)<1)return;el.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:"none"}],{duration:240,easing:"cubic-bezier(.2,.7,.2,1)"})})}
 function renderSheet(){const s=$("#sheet"),prev=shotSheet(s);
-  if(!FOPEN){const was=FFLOAT;FFLOAT=false;s.classList.remove("float");s.hidden=true;s.innerHTML="";syncFbar();if(was&&FLOATSIG!==PAGESIG)toResults(false);return}
+  if(!FOPEN){const was=FFLOAT;FFLOAT=false;s.classList.remove("float");s.hidden=true;s.innerHTML="";syncFbar();const y=FBACK;FBACK=null;if(was&&FLOATSIG!==filtSig())toResults(false);else if(was&&y!=null)window.scrollTo(0,y);return}
   FFLOAT=true;s.hidden=false;s.classList.add("float");syncFbar();
   const FC=facets(),sb=(at,on,ico,label,n,cls="chip gm")=>on||n?`<button type="button" class="${cls}" ${at} aria-pressed="${on}">${ico}${label}<span class="n">${n}</span></button>`:"",
     setB=SET.map(([v,l])=>sb(`data-set="${v}"`,F.setting===v,PIC(v),l,FC.set(v))).join(""),
@@ -2475,8 +2481,10 @@ function render(){setTimes();
 let FBT=-1;
 function fbarTop(){const tabs=$(".tabs"),cs=getComputedStyle(tabs);return $(".top").offsetHeight+(cs.display==="none"||cs.position==="fixed"?0:tabs.offsetHeight)}
 function syncFbar(){const t=fbarTop(),bar=$("#fbar");bar.classList.toggle("stuck",!FOPEN&&window.scrollY>0&&bar.getBoundingClientRect().top<=t+1);if(t!==FBT){FBT=t;document.documentElement.style.setProperty("--fbartop",t+"px")}
-  if(FOPEN&&FFLOAT){const r=$("#fbar").getBoundingClientRect(),st=document.documentElement.style;st.setProperty("--fsheet",Math.round(r.bottom+6)+"px");st.setProperty("--fcx",Math.round(r.left+r.width/2)+"px")}}
+  if(FOPEN&&FFLOAT){const r=$("#fbar").getBoundingClientRect(),st=document.documentElement.style;st.setProperty("--fsheet",Math.round(r.bottom+6)+"px");st.setProperty("--fl",r.left+"px");st.setProperty("--fw",r.width+"px")}}
 function updateFbar(){renderDchips();const ac=activeChips(),nf=ac.filter(c=>c[0]!=="q").length,n=$("#fbarN");n.hidden=!nf;n.textContent=" ("+nf+")";$("#fbarC").textContent=$("#count").textContent;const sc=$("#sheet [data-close]");if(sc&&VIEW==="events")sc.textContent="Show "+($("#count").textContent||"events");$("#fbarClear").hidden=!ac.length;syncFbar()}
+/* what the results depend on; compared when the panel closes. Unchanged: wider screens go back to where the page was (FBACK). Changed: to the top of the new results */
+const filtSig=()=>JSON.stringify([VIEW,XC,F,RANGE,HOME.ll]);
 /* scroll so the results heading sits just below the sticky bar */
 function toResults(smooth){const y=$("#rh").getBoundingClientRect().top+window.scrollY-fbarTop()-52-10;window.scrollTo({top:y,behavior:smooth?GLIDE():"auto"})}
 window.addEventListener("scroll",syncFbar,{passive:true});
@@ -2484,8 +2492,8 @@ window.addEventListener("resize",syncFbar);
 $("#fbarBtn").addEventListener("click",()=>{
   if(FOPEN){FOPEN=false;renderPlanner();return}
   /* low on the screen: bring the bar up under the header first, so the panel has room */
-  const b=$("#fbar").getBoundingClientRect();if(b.bottom>innerHeight*.4)window.scrollBy(0,b.top-fbarTop());
-  FOPEN=true;FFLOAT=true;FLOATSIG=PAGESIG;syncFbar();renderPlanner()});
+  FBACK=PHONE.matches?null:window.scrollY;const b=$("#fbar").getBoundingClientRect();if(b.bottom>innerHeight*.4)window.scrollBy(0,b.top-fbarTop());
+  FOPEN=true;FFLOAT=true;FLOATSIG=filtSig();syncFbar();renderPlanner()});
 $("#fbar").addEventListener("click",e=>{if(e.target.closest("[data-clearall]"))setTimeout(()=>toResults(false))});
 /* while the floating panel is open, a click elsewhere just closes it */
 document.addEventListener("click",e=>{if(FOPEN&&FFLOAT&&!e.target.closest("#sheet,#fbar,#tour")){e.stopPropagation();e.preventDefault();FOPEN=false;renderPlanner()}},true);
@@ -4711,7 +4719,7 @@ document.addEventListener("click",e=>{
   else if(d.clearall){const keep={day:F.day,tod:F.tod,s:F.s,e:F.e,sort:F.sort,map:F.map,maxMin:F.maxMin};F=Object.assign({},DEF,keep);$("#q").value="";render()}
   else if(d.day){WKND=false;RANGE=null;F.day=d.day;dayChanged();render()}
   else if(d.wknd){WKND=!WKND;render()}
-  else if(d.close){FOPEN=false;renderPlanner();toResults(true)}
+  else if(d.close){const same=FLOATSIG===filtSig();FOPEN=false;renderPlanner();if(PHONE.matches||!same)toResults(true)}
   else if(d.set){F.setting=F.setting===d.set?"any":d.set;RAININ=false;render()}
   else if(d.cleartopics){e.preventDefault();F.topics=[];render()}
   else if(d.top){F.topics=F.topics.includes(d.top)?F.topics.filter(x=>x!==d.top):F.topics.concat(d.top);render()}
