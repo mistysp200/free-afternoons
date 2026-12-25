@@ -31,7 +31,8 @@ No county is under 25 places any more. A few places near a county line are count
 | `pins.md` | every address and where the pin goes. All 240 need a pin |
 | `evidence.json` | exact words, in the form `tools/recheck.js add` takes |
 | `evidence-by-hand.json` | facts read as a paraphrase, or not hours, cost or parking |
-| `held.md` | 306 looked at and left out, and why |
+| `held.md`, `held-with-facts.json` | 306 looked at and left out, and why; the second file keeps the facts or full card where we had them |
+| `events-held.json` | events that miss one fact |
 | `live-card-fixes.md` | fixes to cards and events already live |
 | `calls-and-refusals.md` | edge-case calls, what wasn't confirmed twice, sites that refused |
 
@@ -62,8 +63,8 @@ Pins to look at by eye: Holmdel Park and Longstreet Farm print one address and n
 
 ## Look again
 
-- **January 2 to 6**: Westfield Rink times (only posted to Jan 10); Dunellen and South Plainfield library hours, both otherwise ready in `held.md`; January events at Kearny, Roselle, Springfield, Metuchen, Matawan-Aberdeen and Keyport libraries; Miller-Cory and Crane-Phillips 2027 dates.
-- **February 1**: Hoboken's main library reopens. Its full card is in the held note.
+- **January 2 to 6**: Westfield Rink times (only posted to Jan 10); Dunellen and South Plainfield library hours, both held only for that; January events at Kearny, Roselle, Springfield, Metuchen, Matawan-Aberdeen and Keyport libraries; Miller-Cory and Crane-Phillips 2027 dates.
+- **February 1**: Hoboken's main library reopens. Its card is in `held-with-facts.json`.
 - **February**: Phillipsburg's Easter Bunny Train; the Rutgers preserve's bow hunt ends Feb 20.
 - **March**: Proprietary House, Buccleuch Mansion, Everitt Farms and Treetop Adventure Course opening dates.
 - **May and June**: 2027 prices and dates for every pool and spray park.
@@ -72,4 +73,4 @@ Pins to look at by eye: Holmdel Park and Longstreet Farm print one address and n
 
 `https://bccls.libcal.com/ical_subscribe.php?src=p&cid=10333` (Secaucus library) reads without a browser. Skip words: Teen Advisory, Lap Tots, Spanish Language Classes, CLOSED. Hoboken, North Bergen, Hunterdon and Warren library calendars only load in a real browser.
 
-Row for the gaps log: Dec 24 | Hudson had no libraries, Monmouth 13 places | Libraries were swept by the towns that already had events or passes, and town parks by the counties whose sites open to scripts | County-by-county count (`coverage-audit.js`) after every pass; walk every town library in a county together.
+Row for the gaps log: Dec 24 | Hudson had no libraries, Monmouth 13 places | Our guess: libraries came from towns that already had events or passes, and parks from counties whose sites open to scripts | County-by-county count (`coverage-audit.js`) after every pass; walk every town library in a county together.
