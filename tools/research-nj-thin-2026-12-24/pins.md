@@ -113,17 +113,15 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Drake House Museum | Plainfield | 602 West Front Street, Plainfield, NJ 07060 | museum; parking entrance is at the traffic light
 - Elizabeth Public Library | Elizabeth | 11 South Broad Street, Elizabeth, NJ 07202 | library building
 - Hillside Public Library | Hillside | 1409 Liberty Avenue, Hillside, NJ 07205 | library building
-- Jefferson Park | Elizabeth | 441-487 Jefferson Avenue, Elizabeth, NJ | playground on Jefferson Avenue (approximate is fine)
 - Linden Free Public Library | Linden | 31 East Henry Street, Linden, NJ 07036 | library building
 - Lions Park | New Providence | 23 Constance Road, New Providence, NJ 07974 | playground (approximate is fine)
 - Merchants & Drovers Tavern Museum | Rahway | 1632 St. Georges Avenue, Rahway, NJ 07065 | tavern at St. Georges and Westfield Avenues; lot behind
 - Mindowaskin Park | Westfield | East Broad Street, Westfield, NJ 07090 | park entrance on East Broad Street (approximate is fine)
 - Mountainside Public Library | Mountainside | 1 Constitution Plaza, Mountainside, NJ 07092 | library building
-- O'Brien Playground | Elizabeth | 201-299 Christine Street, Elizabeth, NJ | playground gate on Christine Street (approximate is fine)
+- O'Brien Playground | Elizabeth | 201-299 Christine Street, Elizabeth, NJ 07202 | playground gate on Christine Street (approximate is fine)
 - Oak Ridge Park | Clark | 136 Oak Ridge Road, Clark, NJ 07066 | main park entrance on Oak Ridge Road (approximate is fine)
 - Osborn Cannonball House Museum | Scotch Plains | 1840 East Front Street, Scotch Plains, NJ 07076 | museum on Front Street; parking is behind the Municipal Building around the corner
 - Rahway Public Library | Rahway | 2 City Hall Plaza, Rahway, NJ 07065 | library building
-- Reverend Dr. Denison D. Harrield Jr. Playground | Summit | 100 Morris Avenue, Summit, NJ 07901 | playground downhill from the Community Center, near the end of Morris Court (approximate is fine)
 - Roselle Free Public Library | Roselle | 104 West 4th Avenue, Roselle, NJ 07203 | library building
 - Scotch Plains Public Library | Scotch Plains | 1927 Bartle Avenue, Scotch Plains, NJ 07076 | library building
 - Veterans Park and Harmony Park | New Providence | 100 South Street, New Providence, NJ 07974 | Harmony Park musical instruments (approximate is fine)
@@ -132,8 +130,6 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Elizabeth Public Library: Elmora Branch | Elizabeth | 740 West Grand Street, Elizabeth, NJ 07202 | library building
 - Elizabeth Public Library: LaCorte Branch | Elizabeth | 418-424 Palmer Street, Elizabeth, NJ 07202 | library building
 - Garwood Free Public Library | Garwood | 411 Third Avenue, Garwood, NJ 07027 | library building
-- Kellogg Park | Elizabeth | 1145 Fanny Street, Elizabeth, NJ | park at Fanny Street and Madison Avenue (approximate is fine)
-- Oakwood Park | New Providence | 1 Park Place, New Providence, NJ 07974 | playground (approximate is fine)
 - Union Public Library: Vauxhall Branch | Union | 123 Hilton Avenue, Vauxhall, NJ 07088 | library building
 
 ### Middlesex
@@ -142,7 +138,6 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Crystal Springs Family Waterpark | East Brunswick | 380 Dunhams Corner Road, East Brunswick, NJ 08816 | entrance and parking lot
 - East Brunswick Ice Arena | East Brunswick | 1 Arena Drive, East Brunswick, NJ 08816 | arena building
 - Great Oak Park and Butterfly Park | East Brunswick | 260 Rues Lane, East Brunswick, NJ 08816 | parking lot off Rues Lane (approximate is fine)
-- Metuchen Public Library | Metuchen | 480 Middlesex Avenue, Metuchen, NJ 08840 | library building
 - Monmouth Museum, Dunellen | Dunellen | 266 North Avenue, Dunellen, NJ 08812 | building
 - New Brunswick Free Public Library | New Brunswick | 60 Livingston Avenue, New Brunswick, NJ 08901 | library building
 - Old Bridge John Piccolo Ice Arena | Old Bridge | 1 Old Bridge Plaza, Old Bridge, NJ 08857 | ice arena building in the municipal complex
@@ -150,29 +145,49 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Papaianni Park and Splash Park | Edison | 100 Municipal Boulevard, Edison, NJ 08817 | splash park by the lake, next to the municipal complex (approximate is fine)
 - Recreation Park | New Brunswick | 7 Pine Street, New Brunswick, NJ 08901 | parking lot off Pine Street (approximate is fine)
 - State Theatre New Jersey | New Brunswick | 15 Livingston Avenue, New Brunswick, NJ 08901 | theater entrance on Livingston Avenue
-- Woodbridge Community Center Ice and Roller Rinks | Woodbridge | 600 Main Street, Woodbridge, NJ 07095 | community center building
-- Babbage Park | North Brunswick | Laurel Place, North Brunswick, NJ 08902 | parking lot off Laurel Place (approximate is fine)
 - Barron Arts Center | Woodbridge | 582 Rahway Avenue, Woodbridge, NJ 07095 | building entrance
 - Bicentennial Park | East Brunswick | 180 Hardenburg Lane, East Brunswick, NJ 08816 | main parking lot off Hardenburg Lane (approximate is fine)
 - Carteret Public Library | Carteret | 100 Cooke Avenue, Carteret, NJ 07008 | library building
-- Carteret Waterfront Park | Carteret | Carteret waterfront, Carteret, NJ 07008 | fishing pier and municipal marina on the Arthur Kill (approximate is fine)
-- East Brunswick Public Library | East Brunswick | 2 Jean Walling Civic Center Drive, East Brunswick, NJ 08816 | library building
 - Elmer B. Boyd Park | New Brunswick | Route 18 North and Paul Robeson Boulevard, New Brunswick, NJ 08901 | riverfront park between Route 18 North and the Raritan River (approximate is fine)
 - Heavenly Farms | East Brunswick | 440 Dunhams Corner Road, East Brunswick, NJ 08816 | main parking lot off Dunhams Corner Road (approximate is fine)
-- Henry Inman Branch Library | Colonia | 607 Inman Avenue, Colonia, NJ 07067 | library building
-- Highland Park Native Plant Sanctuary | Highland Park | 50 River Road, Highland Park, NJ 08904 | sanctuary entrance on River Road (approximate is fine)
 - Highland Park Public Library | Highland Park | 31 North 5th Avenue, Highland Park, NJ 08904 | library building
 - Iselin Branch Library | Iselin | 1081 Green Street, Iselin, NJ 08830 | library building
-- Kids Empire East Brunswick | East Brunswick | 300 NJ-18, East Brunswick, NJ 08816 | Kids Empire storefront at 300 Route 18
-- Kids Empire Woodbridge | Woodbridge | 465 Green Street, Woodbridge, NJ 07095 | Kids Empire storefront in Woodbridge Crossing Plaza
-- Mill Pond Park | Milltown | Main Street, next to the Rescue Squad, Milltown, NJ 08850 | park on Main Street beside the Rescue Squad building (approximate is fine)
+- Kids Empire East Brunswick | East Brunswick | 300 NJ-18, East Brunswick, NJ 08816 | Kids Empire storefront at 300 Route 18 | 40.4562241, -74.398891 from https://www.kidsempire.com/park/east-brunswick
+- Kids Empire Woodbridge | Woodbridge | 465 Green Street, Woodbridge, NJ 07095 | Kids Empire storefront in Woodbridge Crossing Plaza | 40.560212, -74.2973376 from https://www.kidsempire.com/park/woodbridge
+- Metuchen Public Library | Metuchen | 480 Middlesex Avenue, Metuchen, NJ 08840 | library building
 - Mountain View Park | Middlesex | John F. Kennedy Drive, Middlesex, NJ 08846 | main lot on John F. Kennedy Drive (approximate is fine)
 - North Brunswick Public Library | North Brunswick | 880 Hermann Road, North Brunswick, NJ 08902 | library building
 - North Edison Branch Library | Edison | 777 Grove Avenue, Edison, NJ 08820 | library building
 - Rutgers Ecological Preserve | Piscataway | 83 Rockafeller Road, Piscataway, NJ 08854 | trailhead by the preserve lot off Road 3, Livingston Campus (approximate is fine)
 - Victor Crowell Park | Middlesex | Willow Drive, Middlesex, NJ 08846 | park entrance on Willow Drive by the pond (approximate is fine)
-- Willow Park | South Plainfield | 2480 Plainfield Avenue, South Plainfield, NJ 07080 | playground behind Borough Hall (approximate is fine)
+- Woodbridge Community Center Roller Rink | Woodbridge | 600 Main Street, Woodbridge, NJ 07095 | community center building
 - Clara Barton Branch Library | Edison | 141 Hoover Avenue, Edison, NJ 08837 | library building
-- Joyce Kilmer Park | New Brunswick | 143 Joyce Kilmer Avenue, New Brunswick, NJ 08901 | playground and spray pad (approximate is fine)
+- Henry Inman Branch Library | Colonia | 607 Inman Avenue, Colonia, NJ 07067 | library building
+- Highland Park Native Plant Sanctuary | Highland Park | 50 River Road, Highland Park, NJ 08904 | sanctuary entrance on River Road (approximate is fine)
 - Metlar-Bodine House Museum | Piscataway | 1281 River Road, Piscataway, NJ 08854 | museum building; visitors drive in from Hillcrest Drive and Logan Lane at the top of the hill
+- Mill Pond Park | Milltown | Main Street, next to the Rescue Squad, Milltown, NJ 08850 | park on Main Street beside the Rescue Squad building (approximate is fine)
 - Sadie Pope Dowdell Library | South Amboy | 100 Harold G. Hoffman Plaza, South Amboy, NJ 08879 | library building
+
+### Hunterdon
+
+- Everitt Farms at Pumpkin Junction | Ringoes | 34 Toad Lane, Ringoes, NJ 08551 | onsite parking entrance
+- Frenchtown Roller Rink | Frenchtown | 2998 Daniel Bray Highway, Frenchtown, NJ 08825 | rink building
+- Music Mountain Theatre | Lambertville | 1483 Route 179, Lambertville, NJ 08530 | theater building
+- Taylor SteelWorkers Historic Greenway and Lake Solitude Falls | High Bridge | Borough Commons parking lot, Main Street, High Bridge, NJ 08829 | Borough Commons lot on Main Street; the trail gate is about a quarter mile up the Columbia Trail on the right (approximate is fine)
+- West Portal Pumpkin Patch | Bethlehem Township | 274 Asbury West Portal Road, Asbury, NJ 08802 | farm entrance
+- Bouman-Stickney Farmstead | Readington | 114 Dreahook Road, Lebanon, NJ 08833 | farmstead parking lot
+- Charlestown Reserve | Hampton | 410 Charlestown Road, Hampton, NJ 08827 | parking lot at 410 Charlestown Road (approximate is fine)
+- Crystal Springs Preserve | Lebanon Township | 20 Pleasant Grove Road, Port Murray, NJ 07865 | grass parking area about 500 feet down the driveway, on the right (approximate is fine)
+- Dvoor Farm | Flemington | 111 Mine Street, Flemington, NJ 08822 | trailhead beside the wagon house | 40.50489, -74.87056 from https://www.hunterdonlandtrust.org/portfolio-items/dvoor-farm/
+- Holcombe-Jimison Farmstead Museum | Lambertville | 1605 Daniel Bray Highway (Route 29), Lambertville, NJ 08530 | the barn / entrance off Route 29
+- Horseshoe Bend Park | Frenchtown | 198 Horseshoe Bend Road, Frenchtown, NJ 08825 (south entrance; north entrance at 142) | south entrance, 198 Horseshoe Bend Road (approximate is fine)
+- James Wilson Marshall House | Lambertville | 60 Bridge Street, Lambertville, NJ 08530 | the house
+- Kingwood Township Park | Frenchtown | 200 Union Road, Frenchtown, NJ 08825 | playground / main lot off Union Road (approximate is fine)
+- Lambertville Free Public Library | Lambertville | 6 Lilly Street, Lambertville, NJ 08530 | library building (the Lilly Mansion)
+- Landsdown Meadows and Trail | Clinton | 107 Lower Landsdown Road, Franklin Township, NJ (near Clinton) | parking at 107 Lower Landsdown Road (approximate is fine)
+- Musconetcong Gorge Preserve | Bloomsbury | 182 Dennis Road, Bloomsbury, NJ 08804 | main parking area at 182 Dennis Road (approximate is fine)
+- Union Forge Park | High Bridge | Washington Avenue, High Bridge, NJ 08829 | playground across Washington Avenue, along the river (approximate is fine)
+- Wescott Preserve | Stockton | 70 Raven Rock-Rosemont Road, Stockton, NJ 08559 | main parking area at 70 Raven Rock-Rosemont Road (approximate is fine)
+- Frenchtown Library | Frenchtown | 29 Second Street, Frenchtown, NJ 08825 | library building
+- Holland Free Public Library | Milford | 129 Spring Mills Road, Milford, NJ 08848 | library building
+- Uplands Reserve | Flemington | 103 Capner Street, Flemington, NJ 08822 | Capner Street lot for the Bernadette Morales Nature Preserve (approximate is fine)

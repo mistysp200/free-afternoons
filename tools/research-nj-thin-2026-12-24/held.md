@@ -130,6 +130,10 @@
 - **Other Elizabeth playgrounds (Carteret, Charles Harris, Coach Singley, Florida Street, Grier, Kopnicki, Masnicki, Van Arsdale, Wilson)** (Elizabeth): Single playgrounds, some with a basketball court; pocket parks. https://www.elizabethnj.org/630/All-Parks-Playgrounds
 - **Biertuempfel Park and other township parks** (Union): uniontownship.com refused the reader (access denied). https://www.uniontownship.com/Facilities?mobile=ON
 - **Neverland Fun** (Berkeley Heights): Ruled out earlier (conflicting hours, no open-play price); not re-read. https://neverlandfunnj.com/
+- **Oakwood Park** (New Providence): Dropped on second reading: the borough lists only a playground, benches, restrooms and turf fields at 1 Park Place / 1 Roessner Place. No reason to go beyond a sibling's game. https://www.newprov.us/DocumentCenter/View/276/Borough-Playgrounds-PDF
+- **Jefferson Park** (Elizabeth): Dropped on second reading: the city lists two playgrounds and a spray fountain at 441-487 Jefferson Avenue 07201 and nothing more, no hours. https://www.elizabethnj.org/630/All-Parks-Playgrounds
+- **Kellogg Park** (Elizabeth): Dropped on second reading: a playground and a spray fountain at 1145 Fanny Street 07201, pets allowed. Nothing more, no hours. https://www.elizabethnj.org/630/All-Parks-Playgrounds
+- **Reverend Dr. Denison D. Harrield Jr. Playground** (Summit): Dropped on second reading: a small neighborhood playground behind the Community Center (100 Morris Avenue, opened November 23, 2026). The city page names no equipment beyond "swings and slides". Look again if the city posts an equipment list. https://summitcommunityprograms.com/522/Reverend-Dr-Denison-D-Harrield-Jr-Playgr
 
 ### Middlesex
 
@@ -146,12 +150,13 @@
 - **American Hungarian Foundation Museum** (New Brunswick): No official page came up in search; not checked further.
 - **Old Franklin Schoolhouse** (Metuchen): No official page with visiting hours came up in search.
 - **Raritan Bay firehouse museum** (South Amboy): No official page came up in search.
+- **East Brunswick Public Library** (East Brunswick): READY except hours. Hours page (www.ebpl.org/hours-and-directions) and news pages fail with a client error, and the home page prints no hours. The only hours seen are on an undated copy whose holiday list ends in 2025: Mon-Thu 9-9, Fri 9-6, Sat 9-5, Sun 12-5, closed Sundays in August. Have: 2 Jean Walling Civic Center Drive 08816; 2024 National Medal finalist. A phone call or a look from the PC would settle it. https://www.ebpl.org/hours-and-directions
 - **Cheesequake State Park** (Old Bridge): STRONG LEAD. Only nj.gov runs a page for it and that host is off limits. The Trail Conference page now says it keeps no park pages. Needs a reader that may open nj.gov. https://www.nynjtc.org/park/print/911
 - **Johnson Park (with animal haven)** (Piscataway): STRONG LEAD. County park; county site refuses. The township list only gives 1050 River Road and dawn to dusk, no features. https://www.piscatawaynj.org/departments/recreation/township_parks_and_playgrounds.php
 - **Spring Lake Park, Thompson Park, John A. Phillips Preserve, Ambrose-Doty's Brook, Ireland Brook, William Warren Park, Middlesex Greenway, Davidson's Mill Pond** (Middlesex County): County-run; the county site refuses and no town page read describes them. Davidson's Mill Pond has a Rutgers extension garden, page not looked for (budget). https://www.middlesexcountynj.gov/
 - **Highland Grove Pool and Spray Park** (Fords): Members only by the day: guest passes ($12 adult, $10 child weekdays) need a member with you. Nonresidents can buy a season membership ($580 family in 2026). Look again in spring if season memberships are wanted. https://njwcc.com/wp-content/uploads/2026/05/2026-hg-member-packet.pdf
 - **Springwood Swim Club** (Colonia): Township pool with season memberships; packet not read, looks like the same members-only plan as Highland Grove. https://www.twp.woodbridge.nj.us/1054/Woodbridge-Township-Pools
-- **Woodbridge Community Center pool, mini golf and batting cages** (Woodbridge): Covered in the rinks record. No public swim hours or price found; mini golf shut until spring 2027. https://njwcc.com/mini-golf/
+- **Woodbridge Community Center pool, mini golf and batting cages** (Woodbridge): Same building as the roller rink record. No public swim hours or price found; mini golf shut until spring 2027. https://njwcc.com/mini-golf/
 - **South Plainfield Community Pool** (South Plainfield): Day passes exist, but residency proof is asked of all adults and no price or nonresident rule is given. Opens late May. https://southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Community%20Pool
 - **Metuchen Municipal Pool** (Metuchen): Membership pool; guest passes are bought ahead by members. Nothing for nonresidents on the page. https://metuchennj.org/resident/pool
 - **Metuchen parks (Oakland, Charles, Edgar)** (Metuchen): Borough recreation page has only court lights and permit notes, no features or hours. Edgar Field note about construction dates from 2023. https://metuchennj.org/departments/recreation
@@ -179,9 +184,55 @@
 - **Evergreen Skate Park** (Colonia): Ruled out earlier for want of hours, rules and street number; nothing new. https://www.twp.woodbridge.nj.us/775/Parks
 - **Sayreville parks (Kennedy, Burkes, War Memorial, Waterfront and 24 more)** (Sayreville): Borough list has names and streets only, no features. https://www.sayreville.com/documents/public_works/listofparks.pdf
 - **Perth Amboy waterfront, Bayview Park, Rudyk Park, Borinqueneers Park** (Perth Amboy): City page covers only planned work, some of it years old; no features, hours or opening dates. https://www.perthamboynj.org/government/departments/economic_community_development/park_developement
-- **Mannino Park and spray park; Geick Park** (Old Bridge): Township page has a Spray Park Rules heading with nothing readable under it; Geick is ball fields. No address for the spray park. Good spring lead. https://www.oldbridge.com/page/recreation/
+- **Geick Park; Mannino Park** (Old Bridge): Second reader: Geick Park is more than ball fields. Township page lists 40 acres on Route 516 with playground, tot lots, restrooms, picnic grove, sensory garden and jogging trail. No street number or hours there. Good candidate for the next batch. https://www.oldbridge.com/page/recreation/
 - **Veterans Park, Community Park and other North Brunswick parks** (North Brunswick): Directory shows five parks a page and only the first page could be read; Boyd, Brunswick Knolls and Colonial Gardens are small. https://www.northbrunswicknj.gov/Facilities
 - **Other Carteret parks** (Carteret): Names only on borough pages. Medwick Park is already listed. https://www.carteret.net/parks/
 - **Chuck E. Cheese Edison** (Edison): Chain restaurant and arcade; left for the owner to call. Not read. https://chuckecheese.com/edison-nj/adventurezone
 - **Activate Games Woodbridge; Playland on 34** (Woodbridge / Old Bridge area): Seen only in news and directory results; own sites not read. https://www.kidsempire.com/park/woodbridge
 - **South Amboy, Dunellen, South River, Spotswood parks** (Several): No parks page came up in search. Monmouth Museum in Dunellen belongs to batch X1. https://www.monmouthmuseum.org/dunellen
+- **Joyce Kilmer Park** (New Brunswick): Second reader: ordinary neighborhood park. Playground, courts and a spray pad; Recreation Park in the same city has more, with restrooms and parking. https://www.cityofnewbrunswick.org/residents/things_to_do/parks___gardens.php
+- **Babbage Park** (North Brunswick): Second reader: ordinary town park. The township page is a bare feature list (playground, courts, walking track, restrooms) with nothing that draws people from other towns. https://www.northbrunswicknj.gov/facilities/facility/details/Babbage-Park-3
+- **Willow Park** (South Plainfield): Second reader: one inclusive playground and shaded picnic benches behind Borough Hall, no hours or restrooms. Look again if the borough says it is wheelchair accessible. https://www.southplainfieldnj.com/spnj/Departments/Departments/Recreation%20Department/Parks
+- **Carteret Waterfront Park** (Carteret): Second reader: the only details are in a 2023 guide that says works are coming. No street, hours, mini golf price or season. Look again if the borough posts current details; the pier, mini golf and riverwalk would make it worth listing. https://www.carteret.net/wp-content/uploads/2025/07/2023-Carteret-Parks-Guide-Online.pdf
+- **Cottrell Farm Spray Park (Cottrell Farm Park)** (Old Bridge): STRONG SPRING LEAD. Township rules sheet (2025): 10 am to 7 pm, weather permitting, "The Spray Park is free for all", under 13 with an adult, no organized groups. Needs the street address and the season dates. https://5il.co/3gdpp
+- **Woodbridge Community Center ice rink** (Woodbridge): Closed for the final phase of construction; notice on the ice-skating page (picture uploaded November 2026) gives no reopening date. When it returns the page text says Friday 8 to 10 pm, Saturday and Sunday 2 to 4 pm. Roller rink is listed. https://njwcc.com/ice-skating/
+
+### Hunterdon
+
+- **Mine Brook Park playground** (Flemington): READY BUT FOR THE ADDRESS. New playground opened May 20, 2026: ages 2-12, toddler seats, belt swings and a "freedom swing" for all abilities. No street address on the pages read; the map PDF hit the hourly cap (raritantwpnj.gov/images/MineBrook_NoAerial-C.pdf). https://raritantwpnj.gov/government/news/764-raritan-township-celebrates-grand-opening-of-new-playground-at-mine-brook-park
+- **Holjes-Sheppard Memorial Park** (Lebanon): READY BUT FOR THE ADDRESS. New accessible playground (posted May 22, 2025), rubber surface, pavilion, equipment chosen by students. The borough page gives no street address. https://www.lebanonboro.com/News/View/2330/lebanon-borough-s-new-park-and-playground
+- **Kugler Woods Preserve** (Stockton): 220 acres on Route 29; "A 1/4-mile steep trail leads through the forest to a waterfall." No address or parking on the page read; try hunterdonlandtrust.org/visit-a-preserve/. https://www.kingwoodtownship.gov/recreation-page-list/264-parks-and-recreation
+- **Zega-Lockatong Preserve** (Stockton): Next to Wescott Preserve; land trust page not read (fetch budget). https://www.hunterdonlandtrust.org/portfolio-items/lockatong-preserve/
+- **Muddy Run Preserve** (Stockton): 184 Kingwood Locktown Road; meadows, woods, vernal pools. No trail or parking facts. https://www.kingwoodtownship.gov/recreation-page-list/264-parks-and-recreation
+- **Idell Preserve** (Frenchtown): 57 acres, "a short, pleasant stroll". No address or parking. https://www.kingwoodtownship.gov/recreation-page-list/264-parks-and-recreation
+- **Eversole-Hall House** (White House Station): Readington museum house of about 1753 on Route 523; tours by appointment only, so folded into the Bouman-Stickney tip. https://www.readington.gov/visitor/museums/eversole-hall-house
+- **Cold Brook School** (Readington): Readington Museums; no opening times or address on the page read. https://www.readington.gov/community/museum
+- **Tewksbury Public Library** (Oldwick): Closed for renovation, four to six months once work starts, no reopening date. Limited service Tue-Sat 9am-1pm at 18 Miller Ave, Oldwick (the county page says 16 Miller Street). List when it reopens. https://www.tewksburylibrarynj.org
+- **WoodsEdge Farm** (Stockton): Llamas and alpacas. Farm store Fri-Sun 10am-4pm only "until the end of the year"; Lunch with the Llamas was May 30, 2026, Shearing Fest 2027 date to come. Good for events. Address (78 Bowne Station Rd) only on the county tourism page. https://www.woodsedge.com/agritourism
+- **Emelise Alpacas** (Hampton): 73 MacKenzie Road. "Educational group tours are scheduled on the farm"; store hours page not read. https://www.emelisealpacas.com/page/8870/educationandtours
+- **The Bubbly Goat** (Stockton): Home page lists goat events but shows no dates, prices or visiting hours. https://www.thebubblygoat.com
+- **Deer Run Hay Company** (Flemington): Mini cow visits are ages 18 and up. https://www.deerrunhayco.com/farm-experiences
+- **Bobolink Dairy & Bakehouse** (Milford): Home page readable but holds no visiting or tour facts. http://www.cowsoutside.com/
+- **Readington River Buffalo Farm** (Flemington): Only a Facebook page linked from the county tourism site; no visiting facts read. https://explorehunterdonnj.com/Family-Fun
+- **Gorgeous Goat Creamery** (Kingwood Township): Not read (fetch budget). https://www.gorgeousgoat.com/
+- **Mad Lavender Farm** (Milford): Not read (fetch budget); summer lead. https://madlavenderfarm.com
+- **Bonacorsi Family Farm** (Flemington): U-pick at 1137 Croton Road per county tourism; own site not read. Spring lead. http://www.bonacorsifamilyfarm.com
+- **Big Bear Gear River Tubing** (Frenchtown): Tubing on the Delaware, 2876 River Drive; not read, summer lead. https://bigbeargearnj.com/pages/delaware-river-tubing
+- **Christmas tree farms (Charlie Brown's, Cole's Country, Holly Bough, Cherryville, Murray, Hall, Martin)** (Hunterdon): Season just ended; read in fall 2027. Links are on the county tourism page. https://explorehunterdonnj.com/Family-Fun
+- **Laport Reserve** (Hunterdon): No trail facts or address in either county guide. https://www.co.hunterdon.nj.us/DocumentCenter/View/15299/HOPE-2-Hunterdon-Outdoor-Parks-Exploration
+- **Schick Reserve** (Hunterdon): No trail details in the county guide. https://www.co.hunterdon.nj.us/DocumentCenter/View/1239/Hiking-Trail-Reference-Guide-PDF
+- **Tower Hill Reserve and Jugtown Mountain Preserve** (Union Township): Tower Hill: over 1.5 miles around grassland. Jugtown: long descent to Route 173. No addresses in the guide; plain next to the other preserves. https://www.co.hunterdon.nj.us/DocumentCenter/View/1239/Hiking-Trail-Reference-Guide-PDF
+- **Union Furnace Preserve** (Union Township): Steep Highlands Trail section on Van Syckles Road, colonial raceway ruins; rated difficult, no lot stated. https://www.co.hunterdon.nj.us/DocumentCenter/View/15299/HOPE-2-Hunterdon-Outdoor-Parks-Exploration
+- **South Branch Reservation sections (Pine Hill, Riverfield, Stanton Station, Sunnyside, Wings, Three Bridges)** (Hunterdon): Short fishing trails; roads named, no addresses or lots. Pine Hill overlook and the Riverfield stone beach are the best two. https://www.co.hunterdon.nj.us/DocumentCenter/View/15299/HOPE-2-Hunterdon-Outdoor-Parks-Exploration
+- **Turkey Top Preserve** (Hunterdon): Hiking is not permitted. https://www.co.hunterdon.nj.us/DocumentCenter/View/1239/Hiking-Trail-Reference-Guide-PDF
+- **Sourland Mountain Preserve (Hunterdon side)** (East Amwell): Loop with stream crossings, but no address or length in the county guide. https://www.co.hunterdon.nj.us/DocumentCenter/View/1239/Hiking-Trail-Reference-Guide-PDF
+- **Bulls Island Recreation Area** (Stockton): State park on nj.gov, a refused host; the township page has too little. https://www.kingwoodtownship.gov/recreation-page-list/264-parks-and-recreation
+- **Prallsville Mills** (Stockton): Only official page found is on nj.gov, a refused host. https://nj.gov/dep/parksandforests/historic/prallsvillemills.html
+- **Christie Hoffman Farm Park** (Tewksbury): Township page names it with no features or address. https://www.tewksburytwp.net/parks_and_recreation/
+- **Hunts Mill Park** (Clinton): Haver Farm Road; the town page gives no features. https://www.clintonnj.gov/node/3393
+- **Dunham Park Section, South Branch Reservation** (Clinton): About 12 acres on Halstead Street, no features or parking. https://www.clintonnj.gov/node/3393
+- **Bundt Park** (Clinton Township): 8 Red Schoolhouse Road; the township page gives an address only. https://clintontwpnj.gov/recreation-locations
+- **The Commons Park** (High Bridge): Gazebo and stage; it is the Columbia Trail trailhead, covered by the trail and greenway cards. https://highbridge.org/recreation/
+- **Solitude House** (High Bridge): No opening hours on the borough page; passed on the greenway. https://highbridge.org/recreation/
+- **Lenape Park and Lone Cedar Park** (Flemington): Only map PDFs linked, not read. https://www.raritantwpnj.gov/recreation-page-list/254-raritan-township-parks
+- **Deer Path YMCA pool** (Flemington): Newest pool schedule found is early 2025; no day-pass price. https://ymcarivercrossing.org/sites/default/files/2025-01/Deer%20Path%20Pool%20February.pdf
