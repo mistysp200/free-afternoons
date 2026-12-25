@@ -231,6 +231,12 @@ catch (e) { fail("starting-location tests: " + e.message); }
 { const H = require("./parking-hint.js"), bad = []; for (const d of [".", "nh", "nnj", "reddeer"]) { if (!fs.readFileSync(path.join(d, "index.html"), "utf8").includes(JSON.stringify(H.PKM))) bad.push(d + "/index.html words differ");
     for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")()) if (p.pkm && (p.pa || !H.NONE.test(p.pk || ""))) bad.push(p.n); }
   bad.length ? fail("parking hint (run tools/parking-hint.js --write): " + bad.slice(0, 5).join("; ")) : ok("parking hints match"); }
+/* restrooms by common sense (tools/restroom-rule.js): a reminder, not a failure; an official "no" on an assumed one does fail */
+try { const P = require("./restroom-rule.js").plan(), n = Object.entries(P).filter(([, o]) => o.add.length).map(([r, o]) => r + " " + o.add.length), un = Object.values(P).flatMap(o => o.unknown), cl = Object.values(P).flatMap(o => o.clash);
+  if (cl.length) fail("tagged with restrooms, but the listing says there are none: " + cl.join("; "));
+  if (un.length) fail("restroom rule: names in tools/restroom-rule.js not in the listings: " + un.join("; "));
+  n.length ? console.log("! restroom rule: places waiting (" + n.join(", ") + "): node tools/restroom-rule.js --write") : ok("restroom rule applied"); }
+catch (e) { fail("restroom rule: " + e.message); }
 /* would a parent say "how did you miss that?" (tools/region-check.js): a region with a list of big names must have every kind of outing and every big name */
 try { ok("big attractions: " + execFileSync(process.execPath, ["tools/region-check.js", "me", "nh", "nj", "ab", "--fail"], { encoding: "utf8" }).trim().split("\n").map(l => l.split(":")[0]).join(" and ") + " have every kind of outing and every big name"); }
 catch (e) { fail("big attractions missing (add them, or a written reason in tools/region-check.json):\n" + (e.stdout || e.message)); }
