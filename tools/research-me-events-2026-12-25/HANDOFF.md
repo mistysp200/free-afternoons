@@ -1,6 +1,6 @@
 # Maine family events from calendars: hand-off for a PC session
 
-Made December 25, 2026. Nothing here is live and `main` was not touched. 99 events for the Maine site, each read at its source and read again by a second reader, except Youth Curling (Belfast) and the January ice skating (Presque Isle), which were read once.
+Made December 25, 2026. Nothing here is live and `main` was not touched. 99 events for the Maine site, each read at its source and read again by a second reader, except four that were read once: Youth Curling (Belfast), the January ice skating (Presque Isle), and the second shows of Magic Tree House (May 1) and Star Wars in Concert (May 23).
 
 It can go up before or after the Maine bundle (`tools/research-me-bundle-2026-12-25`). Stage 1 needs no pins and nothing from the bundle, so it fits in the same session as the bundle's own Stage 1.
 
