@@ -12,7 +12,7 @@ const EDITS = [
 let done = 0, skip = 0;
 for (const [f, was, now] of EDITS) {
   const s = fs.readFileSync(f, "utf8");
-  if (s.includes(now)) { console.log("already done:", f, now.slice(0, 50)); continue; }
+  if (s.includes(now) || s.includes(now.replace('REGION==="me"&&', '(REGION==="me"||REGION==="nh")&&'))) { /* the second form is after New Hampshire's apply-code.js */ console.log("already done:", f, now.slice(0, 50)); continue; }
   if (s.split(was).length !== 2) { console.log("SKIP (text not found once):", f, was.slice(0, 60)); skip++; continue; }
   fs.writeFileSync(f, s.replace(was, () => now)); done++;
 }

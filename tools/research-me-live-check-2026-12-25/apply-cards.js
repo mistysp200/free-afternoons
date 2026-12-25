@@ -5,7 +5,7 @@ const L = JSON.parse(fs.readFileSync(path.join(__dirname, "card-fixes.json"), "u
 const files = { place: "places.js", event: "events.js" }, text = {}; let done = 0, skip = 0;
 for (const k in files) text[k] = fs.readFileSync(files[k], "utf8").split("\n");
 for (const c of L) {
-  const lines = text[c.kind], head = `{n:${S(c.n)},`, at = lines.map((s, i) => s.startsWith(head) && s.includes(c.kind === "place" ? `t:${S(c.t)}` : `at:${S(c.at)}`) ? i : -1).filter(i => i >= 0);
+  const lines = text[c.kind], head = `{n:${S(c.n)},`, at = lines.map((s, i) => s.startsWith(head) && (c.kind === "place" ? [c.t, ...(c.set.t || [])].some(t => s.includes(`t:${S(t)}`)) : s.includes(`at:${S(c.at)}`)) ? i : -1).filter(i => i >= 0);
   if (at.length !== 1) { console.log("SKIP (found " + at.length + ")", c.n); skip++; continue; }
   for (const [f, [was, now]] of Object.entries(c.set)) {
     let s = lines[at[0]]; const row = new Function("return " + s.replace(/,\s*$/, ""))(), cur = row[f] === undefined ? null : row[f];
