@@ -8,15 +8,23 @@ Nothing here goes on the site as it stands. The first list has full facts in `he
 - Jones Farm Conservation Area, Gilmanton (Belknap): No page gives a trailhead, road or parking, and the land is still a working farm with only 98 of 121 acres open. Hold unless the town's 2026 map (a picture, no readable text) shows where to park.
 - Tilton Island Park, Tilton (Belknap): The footbridge onto the island closed in 2021 and was craned out for repair in August 2025, due back by fall 2026. Nothing found says it's back. Hold until Tilton or Northfield says it reopened.
 - Schoolhouse Park, Rindge (Cheshire): Matches, but the page gives one line: a 0.3-mile trail to a brook.
+- Hinsdale Farmers' Market, Hinsdale (Cheshire): The town's new parks page no longer mentions the market. The May 2026 committee minutes say markets ran every other Saturday, not weekly, and the October minutes say it stopped in September. A bigger 2027 market is planned with no dates or hours yet. Recheck hinsdalenh.gov/newsletter in April 2027.
 - Swanzey Historical Museum, West Swanzey (Cheshire): Real, but the page names no exhibits, no price and no kids' angle. Page's hours table adds Mondays 1 to 4; founded in 1987, 'entirely by volunteers' not stated. Bath flag added under the staffed museum rule.
 - Cohos Historical Society Depot Museum, North Stratford (Coos): The Railroad Room is part of Stratford Public Library, already on the site; the historical society's own museum, elsewhere in town, is closed for renovations. Add to the library card instead: small railroad museum and a working O-scale model railroad, open library hours (https://stratfordnh.gov/about/).
 - Randolph Community Forest and Pond of Safety, Randolph (Coos): A drive down a forest road to a fishing pond, with no marked family walk or facilities described; the Randolph walks already carded are better picks
 - Mechanic Street Covered Bridge, Lancaster (Coos): A 94-foot bridge with live traffic and nothing else there; works better as a line on the Lancaster Farmers' Market card
 - Dry River Campground, Harts Location (Carroll): Part of Crawford Notch State Park, already listed, with nothing just for kids
+- Historical Newport Quest, Newport (Sullivan): The clue sheet couldn't be opened on the second reading because the Vital Communities site was down on December 25. Facts not disputed; put it back once the PDF opens.
+- Monadnock Mills Area Quest, Claremont (Sullivan): The clue sheet dates from 2010, the prize depends on the inn's front desk, and the quest page was down on the second reading. A call to the inn (is the box still there?) plus a working page would settle it.
+- Cornish Flat Village Quest, Cornish (Sullivan): The clue sheet couldn't be opened on the second reading because the Vital Communities site was down on December 25. The sheet is said to be from May 2026; put the card back once the PDF opens.
+- Reservoir Lot Trails, Charlestown (Sullivan): Even the easier loop is rated moderate, and the pump house and pond wildlife rest on a town Word file that couldn't be read a second time. The Charlestown Nature Trail covers the town better.
+- Jaffrey Civic Center, Jaffrey (Cheshire): A free art gallery with nothing for kids posted right now. Worth a card if children's classes come back.
 - Milne Nature Sanctuary, Durham (Strafford): Real and open, but 1.5 acres with benches and no trail. Garden is known only from the gift terms, so it moved to the fact.
 - Scoutland, Rollinsford (Strafford): Hold. Only source is a past registered walk (July 30, 2026). No official page gives a trailhead, parking or says it's open for walk-ins; the road name isn't on the page either. A town or SELT property page would settle it.
+- Long Hill Memorial Park, Dover (Strafford): The playground rests on a 2009 city list alone; only the courts and dog park are confirmed lately. A look at the park or a call to Dover Recreation, 603-516-6401, would settle it
 - Broad Street Park, Claremont (Sullivan): Every fact matches, but it's a 3/4-acre green with monuments; the winter light display is the only real family reason to go.
 - Prentiss Covered Bridge, Langdon (Sullivan): Facts match, but the only official source is a 1973 form that already said beams and planks needed repair; nothing newer shows it's safe to walk. Suggest folding it into the Cold River Covered Bridge card.
+- Bedford NH Farmers' Market, Bedford (Hillsborough): Vendors in a taproom parking lot; no music, activities or play space for kids on its page
 
 ## Cheshire County: held, ruled out, and walked with nothing found (Dec 24, 2026)
 
@@ -138,6 +146,68 @@ Nothing here goes on the site as it stands. The first list has full facts in `he
 - Harris Center snowshoe hikes: adult pace, or full. Its two family programs in Hancock and the homeschool series are already listed under Hillsborough or in the feed; Winter Wild Night, March 5, 5:30-6:30pm, Hancock, is new and could go on that card.
 - Squam Lakes Natural Science Center Wild Winter Walks (Holderness, Sundays, ages 7 and up, $18): Grafton county, read by the feed.
 - No New Year's Eve fireworks or First Night found in these three counties on an official page.
+
+## Coos and Sullivan, last round: held and walked (Dec 25, 2026)
+- Shrine of Our Lady of Grace, Colebrook: ruled out. A Catholic travel guide says it closed in 2021, and a news story covers its final Mass. No official page left.
+- Plainfield Village Quest, Plainfield, https://vitalcommunities.org/quest/plainfield-village/ : 45 minutes, easy, starts at Plainfield Cemetery on Route 12A. The clue sheet is a Word file I couldn't open. Named in the tip on the Victor Hewes Memorial Park card. Reading it would settle a card of its own.
+- Four Corners Cemetery Quest, Croydon (15 minutes) and Dunbar Hill Cemetery Quest, Grantham (75 minutes, steep hill on a road): both folded into the Historical Newport Quest tip rather than thin cards of their own.
+- Kidder Brook Quest, Springfield: listed as closed because of trail conditions.
+- Moore Reservoir picnic areas, Dalton and Littleton, https://www.greatriverhydro.com/?p=17323 : seven areas, day use, some Memorial Day to Columbus Day. The owner's map is a picture and no page gives roads or towns. The state's water access map shows a picnic area at Pattenville. Needs road directions from Great River Hydro (802-291-8104).
+- Hubbard Hill State Forest Trail, Charlestown, https://www.trailfinder.info/trails/trail/hubbard-hill-state-forest-trail : 2.2 miles one way beside power lines and snowmobiles, and it ends near a shooting range. Not a family pick.
+- Deer Mountain Firetower Trail, Pittsburg, https://www.trailfinder.info/trails/trail/deer-mountain-firetower-trail : 4 miles round trip, old tower with almost no view, trailhead at the end of a logging road. Left off.
+- Town Park, Pittsburg, https://pittsburg-nh.gov/town-park/ : monuments, flags, a snow roller and a cannon, with a gazebo planned. No playground or rink named on any town page. Used on Old Home Day.
+- Happy Corner and River Road covered bridges, Pittsburg: town site has no page for them; only hobby and tourism pages turned up.
+- Woods Without Gile and Star Lake Farm/Pitcher Hill, Springfield: 2024 and 2023 map PDFs on ausbonsargent.org opened but are pictures with no text. Ausbon Sargent, 603-526-6555, can give parking and lengths.
+- Duck Pond Trail, and Lady Slipper and Moose Trail, Lempster: both town map PDFs opened but are pictures with no text. Lempster Historical Society's small museum (4 Second NH Turnpike) lists no hours.
+- Journey's End (Bell-Cofield Forest), Washington, https://forestsociety.org/property/journeys-end-bell-cofield-forest : its own page says no trails and no parking.
+- Newport's Wilmarth Park, Elephant Rock and Pollard Mills Falls, https://newportnh.gov/1286/Recreation-Areas : each town page is a name, a map and a photo. One line from the town on what's there would settle them.
+- Dalton town page lists only Forest Lake (already on the site), David Dana Forest, the gold mine and a rally driving school.
+- Croydon town site: no beach, park or museum page.
+- Goshen conservation commission page names no trails.
+- Horne Field, Berlin (playground, picnic area, tennis, boat ramp, 6 acres), https://www.berlinnh.gov/DocumentCenter/View/632/Printable-Facilities-List-PDF : no city page gives its street. One call to Berlin Recreation (603-752-2010) settles a good card.
+- Memorial Field and Ramsey Hill playgrounds and Hutchins Street Park (playground and pick-up rink), Berlin: same city list, no addresses.
+- Walking Tour of Berlin (PDF), https://www.berlinnh.gov/DocumentCenter/View/631/Walking-Tour-of-Berlin-PDF : found, but the fetch service's cap on that site stopped me five times. Read it, then decide.
+- Androscoggin Valley Chamber's hiking list, https://androscogginvalleychamber.com/things-to-do/hiking/ : same cap, not read. A lead for short walks near Berlin and Gorham.
+- LaValley Family Community Center, Newport: town pages, a USDA sheet and the Valley News confirm a gym, game room and drop-in fees, but no page gives kids' drop-in times or the fee. Call 603-863-1332.
+- Limitless Playground on Gorham's Town Common: an inclusive playground the town backed in 2021, to be built if a federal grant came. No page says it opened. Call 603-466-3322; a strong card if it did.
+- Halls Pond Trail, Charlestown, https://trailfinder.info/trails/trail/halls-pond-trail : nice 2-mile pond loop, but the road needs high clearance and the brook crossing is rocks. Left off.
+- Kiwanis Park, Colebrook, https://k08796.site.kiwanis.org : newly seeded, no address or list of what's there.
+- North Country Community Recreation Center (pool), Colebrook: no site of its own found; chamber listings stop at 2020. Call 603-237-4019.
+- Colebrook Recreation, https://colebrookrecreation.weebly.com : classes and leagues only, no facility named.
+- Cite Ecologique ecovillage farm, Colebrook, https://www.nhgrand.com/things-to-do/ecotourism/ : a tourism page says visitors are welcome May to October on 315 acres of farm and trails, but the newest open house found is 2018 and it has no site of its own in search. A call would settle it.
+- CJEJ Farm wagon and sleigh rides, Columbia: same tourism page only; private hire.
+- Great North Woods Center for the Arts, Columbia, http://www.gnwca.org/ : no family shows listed now.
+- Gorham's Power Island and Undermine bike loops (3 miles): rated easy but with rock gardens and narrow bridges. Pine Mountain's Pump House loop is the better kids' pick.
+- Pontook Reservoir, Dummer: state map lists a boat ramp and shore fishing, and the moose page names only "Route 16 north of Milan". No official page describes the viewing area.
+- Thirteen Mile Woods Community Forest, Errol: no page for visitors with a trail or parking.
+- Acworth, https://www.acworthnh.net/history : 1821 church and one of nine rows of horse sheds left in the state. A five-minute stop. No trail, park or museum page.
+- Claremont MakerSpace: no kids' or family hours on its pages.
+- Valley View Maple Farm, Springfield and Haynes Call Sugar Bush, Colebrook: no visitor hours. The state maple directory shows none with visitor hours in Coos or Sullivan outside Maple Weekend in March.
+- Weeks Forest (Forest Society) is in Gilford, not Lancaster. No Forest Society land with a marked trail turned up in Coos beyond Washburn Family Forest, already written.
+- Ammonoosuc Conservation Trust: its site didn't come up in search and no Coos property of theirs with a trail was found.
+- Kinds with no official page found in either county: horseback rides open to the public, indoor play, climbing, trampoline, escape rooms, corn mazes, pick-your-own in Coos.
+- Dates for the events side: Sullivan County Farm Day was September 26, 2026, 10 to 4, free, at farms in Plainfield, Newport, Grantham, Claremont, Goshen and Charlestown. Look for the 2027 date in summer: https://extension.unh.edu/event/2026/09/sullivan-county-farm-day
+- Towns with no visitor place on any official page: Stewartstown (town), Errol (town), Dummer, Croydon, Unity and Lempster beyond what's written.
+
+- Cornish Swimming Area, Cornish: the town's 2023 post doesn't say whether visitors may swim. One call to Town Hall settles it. Full facts were written.
+
+## Strafford and Cheshire, last round: held or ruled out (Dec 25, 2026)
+- Horatio Colony House Museum, 199 Main Street, Keene, https://horatiocolonymuseum.org/ : the home page opens but gives no visiting hours, and the "Planning a Visit" page would not load (robots file unreachable, twice). Settles it: hours, season and tour cost from that page or a call.
+- Alstead Historical Society Museum, 5 High Street, Alstead, https://alsteadnh.org/historical-society : open "during the summer months or by appointment", dates only on Facebook and the sign. Look again in June.
+- Friends/town pages for Marlborough, https://www.marlboroughnh.org/ : a town beach with its own ordinance exists; menu only. Settles it: the ordinance (nonresidents?).
+- Richmond Town Beach at Cass Pond, https://www.richmond.nh.gov/ (Parks & Recreation Commission page): "Permits are for full-time residents only." Ruled out.
+- Barrington lakes: the town's 2019 recreation plan says residents "have no public access to any of the beaches on the lakes and ponds". Swains Lake is a boat launch only on official pages. Ruled out as an outing.
+- Barrington Community Playground, 105 Ramsdell Lane: the town's own pages name it but describe nothing. Settles it: one line on what's there.
+- Children's Woods and Carey Park, Jaffrey, https://townofjaffrey.com/545/Properties : the map and flyer is a scanned picture with no readable text; the brochure only says "Blake St. Park by ball fields". Settles it: someone reads the flyer (parking, length).
+- Cheshire Pond, Jaffrey: same as the last round.
+- Somersworth: Jules Bisson Park (dated playground, muddy lot), Riverwalk (steep, overgrown) and Malley Farm (overgrown, no signs), all from the planning commission's 2020 report https://strafford.org/uploads/documents/plans/rpc/pathwaystoplay_somersworthreport_2020.pdf : weak, and the city's site refuses. Mast Point Dam: only on the city's site.
+- Summersworth Historical Museum, Somersworth: no website of its own found, city site refuses. Settles it: hours by phone.
+- Rollinsford town parks (Gold Star, Morton Memorial, Salmon Falls Park): names only on the regional list; the town's page describes none.
+- Farmington: Fernald Park (playground, basketball) and Edgerly Park named only on the regional list and in minutes; no address or description on a live town page.
+- Madbury: Hayes Hill Park, Demerritt Park and Tibbetts Field are ball fields or names only.
+- Middleton Park (playground, fields): the regional list calls it a school park. Same as Dec 24.
+- Milton (town beach, Jones Brook Park, Veterans Memorial Park): only on the town's site, which refuses.
+- Guppey Park, Dover: the rink and pool already have cards. The skatepark there gets its own.
 
 ## Strafford County: held or ruled out, Dec 24 (places)
 - Mendums Pond Recreation Area (UNH), Barrington, https://campusrec.unh.edu/facilities/mendums-pond : closed for the rest of 2026 for low water, no lifeguard, public use and prices not on the page. Recheck in June 2027.

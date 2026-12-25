@@ -53,6 +53,20 @@
 - Seacoast Eat Local's Stratham page heads its dates "2025-2026 season", but every date listed is a Saturday only in 2026-27 and matches its 2026-2027 listing, so used as 2027.
 - Winter-only markets have their own cards, named for the town, since the summer markets are run by others elsewhere.
 
+## Coos and Sullivan, last round: calls I made (Dec 25, 2026)
+- Valley Quests get cards when they take 45 minutes or more in a village worth the drive: Newport, Claremont, Cornish Flat, Sunapee Harbor. The tiny ones (Croydon, Grantham, Blow Me Down Mill) and Plainfield's are tips on other cards. No page lists a fee, so "Free".
+- Sunapee Harbor Quest is off the main Valley Quest list, but the lake association still lists it first for its patch. The start building is the LSPA Center for Lake Studies, already a card; the walk is a different thing to do, so it gets its own.
+- Washington Historical Society: two cards, because the barn museum and the East Washington schoolhouse are miles apart with different hours.
+- Milan playground: source is the foundation that paid for it, not the town or school. School-hours caution is mine.
+- Muddy Paw Sled Dog Kennel: private and pricey, but plainly for families (ages 2 and up). The address only comes with a booking, so it's an area pin.
+- East Side Trail: I added "and Devil's Jacuzzi" to the name so parents can find it. Pine Mountain also carries "and the Pump House Loop" for the same reason.
+- Community Field, Berlin: the street corner is from a 2017 news story.
+- Cornish Swimming Area: the town's 2023 note invites people without saying residents only. Drop it if you want a clear yes for visitors.
+- Camp Morgan, Washington: card is about the trails and playground, with the town beach left as a question to ask.
+- Gorham has two new cards that share a gravel path (Recreational Trail and Pine Mountain). Different lots and different kids.
+- Weakest three: Lake Francis Trail (shared with ATVs), Farnum Trails, Reservoir Lot Trails.
+- Restroom tag from the owner's rule on the two staffed museums only.
+
 ## Strafford County: edge-case calls, Dec 24
 - Durham's Longmarsh Preserve gets its own card though the Sweet Trail is listed: different lot, own short trails.
 - Granite State Fair is written from 2026 dates and prices; 2027 not out yet.

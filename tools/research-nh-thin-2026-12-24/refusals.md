@@ -36,6 +36,17 @@
 - WebFetch shared budget (400 an hour for all helpers) ran out repeatedly from 16:59 UTC on 2026-12-24.
 - www.visitnh.gov, 2026-12-24: opened its farmers' market page once by my mistake (the host is on refused.txt). It loaded but named no markets; nothing from it is used. Not opened again.
 
+## Coos and Sullivan, last round: refusals (Dec 25, 2026)
+- No site refused.
+- Limits on our side, not the sites': the shared page-reading budget ran out about 02:35 and 03:10 UTC. The fetch service also caps some sites across all its users: berlinnh.gov (walking tour PDF), androscogginvalleychamber.com, sunapeehistoricalsociety.org (collections page), washington.nh.gov and newportnh.gov had pages I couldn't open.
+- washingtonnh.org is the old address of washington.nh.gov; some old links on it are dead.
+- Left alone, already on the refused list: sunapeenh.gov (Ledge Pond, Wendell Marsh and Webb maps, beaches), fs.usda.gov, visitnh.gov, omnihotels.com, nhdfl.dncr.nh.gov.
+- Map PDFs that opened but are pictures with no text: Great River Hydro's Moore map, Ausbon Sargent's Woods Without Gile and Star Lake Farm maps, Lempster's two trail maps.
+
+## South, last round: refusals (Dec 25, 2026)
+- horatiocolonymuseum.org: robots file unreachable on two inner pages (home page came from a stored copy). A fault more than a refusal; not pushed.
+- Not fetched, on the refused list: rochesternh.gov, somersworthnh.gov, miltonnh-us.com, marlownh.gov, walpolenh.us.
+
 ## Strafford County: refusals, Dec 24
 - rochesternh.gov, somersworthnh.gov, miltonnh-us.com, woodmanmuseum.org, churchillrink.org: on the refused list, not fetched. news.rochesternh.gov is part of the same city site, so left alone too.
 - No new host refused. The WebFetch service itself ran out of its shared hourly allowance several times (our side, not the sites').
