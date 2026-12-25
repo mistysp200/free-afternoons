@@ -2,6 +2,12 @@
 
 Nothing here goes on the site as it stands. Copied from the research notes; a few lines may have been overtaken by a later reading.
 
+## Dropped at the second reading
+
+- Harlech Provincial Recreation Area & trout pond (Nordegg): It is an off-highway-vehicle staging campground, status Seasonal Closure, hand pump water "not safe for consumption", no toilets or day use named, and the stocked pond is 5 km away with nothing said about parking there. Not worth a family trip as a card.
+- Canmore Cave Tours (Canmore): An adventure outfit, not a family business: ages 10 and up, $129 a kid plus GST, a 30 to 40 minute uphill hike to the entrance and an 18-metre rappel on the bigger tour. The facts on the card are right if the owner wants it anyway.
+- Rocky Mountain House Museum opening day (Rocky Mountain House Museum): Only the first Monday back after renovations, with regular hours and no program. It belongs on the museum card as the reopening date.
+
 ## cal-fun: Held
 
 - MNP Community & Sport Centre, Calgary, https://mnpcentre.com/membership-admission/rates : five pools, open to the public, but daily admission prices and public swim times don't come through as text (price table and schedule are loaded another way). Known: under 9 within arm's reach of an adult; hours Mon-Fri 5-11, Sat 6-10, Sun 7-10; Fair Entry card pays 50% of daily admission; teach pool closed Dec 7-28, 2026; prices include GST. Needs a browser read, then it is a solid add.
@@ -28,10 +34,43 @@ Nothing here goes on the site as it stands. Copied from the research notes; a fe
 
 - None. Prototype: Skyview is in as tier 3 because it is open to the public, but it is the one to drop if you want only family places.
 
+## cal-parks: Held
+
+- Olympic Plaza, Calgary, https://www.calgary.ca/planning/projects/olympic-plaza-transformation.html : "the plaza will be closed from January 2025 through to 2028". A winter skating rink is planned for the rebuilt plaza.
+- Douglas Fir Trail / Lawrey Gardens, Edworthy Park to Cedar Crescent SW, https://www.calgary.ca/parks/douglas-fir-trail.html : "closed in winter and early spring" for ice, and part of the regional pathway there is closed "until September 2027". Strong add once it reopens: 2.5 km, some Douglas-firs about 500 years old and up to 7.5 feet across.
+- McHugh Bluff, along Crescent Rd NW from 10 St NW to Centre St N, https://www.calgary.ca/parks/mchugh-bluff.html : skyline view, stairway with a viewing platform, but the page still carries a pathway closure notice worded for 2022, so the current state can't be told.
+- Central Memorial Park, 1221 2 St SW, https://www.calgary.ca/parks/central-memorial-park.html : monuments, a national heritage library and year-round washrooms (9 to 5). Nothing on the page for kids; the library is the draw.
+- Barb Scott Park, 12 Ave and 9 St SW, https://www.calgary.ca/parks/barb-scott-park.html : the Chinook Arc artwork. The Olympic Plaza page names natural-ice skating here, but it isn't in the City's rink status table. Recheck in January.
+- River Park, 1504 50 Ave SW, https://www.calgary.ca/parks/river-park.html : mainly a large off-leash area above Sandy Beach. Noted on the Sandy Beach record.
+- Skateparks left out as thin (one line each on the City page, https://www.calgary.ca/rec-locations/skate-parks.html): Bowness 4324 77 St NW (near Bowness Park); Mid Sun 50 Midpark Rise SE (flow style); CKE 1015 73 Ave SW; Deer Run 2223 146 Ave SE; Carrington, Carrington Blvd and 140 Ave NW; Seton 3823 202 Ave SE (street style). Rocky Ridge, 11300 Rocky Ridge Rd NW, is in the City dataset but not on the skatepark list, and the planning page still says "under construction". Official points for all but Seton: https://data.calgary.ca/resource/hxfu-6d96.json
+- Toboggan hills left out as thin: Marlborough Community Association 636 Marlborough Way NE; Deerfoot Athletic Park 1503 16 Ave NE; Glendale Park 2225 45 St SW (already in researched-not-live); Sacramento 10404 Sacramento Dr SW (dry pond). The City list gives an address and nothing else.
+
 ## cal-pools: Held
 
 - Village Square Leisure Centre (Calgary), 2623 56 St NE, https://www.calgary.ca/planning/parks-rec/village-square-repairs-and-upgrades.html : closed Aug 31, 2026 for a rebuild, "Estimated facility reopening: End of 2027". No firm date. The library and arenas there are still open (arenas close March 2027, back mid-September 2027).
 - Beltline: closed for good (per the assignment), not on the City's pools page.
+
+## edm-lib: Held
+
+- No branch held: all 20 besides Milner are in.
+- Event held: Sprucewood STEAM Lab, Thursdays, ages 9-12, 2027-01-07 to 06-24 (event 6adb93ed377296003a4e1aae). The calendar's start time is a typo (3:30 am to 4:30 pm), probably 3:30 to 4:30 pm. Recheck in January.
+
+## edm-parks: Held
+
+- Big Island Provincial Park, Edmonton: https://albertaparks.ca/parks/central/big-island-pp/information-facilities/day-use/big-island/ : river access only today; gravel road, parking lot, trail and vault toilet under construction December 2026 to June 2027. Look again in July 2027.
+- Edmonton Bike Park (Queen Elizabeth Park): news leads say the opening was pushed to 2027, and no City page describes it. Look again in summer 2027.
+- Edgemont Community Park: https://www.edmonton.ca/projects_plans/parks_recreation/edgemont-community-park : "expected to be open by the end of 2026", opening not confirmed.
+- Alex Decoteau Park, 10230 105 Street NW: https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/alex-decoteau-park : page rate limited every time, never read.
+- Beaumaris Lake / Beaumaris Park, 10210 155 Avenue NW: only a design report and a walking map PDF, not read. No City park page found.
+- Goldstick Park, 4210 101 Avenue NW: no page found beyond the address list.
+- Coronation Park, 11425 142 Street NW: mostly picnic sites; the page says the planetarium washrooms are temporarily closed. The new rec centre there is in edm-rec.
+- Mactaggart Sanctuary (beside Larch Sanctuary), Fulton Creek Marshland, Kinistinaw Park, McConachie Natural Playground, Central McDougall Park: real, but too few official facts found for a card.
+- Other City spray parks of the larger "Spray Park" type: Poplar Park (16410 82 Street NW), Cy Becker (270 Cy Becker Boulevard NW), G. Edmund Kelly (15005 79 Street NW): neighbourhood parks, dataset only.
+
+## edm-rec: Held
+
+- Lewis Farms (now mistahaya wîkihk Community Recreation Centre): opens fall 2028. https://www.edmonton.ca/projects_plans/parks_recreation/lewis-farms-community-recreation-facility
+- Peter Hemingway: rehabilitated and joined to Coronation Park Sports and Recreation Centre (already a record), not a separate place now.
 
 ## rockies: Held
 
@@ -78,3 +117,21 @@ Nothing here goes on the site as it stands. Copied from the research notes; a fe
 - PD Day Camps (ages 7-11), https://rockymtnhouse.com/p/daycamps : registered camps, no dates or prices on the page.
 - Rocky Rams hockey: no readable team or league site found; one broadcaster page gives Feb 5, 2027 against Sylvan Lake with no time or place.
 - Leslieville Antique Days, corn mazes, u-picks, trail rides: only tourism or directory leads found, no official page.
+
+## west: Held
+
+- Drayton Valley Thunder home games (AJHL), Team Auctions Centre, 5737 45 Avenue. The schedule loads by script, so draytonvalleythunder.ca/schedule and ajhl.ca/stats/schedule read back empty. Tickets are at https://draytonvalleythunder.admitone.com/ (rate-limited twice, never read). Needs a browser. The arena itself is in the new file.
+- January 2027 public skating at Team Auctions Centre: https://www.draytonvalley.ca/wp-content/uploads/2026/12/Skating-Info_Jan_2027.pdf (and Skating-Info_Dec_2026.pdf in /2026/11/). Rate-limited each time. Good source of weekly events: read it next.
+- Seba Beach Heritage Museum, Pavilion, pier and farmers' market: https://www.sebabeach.ca/heritage-society , /forestry-parks-docks-piers , /pavilion-information , /seba-beach-farmers-markets. Rate-limited. The home page confirms the museum, outdoor washrooms at the Pavilion (closed in winter) and the August long weekend Regatta with a parade and fireworks. No address or hours read.
+- Coyote Lake Conservation Area, about 30 km northwest of Warburg: https://natureconservancy.ca/en/blog/archive/coyote-lake-a-conservation.html. Trails, gazebo and picnic tables, but no directions, trail lengths or parking on any official page read, and access to the lake itself is not allowed.
+- Sassy G's Adventure Farm, 51009B Range Road 273, Parkland County: https://sassygs.ca. Farm animals and a ninja course. Admissions page rate-limited twice; an earlier round found two clashing price sets. Strong pick once prices and hours are read.
+- Eagle Point Loppet 2027: no 2027 date found (2026 was January 24). pembinanordic.com and nordiqalberta.ca rate-limited. pembinanordic.ca may also give trail fees, ski rentals, washrooms and parking for the Pembina Nordic Centre card.
+- Fire & Ice Festival, Drayton Valley: the Town's page still shows February 18, 2024. Check in January.
+- Family Day 2027 (February 15): no town out here had posted anything yet.
+- Sardine Lake (between Carnwood and Alsike): stocked trout and a seasonal dock, no address, washrooms or parking. https://www.brazeau.ab.ca/live-and-play/recreation-facilities/day-use
+- Chip Lake campground and playground, near Wildwood: one line at https://www.yhcounty.ca/explore/recreation/outdoor-recreation, no season or fees.
+- Lessard Lake Public Campground, Lac Ste. Anne County: play park, showers, boat launch, but a gated booking campground with no day use mentioned.
+- Evansburg Arena / Pembina Rec-Plex, Onoway Arena (5004 53 Ave), Sangudo Arena, Rich Valley Arena, Darwell Outdoor Rink: official lists give names only, no public skating times.
+- Thunder Alley bowling, 5708 50 Ave, Drayton Valley: still no site of its own.
+- East Pit Lake, Muir Lake, Gainford and Ascot Beach (Parkland County secondary parks): address only, nothing on what's there.
+- Mayerthorpe: outside the town list.

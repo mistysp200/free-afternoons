@@ -12,11 +12,35 @@
 - Brookfield Residential YMCA at Seton: pk: same, "Parking" listed for the library inside. https://www.calgarylibrary.ca/your-library/locations/seton
 - Calgary Central Library: holiday hours to check on the card: Dec 24 and 31 open until 5 pm; Dec 25, 26 and Jan 1 closed. https://www.calgarylibrary.ca/your-library/locations/ Its card text was not compared beyond the short list line.
 
+## cal-parks: Fixes to live cards
+
+- Confederation Park toboggan hill (BIGGEST ONE): the card covers only the hill. The park page (https://www.calgary.ca/parks/confederation-park.html) has a natural playground "designed to celebrate Canada's 150th birthday" with a Voyageur canoe sculpture and a multi-level fort with a slide, picnic areas, and a "groomed cross-country ski trail (weather dependent)" on the golf course. "Washrooms (year-round: approximately 7 am - 8:30 pm - weather pending)" at 905 30 Ave NW. Lions Festival of Lights "annually in December and early January daily from 7 p.m. to midnight". The park was made for Canada's Centennial in 1967. Suggest renaming the card "Confederation Park" and rewriting it, or adding a separate playground card.
+- Stanley Park toboggan hill: add washrooms ("7 a.m. - 10 p.m. April - October, and 9 a.m. - 6 p.m. November - March"), playground areas, picnic sites, canoe and raft access to the Elbow. The park is named for Princess Tania Obolensky and was dedicated to her memory in 1984. https://www.calgary.ca/parks/stanley-park.html
+- Hidden Valley toboggan hill: the City's Hidden Hut inclusive playground is at the same address, 10504 Hidden Valley Dr NW: "Paved parking lot", ramps, saucer swing, accessible spring teeter, communication board, "No washrooms". Replaces the parking fallback. https://www.calgary.ca/parks/activities/hidden-hut-park-playground.html
+- Somerset Park spray park and South Glenmore Park (Variety Park spray park): both have inclusive playgrounds, per https://www.calgary.ca/parks/activities/inclusive-playgrounds.html
+- Rinks: Carburn Park, Prince's Island Park, Prairie Winds Park, West Confederation Park and Bowness Park all have a City outdoor rink this winter with live status at https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html (Dec 24: Bowness rink and ice bikes open, Prince's Island partly open, the others closed). Check each card mentions it and carries the link in res. Bowness ice trail: 1.6 km, daily 10 a.m. to 11 p.m., mid-November to mid-March.
+- Self-guided walks with stops for kids, good res links for listed cards: Carburn, Griffith Woods, Haskayne Legacy, Inglewood Bird Sanctuary, Prairie Winds, Ralph Klein. Index: https://www.calgary.ca/parks/activities/walking-tours.html
+- Washrooms, year-round per the City list: Prairie Winds, Bowness, Carburn, Nose Hill (8102 Shaganappi Trail NW), Prince's Island, Ralph Klein. Summer only: Griffith Woods, Haskayne, Riley, Rotary, Valleyview, West Confederation, Somerset, Variety. Check those cards have "bath".
+
 ## cal-pools: Fixes to live cards
 
 - Southland Leisure Centre: hs/h: January waves hours on the public swim schedule (Jan 9 to 14): Sat noon-8 p.m., Sun 9-6, Mon noon-5 and 8-9 p.m. (10-noon has no waves or slides), Tue 10-9, Wed noon-9 (10-noon no waves or slides), Thu 10-9. https://www.calgary.ca/parks-rec-programs/drop-in-schedules/public-swim.html?start=2027-01-09
 - Southland Leisure Centre: cx: Dec 31 waves swim runs 8 a.m. to 4 p.m. only (same page, ?start=2026-12-31).
 - Southland Leisure Centre: price: the City's aquatic centre page now shows 2027 prices, so the leisure centre page (https://www.calgary.ca/rec-locations/prices/leisure-centres.html) likely does too. Not read.
+
+## edm-lib: Fixes to live cards
+
+- None found.
+
+## edm-parks: Fixes to live cards
+
+- Victoria Park oval & IceWay: tip/f/hu: pavilion is shut this winter. City page: "Due to damage caused by a recent fire, the Victoria Pavilion will remain closed for winter." "Temporary washrooms and warming shelters are available on-site." https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/victoria-park . No skate rentals there this winter; nearest is Hawrelak: https://www.hawrelak.ca/victoria-park-skate-rental-edmonton . Oval is public skating only from December 25 to January 1. Usual public oval hours: Mon and Wed 10-5 and 7-10 pm, Tue and Thu 10-5 and 9-10 pm, Fri to Sun 10-10.
+- Rundle Park rentals (paddling in summer): check whether this card should stay. City page: the Rundle Paddling Centre "is not open to the general public"; adaptive paddling through Try It events; personal watercraft not permitted. https://edmonton.ca/rundlepark
+- Rundle Park: make sure the card has: IceWay and shinny ice 10 am to 10 pm, "Skate rentals are available on-site", Rundle Family Centre 9 am to 10 pm with year-round accessible washrooms, two toboggan hills (North Hill and ACT Hill). https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks , https://data.edmonton.ca/resource/5rxu-ru64.json
+- Queen Elizabeth Park toboggan hill: park road and trail renewal on the east side was "underway ... until Fall 2026", west lot stays open. Dataset notice for the hill runs December 6, 2026 to February 26, 2027. https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/queen-elizabeth-park
+- All Edmonton toboggan hill cards: the City's live status list is https://data.edmonton.ca/resource/5rxu-ru64.json (six marked closed for lack of snow in the copy read; Government House had no status). City advice: "Helmets are recommended", "Tobogganing is not recommended after dark". https://www.edmonton.ca/activities_parks_recreation/toboggan-hills
+- The Meadows Community Recreation Centre: free outdoor leisure ice and spray deck on site (now its own card, or fold it in).
+- Emily Murphy Park toboggan hill: the park also has a playground, picnic sites and a washroom building (City parks list).
 
 ## rockies: Fixes to live cards
 
@@ -40,3 +64,13 @@
 - Crimson Lake: winter trail list with a snowshoe area and trail lengths at https://albertaparks.ca/parks/central/crimson-lake-pp/information-facilities/crimson-lake-trails/ ; that page showed "Skating Rink - Closed" (no date). A toboggan hill near the rinks and playground, and snowshoe rental at $5 or $20 a family, are on the undated Snowy Saturdays post.
 - Caroline Municipal Library: the page now shows Tue and Thu 10-6, Wed noon-7, and closed Fri to Mon; the card has Fri 10-6 and Sat 11-4. The page may be showing this holiday week, so recheck in January. https://prl.ab.ca/Caroline
 - Caroline Wheels of Time Museum: move to the Rocky/Nordegg area; the county gives "0.5 km east of Caroline on Highway 54". https://clearwatercounty.ca/p/museum-historic-sites
+
+## west: Fixes to live cards
+
+- Heritage Park (Stony Plain): pk/address: 5100 41 Avenue; has an outdoor rink west of the main doors, December to March, closed to noon daily. https://www.stonyplain.com/play/parks-and-recreation/sports-facilities/
+- Discovery Park Outdoor Rink: address 4725 46 Street; "open during the winter months for free public skating". A post on the Town's arena page in December said the rink was still being worked on. https://www.draytonvalley.ca/things-to-do/outdoor-recreation/
+- Beachwave Park: free loans of skates, sticks and pucks at the winter rink; the rink stays open when the warming shack is closed. https://albertabeach.com/parks/
+- Chickakoo Lake: address 1228 Township Road 534; washrooms; no swimming; ski trails groomed in winter. https://www.parklandcounty.com/recreation-community/parks-trails-and-sports-fields/parks-and-trails
+- Hasse Lake: washrooms, 3 km loop, no swimming, open for ice fishing. Same page.
+- Prospectors' Point: washrooms, no fires, leashed dogs; dogs not allowed on the Bunchberry Meadows stretch. Same page.
+- Tipple Park Museum: a playground sits behind it and a pumptrack nearby. https://www.yhcounty.ca/explore/recreation/recreation-facilities-amenities
