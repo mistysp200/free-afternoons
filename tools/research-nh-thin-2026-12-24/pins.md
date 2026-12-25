@@ -25,6 +25,7 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - James Tasker's Covered Bridges | Cornish | Town House Road, Cornish, NH (Blacksmith Shop Bridge) | Blacksmith Shop Bridge, Town House Road
 - Reney Memorial Forest | Grantham | Main Street South, Grantham, NH | Reney Forest Loop trailhead lot
 - Grantham Town Forest and Sherwood Forest | Grantham | Miller Pond Road, Grantham, NH | Fisher Lot parking on Miller Pond Road
+- Sawyer Brook Headwaters | Grantham | End of Walker Road, Grantham, NH 03753 | Parking area at the end of Walker Road
 - Cold River Covered Bridge (McDermott Bridge) | Langdon | Off Route 123A, Langdon, NH | The bridge, beside Route 123A
 - Corbin Covered Bridge | Newport | Corbin Road, Newport, NH | Corbin Park, beside the bridge
 - Newport Historical Society Museum | Newport | 20 Central Street, Newport, NH 03773 | Museum entrance, 20 Central Street
@@ -43,11 +44,14 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 
 - AMC Highland Center and Crawford Depot | Bretton Woods | US Route 302, Bretton Woods, NH 03575 | Highland Center day-use lot, Route 302
 - Washburn Family Forest | Clarksville | US Route 3, Clarksville, NH, just south of the Connecticut River | The Route 3 lot with the kiosk, not the Route 145 private driveway (approximate pin)
+- Colebrook Kiwanis Skating Rink | Colebrook | Near the Agway store, Colebrook, NH 03576 | The rink beside or behind the Agway in Colebrook (approximate pin)
 - Beaver Brook Falls Wayside | Colebrook | 432 Route 145, Colebrook, NH 03576 | The wayside entrance off Route 145
 - Colebrook River Walk | Colebrook | Municipal lot off Main Street, Colebrook, NH 03576 | The municipal lot behind the sporting goods store on Main Street
 - William Schomburg Memorial Recreation Area | Columbia | Off US Route 3, Columbia, NH, across the river from Lyman Falls | The Schomburg site parking and picnic area on the New Hampshire bank (approximate pin)
+- Huntington Cascades | Dixville | Cascade Brook Picnic Area, Route 26, Dixville, NH 03576 | The Cascade Brook Picnic Area lot
 - Gorham Libby Recreation Complex Skating Rink | Gorham | 33 Exchange Street, Gorham, NH 03581 | Libby Recreation Complex, 33 Exchange Street
 - Gorham Farmers' Market | Gorham | Gorham Town Common, 69 Main Street, Gorham, NH 03581 | Gorham Town Common, 69 Main Street
+- Mud Pond Trail (Pondicherry Wildlife Refuge) | Jefferson | 543 Bailey Road, Jefferson, NH 03583, off Route 116 | The kiosk and lot at 543 Bailey Road
 - Lancaster Town Forest and Heritage Trail | Lancaster | Causeway Street, Lancaster, NH 03584 (trail kiosk) | Town Forest trail kiosk on Causeway Street
 - Lancaster Farmers' Market | Lancaster | Centennial Park, corner of Main Street and School Street, Lancaster, NH 03584 | Centennial Park, Main and School streets
 - Lancaster Fair | Lancaster | 516 Main Street, Lancaster, NH 03584 | Lancaster Fairgrounds entrance, 516 Main Street
@@ -67,7 +71,12 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - Poore Farm Historic Homestead and Museum | Stewartstown | 629 Hollow Road (Route 145), Stewartstown, NH 03576 | The farmhouse on Route 145
 - Pond Brook Falls | Stratford | Nash Stream Road, off Northside Road, Stratford, NH | The roadside pull-off for Pond Brook Falls (approximate pin)
 - Twin Mountain Recreation Area | Twin Mountain | End of Lake Road, Twin Mountain (Town of Carroll), NH 03595 | The end of Lake Road
+- Magalloway River Trail | Wentworth's Location | Route 16, Wentworth's Location, NH, about 7.5 miles north of Route 26 in Errol | The trailhead lot on the east side of Route 16
+- Berlin Falls House Museum | Berlin | 72 High Street, Berlin, NH 03570 | The house at 72 High Street
+- Mount Jasper Trail | Berlin | Behind Berlin High School, end of Willard Street, Berlin, NH 03570 | The lot above the track behind the high school
 - Nucar Notre Dame Arena | Berlin | 15 Hillside Avenue, Berlin, NH 03570 | Arena at 15 Hillside Avenue
+- Bretton Woods Carriage and Sleigh Rides | Carroll | 310 Mount Washington Hotel Road, Bretton Woods, NH 03575 | The Omni Mount Washington Resort's side entrance
+- Bretton Woods Nordic Center | Carroll | 210 Mount Washington Hotel Road, Bretton Woods, NH 03575 | The Nordic Center clubhouse
 - Mount Willard | Carroll | Crawford Depot, US Route 302, Bretton Woods, NH 03575 | Crawford Depot lot, Route 302
 - Columbia Covered Bridge | Columbia | Columbia Bridge Road, Columbia, NH | The New Hampshire end of the bridge (approximate pin)
 - Androscoggin Wayside Park | Errol | 1607 Berlin Rd, Errol, NH 03579 | The wayside pull-in on Route 16
@@ -75,7 +84,11 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - Groveton Covered Bridge | Groveton | US Route 3, Groveton (Northumberland), NH 03582 | The covered bridge beside Route 3 in Groveton village
 - Babe Smith Memorial Park Ice Rink | Lancaster | Babe Smith Memorial Park, Lancaster, NH 03584 | The rink at Babe Smith Memorial Park (approximate pin)
 - Mount Orne Covered Bridge | Lancaster | South Lancaster Road, Lancaster, NH 03584, off Route 135 | New Hampshire end of the bridge on South Lancaster Road
+- Androscoggin View Trail | Milan | Nansen Ski Jump parking lot, Route 16, Milan, NH 03588, 10.1 miles north of Route 2 in Gorham | South end of the ski jump lot, at the kiosk
 - Nansen Wayside Park | Milan | 24 Milan Road, Milan, NH 03588 | The wayside on Route 16 by the river
+- Second Connecticut Lake Recreation Area | Pittsburg | Idlewilde Road (the town spells it Idylwilde), off Route 3, Pittsburg, NH 03592 | The boat launch and picnic area on the west shore
+- East Inlet and Norton Pool Preserve | Pittsburg | East Inlet Road, Pittsburg, NH 03592, 2 miles in from Route 3 (13.5 miles north of the Route 145 junction) | The East Inlet lot and boat launch
+- Moose Watching on Route 3 | Pittsburg | Route 3 from Pittsburg village north to the Canadian border | Route 3 somewhere between First and Third Connecticut Lakes; it's a road, not a spot (approximate pin)
 - Little Hellgate Falls | Pittsburg | Cedar Stream Road, by way of Magalloway and Buckhorn Roads, Pittsburg, NH | Roadside pull-off on Cedar Stream Road just before the trail (approximate pin)
 - First Connecticut Lake Beach and Picnic Area | Pittsburg | First Connecticut Lake dam, US Route 3, Pittsburg, NH | The parking area by the dam (approximate pin)
 - Deer Mountain Campground | Pittsburg | 5309 North Main Street, Pittsburg, NH 03592 | The campground entrance on Route 3
@@ -83,11 +96,14 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - Castleview Rock and Lookout Ledge | Randolph | End of Randolph Hill Road, Randolph, NH 03593 | Trailhead at the end of Randolph Hill Road
 - Bumpus Brook Falls and the Bear Pit | Randolph | Pinkham B Road near US Route 2, Randolph, NH 03593 (Randolph East trailhead) | Randolph East trailhead (approximate pin)
 - Chester C. Hayes Memorial Park | Shelburne | Shelburne, NH 03581 (location not given; the town office, 74 Village Road, takes pavilion bookings) | Unconfirmed: the town page gives no address or location for the park. Find it on OSM before placing a pin (approximate pin)
+- Devil's Hopyard Trail | Stark | South Pond Recreation Area, South Pond Road, Stark, NH 03582 | The south end of the South Pond Recreation Area lot
 - Christine Lake | Stark | End of Christine Lake Road, Stark, NH | The parking area at the public boat launch (approximate pin)
 - Whitefield Common and Bandstand | Whitefield | The Common, King's Square, Whitefield, NH 03598 | The bandstand on Whitefield Common
 
 ### places-strafford.json
 
+- Goodwill Conservation Area and the Winnie-the-Pooh Trail | Barrington | Route 9 (Franklin Pierce Highway), next to Richardson Drive, Barrington, NH 03825 | Trail parking lot on Route 9 by the Richardson Pond dam
+- Kids of the River Trail | Barrington | Scruton Pond Road, 1.5 miles west of Route 125, Barrington, NH 03825 | Trailhead lot on Scruton Pond Road
 - Dover Community Trail and Solar System Walk | Dover | Fisher Street trailhead, Dover, NH 03820 | Fisher Street trailhead, where the Sun stands
 - Wagon Hill Farm | Durham | Route 4 (Piscataqua Road), Durham, NH 03824 | Main parking area off Route 4
 - Adams Point | Durham | 85 Adams Point Road, Durham, NH 03824 | NH Fish and Game public lot
@@ -95,6 +111,7 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - John Hatch Park at Wiswall Falls | Durham | Wiswall Road, Durham, NH 03824 | Park lot by the Wiswall Road bridge
 - Public Skating at the Whittemore Center (UNH) | Durham | Whittemore Center Arena, 128 Main Street, Durham, NH 03824 | Arena main entrance
 - UNH Fairchild Dairy Barns | Durham | 36 O'Kane Road, Durham, NH 03824 | Gravel visitor lot
+- UNH Observatory | Durham | 9 Spinney Lane, Durham, NH 03824 | Observatory lot on Spinney Lane
 - Little River Park | Lee | North River Road (Route 155), Lee, NH 03861 | Park entrance lot off Route 155
 - Bedrock Gardens | Lee | 19 High Road, Lee, NH 03861 | Visitor parking area at 19 High Road
 - Branch Hill Farm and the Camsie Anna Nature Trail | Milton Mills | 307 Applebee Road, Milton Mills, NH 03852 | Farm entrance on Applebee Road
@@ -102,13 +119,18 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - Granite State Fair | Rochester | 72 Lafayette Street, Rochester, NH 03867 | Fairgrounds main gate
 - Seacoast Eat Local Winter Farmers' Market, Rollinsford | Rollinsford | 141 Rollins Rd, Rollinsford, NH 03869 | Wentworth Greenhouses parking lot, 141 Rollins Rd
 - Isinglass River Conservation Reserve | Strafford | New Road, off Range Road, Strafford, NH 03884 | Parking on New Road
+- Samuel A. Tamposi Water Supply Reserve | Barrington | End of Tibbetts Road, off Hall Road, Barrington, NH 03825 | Lot at the end of Tibbetts Road
+- Spring Harvest Maple Farm | Barrington | 761 Franklin Pierce Highway, Barrington, NH 03825 | The sugarhouse
 - Hilton Park | Dover | Hilton Drive, Dover Point, Dover, NH 03820 | Main lot by the play area
+- Bellamy Park | Dover | Bellamy Road, across from Dover High School, Dover, NH 03820 | Paved lot on Bellamy Road
+- Strafford County Farm Cochecho River Trail | Dover | 276 County Farm Road, Dover, NH 03820 | North side of the Riverside Rest Home lot, by the trail sign
 - Doe Farm | Durham | Bennett Road, about 0.8 mile west of Route 108, Durham, NH 03824 | Gravel lot, south side of Bennett Road
 - Oyster River Forest and Spruce Hole Bog | Durham | Packers Falls Road, Durham, NH 03824 | Trailhead lot on Packers Falls Road
 - Longmarsh Preserve | Durham | End of Longmarsh Road, Durham, NH 03824 | Parking area at the end of Longmarsh Road
 - Thompson Forest | Durham | Wednesday Hill Road, a quarter mile from Packers Falls Road, Durham, NH 03824 | Thompson Forest lot
 - College Woods | Durham | College Road, Durham, NH 03824 | Trail entrance off Colovos Road behind the field house, per UNH directions
 - Packers Falls Park | Durham | Bennett Road at Packers Falls Road, Durham, NH 03824 | Pull-in along Bennett Road by the bridge
+- Paul Creative Arts Center (UNH) | Durham | 30 Academic Way, Durham, NH 03824 | Main entrance on Academic Way
 - Lee Town Forest | Lee | Behind Lee Public Library, Mast Road, Lee, NH 03861 | Library lot; trail starts behind to the right
 - Plummer's Ridge Trails | Milton | White Mountain Highway (Route 125), Milton, NH 03851 | Trailhead by the New Hampshire Farm Museum; confirm on the trail map
 - New Durham Meetinghouse Park | New Durham | Old Bay Road, New Durham, NH 03855 | Meetinghouse on Old Bay Road
@@ -116,11 +138,13 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - Colonel Paul Wentworth House | Rollinsford | 47 Water Street, Rollinsford, NH 03869 | 47 Water Street
 - Strafford Town Forest and Parker Mountain | Strafford | Parker Mountain Road (Route 126), Strafford, NH 03884 | Town Forest lot on Parker Mountain Road
 - Barrington Town Museum | Barrington | Lower level, Barrington Public Library, 105 Ramsdell Lane, Barrington, NH 03825 | Library entrance
+- Long Hill Memorial Park | Dover | Long Hill Road, Dover, NH 03820 | Park entrance on Long Hill Road; inexact
 
 ### places-belknap.json
 
 - Knights Pond Conservation Area | Alton | Knights Pond Road, off Rines Road, Alton, NH (Rines Road 1.1 miles from Route 28, bear left at the fork, 0.5 mile, left at sign and gate) | Parking area at the Knights Pond gate
 - Cotton Hurd Conservation Area | Alton | Chestnut Cove Road, off Route 28 North, Alton, NH | Trailhead on Chestnut Cove Road
+- Barnstead Rink | Barnstead | 115 South Barnstead Rd, Center Barnstead, NH 03225 | Rink behind the Oscar Foss Memorial Library
 - Belmont Village Rail Spur Trail and River Walk | Belmont | 21 Depot Street, Belmont, NH 03220 | Trail start at 21 Depot Street
 - Lake Winnisquam Scenic Trail | Belmont | Route 3 by Osborne's Agway, near the Mosquito Bridge, Belmont, NH | Belmont trailhead by Osborne's Agway (approximate pin)
 - Center Harbor Woods | Center Harbor | Center Harbor Neck Road, Center Harbor, NH (about 0.1 mile past Route 25B to the lot across from Proctor Sanctuary) | Center Harbor Neck Road trailhead lot
@@ -138,14 +162,18 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - Kelley-Drake Farm Conservation Area | New Hampton | Kelley Pond Road, off Sinclair Hill Road, New Hampton, NH | Kiosk and parking area on Kelley Pond Road
 - Jones Field | Alton | Jones Field Road (off Letter S Road), Alton, NH | Parking on Jones Field Road
 - Mike Burke Trail (Alton Town Forest) | Alton | Avery Hill Road at Alton Mountain Road, Alton, NH | Trailhead at Avery Hill Road and Alton Mountain Road
+- Suncook Valley Farmers Market | Barnstead | 91 Maple St, Center Barnstead, NH 03225 | Barnstead Elementary School
 - Sargent Park | Belmont | Sargent Street, Belmont, NH 03220 | Sargent Park, behind the police station
 - Proctor Wildlife Sanctuary | Center Harbor | Center Harbor Neck Road, 1 mile from Route 25B, Center Harbor, NH | NH Audubon trailhead sign, Center Harbor Neck Road
+- Schoolhouse Museum | Center Harbor | 94 Dane Rd (Route 25B), Center Harbor, NH 03226 | Schoolhouse at 94 Dane Road
 - Lake Winnipesaukee Museum | Laconia | 503 Endicott Street North, Laconia, NH 03246 | The yellow cabins at 503 Endicott Street North
+- The Market at Weirs | Laconia | 49 Lucerne Ave, Laconia, NH 03246 | Weirs Community Park
 - Waukewan Highlands Community Park | Meredith | 17 Winton Road, Meredith, NH 03253 | Parking lot at 17 Winton Road
 - Hesky Park and Scenic Park | Meredith | Route 25 at Pleasant Street, Meredith, NH 03253 | Hesky Park gazebo and docks
 - Childs Park | Meredith | Meredith Center Road, Meredith, NH | Park entrance on Meredith Center Road (approximate pin)
 - Bald Ledge Scenic Vista | New Hampton | Sky Pond boat launch, Sky Pond Road, New Hampton, NH (Route 104 to Town House Road, Dana Hill Road, Lower Oxbow Road, Sky Pond Road) | Sky Pond boat launch lot
 - Sanbornton Town Forest | Sanbornton | Eastman Hill Road entrance, Sanbornton, NH | Kiosk and off-street parking on Eastman Hill Road (approximate pin)
+- Tilton Farmers Market | Tilton | 45 Sanborn Rd (Route 132), Tilton, NH 03276 | 132 Ballfield, next to the Tilton Police Department
 - Levey Park | Alton | West side of Route 11, 1/4 mile south of Routes 11 and 28A, Alton, NH | Levey Park entrance (approximate pin)
 - Sanborn Park | Laconia | Lakeport, Laconia, NH 03246 | Sanborn Park playground in Lakeport (approximate pin)
 - Wyatt Park | Laconia | Main Street, South End, Laconia, NH 03246 | Wyatt Park playground, South End (approximate pin)
@@ -154,35 +182,53 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 
 - Stone House Tavern Museum | Chesterfield | Corner of NH Route 9 and Route 63, Chesterfield, NH 03443 | Stone House at Routes 9 and 63
 - Widow Gage Town Forest | Fitzwilliam | Rhododendron Road, one mile west of Rhododendron State Park, Fitzwilliam, NH 03447 | Widow Gage Town Forest parking area on Rhododendron Road
+- Chamberlain Conservation Area and Sip Pond | Fitzwilliam | 128 Old Turnpike Road, Fitzwilliam, NH 03447 | Sip Pond trailhead lot, 128 Old Turnpike Road
 - Porcupine Falls Trail at Calhoun Family Forest | Gilsum | End of White Brook Road, off NH Route 10, Gilsum, NH 03448 | Gate and parking area at the end of White Brook Road
 - Eliza Adams Gorge | Harrisville | NH Route 101, about 4 miles west of the Dublin fire station (Harrisville side), NH | Trailhead sign on the north side of Route 101 opposite the roadside parking
 - Eastview and North Pond Trails | Harrisville | Hancock Road, just southeast of the North Pond dam, Harrisville, NH 03450 | Trailhead lot off Hancock Road opposite the granite abutment
 - Historic Harrisville Village Audio Tour | Harrisville | 69 Main Street, Harrisville, NH 03450 | Historic Harrisville office, 69 Main Street, in the village center
+- Jaffrey Center Historic District | Jaffrey | Main Street (Route 124) at the Meetinghouse, Jaffrey Center, Jaffrey, NH 03452 | The Meetinghouse and common in Jaffrey Center
+- Russell Park | Keene | Carpenter Street, Keene, NH 03431 | South-end parking lot off Carpenter Street, by the walkway to the skate park
+- Ashuelot River Park | Keene | West Street, Keene, NH 03431 | The archway entrance on West Street
 - Partridge Woods and Bailey Brook Trail | Nelson | Old Stoddard Road, 2.3 miles from Nelson village, Nelson, NH 03457 | Partridge Woods North parking lot on Old Stoddard Road
+- Table Rock | North Walpole | End of Mountain View Road, off Main Street, North Walpole, NH 03609 | Before the gate at the end of Mountain View Road
 - Converse Meadow | Rindge | Converseville Road, Rindge, NH 03461; turn off NH-119 about 2.8 miles east of US-202 | Trailhead parking by the mill site; guide gives 71 58 53.64W / 42 44 22.64N
 - Contoocook Marsh Nature Trail | Rindge | County Road, off US-202, Rindge, NH 03461 | Trailhead on County Road (Contoocook Marsh Conservation Complex)
 - Surry Mountain Lake | Surry | Surry Mountain Lake Beach, NH Route 12A, Surry, NH 03431 (office: 108 Surry Dam Road) | Beach entrance on Route 12A
 - Tippin Rock and Hewes Hill | Swanzey | Warmac Road, about 0.5 mile from Route 32 South, Swanzey, NH 03446 | Dirt pull-in by the hayfield gate on Warmac Road; town page gives N42 49.772 W072 16.982
 - Cheshire Fair | Swanzey | 247 Monadnock Highway, Swanzey, NH 03446 | Cheshire Fairgrounds entrance, 247 Monadnock Highway
+- Monadnock Berries | Troy | 545 West Hill Road, Troy, NH 03465 | Farm parking, 545 West Hill Road
 - High Blue | Walpole | Scovil Road, Walpole, NH 03608 | Pull-off parking on Scovil Road
+- Mill Pond Nature Sanctuary | Walpole | Main Street (Turnpike Road), north of the Mill Pond dam, Walpole, NH 03608 | Parking area at Mill Pond
+- Friedsam Town Forest | Chesterfield | Twin Brook Road, Chesterfield, NH 03443 | Lower Lot on Twin Brook Road
 - Hinsdale Farmers' Market | Hinsdale | Millstream Riverfront Park, downtown Hinsdale, NH 03451 | Millstream Riverfront Park
 - Gilson Pond Campground | Jaffrey | 585 Dublin Road, Jaffrey, NH 03452 | Gilson Pond entrance and toll booth, 585 Dublin Road
+- The Colonial Theatre | Keene | 95 Main Street, Keene, NH 03431 | Theater entrance, 95 Main Street
 - Farmers' Market of Keene | Keene | Commercial Street parking lot, off Gilbo Avenue, Keene, NH 03431 | Commercial Street parking lot off Gilbo Avenue
 - MoCo Arts | Keene | 40 Roxbury St, Keene, NH 03431 | 40 Roxbury Street, Keene
 - Rindge Town Forest and Tetreault Park | Rindge | Rand Road, off US-202, Rindge, NH 03461 | Tetreault Park entrance on Rand Road
 - Betsy Fosket Trails | Rindge | Emerson Lane, Rindge, NH 03461; Cathedral Road 0.5 mile northeast from NH-119, right on Birch Drive, first right on Emerson Lane | Trailhead on Emerson Lane
 - Miriam Hunt Memorial Forest | Rindge | NH Route 119, about 2.5 miles east of US-202, Rindge, NH 03461 | Entrance on NH-119 diagonally across from Cutter Hill Road
 - Robinson Brook Cascades Loop | Stoddard | Butterfield House, NH Route 123 North at Robinson Hill Road, Stoddard, NH 03464 | Butterfield House at Route 123 and Robinson Hill Road
+- Otter Brook Preserve | Sullivan | Bowlder Road, about 2.4 miles from Route 9 in East Sullivan by Valley Road, Sullivan, NH 03445 | Gravel lot on Bowlder Road (the page gives a map point)
 - Surry Mountain Preserve and Lily Pond | Surry | Old Gilsum Road, about 1 mile in from Belvedere Road, Surry, NH 03431 | Preserve lot on Old Gilsum Road
 - Mount Caesar Trail | Swanzey | Old cemetery on Route 32, across from Swanzey Town Hall, 620 Old Homestead Highway, Swanzey, NH 03446 | Old cemetery parking on Route 32; town page gives N42 52.393 W072 17.279
 - Dickinson Forest and the Old Muster Field | Swanzey | Off Pine Street, past the Swanzey Recycling Center, Swanzey, NH 03446 | Small lot before the river; town page gives N42 52.817 W072 19.215
 - Honey Hill Trail | Swanzey | Route 32 (Old Homestead Highway), 1.7 miles south of Swanzey Town Hall, Swanzey, NH 03446 | Small lot on Route 32; town page gives N42 50.966 W72 16.893
+- Reservoir Town Forest | Walpole | Reservoir Road (from Route 12 by South Street), Walpole, NH 03608 | Entrance on the east side of Reservoir Road (the map sheet gives a start point)
+- Fanny Mason Town Forest | Walpole | Route 12 rest area, north of the Connector Road, Walpole, NH 03608 | Picnic and rest area on the east side of Route 12
+- Warwick Preserve | Westmoreland | Route 63, 0.9 mile north of Westmoreland village, Westmoreland, NH 03467 | Pull-off on Route 63 just south of the white-railed bridge (the page gives a map point)
 - Otter Brook Lake Recreation Area | Keene | 480 Branch Road, Keene, NH 03431 | Recreation area entrance. The street address may be the project office, so check the pin against the picnic area.
+- Central Square and Railroad Square | Keene | Central Square, Main Street, Keene, NH 03431 | The common in the middle of Central Square
+- Fuller Park | Keene | 312 Washington Street, Keene, NH 03431 | Recreation Center lot by the Lions Club Pavilion
 - Carroll's Hill Trail | Swanzey | Westbrook Court, off Route 32, Swanzey, NH 03446 | Roadside parking on Westbrook Court; town page gives N42 49.257 W072 16.8551
 
 ### places-rest-of-state.json
 
+- You're Fired Pottery Studio, Bedford | Bedford | 25 South River Road, Bedford, NH 03110 | 25 South River Road, shopping plaza lot
+- Colonial Theatre Kids Series, Bethlehem | Bethlehem | 2050 Main Street, Bethlehem, NH 03574 | Free lot behind the theater, 2050 Main Street
 - Canterbury Community Farmers' Market | Canterbury | 9 Center Rd, Canterbury, NH 03224 | Parking area by Elkins Public Library, 9 Center Rd
+- You're Fired Pottery Studio, Concord | Concord | 133 Loudon Road #101, Concord, NH 03301 | 133 Loudon Road #101, shopping plaza lot
 - Hopkinton State Fair | Contoocook | 392 Kearsarge Avenue, Contoocook, NH 03229 | Fairgrounds main gate, 392 Kearsarge Avenue
 - Danbury Winter Market | Danbury | Blazing Star Grange #71, 15 North Road, Danbury, NH 03230 | Blazing Star Grange, 15 North Road
 - Deerfield Fair | Deerfield | 34 Stage Road, Deerfield, NH 03037 | Deerfield Fairgrounds, 34 Stage Road
@@ -190,12 +236,21 @@ Name | town | address | where to put it. No pin here was typed by hand; every `l
 - Lebanon Farmers' Market | Lebanon | Colburn Park, 51 N Park St, Lebanon, NH 03766 | Colburn Park, downtown Lebanon
 - AVA Gallery and Art Center | Lebanon | 11 Bank Street, Lebanon, NH 03766 | AVA Gallery and Art Center, 11 Bank Street
 - Studio 550 Art Center | Manchester | 550 Elm St, Manchester, NH 03101 | Studio 550, 550 Elm Street
+- League of NH Craftsmen's Fair | Newbury | Mount Sunapee Resort, Newbury, NH 03255 | Mount Sunapee Resort main lot
+- Mount Washington Valley Farmers' Market | North Conway | 78 Norcross Circle, North Conway, NH 03860 | Field behind the playground at the Community Center, 78 Norcross Circle
 - North Haverhill Fair | North Haverhill | 1299 Dartmouth College Highway, North Haverhill, NH 03774 | North Haverhill Fairgrounds entrance
+- Portsmouth Farmers' Market | Portsmouth | 1 Junkins Avenue, Portsmouth, NH 03801 | Lower lot, City Hall, 1 Junkins Avenue
 - Salem NH Farmers' Market | Salem | Fisk School, 14 Main Street, Salem, NH 03079 (summer: 77 Rockingham Park Blvd) | Fisk School, 14 Main Street (winter); move to 77 Rockingham Park Blvd in May
+- You're Fired Pottery Studio, Salem | Salem | 264 North Broadway, Salem, NH 03079 | 264 North Broadway, shopping plaza lot
 - Sandwich Fair | Sandwich | 7 Wentworth Hill Road, Sandwich, NH 03227 | Sandwich Fairgrounds gate, 7 Wentworth Hill Road
 - Seacoast Eat Local Winter Farmers' Market, Stratham | Stratham | Cooperative Middle School, 100 Academic Way, Stratham, NH 03885 | Cooperative Middle School parking lot
 - Tamworth Farmers' Market | Tamworth | UU Church parking lot, 30 Tamworth Rd, Tamworth, NH 03886 | UU Church parking lot, 30 Tamworth Road
 - Bear Brook Campground | Allenstown | Bear Brook State Park, 157 Deerfield Road, Allenstown, NH 03275 | Campground entrance by Beaver Pond, several miles in from the main gate
 - Canaan Farmers' Market | Canaan | Canaan Common, Route 4 at Route 118, Canaan, NH 03741 (indoor season: 1150 US Route 4) | Canaan Common, Route 4 and Route 118
+- Derry Opera House | Derry | 29 West Broadway, Derry, NH 03038 | 29 West Broadway; nearest town lot if known
+- Majestic Theatre | Manchester | 880 Page Street, Manchester, NH | Theater lot, 880 Page Street
 - Milford Indoor Farmers' Market | Milford | Jacques Memorial School, 9 Elm Street, Milford, NH 03055 | Jacques Memorial School parking lot, 9 Elm Street
 - Nashua Farmers' Market | Nashua | Nashua Riverwalk, Bicentennial Park to Renaissance Park, Nashua, NH 03060 | Renaissance Park, Nashua Riverwalk
+- Warner Area Farmers' Market | Warner | Warner Town Hall, 5 East Main Street, Warner, NH 03278 | Warner Town Hall lawn, 5 East Main Street
+- Wolfeboro Farmers' Market | Wolfeboro | The Nick, 10 Trotting Track Road (Route 28), Wolfeboro, NH 03894 | The Nick recreation park lot, 10 Trotting Track Road
+- Bedford NH Farmers' Market | Bedford | 393 Route 101, Bedford, NH 03110 | Parking lot, 393 Route 101
