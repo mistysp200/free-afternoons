@@ -4,9 +4,15 @@ Nothing here goes on the site as it stands. Copied from the research notes; a fe
 
 ## Dropped at the second reading
 
+- Splitsville Calgary Creekside (Calgary): Bowling, pool tables and an arcade, with most of the offers built around drinks. No mini golf. Highfield is the better family choice, and listings for businesses are to stay tight.
+- Ramsay Inclusive Playground (Calgary): Thinnest of the ten: the page gives only a spinner, ramps, slides and climbers, with no washrooms, shade, swings or rubber surfacing. Not worth a drive.
+- Southwood Skatepark (Calgary): The City gives one line, flow and street style, and an address. Six other one-line skateparks were left out for the same reason; nothing here is a reason to drive over.
+- Prototype: Skyview (Calgary Public Library) (Calgary): A small temporary branch for computers, printing and study pods, with no children's space among its features. Not worth a family's trip; Saddletowne covers the northeast. The branch page now shows Unit 1620, the list page Unit 1630.
 - Harlech Provincial Recreation Area & trout pond (Nordegg): It is an off-highway-vehicle staging campground, status Seasonal Closure, hand pump water "not safe for consumption", no toilets or day use named, and the stocked pond is 5 km away with nothing said about parking there. Not worth a family trip as a card.
 - Canmore Cave Tours (Canmore): An adventure outfit, not a family business: ages 10 and up, $129 a kid plus GST, a 30 to 40 minute uphill hike to the entrance and an 18-metre rappel on the bigger tour. The facts on the card are right if the owner wants it anyway.
 - Rocky Mountain House Museum opening day (Rocky Mountain House Museum): Only the first Monday back after renovations, with regular hours and no program. It belongs on the museum card as the reopening date.
+- Landmark Cinemas Drayton Valley (Drayton Valley): DECISION: drop. A plain chain cinema, not a place built for families, and no other Landmark is listed. Its prices also moved overnight: child is now $10.75, Tuesday $9.25 and Kid's Day $16.49, so the card is already wrong.
+- Bretzlaff Park and skateboard park (Onoway): DECISION: drop. The town's page says only "SkateBoard Park is located here", with nothing on size, features or condition, so the card can't tell a family anything. Worth adding if the town ever describes it.
 
 ## cal-fun: Held
 
@@ -49,6 +55,26 @@ Nothing here goes on the site as it stands. Copied from the research notes; a fe
 
 - Village Square Leisure Centre (Calgary), 2623 56 St NE, https://www.calgary.ca/planning/parks-rec/village-square-repairs-and-upgrades.html : closed Aug 31, 2026 for a rebuild, "Estimated facility reopening: End of 2027". No firm date. The library and arenas there are still open (arenas close March 2027, back mid-September 2027).
 - Beltline: closed for good (per the assignment), not on the City's pools page.
+
+## edm-fun: Held
+
+- Fun 4 All, 4142 101 St NW, https://fun4allinc.com : indoor playground for ages up to 13, daily 9 am-9 pm, waiver, socks, holiday hours Dec 24 10-7, Dec 25 closed, Dec 26 11-9, Dec 31 11-7, Jan 1 10-7. No prices in the page text. Add once the price is read (browser).
+- Bok Play Cafe, 1203 Parsons Rd NW (inside South Common Walmart), https://bokplaycafe.com/edmonton/ : ages 0-7, socks, no strollers. No hours or prices on the page.
+- Kidz Kingdom (Londonderry Mall; Southgate Centre), https://www.kidzkingdom.ca/londonderry-location : page is script only, nothing readable. Needs a browser. The Southgate page was not opened.
+- Hide n Seek Indoor Playground & Cafe, 10830 170 St NW, https://www.hidenseekplayground.ca/hnsedm/ : page failed (client error). A local list updated this month still names it.
+- Fitset Ninja Edmonton open gym, https://fitsetninja.com : not re-read; price and address question from the earlier round still open.
+- Plaza Bowling Co, 10418 118 Ave, https://www.plazabowlingco.ca : vintage 5-pin on original wood lanes. Kids' policy, hours and rates are on other pages, not read.
+- K-J Bowl, 12143 54 Street, https://www.kjbowl.ca : site could not be reached. Gateway Lanes, 3414 Gateway Blvd NW, https://www.gatewaybowl.com/bowling/ : not read (Monster Mini Golf at the same address is live).
+- Laser City Londonderry: not re-read; the "Temporarily Closed" question is still open.
+- Trapped Edmonton, 8944 82 Ave NW, https://trapped.com/locations/edmonton : free parking, open, but no ages, no prices and no room marked for families. Escape City: not read. No Edmonton escape room with an official kids' room found.
+- Paint-your-own: Clay Cupcakes is the only lead; no official page came up in two searches. Color Me Mine Edmonton: no official page found.
+- Edmonton Urban Farm, https://edmontonexpocentre.com/attend/edmonton-urban-farm/ : "will open at its new location south of Klondike Park in 2026"; nothing on public visits. Look again in spring 2027.
+- Fringe Theatre 2026-27 season, https://www.fringetheatre.ca/season/ : no show marked for kids. KidsFringe added instead. Theatre Network and Kompany: no family season page came up.
+- City Arts Centre Creative Playground, 10942 83 Avenue, $7, ages 2-5: the page still says Fall 2024. No sign it runs now.
+- Telephone Historical Centre and C&E Railway Museum: no official site found, no sign they are open. Alberta Labour History Institute: no museum to visit found.
+- The Banquet, The Rec Room: bar-style, skipped. Smaland at IKEA: store service, skipped.
+- Gone, don't add: Pom Pom Play Cafe (its domain now sends you to a garage door company); Rock Paper Scissors (the site is now a Korean barbecue restaurant with nothing about a playground).
+- Leads never opened: The Batting Cages, Edmonton Stingers basketball, Kinsmen Pitch & Putt (a guessed City address could not be read), Ukrainian Canadian Archives & Museum of Alberta.
 
 ## edm-lib: Held
 
@@ -135,3 +161,12 @@ Nothing here goes on the site as it stands. Copied from the research notes; a fe
 - Thunder Alley bowling, 5708 50 Ave, Drayton Valley: still no site of its own.
 - East Pit Lake, Muir Lake, Gainford and Ascot Beach (Parkland County secondary parks): address only, nothing on what's there.
 - Mayerthorpe: outside the town list.
+
+## west2: Held
+
+- Seba Beach Heritage Museum: https://www.sebabeach.ca/heritage-society is a letter from about 2022 with no hours, admission or street address. Ask the village (780-797-3863) in spring.
+- Seba Beach beach and pier: the village's parks page covers only private docks. No public beach, washrooms or parking described.
+- Seba Beach Regatta, August long weekend 2027: parade, foot races and fireworks, no dates or times yet. https://www.sebabeach.ca/
+- Eagle Point Loppet 2027: the club's site still shows January 24, 2026, with no 2027 date. It has 1 km and 2 km kids' races. https://pembinanordic.com/2026-eagle-point-loppet-50th-anniversary/
+- Drayton Valley Brazeau Snow Club (ski and tube hill): Ski Alberta lists it under "Currently Closed", and no official site was found.
+- Rocky Mountain House swim and skate specials: the pool page names no toonie or free swims, and the recreation centre page posts no public skate times. They are in the Fall & Winter 2026/27 guide on Issuu, which reads back empty, so it needs a browser: https://issuu.com/trmhcomms/docs/fall_winter_2026_2027_community_program_guide . Weekend pop-up skates go on the town recreation Facebook page.

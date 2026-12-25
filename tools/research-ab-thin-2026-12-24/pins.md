@@ -45,10 +45,10 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Shawnessy YMCA (South Fish Creek Complex) | Calgary | 400-333 Shawville Blvd SE, Calgary, AB T2Y 4H3 | main door of the complex
 - Contemporary Calgary | Calgary | 701 11 Street SW, Calgary, AB T2P 2C4 | main door
 - ClimbPark Hanger (Calgary Climbing Centre) | Calgary | 106-588 Aero Drive NE, Calgary, AB T2E 7Y4 | main door
-- The Big Box Calgary North | Calgary | 120-930 64 Ave NE, Calgary, AB | main door
+- The Big Box Calgary North | Calgary | 120-930 64 Ave NE, Calgary, AB T2E 8S8 | main door
 - Splitsville Calgary Highfield | Calgary | 1130 42 Ave SE, Calgary, AB T2G 1Z4 | main door
 - Cardel Rec South public skating | Calgary | 100-333 Shawville Blvd SE, Calgary, AB T2Y 4H3 | main door of the complex (same building as Shawnessy YMCA)
-- Tsuut'ina Nation Culture Museum | Calgary | 64 Old Agency Road, Calgary, AB T3T 0B8 | main door
+- Tsuut'ina Nation Cultural Museum | Calgary | 64 Old Agency Road, Calgary, AB T3T 0B8 | main door
 - Calgary Chinese Cultural Centre Museum | Calgary | 197 1 St SW, Calgary, AB T2P 4M4 | main door
 - Kiyooka Ohe Arts Centre Sculpture Park | Calgary | 244034 Horizon View Road, Calgary, AB T3Z 3M5 | park entrance (approximate is fine: set pa)
 - ClimbPark Rocky Mountain (Calgary Climbing Centre) | Calgary | 10721 West Valley Rd SW, Calgary, AB T3B 5T2 | main door
@@ -88,19 +88,15 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Highwood Outdoor Pool | Calgary | 25 Holmwood Ave NW, Calgary, AB T2K 2G5 | pool building entrance (C)
 - Millican-Ogden Outdoor Pool | Calgary | 2094 69 Ave SE, Calgary, AB | pool building entrance (C)
 - South Calgary Outdoor Pool | Calgary | 3130 16 St SW, Calgary, AB T2T 4G7 | pool building entrance (C)
-- Splitsville Calgary Creekside | Calgary | 120-12330 Symons Valley Rd NW, Calgary, AB T3P 0A3 | main door, Creekside Shopping Centre
 - Kids Play Drop-In at The Beach YYC | Calgary | 3030-2600 Portland Street SE, Calgary, AB T2G 4M6 | main door
 - Bowness Library (Calgary Public Library) | Calgary | 6532 Bowness Rd NW, Calgary, AB T3B 0E8 | main library door
 - Judith Umbach Library (Calgary Public Library) | Calgary | 6617 Centre St N, Calgary, AB T2K 4Y5 | main library door (C)
 - Sage Hill Library (Calgary Public Library) | Calgary | 19 Sage Hill Passage NW, Calgary, AB T3R 0S4 | main library door (C)
 - Southwood Library (Calgary Public Library) | Calgary | 924 Southland Dr SW, Calgary, AB T2W 0J9 | main library door (C)
-- Prototype: Skyview (Calgary Public Library) | Calgary | Unit 1630, 6004 Country Hills Blvd NE, Calgary, AB T3N 1A8 | main library door
-- Southwood Skatepark | Calgary | 11 Sackville Dr SW, Calgary, AB | the skatepark itself (C)
 - Ted Harrison Inclusive Playground (Taradale) | Calgary | Taralake Way NE and Taradale Dr NE, Calgary, AB | the playground (approximate is fine: set pa)
 - Ogden Inclusive Playground | Calgary | 124 Ogden Rise SE, Calgary, AB | the playground
 - Diamond Cove Inclusive Playground | Calgary | 234 Diamond Dr SE, Calgary, AB | the playground
 - West Hillhurst Inclusive Playground | Calgary | 2812 4 Ave NW, Calgary, AB | the playground
-- Ramsay Inclusive Playground | Calgary | Macdonald Ave SE and Bellevue Ave SE, Calgary, AB | the playground (approximate is fine: set pa)
 - McKenzie Towne toboggan hill | Calgary | 160 McKenzie Towne Dr SE, Calgary, AB | the hill
 - Maple Ridge toboggan hill | Calgary | 1127 Mapleglade Dr SE, Calgary, AB | the hill
 - Rundle toboggan hill (Calgary) | Calgary | 4120 Rundlethorn Dr NE, Calgary, AB | the hill
@@ -111,6 +107,24 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 
 ### 2-edmonton.json
 
+- Allstars Indoor Playland | Edmonton | 9510 12 Ave SW, Edmonton, AB T6X 0J5 | main door
+- Amazone Playzone | Edmonton | 3210 118 Avenue NW #173, Edmonton, AB T5W 4W1 | unit 173 door
+- Rollers Roller Rink | Edmonton | 14648 134 Ave NW, Edmonton, AB T5L 4T4 | main door
+- Metro Cinema at the Garneau (Reel Family Cinema) | Edmonton | 8712 109 Street NW, Edmonton, AB T6G 1E9 | main door
+- Clip 'n Climb Edmonton | Edmonton | 9718 12 Avenue SW, Edmonton, AB T6X 0J5 | main door
+- Treehouse Indoor Playground Edmonton North | Edmonton | 4235 139 Avenue NW, Edmonton, AB T5Y 2W8 | main door
+- University of Alberta Astronomical Observatory | Edmonton | Centennial Centre for Interdisciplinary Science (CCIS), University of Alberta, Edmonton, AB | CCIS building main door
+- University of Alberta Paleontology and Mineralogy Museums | Edmonton | Earth Sciences Building, University of Alberta, Edmonton, AB | Earth Sciences Building door
+- High Level Bridge Streetcar | Edmonton | 8404 102 St NW, Edmonton, AB | Whyte Avenue terminus, beside the lot at 8404 102 St; far end is Jasper Plaza near Jasper Ave and 109 St
+- Edmonton Riverboat | Edmonton | 9734 98 Ave NW, Edmonton, AB T6C 4P6 | Rafter's Landing dock
+- KidsFringe at Light Horse Park | Edmonton | Light Horse Park, Edmonton, AB (north end of the Fringe grounds; the Fringe building is 10330 84 Ave NW) | park centre (approximate is fine: set pa)
+- Bouncy Planet | Edmonton | 5108 75 Street NW, Edmonton, AB T6E 6W2 | main door
+- King of the Sandcastle | Edmonton | 14807 118 Ave NW, Edmonton, AB T5L 2M7 | main door
+- We Rock the Spectrum Edmonton | Edmonton | 4152 99 St NW, Edmonton, AB T6E 3N5 | main door
+- Vertically Inclined Rock Gym | Edmonton | 8523 Argyll Road NW, Edmonton, AB T6C 4B2 | main door
+- PlayDen Kids Cafe | Edmonton | 32 Airport Rd NW, Edmonton, AB | main door
+- Edmonton Riverhawks baseball (RE/MAX Field) | Edmonton | RE/MAX Field, Rossdale Road NW, Edmonton, AB | ballpark main gate; Lot A is directly north
+- Edmonton Elks football (Commonwealth Stadium) | Edmonton | 11000 Stadium Road NW, Edmonton, AB | Gate 2, southwest corner
 - Castle Downs Branch (Edmonton Public Library) | Edmonton | 106 Lakeside Landing, 15379 Castle Downs Road NW, Edmonton, AB T5X 3Y7 | library door in the Lakeside Landing plaza
 - Clareview Branch (Edmonton Public Library) | Edmonton | 3808 139 Avenue NW, Edmonton, AB T5Y 3G4 | library entrance inside Clareview Community Recreation Centre
 - Heritage Valley Branch (Edmonton Public Library) | Edmonton | 2873 119A Street SW, Edmonton, AB T6W 3R3 | library door, Heritage Valley Town Centre
@@ -148,6 +162,12 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Borden Natural Swimming Pool | Edmonton | 7615 Borden Park Road NW, Edmonton, AB T5B 4W8 | pool entrance in Borden Park (C)
 - O'Leary Fitness and Leisure Centre | Edmonton | 8804 132 Avenue NW, Edmonton, AB T5E 0X9 | main door (C)
 - Kinsmen Sports Centre | Edmonton | 9100 Walterdale Hill NW, Edmonton, AB T6E 2V3 | main door (C)
+- BLOCS Climbing | Edmonton | 8761 51 Ave NW, Edmonton, AB T6E 5H1 | main door
+- Loyal Edmonton Regiment Military Museum | Edmonton | 10440 108 Ave NW, Edmonton, AB | Prince of Wales Armouries main door
+- McKay Avenue School (Edmonton Public Schools Archives and Museum) | Edmonton | 10425 99 Ave NW, Edmonton, AB T5K 0E5 | main door
+- Sweet Pea Cafe and Playhouse | Edmonton | 14238 85 Avenue NW, Edmonton, AB T5R 3Z2 | main door
+- WELCA theme rides (Whitemud Equine Learning Centre) | Edmonton | 12510 Fox Drive NW, Edmonton, AB T6G 2L6 | main barn / lot
+- Utopia Cafe & Play | Edmonton | 16406 Ellerslie Rd SW, Edmonton, AB T6W 4S8 | main door
 - Abbottsfield–Penny McKee Branch (Edmonton Public Library) | Edmonton | 160-3210 118 Avenue NW, Edmonton, AB T5W 4W1 | library storefront, south side of Riverview Crossing mall
 - Calder Branch (Edmonton Public Library) | Edmonton | 12710 131 Avenue NW, Edmonton, AB T5L 2Z6 | main door of the stand-alone branch
 - Capilano Branch (Edmonton Public Library) | Edmonton | 9915 67 Street NW, Edmonton, AB T6A 3C2 | main door of the stand-alone branch
@@ -176,6 +196,8 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Confederation Leisure Centre | Edmonton | 11204 43 Avenue NW, Edmonton, AB T6J 0X8 | leisure centre door, beside Confederation Arena (C)
 - Jasper Place Leisure Centre | Edmonton | 9200 163 Street NW, Edmonton, AB T5R 0A7 | main door (C)
 - Downtown Community Arena | Edmonton | 10245 105 Avenue NW, Edmonton, AB | main door on 105 Avenue (C)
+- Ukrainian Museum of Canada, Alberta Branch | Edmonton | 10611 110 Avenue NW, Edmonton, AB T5H 1H7 | St. John's Cultural Centre door
+- Canada Golf Card Mini Golf | Edmonton | 13510 Ellerslie Road SW, Edmonton, AB | lot
 - Idylwylde Branch (Edmonton Public Library) | Edmonton | 8310 88 Avenue NW, Edmonton, AB T6C 1L1 | main door of the stand-alone branch, Bonnie Doon
 - McConachie Branch (Edmonton Public Library) | Edmonton | 16607 50 Street NW, Edmonton, AB T5Y 0C8 | library storefront
 - West Henday Promenade Branch (Edmonton Public Library) | Edmonton | 818 Webber Greens Drive NW, Edmonton, AB T5T 4K5 | library storefront in West Henday Promenade
@@ -252,13 +274,14 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - George Pegg Botanic Garden | Glenevis | 56015 Range Road 43, Lac Ste. Anne County, AB | the garden's parking lot
 - Drayton Valley Splash Park (Rotary Park) | Drayton Valley | 4820 51 Avenue, Drayton Valley, AB | the splash park in Rotary Park (approximate is fine: set pa)
 - Red Brick Common (Multicultural Heritage Centre) | Stony Plain | 5411 51 Street, Stony Plain, AB T7Z 1X7 | the Old Red Brick Schoolhouse
-- Pembina Nordic Centre (Eagle Point Provincial Park) | Drayton Valley | Eagle Point Provincial Park, Township Road 494, Brazeau County, AB | the gate at the ski trails (approximate is fine: set pa)
+- Pembina Nordic Centre (Eagle Point Provincial Park) | Drayton Valley | 7010 Township Road 494, Brazeau County, AB | the club parking lot and red gate at 7010 Township Road 494 (approximate is fine: set pa)
 - Murals of Stony Plain | Stony Plain | Downtown Stony Plain; start at Red Brick Common, 5411 51 Street, Stony Plain, AB | Red Brick Common, where the tours start
 - Team Auctions Centre (Omniplex) | Drayton Valley | 5737 45 Avenue, Drayton Valley, AB | main doors
 - Wagner Natural Area: Marl Pond Trail | Parkland County | Wagner Natural Area, near Acheson, Parkland County, AB | the trailhead by the picnic shelter (approximate is fine: set pa)
 - Alberta Beach Main Beach | Alberta Beach | Main Beach, Alberta Beach, AB | the public beach across from Beachwave Park (approximate is fine: set pa)
-- Drayton Valley Pump Track | Drayton Valley | Behind Lions West Valley Park, 6737 45 Avenue, Drayton Valley, AB | the pump track, entered from 49 Avenue (approximate is fine: set pa)
-- Northview Pond toboggan hill | Drayton Valley | Northview Pond and Park, Drayton Valley, AB | the hill at Northview Pond (approximate is fine: set pa)
+- Drayton Valley Pump Track | Drayton Valley | Lions West Valley Park, off 49 Avenue, Drayton Valley, AB | the pump track behind the ball diamonds in Lions West Valley Park, entered from 49 Avenue. Don't pin by street number (approximate is fine: set pa)
+- Northview Pond toboggan hill | Drayton Valley | Mackenzie Avenue and 55A Avenue, Drayton Valley, AB | the hill at Northview Pond (approximate is fine: set pa)
+- Sassy G's Adventure Farm | Parkland County | 51009B Range Road 273, Parkland County, AB T7Y 1H5 | the farm's purple gates
 - Jackfish Lake Recreation Area | Parkland County | 7-52204 Highway 770, Parkland County, AB | the day-use parking lot by the boat launch (approximate is fine: set pa)
 - Constable Chelsey Robinson Park | Parkland County | 2303 Township Road 510, Parkland County, AB | the park entrance (approximate is fine: set pa)
 - Rotary Spray Park (Stony Plain) | Stony Plain | 5210 55 Avenue, Stony Plain, AB | beside the outdoor pool
@@ -270,14 +293,14 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Berrymoor Bridge Day Use Area | Drayton Valley | Highway 759 at the North Saskatchewan River (Berrymoor Bridge), Brazeau County, AB | the day-use lot by the river, east side of Highway 759 (approximate is fine: set pa)
 - Rocky Rapids Community Park | Rocky Rapids | 5013 50 Avenue, Rocky Rapids, AB | the park and outdoor rink
 - 4-S Skatepark | Drayton Valley | 4804 44 Street, Drayton Valley, AB | the skatepark
-- Landmark Cinemas Drayton Valley | Drayton Valley | 5014 56 Avenue, Drayton Valley, AB T7A 1V7 | main entrance
-- Brazeau Reservoir Provincial Recreation Area | Drayton Valley | Highway 620, about 60 km southwest of Drayton Valley, AB | the day-use area on the north side of the reservoir (approximate is fine: set pa)
-- Rochfort Bridge Pioneer Museum and Trestle | Sangudo | Rochfort Bridge, Lac Ste. Anne County, AB | the museum by the Rochfort Bridge Trading Post (approximate is fine: set pa)
+- Brazeau Reservoir Provincial Recreation Area | Drayton Valley | Highway 620 (Sunchild Road), about 60 km south of Drayton Valley, AB | the day-use area on the north side of the reservoir (approximate is fine: set pa)
+- Rochfort Bridge Pioneer Museum and Trestle | Sangudo | Rochfort Bridge, Lac Ste. Anne County, AB | the museum at Rochfort Bridge (approximate is fine: set pa)
 - Sangudo Sundial Elevator | Sangudo | Sangudo, AB | the sundial (approximate is fine: set pa)
 - Evansburg pumptrack and playground | Evansburg | Behind Tipple Park Museum, 4924 48 Avenue, Evansburg, AB | the pumptrack by Tipple Park Museum (approximate is fine: set pa)
 - Gunner Rehn Park and pumptrack | Wildwood | Gunner Rehn Park, Wildwood, AB | the pumptrack by the park (approximate is fine: set pa)
 - Ivan To Park Disc Golf Course | Drayton Valley | Ivan To Park, behind 43 Avenue from 52 to 56 Street, Drayton Valley, AB | the park and first tee (approximate is fine: set pa)
 - Stony Plain Farmers' Market | Stony Plain | Stony Plain Community Hall, 5008 51 Avenue, Stony Plain, AB | the community hall
-- Lodgepole outdoor rink | Lodgepole | 5101 46 Street, Lodgepole, AB | the outdoor rink
-- Cynthia outdoor rink | Cynthia | 5401 49 Street, Cynthia, AB | the outdoor rink
-- Bretzlaff Park and skateboard park | Onoway | 4601 44 Street, Onoway, AB | the skateboard park
+- Seba Beach Farmers' Market | Seba Beach | Seba Beach Pavilion, 505 1st Avenue South, Seba Beach, AB T0E 2B0 | the Pavilion
+- Lodgepole covered outdoor rink | Lodgepole | 5101 46 Street, Lodgepole, AB | the outdoor rink
+- Cynthia covered outdoor rink | Cynthia | 5401 49 Street, Cynthia, AB | the outdoor rink
+- Violet Grove covered rink and playground | Violet Grove | Violet Grove Community Park, Range Road 80 and Township Road 484, Brazeau County, AB | the rink by Violet Grove Hall (approximate is fine: set pa)

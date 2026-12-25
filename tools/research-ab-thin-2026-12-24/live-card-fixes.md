@@ -28,6 +28,12 @@
 - Southland Leisure Centre: cx: Dec 31 waves swim runs 8 a.m. to 4 p.m. only (same page, ?start=2026-12-31).
 - Southland Leisure Centre: price: the City's aquatic centre page now shows 2027 prices, so the leisure centre page (https://www.calgary.ca/rec-locations/prices/leisure-centres.html) likely does too. Not read.
 
+## edm-fun: Fixes to live cards
+
+- TELUS World of Science - Edmonton: hu/tip: CuriousCITY (the young kids' area) is closed, reopening January 23, 2027. From a local list only (familyfuncanada.com); confirm at https://telusworldofscienceedmonton.ca/explore/experiences/curiouscity/ before changing the card.
+- Edmonton Radial Railway Society Museum: ct, if it doesn't say so: "Entrance to the museum is free, but donations are gladly accepted." https://edmontonstreetcars.ca/about/faq
+- Victoria Park / Hawrelak: Silver Skate Festival is February 5 to 15, 2027 at Hawrelak Park. https://silverskate.ca
+
 ## edm-lib: Fixes to live cards
 
 - None found.
@@ -74,3 +80,10 @@
 - Hasse Lake: washrooms, 3 km loop, no swimming, open for ice fishing. Same page.
 - Prospectors' Point: washrooms, no fires, leashed dogs; dogs not allowed on the Bunchberry Meadows stretch. Same page.
 - Tipple Park Museum: a playground sits behind it and a pumptrack nearby. https://www.yhcounty.ca/explore/recreation/recreation-facilities-amenities
+
+## west2: Fixes to live cards
+
+- Rocky Mountain House Co-operative Aquatic Centre: cx: "HOLIDAY CLOSURES DEC 25, 26 & JAN 1". Public swim hours Mon-Fri 6 am-9 pm, Sat and Sun noon-4 pm. https://rockymtnhouse.com/p/aquatic-centre
+- Rocky Regional Recreation Centre (public skating): "Skates and skate assists available for sign out at Guest Services". Drop-in arena rates: family $11, adult $3.75, ages 8-17 $2.75, 7 and under free. https://rockymtnhouse.com/p/recreation-centre
+- Discovery Park Outdoor Rink: address 4725 46 Street, free public skating in winter. https://www.draytonvalley.ca/things-to-do/outdoor-recreation/
+- Heritage Park (Stony Plain): its rink was listed open on December 16, 2026. https://www.stonyplain.com/play/parks-and-recreation/sports-facilities/

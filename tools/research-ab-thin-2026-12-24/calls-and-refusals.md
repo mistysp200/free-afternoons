@@ -71,6 +71,19 @@ No site refused. Fetch-service rate limits: calgary.ca once (hourly cap, 21:36 U
 - _cityPt is from City open data hxfu-6d96: needs "Contains information licensed under the Open Government Licence – City of Calgary" if used.
 - Service-dog rule read only on Acadia's hours page, so dg is on that card alone.
 
+## edm-fun: Refusals
+
+No site refused with a 403 or a bot check. Could not be read: kjbowl.ca (robots file unreachable), hidenseekplayground.ca (client error), verticallyinclined.com, trapped.com and treehouseplay.com (one guessed sub-page each). rollersrollerrink.com and blocs.ca were wrong guesses. Fetch service rate limits: the hourly cap was hit once at 02:35 UTC; werockthespectrumedmonton.ca twice on second reads.
+
+## edm-fun: Edge calls
+
+- Adults ride free at Allstars, Amazone and PlayDen, so ac is 0 there.
+- Vertically Inclined: kc is the $34 first-timer package, not the $16.50 day pass, since that is what a new family pays.
+- Washrooms: play centres and climbing gyms are not on the owner's common-sense list and no official page mentions them, so they have no bath tag. If the rule should cover indoor play centres and climbing gyms too, that is Allstars, Amazone, Treehouse North, Bouncy Planet (a trampoline park, so it is covered already and tagged), Sandcastle, Utopia, We Rock, Sweet Pea, PlayDen, Clip 'n Climb, Vertically Inclined, Rollers.
+- High Level Bridge Streetcar, riverboat, KidsFringe, Riverhawks: 2026 season facts, 2027 not up yet; re-read in April or May.
+- U of A observatory: fall hours only; the winter term is not up yet.
+- Elks and Riverhawks went in as games, since the site has a game type and no Edmonton football or baseball card.
+
 ## edm-lib: Refusals
 
 - None by any site. The shared WebFetch limit ran out three times (21:36, 22:17 and 23:09 UTC), and visits to bibliocommons.com were capped for part of the 22:00 hour.
@@ -158,6 +171,12 @@ No site refused with a 403 or bot check.
 - The aquatic centre's two pages disagreed about December 24, so that day was left out.
 - Small safety or comfort tips (helmets, sleds away from the pond, staying near the river) are plain sense, not from the pages.
 
+## west2: Edge calls
+
+- Sassy G's shows three clashing price sets, so its card gives the range and tells people the gate costs $5 more.
+- Violet Grove's covered rink comes from the county hall list and the town directory. Neither confirms ice this winter.
+- No refusals this round.
+
 ## cal-fun: Lists walked
 
 - https://www.ymcacalgary.org/locations : 7 branches. 2 listed already, 4 added, South Health Campus YMCA left out (fitness branch at the hospital, page not opened). Camps and child care left out.
@@ -190,6 +209,13 @@ No site refused with a 403 or bot check.
 - https://www.calgary.ca/rec-locations/pools.html : 13. 1 listed (Southland), 11 added, 1 held (Village Square).
 - https://www.cospa.ca/ and https://www.calgary.ca/parks/activities/outdoor-pools-spray-parks.html : 8 outdoor pools, all added. Wading pools and spray parks on the City page left out (not this assignment).
 - City open data hxfu-6d96: 21 pool rows, matches the above plus Riley Park and Prairie Winds wading pools (left out, same reason).
+
+## edm-fun: Lists walked
+
+- Family Fun Canada, Edmonton indoor playgrounds (updated Dec 8, 2026; lead only): 24 named; 7 live, 9 added (Allstars, Amazone, Bouncy Planet, Sandcastle, PlayDen, Sweet Pea, Treehouse North, Utopia, We Rock), 5 held (Bok, Fun 4 All, Hide n Seek, Kidz Kingdom x2), 2 skipped (IKEA, Bountiful Market), 1 is a room inside TELUS World.
+- Edmonton Mama indoor playgrounds (Jan 2024) and bowling (Feb 2024), leads only: Clip 'n Climb added; bowling results above.
+- Family Fun Canada mini golf: 14 named; inside the city all live but one, Canada Golf Card, added.
+- place-types.md rows inside the city: axe, VR, paintball, fishing, sugar, hatchery, aquarium: nothing for kids found or not searched on their own; go-kart, laser tag, corn, zoo, garden: covered by live cards.
 
 ## edm-lib: Lists walked
 
