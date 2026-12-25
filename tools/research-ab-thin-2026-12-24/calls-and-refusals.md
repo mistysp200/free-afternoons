@@ -114,6 +114,22 @@ No site refused with a 403 or a bot check. Could not be read: kjbowl.ca (robots 
 - Dermott's nature play details come from a 2016 City plan, not the finished park.
 - Wagner's street address is the society's mailing address: check the pin.
 
+## edm-rec: Refusals
+
+- No site refused outright. www.edmonton.ca/activities_parks_recreation/oleary failed on every try ("robots.txt could not be read"), though other pages on the same site opened. Not tried by any other route.
+- movelearnplay.edmonton.ca: O'Leary public swim list, the all-pools swim list and dated Jasper Place pages gave client errors. Category pages open, but as old stored copies (June to August 2026).
+
+## edm-rec: Edge calls
+
+- City facility notices (coewebapps.edmonton.ca/facilitynotifications) are the only official place closures show up; the centres' own pages stay silent. Read for Grand Trunk, Hardisty, Bonnie Doon, Confederation, Eastglen, Jasper Place, Kinsmen, Londonderry, O'Leary and Commonwealth. Not read for A.C.T. and Coronation.
+- Confederation: pool closed December 14, 2026 to January 9, 2027 (the notice's table says January 8). Kept, with the closure on the card.
+- Eastglen: hot tub closed for repairs to about March 1, 2027. Kinsmen: fieldhouse shut from April 13, 2026 for 12 to 16 months, pool open.
+- Bonnie Doon: the Pool Pod lift is under repair, the other lift works (300 lb limit). Left off the card since it may be short.
+- Downtown Community Arena: kept as tier 3 on thin proof. The City's drop-in page names its skate schedule and one June 2026 parent and tot session names it. Check for a January skate before publishing.
+- O'Leary: extra adult at the indoor playground is $2.50 on one City page and $3 on another, so left off.
+- Zoominescence and the Crimson and Cheer pyramid dropped: both already on the site. Sensory Escape is new.
+- John Janzen Nature Centre (live card): one City page still says "remains closed due to a significant flood in April 2025", but the centre's own page gives daily hours, and a news lead says it reopened after 18 months. No change suggested.
+
 ## rockies: Refusals and blocks
 
 - banff.ca: "Something went wrong while checking your browser... Access Denied: error code ...". Stopped after one page. CHOKE POINT: the whole Town of Banff (rinks, playgrounds, skatepark, calendar).
@@ -240,6 +256,11 @@ No site refused with a 403 or bot check.
 - Spray parks, https://data.edmonton.ca/resource/jyra-si4k.json : 78. Ten are the larger "Spray Park" type: added 7 (Jackie Parker, Castle Downs, Mill Woods, Callingwood, Kinsmen, Meadows, Glengarry), left 3 (see Held). Gallagher spray deck sits in a listed park. The other 67 are neighbourhood decks.
 - Skateparks, https://www.edmonton.ca/activities_parks_recreation/skateparks : 12. In new cards 4 (Callingwood, Castle Downs, Clareview, Mill Woods). Left 8 neighbourhood ones (Grovenor, North Glenora, Cumberland, Dovercourt, Fulton, Kaskitayo, McKernan, Ramsey): nothing official beyond an address.
 - Playgrounds, https://data.edmonton.ca/resource/9nqb-w48x.json : 73 rows that are wheelchair accessible and redone since 2018. Added or covered: Laurier, Clareview, Northeast, Glengarry, Dermott, Griesbach RCAF. The rest are school or neighbourhood ones.
+
+## edm-rec: Lists walked
+
+- City pools asked about: Kinsmen, Eastglen, Confederation and Borden Natural Swimming Pool all have records. St. Francis Xavier has no pool on its page, and Scona has no open page (see Held). Nothing to add, so there is no edm-rec2-new.json.
+- City notices list of recreation centres (20 names): 5 already live, 11 with records here, 1 opening in 2028, 1 held (St. Francis Xavier). Central Lions and Dr. Anne Anderson not looked at. https://coewebapps.edmonton.ca/facilitynotifications/default.aspx?args=2,21
 
 ## rockies: Lists walked
 

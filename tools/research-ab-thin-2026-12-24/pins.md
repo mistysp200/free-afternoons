@@ -11,7 +11,7 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Sam Centre (Stampede Park) | Calgary | 632 13 Ave SE, Calgary, AB T2G 1C5 | main door
 - Olympic Oval public skating | Calgary | 2500 University Drive NW, Calgary, AB T2N 1N4 | Olympic Oval main entrance on the University of Calgary campus (the address is the whole campus)
 - The Big Box Calgary South | Calgary | 65-1221 Canyon Meadows Dr SE, Calgary, AB T2J 6G2 | main door, Deer Valley Marketplace
-- Loose Moose Theatre for Kids | Calgary | 1235 26 Avenue SE, Calgary, AB T2G 1R7 | main door
+- Loose Moose Theatre | Calgary | 1235 26 Avenue SE, Calgary, AB T2G 1R7 | main door
 - Fish Creek Library (Calgary Public Library) | Calgary | 11161 Bonaventure Dr SE, Calgary, AB T2J 6S1 | main library door (C)
 - Forest Lawn Library (Calgary Public Library) | Calgary | 4807 8 Ave SE, Calgary, AB T2A 4M1 | main library door (C)
 - Louise Riley Library (Calgary Public Library) | Calgary | 1904 14 Ave NW, Calgary, AB T2N 1M5 | main library door (C)
@@ -52,7 +52,7 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Calgary Chinese Cultural Centre Museum | Calgary | 197 1 St SW, Calgary, AB T2P 4M4 | main door
 - Kiyooka Ohe Arts Centre Sculpture Park | Calgary | 244034 Horizon View Road, Calgary, AB T3Z 3M5 | park entrance (approximate is fine: set pa)
 - ClimbPark Rocky Mountain (Calgary Climbing Centre) | Calgary | 10721 West Valley Rd SW, Calgary, AB T3B 5T2 | main door
-- Saskatoon Farm U-Pick | Okotoks | 20-80181 338 Ave E, Foothills County, AB T1S 4S3 | parking by the U-Pick orchards
+- The Saskatoon Farm | Okotoks | 20-80181 338 Ave E, Foothills County, AB T1S 4S3 | parking by the U-Pick orchards
 - Color Me Mine Uptown (Calgary) | Calgary | 1504 11 Street SW, Calgary, AB T2R 1G9 | main door
 - Country Hills Library (Calgary Public Library) | Calgary | 11950 Country Village Link NE, Calgary, AB T3K 6E3 | main library door
 - Crowfoot Library (Calgary Public Library) | Calgary | 8665 Nose Hill Dr NW, Calgary, AB T3G 5T3 | main library door (C)
@@ -88,7 +88,7 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Highwood Outdoor Pool | Calgary | 25 Holmwood Ave NW, Calgary, AB T2K 2G5 | pool building entrance (C)
 - Millican-Ogden Outdoor Pool | Calgary | 2094 69 Ave SE, Calgary, AB | pool building entrance (C)
 - South Calgary Outdoor Pool | Calgary | 3130 16 St SW, Calgary, AB T2T 4G7 | pool building entrance (C)
-- Kids Play Drop-In at The Beach YYC | Calgary | 3030-2600 Portland Street SE, Calgary, AB T2G 4M6 | main door
+- The Beach YYC indoor sand play | Calgary | 3030-2600 Portland Street SE, Calgary, AB T2G 4M6 | main door
 - Bowness Library (Calgary Public Library) | Calgary | 6532 Bowness Rd NW, Calgary, AB T3B 0E8 | main library door
 - Judith Umbach Library (Calgary Public Library) | Calgary | 6617 Centre St N, Calgary, AB T2K 4Y5 | main library door (C)
 - Sage Hill Library (Calgary Public Library) | Calgary | 19 Sage Hill Passage NW, Calgary, AB T3R 0S4 | main library door (C)
@@ -114,17 +114,13 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Clip 'n Climb Edmonton | Edmonton | 9718 12 Avenue SW, Edmonton, AB T6X 0J5 | main door
 - Treehouse Indoor Playground Edmonton North | Edmonton | 4235 139 Avenue NW, Edmonton, AB T5Y 2W8 | main door
 - University of Alberta Astronomical Observatory | Edmonton | Centennial Centre for Interdisciplinary Science (CCIS), University of Alberta, Edmonton, AB | CCIS building main door
-- University of Alberta Paleontology and Mineralogy Museums | Edmonton | Earth Sciences Building, University of Alberta, Edmonton, AB | Earth Sciences Building door
+- University of Alberta Paleontology and Mineralogy Museums | Edmonton | Earth Sciences Building, University of Alberta, Edmonton, AB T6G 2E3 | Earth Sciences Building door
 - High Level Bridge Streetcar | Edmonton | 8404 102 St NW, Edmonton, AB | Whyte Avenue terminus, beside the lot at 8404 102 St; far end is Jasper Plaza near Jasper Ave and 109 St
-- Edmonton Riverboat | Edmonton | 9734 98 Ave NW, Edmonton, AB T6C 4P6 | Rafter's Landing dock
-- KidsFringe at Light Horse Park | Edmonton | Light Horse Park, Edmonton, AB (north end of the Fringe grounds; the Fringe building is 10330 84 Ave NW) | park centre (approximate is fine: set pa)
 - Bouncy Planet | Edmonton | 5108 75 Street NW, Edmonton, AB T6E 6W2 | main door
 - King of the Sandcastle | Edmonton | 14807 118 Ave NW, Edmonton, AB T5L 2M7 | main door
 - We Rock the Spectrum Edmonton | Edmonton | 4152 99 St NW, Edmonton, AB T6E 3N5 | main door
 - Vertically Inclined Rock Gym | Edmonton | 8523 Argyll Road NW, Edmonton, AB T6C 4B2 | main door
 - PlayDen Kids Cafe | Edmonton | 32 Airport Rd NW, Edmonton, AB | main door
-- Edmonton Riverhawks baseball (RE/MAX Field) | Edmonton | RE/MAX Field, Rossdale Road NW, Edmonton, AB | ballpark main gate; Lot A is directly north
-- Edmonton Elks football (Commonwealth Stadium) | Edmonton | 11000 Stadium Road NW, Edmonton, AB | Gate 2, southwest corner
 - Castle Downs Branch (Edmonton Public Library) | Edmonton | 106 Lakeside Landing, 15379 Castle Downs Road NW, Edmonton, AB T5X 3Y7 | library door in the Lakeside Landing plaza
 - Clareview Branch (Edmonton Public Library) | Edmonton | 3808 139 Avenue NW, Edmonton, AB T5Y 3G4 | library entrance inside Clareview Community Recreation Centre
 - Heritage Valley Branch (Edmonton Public Library) | Edmonton | 2873 119A Street SW, Edmonton, AB T6W 3R3 | library door, Heritage Valley Town Centre
@@ -145,12 +141,11 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Gold Bar Park | Edmonton | 10955 50 Street NW, Edmonton, AB | pavilion parking lot
 - Hermitage Park | Edmonton | 2115 Hermitage Road NW, Edmonton, AB | parking lot by the pond
 - Kinsmen Park | Edmonton | 9100 Walterdale Hill NW, Edmonton, AB | main lot north of the Kinsmen Sports Centre, by the playground and spray park (C)
-- ᐄᓃᐤ (ÎNÎW) River Lot 11∞ Indigenous Art Park | Edmonton | 10380 Queen Elizabeth Park Road NW, Edmonton, AB | the art park paths beside Queen Elizabeth Park Road, west lot
+- ÎNÎW River Lot 11∞ (Queen Elizabeth Park) | Edmonton | 10380 Queen Elizabeth Park Road NW, Edmonton, AB | the art park paths beside Queen Elizabeth Park Road, west lot
 - 100 Street Funicular | Edmonton | 10007 100 Street NW, Edmonton, AB | top station at 100 Street
 - City Hall Plaza rink and fountain | Edmonton | 1 Sir Winston Churchill Square NW, Edmonton, AB | the rink and fountain in front of City Hall
 - Whitemud Ravine (north trail) | Edmonton | 13204 Fox Drive NW, Edmonton, AB | Alfred H. Savage Centre parking lot in Whitemud Park
 - O-day'min Park | Edmonton | 10150 107 Street NW, Edmonton, AB | pavilion
-- Wagner Natural Area (Marl Pond Trail) | Parkland County | 30531 118 Avenue, Acheson, AB T7X 6M5 | Wagner Natural Area parking lot at the Marl Pond Trail entrance (approximate is fine: set pa)
 - Coronation Park Sports and Recreation Centre | Edmonton | 11160 135 Street NW, Edmonton, AB T5M 3M7 | main door
 - Londonderry Fitness and Leisure Centre | Edmonton | 14528 66 Street NW, Edmonton, AB T5C 3R7 | main door (C)
 - Grand Trunk Fitness and Leisure Centre | Edmonton | 13025 112 Street NW, Edmonton, AB T5E 6E4 | leisure centre lot, main door (C)
@@ -159,16 +154,13 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Fred Broadstock Outdoor Pool | Edmonton | 15720 105 Avenue NW, Edmonton, AB T5P 2Y6 | pool entrance (C)
 - Queen Elizabeth Outdoor Pool | Edmonton | 9170 Walterdale Hill NW, Edmonton, AB T6E 2V3 | pool entrance (C)
 - Mill Creek Outdoor Pool | Edmonton | 9555 84 Avenue NW, Edmonton, AB | pool entrance (C)
-- Borden Natural Swimming Pool | Edmonton | 7615 Borden Park Road NW, Edmonton, AB T5B 4W8 | pool entrance in Borden Park (C)
+- Borden Park Natural Pool | Edmonton | 7615 Borden Park Road NW, Edmonton, AB T5B 4W8 | pool entrance in Borden Park (C)
 - O'Leary Fitness and Leisure Centre | Edmonton | 8804 132 Avenue NW, Edmonton, AB T5E 0X9 | main door (C)
 - Kinsmen Sports Centre | Edmonton | 9100 Walterdale Hill NW, Edmonton, AB T6E 2V3 | main door (C)
-- BLOCS Climbing | Edmonton | 8761 51 Ave NW, Edmonton, AB T6E 5H1 | main door
-- Loyal Edmonton Regiment Military Museum | Edmonton | 10440 108 Ave NW, Edmonton, AB | Prince of Wales Armouries main door
 - McKay Avenue School (Edmonton Public Schools Archives and Museum) | Edmonton | 10425 99 Ave NW, Edmonton, AB T5K 0E5 | main door
 - Sweet Pea Cafe and Playhouse | Edmonton | 14238 85 Avenue NW, Edmonton, AB T5R 3Z2 | main door
-- WELCA theme rides (Whitemud Equine Learning Centre) | Edmonton | 12510 Fox Drive NW, Edmonton, AB T6G 2L6 | main barn / lot
 - Utopia Cafe & Play | Edmonton | 16406 Ellerslie Rd SW, Edmonton, AB T6W 4S8 | main door
-- Abbottsfield–Penny McKee Branch (Edmonton Public Library) | Edmonton | 160-3210 118 Avenue NW, Edmonton, AB T5W 4W1 | library storefront, south side of Riverview Crossing mall
+- Abbottsfield–Penny McKee Branch (Edmonton Public Library) | Edmonton | 160-3210 118 Avenue NW, Edmonton, AB T5W 4W1 | library storefront in Riverview Crossing mall
 - Calder Branch (Edmonton Public Library) | Edmonton | 12710 131 Avenue NW, Edmonton, AB T5L 2Z6 | main door of the stand-alone branch
 - Capilano Branch (Edmonton Public Library) | Edmonton | 9915 67 Street NW, Edmonton, AB T6A 3C2 | main door of the stand-alone branch
 - Highlands Branch (Edmonton Public Library) | Edmonton | 6710 118 Avenue NW, Edmonton, AB T5B 0P3 | main door of the stand-alone branch
@@ -182,8 +174,6 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Larch Sanctuary | Edmonton | 23 Avenue NW at Whitemud Creek, between Rabbit Hill Road and 119 Street, Edmonton, AB | trail entrance on the south side of 23 Avenue by the bridge over Whitemud Creek (approximate is fine: set pa)
 - Mill Woods Sports Park | Edmonton | 2730 66 Street NW, Edmonton, AB | water playground and pavilion (C)
 - The Meadows outdoor ice and spray park | Edmonton | 2704 17 Street NW, Edmonton, AB | outdoor ice beside The Meadows Community Recreation Centre (C)
-- Glengarry Park | Edmonton | 8520 132 Avenue NW, Edmonton, AB | playground and spray park near 134 Avenue and 89 Street (C)
-- Dermott District Park natural playground | Edmonton | 8610 81 Street NW, Edmonton, AB | the natural play space (C)
 - RCAF Commemorative Park and Roundel Lake | Edmonton | 4415 McCrae Avenue NW, Edmonton, AB | playground in the park (C)
 - Jan Reimer Park | Edmonton | Between Terwillegar Park and Fort Edmonton Park, south of the Fort Edmonton Footbridge, Edmonton, AB | south end of the Fort Edmonton Footbridge (approximate is fine: set pa)
 - Jamie Platz Family YMCA | Edmonton | 7121 178 Street NW, Edmonton, AB T5T 5T9 | main door
@@ -191,23 +181,20 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Don Wheaton Family YMCA | Edmonton | 10211 102 Avenue NW, Edmonton, AB T5J 0A5 | main door
 - Castle Downs Family YMCA | Edmonton | 11510 153 Avenue NW, Edmonton, AB T5X 6A3 | main door
 - Wîhkwêntôwin Outdoor Pool | Edmonton | 10315 119 Street NW, Edmonton, AB T5K 1Z6 | pool entrance (C)
-- Hardisty Fitness and Leisure Centre | Edmonton | 10535 65 Street NW, Edmonton, AB T6A 3X7 | main door (C)
 - Eastglen Leisure Centre | Edmonton | 11410 68 Street NW, Edmonton, AB T5B 1P1 | main door (C)
 - Confederation Leisure Centre | Edmonton | 11204 43 Avenue NW, Edmonton, AB T6J 0X8 | leisure centre door, beside Confederation Arena (C)
 - Jasper Place Leisure Centre | Edmonton | 9200 163 Street NW, Edmonton, AB T5R 0A7 | main door (C)
-- Downtown Community Arena | Edmonton | 10245 105 Avenue NW, Edmonton, AB | main door on 105 Avenue (C)
-- Ukrainian Museum of Canada, Alberta Branch | Edmonton | 10611 110 Avenue NW, Edmonton, AB T5H 1H7 | St. John's Cultural Centre door
-- Canada Golf Card Mini Golf | Edmonton | 13510 Ellerslie Road SW, Edmonton, AB | lot
 - Idylwylde Branch (Edmonton Public Library) | Edmonton | 8310 88 Avenue NW, Edmonton, AB T6C 1L1 | main door of the stand-alone branch, Bonnie Doon
 - McConachie Branch (Edmonton Public Library) | Edmonton | 16607 50 Street NW, Edmonton, AB T5Y 0C8 | library storefront
 - West Henday Promenade Branch (Edmonton Public Library) | Edmonton | 818 Webber Greens Drive NW, Edmonton, AB T5T 4K5 | library storefront in West Henday Promenade
-- Capilano Park | Edmonton | 109A Avenue and 50 Street NW, Edmonton, AB | shelter building parking (approximate is fine: set pa)
+- Glengarry Park | Edmonton | 8520 132 Avenue NW, Edmonton, AB | playground and spray park near 134 Avenue and 89 Street (C)
+- Downtown Community Arena | Edmonton | 10245 105 Avenue NW, Edmonton, AB | main door on 105 Avenue (C)
 
 ### 3-rocky-nordegg.json
 
 - Canalta Kids Play Centre | Rocky Mountain House | 5332 50 Street, Rocky Mountain House, AB | main door of the Rocky Regional Recreation Centre
 - River Flats Park & Trail (Rocky Mountain House) | Rocky Mountain House | River Flats Trail, between 69 Avenue and 70 Avenue, north end of Rocky Mountain House, AB | top of the gravel trail between 69 Ave and 70 Ave, on the river side of town (approximate is fine: set pa)
-- Riverside Park & Trapper's Creek waterfall trail | Rocky Mountain House | Water Treatment Plant, Highway 11A, Rocky Mountain House, AB | parking near the Water Treatment Plant on Hwy 11A (approximate is fine: set pa)
+- Riverside Park & Trapper's Creek Trail (Rocky Mountain House) | Rocky Mountain House | Water Treatment Plant, Highway 11A, Rocky Mountain House, AB | parking near the Water Treatment Plant on Hwy 11A (approximate is fine: set pa)
 - Ryan Smith Recreation Area | Leslieville | Just south of the Leslieville Public Services Building and Fire Training Area, Leslieville, AB | playground, south of the fire hall (approximate is fine: set pa)
 - Kurt Browning Arena (Caroline Community HUB) | Caroline | 5103 48 Avenue, Caroline, AB | arena main door
 - Four Seasons Park (Rocky Mountain House) | Rocky Mountain House | 5918 54 Street, Rocky Mountain House, AB | park entrance on 54 Street (approximate is fine: set pa)
@@ -244,7 +231,7 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Cougar Creek outdoor rink (Canmore) | Canmore | Elk Run Boulevard, Canmore, AB | boarded rink by Cougar Creek on Elk Run Blvd (approximate is fine: set pa)
 - Larch outdoor rink (Canmore) | Canmore | 1200 17 Street, Canmore, AB | boarded rink
 - Three Sisters Sports Complex outdoor ice (Canmore) | Canmore | 3100B Stewart Creek Drive, Canmore, AB | ice surface at the sports complex
-- Peaks Park little ones' ice and playground (Canmore) | Canmore | 825 Lawrence Grassi Ridge, Canmore, AB | playground
+- Peaks Park (Canmore) | Canmore | 825 Lawrence Grassi Ridge, Canmore, AB | playground
 - Canmore Skateboard Park | Canmore | 1900 8 Avenue, Canmore, AB | skatepark beside the Canmore Recreation Centre
 - Marsh Trail (Banff National Park) | Banff | Cave and Basin National Historic Site, 311 Cave Avenue, Banff, AB | trailhead at the Cave and Basin parking lot (approximate is fine: set pa)
 - Silverton Falls Trail (Banff National Park) | Banff | Rockbound Lake parking area, Bow Valley Parkway (Highway 1A), east of Castle Junction, AB | Rockbound Lake parking area (approximate is fine: set pa)
@@ -258,7 +245,7 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Exshaw Bike Skills Park and Windridge Playground | Exshaw | Windridge Playground, Exshaw, AB | bike skills park (approximate is fine: set pa)
 - Walter Phillips Gallery (Banff Centre) | Banff | 107 Tunnel Mountain Drive, Banff, AB T1L 1H5 | gallery entrance
 - Eureka Banff escape rooms | Banff | 229 Bear Street, Banff, AB T1L 1H8 | Wolf and Bear Mall entrance
-- Rundle Crescent little ones' ice and playground (Canmore) | Canmore | 168 Rundle Crescent, Canmore, AB | playground
+- Rundle Crescent tot rink (Canmore) | Canmore | 168 Rundle Crescent, Canmore, AB | playground
 - Spring Creek Pond skating (Canmore) | Canmore | 1200 Spring Creek Drive, Canmore, AB | pond
 - Riverside Park (Canmore) | Canmore | 600 River Road, Canmore, AB T1W 2E4 | park entrance
 - Herbert Lake Day-use Area (Banff National Park) | Lake Louise | Herbert Lake, Icefields Parkway (Highway 93 North), 6 km north of Lake Louise, AB | day-use parking lot (approximate is fine: set pa)
@@ -303,4 +290,3 @@ Name | town | address | where to put it. (C) = the city's open data prints a poi
 - Seba Beach Farmers' Market | Seba Beach | Seba Beach Pavilion, 505 1st Avenue South, Seba Beach, AB T0E 2B0 | the Pavilion
 - Lodgepole covered outdoor rink | Lodgepole | 5101 46 Street, Lodgepole, AB | the outdoor rink
 - Cynthia covered outdoor rink | Cynthia | 5401 49 Street, Cynthia, AB | the outdoor rink
-- Violet Grove covered rink and playground | Violet Grove | Violet Grove Community Park, Range Road 80 and Township Road 484, Brazeau County, AB | the rink by Violet Grove Hall (approximate is fine: set pa)

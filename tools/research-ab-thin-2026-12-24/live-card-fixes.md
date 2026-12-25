@@ -48,6 +48,12 @@
 - The Meadows Community Recreation Centre: free outdoor leisure ice and spray deck on site (now its own card, or fold it in).
 - Emily Murphy Park toboggan hill: the park also has a playground, picnic sites and a washroom building (City parks list).
 
+## edm-rec: Fixes to live cards
+
+- Muttart Conservatory event "Classic Christmas feature pyramid": n: the City's name for the show is "Crimson and Cheer" (November 21, 2026 to January 3, 2027). https://www.edmonton.ca/attractions_events/muttart_conservatory/event-days
+- Commonwealth Community Recreation Centre: cx: closed December 25, open 8 am to 8 pm on December 26. https://coewebapps.edmonton.ca/facilitynotifications/default.aspx?args=2%2C12
+- Mill Woods, Clareview, Terwillegar and The Meadows recreation centres: cx: look up each one's holiday hours and closures on the City's notices page (pick the centre in the list). City line for all pools: early closing on December 24 and 31. https://coewebapps.edmonton.ca/facilitynotifications/default.aspx?args=2,21
+
 ## rockies: Fixes to live cards
 
 - **Johnston Canyon Lower Falls Trail: CLOSED, urgent.** Card says year-round. Parks Canada: "Closed starting October 13, 2026 for rock slope remediation"; Lower and Upper Falls trails and the P1 parking lot are closed; Upper Falls and Ink Pots reachable by the Moose Meadows Trail. No reopening date seen. https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking and https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking/etat-sentiers-trail-conditions (Closed, 2026-10-21). (SnowDays still sells a guided Evening Ice Walk at Johnston Canyon from $104, so guided access may differ: check the bulletin.)

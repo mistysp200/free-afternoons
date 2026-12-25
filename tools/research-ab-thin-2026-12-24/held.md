@@ -8,11 +8,31 @@ Nothing here goes on the site as it stands. Copied from the research notes; a fe
 - Ramsay Inclusive Playground (Calgary): Thinnest of the ten: the page gives only a spinner, ramps, slides and climbers, with no washrooms, shade, swings or rubber surfacing. Not worth a drive.
 - Southwood Skatepark (Calgary): The City gives one line, flow and street style, and an address. Six other one-line skateparks were left out for the same reason; nothing here is a reason to drive over.
 - Prototype: Skyview (Calgary Public Library) (Calgary): A small temporary branch for computers, printing and study pods, with no children's space among its features. Not worth a family's trip; Saddletowne covers the northeast. The branch page now shows Unit 1620, the list page Unit 1630.
+- BLOCS Climbing (Edmonton): A general bouldering gym open to 11 pm, with one $23 day pass and no kids' price or program for a family visit. Kids 5 and up are allowed under strict supervision, but it isn't plainly built for them. Vertically Inclined covers family climbing.
+- Ukrainian Museum of Canada, Alberta Branch (Edmonton): Judgment, not re-read: two short openings a week, textiles behind a no-photos rule and nothing for kids. Its posted schedule ends Dec 28, 2026.
+- Edmonton Riverboat (Edmonton): A 90-minute dinner-style cruise with no prices on the pages, boarding an hour ahead and a steep slope or stairs to the boat. Not built for kids. The season is over.
+- KidsFringe at Light Horse Park (Edmonton): Not a place: it runs ten days a year, August 14 to 23 in 2026. Belongs in events. Look in spring for the 2027 dates and add it for August: https://www.fringetheatre.ca/festival/kidsfringe/ (free, ages 12 and under, 10:30 am to 5:30 pm in 2026). Judged from the first reading.
+- WELCA theme rides (Whitemud Equine Learning Centre) (Edmonton): A $100 one-off session on "select Sundays" with no dates posted, by form only. Closer to a lesson than a place to go. Details on the form match the card if it's wanted later.
+- Canada Golf Card Mini Golf (Edmonton): Judgment, not re-read: a side feature of a driving range, closed for winter, no season dates or hours.
+- Edmonton Riverhawks baseball (RE/MAX Field) (Edmonton): Judgment, not re-read: general spectator sport, not built for kids. 2026 prices and season only, no street address on an official page.
+- Edmonton Elks football (Commonwealth Stadium) (Edmonton): Judgment, not re-read: general spectator sport with no ticket price on the card and undated team pages. The free Kids Zone could come back as an event once 2027 home dates are up.
+- Violet Grove covered rink and playground (Violet Grove): The county page is one line, "covered outdoor skating rink", with no public hours, fee or address, and doesn't mention the playground. Nothing shows there is ice this winter. Hold until the county confirms.
+- Symphony for Kids: Beethoven Lives Upstairs (Winspear Centre): Already live in events.js as "Beethoven Lives Upstairs (ESO Symphony for Kids)", same date and time.
+- Museum open late for Malanka (Ukrainian Museum of Canada, Alberta Branch): Its museum card is dropped, and the celebration it hangs on may need its own ticket.
+- Capilano Park (Edmonton): Nothing here for kids beyond picnic sites and trails: no playground, washrooms not barrier-free. Gold Bar Park next along the river has the playground, ski trails and pavilion, and its card already names the trail to Capilano.
+- Wagner Natural Area (Marl Pond Trail) (Parkland County): Same place as 'Wagner Natural Area: Marl Pond Trail' in the west file, which was already checked. Keep that one.
+- Dermott District Park natural playground (Edmonton): The logs, boulders and beams come only from a 2016 plan. The City's playground list shows a 2019 playground on wood fibre for ages 6 to 12 and nothing about nature play, and there is no park page to link.
+- Hardisty Fitness and Leisure Centre (Edmonton): Closed. City notice: closed for maintenance from October 5, 2026 until late spring 2027 (listed to June 30) for a new chlorination system, sauna rebuild and lockers. Moved to Held.
+- Zoominescence light festival (Edmonton Valley Zoo): Already live as 'Zoominescence', with the same dates and fuller prices.
+- Crimson and Cheer holiday pyramid (Muttart Conservatory): Already live as 'Classic Christmas feature pyramid', same place and dates. The show's official name is Crimson and Cheer.
 - Harlech Provincial Recreation Area & trout pond (Nordegg): It is an off-highway-vehicle staging campground, status Seasonal Closure, hand pump water "not safe for consumption", no toilets or day use named, and the stocked pond is 5 km away with nothing said about parking there. Not worth a family trip as a card.
 - Canmore Cave Tours (Canmore): An adventure outfit, not a family business: ages 10 and up, $129 a kid plus GST, a 30 to 40 minute uphill hike to the entrance and an 18-metre rappel on the bigger tour. The facts on the card are right if the owner wants it anyway.
 - Rocky Mountain House Museum opening day (Rocky Mountain House Museum): Only the first Monday back after renovations, with regular hours and no program. It belongs on the museum card as the reopening date.
 - Landmark Cinemas Drayton Valley (Drayton Valley): DECISION: drop. A plain chain cinema, not a place built for families, and no other Landmark is listed. Its prices also moved overnight: child is now $10.75, Tuesday $9.25 and Kid's Day $16.49, so the card is already wrong.
 - Bretzlaff Park and skateboard park (Onoway): DECISION: drop. The town's page says only "SkateBoard Park is located here", with nothing on size, features or condition, so the card can't tell a family anything. Worth adding if the town ever describes it.
+- Loyal Edmonton Regiment Military Museum (Edmonton): written up, but its hours, price and parking could not be read a second time; needs a person to open its visitor page
+- Indigenous Peoples Experience winter weekends (Fort Edmonton Park): already live under nearly the same name
+- Family Fest: New Year's Eve in Stony Plain (Heritage Park (Stony Plain)): already live under nearly the same name
 
 ## cal-fun: Held
 
@@ -95,7 +115,10 @@ Nothing here goes on the site as it stands. Copied from the research notes; a fe
 
 ## edm-rec: Held
 
+- Hardisty Fitness and Leisure Centre, 10535 65 Street NW: closed. City notice: "closed for maintenance from October 5, 2026 until late spring 2027" (listed to June 30, 2027), for a new chlorination system, a rebuilt sauna and lockers. https://coewebapps.edmonton.ca/facilitynotifications/default.aspx?args=2%2C11 . Its record is ready in edm-rec-new.json, so look again in July 2027.
 - Lewis Farms (now mistahaya wîkihk Community Recreation Centre): opens fall 2028. https://www.edmonton.ca/projects_plans/parks_recreation/lewis-farms-community-recreation-facility
+- St. Francis Xavier Sports Centre, 9240 163 Street NW: open, but its page lists no pool. It has three gyms, a 180-metre indoor track and a fitness centre, so it is not a family trip. Child $6.50, household $26.50. https://www.edmonton.ca/activities_parks_recreation/stfx
+- Scona Pool: no sign it is open. It is not among the 20 recreation centres in the City's notices list, nor on the City's drop-in schedule list. The planned Rollie Miles centre is still unfunded past preliminary design. No official page read says when Scona shut. https://www.edmonton.ca/projects_plans/parks_recreation/rollie-miles-recreation-centre
 - Peter Hemingway: rehabilitated and joined to Coronation Park Sports and Recreation Centre (already a record), not a separate place now.
 
 ## rockies: Held
