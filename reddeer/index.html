@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-I6QUkxMLnzeECpDfaH1wdlmYehriUmrOFlKrIfofjRs=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TneykhQOM2iZdAmGZSAgQk3M/HKIc+eRejh4Swl47PQ=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="5770230ad7"><meta name="fa-more" content="places-more.js?v=9fcecab479"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="d9d993292846">
+<meta name="fa-data" content="5770230ad7"><meta name="fa-more" content="places-more.js?v=5a921f868d"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="045e35b75345">
 <title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
 <meta name="description" content="950+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/">
@@ -30,7 +30,7 @@
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=a6454210d0" as="script">
+<link rel="preload" href="places-list.js?v=8726c0ee40" as="script">
 <link rel="preload" href="eats.js?v=4e3a6f1b6c" as="script">
 <link rel="preload" href="events.js?v=81836d65f2" as="script">
 <link rel="preload" href="towns.js?v=e991f9ff0a" as="script">
@@ -1703,7 +1703,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=a6454210d0"></script>
+<script src="places-list.js?v=8726c0ee40"></script>
 <script src="eats.js?v=4e3a6f1b6c"></script>
 <script src="events.js?v=81836d65f2"></script>
 <script src="towns.js?v=e991f9ff0a"></script>
@@ -1730,10 +1730,10 @@ function inRange(spec,mon){const[a,b]=spec.split("-").map(Number);return a<=b?mo
 const inSeason=(p,mon)=>!p.m||p.m==="all"||inRange(p.m,mon);
 function seasonText(p){if(!p.m||p.m==="all")return"Year-round";const[a,b]=p.m.split("-").map(Number);return a===b||!b?MN[a-1]:MN[a-1]+"–"+MN[b-1]}
 function specFor(p,mon){let h=p.h;if(h&&typeof h==="object"){const e=Object.entries(h).find(([k])=>inRange(k,mon));h=e?e[1]:null}return h}
-/* closed dates (p.cx): ["12-25"] every year, ["2026-12-24","2026-12-26"] just then, a third value when only part is closed. They lapse by themselves. */
+/* closed dates (p.cx): ["12-25"] every year, ["2026-12-24","2026-12-26"] just then, a third value when only part is closed. They lapse by themselves. "2099-12-31" as the last day reads "Closed until further notice", for a closing with no reopening date. */
 function shutOn(p,date){if(!p.cx)return null;const z=n=>String(n).padStart(2,"0"),md=z(date.getMonth()+1)+"-"+z(date.getDate()),day=date.getFullYear()+"-"+md;
   for(const[a,b,part]of p.cx){const t=a.length===5?md:day,to=b||a;if(t<a||t>to)continue;const[m,n]=to.slice(-5).split("-").map(Number);
-    return{part,label:part||"Closed "+(to===t?"":"through ")+MN[m-1]+" "+n}}
+    return{part,label:part||(to==="2099-12-31"?"Closed until further notice":"Closed "+(to===t?"":"through ")+MN[m-1]+" "+n)}}
   return null}
 /* Public holidays: normal hours can't be trusted, so an indoor place with no posted closing (cx) says "Check holiday hours", and regular weekly
    events rest unless they are light displays or outdoors. Dated events are left alone. HOLS lists each region's own holidays: "MM-DD", "M-nDay"
