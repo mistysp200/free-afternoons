@@ -17,8 +17,8 @@ const dogFact = p => { const [k, s] = p.dg, t = (s || "").trim().replace(/\.$/, 
 const mon = r => { const [a, b] = r.split("-").map(Number); return !b || a === b ? M3[a - 1] : `${M3[a - 1]} to ${M3[b - 1]}`; };
 const cropFact = p => (p.cr || []).map(([n, r]) => `${n} ${mon(r)}`).join(", ");
 
-const SLED = set("p35 p52 p85 p136 p172 p318 p519 p530 p658 p679 p688 p1014 p1390 p1391 p1396 p1495 p1532 p1615 p1819 p1820 p1821 p1822 p1825 p1826 p1828 p1829 p2177");
-const NOTSLED = set("p889 p940 p1782 p1995 p2404");                            // same hill as p136, p688 and p1826; two youth programs
+const SLED = set("p35 p52 p85 p136 p172 p318 p519 p530 p658 p679 p688 p1014 p1390 p1391 p1396 p1495 p1532 p1615 p1819 p1820 p1821 p1822 p1825 p1826 p1828 p1829 p2177 p2601");
+const NOTSLED = set("p889 p940 p1782 p1995 p2404 p2627");                            // same hill as p136, p688 and p1826; two youth programs
 const PROGRAM = set("p72 p75 p76 p192 p361 p364 p1371 p1896 p1909 p1910 p1970"); // indoor, but classes, teams or a brewery, not somewhere to walk in with kids
 const NOPLAY = set("p535 p1624");                                              // the text only mentions a playground somewhere near
 const PLAYWORD = /play ?(ground|scape|structure|area|set)|play equipment/i;

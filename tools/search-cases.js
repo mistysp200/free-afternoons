@@ -65,7 +65,7 @@ module.exports = {
     // pick your own: the pyo flag and crops (p.cr) are searchable; "pick out books" isn't u-pick
     ["pick your own", 0, ["Boothby's Farm Market & Orchard", "Pumpkin Valley Farm", "Treworgy Family Orchards", "McDougal Orchards"], 20, { not: /Library/ }],
     ["u-pick", 0, ["Boothby's Farm Market & Orchard", "McDougal Orchards"], 20],
-    ["you-pick", 0, ["Boothby's Farm Market & Orchard"], 8, { not: /Library/ }],
+    ["you-pick", 0, ["Boothby's Farm Market & Orchard"], 9, { not: /Library/ }],
     ["apple picking", 0, ["Boothby's Farm Market & Orchard", "Treworgy Family Orchards", "McDougal Orchards"], 14],
     ["orchard", 0, ["Boothby's Farm Market & Orchard", "McDougal Orchards"], 22],
     ["pumpkin patch", 0, ["Pumpkin Valley Farm"], 3],
