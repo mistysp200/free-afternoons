@@ -1,5 +1,7 @@
 # Maine check before launch: fixes for one PC session
 
+> **Run this through `tools/research-prelaunch-fixes-2026-12-25/HANDOFF.md` instead.** That job holds the current steps and counts for all four sets. What follows is still right on reasons, sources and open items.
+
 Made December 25, 2026 from `main` at `2351b7195`. Nothing here is live and `main` was not touched.
 
 **Read:** all 460 of the day's new listings (164 places, 170 events, 126 food rows), plus 96 changed cards and 79 food month changes. The live site was looked at on a phone-size and a computer-size screen, and the soonest events and shakiest picks were compared with their official pages.

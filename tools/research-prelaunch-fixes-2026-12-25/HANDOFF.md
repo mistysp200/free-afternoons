@@ -128,14 +128,14 @@ For Parts 2 and 3 only: skicampgaw.com, and Edmonton's toboggan hill list on dat
 
 ## Look at these in the preview
 
-At phone width and at computer width. All of them looked right in the cloud preview.
+At phone width and at computer width. Everything but number 6 was seen in the cloud preview and looked right.
 
 1. **Front page of each site**, no town chosen: draws, no sideways scrolling. In New Hampshire no farm says "Pick your own: christmas trees".
 2. **Maine cards**, town set to Brunswick: Brunswick Mall Ice Rink ("Depends on the ice, check ahead"), Mt. Abram, Black Mountain, Quarry Road, Sugarloaf tubing.
 3. **Shared links:** open `#go=p171` with the town set to Brunswick. The card and the list should both say 1 hr 34 min. Give it a second: the straight-line guess shows until road times load.
 4. **Maine searches:** "playground" from Augusta (Augusta parks first, 3 minutes), "bowling" from Lewiston (Just-In-Time first).
 5. **New Hampshire:** "playground" from Laconia (Laconia parks first), "Barrington" (no town museum), UNH Observatory ("By schedule").
-6. **Maine events for December 31:** the L.L.Bean and Rockland parties are listed.
+6. **Maine events, not yet seen on a page:** on December 31 the L.L.Bean and Rockland parties are listed. On December 26 the Candy Cane Hunt says 10:30 am, and there is no snow tubing at Black Mountain.
 7. **North Jersey, Part 2:** Stony Hill Farms ("Closed through Dec 31"), Lake Welch Beach (closed on weekends).
 8. **Alberta, Part 3:** Ponoka Arena outdoor rink, Gallagher Park toboggan hill.
 
@@ -160,6 +160,6 @@ At phone width and at computer width. All of them looked right in the cloud prev
 ## Tested and not tested
 
 - **Tested on copies of `main`:** Part 1 alone; all parts; all parts with North Jersey's 156 waiting places; Part 1 and 3 with Alberta's 274 waiting places and 91 events; every part a second time; the second-folder route.
-- **Looked at in a browser:** about 50 changed cards across the four sites, the searches above and every front page. The preview host doesn't serve photos, so photos were not seen. No code here touches them.
+- **Looked at in a browser:** about 50 changed cards across the four sites, the searches above and every front page. The preview host doesn't serve photos, so photos were not seen. No code here touches them. The Events tab was not looked at either; its changes were checked in the data only.
 - **Read as text:** the label every changed card shows on 16 dates from December 26 to October.
 - **Not run:** the parking hint, `events-scan.js`, `verify-live.js` and the trip-list SQL. They need the PC.

@@ -1,5 +1,7 @@
 # Season check: places marked open or closed at the wrong time of year
 
+> **Run this through `tools/research-prelaunch-fixes-2026-12-25/HANDOFF.md` instead.** That job holds the current steps and counts for all four sets. What follows is still right on reasons, sources and open items.
+
 Made December 25, 2026 in the cloud from `main` at `2351b7195`, on branch `research/season-check-dec-25`. Nothing here is live and `main` was not touched.
 
 A script compared every card's season with its own hours on Maine (2,607 cards), North Jersey (1,101, plus 157 waiting to publish) and Alberta (984, plus 274 waiting). About 70 official pages settled the doubtful ones.

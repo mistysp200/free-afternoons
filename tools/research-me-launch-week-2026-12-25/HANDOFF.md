@@ -1,5 +1,7 @@
 # Maine launch week: events Dec 26 to Jan 4, and New Year's Eve library hours
 
+> **Run this through `tools/research-prelaunch-fixes-2026-12-25/HANDOFF.md` instead.** That job holds the current steps and counts for all four sets. What follows is still right on reasons, sources and open items.
+
 Made December 25, 2026 in the cloud, on branch `research/me-launch-week-dec-25`. That branch starts from this morning's `research/me-live-check-dec-25`, so it holds BOTH hand-offs and one PC card can apply both. Nothing here is live and `main` was not touched.
 
 `B` stands for `tools/research-me-launch-week-2026-12-25`, `A` for `tools/research-me-live-check-2026-12-25`. Type the full paths.

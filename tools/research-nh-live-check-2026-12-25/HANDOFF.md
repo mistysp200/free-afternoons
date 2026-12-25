@@ -1,5 +1,7 @@
 # New Hampshire check before launch: fixes for one PC session
 
+> **Run this through `tools/research-prelaunch-fixes-2026-12-25/HANDOFF.md` instead.** That job holds the current steps and counts for all four sets. What follows is still right on reasons, sources and open items.
+
 Made December 25, 2026 from `main` at `2351b7195`. Nothing here is live and `main` was not touched. Do it together with Maine's card (`tools/research-me-live-check-2026-12-25/HANDOFF.md`), Maine first.
 
 **Read:** all 258 of the day's new places and the new events, plus the older rinks and ski hills. The live site was looked at on a phone-size and a computer-size screen. The shakiest cards and soonest events were compared with their official pages.
