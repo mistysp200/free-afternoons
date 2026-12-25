@@ -51,5 +51,18 @@
 {"kind":"hours","later":1,"n":"Irvington Public Library","t":"Irvington","why":"already in the card's own hours line","set":{"h":["1-2,4 9-21;3,5 9-17.5;6 9-17",{"9-5":"1-2,4 9-21;3,5 9-17.5;6 9-17","6-8":"1-2,4 9-21;3,5 9-17.5"}]}},
 {"kind":"hours","later":1,"n":"Roseland Free Public Library","t":"Roseland","why":"already in the card's own hours line","set":{"h":["1-4 9-20;5 9-17;6 10-15",{"9-6":"1-4 9-20;5 9-17;6 10-15","7-8":"1-4 9-20;5 9-17"}]}},
 {"kind":"hours","later":1,"n":"Highland Park Public Library","t":"Highland Park","why":"already in the card's own hours line","set":{"h":["1-2,4 10-21;3,5-6 10-17;0 13-17",{"9-5":"1-2,4 10-21;3,5-6 10-17;0 13-17","6-8":"1-2,4 10-21;3,5 10-17;6 10-14;0 13-17"}]}},
-{"kind":"closed","later":1,"n":"Drake House Museum","t":"Plainfield","why":"its own hours line: closed New Year's Day and Christmas","set":{"cx":[null,[["12-25"],["01-01"]]]}}
+{"kind":"closed","later":1,"n":"Drake House Museum","t":"Plainfield","why":"its own hours line: closed New Year's Day and Christmas","set":{"cx":[null,[["12-25"],["01-01"]]]}},
+{"kind":"closed","id":"p296","n":"Hilltop Greens","t":"Lafayette","why":"its own hours line: through Dec 20","set":{"cx":[null,[["2026-12-21","2026-12-31"]]]}},
+{"kind":"closed","id":"p297","n":"Shale Hills Farm","t":"Sussex","why":"a Christmas tree farm: nothing after Christmas","set":{"cx":[null,[["12-25","12-31"]]]}},
+{"kind":"closed","id":"p298","n":"Stonerow Tree Farm","t":"Branchville","why":"its own hours line: last day Dec 6","set":{"cx":[null,[["2026-12-07","2026-12-31"]]]}},
+{"kind":"closed","id":"p299","n":"Glenview Farm","t":"Blairstown","why":"its own hours line: through Dec 20","set":{"cx":[null,[["2026-12-21","2026-12-31"]]]}},
+{"kind":"closed","id":"p300","n":"Koski's Farm","t":"Hope","why":"its own hours line: through mid-December","set":{"cx":[null,[["12-25","12-31"]]]}},
+{"kind":"closed","id":"p302","n":"Wyckoff's Christmas Tree Farm","t":"Belvidere","why":"a Christmas tree farm: nothing after Christmas","set":{"cx":[null,[["12-25","12-31"]]]}},
+{"kind":"closed","id":"p303","n":"Kingfisher Farm","t":"Hardwick","why":"its own hours line: ends mid-December","set":{"cx":[null,[["12-25","12-31"]]]}},
+{"kind":"closed","id":"p304","n":"St. Paul's Abbey Christmas Tree Farm","t":"Newton","why":"its own hours line: through December 6","set":{"cx":[null,[["12-07","12-31"]]]}},
+{"kind":"closed","id":"p308","n":"Alger Tree Farm","t":"Califon","why":"a Christmas tree farm: nothing after Christmas","set":{"cx":[null,[["12-25","12-31"]]]}},
+{"kind":"closed","id":"p309","n":"The Evergreen Farm","t":"Lebanon","why":"its own hours line: last day Dec 20","set":{"cx":[null,[["2026-12-21","2026-12-31"]]]}},
+{"kind":"closed","id":"p736","n":"Wilkens Fruit & Fir Farm","t":"Yorktown Heights","why":"its own hours line: to mid-December","set":{"cx":[null,[["12-25","12-31"]]]}},
+{"kind":"closed","id":"p136","n":"Madison Farm & Artisan Market","t":"Madison","why":"its own hours line: last market Dec 12, 2026","set":{"cx":[null,[["2026-12-13","2026-12-31"]]]}},
+{"kind":"closed","id":"p138","n":"Bedminster Farmers Market","t":"Bedminster","why":"its own hours line: last market Dec 5, 2026","set":{"cx":[null,[["2026-12-06","2026-12-31"]]]}}
 ]
