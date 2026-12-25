@@ -153,7 +153,6 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Highland Park Public Library | Highland Park | 31 North 5th Avenue, Highland Park, NJ 08904 | library building
 - Iselin Branch Library | Iselin | 1081 Green Street, Iselin, NJ 08830 | library building
 - Kids Empire East Brunswick | East Brunswick | 300 NJ-18, East Brunswick, NJ 08816 | Kids Empire storefront at 300 Route 18 | 40.4562241, -74.398891 from https://www.kidsempire.com/park/east-brunswick
-- Kids Empire Woodbridge | Woodbridge | 465 Green Street, Woodbridge, NJ 07095 | Kids Empire storefront in Woodbridge Crossing Plaza | 40.560212, -74.2973376 from https://www.kidsempire.com/park/woodbridge
 - Metuchen Public Library | Metuchen | 480 Middlesex Avenue, Metuchen, NJ 08840 | library building
 - Mountain View Park | Middlesex | John F. Kennedy Drive, Middlesex, NJ 08846 | main lot on John F. Kennedy Drive (approximate is fine)
 - North Brunswick Public Library | North Brunswick | 880 Hermann Road, North Brunswick, NJ 08902 | library building
@@ -258,7 +257,7 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Bloomfield Public Library | Bloomfield | 90 Broad Street, Bloomfield, NJ 07003 | library building
 - Branch Brook Branch, Newark Public Library | Newark | 235 Clifton Avenue, Newark, NJ 07104 | library building
 - Cedar Grove Public Library | Cedar Grove | 1 Municipal Plaza, Cedar Grove, NJ | library building
-- Orange Public Library | Orange | 348 Main Street, Orange, NJ 07050 | library building
+- Orange Public Library | City of Orange | 348 Main Street, Orange, NJ 07050 | library building
 - Roseland Free Public Library | Roseland | 20 Roseland Avenue, Roseland, NJ 07068 | library building
 - Springfield Branch, Newark Public Library | Newark | 50 Hayes Street, Newark, NJ 07103 | library building
 - Vailsburg Branch, Newark Public Library | Newark | 75 Alexander Street, Newark, NJ 07106 | library building

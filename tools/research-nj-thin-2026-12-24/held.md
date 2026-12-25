@@ -196,6 +196,7 @@
 - **Carteret Waterfront Park** (Carteret): Second reader: the only details are in a 2023 guide that says works are coming. No street, hours, mini golf price or season. Look again if the borough posts current details; the pier, mini golf and riverwalk would make it worth listing. https://www.carteret.net/wp-content/uploads/2025/07/2023-Carteret-Parks-Guide-Online.pdf
 - **Cottrell Farm Spray Park (Cottrell Farm Park)** (Old Bridge): STRONG SPRING LEAD. Township rules sheet (2025): 10 am to 7 pm, weather permitting, "The Spray Park is free for all", under 13 with an adult, no organized groups. Needs the street address and the season dates. https://5il.co/3gdpp
 - **Woodbridge Community Center ice rink** (Woodbridge): Closed for the final phase of construction; notice on the ice-skating page (picture uploaded November 2026) gives no reopening date. When it returns the page text says Friday 8 to 10 pm, Saturday and Sunday 2 to 4 pm. Roller rink is listed. https://njwcc.com/ice-skating/
+- **Kids Empire Woodbridge** (Woodbridge): Third branch of one chain at one price. Linden and East Brunswick are listed, and three in a row crowd the search for "kids". Card is ready in _card. https://www.kidsempire.com/park/woodbridge
 
 ### Hunterdon
 
