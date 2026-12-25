@@ -14,7 +14,7 @@ function load(k) {
   const R = REG[k], page = fs.readFileSync(path.join(ROOT, R.dir, "index.html"), "utf8").replace(/\r\n/g, "\n");
   const a = page.indexOf("const SRCH=(()=>{"), b = page.indexOf("\nfunction passes(", a);
   if (a < 0 || b < 0) throw new Error(R.dir + "/index.html: search block (const SRCH) not found");
-  const SRCH = new Function(page.slice(a, b) + "\nreturn SRCH")();
+  const SRCH = new Function("REGION", page.slice(a, b) + "\nreturn SRCH")(k);
   const dm = page.match(/const driveMin=(mi=>[^;]+);/);
   const driveMin = new Function("return " + dm[1])();
   const { P, TOP, BOATS } = new Function(fs.readFileSync(path.join(ROOT, R.dir, "places-list.js") /* what the page has when it searches */, "utf8") + ";return{P:PLACES,TOP,BOATS:typeof BOATS==='undefined'?{}:BOATS}")();

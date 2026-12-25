@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZmYvkmZQWCYx34qd6Yx0cKtkVcmFhgiFouLxN4CBMxI=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-al/dX3eFwi5iQrnsCBEsbJiLXrUjkY4TZtxanBdExPw=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="d3a61aa02b"><meta name="fa-more" content="places-more.js?v=47f5713b8e"><meta name="fa-rec" content="rec.js?v=723ff6d49f"><meta name="fa-build" content="3eaf19e2db98">
+<meta name="fa-data" content="d3a61aa02b"><meta name="fa-more" content="places-more.js?v=c9495c8333"><meta name="fa-rec" content="rec.js?v=723ff6d49f"><meta name="fa-build" content="703f57a6a4d3">
 <title>New Hampshire Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="1100+ places around New Hampshire for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/nh/">
@@ -29,8 +29,8 @@
 <link rel="preload" href="hero.webp" as="image" type="image/webp" media="(min-width:600.02px)" fetchpriority="high">
 <link rel="preload" href="../fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=872ac02770" as="script">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="preload" href="places-list.js?v=06346a49e4" as="script">
 <link rel="preload" href="eats.js?v=6239260964" as="script">
 <link rel="preload" href="events.js?v=bbf7967e45" as="script">
 <link rel="preload" href="towns.js?v=582111ff8a" as="script">
@@ -1714,7 +1714,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=872ac02770"></script>
+<script src="places-list.js?v=06346a49e4"></script>
 <script src="eats.js?v=6239260964"></script>
 <script src="events.js?v=bbf7967e45"></script>
 <script src="towns.js?v=582111ff8a"></script>
@@ -2134,7 +2134,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   /* a term as the token an index holds: its group, or its words run together */
   const term=t=>{const w=fold(t).split(" ").map(stem),g=PH.get(w.join(" "));return g!=null?FACT[g]||"~"+g:stem(w.join(""))};
   [["free","#free"],["indoor","#in"],["outdoor","#out"],["dog","#dog"],["playground","#pg"],["town rec","#rec"]].forEach(([w,f])=>FACT[PH.get(w)]=f);
-  const PGG=PH.get("playground");
+  const PGG=PH.get("playground"),BWL=PH.get("bowling");
   const keyOf=w=>{const g=PH.get(w);return g!=null?"~"+g:w};
   for(const k in ALSO)ALSOT[keyOf(stem(k))]=ALSO[k].split("|").map(term);
   /* the tokens of one field: each word, each pair of words run together, and the group of any SYN term (up to 3 words) */
@@ -2151,7 +2151,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,...(p.sp||[]).map(x=>x[1]),p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0]),...(p.cm||[]).map(c=>c[0]+" summer camp day camp"),...(p.cr||[]).map(c=>cropWords(c[0]))].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
   const eventF=(e,TOP)=>[e.n+" "+e.at,e.p?e.p.t:"",[e.ed,e.ct].filter(Boolean).join(" "),e.p?KIND[e.p.ty]||"":"",e.p?labels(e.p,TOP):"",e.p?facts(e.p):[]];
   const W=[4,3,2,2,1],IX=new WeakMap(),VX=new WeakMap();
-  const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&v[0].has("~"+PGG))v[0].add("#pg");if(v[2].has("#rec"))v[0].add("#rec");v.nm=fold(a[0]);IX.set(x,v)}return v};
+  const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&((REGION==="me"||REGION==="nh")&&x.ty==="play"||v[0].has("~"+PGG)))v[0].add("#pg");if(x.ty==="rec"&&/\b(ten-pin|tenpin|candlepin|bowling (alley|lanes|center)|lanes of)\b/i.test(x.ed||""))v[0].add("~"+BWL);if(v[2].has("#rec"))v[0].add("#rec");v.nm=fold(a[0]);IX.set(x,v)}return v};
   function vocab(list,f){let v=VX.get(list);if(!v){const all=new Set(),one=new Set();
       for(const x of list)for(const S of index(x,f))for(const t of S)if(t[0]!=="~"){all.add(t);if(!/\d/.test(t))one.add(t)}
       v={all,one:[...one],snd:new Map()};for(const t of v.one){const k=sound(t);if(k.length>=2){if(!v.snd.has(k))v.snd.set(k,[]);v.snd.get(k).push(t)}}VX.set(list,v)}
@@ -3089,7 +3089,7 @@ function fillDet(p,d){d.innerHTML=detHTML(p);fillPrev(d);const n=d.querySelector
 /* phones: a place's details in a sheet over whatever screen they are on (#psheet), headed like its card in the list. The list
    stays put underneath, and redrawing it doesn't close the sheet. A #go link opens the sheet too, with its card waiting at the top of the list. */
 const psd=$("#psheet");let PSID=null,PSIG="";
-const psig=()=>JSON.stringify([PSID,MOREOK,ME&&ME.id,HOME.label,upTrips().filter(x=>x.pid===PSID).map(x=>[x.id,x.date,x.time,x.n,x.vis,x.going])]);
+const psig=()=>JSON.stringify([PSID,!!DROW,MOREOK,ME&&ME.id,HOME.label,upTrips().filter(x=>x.pid===PSID).map(x=>[x.id,x.date,x.time,x.n,x.vis,x.going])]);
 function fillSheet(){const p=PLACES.find(x=>x.id===PSID),t=document.createElement("div");t.innerHTML=cardHTML({p,st:status(p)});const h=t.querySelector(".chead"),tg=t.querySelector(".tags"),ts=t.querySelector(".tstrip"),n=h.querySelector("h3");
   n.id="psT";n.tabIndex=-1;tg.querySelectorAll(".cmore,.wstar").forEach(x=>x.remove());
   $("#psBody").innerHTML=`<div class="psh">${h.innerHTML}</div>${tg.textContent.trim()?tg.outerHTML:""}${ts?ts.outerHTML:""}<div class="det"></div>`;PSIG=psig();if(psd.open)fillDet(p,$("#psBody .det"))}
