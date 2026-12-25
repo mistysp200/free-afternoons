@@ -205,9 +205,9 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Naaman Williams Park | Franklin Township | 42 Matilda Avenue, Somerset, NJ 08873 | parking area (approximate is fine)
 - Pleasant Valley Park | Bernards | Valley Road, Basking Ridge, NJ | parking area (approximate is fine)
 - Wagner Farm Arboretum | Warren | 197 Mountain Avenue, Warren, NJ 07059 | entrance and parking
-- Arthur F. Hetherington Pool | Bound Brook | Codrington Park, Bound Brook, NJ 08805 | pool in Codrington Park
 - Chimney Rock Park | Bridgewater | Chimney Rock Road, Bridgewater, NJ | parking lot (approximate is fine)
 - Cross Estate Gardens | Bernardsville | 61 Jockey Hollow Road, Bernardsville, NJ 07924 | garden parking
+- Dealaman Nature Trail & Pond | Warren | 189 Mt. Horeb Road, Warren, NJ | parking area on Mt. Horeb Road
 - Frelinghuysen Park | Raritan | Sherman Avenue, Raritan, NJ 08869 | parking area (approximate is fine)
 - Glenhurst Meadows | Warren | 185 Mountain Avenue, Warren, NJ | parking lot
 - Harry Ally Memorial Park | Bridgewater | Finderne Avenue, Bridgewater, NJ 08807 | lot at the end of Grand Boulevard (approximate is fine)
@@ -216,12 +216,50 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Liberty Park | Peapack and Gladstone | Main Street, Peapack, NJ | parking area (approximate is fine)
 - Mike Merdinger Memorial Trails | Hillsborough | 27 East Mountain Avenue, Hillsborough, NJ | trail parking (approximate is fine)
 - Miller Park | Green Brook | Behind 111 Greenbrook Road, Green Brook, NJ 08812 | parking area (approximate is fine)
-- Old Army Trail | Bernardsville | Chestnut Avenue, Bernardsville, NJ 07924 | Chestnut Avenue pull-off lot (approximate is fine)
-- Old Dutch Parsonage | Somerville | 71 Somerset Street, Somerville, NJ 08876 | parking lot
 - Otto's Farm Trails | Hillsborough | 99 Wertsville Road, Hillsborough, NJ | trail parking (approximate is fine)
 - South Branch River Walk Trail | Branchburg | Black Point Road, Branchburg, NJ | Black Point Road parking lot (approximate is fine)
-- Stoutsburg Sourland African American Museum | Skillman | 189 Hollow Road, Skillman, NJ 08558 | museum
 - Van Horne Park | Rocky Hill | Princeton Avenue, Rocky Hill, NJ | parking area (approximate is fine)
 - Van Veghten House | Bridgewater | Finderne Avenue (County Road 533), Bridgewater, NJ | house
 - Willow Road Park | Hillsborough | 530 Willow Road, Hillsborough, NJ | parking area (approximate is fine)
 - Woodfield Park | Hillsborough | 154 Beekman Lane, Hillsborough, NJ | parking area (approximate is fine)
+
+### Essex
+
+- Brookdale Park | Bloomfield | Watchung Avenue, Bloomfield, NJ 07003 | park entrance or playground (approximate is fine)
+- Cedar Grove Park | Cedar Grove | 199 Fairview Avenue, Cedar Grove, NJ 07009 | park entrance or playground
+- Cora Hartshorn Arboretum and Bird Sanctuary | Short Hills | 324 Forest Drive South, Short Hills, NJ 07078 | arboretum building (Stone House)
+- Grover Cleveland Park | Essex Fells | Brookside Avenue and Runnymede Road, Essex Fells, NJ 07021 | park entrance or playground (approximate is fine)
+- Mountainside Pool | Montclair | Mountainside Park, Upper Mountain Avenue, Montclair, NJ 07043 | pool entrance
+- Newark Public Library | Newark | 5 Washington Street, Newark, NJ 07102 | library building
+- Riverfront Park | Newark | Raymond Boulevard and Brill Street, Newark, NJ 07105 | park entrance or playground (approximate is fine)
+- Treetop Adventure Course | West Orange | 560 Northfield Avenue, West Orange, NJ 07052 | course check-in at the South Mountain Recreation Complex, by Turtle Back Zoo
+- Verona Park | Verona | Bloomfield Avenue and Lakeside Avenue, Verona, NJ 07044 | park entrance or playground (approximate is fine)
+- Watsessing Park | Bloomfield | Bloomfield Avenue and Conger Street, Bloomfield, NJ 07003 | park entrance or playground (approximate is fine)
+- Belleville Park | Belleville | 343 Belleville Avenue, Belleville, NJ 07109 | park entrance or playground
+- Crane House and Historic YWCA Museum | Montclair | 108 Orange Road, Montclair, NJ 07042 | museum house
+- East Orange Public Library | East Orange | 21 South Arlington Avenue, East Orange, NJ 07018 | library building
+- Essex Pool | Montclair | 41 Chestnut Street, Montclair, NJ 07042 | pool entrance
+- Fairfield Free Public Library | Fairfield | 261 Hollywood Avenue, Fairfield, NJ 07004 | library building
+- Glenfield Park | Montclair | Bloomfield Avenue and Maple Avenue, Montclair, NJ 07042 | park entrance or playground (approximate is fine)
+- Irvington Park | Irvington | Grove Street and Lyons Avenue, Irvington, NJ 07111 | park entrance or playground (approximate is fine)
+- Irvington Public Library | Irvington | Civic Square, Irvington, NJ 07111 | library building
+- Livingston Public Library | Livingston | 10 Robert H. Harp Drive, Livingston, NJ 07039 | library building
+- Monte Irvin Orange Park | Orange | 285 Oakwood Avenue, Orange, NJ 07050 | park entrance or playground
+- Nishuane Pool | Montclair | Nishuane Park, Cedar Avenue and High Street, Montclair, NJ 07042 | pool entrance
+- North End Branch, Newark Public Library | Newark | 722 Summer Avenue, Newark, NJ 07104 | library building
+- Nutley Free Public Library | Nutley | 93 Booth Drive, Nutley, NJ 07110 | library building
+- Riker Hill Art Park | Livingston | 276 Beaufort Avenue, Livingston, NJ 07039 | park entrance or playground
+- Riverbank Park | Newark | Market Street and Van Buren Street, Newark, NJ 07105 | park entrance or playground (approximate is fine)
+- South Orange Public Library (at the Baird Center) | South Orange | 5 Mead Street, South Orange, NJ 07079 | Baird Center building
+- Vailsburg Park | Newark | South Orange Avenue and Oraton Parkway, Newark, NJ 07106 | park entrance or playground (approximate is fine)
+- Van Buren Branch, Newark Public Library | Newark | 140 Van Buren Street, Newark, NJ 07105 | library building
+- Weequahic Branch, Newark Public Library | Newark | 355 Osborne Terrace, Newark, NJ 07112 | library building
+- Weequahic Park | Newark | Elizabeth Avenue and Meeker Avenue, Newark, NJ 07114 | park entrance or playground (approximate is fine)
+- Bloomfield Public Library | Bloomfield | 90 Broad Street, Bloomfield, NJ 07003 | library building
+- Branch Brook Branch, Newark Public Library | Newark | 235 Clifton Avenue, Newark, NJ 07104 | library building
+- Cedar Grove Public Library | Cedar Grove | 1 Municipal Plaza, Cedar Grove, NJ | library building
+- Orange Public Library | Orange | 348 Main Street, Orange, NJ 07050 | library building
+- Roseland Free Public Library | Roseland | 20 Roseland Avenue, Roseland, NJ 07068 | library building
+- Springfield Branch, Newark Public Library | Newark | 50 Hayes Street, Newark, NJ 07103 | library building
+- Vailsburg Branch, Newark Public Library | Newark | 75 Alexander Street, Newark, NJ 07106 | library building
+- West Caldwell Public Library | West Caldwell | 30 Clinton Road, West Caldwell, NJ 07006 | municipal building, library on the first floor

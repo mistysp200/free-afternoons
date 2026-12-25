@@ -283,7 +283,6 @@
 - **Kiwanis (Peter's Park Playground) and Claremont (Tiny Tot Playground)** (Bernardsville): small playgrounds beside Little League fields; no address or features on the page https://bernardsville.gov/recreation-page-list/313-recreation-playing-fields-and-facilities
 - **Bernardsville municipal pool** (Bernardsville): memberships only; prices sit on a Canva flyer (canva.com is on the refused list), nonresident rule not read https://bernardsville.gov/departments/recreation
 - **Silver Saddle Community Pool** (Branchburg): Membership required; nonresidents may join (registration opened March 16, 2026) but the price PDF stayed over the fetch cap. 240 Harlan School Road. Strong lead: read the price sheet and list https://www.branchburg.nj.us/community_pool/index.php
-- **Dealaman Nature Trail & Pond** (Warren): page over the fetch cap twice, unread; good lead https://warrennj.org/674/Dealaman-Nature-Trail-Pond
 - **Codington Farmstead and Woods Trails** (Warren): not read (fetch budget) https://warrennj.org/667/Codington-Woods
 - **Elm Avenue Park** (Warren): not read (fetch budget) https://warrennj.org/659/Elm-Ave-Park
 - **Hofheimer Woods Trail** (Warren): not read (fetch budget) https://warrennj.org/Facilities/Facility/Details/Town-Hall-Circles-Hofheimer-Woods-15
@@ -299,3 +298,30 @@
 - **Prince Rodgers Baseball Complex & Park** (Bridgewater): mainly a baseball complex; playground, walking path, restrooms, two lots off Prince Rodgers Ave. Full record was drafted, left out as weak https://bridgewaternj.gov/township-information/parks/prince-rodgers-baseball-complex-park
 - **North Bridge Street Park** (Bridgewater): ordinary neighborhood park: playground, path, volleyball, restrooms, parking at the MLK Center next door. Left out as weak https://bridgewaternj.gov/township-information/parks/north-bridge-street-park
 - **Harold Docherty Memorial Park** (Hillsborough): mainly a sports complex, 162-164 US 206; playground, pavilion, heated restrooms. Left out as weak https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Arthur F. Hetherington Pool** (Bound Brook): Season memberships only, no daily fee on the borough pages. Nonresidents may join: 2026 resident/nonresident family $300/$425, adult 19-61 $125/$175, child 2-18 $75/$125, senior 62+ $50/$80; Mon-Sat 12-8, Sun and holidays 12-6, weekends only until school lets out. 2027 fees due mid-January 2027. The only open item is whether a daily guest rate exists (the /recreation/pool page). https://www.boundbrook-nj.org/finance/arthur-f-hetherington-pool
+- **Old Army Trail** (Bernardsville): Weak: a plain 2-mile loop with no draw stated for children https://bernardsville.gov/recreation-page-list/312-trails-in-bernardsville-borough-and-nearby
+- **Old Dutch Parsonage** (Somerville): No hours published: the friends page says to call 908-725-1015, and the Wallace House beside it is closed for repairs. State page is on a host that refuses readers. List once hours are posted https://www.wallacehouseassociation.org/visit
+- **Stoutsburg Sourland African American Museum** (Skillman): Open mornings on the museum page (Wed Oct 22, Sat Nov 8, Sat Dec 13) are 2025 dates; no 2026 or 2027 dates, and no admission price for open mornings. Private tours $25 adult, $15 child. Good place, list when new dates go up https://www.ssaamuseum.org/open-hours
+
+### Essex
+
+- **Clinton Branch, Newark Public Library** (Newark): "The Clinton Branch is temporarily closed". No reopening date. https://www.npl.org/community-libraries/
+- **Roseville Branch, Newark Public Library** (Newark): Closed; "this branch is temporarily closed" on the addresses page. No reopening date. https://www.npl.org/about-the-library/library-telephone-numbers-and-addresses/
+- **South Orange Public Library, main building (65 Scotland Road)** (South Orange): Closed for construction, no reopening date. The Baird Center location is listed instead. https://www.sopl.org/temporary-locations/
+- **South Orange Public Library, 298 Walton Avenue** (South Orange): Temporary spot for pickups and computers, no browsing beyond new books; children's books are at the Baird Center. https://www.sopl.org/temporary-locations/
+- **Bloomfield Children's Library** (Bloomfield): Closed for renovations, no reopening date. Main library is listed with that restriction. https://www.bplnj.org/childrens-library
+- **East Orange branches (Ampere, Elmwood)** (East Orange): The library site names them only in its history, with no address or hours now. https://www.eopl.org/about-us/
+- **Durand-Hedden House** (Maplewood): No regular weekly hours: usually one Sunday a month, September to June, 1-4 pm. Better as events from its events page. 523 Ridgewood Road, street parking. https://www.durandhedden.org/about
+- **Yogi Berra Museum & Learning Center** (Little Falls): Already listed (Passaic). https://yogiberramuseum.org/visit/
+- **Walter Kidde Dinosaur Park (Riker Hill Fossil Site)** (Roseland): No county page says it is open to walk into. Only official mention is a 2022 Environmental Center guided hike (ages 7 and up, $12 child, $15 adult, sign-up). Better as an event if the Environmental Center runs it again. https://essexcountyparks.org/facilities/environmental-center/calendar/walter-kiddie-dinosaur-park-field-trip-9498
+- **Anderson Park** (Montclair): County page lists only a 3/5-mile jogging path and lacrosse and field hockey fields. No playground or other draw stated. https://essexcountyparks.org/parks/anderson-park
+- **Yanticaw Park** (Nutley): 28.75 acres on the Third River with ball fields and paths, but neither county page states a playground. Worth adding if the town or county says so. https://essexcountyparks.org/parks/yanticaw-park/about
+- **Becker Park** (Roseland): Undeveloped open space, 146 acres, with hiking trails and birding named but no trail map, entrance or parking. https://essexcountyparks.org/parks/becker-park
+- **Verona Community Pool** (Verona): Members and their guests. Weekday day passes are for Verona residents; people from elsewhere can only buy a $1,200 season membership (125 at most). https://www.veronanj.org/VeronaCommunityPoolFAQs
+- **Kip's Castle Park** (Verona): Not read: outside the narrowed list and the page budget. Page exists on the county site. https://essexcountyparks.org/parks/kips-castle-park
+- **Veterans Memorial Park, West Essex Park, West Essex Trail** (Essex County): Not read: page budget. County pages exist. https://essexcountyparks.org/parks
+- **West Caldwell pool** (West Caldwell): Not read: page budget. The 2026 membership notice may say whether nonresidents can pay. https://www.westcaldwell.com/News/View/200/2026-season-west-caldwell-swimming-pool-membership
+- **Cedar Grove pool** (Cedar Grove): Not read: page budget. https://www.cedargrovenj.org/DocumentCenter/View/1249
+- **Independence Park** (Newark): Dropped at second check: playground, courts, fields and a hockey rink of unstated kind; no draw beyond the neighborhood. https://essexcountyparks.org/parks/independence-park
+- **West Side Park** (Newark): Dropped at second check: one playground, a running track and courts; the page names no other family draw. https://essexcountyparks.org/parks/west-side-park
+- **Ivy Hill Park** (Newark): Dropped at second check: small neighborhood park with a playground, a basketball court and fields. https://essexcountyparks.org/parks/ivy-hill-park
