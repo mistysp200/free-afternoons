@@ -163,3 +163,7 @@ At phone width and at computer width. Everything but number 6 was seen in the cl
 - **Looked at in a browser:** about 50 changed cards across the four sites, the searches above and every front page. The preview host doesn't serve photos, so photos were not seen. No code here touches them. The Events tab was not looked at either; its changes were checked in the data only.
 - **Read as text:** the label every changed card shows on 16 dates from December 26 to October.
 - **Not run:** the parking hint, `events-scan.js`, `verify-live.js` and the trip-list SQL. They need the PC.
+
+## Leftover to delete
+
+`preview-prelaunch-dec-25` on GitHub is a throwaway copy used for the browser look. Never merge it. The cloud isn't allowed to delete branches, so from the PC: `git push origin --delete preview-prelaunch-dec-25`.
