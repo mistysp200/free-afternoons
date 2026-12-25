@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rQ7mrCz7PXMzMmPSJVhE8Ps5mzBJTONVLg+FPMjRM2c=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yzRtdybP1X7r3d9bVB03HfxVjuW+SjwLeAxnGyWqJUA=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="0a8183a3f0"><meta name="fa-more" content="places-more.js?v=646cd5d4bc"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="b8ff1e430ba1">
+<meta name="fa-data" content="0a8183a3f0"><meta name="fa-more" content="places-more.js?v=646cd5d4bc"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="9c9d1545e82b">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="2600+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/">
@@ -33,7 +33,7 @@
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="preload" href="places-list.js?v=e35d1ae420" as="script">
-<link rel="preload" href="eats.js?v=c53d8cc5b1" as="script">
+<link rel="preload" href="eats.js?v=52fdab2379" as="script">
 <link rel="preload" href="events.js?v=e83d7f20c7" as="script">
 <link rel="preload" href="towns.js?v=2f80e31f53" as="script">
 <link rel="preload" href="homeschool.js?v=728cb8846b" as="script">
@@ -1728,7 +1728,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 <div class="toast" id="toast" role="status"></div>
 
 <script src="places-list.js?v=e35d1ae420"></script>
-<script src="eats.js?v=c53d8cc5b1"></script>
+<script src="eats.js?v=52fdab2379"></script>
 <script src="events.js?v=e83d7f20c7"></script>
 <script src="towns.js?v=2f80e31f53"></script>
 <script src="homeschool.js?v=728cb8846b"></script>
@@ -3050,8 +3050,9 @@ const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))+" mi
 const foodMap=p=>`https://www.openstreetmap.org/search?query=restaurant#map=14/${p.ll[0]}/${p.ll[1]}`;
 /* North Jersey: food over the Hudson or the harbor looks close on a map but is a long drive, so each side keeps to its own, for food and for places nearby alike: the road minutes over the bridges and through the tunnels know nothing of tolls and traffic (1 New York City and Yonkers, 2 Staten Island, 0 everywhere else). */
 const foodSide=t=>/^(Manhattan|Bronx|Brooklyn|Queens|Yonkers|New York, NY)/.test(t||"")?1:/^Staten Island/.test(t||"")?2:0;
+/* food on a boat-only island shows for places on that island only */
 function foodNear(p,n){const mon=(anyDay()?today():parseYmd(F.day)||today()).getMonth()+1,kc={},out=[];
-  for(const x of EATS.filter(e=>inSeason(e,mon)&&foodSide(e.t)===foodSide(p.t)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>(a.d-Math.min(a.e.bo||0,.5))-(b.d-Math.min(b.e.bo||0,.5)))){
+  for(const x of EATS.filter(e=>inSeason(e,mon)&&foodSide(e.t)===foodSide(p.t)&&(!BT[e.t]||e.t===p.bo)).map(e=>({e,d:miles(p.ll,e.ll)})).filter(x=>x.d<=8).sort((a,b)=>(a.d-Math.min(a.e.bo||0,.5))-(b.d-Math.min(b.e.bo||0,.5)))){
     if(out.length===n)break;if((kc[x.e.k]||0)>=2)continue;kc[x.e.k]=(kc[x.e.k]||0)+1;out.push(x)}
   return out}
 const eatUrl=e=>e.web?"https://"+e.web:`https://www.openstreetmap.org/?mlat=${e.ll[0]}&mlon=${e.ll[1]}#map=18/${e.ll[0]}/${e.ll[1]}`;
