@@ -172,6 +172,7 @@ Name | town | address | where to put it | pin printed on an official page, if an
 
 - Everitt Farms at Pumpkin Junction | Ringoes | 34 Toad Lane, Ringoes, NJ 08551 | onsite parking entrance
 - Frenchtown Roller Rink | Frenchtown | 2998 Daniel Bray Highway, Frenchtown, NJ 08825 | rink building
+- Mine Brook Park | Raritan Township | Shields Avenue and Capner Street area, Flemington, NJ 08822 (roads named on the township map; no street number printed) | playground or the parking nearest it; the township map prints two parking points: 40.511546,-74.874557 and 40.509609,-74.874405 (approximate is fine) | 40.511546, -74.874557 from https://www.raritantwpnj.gov/images/MineBrook_NoAerial-C.pdf
 - Music Mountain Theatre | Lambertville | 1483 Route 179, Lambertville, NJ 08530 | theater building
 - Taylor SteelWorkers Historic Greenway and Lake Solitude Falls | High Bridge | Borough Commons parking lot, Main Street, High Bridge, NJ 08829 | Borough Commons lot on Main Street; the trail gate is about a quarter mile up the Columbia Trail on the right (approximate is fine)
 - West Portal Pumpkin Patch | Bethlehem Township | 274 Asbury West Portal Road, Asbury, NJ 08802 | farm entrance
@@ -185,9 +186,42 @@ Name | town | address | where to put it | pin printed on an official page, if an
 - Kingwood Township Park | Frenchtown | 200 Union Road, Frenchtown, NJ 08825 | playground / main lot off Union Road (approximate is fine)
 - Lambertville Free Public Library | Lambertville | 6 Lilly Street, Lambertville, NJ 08530 | library building (the Lilly Mansion)
 - Landsdown Meadows and Trail | Clinton | 107 Lower Landsdown Road, Franklin Township, NJ (near Clinton) | parking at 107 Lower Landsdown Road (approximate is fine)
+- Lebanon Township Museum | Lebanon Township | 57 Musconetcong River Road, Hampton, NJ 08827 | museum building, the old New Hampton School
 - Musconetcong Gorge Preserve | Bloomsbury | 182 Dennis Road, Bloomsbury, NJ 08804 | main parking area at 182 Dennis Road (approximate is fine)
 - Union Forge Park | High Bridge | Washington Avenue, High Bridge, NJ 08829 | playground across Washington Avenue, along the river (approximate is fine)
 - Wescott Preserve | Stockton | 70 Raven Rock-Rosemont Road, Stockton, NJ 08559 | main parking area at 70 Raven Rock-Rosemont Road (approximate is fine)
 - Frenchtown Library | Frenchtown | 29 Second Street, Frenchtown, NJ 08825 | library building
 - Holland Free Public Library | Milford | 129 Spring Mills Road, Milford, NJ 08848 | library building
 - Uplands Reserve | Flemington | 103 Capner Street, Flemington, NJ 08822 | Capner Street lot for the Bernadette Morales Nature Preserve (approximate is fine)
+
+### Somerset
+
+- Arthur Lewis Park | Green Brook | 49-59 Greenbrook Road, Green Brook, NJ 08812 | park entrance
+- Basilone Park | Raritan | Woodmere Street, Raritan, NJ 08869 | parking area (approximate is fine)
+- Hillsborough Municipal Playground (Castle Park) | Hillsborough | 379 South Branch Road, Hillsborough, NJ 08844 | playground beside the municipal lot (approximate is fine)
+- KidStreet Playground / Slattery Park | Bridgewater | Garretson Road, Bridgewater, NJ | playground (approximate is fine)
+- Middlebush Park | Franklin Township | 421 DeMott Lane, Somerset, NJ 08873 | parking area (approximate is fine)
+- Montgomery Veterans Park | Montgomery | Harlingen Road, Montgomery Township, NJ | parking area (approximate is fine)
+- Naaman Williams Park | Franklin Township | 42 Matilda Avenue, Somerset, NJ 08873 | parking area (approximate is fine)
+- Pleasant Valley Park | Bernards | Valley Road, Basking Ridge, NJ | parking area (approximate is fine)
+- Wagner Farm Arboretum | Warren | 197 Mountain Avenue, Warren, NJ 07059 | entrance and parking
+- Arthur F. Hetherington Pool | Bound Brook | Codrington Park, Bound Brook, NJ 08805 | pool in Codrington Park
+- Chimney Rock Park | Bridgewater | Chimney Rock Road, Bridgewater, NJ | parking lot (approximate is fine)
+- Cross Estate Gardens | Bernardsville | 61 Jockey Hollow Road, Bernardsville, NJ 07924 | garden parking
+- Frelinghuysen Park | Raritan | Sherman Avenue, Raritan, NJ 08869 | parking area (approximate is fine)
+- Glenhurst Meadows | Warren | 185 Mountain Avenue, Warren, NJ | parking lot
+- Harry Ally Memorial Park | Bridgewater | Finderne Avenue, Bridgewater, NJ 08807 | lot at the end of Grand Boulevard (approximate is fine)
+- Inman Park | Franklin Township | 290 Leupp Lane, Somerset, NJ 08873 | parking area (approximate is fine)
+- John Clyde Memorial Native Grassland Preserve | Franklin Township | 1091 Canal Road, Griggstown, NJ 08540 | trailhead parking on Canal Road (approximate is fine)
+- Liberty Park | Peapack and Gladstone | Main Street, Peapack, NJ | parking area (approximate is fine)
+- Mike Merdinger Memorial Trails | Hillsborough | 27 East Mountain Avenue, Hillsborough, NJ | trail parking (approximate is fine)
+- Miller Park | Green Brook | Behind 111 Greenbrook Road, Green Brook, NJ 08812 | parking area (approximate is fine)
+- Old Army Trail | Bernardsville | Chestnut Avenue, Bernardsville, NJ 07924 | Chestnut Avenue pull-off lot (approximate is fine)
+- Old Dutch Parsonage | Somerville | 71 Somerset Street, Somerville, NJ 08876 | parking lot
+- Otto's Farm Trails | Hillsborough | 99 Wertsville Road, Hillsborough, NJ | trail parking (approximate is fine)
+- South Branch River Walk Trail | Branchburg | Black Point Road, Branchburg, NJ | Black Point Road parking lot (approximate is fine)
+- Stoutsburg Sourland African American Museum | Skillman | 189 Hollow Road, Skillman, NJ 08558 | museum
+- Van Horne Park | Rocky Hill | Princeton Avenue, Rocky Hill, NJ | parking area (approximate is fine)
+- Van Veghten House | Bridgewater | Finderne Avenue (County Road 533), Bridgewater, NJ | house
+- Willow Road Park | Hillsborough | 530 Willow Road, Hillsborough, NJ | parking area (approximate is fine)
+- Woodfield Park | Hillsborough | 154 Beekman Lane, Hillsborough, NJ | parking area (approximate is fine)

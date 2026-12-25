@@ -199,8 +199,7 @@
 
 ### Hunterdon
 
-- **Mine Brook Park playground** (Flemington): READY BUT FOR THE ADDRESS. New playground opened May 20, 2026: ages 2-12, toddler seats, belt swings and a "freedom swing" for all abilities. No street address on the pages read; the map PDF hit the hourly cap (raritantwpnj.gov/images/MineBrook_NoAerial-C.pdf). https://raritantwpnj.gov/government/news/764-raritan-township-celebrates-grand-opening-of-new-playground-at-mine-brook-park
-- **Holjes-Sheppard Memorial Park** (Lebanon): READY BUT FOR THE ADDRESS. New accessible playground (posted May 22, 2025), rubber surface, pavilion, equipment chosen by students. The borough page gives no street address. https://www.lebanonboro.com/News/View/2330/lebanon-borough-s-new-park-and-playground
+- **Holjes-Sheppard Memorial Park** (Lebanon): Address still missing: none of the seven borough pages read prints one. Rebuilt with a new inclusive, ADA-compliant playground, driveway, parking lot and pavilion. The park was CLOSED through spring 2026, with a "Grand Reopening Celebration July 4th after the Parade" planned; no page read confirms that it reopened. Ask the borough or read the Summer or Fall 2026 newsletter. https://www.lebanonboro.com/News/View/2360/holjes-sheppard-memorial-park-park-roadway-and-playground-renovation
 - **Kugler Woods Preserve** (Stockton): 220 acres on Route 29; "A 1/4-mile steep trail leads through the forest to a waterfall." No address or parking on the page read; try hunterdonlandtrust.org/visit-a-preserve/. https://www.kingwoodtownship.gov/recreation-page-list/264-parks-and-recreation
 - **Zega-Lockatong Preserve** (Stockton): Next to Wescott Preserve; land trust page not read (fetch budget). https://www.hunterdonlandtrust.org/portfolio-items/lockatong-preserve/
 - **Muddy Run Preserve** (Stockton): 184 Kingwood Locktown Road; meadows, woods, vernal pools. No trail or parking facts. https://www.kingwoodtownship.gov/recreation-page-list/264-parks-and-recreation
@@ -236,3 +235,67 @@
 - **Solitude House** (High Bridge): No opening hours on the borough page; passed on the greenway. https://highbridge.org/recreation/
 - **Lenape Park and Lone Cedar Park** (Flemington): Only map PDFs linked, not read. https://www.raritantwpnj.gov/recreation-page-list/254-raritan-township-parks
 - **Deer Path YMCA pool** (Flemington): Newest pool schedule found is early 2025; no day-pass price. https://ymcarivercrossing.org/sites/default/files/2025-01/Deer%20Path%20Pool%20February.pdf
+- **Alexandria Township Park** (Milford): READY BUT FOR THE ADDRESS. Playground, 1.1-mile walking trail around the park, disc golf, ball fields, basketball, pavilion for rent. The township pages print only the municipal office address (242 Little York-Mt. Pleasant Road, Milford 08848) and never say that it is the park's. https://alexandrianj.gov/resident/township-park
+- **Milford Public Library** (Milford): READY BUT FOR THE ADDRESS. Independent library, 908-995-4072. Mon 1-7, Tue 11-4, Wed-Thu 11-7, Fri 10-1, Sat 10-1, closed Sun. Neither its site nor the borough's prints the street address. http://www.milfordnjlibrary.org/
+- **Hoffman House and Cabin by the River (Califon Historical Society)** (Califon): 41 and 51 River Road. Free open houses on set Sundays: 2-4pm May to October in 2024, and Dec 6 and 13, 2026, 1-4pm with toy trains and Santa. No 2027 dates and no 2026 season list found. Good for events; read again in April. No current page mentions a station museum. https://www.califonboro.org/historical-society-christmas-open-houses-at-hoffman-house-cabin-by-the-river-on-december-6-and-13-from100-400-pm-free-admission/
+- **Island Park** (Califon): Borough page covers only pavilion booking; no address or features for children. https://www.califonboro.org/looking-for-an-outdoor-venue-for-your-next-gathering/
+- **Milford borough parks** (Milford): The borough site (milfordnj.gov) has no parks page. Watch out: milfordboro.org is Milford, Pennsylvania. https://www.milfordnj.gov/
+- **Frenchtown borough parks** (Frenchtown): frenchtownboro.com home page would not load (fetch cap, six tries); no parks page turned up in one search. https://frenchtownboro.com/
+
+### Somerset
+
+- **Mountain Park** (Bernards): sports fields with paths, no playground stated; restrooms only with concession buildings https://www.bernards.org/recreation-page-list/260-facilities
+- **Rebel Hill Park** (Bernards): small neighborhood park: courts, field, playground, portable restroom https://www.bernards.org/recreation-page-list/260-facilities
+- **Farmstead Park** (Bernards): one field https://www.bernards.org/recreation-page-list/260-facilities
+- **War Memorial Athletic Complex / Paws Park** (Bernards): fields; dog run is residents only https://www.bernards.org/recreation-page-list/260-facilities
+- **Somerville Library (SCLS)** (Somerville): Closed since Aug 9, 2025 (mold); library system still shows every day closed, no reopening date https://sclsnj.org/news/blog-post/somerville-branch-closed-until-further-notice
+- **Jacobus Vanderveer House & Museum** (Bedminster): Friends group stopped managing the house on July 31, 2025; township to be asked; no open dates https://www.jvanderveerhouse.org
+- **Bascom Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Castleton Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Consovoy Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **DeLar Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Dunham Lebed Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **East Millstone Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Hawthorne Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Kingston School Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Nassau Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Rutgers Heights Park** (Franklin Township): Neighborhood park: playground and ball fields or courts only, no bathrooms listed https://www.franklintwpnj.org/departments/recreation-and-parks/township-parks
+- **Borough Hall Park** (Rocky Hill): small borough park; playground equipment at most https://www.rockyhill-nj.gov/our-home/about-rocky-hill/parks
+- **Panicaro Park** (Rocky Hill): small borough park; playground equipment at most https://www.rockyhill-nj.gov/our-home/about-rocky-hill/parks
+- **Point Park** (Rocky Hill): small borough park; playground equipment at most https://www.rockyhill-nj.gov/our-home/about-rocky-hill/parks
+- **Country Classics** (Hillsborough): small neighborhood park: playground and fields or a court only https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Flagg Way** (Hillsborough): small neighborhood park: playground and fields or a court only https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Flagtown Park** (Hillsborough): small neighborhood park: playground and fields or a court only https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Singley Park** (Hillsborough): fields or courts only, no playground https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Triangle Athletic Complex** (Hillsborough): fields or courts only, no playground https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Valley Road** (Hillsborough): fields or courts only, no playground https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Village Green Park** (Hillsborough): fields or courts only, no playground https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Flagtown Soccer Fields** (Hillsborough): fields or courts only, no playground https://hillsboroughnj.gov/departments/parks-and-recreation
+- **Washington School Park** (Raritan): small park: playground equipment, no other draw https://www.raritanboro.org/Departments/recreation
+- **Elizabeth Avenue Park** (Raritan): small park: playground equipment, no other draw https://www.raritanboro.org/Departments/recreation
+- **Canal Park** (Raritan): small park: playground equipment, no other draw https://www.raritanboro.org/Departments/recreation
+- **Top of the World Park** (Green Brook): ballfield, tennis, pavilion with bathrooms and a 9/11 memorial; no playground https://www.greenbrooktwp.org/cms.php?page_id=185&page_name=Township%20Parks
+- **Central Bark Park** (Green Brook): dog park only https://www.greenbrooktwp.org/cms.php?page_id=185&page_name=Township%20Parks
+- **Peters Tract Trail** (Bernardsville): half-mile out-and-back, no draw stated https://bernardsville.gov/recreation-page-list/312-trails-in-bernardsville-borough-and-nearby
+- **Laurelwood / Round Top Trail** (Bernardsville): 0.9 mile out-and-back, no draw stated https://bernardsville.gov/recreation-page-list/312-trails-in-bernardsville-borough-and-nearby
+- **Kirkpatrick Park Trail** (Bernardsville): 3/4 mile, parking on a grass field https://bernardsville.gov/recreation-page-list/312-trails-in-bernardsville-borough-and-nearby
+- **Polo Grounds** (Bernardsville): ball fields only (it is a trailhead for the Old Army Trail) https://bernardsville.gov/recreation-page-list/313-recreation-playing-fields-and-facilities
+- **Kiwanis (Peter's Park Playground) and Claremont (Tiny Tot Playground)** (Bernardsville): small playgrounds beside Little League fields; no address or features on the page https://bernardsville.gov/recreation-page-list/313-recreation-playing-fields-and-facilities
+- **Bernardsville municipal pool** (Bernardsville): memberships only; prices sit on a Canva flyer (canva.com is on the refused list), nonresident rule not read https://bernardsville.gov/departments/recreation
+- **Silver Saddle Community Pool** (Branchburg): Membership required; nonresidents may join (registration opened March 16, 2026) but the price PDF stayed over the fetch cap. 240 Harlan School Road. Strong lead: read the price sheet and list https://www.branchburg.nj.us/community_pool/index.php
+- **Dealaman Nature Trail & Pond** (Warren): page over the fetch cap twice, unread; good lead https://warrennj.org/674/Dealaman-Nature-Trail-Pond
+- **Codington Farmstead and Woods Trails** (Warren): not read (fetch budget) https://warrennj.org/667/Codington-Woods
+- **Elm Avenue Park** (Warren): not read (fetch budget) https://warrennj.org/659/Elm-Ave-Park
+- **Hofheimer Woods Trail** (Warren): not read (fetch budget) https://warrennj.org/Facilities/Facility/Details/Town-Hall-Circles-Hofheimer-Woods-15
+- **Warrenbrook Pool** (Warren): county facility; county site refuses readers, town page not read https://warrennj.org/666/Warrenbrook-Pool-Golf-Course-Senior-Cent
+- **Abraham Staats House** (South Bound Brook): own site is frozen at 2018 dates; a heritage directory lists a free open house on 2nd Saturdays 10 am-12 pm except July and August. Needs a current page from the borough or the friends http://staatshouse.org
+- **Mary Jacobs Neighborhood Library** (Rocky Hill): opened as an SCLS neighborhood library May 13, 2023, but is missing from the system's current list of nine branches. Not known whether it is still open https://www.sclsnj.org/news/blog-post/maryjacobs-opening-2023
+- **River Lea Farm Trail** (Branchburg): 2084 South Branch Road; page gives no length, features or parking https://www.branchburg.nj.us/walking_trails/index.php
+- **Irene Leslie Preserve** (Branchburg): 101 Leslie Lane; page gives no length, features or parking https://www.branchburg.nj.us/walking_trails/index.php
+- **Komline Park** (Peapack and Gladstone): gazebo, paths and tennis; no playground named https://peapackgladstone.org/departments/recreation
+- **Rockabye Meadow Park** (Peapack and Gladstone): pocket park with benches https://peapackgladstone.org/departments/recreation
+- **Middlebrook Trail System** (Bridgewater): long township trail, but the page gives no trailhead, parking or total length https://bridgewaternj.gov/township-information/parks/middlebrook-trail-system
+- **Other Bridgewater parks (Alfred S. Brown, Ardmaer, Bel Air, Cedarbrook, Crim, Gene King, Glen, Peter Par, Rolling Knolls, Shady Lane, Miller, Thomae)** (Bridgewater): neighborhood parks, pages not read (fetch budget) https://bridgewaternj.gov/township-information/parks
+- **Prince Rodgers Baseball Complex & Park** (Bridgewater): mainly a baseball complex; playground, walking path, restrooms, two lots off Prince Rodgers Ave. Full record was drafted, left out as weak https://bridgewaternj.gov/township-information/parks/prince-rodgers-baseball-complex-park
+- **North Bridge Street Park** (Bridgewater): ordinary neighborhood park: playground, path, volleyball, restrooms, parking at the MLK Center next door. Left out as weak https://bridgewaternj.gov/township-information/parks/north-bridge-street-park
+- **Harold Docherty Memorial Park** (Hillsborough): mainly a sports complex, 162-164 US 206; playground, pavilion, heated restrooms. Left out as weak https://hillsboroughnj.gov/departments/parks-and-recreation
