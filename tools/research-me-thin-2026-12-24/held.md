@@ -89,6 +89,52 @@ Walked, nothing found:
 - Lewiston and Auburn by search, no official place found: indoor play cafe, climbing gym, ninja gym, pottery painting, VR, board-game cafe, makerspace with kids' hours, indoor mini golf, indoor go-karts, axe throwing for teens, paintball, horseback rides, sledding hill in Auburn, sugarhouse with visitor hours, cut-your-own trees, corn maze.
 - Already covered on the site: trampoline, roller rink, escape room, outdoor mini golf, ski hill, indoor pools, tot open gym, 4-H, theater classes, farmers' markets, art and labor museums, libraries.
 
+## Androscoggin, last towns
+
+- Camp Gustin | Sabattus | androscogginlandtrust.org/camp-gustin-about | 95 acres on Loon Pond, open to the public for hiking, fishing, bird watching and booked camping, with large lots and rustic restrooms. No street address or trail lengths on the land trust's pages. Settled by an address (land trust, 207-782-2302).
+- Brettuns Pond beach and boat ramp | Livermore | brettunsvillage.com/bpa | small public beach on Route 4 beside a public ramp, sandy and shallow. Only the pond association's page describes it; the town page that may hold the beach rules won't load. Settled by the town saying it's open to all.
+- Turner Town Beach at Bear Pond | Turner | turnermaine.com/leisure-recreation | RULED OUT: passes are sold to Turner residents only and the ordinance limits it to residents, landowners and their guests.
+- Dead River Delta Conservation Area | Leeds | tklt.org/dead-river-delta-conservation-area | RULED OUT: "informal access for bushwhacking only", no trails.
+- Stinchfield Beach, Androscoggin Lake | Leeds | townofleeds.com | the town's pages never mention it. Settled by the Recreation Committee or town office (207-524-5171) saying who may use it.
+- Leeds Historical Society | Leeds | townofleeds.com/about | sends people to a Facebook page, no museum or hours. Settled by open hours.
+- Greene Historical Society | Greene | 98 Main Street | opened on Village Day (September 13, 2025); no regular hours in the town report. Settled by hours.
+- Araxine Wilkins Sawyer Memorial | Greene | only on refused state sites and visitmaine.com. Settled by a page of its own with visiting hours.
+- Greene Village Day | Greene | townofgreene.net/community/greene_village_day.php | parade, bounce houses and family games each mid-September; no 2027 date. Settled by the date.
+- Hooper Pond Preserve | Greene | androscogginlandtrust.org | trail length and markings still not described; the 2025 town report says the commission is looking at cleanup and safety there. Leave off.
+- Durham Historical Society at the Old Union Church, 744 Royalsborough Road | Durham | durhamhistoricalsociety.com | no hours; the town's 2026 passport says construction, view from the parking area only. Settled by a reopening.
+- Durham Trails, Tales & Treasures Passport | Durham | durhammaine.gov/uploads/passport-final-2.pdf | free fall treasure hunt with 11 stops, ran September 20 to October 18, 2026. Good fall event. Settled by 2027 dates.
+- Old Crow Ranch | Durham | oldcrowranch.com | the town passport says a farm stand but no farm tours. A shop, except on Maine Open Farm Day.
+- Rice Tree Farm | Durham | mainechristmastree.com/view-member/49/rice-tree-farm | 192 Bowie Hill Road, choose-and-cut balsam. "Closed for 2026 season for tree growth", back in 2027. The only choose-and-cut member listed in these towns. Settled by November 2027 hours.
+- Fluffy Honey Farm | Greene | realmaine.com/member/fluffy-honey-farm | on the 2026 Open Farm Day list (62 Grey Road, sheep and fiber); no visiting hours found.
+- Liberation Farms | Wales | realmaine.com/member/liberation-farms | on the 2026 Open Farm Day list (1002 Gardiner Road); no regular visiting hours.
+- Willows Awake Winery | Leeds | a winery, off the family list.
+- Greenwood Orchards | Turner | no site of its own found, only ads and directories. Settled by an official page.
+- Rupert's Strawberry Farm | Turner | the chamber gives 514 Wilson Hill Road, nothing on picking or hours. Settled by an official page in June.
+- Berry Fruit Farm | Livermore Falls | the chamber lists it (Main Street and Crash Road), a farm market and bakery; no official page on picking.
+- The Turtle Club, farm and nature program at the Maine Outdoor Wellness Center | Turner | maineoutdoorwellnesscenter.org/the-turtle-club | $50 a week, $30 for siblings; no ages, days or 2027 dates on the page. A good homeschool find. Settled by admin@maineoutdoorwellnesscenter.org giving ages and days.
+- Elementary Nordic Ski | Turner | maineoutdoorwellnesscenter.org/2026-elementary-nordic-program | Sundays 1 to 3 pm in January to March 2026, $10, all elementary ages. 2027 dates not up yet; look again in early January.
+- Toddler and Preschool Open Gym, MTM Center | Lisbon Falls | lisbonmaine.gov/calendar.aspx?EID=2306 | free drop-in 8:30 to 11 am, one-time sign-up; the only date found is February 2, 2026 and the calendar shows no open gym through December 31. Settled by 2027 dates (207-353-2289).
+- Norlands events | Livermore | norlands.org/upcomingevents | 2027 dates aren't up. In 2026: Winter Fun Day February 18, Maple Sunday March 22, Living History Saturdays in July and August. Look again in late January.
+- Moxie Festival | Lisbon Falls | moxiefestival.com | second weekend of July by the town's race and car show rules; no 2027 dates read.
+- Miller Park, Androscoggin River Trail and Miller Trail | Lisbon | lisbonmaine.gov/204 | names only on the town page, and the Paper Mill Trail card covers the same riverfront. Worumbo waterfront: no town page found.
+- Boofy Quimby Memorial Center | Turner | town report 2026 | waiting on a renovation; nothing for drop-in visitors.
+- Livermore Community Center, 29 Church Street | Livermore | in the 2025 Tri-Town plan by name only.
+- Moose Hill Pond | Livermore Falls | the town's water supply, fishing only.
+- Springbrook and Turner Highlands golf | not family outings by their pages.
+- Academy Hill (Jay), Old Ferry Landing and Forest Pond (Canton) | land trust | other counties; multi-use ATV track, a bare half acre and a rough road. Not family stops.
+
+Asked to settle:
+- Norway Savings Bank Arena open skate | Auburn | still no official schedule found by search. Needs a call to 207-333-6688.
+- The Colisee public skating | Lewiston | still nothing current but event-listing sites. Needs a call.
+- Flagship Cinemas Auburn | Auburn | flagshipcinemas.com/camp-flagship says the 2026 season is over and 2027 news will come by newsletter; sensory-friendly shows run "whenever possible" with no dates. The Auburn page is script only. Look again in May 2027.
+- Family Time Dine & Play | Auburn | the home page lists regular hours (Wed-Fri 12-7, Sat 11-7, Sun 12-5) and says to check Facebook for changes; it says nothing of a closing or a reopening. Needs a call to 207-784-2400.
+
+Walked, nothing found:
+- Wales: only the park and rink already found today. Leeds: no parks page on the town site. Lisbon, Sabattus: covered today by an2.
+- By search, no official page: corn or sunflower maze, pumpkin patch, horseback rides for kids, candlepin, roller rink, escape room, indoor play, makerspace, climbing in any of the nine towns. Disc golf: only directory pages (Enman Field shown as closed for good).
+- Maple: no participating sugarhouse with a readable page in Greene, Leeds, Livermore, Turner or Durham.
+- Royal River Conservation Trust in Durham: Runaround Pond only, found today.
+
 ## Franklin, south
 
 - Fairway Fields trails, Chesterville | fairwayfields.com | about 1.3 mi of flat ski and walking trails by the Sandy River at 154 George Thomas Road, free, dogs welcome, but only a hiking blog says so; the owner's home page covers the driving range alone and its services page bars automated readers. Settled by opening fairwayfields.com/services in a browser. Strong pick, and Chesterville has nothing listed.
@@ -222,6 +268,73 @@ Walked, nothing found:
 - Kinds with nothing official: indoor play, trampoline, climbing, escape room, arcade, indoor pool, ice arena with public skate, covered bridges, corn maze, petting farm, nature center, zoo. Norridgewock: no sledding hill or rink on the town's pages. "Bounce" in Hartland is in Michigan.
 - Newport to Dover rail trail starts in Newport (Penobscot), outside these towns.
 
+## Somerset, north
+
+- Jackman town ice rink | Jackman | jackmanme.net (2024 Annual Report, manager's report) | The town "brought back an ice-skating rink for the winter season utilizing the local basketball court", and its parks committee started as the rink committee. No word on this winter, hours or which court. A call to the town office settles it (207-668-2111). Best one to chase before the 28th.
+- Big Wood Beach at the Jackman town park | Jackman | sites.google.com/view/somersetpathsplaces/menu/water-access | New since Dec 22: the county health guide says "The Jackman town park offers a small but family friendly beach with docks and diving platforms", under Wood Pond, whose launch is on Mill Road. Which shore spot is still not stated. OpenStreetMap or the same call settles it; then it's a strong summer card.
+- Town Office Park, Jackman | 369 Main Street | jackmanme.net/newsletters | Tennis and pickleball court, gazebo, free Friday movies in July 2026. No official list of what kids find there; may or may not be the beach park above.
+- Wyman Lake swimming and boating area | Pleasant Ridge or Moscow | binghammaine.gov/about | Named by Bingham's town page with no address. The dam company's page naming the beach settles it.
+- Moxie Outdoor Adventures, Middle and Lower Kennebec family trips | The Forks | moxierafting.com | Trip pages exist but the site wouldn't load. Ages and prices settle it, though four river companies would already be on.
+- Adventure Bound float trip | Caratunk | adv-bound.com/float-trip | $89, ages 8 and up, June to August, but six people minimum, so it's a group trip. Climbing wall is for guests and youth groups only.
+- Evergreens Campground canoe and kayak rentals | Solon | evergreenscampground.com/attractions | Rentals and a shuttle, May 15 to October 15; no prices, and no word that non-campers can rent. Either settles it.
+- Solon Turnout / Arnold's Way Rest Area | Solon or Bingham | oldcanadaroadbyway.org/explore-the-byway | "Scenic Kennebec River views and picnic space"; no location, restroom or panel details. An address settles it.
+- The Forks Rest Area | The Forks | same page | Restrooms and trail access; the nearby river trail cards cover it.
+- Pooler Ponds | The Forks | oldcanadaroadbyway.org/foliage-viewing | One picnic table by the ponds, roadside parking north of Northern Outdoors. Thin.
+- Williams Dam portage and boat launch | Solon | solon.maine.gov/pages/recreational-areas | View of the falls below the dam, two launches off Falls Road. No safe viewing spot described beside a working dam.
+- Bingham Free Meetinghouse | Bingham | oldcanadaroadbyway.org/history-heritage | Built 1835; nothing says it opens.
+- Embden Historical Society, Embden Town House | 751 Cross Town Road, Embden | embdenhistoricalsociety.org/calendar | Monthly programs, no open hours or dates posted.
+- Lake Moxie launch | The Forks | county guide | Ramp; its own text says no public swimming.
+- Fahi, Sand and Hancock ponds (Embden), Ironbound Pond (Solon), Moscow landing | county guide | Hand-carry launches, no beach.
+- Nowetah's American Indian Museum | New Portland | no official site found | Its own page with hours settles it.
+- Pleasant Pond beach | Caratunk | only a state plan on a host that refuses readers | A town page saying it's open to all settles it.
+- Rockwood town landing | Rockwood | only the state shoreline guide, same host | A readable official page settles it.
+- Gilman Pond Mountain | Lexington / New Portland | no preserve or trail page found.
+- Bigelow east side: Safford Brook and Little Bigelow | mainetrailfinder.com | Long, steep climbs. The Shore Trail is part of the live Flagstaff Lake Hut card.
+- Grand Falls | still closed: "Many bridges washed out, trail is closed." mainehuts.org/trail-conditions-and-updates, Dec 24, 2026.
+- Family Engagement Night (event), Jackman, March 10, 2027 | still held: nothing says it's open beyond school families.
+- Movie nights, Town Office Park, Jackman, Fridays in July | look in the June 2027 newsletter.
+
+Walked, nothing found:
+- Brighton Plantation (town site has no parks, beach or society), Highland Plantation, Lexington, Concord (beyond Youngs Preserve), Mayfield, Wellington edge, Dennistown, Moose River, Long Pond, Tomhegan, Pittston Farm, Caratunk (beyond Pleasant Pond Mountain): no public park, beach, rink, playground or museum page.
+- New Portland: town site has no recreation page; the library and Wire Bridge are live. Solon and Bingham: no town page names a playground, rink or sledding hill.
+- Kinds with nothing official: indoor play, pool, bowling, roller rink, mini golf, sledding hill, corn maze, pick-your-own, choose-and-cut trees, petting farm, farmers' market, theater, nature center. Maple: no sugarhouse in Solon or Moose River with visitor hours on its own page.
+
+## Aroostook, north
+
+Most useful first: one call each settles the top five.
+- Madawaska Multi-Purpose Center rink | Madawaska | https://www.townofmadawaska.com/town_departments/recreation_department/community_parks.php | 160 7th Avenue. Town page: "During the winter months the center is converted into an indoor skating rink", and there was a "2026 Ice Skating Schedule" (an image only). But a Nov 2024 news story describes a committee still trying to bring a rink to town. Settle: call the rec department, 207-728-3604, for this winter's public skate days, times and cost.
+- Eagle Lake Town Skating Rink | Eagle Lake | https://townofeaglelake.org/recreation | Hours are posted (Fri 6-8 pm; Sat 1-4 and 6-8 pm; Sun 1-4 pm, weather permitting) but no page says where the rink is. Read the home, recreation and events pages; the events calendar is an embed that shows nothing. Settle: town office 207-444-5511 (Tue-Fri 7-5).
+- Frenchville Community Park and Ice Rink | Frenchville | https://stagatha.com/towndepartments/recreation.html | St. Agatha's page lists "Frenchville Ice Rink (December-March)"; an old town brochure puts the Community Park, with walking trails, on U.S. Route 1. Frenchville's own pages don't mention either. Settle: Frenchville town office 207-543-7301 for address and skate times.
+- St. Agatha public beach and boat launch | St. Agatha | https://www.frenchville.org/images/pdfs/Brochure.pdf | On Route 162: "state-of-the-art boat launch facility, with a public beach, recreation area", toilets, changing rooms, volleyball, grills. The brochure dates from about 2013 and no current town page mentions the beach. Good summer card if still open. Settle: town office 207-543-7305 for the address and whether swimming is allowed.
+- UMFK Sports Center | Fort Kent | https://athletics.umfk.edu/umfk-facilities/ | Gym and two racquetball courts, $5 daily pass, family memberships, Mon-Fri 8-8, Sat-Sun 9-6 in the semester. Nothing on whether kids may come on a day pass. Settle: 207-834-7571, ages and break hours.
+- Lugdon Lodge dogsled rides | Eagle Lake | https://lugdonlodge.com/dogsledding/ | $250 for up to 4 people, an afternoon or evening run; kids help harness the dogs and "even young children are often able to drive". Only an undated stored copy could be read; the rest of the site did not load, no address, and the county's copy of the offer ended April 1, 2026. Settle: address and winter 2027 dates.
+- ABB Farm | Frenchville | https://www.abbfarm.com | Pick-your-own berries and apples at 9 Gagnon Avenue per the same old town brochure. Own site did not load (not a refusal). Settle: whether it still does U-pick.
+- Northern Reach Maple | Fort Kent | https://business.fortkentchamber.com/memberdirectory/Details/northern-reach-maple-4099027 | Address now found: 458 Franklin School Road, 207-690-4400. News says hundreds came for Maple Sunday 2026. No visitor hours on any official page. Settle: 2027 Maple Sunday plans (March).
+- Cross Lake Beach | Cross Lake (Square Lake Township) | https://www.visitaroostook.com/post/five-beaches-to-enjoy-this-summer | Dark, smooth pebble beach beside the public boat landing; only a tourism post, no road, parking or owner. The same post warns that swimming at boat landings isn't legal. Settle: who owns it and where it is.
+- Little Black Lake picnic area | Fort Kent | https://www.fortkent.org/recreation | Town page: end of South Perley Brook Road, "public picnic area, fire pit, and boat landing". Nothing on swimming, shore or parking. Settle: town office 207-834-3090.
+- Bicentennial Park | Madawaska | https://www.townofmadawaska.com/town_departments/recreation_department/community_parks.php | Being rebuilt; the page says "Under construction!" Has had a playground and veterans memorial. Look again summer 2027.
+- Cove Corner Trails; town playground and walking paths | St. Agatha | https://stagatha.com/towndepartments/recreation.html | Named by the town with no location. Settle: town office for the trailhead and playground address.
+- Historic Governor Brann Schoolhouse | Cyr Plantation | https://www.nps.gov/maac/planyourvisit/brannschool.htm | Restored 1934 school a mile south of Van Buren; "Hours and times vary during the summer", page from 2013. Settle: whether it still opens to visitors.
+- Bangor & Aroostook Railroad Turntable | St. Francis | https://www.nps.gov/maac/planyourvisit/turntable.htm | 1074 Main Street; "No regular hours; call for appointment", mid-May through September. Already a fact on the Heritage Trail card.
+- Acadian Archives | Fort Kent | https://www.umfk.edu/offices/archives/ | 23 University Drive. A research archive with occasional exhibits; nothing for kids stated, and its hours differ between pages. Better for a homeschool genealogy day than a family stop.
+- Eagle Lake Public Reserved Lands | Eagle Lake and Wallagrass | https://www.visitaroostook.com/listing/eagle-lake-public-reserved-lands | Campsites reached only by water; road access off Sly Brook Road in Soldier Pond with no named day-use spot. State page is on the refused list.
+- Fort Kent Riverside Trails (3.6 miles) and The Mills loop (2.8 miles on town roads) | Fort Kent | https://www.mainetrailfinder.com/trails/trail/fort-kent-riverside-trails | Not separate places: folded into America's First Mile Trail and the live Riverside Park card.
+- Fort Kent movie theater (Century, also listed as Fort Kent Cinema) | Fort Kent | - | Showtime directories only, no site of its own found.
+- Outlaw Ridge dog sled team | Fort Kent | https://visitaroostook.com/post/traverse-aroostook-county-by-dog-sled | Facebook only; "request an experience", nothing on ages or price.
+- MMB Trees | Van Buren | - | No official page found.
+- St. John River Campground and boat launch | Madawaska | https://www.townofmadawaska.com/town_departments/recreation_department/st_john_river_campground_boat_launch.php | Campsites and a free launch, nothing for a family afternoon.
+
+Events
+- Long Lake Ice Fishing Derby | St. Agatha | https://www.umfk.edu/events | Jan 30-31, 2027 on the university and tourism calendars, but "2027 details have not been updated yet". Look again mid January.
+- Acadian Pond Hockey Classic | St. Agatha | https://www.visitaroostook.com/event/acadian-pond-hockey-classic | Shown for Feb 21-22, 2027, which is a Sunday and Monday, so probably last year's dates. Look again late January.
+- 207 Night, Spring Fling (Van Buren), Angel Snowfest (St. Agatha), Ice Carousel (Sinclair) | - | https://www.visitaroostook.com/post/winter-events-in-aroostook-county | 2026 dates only. Look again late January.
+- Fort Kent Outdoor Center calendar | Fort Kent | https://www.fortkentoc.org/event-calendar | Shows nothing without a script. Needs a browser: free kids' ski program and New Year's events.
+
+#### Walked, nothing found
+Towns: New Canada, Wallagrass (Soldier Pond, First Lake), Winterville (Hedgehog is live), St. John Plantation, Sinclair, Grand Isle and Lille (both museums live), Hamlin, Keegan: search results were nearly all state maps, umaine.edu and real estate, with no town recreation page. Allagash: museum and library live; the falls are a canoe trip. Van Buren: the town recreation page names no park, pool or rink and points to Facebook.
+Caribou: only searches; nothing beyond what ar2 found.
+Kinds: bowling, roller rink, escape room, indoor play, farmers' market, corn maze, orchard with its own page, land trust preserve, indoor pool, sugarhouse with posted hours.
+
 ## Aroostook, middle
 
 - East of Eden Stables | Presque Isle | https://eastofedenstables.com/about-us | Lessons, trail rides, carriage rides, camps and kids' activities at 95 Allen Road, 207-227-0570, per https://www.visitaroostook.com/listing/east-of-eden-stables. Best of the held ones. Own site could not be read (fetch service limit, not a refusal). Settle: read its own page for ages, prices and booking.
@@ -256,6 +369,34 @@ Towns, by search: Blaine, Bridgewater, Westfield, Chapman, Castle Hill (Haystack
 Kinds: escape room, indoor playground, roller rink, mini golf beyond Goughan's, corn maze or pumpkins beyond Goughan's, choose-and-cut trees, land trust preserves, outdoor rinks and sledding hills.
 Not a new place: Northern Maine Community Trails is the same place as the Nordic Heritage Center.
 Aroostook State Park has separate Maine Trail Finder pages for ski and snowshoe trails; it's already live as one card.
+
+## Aroostook, south
+
+- Watson Settlement Covered Bridge | Littleton | https://www.mainepublic.org/news/2021-07-20/fire-destroys-historic-covered-bridge-in-aroostook-county | Ruled out: burned down in July 2021. Do not add.
+- Crescent Park, Nickerson Lake | Linneus | https://www.visitaroostook.com/post/five-beaches-to-enjoy-this-summer | Best summer lead here: "a wonderful area to swim with a park and facilities". Nothing says who runs it, what it costs or whether it's open to all. Settle: Linneus or New Limerick town office, or the park's own page.
+- Sand Cove, Pleasant Lake | Island Falls | same page | "Not accessible by car"; boat only. Ruled out.
+- Cross Lake Beach | Square Lake Township (outside my towns) | same page | Pebble beach beside the public boat landing. Settle: parking and who runs it.
+- Manes and Tails Aroostook | Houlton, 560 North Street | https://www.visitaroostook.com/listing/manes-and-tails-aroostook | Horse riding lessons, trail rides, an after-school farm program. No ages or prices, and its "website" link goes to another stable's Facebook page. Settle: a call to 207-694-0765.
+- Trafton Lake Campground | Limestone | https://www.limestonemaine.org/resident-services/trafton-campground-rentals/ | Town campground, Memorial Day to Labor Day weekend: 34 RV sites, "a children's park", "a sandy shoreside", bath house. No day-use rule, tent sites or price in text (2026 prices are in a PDF). The lake already has a card for its trails, so a line there may do. Settle: does the town let day visitors use the shore and playground?
+- Trafton Lake as a swimming spot | Limestone | same page | The page never says swimming.
+- Fort Fairfield Railroad Museum and McIntosh One-Room School House | Fort Fairfield, Heritage Lane by 39 Brown Street | https://www.fortfairfield.org/play-here/historic-sites/fort-fairfield-railroad-museum/ | Very good for kids: an 1875 station, five rail cars, a diesel engine and an 1848 schoolhouse, side by side. Neither the town nor the society (site dated 2022) gives any open days. Settle: the Frontier Heritage Historical Society's 2027 hours.
+- Historic Friends Church | Fort Fairfield, Route 1A | https://www.fortfairfield.org/play-here/historic-sites/historic-friends-church/ | Built 1859-60, oldest church standing in town. No visiting times.
+- Monson Pond | Fort Fairfield | https://www.fortfairfield.org/live-here/monson-pond/ | 160 acres, loons and mergansers. No access point named, and the page says the state lists the water as impaired.
+- Island Falls recreation gym | Island Falls, 68 Houlton Road | https://islandfallsme.us/parks-rec | "The gym is open to the public during regular business hours." Nothing about drop-in play for kids or cost. No beach, rink or pool on the town's page. Settle: a call to 207-463-2246.
+- Ashland Recreation Center | Ashland, 65 Exchange Street | https://townofashland.org/departments/recreation-department/ | Indoor walking Mon-Fri 5 am to 2 pm and after-school activities from 2:30; programs are for Ashland and its neighbor towns. No prices.
+- Spring Break Maple Farm | Smyrna, 3315 US-2 | https://mainemapleandhoney.com/ | Its site is a shop only: no visits, tours or sugarhouse hours. Settle: a Maple Weekend post in March 2027.
+- Riversbend Paddle Company | Houlton | https://www.visitaroostook.com/listing/riversbend-paddle-company | Already held. Not reopened.
+- Monument One and Headwaters Forest | Amity | https://www.woodiewheaton.org/properties/monument-one | No road or trail to the monument; Headwaters Forest is cedar swamp with no trailhead given. Ruled out for now.
+- Canoe the Wild | Weston | https://www.visitaroostook.com/listing/canoe-the-wild | Five and seven day guided trips. Not a day out.
+- Hill-Top Lanes | Hodgdon | https://thecounty.me/?p=59204 | Still only news stories, newest found is 2018.
+- Hodgdon u-pick strawberries | Hodgdon | https://thecounty.me/2020/07/07/news/amish-farm-brings-u-pick-strawberries-to-hodgdon/ | 2020 news only; no page of its own.
+- Pine Tree Trail | Molunkus | https://www.visitaroostook.com/listing/the-pine-tree-trail | A 500-mile driving route, not a stop.
+- Riverbend, Ride North Recreation, Hidden Spring Winery, The Cooperage, Salted Butter Farm | Houlton, Hodgdon, Bridgewater, Sherman | - | Motor rentals, a winery and food. Out of scope.
+
+Walked, nothing found:
+- Towns with no official page naming a park, beach, rink, trail or museum that turned up in search: Hodgdon, New Limerick, Ludlow, Monticello, Hammond, Smyrna, Dyer Brook, Merrill, Crystal, Hersey, Moro, Sherman, Benedicta, Silver Ridge, Macwahoc, Reed, Haynesville, Orient, Cary, Bancroft, Glenwood, Masardis, Oxbow, Bridgewater, Blaine, Wade, Perham, Woodland, New Sweden, Westmanland, Chapman, Caswell. Results for nearly all of them are umaine.edu and maine.gov, both on the refused list; a person opening those in a browser would get further.
+- Already covered by live cards: Littleton, Oakfield, Portage Lake, Stockholm, Castle Hill, Washburn.
+- Kinds: bowling, mini golf, sledding hill (beyond Houlton's Community Park), outdoor rink, choose-and-cut trees, corn maze, pumpkin patch, petting farm, farmers' market, nature center, escape room, indoor play, and Nature Conservancy preserves open to visitors.
 
 ## Washington events
 
@@ -432,3 +573,140 @@ Looked at, nothing for families with a new date: Friends of Sears Island (no upc
 Searched only, no usable official page came up: Marsh River Theater, Cold Comfort Theater, Freedom and Brooks libraries, Waldo County Soil and Water, United Farmers' Market of Maine, Unity town events.
 Not searched separately: Hutchinson Center, Liberty and Palermo historical societies, Frankfort and Searsmont libraries, state park programs (maine.gov refuses readers), Brooks train rides, maple weekend farms (no 2027 farm list this early). Burnham, Troy and Belmont: no place turned up.
 Not readable: Liberty Library and Islesboro Community Center calendars load by script.
+
+## Trails, all thin counties
+
+- Angel Falls | Township D (Franklin) | https://www.mainetrailfinder.com/trails/trail/angel-falls | 1.1 miles round trip, would be a top pick, but a July 2024 note says the access road is closed and a June 2026 one asks if it still is. Settled by Trails for Rangeley Area Coalition saying Bemis Road and the gravel pit road are open.
+- Freeman Ridge Bike Park | Freeman Township (Franklin) | https://www.mainetrailfinder.com/trails/trail/freeman-ridge-bike-park | 2.6 miles of bike and walking trails, some for beginners, paid passes, open only at posted times. No site of its own turned up. Settled by 2027 hours and prices (207-491-3432). Freeman Township has nothing listed.
+- Muddy River - Wills Preserve | Topsham (Sagadahoc) | https://www.btlt.org/trails-muddy-river-wills | On the land trust's public trail list and not on the site. Page was over the fetch service's limit twice (not a refusal). Settled by reading it for length, lot and dogs.
+- Family-Friendly Hikes in Maine's High Peaks | https://highpeaksalliance.org/blog/family-friendly-hikes-in-maines-high-peaks/ | Same limit, twice. Worth one read for hikes no one has checked.
+- Peninsula Trail, Lake Auburn | Auburn | https://lakeauburnwater.org/recreation/lawpc-lands-trails/ | Scheduled to open in spring 2027. Look again in May.
+- Crocker Beach Trail | Fort Kent | https://www.mainetrailfinder.com/trails/trail/crocker-beach-trail | 0.3 mile of gravel by the Fish River behind the school fields, no beach. Fits better as a line on the Fort Kent trail cards.
+- Caverly Pond | Baxter State Park, T2 R9 WELS | https://www.mainetrailfinder.com/trails/trail/caverly-pond | 0.1 mile to a pond with a view of Katahdin, 1.2 miles past the gate. The Friends of Baxter suggest it for kids. Too small alone; make it a tip on the Cranberry Pond card.
+- Daicey Pond Nature Trail, Stump Pond platform | Baxter | https://baxterstatepark.org/day-hikes/ | Daicey's loop is already on the live Niagara Falls card; Stump Pond is a short walk to a wildlife platform, good as a tip.
+- Horse Mountain | Baxter, T6 R8 WELS (Penobscot side) | https://www.mainetrailfinder.com/trails/trail/horse-mountain-trail | 3 miles round trip, level 2, but the park calls it steep. Fine for teens; Baxter has plenty of cards.
+- Bait Hole Trails | T3 Indian Purchase Township (Penobscot) | https://www.mainetrailfinder.com/trails/trail/bait-hole-hiking-biking-trails | 4.2 easy miles by Elbow Lake, 3 miles south of Millinocket on Route 11, dogs fine, free, no hunting, plus ski and snowshoe trails on their own page. Outside my counties. A strong winter pick for whoever has Penobscot: grep first.
+- Four Ponds (Appalachian Trail) | Townships D and E | https://www.mainetrailfinder.com/trails/trail/appalachian-trail-four-ponds | 7.4 miles with a steep ledge. Too long.
+- Burnt Hill (Burnt Mountain) | Carrabassett Valley | https://www.mainetrailfinder.com/trails/trail/burnt-hill-hiking-trail | A real climb to an alpine top; no length read. Teens only.
+- Blue Ridge Trail System | Bowdoin College Grant West | still a no: overgrown, sparse blazes, no plowed lot.
+- Linneus Sno-Sports Center | Linneus | https://www.visitaroostook.com/post/14-must-experience-trails-in-aroostook-county-this-winter | Ski-only trails open to snowshoers, but no page of its own. Settled by the club naming a start and lot. Linneus has nothing listed.
+- Androscoggin Land Trust: Alden Hill and Spruce Mountain (Jay), Captain Harris Homestead (Greene), Keene-Whitman Forest (Turner), Seven Mile Stream | open to the public, but no trails or lots described. Off.
+- Rangeley Lakes Heritage Trust: Black Point has no public access; McDevitt Woods gives no trail, lot or directions. Off.
+
+#### Walked, nothing found
+Full lists read: Androscoggin Land Trust, Kennebec Land Trust (Curtis Homestead is its only trail in these counties), Somerset Woods Trustees (all live or found), Rangeley Lakes Heritage Trust, Kennebec Estuary Land Trust, Brunswick-Topsham Land Trust, Woodie Wheaton (one trail, live), Lake Auburn Watershed, Baxter's day hike list, Old Canada Road hiking and waterfall lists, New England Forestry Foundation (first part), Sebasticook by search.
+By search only: Maine Trail Finder by town for all six counties, High Peaks Alliance, Forest Society of Maine, Northeast Wilderness Trust, Nature Conservancy (Big Reed and Crystal Bog show no visitor page), Maine Woodland Owners, Foothills Land Conservancy, school trails.
+Somerset: nothing new. Mosquito Mountain, Magic Falls and Coburn were ruled out earlier and stay out. Sangerville, Sebec, Bowerbank, Milo, Wellington, Hodgdon, Oakfield, Ashland, Masardis: no trail with an official page.
+
+## Kinds checklist
+
+- East of Eden Stables | Presque Isle | https://eastofedenstables.com/about-us | Lessons, trail and carriage rides, 95 Allen Road. The fetch service capped its site on six tries; the $60 sunset ride on the county site is from fall 2024. Settled by reading its own page for ages and prices (207-227-0570).
+- Broadway Kids in the County | Caribou | https://broadwaykidsac.squarespace.com/aboutus | Theater company for ages 5 to 18, 7 Russ Street. Newest classes and shows found are from summer 2025. Settled by any 2026 or 2027 program. Best arts lead here.
+- Evergreen Lanes | Caribou | https://www.cariboumaine.org/?p=28288 | City page confirms "12-pin bowling alley and arcade", but no address, hours or prices, and it shares space with a sports bar. Settled by a page with hours.
+- Moosestompers Weekend (event) | Houlton | https://www.visitaroostook.com/event/moosestompers-weekend | County site says February 5-7, 2027, but it also shows Maine Maple Weekend on last year's dates, so its 2027 dates need a second source. Organizer's page has no year.
+- Oxbow-Masardis Winter Carnival (event) | Oxbow | https://www.visitaroostook.com/event/oxbo-masardis-snowmobile-club-winter-carnival | Groomer rides, sledding, skating, 871 Oxbow Road; shown as Monday, February 15, 2027, no times. Settled by the club.
+- Northern Maine Fair | Presque Isle | https://www.visitaroostook.com/event/northern-maine-fair | 84 Mechanic Street; 2026 dates only (August 4-9). The fair's own site now carries unrelated text about medications and loans, so don't link to it until someone has looked.
+- New Portland Lions Fair, Harmony Free Fair | Somerset | 2027 dates only on state pages, which refuse readers.
+- The Little Play Space | Auburn | 120 Center Street, Suite 109 | Named by a playground directory only; no site of its own found. Settled by any current page with hours. Worth a call, since Auburn has no play cafe listed.
+- Nubik Ranch | Sangerville | https://realmaine.com/member/nubik-ranch-llc/ | 473 East Sangerville Road, educational workshops; no word on what or whether kids are welcome. Its site (nubikranch.com) wasn't found by search. Settled by a call.
+- Ripley Farm | Dover-Foxcroft | https://realmaine.com/member/ripley-farm/ | 62 Merrills Mills Road, on the 2026 Open Farm Day list for vegetables. Page not read, fetch service cap. Settled by any visitor activity on it.
+- MTD Feather and Fiber Farm | Ashland | https://realmaine.com/member/mtd-feather-and-fiber-farm/ | 135 Sheridan Road, 2026 Open Farm Day; not opened. Settled by visiting details.
+- Maine Local Living School | Temple | https://realmaine.com/member/maine-local-living-school/ | 71 Lake Drive, open farm days in July. Its own site didn't turn up and the giving page was capped. Settled by a kids' or family program with dates.
+- Bradbury Maple Farm, Va Jo Wa Maple, Spring Break, Johnson's Side Hill, Rural Pride, Tessiers | - | In the places file on 2026 hours. Look again in early March for 2027 hours.
+- Sugarloaf Dinner with Amos and Friends (event) | Carrabassett Valley | https://www.sugarloaf.com/events/character-dinner | $35 adults, $25 kids, Moose Caboose rides for 10 and under; no dates in text. Sugarloaf's guided snowshoe tour (1 to 2:30 pm, $35, all ages) has none either. Settled by the shop page dates.
+- Embden and Phillips hatcheries, Low's Covered Bridge | - | Only state pages, which refuse readers. One browser read each.
+- Song in the Woods dog sledding | Abbot | http://www.songinthewoods.com/ | RULED OUT: prices from winter 2013-14, copyright 2013.
+- Lone Wolf Guiding Services dog sledding | Shirley | http://www.lonewolfguidingservices.com/ | RULED OUT for now: the site says it's under development.
+- Flagstaff Scenic Boat Tours (Eustis), Rangeley Region Lake Cruises | only visitmaine.com and directories.
+- Ecopelagicon | Rangeley | https://www.mainetrailfinder.com/services/item/ecopelagicon | 7 Pond Street, canoe, kayak and paddleboard rentals; a shop, no prices or season read, and Rangeley Adventure Company is already live.
+- Troll Valley disc golf (Farmington), Fort Kent Outdoor Center disc golf | directory pages only; the second could be a line on the live card once its own site says so.
+- Fort Fairfield Farmers' Market | https://www.visitaroostook.com/information-hub/farms-and-agriculture-in-aroostook | 284 Main Street, Saturdays 2 to 6 pm, no season given, and the federation doesn't list it. Settled by a season.
+- Turner Farmers' Market | https://mainefarmersmarkets.org/market-schedule-2025-2026/ | 442 Turner Center Road, Tuesdays 4 to 6 pm, June to August. Small; owner's call.
+- Sandy River Farmers' Market | Sandy River Plantation | same page | South Shore Drive and Route 4, Tuesdays 10 am to 2 pm, May to October. Small; owner's call.
+- Rivertown Community Arts Center | Fort Kent | news only; no site found.
+- Not in these counties: Hillbilly Homestead (Lebanon), Maine River Runners (Bethel), Mountainman Outdoors (New York).
+
+Walked, nothing found:
+- Libraries: every town named in the brief that has a library is live. Nothing beyond refused state pages turned up for Athens, Sebec, Oakfield, Sangerville, Harmony, St. Albans, Easton or Hodgdon.
+- Kinds, all five counties by search: play cafes, climbing gyms, makerspaces, paint-your-own pottery, board-game cafes, go-karts, ropes and zip lines, corn mazes, planetariums or observatories with public nights, alpaca farms beyond Happy Snowman, movie theaters with kids' programs, boat tours with their own page, gymnastics open gyms.
+- Homeschool groups: only ones already live.
+
+## Aroostook, south, last towns
+
+- Nickerson Lake Trails | Linneus | https://mainetrailfinder.com/trails/trail/nickerson-lake-trails | Two trails, but reached only by boat, and a 2026 comment says the map is wrong. Ruled out as a family stop.
+- Mill Pond Park | Washburn | https://www.washburnmaine.org/municipal-departments/recreation-department/ | Four town pages read; none names the park or its playground. Settle: town office, 207-455-4959.
+- Washburn recreation programs | Washburn | same page | K-6 basketball, indoor soccer, summer program; "There are no activities scheduled at this time."
+- Limestone community park and playground | Limestone | https://www.limestonemaine.org/departments/recreation-department/ | Known from news only; the town's recreation page names no park. Settle: town office, 207-325-4704.
+- Stockholm Historical Society Museum | Stockholm | https://mainemuseums.org/Sys/PublicProfile/30013611 | 280 South Main Street, 207-896-5757, 6,200 square feet of exhibits. No season or hours on three pages. Settle: a call or SHSmuseum280 at gmail.
+- Golden Ridge Farm, U-pick strawberries | Sherman | https://destinationkatahdin.org/listing/sherman-maine/ | 1053 Island Falls Road, 207-365-4387, "U-Pick Strawberries in early summer". Only an undated byway page. Settle: a call in June. Good lead: no other berry farm is on the site this far south in the county.
+- Gould Mountain Maple | Sherman | same page | 94 Gould Road, 207-649-4185. Nothing on visits. Look again in March for Maple Weekend.
+- Thomas Park, Lars Noak shop, log house | New Sweden | https://www.visitaroostook.com/post/our-vibrant-swedish-culture | Park named only as the maypole spot; no address, hours or features. The festival itself is in ar3b-events.json.
+- New Sweden community ski trails | New Sweden | mainetrailfinder.com/trails/trail/new-sweden-community-cross-country-ski-trails | The trail's page is gone (it now opens the general list), so the trails may have closed.
+- Crescent Park, Nickerson Lake | Linneus | https://www.visitaroostook.com/post/five-beaches-to-enjoy-this-summer | Read again: "a wonderful area to swim with a park and facilities", and still no owner, cost or address. Best summer lead in the south. Settle: Linneus town office.
+- Gateway Crossing footbridge | Houlton | https://www.visitaroostook.com/post/summer-day-adventures-in-houlton | Links Riverfront Park to Market Square. Belongs on the Riverfront Park card, not a card of its own.
+- Pierce Park fountain and Monument Park | Houlton | https://www.houlton-maine.com/about-houlton/living-in-houlton/ | No town page describes either. The Boy with the Leaking Boot is known from news and roadside sites only. Could be a fact on a downtown card if the town ever writes it up.
+- Trestle bridge | Monticello | https://www.visitaroostook.com/post/summer-day-adventures-in-houlton | "spectacular views of the river valley below", offered as an ATV ride. No location or walking rule given.
+- Drews (Meduxnekeag) Lake | New Limerick | - | State survey map and boat ramp directories only; no town beach or park page.
+
+Events, not added
+- Moosestompers Weekend | Houlton | https://www.visitaroostook.com/event/moosestompers-weekend | February 5 to 7, 2027, with sledding and skating at Community Park, the Civic Center and Nickerson Lake. Its own site (moosestompers.com) still shows an old year and there are no times. Look again mid January: best winter event lead here.
+- Meduxnekeag River Canoe Race (May 2), Fiddlers and Fiddlehead Festival, Patten (May 15 to 16), Northern Maine Soap Box Derby (June 20), Mapleton Daze (June 21 to 27), Houlton's Midnight Madness (July 3), Ashland Summerfest (July 1 to 4), Oxbow-Masardis Winter Carnival (February 15) | https://www.visitaroostook.com/events | Dates on the county tourism list only, no hours. Several were already held for this. Oxbow falls on a Monday, so it looks like a slip.
+- Limestone Fourth of July | same page | Date reads "July 27-4th 2027", a slip.
+- Island Falls Summerfest | https://www.visitaroostook.com/event/island-falls-summer-festival | July 30 to August 2, 2026, with a full kids' day. No 2027 date. Look again May.
+- Old Home Days | Sherman | https://destinationkatahdin.org/listing/sherman-maine/ | "usually" Labor Day weekend. No date.
+
+Walked, nothing found:
+- Hodgdon, New Limerick, Littleton, Smyrna, Oakfield (Spaulding Lake), Orient, Amity, Monticello, Bridgewater, Ashland, Castle Hill, Fort Fairfield, Madawaska Lake: searches bring up umaine.edu, maine.gov and visitmaine.com, all on the refused list, plus news and real estate.
+- Portage Lake beach, park and museum are live. No rink page found beyond the town's attractions page.
+- Island Falls: no page names the John Webb Pavilion; the byway's town page lists no park, beach or rink. Tingley House is live.
+- Kinds: rink, sledding hill, corn maze, farm visit, playground.
+
+## Events, more calendars
+
+No dated family event in these hosts is both new and fully backed by an official page, so ev5-events.json is empty.
+- Outdoor Skills Family Day, Piscataquis Valley Fairgrounds (listed place), Saturday, May 22, 2027: date only, in the county 4-H newsletter (extension.umaine.edu/piscataquis, December 2026). No hours, cost or activities. Best lead here. Look again April.
+- Black Fly Festival, Milo, June 5, 2027: date only, same newsletter. No place or hours. Look again May.
+- Speak Up, Piscataquis, 4-H speaking showcase, Central Hall Commons, Dover-Foxcroft, March 13, 2027, 1 pm: for enrolled 4-H kids (enroll by February 26). The page doesn't say if other families can come. Ask the 4-H office.
+- 4-H Ag Leadership Conference at the Ag Trade Show, Augusta Civic Center, January 13 to 14, 2027: high school youth from across Maine; day-only January 14 from 8:30 am is free, overnight is $20 from 5:30 pm January 13. No end time or sign-up deadline on the page. Its own 4-H page would settle it.
+- Summer Drama Camp, Dover 2, The Center Theatre: page says "June 21 to August 6", a slip in the start date. Look again when sign-up opens in January.
+- Cashes Ledge ocean talk, Eastport Arts Center, January 24, 2027, 3 to 4 pm: now confirmed free. Nothing says it's for kids or families, and part of it is a sanctuary campaign. Held as a general-audience talk.
+- World & Contemporary Dance, Eastport Arts Center, Thursdays from January 7: drop-in, $5 donation, no ages. The listing says 7 to 11 pm and the text says 4 to 5 pm. A call would settle time and ages.
+- Children's Summer Arts Camp, Eastport Arts Center (ages 6 to 18, 10 to 4, $45 refundable hold): the page is still July 6 to 8, 2026. Look again April.
+- Libitzki School of Dance classes, Milbridge Theatre, start January 7, 2027: neither the theatre nor the school says which classes, ages, days or hours are in Milbridge. No street address on the theatre's pages, and no films listed. The place isn't on the site.
+- Family-friendly mending circle, Searsmont Town Library, first Tuesday, 10 to noon: the page calls it family friendly and says nothing about ages or what kids do. The library's December calendar is a picture. Ask the library.
+- Dungeons & Dragons, ages 12 and up, second Thursday, Isaac F. Umberhine Public Library (Richmond): no time on the home page. Found while checking Lego Night.
+- Jett's Book Buddies and LEGO Club, Skowhegan Free Public Library: in the September 2026 newsletter only, nothing for 2027. Look again when the January newsletter goes up.
+- Beginners Ukulele Club, Skowhegan Free Public Library, Tuesdays January 5, 12 and 19, 1:30 to 3:30: no ages, school hours. Reads as an adult club.
+
+Walked, nothing for families:
+- Shaw (Greenville): only the two Tuesday storytimes, both already on the site.
+- Piscataquis chamber calendar: The Polar Express and American Girl party already on the site; the rest is auditions, a dance with a cash bar and a film on trafficking.
+- Skowhegan event calendar: the January 19 stained glass craft and Wednesday storytime are already on the site; the rest is for adults.
+- Liberty: the calendar is an embedded Google one with no readable text. Its story time and homeschool group are already on the site.
+- Unity, Strong, Danforth, East Machias (Sturdivant), Jonesport (Peabody), Parkman: pages read, no kids' programs with a day and time.
+- No official page found by search: Milo and Brownville libraries, Jackman, Princeton, Columbia Falls, Brooks, Freedom, and Lawrence in Fairfield (Facebook only; not opened).
+
+## Events, last pass
+
+- Lubec Market in winter | Lubec | https://visitlubecmaine.com/events/lubec-maine-events-ongoing-info.php/Lubec+Market-158 | Two pages on the same visitor site clash: first and third Saturdays, 10 to noon, December to May at the Lubec Community Outreach Center, or first Saturdays, November to May, at Lubec Brewing Company. Settle: 207-733-4688.
+- Community ice skating | Cherryfield | https://seacoastmission.org/community-ice-skating-on-the-downeast-campus/ | Now a place record in ev6-places.json. No 2027 dates. Look again mid January for Saturday sessions and February vacation week.
+- Family events on the same campus | https://seacoastmission.org/family-friendly-events-on-the-downeast-campus/ | Spring 2026 list only (gnome painting, scavenger hunt, climbing day, math day). Look again late March.
+- Indoor climbing wall | Washington County Community College, Calais | https://wccc.me.edu/student-life/outdoor-adventure-center/ | Tuesdays 6 to 8 pm since September 15, Room 12, Quoddy Hall. The page speaks of "surrounding communities" and "people of all ages" but offers gear only to students and staff, and never says the public or kids can climb. Best open question in Calais: one call settles it.
+- Archery Club | same page | Mondays 6 to 8 pm. Same question.
+- 4-H Self Discovery Lab, January 14, 4:30 pm, and 4-H Virtual Dog Training, January 20 to February 10, 6 pm | https://extension.umaine.edu/washington/calendar/ | Online, statewide. Not Washington County outings.
+- Sunday Afternoons at the Arts Center | Eastport | https://www.eastportartscenter.org/winter-ss | Series page still lists 2026.
+- Family Fun Night, Easter egg hunt | Calais schools | https://www.calais.news/whats-up-calais/ | News page, March and April 2026. Look again March.
+- WHRL calendar | Milbridge | https://whrl.org/schedules/list/ | Stored copy shows January 2026 programs for adults. Look again January.
+- Baring Unit nature walk | Moosehorn | https://www.fws.gov/refuge/moosehorn/events | Refuge page lists nothing; points to its Facebook page.
+
+Walked, nothing found:
+- Down East Family YMCA: branches are in Ellsworth, Bucksport and Blue Hill, all Hancock County. No Washington County site or program found.
+- Princeton: princetonpubliclibrary.org is Princeton, Massachusetts. Don't use it.
+- Calais Free Library: its city page names no program, day or calendar. There is no month-by-month calendar to read; 207-454-2758.
+- Beehive Design Collective: runs the Machias Valley Grange Hall, 1 Elm Street, Machias; no events posted, and its local work is "currently dormant".
+- Downeast Coastal Conservancy: home page says "There are no upcoming events."
+- Healthy Acadia calendar (stored copy ends in November), Family Futures Downeast (no playgroups), Cobscook winter ecology (2024, canceled).
+- Wabanaki Culture Center (Calais), Passamaquoddy museum at Indian Township: no page of their own found, only visitmaine.com and maine.gov, both refused.
+- Searched, no kids' program found: Mayhew (Addison), Peavey (Eastport), Columbia Falls, Jonesboro, farmers' markets (summer only), maple sugarhouses.
+- Settled earlier today by other helpers and not opened again: Danforth, East Machias, Jonesport, Porter, Lubec, Milbridge and Cherryfield libraries.
+- Not read: Machias town calendar for January and February (tried three times), machias.edu January events and the college's December newsletter (twice each). The reading service's cap on those sites, not a refusal.

@@ -18,6 +18,12 @@ Fixes to live cards:
 - Lake Grove Park | ct/ed | the same guide says it lends canoes, kayaks and pedal boats free; check that the card says so.
 - Kennedy Park skate park & splash pad | name/ed | the park also has a city pool ("in-ground pool, splash pad, gazebo, two basketball courts, two swing sets, a slide") | https://www.lewistonmaine.gov/399/Parks-Cemeteries-Athletic-Fields
 
+## Androscoggin, last towns
+
+Fixes to live cards:
+- Boothby's Farm Market & Orchard | address | Real Maine's 2026 list gives 1425 Federal Road (Route 4), while the chamber's older page says 366 Boothby Road: check which the card uses | https://realmaine.com/events/2026-open-farm-day/
+- Washburn-Norlands Living History Center | ct/hs | Living History Days ran Saturdays in July and August 2026, 10 am to 4 pm: online $15 adults, $12 under 12, $60 for a family of five; $18, $15 and $70 at the gate | https://www.norlands.org/experience-norlands/living-history-days/
+
 ## Franklin, south
 
 Fixes to live cards:
@@ -42,11 +48,37 @@ Fixes to live cards:
 - Oosoola Park (Norridgewock) | ed/web | The 2025 playground pieces are wheelchair-friendly, a gift of the New Balance Foundation ("new, accessible playground equipment"), and the address is 20 Ferry Road. https://norridgewock.gov/calendar.aspx?PREVIEW=YES&EID=481
 - Pinnacle Park ski hill and skating rink (Pittsfield) | bath | The county guide lists a clubhouse "with restrooms, a snack bar, a fireplace". https://sites.google.com/view/somersetpathsplaces/menu/parks
 
+## Somerset, north
+
+Fixes to live cards:
+- Robbins Hill - Wes Baker Trails (Solon) | f | add dogs: "It's also a dog-friendly place." https://oldcanadaroadbyway.org/solon/
+- Maine Huts & Trails: Flagstaff Lake Hut | f/ct/hs/tip | No dogs December 1 to April 14, trails always free. https://www.mainetrailfinder.com/trails/trail/maine-hut-trail-flagstaff-lake , https://mainehuts.org/getting-here/ , https://mainehuts.org/discover/faq . Hut opening now "anticipated" Thursday, December 31 (https://mainehuts.org/trail-conditions-and-updates/, Dec 24), and winter lunches for day visitors run Saturdays and Sundays 12 to 2, through March 21.
+- Bingham Union Library | hs/tip | The town page now has Tuesday 12:30 to 7 (card says 7:30) and phone 207-672-3002 (card says 672-3302). https://binghammaine.gov/about
+- Old Canada Road Historical Society (Bingham) | hs | Two sources now: town says Friday 1 to 5 and Saturday 11 to 4, byway says Fridays 1 to 5.
+
+## Aroostook, north
+
+- Dionne Park (Madawaska), f: has `bath`, but both town pages list only "Benches and a drinking fountain", no restroom; "Dawn to dusk" isn't on them either. https://www.townofmadawaska.com/town_departments/recreation_department/community_parks.php
+- Riverside Park (Fort Kent), f and ed: add `playground`; the town page says "children's playground", plus soccer fields and a basketball court. https://www.fortkent.org/recreation
+- Birch Point Beach on Long Lake (Madawaska), f and pk: add `playground`; the town page now gives 44 Chapel Road and says there's "ample parking". A ball field, tennis/pickleball and basketball courts are next door on Green Point Road. https://www.townofmadawaska.com/town_departments/recreation_department/long_lake_beach___park.php
+- Four Seasons Trail sliding hill (Madawaska), pk and dg: address is 425 Spring Street; there's also a Kid's Terrain Park; pets are permitted. https://www.mainetrailfinder.com/trails/trail/four-seasons-ski-network
+- Jalbert Park Outdoor Rink (Fort Kent), ed: the park also has play areas, multi-use fields and a 0.3-mile woods trail by the Fish River; parking at the end of Baker Street per the trail page. https://mainetrailfinder.com/trails/trail/jalbert-park-trail
+
 ## Aroostook, middle
 
 - Goughan's Berry Farm (Caribou): the card's own text says pick-your-own but it has no `pyo` flag or `cr`. The city backs "strawberry and pumpkin picking". https://www.cariboumaine.org/activities/
 - Gentile Hall Pool (Presque Isle), f: only `acc`; indoor pools get `bath` under the Dec 24 rule.
 - Caribou Wellness and Recreation Center: no `f` at all; page mentions locker rooms with showers, so `bath` fits. https://www.caribourec.org/?page_id=13
+
+## Aroostook, south
+
+Fixes to live cards:
+- Houlton Riverfront Park (Houlton): the card misses the whole trail. `ed`, `tip`, `wg`, `f`, `pk`, `web`: "4.60 miles, Network", Level 1; "wide, gravel path that runs parallel to Meduxnekeag River"; "open to walking, birding, fishing, biking, picnicking and skiing", snowshoeing listed too; "Pets are allowed but their waste must be removed", bags free; "a 17,000-pound bronze moose statue"; "large, sheltered picnic area"; "A mid-sized public parking lot is located in the Park next to the Meduxnekeag Bridge", reached from North Street by Mill Street. Page checked by its manager 5/29/2026. https://www.mainetrailfinder.com/trails/trail/houlton-riverfront-park-riverside-trail . The town adds a second small lot on Lincoln Street: https://www.houlton-maine.com/living-in-houlton/ . Good winter card, worth doing before the 28th.
+- John A. Millar Civic Center (Houlton): indoor ice arena with no `f`; `bath` fits the Dec 24 rule. Town page still gives no public skate times. https://www.houlton-maine.com/departments/civic-center/
+- Rollerama (Houlton): staffed indoor rink with no `f`; `bath` likely fits the same rule.
+- Portage Lake Recreational Area: has the `bath` flag, but the town's page only names restrooms at the beach. https://townofportage.org/recreation/attractions/
+- Trafton Lake Trails (Limestone), `tip`: could mention the children's park and bath house at the town campground beside the lot, once the town confirms day use. https://www.limestonemaine.org/resident-services/trafton-campground-rentals/
+- Oakfield Railroad Museum, `pk`: gives the street and then the "nowhere official" line; fine, but the web address spells it "Oafield". Check the link opens.
 
 ## Piscataquis, Somerset, Franklin events
 
@@ -79,3 +111,36 @@ Fixes to live cards:
 - Waldo County YMCA: "Holiday hours: Dec. 24 & 31, 5 a.m. to noon; Dec. 25–26 & Jan. 1, closed; Jan. 2, opens at 8 a.m." https://www.waldocountyymca.org/
 - Belfast Free Library, Wiggle & Rhyme: the children's page says 10:00 to 10:45, the calendar says 10 to 11. https://belfastlibrary.org/children/
 - Common Ground Education Center: Farm and Homestead Day, June 26, 2027, could go in its hours line. https://www.mofga.org/trainings/annual-events/farmandhomesteadday/
+
+## Trails, all thin counties
+
+- Aroostook National Wildlife Refuge | tip | could name the separate West Gate Trails if no card is wanted: https://www.mainetrailfinder.com/trails/trail/aroostook-national-wildlife-refuge-west-gate-trails
+- Stockholm Landing and Trails | tip | the tourism office lists an ice skating rink and a fire tower view there: https://www.visitaroostook.com/post/14-must-experience-trails-in-aroostook-county-this-winter
+- Whitman Spring Road Trail (Lake Auburn) | pk, web | the north entrance lot and that part of North Auburn Road's shoulder are closed to parking for erosion; park on Holbrook Road. New page: https://lakeauburnwater.org/recreation/lawpc-lands-trails/
+
+## Kinds checklist
+
+Fixes to live cards:
+- Lewiston Farmers' Market | hs | the federation's 2026-27 schedule also lists a Kennedy Park market, Pine and Bates Streets, Tuesdays 2 to 5 pm | https://mainefarmersmarkets.org/market-schedule-2025-2026/
+- The Maple Moose (Easton) | hs | in 2026 it also opened weekends from March 28 to April 18, 12 to 4 pm, after Maple Weekend | https://www.visitaroostook.com/post/maine-maple-sunday
+- Northwoods Nectar Sugarhouse (Eagle Lake) | address | 1426 Slybrook Road | same page
+
+## Aroostook, south, last towns
+
+Fixes to live cards:
+- Aroostook County Historical and Art Museum (Houlton): has no web address. Its own site is houltonmuseum.org: "109 Main Street", White Memorial Building, "Tours are currently by Appointment only", plus a three-part video tour. Page dated 2022.
+- Houlton Community Park & Skate Park: rec department lists it at 34 Randall Avenue with ball fields and tennis courts. https://houltonme.myrec.com/info/facilities/details.aspx?FacilityID=14712
+- New Sweden Historical Museum: price and hours still by phone; now has the Midsommar event to hang on it.
+
+## Events, more calendars
+
+Fixes to live cards:
+- Unity Public Library, hours if the card lacks them: Tue 10-4, Wed 10-2, Thu 10-2 and 5-7, Fri 10-2, Sat 10-2. Closing at 2 on December 31, reopening Tuesday, January 5 (unitypubliclibrary.org).
+- Danforth Public Library: winter hours are Saturday 10-2 only (danforth.lib.me.us).
+
+## Events, last pass
+
+Fixes to live cards:
+- Lubec Farmers' Market: card says June to October. The market federation says May through October, Saturdays 10 to noon, and mentions live music. https://mainefarmersmarkets.org/market/lubec-farmers-market
+- Pembroke Library, Lubec Memorial Library: no `bath` flag; every library gets one.
+- Washington County 4-H: could name the six 2027 Science Fridays, ages 9 to 14, now in ev6-events.json.

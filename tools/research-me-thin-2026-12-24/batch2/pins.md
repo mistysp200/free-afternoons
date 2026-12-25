@@ -1,0 +1,65 @@
+# Pins to look up
+
+Name | town | address | where to put it
+
+- Philbrick Trail | Skowhegan | End of Joyce Street, Skowhegan, ME 04976 | Roadside parking at the end of Joyce Street before the water treatment plant. Maine Trail Finder gives 44.76845015809213, -69.70624217267903
+- Heselton Street Trail | Skowhegan | Memorial Field Complex, end of East Maple Street, Skowhegan, ME 04976 | Heselton Street end, near the far end of the field past the school. Maine Trail Finder gives 44.77276065324352, -69.71215082826838
+- Marti Stevens Trail | Skowhegan | Marti Stevens Learning Center, Routes 2 and 201A, about 1 mile west of downtown Skowhegan, ME 04976 | Marti Stevens Learning Center parking lot
+- Manson Park | Pittsfield | 51 Peltoma Avenue, Pittsfield, ME 04967 | Park entrance and parking, 51 Peltoma Avenue
+- Cattail Trail | Fairfield | Richard McGee Athletic Complex, Industrial Road, Fairfield, ME 04937 | Dirt lot at the Richard McGee Athletic Complex, Industrial Road, off Route 139
+- Martin Woods Farm Trails | Starks | 24 Abijah Hill Road, Starks, ME 04911 | Covered riding arena at 24 Abijah Hill Road; the trailhead gate is at the arena's south end
+- Hight Pond Youth Fishing Pond | Skowhegan | Prospect Street, Skowhegan, ME 04976 (Hight Pond) | Parking beside Hight Pond off Prospect Street | approximate is fine (pa: 1)
+- Lake Wesserunsett Beach and Boat Launch | Madison | East Madison Road, East Madison, Madison, ME 04950 (public boat launch on Wesserunsett Lake) | Public boat launch off East Madison Road near East Madison village; beach is just past it | approximate is fine (pa: 1)
+- Lakewood Theater | Madison | 76 Theater Road, Madison, ME 04950 | Lakewood Theater, 76 Theater Road
+- Lakewood Ski and Snowshoe Trails | Madison | Corner of US Route 201 and Golf Course Road, Madison, ME 04950 (Lakewood Golf Course, 803 Lakewood Road) | Trailhead at the weather shelter by the 10th tee, just off Route 201 at Golf Course Road; parking is across the street
+- Pittsfield Farmers' Market | Pittsfield | Hathorn Park, corner of Somerset Avenue and Forest Street, Pittsfield, ME 04967 | Somerset Avenue and Forest Street corner of Hathorn Park; ignore the GPS on the market page
+- Francis Malcolm Science Center Trails | Easton | 776 Houlton Road, Easton, ME 04740 | The science center's parking lot on US 1A, just south of the Conant Road; the trailhead is across the road
+- Caribou High School Ski Center | Caribou | 308 Sweden Street, Caribou, ME 04736 | Trailhead behind Caribou High School, 308 Sweden Street
+- Gentile Hall Climbing Wall, University of Maine at Presque Isle | Presque Isle | 181 Main Street, Presque Isle, ME 04769 | Gentile Hall, UMPI campus (same building as the live Gentile Hall Pool card)
+- Presque Isle Farmers' Market | Presque Isle | Riverside Park (behind the Riverside Restaurant), Presque Isle, ME 04769 | Riverside Park pavilion, behind the Riverside Restaurant
+- Belfast Maskers (Basil Burwell Community Theater) | Belfast | 17 Court St, Belfast, ME 04915 | Theater entrance, 17 Court St
+- Islesboro Community Center | Islesboro | 103 Pendleton Point Road, Islesboro, ME 04848 | The community hall, 103 Pendleton Point Road
+- Houston Brook Falls | Pleasant Ridge plantation | Pleasant Ridge Transfer Station, Pleasant Ridge Road, about 3.5 miles past the Route 16 turn, Pleasant Ridge Plantation, ME 04920 | The parking spot left of the transfer station gate on Pleasant Ridge Road
+- Wyman Lake Rest Area | Moscow | US Route 201, north of Bingham, Moscow, ME 04920 | The covered-table pull-in on the lake side of Route 201. An outfitter page on picnic spots gives 45.15583, -69.956498 for "Wyman Lake Overlook". Confirm in OpenStreetMap. | approximate is fine (pa: 1)
+- Kennebec Valley Trail (Embden to Bingham) | Embden | Route 16 at the Route 201A bridge over the Kennebec, Embden, across from Solon, ME | Where the old railroad bed meets Route 16 just west of the 201A bridge
+- Embden Pond Beach and Boat Launch | Embden | Embden Pond boat landing, Mill Road, Embden, ME 04958 | The town landing off Mill Road at the south end of Embden Pond
+- North Country Rivers: Lower Kennebec Raft Trip | Bingham | 36 Main Street, Bingham, ME 04920 | North Country Rivers base at 36 Main Street
+- Three Rivers Whitewater: Kennebec River Tubing | West Forks | 2265 US Route 201, West Forks, ME 04985 | Three Rivers Whitewater's base. Its directions page gives 45.2982505, -69.9877563
+- Fish River Falls Trail | Fort Kent | End of Airport Road, off Strip Road, Fort Kent, ME 04743 | Small lot at the end of Airport Road beside the grass airstrip; page metadata gives 47.20539, -68.58215
+- Island Trail and Scout Point (Fort Kent) | Fort Kent | Blockhouse Road, Fort Kent, ME 04743 | Blockhouse parking lot; trailhead metadata on the page 47.25344, -68.59584
+- America's First Mile Trail | Fort Kent | 341 West Main Street, Fort Kent, ME 04743 | The monument on West Main Street by the international bridge. The page's metadata coordinates (47.25388, -68.59540) look like the Fish River end, so go by the street address, which is from https://www.visitaroostook.com/map
+- Pelletier-Marquis House (St. Agatha Historical Society) | St. Agatha | 534 Main Street, St. Agatha, ME 04772 | The house at 534 Main Street (Route 162)
+- Temple Theatre (Houlton) | Houlton | 20 Market Square, Houlton, ME 04730 | The theater entrance on Market Square
+- Maple Ridge Disc Golf | Westfield | 862 Houlton Road, Westfield, ME 04787 | The pro shop or course entrance
+- Million Dollar View Scenic Turnouts | Weston | US Route 1, Weston, ME 04424; west turnout about 1.5 miles north of the Danforth-Weston line, across from First Settler's Lodge (tourism listing uses 341 US-1) | The west turnout lot across from First Settler's Lodge
+- Seboeis Riverside Trail and Grand Pitch | T6 R7 WELS (west of Shin Pond) | Route 159 (Shin Pond Road), 5.7 miles past Shin Pond, just before the Seboeis River bridge | The parking area on the right just before the bridge
+- Maine Outdoor Wellness Center | Turner | 69 North River Road, Turner, ME 04282 | The lodge and parking lot at the end of North River Road
+- Nezinscot Farm | Turner | 284 Turner Center Road, Turner, ME 04282 | The farm store
+- Greene Recreation Trails | Greene | 1 Recreation Drive, Greene, ME 04236 | The end of Recreation Drive, by the playground and ball fields, where the trail kiosk stands | approximate is fine (pa: 1)
+- Baxter State Park: Roaring Brook Nature Trail | T3 R9 WELS (Baxter State Park, Roaring Brook) | Day-use lot, Roaring Brook Campground, end of Roaring Brook Road, Baxter State Park | The Roaring Brook day-use lot, same as the live Sandy Stream Pond card
+- Aroostook National Wildlife Refuge: West Gate Trails | Caribou | West gate trailhead, Sawyer Road, off Route 89 between Caribou and Limestone | The west gate trailhead on Sawyer Road; the page lists both Caribou and Limestone, so check which town the lot falls in | approximate is fine (pa: 1)
+- Goodell Brook Falls | Monson | Appalachian Trail parking lot, Route 6/15, 3.7 miles north of Monson village | The gravel AT lot on Route 6/15
+- Baxter State Park: Katahdin Stream Falls | T3 R10 WELS (Baxter State Park) | Katahdin Stream Campground day-use lot, Park Tote Road, Baxter State Park | Day-use lot at Katahdin Stream Campground
+- Horseshoe Pond Trail (West Section) | Bowdoin College Grant West Township (near Greenville) | End of Baker Pond Road, off Upper Valley Road, Bowdoin College Grant West Township | Trailhead lot at the end of Baker Pond Road; the Pearl Ponds record found today is on the same road
+- Third Mountain Trail to Monument Cliff | T7 R9 NWP (near Greenville) | Chairback Mountain Road, 2.4 miles from Katahdin Iron Works Road, T7 R9 NWP | The lot just past the trailhead sign on Chairback Mountain Road
+- Salmon Point Trail (Lake Auburn) | Auburn | Lake Shore Drive at Maple Hill Road, Auburn | Dirt lot at the corner of Lake Shore Drive and Maple Hill Road
+- Reeds Loop (Fly Rod Crosby Trail) | Madrid Township | Reeds Mill Road, 4 miles from Route 4, Madrid Township | Grassy pull-off with the trail kiosk, on the left of Reeds Mill Road
+- Baxter State Park: Ledges Trail at South Branch Pond | T5 R9 WELS (Baxter State Park) | South Branch Pond Campground, South Branch Road, Baxter State Park (north end, by the Matagamon Gate) | Day-use lot at South Branch Pond Campground
+- Northern Reach Maple | Fort Kent | 458 Franklin School Road, Fort Kent, ME 04743 | the sugarhouse at 458 Franklin School Road
+- Sunnyside Family Farm | Linneus | 406 New Limerick Road, Linneus, ME 04730 | the farm entrance at 406 New Limerick Road
+- Tessiers Farm | Skowhegan | 337 Malbons Mill Road, Skowhegan, ME 04976 | the farm entrance at 337 Malbons Mill Road
+- Narrow Gate Creamery | Dover-Foxcroft | 843 Bear Hill Road, Dover-Foxcroft, ME 04426 | the farm entrance at 843 Bear Hill Road
+- Madawaska Farmers' Market | Madawaska | 380 Main Street, Madawaska, ME 04756 | the pavilion at 380 Main Street
+- Bradbury Maple Farm | Bridgewater | 202 Bootfoot Road, Bridgewater, ME 04735 | the sugarhouse at 202 Bootfoot Road
+- Spring Break Maple Farm | Smyrna | 3315 US Route 2, Smyrna Mills, ME 04780 | the farm at 3315 US Route 2
+- Va Jo Wa Maple | Island Falls | Grant Road, Island Falls, ME 04747 (the post gives both 1 and 2 Grant Road) | the sugarhouse on Grant Road, number 1 or 2
+- Johnson's Side Hill Farm | Mapleton | 481 Creasey Road, Mapleton, ME 04757 | the sugarhouse at 481 Creasey Road
+- Rural Pride Sugarhouse | Woodland | 181 Sealander Road, Woodland, ME 04736 | the sugarhouse at 181 Sealander Road
+- Finestkind Tree Farms | Dover-Foxcroft | 89 Ames Road, Dover-Foxcroft, ME 04426 | the farm entrance at 89 Ames Road
+- Sugarloaf Disc Golf Course | Carrabassett Valley | 5092 Sugarloaf Access Road, Carrabassett Valley, ME 04947 | Downhill Supply Co. in the Village Center, where you check in
+- Wilton Farmers' Market | Wilton | 386 Main Street, Wilton, ME 04294 (winter); 76 Weld Road, Wilton, ME 04294 (summer) | First Congregational Church at 386 Main Street until April, then 76 Weld Road
+- Fairfield Farmers' Market | Fairfield | 81 Main Street, Fairfield, ME 04937 | the market at 81 Main Street
+- Van Buren Farmers' Market | Van Buren | 84 Main Street, Van Buren, ME 04785 | the market at 84 Main Street
+- Infinity Farm | Dover-Foxcroft | 11 Mack Hill Road, Dover-Foxcroft, ME 04426 | the farm entrance at 11 Mack Hill
+- True Mountain Maple | Industry | 227 Federal Row, Industry, ME 04938 | the sugarhouse at 227 Federal Row
+- Maine Seacoast Mission Community Ice Rink | Cherryfield | EdGE Center, 7 Weald Bethel Lane, Cherryfield, ME 04622 | The EdGE Center on the Downeast Campus

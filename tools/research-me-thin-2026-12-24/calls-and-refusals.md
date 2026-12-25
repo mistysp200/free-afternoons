@@ -65,6 +65,26 @@ Nothing was opened another way after a refusal. "The reading service's limit" is
 - sabattus.org/home/news/martins-point-closure: robots file unreachable on that one call; other pages on the site load.
 - maine.gov, visitmaine.com, umaine.edu: on the refused list already, not tried.
 
+## Androscoggin, last towns
+
+### Calls
+
+- Greene Recreation Trails: no town page says outright where the trails start. I tied them to 1 Recreation Drive from the town brochure, the Conservation Commission's "Recreation Park" budget line and an unofficial guide that agrees. Marked as a rough pin.
+- Greene Recreation Trails: no length or playground on the card, since only the unofficial guide gives them.
+- Round Pond: used a regional recreation plan (2025) and the chamber's page, because the town site has nothing on it. Took both to mean the same spot.
+- Nezinscot Farm: listed as a farm to visit, not as food; tours are by request.
+- Maine Outdoor Wellness Center: newest trail post is March 2026, kept because its events page has a January 2027 race.
+- Real Maine (realmaine.com) is the state agriculture department's own site and read fine, so I used it for farm facts.
+
+### Refusals
+
+- No site refused a read with a 403 or a bot check.
+- livermoremaine.org/documents: robots file unreachable without www, client error with www. A site error, not a clear refusal; the town's Local Attractions page read fine.
+- greeneyouthathletics.com: robots file disallows readers (an1 found this); not tried.
+- maine.gov, visitmaine.com, umaine.edu, pressherald.com, centralmaine.com: on the refused list, not tried.
+- townofgreene.net town reports forward to the town's web host (webgen1files1.revize.com), which read fine.
+- The shared hourly read limit was already used up when I started (23:12 to 00:00 UTC) and ran out again at about 00:05 UTC. Our own limit, not the sites'.
+
 ## Franklin, south
 
 ### Calls
@@ -129,6 +149,49 @@ Nothing was opened another way after a refusal. "The reading service's limit" is
 - Not refusals: pittsfieldme.myrec.com, quinnstreefarm.com and somersetwoodstrustees.org hit the fetch service's own per-site cap and worked later (quinnstreefarm.com/tree-farm never did). The shared hourly read limit ran out twice, about 50 minutes lost.
 - Skipped as already on the refused list: maine.gov, pittsfieldmaine.gov, skowheganoutdoors.com, centralmaine.com, umaine.edu, mikaskowhegan.com. athens.maine.gov is the town's own site and read fine.
 
+## Somerset, north
+
+### Calls
+
+- Houston Brook Falls: length left as "a few minutes" because sources give 0.8 mile and half a mile. On private land with the public welcome.
+- Wyman Lake Rest Area: covered tables and basic toilets come from an outfitter's page under the name Wyman Lake Overlook; treated as the same stop. Confirm the pin.
+- Great Carrying Place: carded only as the 0.3 mile lake end, not the 11.8 mile trail.
+- Airport Trail and Poplar Stream Falls is in Franklin County. Storm-downed trees were not cleared as of December 24, so don't feature it for opening weekend.
+- Embden Pond Beach: the county health guide is the main source; toilet flag comes from the town's budget line for the landing.
+- River trips: two new (North Country Rivers from age 5, Three Rivers tubes from age 5). With Crab Apple and Northern Outdoors already live, Moxie left held.
+- Three Rivers is listed under West Forks, its street address, though its page says The Forks.
+- Months inferred: falls and rest area 5-10, rail trail and portage 5-11, Embden beach 6-9.
+- Solon Historical Society kept as tier 3.
+
+### Refusals
+
+- moxierafting.com: page failed at the site; secure.moxierafting.com: robots rules could not be read, so not fetched.
+- facebook.com/p/Town-of-Jackman: robots rules don't allow it. Not tried again.
+- exploremaine.org forwards to visitmaine.com, which is on the refused list. Not followed.
+- jackmanme.net town grounds page: fails (same as Dec 22); the rest of the site reads fine.
+- Skipped, already on the refused list: maine.gov state pages (Caratunk, Embden, New Portland and Highland plans, Bigelow and Moosehead guides), umaine.edu, centralmaine.com, visitmaine.com. Town sites under maine.gov (Solon, Embden, Brighton) are separate and read fine.
+- The shared hourly read limit ran out twice; about 45 minutes lost.
+
+## Aroostook, north
+
+### Calls
+
+- Fish River Falls: season set May to October by judgment; the page is silent on winter, and icy ledge over fast water is a poor bet with kids.
+- Island Trail and Scout Point: two very short town trails joined in one card.
+- America's First Mile Trail: `bath` rests on Riverside Park's public restrooms beside the route.
+- Pelletier-Marquis House: hours from the town's undated page and backed by a 2013 park service page; no fee stated, so no price numbers set. No `bath`: a small historic house, not a staffed museum building.
+- Madawaska Four Corners Park: kept as a small stop because of the restroom and the geography angle; months are a judgment. Weakest of the five.
+- St. Agatha beach left off: the only description is from about 2013.
+- UMFK Sports Center left off until someone confirms kids can use the $5 day pass.
+
+### Refusals
+
+No host refused with a 403, robots rule or bot check.
+Did not load (robots file unreachable, so not read; not a refusal): lugdonlodge.com home and about pages (its dogsledding page did open), www.abbfarm.com.
+Failed to load once: fiddleheadfocus.com (lead only).
+The shared hourly read limit stopped work from 23:12 to 00:00 UTC, and again at the end, with two pages unread: frenchville.org/departments/community-services/parks-recreation/ and a Maine Trail Finder story on The County.
+Not fetched because on the refused list: maine.gov, umaine.edu, visitmaine.com.
+
 ## Aroostook, middle
 
 ### Calls
@@ -151,6 +214,22 @@ The fetch service (not the sites) capped visits twice in a row, so these pages w
 Capped once and not retried: visitaroostook.com/listing/lucky-horse-farms.
 After the third site was capped, no more pages were fetched; only searches were run after that.
 Not fetched because on the refused list: maine.gov, umaine.edu, visitmaine.com.
+
+## Aroostook, south
+
+### Calls
+
+- Temple Theatre: listed as a family place because it runs a 10 am kids' movie on weekends this month, a holiday family matinee series in 2025, and $6 kids' tickets. It also shows R-rated films, like any cinema.
+- Maple Ridge Disc Golf: a private business, but kids 10 and under play free and discs rent for $1. Season taken from the county tourism listing.
+- Million Dollar View turnouts: a scenic stop, not a trail; typed as trail because the site has no scenic type and other overlooks use it. Turnout details are from a 2003 plan, backed by an October 2026 tourism page.
+- Patten Academy Alumni Park and Seboeis Riverside Trail: outside my town list (Penobscot County), added because no one else has them.
+- Left out a fact about Lou Rogers, a suffrage cartoonist who went to Patten Academy, to stay clear of the no-politics rule. It's a good one if you want it.
+
+### Refusals
+
+- umaine.edu, maine.gov (all its sub-sites), visitmaine.com, mainememory.net: on the refused list, not fetched. exploremaine.org now redirects to visitmaine.com, so not followed.
+- lugdonlodge.com (Eagle Lake): its home page would not load (robots file unreadable, may be a timeout); its dogsledding page did load. Not retried.
+- No site refused with a 403 or bot check. The fetch service's hourly limit stopped reads from 23:12 to 00:00 UTC and again after about 60 reads.
 
 ## Washington events
 
@@ -251,3 +330,76 @@ Not fetched because on the refused list: maine.gov, umaine.edu, visitmaine.com.
 - maine.gov, umaine.edu, waterfallarts.org, business.belfastmaine.org: on the refused list already, not fetched. extension.umaine.edu (not on the list) read fine.
 - islesborocommunitycenter.org: two older pages gave a client error; the rest of the site read fine. Not a refusal.
 - The fetch service's shared limits: per-site caps on belfastlibrary.org, liberty.lib.me.us, carverlibrary.org and stocktonspringslibrary.org, then the hourly cap at about 22:10 UTC. Waited until 23:00 UTC and went on; all four read then. These were our limits, not the sites'.
+
+## Trails, all thin counties
+
+### Calls
+
+- Baxter: three more cards (Roaring Brook Nature Trail, Katahdin Stream Falls, Ledges Trail) on top of today's six and those already live. Each is an easy named hike of its own; if that's too many, Ledges folds into South Branch Pond first.
+- Aroostook refuge West Gate: carded apart from the visitor center because it has its own road, lot and trails. Its lot could fall in Caribou or Limestone.
+- Tobey Falls: carded on the town's own directions, though no page names the landowner. The gate and lot were as described in fall 2022.
+- Townsend Brook: carded with the old-metal warning up front. Weakest of the lot. It shares one web page with Salmon Point.
+- Salmon Point: the map's "Dusk to Dawn" is plainly a slip, so no hours claimed.
+- Third Mountain: starts at age 8, from the ladder and stone stairs.
+- Horseshoe Pond and Third Mountain: marked free, with the checkpoint fee spelled out in the cost line.
+
+### Refusals
+
+- No site refused.
+- Fetch service limit, not a refusal: the hourly cap ran out at about 02:35 UTC until 03:00; btlt.org, highpeaksalliance.org and cdn.outdoors.org were each over the per-site cap (the first two twice).
+- maine.gov, umaine.edu and visitmaine.com are on the refused list and were not opened.
+
+## Kinds checklist
+
+### Calls
+
+- realmaine.com (the state agriculture department's farm directory) reads fine and was treated as official for farms with only a Facebook page: Tessiers, Narrow Gate, Finestkind.
+- Aroostook sugarhouses: five use the county tourism post, since they have no readable page of their own. Cards give the 2027 dates from the maple producers' association and mark the hours as 2026's.
+- Bulrush Farm: strong, but only the road is known, from a news story. Marked pa 1.
+- Sunnyside Family Farm: left pumpkins out, since its page says none in 2025.
+- Infinity Farm: address and no-dogs rule come from a 2025 show flyer. Lessons "by arrangement year-round" is inferred from a standing lesson barn.
+- Wilton market: two official pages disagree on winter hours, so the card gives 10 am to noon, which both cover.
+- Tourism site's 2027 event dates not trusted without a second source.
+- Madawaska, Van Buren and Fairfield markets are the three weakest; easy to drop.
+
+### Refusals
+
+- No site refused with a 403, robots rule or bot check.
+- Not tried, already on the refused list: maine.gov (hatcheries, fair dates, covered bridges), visitmaine.com, umaine.edu, business.rangeleymaine.com.
+- The fetch service's own caps, not the sites': the shared hourly limit was used up until 03:00 UTC (about 20 minutes lost), and per-site caps kept us from eastofedenstables.com, broadwaykidsac.coursestorm.com (one page), marketspread.com, zeffy.com and several realmaine.com pages.
+- Pages that load but show no text to a reader: bradburymaple.com, tessiersfarm.com.
+
+## Aroostook, south, last towns
+
+### Calls
+
+- Birch Point Candlepin Bowling (Island Falls): listed without hours or prices because the page gives none; the card tells people to call first. The page doesn't say outright that non-guests can bowl. A call to 207-463-2515 would firm it up.
+- Midsommar (New Sweden): added on the county tourism page's dates, hosted at the museum at the same address.
+- Tourism-list-only dates left held, as before, except Midsommar.
+
+### Refusals
+
+- No site refused. umaine.edu, maine.gov, visitmaine.com and mainememory.net are on the refused list and were not opened.
+- The reading service's hourly limit stopped reads from about 02:30 to 03:00 UTC.
+
+## Events, more calendars
+
+### Refusals
+
+- No host refused.
+- milomaine.org and maine.gov are on the refused list, so the Milo town page and the state library directory weren't opened.
+- lawrencelibrary.net belongs to a library in Vermont, and freedompubliclibrary.org to one in New Hampshire; not used.
+- WebFetch hourly limit reached once, waited for the next hour.
+
+## Events, last pass
+
+### Calls
+
+- 4-H Science Fridays: six dates from the county Extension calendar. Only the March 12 session's own page could be read; its ages, free price, 12-kid limit and sign-up deadline are for the whole series. The meeting spot for the other five should be checked on their own pages before January 15.
+- The May 21 session is hosted at the Downeast Institute, as its title says.
+- Seacoast Mission rink: added as a place on last winter's hours, worded as last winter's, because the current campus page still offers skating.
+
+### Refusals
+
+- No site refused.
+- Reading service caps, not refusals: machiasme.gov, machias.edu, wccc.me.edu (newsletter), extension.umaine.edu (five event pages, December newsletter).
