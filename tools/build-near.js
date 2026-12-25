@@ -21,7 +21,7 @@ const PER = 20, REACH = 25, MOST = 120, CAND = 100, MILES = 25, OFFROAD = 800;  
 /* The router counts a car ferry as road ("20 min" from Portland to Peaks Island, whatever the timetable). Islands where that comes
    within reach, as [name, south, west, north, east]: minutes never cross their edge. BOAT: places close to shore that only a boat
    reaches, which the OFFROAD rule misses; they are treated the same as places far from a road. */
-const ISLES = { ".": [["Peaks Island", 43.645, -70.206, 43.668, -70.17], ["Islesboro", 44.22, -68.965, 44.42, -68.85]] };
+const ISLES = { ".": [["Peaks Island", 43.645, -70.206, 43.668, -70.17], ["Islesboro", 44.22, -68.965, 44.31, -68.85], ["Islesboro", 44.31, -68.93, 44.42, -68.85]] };
 const BOAT = { ".": ["Fort Gorges", "Burnt Island Light Station"] };
 const isle = (dir, p) => ((ISLES[dir] || []).find(([, s, w, n, e]) => p.ll[0] > s && p.ll[0] < n && p.ll[1] > w && p.ll[1] < e) || [""])[0];
 const boat = (dir, p) => (BOAT[dir] || []).includes(p.n);

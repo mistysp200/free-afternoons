@@ -17,18 +17,21 @@ function load(k) {
   const SRCH = new Function(page.slice(a, b) + "\nreturn SRCH")();
   const dm = page.match(/const driveMin=(mi=>[^;]+);/);
   const driveMin = new Function("return " + dm[1])();
-  const { P, TOP } = new Function(fs.readFileSync(path.join(ROOT, R.dir, "places-list.js") /* what the page has when it searches */, "utf8") + ";return{P:PLACES,TOP}")();
+  const { P, TOP, BOATS } = new Function(fs.readFileSync(path.join(ROOT, R.dir, "places-list.js") /* what the page has when it searches */, "utf8") + ";return{P:PLACES,TOP,BOATS:typeof BOATS==='undefined'?{}:BOATS}")();
   const T = new Function(fs.readFileSync(path.join(ROOT, R.dir, "towns.js"), "utf8") + ";return " + R.towns)();
   const L = P.filter(p => !p.same && !p.gone).map(p => Object.assign({}, p, { fl: p.f ? p.f.split(" ") : [] }));
   const E = new Function(fs.readFileSync(path.join(ROOT, R.dir, "events.js"), "utf8").replace("window.EVENTS", "var EVENTS") + ";return EVENTS")()
     .map(e => Object.assign({}, e, { p: L.find(p => p.n === e.at) || null })).filter(e => e.p);
-  return { SRCH, driveMin, L, TOP, T, E, home: R.home };
+  return { SRCH, driveMin, BOATS, L, TOP, T, E, home: R.home };
 }
 const RAD = Math.PI / 180;
 const miles = (a, b) => { const d = Math.sin((b[0] - a[0]) * RAD / 2) ** 2 + Math.cos(a[0] * RAD) * Math.cos(b[0] * RAD) * Math.sin((b[1] - a[1]) * RAD / 2) ** 2; return 3958.8 * 2 * Math.asin(Math.sqrt(d)); };
 function from(D, town) {
   const t = D.T.find(x => x[0] === town); if (!t) throw new Error("no town " + town);
-  D.L.forEach(p => p.min = D.driveMin(miles([t[2], t[3]], p.ll)));
+  const at = p => D.driveMin(miles([t[2], t[3]], p.ll));
+  D.L.forEach(p => p.min = at(p));
+  /* places only a boat reaches, as setMins does on the page: to the nearest dock, across, and 15 minutes to board */
+  D.L.forEach(p => { if (D.BOATS[p.bo] && p.bo !== town) p.min = 15 + Math.min(...D.BOATS[p.bo].map(([n, w]) => w + at(n ? D.L.find(q => q.n === n) : p))); });
 }
 /* the same order the page uses for a search: rank, then drive time (every place open), then the variety mix (mixKinds in index.html) */
 /* want: names on the Want to go list, me: signed in (as the page's sugCtx) */
@@ -192,8 +195,8 @@ function run(only) {
       if (!far.every(m => got.slice(0, 2).includes(m))) errs.push("starred matches not first: " + got.slice(0, 3).join("; "));
       if (got.length !== plain.length) errs.push("star changed what matches");
       n++; const res2 = search(D, q, 0, want, false), out2 = res2.map(r => r.p.n);
-      /* (the small bonus is capped at 10 minutes, so it may never pass a place that much closer) */
-      if (far.some(m => { const i = out2.indexOf(m); return res2.slice(i + 1).some(r => r.p.min < res2[i].p.min - 10); })) errs.push("signed out, a star jumped the list");
+      /* (the small bonus is capped at 10 minutes, so it may never pass a place that much closer; same rank only, as a small museum gives way by itself) */
+      if (far.some(m => { const i = out2.indexOf(m); return res2.slice(i + 1).some(r => r.v === res2[i].v && r.p.min < res2[i].p.min - 10); })) errs.push("signed out, a star jumped the list");
       if (errs.length) { bad++; out.push(`  ${k} want to go "${q}": ${errs.join(", ")}`); }
     }
     /* Want to go, browsing (Suggested): a starred place that fits the view (open, in range, not outdoors in the rain) is lifted

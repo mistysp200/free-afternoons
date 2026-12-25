@@ -31,6 +31,26 @@ function page(dir) {
     return{PLACES,miles,side:foodSide,row:nearRow,near:nearHTML,day:dayOfHTML,sketch:sketchHTML}`)(P, N.rows(dir));
 }
 const said = h => [...h.matchAll(/data-place="(p\d+)">([^<]*)<\/button>[^<]*?\((?:about )?(a few|\d+) min(?: away)?\)/g)].map(m => [m[1], m[3] === "a few" ? 5 : +m[3], m[2]]);
+/* 4. Places only a boat reaches (bo, BOATS in places.js) never show the drive to the shore as the whole trip: the page's own
+      setMins and trip run with the real drive files. [site, from, place, the least its minutes may be, what the card says] */
+const TRIPS = [
+  ["me", "Bristol", "Monhegan Museum and Lighthouse", 75, /to the dock, plus a boat ride$/], ["me", "Portland", "Fort Gorges", 30, /plus a boat ride$/],
+  ["me", "Mount Desert", "Islesford Historical Museum, Acadia National Park", 40, /plus a boat ride$/], ["me", "Boothbay Harbor", "Burnt Island Light Station", 30, /^\d min to the dock/],
+  ["me", "Islesboro", "Grindle Point Light and Sailor's Museum", 0, /^\d+ min$/], ["me", "Portland", "Portland Head Light & Museum", 0, /^\d+ min$/], ["nj", "Kinnelon", "Statue of Liberty National Monument and Ellis Island", 45, /plus a boat ride$/]];
+function boats(bad) {
+  for (const [k, dir] of Object.entries(N.DIRS)) {
+    const src = fs.readFileSync(path.join(ROOT, dir, "places.js"), "utf8"), { P, B } = new Function(src + ";return{P:PLACES,B:typeof BOATS==='undefined'?{}:BOATS}")(), live = P.filter(N.live), names = new Set(live.map(p => p.n));
+    for (const i in B) { if (!live.some(p => p.bo === i)) bad.push(`${k}: BOATS has ${i}, but no place carries bo:"${i}"`); for (const [n, w] of B[i]) if (n && !names.has(n) || !(w > 0)) bad.push(`${k}: BOATS ${i}: no listed dock "${n}"`); }
+    for (const p of live) if (p.bo ? !B[p.bo] : N.isle(dir, p) || N.boat(dir, p) || B[p.t]) bad.push(`${k}: ${p.n} is reached only by boat: give it bo:"<island>" (BOATS in places.js)`);
+    const html = fs.readFileSync(path.join(ROOT, dir, "index.html"), "utf8").replace(/\r\n/g, "\n"), a = html.indexOf("const driveMin="), b = html.indexOf("\nconst fmtTT=", a), T = TRIPS.filter(t => t[0] === k); if (!T.length) continue;
+    const tw = new Function(fs.readFileSync(path.join(ROOT, dir, "towns.js"), "utf8") + ";return " + { me: "ME_TOWNS", nj: "NJ_TOWNS" }[k])();
+    for (const [, from, n, least, says] of T) { const ti = tw.findIndex(t => t[0] === from), row = JSON.parse(fs.readFileSync(path.join(ROOT, dir, "drive", ti + ".json"), "utf8"));
+      const PL = P.map((p, i) => Object.assign({}, p, { id: "p" + i })).filter(N.live);
+      const go = new Function("PLACES", "BOATS", "DROW", "MT", "DTOWN", "HOME", "miles", `const MV=[],anyDay=()=>true,parseYmd=()=>null,inSeason=()=>true,F={};${html.slice(a, b)}\nsetMins();return trip`)(PL, B, row, tw, ti, { ll: tw[ti].slice(2, 4) }, N.miles);
+      const p = PL.find(x => x.n === n); if (!p) { bad.push(`${k}: boat test names a place that isn't there (${n})`); continue; }
+      const s = go(p); if (p.min < least || !says.test(s)) bad.push(`${k}: ${from} to ${n}: "${s}", counted as ${p.min} min`); }
+  }
+}
 function run() {
   const bad = [], warn = []; let pairs = 0, lines = 0; const off0 = [];
   for (const [k, dir] of Object.entries(N.DIRS)) {
@@ -49,6 +69,7 @@ function run() {
     for (const [ck, a, b, min] of CASES) if (ck === k) { const p = G.PLACES.find(x => x.n === a), q = G.PLACES.find(x => x.n.startsWith(b)), m = p && q && (G.row(p) || new Map()).get(q.id);
       if (!p || !q) bad.push(`${k}: test case names a place that isn't there (${a} / ${b})`); else if (m != null && m < min) bad.push(`${k}: ${a} to ${b} says ${m} min`); }
   }
+  boats(bad);
   if (lines < 3000) bad.push(`only ${lines} nearby times came out of the pages: has the wording changed? (said() in tools/near-tests.js)`);
   return { bad, warn, pairs, lines, off0 };
 }

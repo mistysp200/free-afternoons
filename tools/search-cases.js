@@ -78,7 +78,8 @@ module.exports = {
     ["aquarium", 0, ["Maine State Aquarium"], 1],
     ["aquarim", 0, ["Maine State Aquarium"], 1],
     ["petting zoo", 0, ["Smiling Hill Farm Barnyard"], 1],
-    ["lighthouse", 0, ["Burnt Island Light Station", "Pemaquid Point Lighthouse Park"], 2],
+    ["lighthouse", 0, ["Pemaquid Point Lighthouse Park"], 1],
+    ["lighthouse", 0, ["Burnt Island Light Station"], 8], /* a boat trip: 52 minutes in all, so it follows the ones a car reaches */
     ["lighthouses", 0, ["Pemaquid Point Lighthouse Park"], 2],
     ["light house", 0, ["Pemaquid Point Lighthouse Park"], 2],
     ["lite house", 0, ["Pemaquid Point Lighthouse Park"], 2],
@@ -104,7 +105,7 @@ module.exports = {
     ["pumkin", 0, ["Pumpkin Vine Family Farm"], 1],
     ["popam beach", 0, ["Popham Beach State Park"], 1],
     ["pemiquid", 0, ["Pemaquid Beach Park", "Pemaquid Point Lighthouse Park"], 4],
-    ["acadeia", 0, ["Isle au Haut, Acadia National Park (Duck Harbor)"], 1],
+    ["acadeia", 0, ["Ship Harbor Trail (Acadia National Park)"], 1], /* Isle au Haut led until its boat ride counted */
     ["cross country skiing", 0, ["Auburn Nordic Ski Association (Bill Koch Youth Ski Club)", "Harris Farm XC Ski Center"], 2],
     ["xc skiing", 0, ["Auburn Nordic Ski Association (Bill Koch Youth Ski Club)", "Harris Farm XC Ski Center"], 2],
     ["bird watching", 0, ["Maine Young Birders Club"], 1],

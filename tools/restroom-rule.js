@@ -1,7 +1,7 @@
 "use strict";
 /* Restrooms by common sense (owner, Dec 25, 2026), on all four sites. Sets the "bath" flag by kind of place, no web reading.
    Yes without a source: libraries, staffed museums, indoor pools, ice arenas, bowling, trampoline parks, theaters, ski areas,
-   water parks and Goodwill stores.
+   water parks and Goodwill stores; also roller rinks, drive-ins, climbing gyms and arcades (owner, later the same day).
    Still needs an official source: trails, playgrounds, beaches, farms, one-room historic sites, other thrift shops, and
    anything else not named above.
    An official "no" always wins: "no restrooms" in the listing's own text, or tools/research-restrooms-2026-12-15/no-restrooms.json.
@@ -27,7 +27,7 @@ const YES = {
     "Old Fort Western", "Boothbay Railway Village", "Washburn-Norlands Living History Center", "Museums of Old York", "General Henry Knox Museum (Montpelier)", "Children's Museum of Aroostook County"],
   nh: ["Seacoast Repertory Theatre", "Flying Monkey Performance Center", "Rochester Opera House", "Andy's Summer Playhouse",
     "Cranmore Tubing Park", "Black Mountain", "Abenaki Ski Area", "Granite Gorge snow tubing", "Bretton Woods snow tubing", "Whaleback Mountain", "McIntyre Ski Area and tubing hill", "Storrs Hill Ski Area", "Dartmouth Skiway", "Cannon Mountain", "Waterville Valley Resort", "King Pine Ski Area", "Pats Peak Ski Area", "Ragged Mountain Resort", "Tenney Mountain Resort", "Loon Mountain Resort", "Gunstock Mountain Resort", "Bretton Woods Ski Area", "Cranmore Mountain Resort", "The Vets (Veterans Memorial Recreation Area)", "Campton Mountain Ski Area", "Arrowhead Recreation Area",
-    "Funspot", "Waterville Alley and Arcade", "Merrimack Ten Pin Center",
+    "Funspot", "Waterville Alley and Arcade", "Merrimack Ten Pin Center", "FunWorld",
     "New Hampshire Farm Museum", "Remick Country Doctor Museum & Farm", "The Fort at No. 4", "Canterbury Shaker Village"],
   nj: ["bergenPAC", "Brundage Park Playhouse",
     "Mountain Creek Resort", "Campgaw Mountain Ski Area and Snow Tubing", "Big SNOW American Dream (SNOW Play and Tubing)",
@@ -36,19 +36,19 @@ const YES = {
     "Lambert Castle Museum", "Liberty Hall Museum", "Red Mill Museum Village", "Museum Village", "Statue of Liberty National Monument and Ellis Island"],
   ab: ["Rosebud Theatre", "Red Deer Polytechnic Arts Centre", "Jeanne & Peter Lougheed Performing Arts Centre", "Southern Alberta Jubilee Auditorium", "Northern Alberta Jubilee Auditorium", "StoryBook Theatre (Beddington Theatre Arts Centre)",
     "Snow Valley Ski Club", "Rabbit Hill Snow Resort", "WinSport Servus Tube Park (Canada Olympic Park)", "Sunridge Ski Area tube park",
-    "Splitsville Edmonton Northwest", "Innisfail Aquatic Centre", "Olds Aquatic Centre",
+    "Splitsville Edmonton Northwest", "Fun Park Canada South Edmonton", "Fun Park Canada North Edmonton", "Innisfail Aquatic Centre", "Olds Aquatic Centre",
     "Marchant Crane Centrium at Westerner Park", "Gary W. Harris Canada Games Centre", "Olds Sportsplex (Grizzlys hockey)", "Encana Arena", "Drumheller Memorial Arena", "Max Bell Centre, Ken Bracko Arena", "GFL Twin Arena", "Father David Bauer Arena",
     "Stony Plain & Parkland Pioneer Museum", "Fort Heritage Precinct (NWMP Fort)", "Lougheed House"],
 };
-const TINY = "one room or a very small building", FEW = "small and volunteer-run, open a few hours a week or by appointment", OLD = "museum in an old house, station or lighthouse, open only at set times", ROLL = "roller rink, not on the owner's list", CLUB = "a club or team, not a building";
+const TINY = "one room or a very small building", FEW = "small and volunteer-run, open a few hours a week or by appointment", OLD = "museum in an old house, station or lighthouse, open only at set times", CLUB = "a club or team, not a building";
 const HOLD = {
   me: { "Laura E. Richards Library": "seasonal, in a one-room schoolhouse", "Kenneth E. Stoddard Shell Museum": "inside a covered bridge", "Haystack Historical Society Museum (Old Mill Schoolhouse)": TINY, "Umbrella Cover Museum": TINY,
     "Oakfield Railroad Museum": FEW, "The Telephone Museum": FEW, "Lubec Historical Society Museum": FEW, "Portage Lake Historical Society Museum": FEW, "Maysville Museum": FEW, "Dead River Area Historical Society Museum": FEW, "Monson Museum (Monson Historical Society)": FEW, "Pittsfield Depot House Museum": FEW, "Maine's Paper & Heritage Museum": FEW, "Wilton Farm & Home Museum": FEW, "Allagash Historical Society Museum": FEW, "Greater Grand Isle Historical Society Museum": FEW, "Island Falls Historical Society (Tingley House Museum)": FEW, "Jackman-Moose River Valley Historical Society Museum": FEW,
     "1875 Vera Estey House Museum": OLD, "Monhegan Museum and Lighthouse": OLD, "Portland Head Light & Museum": OLD, "Maine Ski & Snowboard Museum": "no hours posted",
-    "Happy Wheels Skate Center": ROLL, "Rollerama": ROLL, "Casco Bay Hockey Association": CLUB, "Maine Evolution Youth Hockey": CLUB, "Portland Porpoise Swim Club": CLUB },
-  nh: { "Old Sandown Depot Museum": FEW, "Heritage Park Railroad Museum and Freight House": FEW, "Gorham Historical Society and Railroad Museum": FEW, "Ice House Museum (William F. Kidder)": FEW, "Remix Skate and Event Center": ROLL },
-  nj: { "Whippany Railway Museum": FEW, "Canal Museum at Waterloo Village": FEW, "Hope Historical Society Museum": TINY, "Branch Brook Park Roller Skating Center": ROLL },
-  ab: { "Alliance and District Museum": FEW, "Edmonton Radial Railway Society Museum": FEW, "Breton and District Historical Museum": "two-room schoolhouse, by appointment", "Irma Museum": OLD, "Ryley District Museum": FEW, "Holden Historical Society Museum": FEW, "Alberta Beach Heritage Village and Museum": FEW, "SkyCastle Roller Rink": ROLL,
+    "Casco Bay Hockey Association": CLUB, "Maine Evolution Youth Hockey": CLUB, "Portland Porpoise Swim Club": CLUB },
+  nh: { "Old Sandown Depot Museum": FEW, "Heritage Park Railroad Museum and Freight House": FEW, "Gorham Historical Society and Railroad Museum": FEW, "Ice House Museum (William F. Kidder)": FEW },
+  nj: { "Whippany Railway Museum": FEW, "Canal Museum at Waterloo Village": FEW, "Hope Historical Society Museum": TINY },
+  ab: { "Alliance and District Museum": FEW, "Edmonton Radial Railway Society Museum": FEW, "Breton and District Historical Museum": "two-room schoolhouse, by appointment", "Irma Museum": OLD, "Ryley District Museum": FEW, "Holden Historical Society Museum": FEW, "Alberta Beach Heritage Village and Museum": FEW,
     "Red Deer Catalina Swim Club": CLUB, "Red Deer Silhouettes Artistic Swim Club": CLUB, "Camrose Sea Serpents Swim Club": CLUB, "Innisfail Dolphins Swim Club": CLUB, "Stettler Swim Club": CLUB, "Wetaskiwin Orcas Lifesaving Club": CLUB },
 };
 
@@ -57,6 +57,7 @@ const NO = /\b(no|without|neither)\b[^.;]{0,30}\b(rest|wash|bath)rooms?\b|\bno (
 const text = p => [p.tip, p.pk, p.hs, p.ed, p.wt].concat(p.hu || [], p.wg || []).join(" . ");
 const flags = p => (p.f || "").split(" ").filter(Boolean);
 const BOWL = /\bbowl\b|bowling|\blanes\b|bowladrome|bowl-[ao]-rama|bowler city/i, JUMP = /trampoline|urban air|sky zone|flying squirrel|xtreme energy/i, SPLASH = /water ?park/i;
+const ROLLER = /roller|rollodrome|skate (and event )?center/i, DRIVEIN = /drive-?in\b/i, CLIMB = /climb|boulder|rock gym|gravity vault|vertical dreams|evo rock/i, ARCADE = /\barcade\b/i;
 
 function kind(p, r) {
   if ((HOLD[r] || {})[p.n]) return null;
@@ -65,8 +66,12 @@ function kind(p, r) {
   if (p.ty === "thrift") return /^goodwill\b/i.test(p.n) ? "Goodwill" : null;
   if (p.ty === "museum") return "museum";
   if (p.ty === "swim" && (p.s === "in")) return "indoor pool";
+  if (["skate", "rec"].includes(p.ty) && p.s === "in" && ROLLER.test(p.n)) return "roller rink";
+  if (["rec", "arts"].includes(p.ty) && DRIVEIN.test(p.n)) return "drive-in";
+  if (p.ty === "rec" && p.s === "in" && CLIMB.test(p.n)) return "climbing gym";
   if (p.ty === "skate" && p.s !== "out") return "ice arena";
   if (["rec", "game", "swim"].includes(p.ty)) { if (SPLASH.test(p.n)) return "water park"; if (p.s !== "out" && BOWL.test(p.n)) return "bowling"; if (p.s !== "out" && JUMP.test(p.n)) return "trampoline park"; }
+  if (p.ty === "rec" && p.s === "in" && ARCADE.test(p.n + " . " + (p.ed || ""))) return "arcade";
   return null;
 }
 const load = r => { const c = { window: {} }; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(ROOT, DIRS[r], "places.js"), "utf8") + ";this.P=PLACES", c); return c.P; };

@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-YauYUfSbBEER8qS4nlZ+Ss+zR7yztUiI9aabn6tc3yU=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rQ7mrCz7PXMzMmPSJVhE8Ps5mzBJTONVLg+FPMjRM2c=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="c7c1055f67"><meta name="fa-more" content="places-more.js?v=07d18e0f95"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="a600300634ef">
+<meta name="fa-data" content="9e2c768ca0"><meta name="fa-more" content="places-more.js?v=07d18e0f95"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="70edb8358642">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="2400+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/">
@@ -32,7 +32,7 @@
 <link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=9b9dc7a86f" as="script">
+<link rel="preload" href="places-list.js?v=215de163c7" as="script">
 <link rel="preload" href="eats.js?v=c53d8cc5b1" as="script">
 <link rel="preload" href="events.js?v=534940596f" as="script">
 <link rel="preload" href="towns.js?v=2f80e31f53" as="script">
@@ -1727,7 +1727,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=9b9dc7a86f"></script>
+<script src="places-list.js?v=215de163c7"></script>
 <script src="eats.js?v=c53d8cc5b1"></script>
 <script src="events.js?v=534940596f"></script>
 <script src="towns.js?v=2f80e31f53"></script>
@@ -1791,6 +1791,18 @@ function miles(a,b){const R=3958.8,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])
 const driveMin=mi=>Math.max(3,Math.round(mi*1.3/38*60));
 const roadMiles=p=>p.rk!=null?p.rk/1.609:p.mi*1.3;
 const fmtMin=m=>m<60?m+" min":Math.floor(m/60)+" hr"+(m%60?" "+m%60+" min":"");
+/* Places only a boat reaches (p.bo, an island in BOATS in places.js: the docks its boats leave from and the minutes across). The road
+   router stops at the shore, or counts a car ferry as road, so it once put Monhegan 19 minutes from Bristol. Here the drive is to the
+   nearest dock with boats that month (p.dr, what a card shows), and p.min, which the drive-time filter, the sort and "Sketch the day"
+   use, adds the crossing and BOARD minutes to park and board. Someone starting on the island itself gets the plain time. */
+const BT=typeof BOATS!=="undefined"?BOATS:{},BOARD=15;
+function setMins(){const at=p=>{const j=+p.id.slice(1),mi=miles(HOME.ll,p.ll),m=DROW?DROW.m[j]:null;return{mi,k:m!=null?DROW.k[j]:null,m:m!=null?Math.max(3,m):driveMin(mi)}};
+  const here=HOME.unset?"":(typeof DTOWN==="string"?MV[+DTOWN.slice(1)]||[]:MT[DTOWN]||[])[0],mon=anyDay()?0:parseYmd(F.day).getMonth()+1;
+  for(const p of PLACES){if(!p.ll)continue;const a=at(p);p.mi=a.mi;p.rk=a.k;p.min=a.m;p.dr=null;if(!BT[p.bo]||p.bo===here)continue;
+    const all=BT[p.bo].map(([n,w])=>({q:n?PLACES.find(q=>q.n===n):p,w})).filter(x=>x.q),on=all.filter(x=>!mon||inSeason(x.q,mon));
+    const b=(on.length?on:all).map(x=>({...at(x.q),w:x.w})).sort((x,y)=>x.m+x.w-y.m-y.w)[0];if(b){p.dr=b.m;p.rk=b.k;p.min=b.m+b.w+BOARD}}}
+/* the trip as a card says it: "25 min", or "12 min to the dock, plus a boat ride"; w goes after a plain drive (" drive", " away") */
+const trip=(p,w="")=>p.dr!=null?fmtMin(p.dr)+" to the dock, plus a boat ride":fmtMin(p.min)+w;
 const fmtTT=x=>fmtT(x.time)+(x.end?"–"+fmtT(x.end):"");
 const fmtT=t=>{const[h,m]=t.split(":").map(Number);return fmtH(h+m/60)};
 /* summer camps (p.cm): [[name,ages,when,cost,url,until],…]; a camp row drops the day after its optional until date */
@@ -2197,6 +2209,12 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
     let r=tot/n+extra;const nm=" "+ix.nm+" ",ph=" "+Q.phrase+" ";
     if(Q.C.length>1&&(nm.includes(ph)||ix.nm.replace(/ /g,"").includes(Q.phrase.replace(/ /g,""))))r+=nm===ph?1:.5;
     return Math.round(r*2)/2}
+  /* Within a rank, a small museum or historic site gives way to the others by HEAD minutes of driving, so "museum" and "lighthouse" lead with
+     a full visit and not with a room open one Sunday a month that happens to be a little nearer. Small: admission of $5 or less, or none
+     known, and open two days a week or fewer for part of the year or without regular hours; or outdoors and free, with no restrooms. */
+  const HEAD=10;
+  const days=h=>{const D=new Set();for(const g of String(h).split(";")){const[d,t]=g.trim().split(" ");if(t)for(const x of d==="*"?["0-6"]:d.split(",")){const[a,b=a]=x.split("-").map(Number);for(let i=a;i<=b;i++)D.add(i)}}return D.size};
+  const small=p=>(p.ty==="museum"||p.ty==="historic")&&!(p.ac>5)&&(!p.h||(typeof p.h==="object"?Object.values(p.h):[p.h]).some(h=>days(h)<=2)||p.s==="out"&&p.kc===0&&p.ac===0&&!(p.fl||[]).includes("bath"));
   const memo=new WeakMap();
   /* every item that matches q, as a Map item -> rank (higher is better). Sound-alikes only if nothing else matches. */
   /* Sports & clubs organizations (xc, on set dates) that are teams, clubs, camps or rec-department programs rather than a class match at half strength, so "swimming" or "hockey" shows pools and rinks first; a club's own name still finds it */
@@ -2217,7 +2235,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const wheels=x=>{const s=x.n+" "+(x.ed||"");return/skate ?park|skateboard|roller/i.test(s)&&!/\bice\b/i.test(s)};
   function find(q,list,f,TOP){const ice=f===placeF&&/\bice (skat|rink)/.test(fold(q));
     const fx=x=>f(x,TOP),V=vocab(list,fx),go=snd=>{const Q=compile(q,V,snd),r=new Map();if(!Q.C.length)return r;const rq=Q.C.some(c=>c.m.has("#rec"));
-      for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,f===placeF&&(org(x)&&!(rq&&x.rec)||ice&&wheels(x))?v/2:v)}return r};
+      for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,f===placeF&&(org(x)&&!(rq&&x.rec)||ice&&wheels(x))?v/2:f===placeF&&small(x)?v-HEAD/1000:v)}return r};
     let res=go(false),sounds=false;if(!res.size){res=go(true);sounds=res.size>0}
     res.sounds=sounds;return res}
   /* Browsing (no search): drive time leads. Score = -(minutes of driving + minutes for not being open then, rain on an outdoor
@@ -2459,7 +2477,7 @@ document.addEventListener("click",e=>{if(!e.target.closest("[data-unpin]"))retur
 function render(){setTimes();
   if(HOME.unset&&F.sort==="dist")F.sort="suggested";$("#sort option[value=dist]").disabled=!!HOME.unset;
   store.set("fa.filters.v2",{sort:F.sort,map:F.map});
-  const home=HOME.ll;PLACES.forEach(p=>{p.mi=miles(home,p.ll);const j=+p.id.slice(1),m=DROW?DROW.m[j]:null;p.rk=m!=null?DROW.k[j]:null;p.min=m!=null?Math.max(3,m):driveMin(p.mi)});
+  setMins();
   const rank={open:0,any:0,likely:1,check:2,season:3,closed:3.5,sched:4};
   STALL=PLACES.map(p=>({p,st:status(p)}));const wide=STALL.filter(r=>passes(r.p,r.st,true));
   /* closed places stay out of the list (unless searching) until "Show closed"; the link counts the ones it would add */
@@ -2596,7 +2614,7 @@ function cardHTML({p,st}){
   const strip=trips.length?`<div class="tstrip">${days.map(g=>{const x=g[0],me=g.some(t=>t.going.includes("You"));return g.length===1?`<button type="button" class="tchip" data-trip="${x.id}"><span class="tl">Trip planned</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="tt">${fmtTT(x)}</span> <span class="s">· ${x.n} going${me?", you're in":""}</span></button>`:`<button type="button" class="tchip" data-cardopen="${p.id}"><span class="tl">${g.length} trips</span><b class="td">${esc(fmtDay(parseYmd(x.date)))}</b> <span class="s">· ${g.reduce((a,t)=>a+t.n,0)} going${me?", you're in":""}</span></button>`}).join("")}${more?`<button type="button" class="tchip more" data-cardopen="${p.id}">+${more} more${mineMore?", incl. yours":""}</button>`:""}</div>`:"";
   const w=savedOf(p);
   const fr=cost==="Free"?"FREE":cost==="Kids free"?"KIDS FREE":"";
-  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}"><button class="chead" type="button" ${PHONE.matches?'aria-haspopup="dialog"':'aria-expanded="false"'} data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${fr?`<span class="st st-free${fr==="FREE"?"":" kf"}">${fr}</span>`:`<span class="st st-free st-cost" title="Has a fee" aria-label="Has a fee">$</span>`}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${fmtMin(p.min)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">See hours, parking &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
+  return`<article class="card${w?" "+w:""}${fr?" fr":""}" id="${p.id}"><button class="chead" type="button" ${PHONE.matches?'aria-haspopup="dialog"':'aria-expanded="false"'} data-open="${p.id}"><h3 translate="no">${esc(p.n)}</h3><span class="sts">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${fr?`<span class="st st-free${fr==="FREE"?"":" kf"}">${fr}</span>`:`<span class="st st-free st-cost" title="Has a fee" aria-label="Has a fee">$</span>`}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</span><div class="meta"><span translate="no">${esc(p.t)}</span>${HOME.unset?"":` · <b>${trip(p)}</b>`}${fr?"":" · "+esc(cost)}${cardIcons(p)}</div></button>${strip}<div class="tags"><span class="tgl">${tags}</span><span class="cmore" aria-hidden="true">See hours, parking &amp; plan a trip ›</span>${wantBtn(p)}</div><div class="det" hidden></div></article>`}
 /* the star: tap ☆ to save to Want to go; tap a saved ★ or pink outline for a small menu (Want to go, Favorite, Remove) */
 /* a favorite is a little pink outline of the region (the builds swap in each region's shape) */
 const FAVSHAPE="M6.1 23.0L5.2 21.6L4.7 11.8L6.3 11.1L6.0 10.7L7.2 9.6L8.6 4.8L11.3 1.0L12.0 1.2L12.0 2.1L12.5 2.4L14.8 1.5L16.4 3.0L16.3 9.9L17.6 10.3L17.5 11.9L18.0 12.7L18.6 12.5L19.3 14.3L18.5 15.1L18.1 14.8L17.7 15.3L17.2 15.2L17.2 15.6L16.5 15.6L15.5 16.7L15.2 15.9L14.9 15.9L15.0 16.7L14.2 17.0L14.0 16.4L13.6 16.7L12.7 16.7L12.7 16.0L12.2 16.2L11.9 18.1L11.2 18.7L10.5 18.5L9.2 19.7L8.6 19.6L8.5 19.0L7.7 19.9L7.9 20.5L7.3 20.6Z";
@@ -2968,7 +2986,7 @@ function evMatch(e){if(F.q&&!SRCH.events(F.q,EVENTS,TOP).has(e))return false;
 const evFree=e=>/^free\b/i.test(e.ct||"")&&!/^free (with|before|for (?!everyone))/i.test(e.ct);
 function evCard(e,d){const p=e.p,fr=evFree(e);
   return`<article class="card ev${fr?" fr":""}"><div class="evl"><div class="evd evt">${evClock(e)}</div>${fr?`<span class="st st-free">FREE</span>`:""}</div><div>
-  <h3>${esc(e.n)}</h3><div class="meta">${[`<a class="plink" translate="no" href="#${p.id}" data-plink="${p.id}">${esc(e.at)}</a>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":fmtMin(p.min),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
+  <h3>${esc(e.n)}</h3><div class="meta">${[`<a class="plink" translate="no" href="#${p.id}" data-plink="${p.id}">${esc(e.at)}</a>`+(e.at.includes(p.t)?"":", "+esc(p.t)),HOME.unset?"":trip(p),esc(e.ct||"")].filter(Boolean).join(" · ")}</div>
   ${e.ed?`<p>${lk(e.ed,p.id)}</p>`:""}<div class="evx">${[evRule(e),e.ag?agLbl(e.ag):"",e.reg?"Book ahead":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}${e.web?`<a href="https://${esc(e.web)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>
   <div class="acts"><button class="btn pri sm" type="button" data-evplan="${e.id}" data-evd="${ymd(d)}">Plan a trip</button><button class="btn sm" type="button" data-place="${p.id}">About the place</button>${evStar(e)}</div></div></article>`}
 /* "This weekend" chip on Events: Saturday and Sunday of the current or coming weekend (just Sunday on a Sunday), by the site's own clock (SUN_TZ), whatever the visitor's device says. Picking a day turns it off. */
@@ -3012,7 +3030,7 @@ function renderEvRow(){const box=$("#evrow");
     .filter(x=>x.d).sort((a,b)=>a.d-b.d||(a.e.s||"").localeCompare(b.e.s||""));
   if(!l.length){box.hidden=true;box.innerHTML="";return}
   box.innerHTML=`<div class="evrh"><b>Events</b>${l.length>EVROW_MAX?`<button type="button" class="link" data-view="events">See all ${l.length} events</button>`:""}</div>`
-    +l.slice(0,EVROW_MAX).map(({e,d})=>`<button type="button" class="evri" data-view="events"><span class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),esc(e.at),HOME.unset?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></button>`).join("");
+    +l.slice(0,EVROW_MAX).map(({e,d})=>`<button type="button" class="evri" data-view="events"><span class="evd"><b>${DOWS[d.getDay()]}</b><span>${esc(MN[d.getMonth()])} ${d.getDate()}</span></span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),esc(e.at),HOME.unset?"":trip(e.p)].filter(Boolean).join(" · ")}</small></span></button>`).join("");
   box.hidden=false}
 function evHere(p){const l=EVENTS.filter(e=>e.p===p).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===ymd(today())&&evDoneToday(e,nowHM()))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d).sort((a,b)=>a.d-b.d);if(!l.length)return"";
   return`<div class="w evhere"><b>Events here</b><ul>${l.map(({e,d})=>`<li><button type="button" class="link" data-evplan="${e.id}" data-evd="${ymd(d)}">${esc(e.n)}</button>, ${esc(evRule(e)||fmtDay(d))}${e.s?" at "+fmtH(hNum(e.s)):""}${evRule(e)?` (next: ${esc(fmtDay(d))})`:""}</li>`).join("")}</ul></div>`}
@@ -3069,7 +3087,7 @@ function sketchHTML(p,row){let d=anyDay()?null:parseYmd(F.day);
     const score=m+(rain&&q.s==="out"?30:0)+(hq.guess?8:0)+(t2-(t2base+m/60))*20;if(!two||score<two.score)two={q,m,t2,e2:Math.min(t2+(q.vt||VISIT[q.ty]||1.5),hq.c,t2+2),guess:hq.guess,score}}
   const fl=foodNear(p,4),ln=fl.find(x=>x.e.k!=="brewery")||fl[0],food=ln?`Lunch at <a href="${eatUrl(ln.e)}" target="_blank" rel="noopener">${esc(ln.e.n)}</a> (${esc(ln.e.k)}, ${fdist(ln.d)}${ln.e.pa?", approximate pin":""})`:`Find <a href="${foodMap(p)}" target="_blank" rel="noopener">lunch nearby</a>`,dur=h=>fmtMin(Math.round(h*4)*15);
   const li=(t,body)=>`<li><span class="skt">${fmtH(t)}</span><span>${body}</span></li>`;let h="";
-  if(!HOME.unset)h+=li(Math.floor((t1-p.min/60)*12)/12,`Leave ${esc(HOME.label)} (${fmtMin(p.min)} drive)`);
+  if(!HOME.unset)h+=li(Math.floor((t1-p.min/60)*12)/12,`Leave ${esc(HOME.label)} (${trip(p," drive")})`);
   h+=li(t1,`<b>${esc(p.n)}</b>, about ${dur(e1-t1)}${hp.guess?" (check today's hours)":""}`);
   if(lunch)h+=li(e1,food);
   if(two)h+=li(two.t2,`<button type="button" class="link" data-place="${two.q.id}">${esc(two.q.n)}</button>, about ${dur(two.e2-two.t2)} (${two.m<=5?"a few":two.m} min away)${two.guess?" (check hours)":""}`);
@@ -3102,7 +3120,7 @@ function openCard(id,scroll){loadMore();const c=document.getElementById(id);if(P
 function openMini(id){id=SAMEAS[id]||id;const p=PLACES.find(x=>x.id===id),dl=$("#pmini");if(!p)return;const st=status(p);
   $("#pmBody").innerHTML=`<div class="pmh"><h3 id="pmT" translate="no">${esc(p.n)}</h3></div>
   <div class="pmst">${st.label?`<span class="st st-${st.k}">${esc(st.label)}</span>`:""}${p.fl.includes("tide")?`<span class="st st-tide">Tide-dependent</span>`:""}</div>
-  <p class="meta">${[esc(p.t),esc(TYPES[p.ty]||""),HOME.unset?"":`<b>${fmtMin(p.min)}</b>`,esc(costLbl(p))].filter(Boolean).join(" · ")}</p>
+  <p class="meta">${[esc(p.t),esc(TYPES[p.ty]||""),HOME.unset?"":`<b>${trip(p)}</b>`,esc(costLbl(p))].filter(Boolean).join(" · ")}</p>
   ${p.ed?`<p class="pmed">${lk(p.ed,p.id)}</p>`:""}
   ${mprevHTML(p,"sm")}
   <div class="acts"><button class="btn" value="x">Close</button><button class="btn pri" type="button" data-pmfull="${p.id}">See full listing</button></div>`;
@@ -3232,7 +3250,7 @@ function drawStreetMap(){const box=$("#mapbox");if(!box.clientWidth)return;
   const dot=r=>{const k=r.st.k,op=k==="open"||k==="any"||k==="likely",shut=k==="closed"||k==="season",t=TR[r.p.id];
     /* the site's color: open then; white with an outline: no posted hours or runs by schedule (check first); small grey: closed then or out of season. A trip adds a dot in the middle */
     const o=shut?{radius:t?6.5:5,color:card,weight:1.5,fillColor:"#9aa29c"}:{radius:t?7.5:7,color:op?card:sea2,weight:2,fillColor:op?buoy:card};if(t)o.dot=op?onG:"#1d2621";
-    const tip=`<b translate="no">${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[fmtMin(r.p.min)+" drive"]).join(" · "))}</span>${t?`<span class="pt-tr">${tline(t)}</span>`:""}<span class="pt-go" data-pt="${r.p.id}">${touchDevice()?"Tap":"Click"} for details ›</span>`;
+    const tip=`<b translate="no">${esc(r.p.n)}</b><span class="pt-st pt-${r.st.k}">${esc(r.st.label)}</span><span class="pt-m">${esc([r.p.t,TYPES[r.p.ty]].concat(HOME.unset?[]:[trip(r.p," drive")]).join(" · "))}</span>${t?`<span class="pt-tr">${tline(t)}</span>`:""}<span class="pt-go" data-pt="${r.p.id}">${touchDevice()?"Tap":"Click"} for details ›</span>`;
     MK[r.p.id]=hoverKeep((t?tripPin:L.circleMarker)(r.p.ll,Object.assign(o,{fillOpacity:1})).bindTooltip(tip,{className:"ptip",direction:"top",offset:[0,-9],opacity:1,interactive:true}).on("click",e=>{L.DomEvent.stop(e);pinTap(r.p.id,e.target,e.latlng)}))};
   ONMAP.forEach(dot);SPR=ONMAP.map(r=>({m:MK[r.p.id],ll:r.p.ll,id:r.p.id,n:r.p.n,trip:TR[r.p.id]?tline(TR[r.p.id]):""}));
   const lg=$("#mltrips");
@@ -3412,7 +3430,7 @@ function tripHTML(x){const host=!!(ME&&x.hostId===ME.id),p=placeOf(x.pid),d=pars
     <p class="sample tsafe">Meet at the listed place, tell someone where you're going, and report anything that feels off.</p>
     <ul class="tinfo">
       <li id="tripWx" class="twx2" hidden></li>
-      <li>${icon(`<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${esc(hrs)} · ${RLNK.html(esc(p.ct),p,"ct")}${HOME.unset?"":" · "+fmtMin(p.min)+" away"}</span></li>
+      <li>${icon(`<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${esc(hrs)} · ${RLNK.html(esc(p.ct),p,"ct")}${HOME.unset?"":" · "+trip(p," away")}</span></li>
       ${lu?`<li>${icon('<circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>')}<span>${esc(lu)}</span></li>`:""}
       ${tfl||lt?`<li>${icon(`<path d="M3 10c2 0 2-2 4.5-2S10 10 12 10s2-2 4.5-2S19 10 21 10M3 15c2 0 2-2 4.5-2S10 15 12 15s2-2 4.5-2S19 15 21 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>`)}<span>${lt?esc(tfl?lt:"Tides: "+lt.charAt(0).toLowerCase()+lt.slice(1)):"Low tide matters here. Check a tide table."}</span></li>`:""}
     </ul>
@@ -4964,7 +4982,7 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
   const parkFrom=()=>{if(FROM.parentNode!==FHOME.p)FHOME.p.insertBefore(FROM,FHOME.n)},lendFrom=()=>{const s=$("#hsloc");if(s)s.appendChild(FROM)};
   /* places on the site that run ${HW} programs (flag hsprog), nearest first once a starting location is set */
   const progs=()=>{const l=PLACES.filter(p=>p.fl.includes("hsprog")&&!p.gone&&!p.same&&p.min!=null&&Number.isFinite(p.min)).sort((a,b)=>a.min-b.min||a.n.localeCompare(b.n)).slice(0,8);
-    return`<h3>${HW[0].toUpperCase()+HW.slice(1)} programs near you</h3>${slot()}`+(HOME.unset?"":`<ul class="hsprog">${l.map(p=>{const one=String(p.hsp||"").split(/(?<=[.!?])\s/)[0];return`<li><b>${btn(p)}</b> <small>${esc(p.t)} · ${fmtMin(p.min)} · ${away(p.mi)}</small>${one?`<span>${lk(one,p.id)}</span>`:""}</li>`}).join("")}</ul>`)};
+    return`<h3>${HW[0].toUpperCase()+HW.slice(1)} programs near you</h3>${slot()}`+(HOME.unset?"":`<ul class="hsprog">${l.map(p=>{const one=String(p.hsp||"").split(/(?<=[.!?])\s/)[0];return`<li><b>${btn(p)}</b> <small>${esc(p.t)} · ${trip(p)}${p.dr!=null?"":" · "+away(p.mi)}</small>${one?`<span>${lk(one,p.id)}</span>`:""}</li>`}).join("")}</ul>`)};
   const row=(k,v)=>v?`<dt>${k}</dt><dd>${fmt(v)}</dd>`:"";
   const facts=p=>{const g=p.gp;return row("Meets",g.me||p.hs)+row("Ages",g.ag)+row("Cost",g.ct||p.ct)};
   const web=(g,p)=>{const w=g.w||p.web;return w?`<p class="web"><a href="https://${esc(w.replace(/^https?:\/\//,""))}" target="_blank" rel="noopener">${/facebook\.com/.test(w)?"Facebook page":"Website"}</a></p>`:""};
@@ -5002,13 +5020,13 @@ $("#footT").innerHTML=`<a href="#" id="footAbout">About</a> · <a href="help.htm
     const ev=EVENTS.filter(e=>e.hs&&near(e.p)).map(e=>{let d=evNext(e,today(),60);if(d&&ymd(d)===T&&evDoneToday(e,hm))d=evNext(e,addDays(today(),1),59);return{e,d}}).filter(x=>x.d)
       .sort((a,b)=>a.d-b.d||(HOME.unset?0:a.e.p.min-b.e.p.min));
     const libs=[...new Map(EVENTS.filter(e=>e.hs&&e.p.ty==="library"&&near(e.p)&&evNext(e,today(),75)).map(e=>[e.p.id,e])).values()].sort((a,b)=>HOME.unset?a.p.n.localeCompare(b.p.n):a.p.min-b.p.min);
-    return{ev:(k,h)=>ev.length?`<h3>${h||"Coming up"}</h3>`+ev.slice(0,k).map(({e,d})=>`<div class="hsev"><span class="evd"><b>${DOWS[d.getDay()]}</b>${esc(MN[d.getMonth()])} ${d.getDate()}</span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),btn(e.p),esc(e.p.t),HOME.unset||!Number.isFinite(e.p.min)?"":fmtMin(e.p.min)].filter(Boolean).join(" · ")}</small></span></div>`).join(""):"",
+    return{ev:(k,h)=>ev.length?`<h3>${h||"Coming up"}</h3>`+ev.slice(0,k).map(({e,d})=>`<div class="hsev"><span class="evd"><b>${DOWS[d.getDay()]}</b>${esc(MN[d.getMonth()])} ${d.getDate()}</span><span><strong>${esc(e.n)}</strong><small>${[evTime(e),btn(e.p),esc(e.p.t),HOME.unset||!Number.isFinite(e.p.min)?"":trip(e.p)].filter(Boolean).join(" · ")}</small></span></div>`).join(""):"",
       libs:id=>libs.length?`<h3 id="${id}">Library ${HW} programs</h3><ul>${libs.map(e=>`<li>${btn(e.p)}${e.p.n.includes(e.p.t)?"":` (${esc(e.p.t)})`}: ${esc(e.n)}${evRule(e)?", "+esc(evRule(e).replace(/^./,c=>c.toLowerCase())):""}</li>`).join("")}</ul>`:""}};
   const hh=()=>document.documentElement.style.setProperty("--hh",(($(".top")||{}).offsetHeight||56)+"px");hh();addEventListener("resize",hh);
   const hash=(t,k)=>{const want=t==="start"&&!k?"":"#"+t+(k?":"+k:"");if(location.hash!==want)history.replaceState(history.state,"",location.pathname+location.search+want)};
   /* a tab change brings the top of the tab's text back under the sticky tab row (only when the reader has scrolled past it) */
   /* drive minutes are worked out by render() on the planner; this page never runs it, so do the same here */
-  const hsMins=()=>{if(HOME.unset||!HOME.ll)return;PLACES.forEach(p=>{if(!p.ll)return;const mi=miles(HOME.ll,p.ll),j=+p.id.slice(1),m=DROW?DROW.m[j]:null;p.mi=mi;p.min=m!=null?Math.max(3,m):driveMin(mi)})};
+  const hsMins=()=>{if(!HOME.unset&&HOME.ll)setMins()};
   function show(t,focus,keep){hsMins();if(!V[t])t="start";TAB=t;dl.querySelectorAll("[data-hstab]").forEach(b=>{const on=b.dataset.hstab===t;b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1});
     pn.setAttribute("aria-labelledby","hst-"+t);parkFrom();pn.innerHTML=V[t]()+`<p class="hsfoot">${fmt(H.foot)}</p><p class="hsbk"><a class="btn" href="./">Back to places and events</a></p>`;
     lendFrom();hash(t);
@@ -5122,7 +5140,7 @@ function renderMine(){
   /* saved events, one row per name and host, soonest first; a finished one shows "No dates coming up" until it's removed or leaves the listings */
   const evs=l=>{const seen=new Map();EVENTS.forEach(e=>{const k=evKey(e);if(EVS.get(k)!==l)return;const d=evNext(e,today(),180),o=seen.get(k);if(!o||d&&(!o.d||d<o.d))seen.set(k,{e,d})});
     return[...seen.values()].sort((a,b)=>(a.d?+a.d:9e15)-(b.d?+b.d:9e15))},wantE=evs("want"),favE=evs("fav");
-  const pRow=(p,l)=>`<li><button type="button" class="mt" data-place="${p.id}"><b translate="no">${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+fmtMin(p.min)}</span></button><button type="button" class="link rm" data-unsave="p:${p.id}" aria-label="Remove ${esc(p.n)} from ${l}">Remove</button></li>`;
+  const pRow=(p,l)=>`<li><button type="button" class="mt" data-place="${p.id}"><b translate="no">${esc(p.n)}</b><span>${esc(p.t)}${HOME.unset?"":" · "+trip(p)}</span></button><button type="button" class="link rm" data-unsave="p:${p.id}" aria-label="Remove ${esc(p.n)} from ${l}">Remove</button></li>`;
   const eRow=({e,d},l)=>`<li><button type="button" class="mt" data-place="${e.p.id}"><b>${esc(e.n)}</b><span>${d?esc(DOWS[d.getDay()]+", "+MN[d.getMonth()]+" "+d.getDate()):"No dates coming up"} · ${esc(e.at)}</span></button><button type="button" class="link rm" data-unsave="e:${e.id}" aria-label="Remove ${esc(e.n)} from ${l}">Remove</button></li>`;
   const sList=(ps,es,l,none)=>ps.length||es.length?`<ul class="mlist">${ps.map(p=>pRow(p,l)).join("")}${es.map(x=>eRow(x,l)).join("")}</ul>`:`<p class="note" style="margin:0">${none}</p>`;
   $("#mineBody").innerHTML=`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h3 style="font-size:22px;margin:0" id="mineTitle">My trips</h3><span style="display:flex;gap:8px">${ORG&&TEAM_OK?`<button type="button" class="btn" data-team="1">Team notes</button>`:""}</span></div>
