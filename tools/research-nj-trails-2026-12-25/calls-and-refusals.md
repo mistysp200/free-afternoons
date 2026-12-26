@@ -2,7 +2,7 @@
 
 ## Edge-case calls
 
-- **Second cards inside a big park** only where the piece has its own start and its own reason to go: Fort Nonsense, Popamora Point, two Saddle River Park areas, two Overpeck areas, five Palisades spots, five South Branch sections, Six Mile Run and two canal locks. Turkey Mountain, the Manor Trail at Ringwood and Rocky Point became lines on the live cards instead.
+- **Second cards inside a big park** only where the piece has its own start and its own reason to go: Fort Nonsense, Popamora Point, two Saddle River Park areas, two Overpeck areas, six Palisades spots, four South Branch sections, Six Mile Run and two canal locks. Turkey Mountain, the Manor Trail at Ringwood and Rocky Point became lines on the live cards instead.
 - **About an hour from the middle of the site, or a little over:** Manasquan Reservoir, Seven Presidents, Perrineville Lake, Plainsboro, Cranbury, Princeton and Hopewell, Algonquin Park, D&H Canal Park, Thomas Bull, Moonbeams, and the four Easton-area places. They are in because the site already lists places next to them. Six New York places farther out are held with their cards.
 - **"No posted hours"** (80 places) was written after reading the owner's page, and a rules page where one opened. County, state and federal land carries its printed hours.
 - **38 places have no parking stated anywhere official** and use the site's fallback line after the address.

@@ -13,15 +13,15 @@ The ask, in the owner's words: "How about cloud research to get other regions up
 | Area | New places | Places to visit, before (waiting batch included) | After |
 |---|---|---|---|
 | Morris | 34 | 153 | 187 |
-| Hunterdon | 30 | 59 | 89 |
+| Hunterdon | 30 | 61 | 89 |
 | Bergen | 19 | 73 | 92 |
-| Sussex | 17 | 48 | 66 |
-| Middlesex | 15 | 70 | 82 |
+| Sussex | 17 | 46 | 66 |
+| Middlesex | 15 | 67 | 82 |
 | Warren | 13 | 47 | 60 |
 | Somerset | 10 | 68 | 87 |
 | Monmouth | 9 | 40 | 48 |
 | Passaic | 5 | 64 | 69 |
-| Essex, Union, Hudson | 3, 3, 1 | | 83, 76, 67 |
+| Essex, Union, Hudson | 3, 3, 1 | 80, 73, 66 | 83, 76, 67 |
 | New York side | 24 | | |
 | Princeton and Hopewell (Mercer) | 9 | | |
 | Pennsylvania side | 8 | | |
