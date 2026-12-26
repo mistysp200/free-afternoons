@@ -1,0 +1,337 @@
+# Pins to look up
+
+Name | town | address or road | where to put it | coordinates the official page prints, if any. Nothing here was typed from a map by hand; every `ll` is null.
+
+### places-1-winter-ready.json
+
+- Trask Swamp Preserve and Fort Point Woods | Alton | Fort Point Road, about 0.6 miles from the turn off Chestnut Cove Road, Alton | kiosk and lot on Fort Point Road | 43.5211291, -71.2478701 (https://lrct.org/property/trask-swamp-preserve-alton)
+- Belknap Woods | Center Harbor | Route 25B, Center Harbor, about a mile from the turn, on the right near Dog Cove | the Route 25B lot near Dog Cove
+- Albany Town Forest | Albany | Kancamagus Highway (Route 112), 0.7 mi from Main Street (Route 16) in Conway, right side, just before the Conway/Albany town line | Lot on the right just before the town line | 43.98497,-71.14125 (page metadata, may not be the lot) https://www.trailfinder.info/trails/trail/albany-town-forest
+- Pine Hill Community Forest and Conway Rec Path | Conway | Smith-Eastman Park, end of Meeting House Road, Conway | Smith-Eastman Park lot | 44.00478,-71.09835 (page metadata, may be the forest middle, not the lot) https://www.trailfinder.info/trails/trail/pine-hill-community-forest
+- Sam Willey Trail and Pond Loop | Hart's Location | Willey House, Route 302, Hart's Location (park office 2057 US Route 302) | Willey House lot
+- Chapman Sanctuary and Visny Woods | Sandwich | 740 Mount Israel Road, Center Sandwich | Lot at 740 Mount Israel Road
+- Frank Bolles Nature Reserve | Tamworth | Scott Road, or Bolles Road off Fowler's Mill Road, Tamworth | South lot, Bolles Road, for the Lake Trail
+- Little Big Forest Loop | Stoddard | Shedd Hill Road, about 0.7 miles from the fire station and Route 123, Mill Village, Stoddard | the town forest lot on Shedd Hill Road near Eva Lane
+- Cardigan Lodge Nature Trails | Alexandria | 774 Shem Valley Road, Alexandria, NH 03222 | the lodge lot | 43.6497852,-71.8778923 (AMC Cardigan Lodge) in the directions link on https://newfoundlake.org/hiking
+- Homestead Forest and Forgotten Farms Quest | Ashland | end of Lambert Road, off Winona Road, about 2.2 miles down Winona Road from Route 132 in Ashland | the kiosk at the end of Lambert Road
+- Canaan Town Forest | Canaan | Route 4, north side, just west of Lafortune Road, Canaan | Trailhead lot on Route 4
+- Green Woodlands | Dorchester | 1756 NH Route 118, Dorchester | Route 118 lot
+- Bicknell Brook and Colette Trails | Enfield | Grafton Pond Road, under half a mile from Route 4A, Enfield | Main trailhead lot on Grafton Pond Road
+- Artist's Bluff and Bald Mountain | Franconia | Route 18 (Profile Road), Franconia, across from Cannon Mountain's Peabody Base Lodge, near I-93 exit 34C | the dirt lot across Route 18 from Peabody Base Lodge | coordinates in the page's own location data, for the trail, not checked as the lot: 44.181027,-71.698681 on https://www.trailfinder.info/trails/trail/franconia-notch-state-park-bald-mountain-artists-bluff
+- Lower Slade Brook Natural Area | Hanover | River Road, 0.5 mile from Route 10, just past Purling Brooks Drive, Hanover | Small lot on River Road north of the brook
+- Mill Pond Forest and Dana Pastures | Hanover | End of Moose Mountain Lodge Road, 0.9 mile from Ruddsboro Road, Etna | Marked trailhead lot at the end of Moose Mountain Lodge Road
+- West Rattlesnake by the Old Bridle Path | Holderness | Route 113, Holderness, 5.5 miles north of the village, on the right | the Old Bridle Path lot
+- Alice Peck Day Nature Trail | Lebanon | 10 Alice Peck Day Drive, Lebanon, NH 03766 | Dirt trailhead lot at Alice Peck Day hospital
+- Goodwin Conservation Area and Great Brook | Lebanon | Storrs Hill Ski Area lot, Lebanon, NH 03766 | Storrs Hill lot, trailhead east of the lodge
+- Georgiana Falls | Lincoln | end of Georgiana Falls Road, Lincoln | the pull-off at the end of Georgiana Falls Road | coordinates in the page's own location data, for the trail, not checked as the lot: 44.071742,-71.695689 on https://www.trailfinder.info/trails/trail/georgiana-falls
+- Walter-Newton Natural Area and Rainbow Falls | Plymouth | Texas Hill Road, Plymouth, at the Walter-Newton Easement sign | the Texas Hill Road trailhead lot | coordinates in the page's own location data, for the trail, not checked as the lot: 43.72842,-71.69908 on https://www.trailfinder.info/trails/trail/walter-newton
+- Bronson Hill Conservation Area | Sugar Hill | Pearl Lake Road, Sugar Hill | the small trail lot on Pearl Lake Road
+- Cascade Path | Waterville Valley | Snow's Mountain parking lot, Waterville Valley (I-93 exit 28, Route 49 north 11.3 miles) | the north end of the Snow's Mountain lot
+- Livermore Road to the Boulder and Big Pines | Waterville Valley | West Branch Road, Waterville Valley, 0.7 mile from Boulder Path Road | the Livermore trailhead lot | coordinates in the page's own location data, for the trail, not checked as the lot: 44.00659,-71.47086 on https://www.trailfinder.info/trails/trail/livermore-road-trail-area
+- Joe English Reservation | Amherst | 66 Brook Road, Amherst | Peabody Mill Environmental Center lot at the end of Brook Road
+- Pond Parish Town Forest | Amherst | Pond Parish Road, Amherst (town forest parking lot) | Pond Parish Town Forest lot
+- Meadow Marsh Trail | Antrim | Gregg Lake Road, Antrim, 1.5 miles west of Route 31 (public beach lot) | Gregg Lake public beach parking lot
+- Lily Pond Trail | Antrim | Old Pound Road, Antrim, behind Antrim Center Cemetery; about 1.8 miles south of US-9 on NH-31 | roadside at the trail mailbox on Old Pound Rd
+- Van Loan Preserve | Bedford | 340 Wallace Road, Bedford (trailhead 1, across from the Benedictine Park entrance) | Benedictine Park lot on Wallace Road | 42.94347, -71.53564 (center of the Google map embedded on https://plcnh.org/van-loan-preserve-trails/, not a printed trailhead point)
+- Pulpit Rock Conservation Area | Bedford | 596 New Boston Road, Bedford (Kennard Trailhead is near this number) | Kennard Trailhead lot, south side of New Boston Road | 42.95597, -71.61502 (center of the Google map embedded on https://plcnh.org/pulpit-rock-trails/, marks Pulpit Rock itself, not the lot)
+- Brennan Falls | Francestown | Campbell Hill Road at Bullard Hill Road, Francestown: 1.3 miles north on Route 47 from Route 136, left on Campbell Hill Road, about 0.25 mile past mailbox 130 | roadside parking at the Campbell Hill Rd / Bullard Hill Rd fork
+- Black Brook Preserve and Blackbriar Woods | Goffstown | Shanty Road, 0.2 mile south of Montelona Road, Goffstown (197 Montelona Road is the page's GPS reference) | Lot on Shanty Road | 43.07672, -71.54746 (center of the Google map embedded on https://plcnh.org/black-brook-preserve-blackbrair-woods/)
+- Horse Hill Nature Preserve | Merrimack | 184 Amherst Road, Merrimack | Lot at 184 Amherst Road | 42 50'44.02", -71 32'51.44" = 42.84556, -71.54762 (printed on https://www.merrimackoutdoors.org/our-properties/horse-hill-nature-preserve)
+- Grater Woods | Merrimack | Madeline Bennet Drive, as the page spells it, Merrimack (middle school entrance) | Madeline Bennett entrance | 42 52'10.59", -71 32'41.98" = 42.86961, -71.54499 (printed on https://www.merrimackoutdoors.org/our-properties/grater-woods)
+- Saunders Pasture Conservation Area | New Boston | Saunders Hill Road, New Boston, off Tucker Mill Road from Route 136 west | parking lot on Saunders Hill Rd
+- New Boston Rail Trail | New Boston | Lang Station, Gregg Mill Road, New Boston | Lang Station lot on Gregg Mill Rd
+- Betsey Dodge Conservation Area | New Boston | Saunders Hill Road, New Boston, just west of Tucker Mill Road (off Route 136 west) | parking on Saunders Hill Rd just west of Tucker Mill Rd | 43.00658993183013,-71.71643383685932 https://www.trailfinder.info/trails/trail/betsey-dodge
+- Merriam Farm Conservation Area | Pelham | Merriam Farm, Mammoth Road, Pelham | Parking area off Mammoth Road
+- Gumpus Pond Conservation Area | Pelham | Near Hinds Lane and Gowing Road, Pelham | Lot on the town map, by Hinds Lane (approximate pin)
+- Cunningham Pond Conservation Area | Peterborough | Cunningham Pond Road near Old Mountain Road, Peterborough, off Route 101 | trailhead lot on Cunningham Pond Rd (not the town beach lot)
+- Common Pathway | Peterborough | Summer Street, Peterborough | Common Pathway parking on Summer Street
+- Edward MacDowell Lake | Peterborough | 75 Wilder Street, Peterborough, NH 03458 | lot by the ranger station / Wetland Wander trailhead
+- Wales Preserve | Sharon | Spring Hill Road, Sharon, right side, about 0.5 mile past the Sharon Road turn | roadside at the preserve sign on Spring Hill Rd
+- Temple Mountain Reservation | Temple | Route 101, Temple, across from Miller State Park, about 3 miles east of Peterborough center | main reservation lot on Route 101
+- Sheldrick Forest Preserve | Wilton | Town Farm Road, Wilton, 0.6 to 0.7 mile from Temple Road (off Route 101, West Wilton) | preserve lot on Town Farm Rd
+- Contoocook River Park | Concord | Electric Avenue, 0.2 miles from Washington Street, Penacook (Concord), NH | parking area by the gate on Electric Avenue
+- Hoit Marsh and Riley Trails | Concord | Hoit Road, reached by Shaker Road from East Concord, Concord, NH | clearing (old home site) on Hoit Road by the marsh trail | ["43.29090756766660, -71.52496156373410","https://www.trailfinder.info/trails/trail/riley-trails"]
+- Sewalls Falls Park | Concord | Last lot on the left, end of Second Street, off Sewalls Falls Road, Concord, NH | last lot on the left at the end of Second Street
+- Morono Park | Concord | Second Street, just before the railroad tracks, off Sewalls Falls Road, Concord, NH | lot on the left before the tracks on Second Street
+- Winant Park | Concord | 38 Fisk Road, Concord, NH 03301 | main lot at 38 Fisk Road
+- Marjory Swope Park | Concord | Long Pond Road, about 0.75 miles north of Hopkinton Road (Route 202/9), Concord, NH | trailhead lot on Long Pond Road
+- Bohanan Farm Trails | Contoocook | 945 Penacook Road, Contoocook (Hopkinton), NH | trailhead kiosk lot at 945 Penacook Road
+- Bachelder Town Forest | Loudon | Young's Hill Road, Loudon, NH | trailhead lot on Young's Hill Road | ["43.33881619301643, -71.41885924217588","https://www.trailfinder.info/trails/trail/bachelder-town-forest"]
+- Lovejoy Trails | Loudon | Lovejoy Road, Loudon, NH | trailhead lot with kiosk on Lovejoy Road
+- Low Plain Trails (Esther Currier Wildlife Area) | New London | 677 Andover Road (US Route 11), New London; second lot 215 Mountain Road | Route 11 lot across from Elkins Cemetery | 43.41090884,-71.93876795 (page map data, https://www.trailfinder.info/trails/trail/low-plain)
+- Warner Rail Trail Story Walk | Warner | Depot Street, Warner (east end); Joppa Road by the covered bridge (west end) | Depot Street end of the rail trail
+- Pound Woodland Preserve | Wilmot | Pound Road, Wilmot, about 0.25 mile from Bunker Hill Road | sandy pull-off with two boulders on Pound Road
+- Broadview Farm Conservation Area | Derry | Young Road, Derry: on the left 0.1 mile in from Old Chester Road | Young Road lot
+- East Kingston Town Beach Trail | East Kingston | Troll Road, East Kingston, beside the railroad tracks | The small gravel lot on Troll Road | 42.91116832080453, -71.02361200911520 https://www.trailfinder.info/trails/trail/east-kingston-town-beach
+- Raynes Farm | Exeter | Newfields Road (Route 85), 1.1 miles north of Route 101, Exeter | The gravel lot north of the red barn | 43.01433106206934, -70.94214134106853 https://www.trailfinder.info/trails/trail/raynes-farm-trails
+- Little River Conservation Area | Exeter | 143 Brentwood Road, Exeter (field parking on the south side; second small spot at the end of Garrison Lane) | The field parking across from 143 Brentwood Road; check the printed coordinates against it | 42.99201228872320, -70.98833645208940 https://www.trailfinder.info/trails/trail/little-river-conservation-area
+- Valley Lane Town Forest | Kingston | End of Valley Lane, Kingston, off Hunt Road | The parking area at the end of Valley Lane | 42.88390448570080, -71.11098430204610 https://www.trailfinder.info/trails/trail/valley-lane-town-forest
+- Adams Pond Trail | Londonderry | Pillsbury Road, Londonderry: dirt farm road between Pillsbury Road and Mammoth Road; winter lot at the Morrison House Museum on Pillsbury Road | Morrison House Museum lot, Pillsbury Road
+- Musquash Conservation Area | Londonderry | Faucher Road trailhead, Londonderry | Faucher Road trailhead lot
+- Piscassic Greenway | Newfields | Bald Hill Road, Newfields | The Bald Hill Road lot
+- Marden Woods | Rye | 309 Washington Road, Rye | The trail opening in the stone wall on Washington Road
+- Salem Town Forest | Salem | 54 Shadow Lake Road, Salem | lot north of the salt shed
+- Barrington Town Forest | Barrington | South side of Swain Road, Barrington, near the east end of the town-maintained section | the town forest lot on Swain Road
+
+### places-merrimack.json
+
+- Bradford Pines Natural Area | Bradford | NH Route 103 turnout, Bradford, about 0.1 mile south of Main Street | highway turnout on Route 103 by the Bradford Pines sign
+- Shaw Pasture Loop and Marsh Pond | Chichester | Behind Town Hall, 54 Main Street, Chichester, NH 03258 | public parking behind Town Hall
+- Carpenter Park | Chichester | Bear Hill Road, near Route 28, Chichester, NH | parking area on Bear Hill Road
+- O'Reilly-Fleetham Trail | Concord | Horse Hill Road, about 0.3 miles west of the Contoocook River bridge, Penacook (Concord), NH | parking area on the left side of Horse Hill Road
+- Upton-Morgan State Forest Interpretive Trail | Concord | Silk Farm Road, on the left after turning off Clinton Street (Route 13), Concord, NH | small lot by the Upton-Morgan sign on Silk Farm Road
+- Broken Ground Trails | Concord | Curtisville Road, on the left just past the beaver pond, Concord, NH (from I-393 Exit 2, East Side Drive) | Curtisville Road trailhead lot
+- White Farm and Memorial Field Winter Trails | Concord | White Farm, Clinton Street, before the State Surplus gate, Concord, NH | White Farm parking on the left off Clinton Street
+- Stevens Rail Trail | Contoocook | Houston Fields, behind Hopkinton Town Library, 61 Houston Drive, off Pine Street, Contoocook (Hopkinton), NH | parking at Houston Fields behind the library
+- Kuncanowet Town Forest | Dunbarton | Gorham Pond parking lot, Holiday Shore Drive, Dunbarton, NH | Gorham Pond trailhead lot off Holiday Shore Drive
+- Franklin Falls Dam Walk and Piney Point | Franklin | 46 Granite Drive, Franklin, NH 03235 | parking at the dam entrance | 43.471889,-71.650314 dam walk; 43.470425,-71.6537488 Piney Point (https://franklinnh.gov/DocumentCenter/View/122/Walking-Trail-Guid?bidId=)
+- Winnipesaukee River Trail | Franklin | Trestle View Park, Central Street, Franklin | Trestle View Park lot | 43.445335,-71.643425 (https://franklinnh.gov/DocumentCenter/View/122/Walking-Trail-Guid?bidId=)
+- Hooksett Riverwalk and Brick Kiln Loop | Hooksett | Past the Hooksett District Courthouse and dog park, off Merrimack Street, Hooksett, NH | trailhead lot past the courthouse and dog park
+- Heads Pond Trail | Hooksett | Route 3 and Post Road, Hooksett, NH | trailhead lot at Route 3 and Post Road
+- Karen's Woods Town Forest | Hopkinton | Dolly Road, 0.1 miles from Maple Street, Hopkinton, NH | lot on Dolly Road
+- Sweatt Preserve Nature Trail | Hopkinton | Old Stagecoach Road, 0.2 miles from Briar Hill Road, Hopkinton, NH | trailhead on the right side of Old Stagecoach Road
+- Hawthorne Town Forest | Hopkinton | Rollins Road, 0.3 miles from Briar Hill Road, Hopkinton, NH | pullout on the right side of Rollins Road
+- Elm Brook Park | Hopkinton | Elm Brook Park, off Maple Street (Route 127), Contoocook (Hopkinton), NH; project office 2097 Maple Street | park entrance or day-use lot | ["43.1864, -71.7278","https://www.trailfinder.info/trails/trail/elm-brook-park"]
+- Clark Lookout | New London | 10 NH Route 103A, New London, across from the Park and Ride near I-89 Exit 12 | trailhead on Route 103A opposite the Park and Ride, not the closed Davis Hill Road entrance
+- Molly-Charles Trail at Cordingley Preserve | New London | Soo Nipi Park Road, New London, 0.25 mile from King Hill Road | roadside pull-in at the trailhead | 43.38780474,-72.03499986 (page map data, Trail Finder)
+- Philbrick-Cricenti Bog | New London | 447 Newport Road, New London, 0.3 mile west of Hannaford | parking on the south side of Newport Road at the bog entrance
+- Kidder-Cleveland-Clough Trails | New London | 151 Pleasant Street, New London | trailhead at 151 Pleasant Street
+- Great Brook Cascades and Cocoa's Path | New London | trailhead lot, Lakeshore Drive, New London (Pleasant Street becomes Lakeshore Drive) | Lakeshore Drive trailhead lot
+- Knowles Pond Conservation Area | Northfield | Rand Road, Northfield, off Knowles Pond Road (from Route 140 via Shaker and Fiske roads) | trailhead parking on Rand Road | 43.428303,-71.530907 (https://franklinnh.gov/DocumentCenter/View/122/Walking-Trail-Guid?bidId=)
+- Sargent Town Forest | Pittsfield | Route 107, 1.5 miles south of Pittsfield village, Pittsfield, NH | designated parking area on Route 107
+- Chandler Reservation Woods Walk | Warner | end of Mink Hill Lane, Warner, off North Village Road | cul-de-sac at the end of Mink Hill Lane
+- Nottingcook Forest | Bow | South Bow Road, Bow, NH (second access at the end of Woodhill Hooksett Road) | South Bow Road trailhead
+- Knox Forest and School Forest | Bow | Robinson Road, Bow, NH (second access on Knox Road) | kiosk and parking on Robinson Road
+- Tilly Wheeler Trail and Lake Todd Bridge | Bradford | High Street at Route 103, Bradford | trailhead at High Street and Route 103
+- Bradford Bog Headwaters | Bradford | East Washington Road, Bradford, pullout on the left about 2 miles from West Road | pullout; read the brochure's map
+- Carding Mill Pond Trail | Canterbury | Asby Road parking, Canterbury (Canterbury Shaker Village land; main address 288 Shaker Road) | Asby Road trail parking
+- Jim Hill River Walk and Lehtinen Park | Concord | Near the end of Runnells Road, off Horse Hill Road, Penacook (Concord), NH | small clearing near the end of Runnells Road
+- Weir Road and Boscawen Town Forest Trails | Concord | Weir Road, off Elm Street, Penacook (Concord), NH | clearing where Weir Road ends for cars, Concord side
+- Dimond Hill Farm Trail | Concord | Dimond Hill Farm, Hopkinton Road (Route 202/9), about 2 miles west of Concord Hospital, Concord, NH | head-in parking by the kiosk, right of the yellow barn
+- Merrimack River Greenway Trail | Concord | Gully Hill Road, off Loudon Road just east of the Merrimack River, Concord, NH | kiosk at the south edge of the Gully Hill Road lot
+- Batchelder Mill Road Trails | Concord | End of Batchelder Mill Road, off Shawmut Street, Concord, NH | end of Batchelder Mill Road by the Mill Brook bridge
+- Mast Yard State Forest | Concord | West Parish Road, about 1,000 feet from Broad Cove Drive, Concord, NH | trailhead opening on West Parish Road
+- Tyler Landing Town Forest | Contoocook | Penacook Road at Tyler Bridge, west side, Contoocook (Hopkinton), NH | small lot at the Tyler Landing sign by Tyler Bridge
+- Little Tooky Trail | Contoocook | Little Tooky Road, 0.2 miles in from Penacook Road, Contoocook (Hopkinton), NH | trailhead lot on Little Tooky Road
+- Houston Fields Playground | Contoocook | 61 Houston Drive (behind Hopkinton Town Library), Contoocook (Hopkinton), NH | playground at Houston Fields, behind the library
+- Bela Brook Conservation Area | Dunbarton | West side of Grapevine Road, Dunbarton, NH; marked parking at the end of the Overlook Drive cul-de-sac | marked Public Parking spot at the end of Overlook Drive
+- Pinnacle Park | Hooksett | Pinnacle Street, Hooksett, NH | parking area on Pinnacle Street
+- Ransmeier Woods | Hopkinton | 1696 Hopkinton Road, Hopkinton, NH | lot next to the police station
+- Kimball Lake Trails | Hopkinton | 185 Main Street, Hopkinton, NH | parking at the main log cabin
+- Putney Hill Trails | Hopkinton | End of Putney Hill Road, near Route 103 and Gould Hill Road, Hopkinton, NH | small parking spot at the end of Putney Hill Road
+- Clark Pond Trails | New London | 405 Bog Road, New London | trailhead gate on Bog Road
+- Phillips Memorial Preserve | New London | 171 Goose Hole Road, New London | roadside parking area
+- Messer Pond Trail | New London | 845 County Road, New London | gate on County Road
+- Knights Hill Nature Park | New London | Parkside Road, New London, 0.6 mile from NH 114 | Parkside Road trailhead lot | about 43.414,-71.999 (page map data, https://www.trailfinder.info/trails/trail/knight-s-hill-nature-park)
+- Morris Trail at Colby-Sawyer | New London | Kelsey Athletic Fields, Seamans Road, New London, 0.4 mile from NH 114 | Kelsey Athletic Fields lot
+- Newbury Harbor Rail Trail | Newbury | Newbury Town Hall lot, Route 103, Newbury | Newbury Town Hall lot (or the footbridge behind the police station)
+- King Hill Reservation | Sutton | Maple Leaf trailhead, Kings Hill Road, Sutton; second trailhead on Hominy Pot Road | town parking area on Kings Hill Road; also mark Hominy Pot trailhead
+- Warner Rail Trail at Bagley Field | Warner | Bagley Field, Warner | Bagley Field trailhead
+- Cassey Brook Preserve | Wilmot | 654 Wilmot Center Road, Wilmot (shared driveway to power line clearing) | power line clearing before the forest gate, up the driveway at 654 Wilmot Center Road
+- Oak Hill Trails | Concord | Shaker Road, second right off Mountain Road from I-93 Exit 16, Concord, NH | city trailhead lot on Shaker Road
+- Langenau Forest | Wilmot | end of Messer Road, Wilmot, via Granite Hill Road off NH 4A | trailhead parking at the end of Messer Road
+
+### places-rockingham.json
+
+- Schafer Woods | Atkinson | Commerce Drive, Atkinson | Commerce Drive trailhead
+- Marshall Town Forest | Atkinson | Houle's Grove Road, off West Road, Hampstead (the forest is in Atkinson) | trailhead on Houle's Grove Road
+- Slade Town Forest | Atkinson | Pope Road, Atkinson, at Settler's Ridge | parking area off Pope Road
+- Abe Emerson Marsh Wildlife Sanctuary | Candia | Patten Hill Road, Candia, 0.8 mile from Main Street | sanctuary lot on Patten Hill Road
+- Wason Pond Conservation and Recreation Area | Chester | Route 102 (Raymond Road), Chester | marked lot off Route 102
+- Howard Swain Memorial Forest | Deerfield | Nottingham Road, Deerfield, 3.2 miles from the Route 156 and Deerfield Road intersection | trail parking off Nottingham Road
+- Mast Road Natural Area | Epping | Mast Road at Birch Road, Epping | The lot at Mast Road and Birch Road
+- Fox Run Park | Epping | End of the paved part of Towle Road, off Old Nottingham Road, Epping | The crushed rock lot on Towle Road | 43.07202191021200, -71.05756684763706 https://www.trailfinder.info/trails/trail/fox-run-park
+- Tilton Conservation Area | Epping | Route 87 at the Lamprey River bridge, Epping, 1.5 miles east of Route 125 | The lot at the bridge
+- Lamprey River Forest | Epping | Old Bridge Lane, off Prescott Road, Epping | The small parking area off Old Bridge Lane
+- Swasey Parkway | Exeter | Swasey Parkway, off lower Water Street, Exeter | The Water Street end of the parkway
+- West Road Conservation Area | Hampstead | West Road, Hampstead, opposite the stretch between Boulder Cove Road and Hemlock Heights Road | West Road lot
+- Kendall Pond Conservation Area | Londonderry | 105 South Road, Londonderry | small dirt trailhead lot
+- Wiggin Farm Conservation Area | Newmarket | 290 Grant Road, Newmarket | The lot at Grant Road and Doe Farm Road
+- Heron Point Sanctuary | Newmarket | Lamprey Street parking lot, Newmarket (sanctuary entrance is on Meadow Drive, off Bay Road) | The sanctuary entrance on Meadow Drive, with parking text pointing to the Lamprey Street lot
+- Sliding Rock Conservation Area | Newmarket | 26 Piscassic Street, Newmarket | The parking by the kiosk at the cul-de-sac
+- Oliver Brook Trail | North Hampton | Woodland Road, North Hampton | The off-road trailhead lot on Woodland Road
+- Peirce Island | Portsmouth | Peirce Island Road, Portsmouth (the pool is at 99 Peirce Island Road) | The main free lot near the playground
+- New Hampshire Seacoast Greenway | Portsmouth | 305 Greenland Road, Portsmouth | The skate park trailhead lot
+- Charles E. Rand Memorial Forest | Rye | Near Boutilier Lane at the Rye and North Hampton town line (land trust guide says North Road, Trail Finder says South Road) | Trail Finder's own point (in _coords), then confirm the lot and kiosk by Boutilier Lane on the map (approximate pin) | 42.98935083914329, -70.80972865332957 https://www.trailfinder.info/trails/trail/charles-e-rand-memorial-forest
+- Sandown Town Forest | Sandown | Fremont Road, Sandown, main entrance | Fremont Road parking lot
+- Deer Leap Natural Area | Windham | Woodbury Road, off Marblehead Road, Windham | Deer Leap lot on Woodbury Road
+- Fosters Pond Natural Area | Windham | Nashua Road lot, beside the Nashua Road recreation fields, Windham | unpaved lot off Nashua Road
+- Griffin Park | Windham | Range Road, Windham | park lot on Range Road
+- Pope Road Town Forest | Atkinson | Pope Road recreation area, Atkinson | recreation area lot on Pope Road
+- Ruth Stickney Land | Atkinson | end of Lakeside Drive, Atkinson | trailhead at the end of Lakeside Drive
+- Carolyn Orr Conservation Land | Atkinson | Atkinson Community Center, rear lot, Atkinson | rear of the Community Center lot
+- Sawyer Nature Area | Atkinson | Sawyer Avenue, off Main Street, Atkinson | Sawyer Avenue trailhead | 42.82192875805110, -71.14093064451720 (https://www.trailfinder.info/trails/trail/sawyer-nature-area)
+- North Sawmill Swamp | Atkinson | end of Knightland Avenue, Atkinson | trailhead lot at the end of Knightland Avenue
+- Spruce Swamp Conservation Area | Brentwood | 292 Route 125, Brentwood | The trailhead lot at 292 Route 125
+- Brentwood Recreation Center Trails | Brentwood | 190 Route 125, Brentwood | The lower rear lot
+- Freese's Pond Trails | Deerfield | Deerfield Community School, Deerfield Community School Road off Routes 43 and 107, Deerfield | far end of the school playground
+- Shepard Family Conservation Area | Derry | Pond Road, Derry, near the Upper Village Hall | Pond Road entrance
+- Albert W. Doolittle Conservation Area | Derry | Faith Drive, Derry (Chester Road about 2.5 miles, then Londonderry Lane) | trail entrance on Faith Drive
+- Harvey's Kennard Hill Forest | Epping | French Road trailhead, Epping (Beagle Boys Trail starts here; second trailhead on Blake Road) | The French Road trailhead lot
+- Mary Folsom Blair Park | Epping | Route 27, West Epping | The park entrance on Route 27
+- Folsom Conservation Land | Epping | End of Joshua Lane, Epping, off Route 27 | The parking area at the end of Joshua Lane | 43.03468514040281, -71.14175495675507 https://www.trailfinder.info/trails/trail/john-b-folsom-conservation-land
+- Kimball Reserve | Exeter | Pickpocket Road near the junction with Route 111, Exeter | The small lot and kiosk on Pickpocket Road
+- Henderson-Swasey Town Forest | Exeter | Newfields Road (Route 85), just north of the railroad bridge, Exeter | The main trailhead lot on Newfields Road | 42.99706703537067, -70.95560499472924 https://www.trailfinder.info/trails/trail/henderson-swasey-town-forest-trail-network
+- Gilman Park | Exeter | Bell Avenue, Exeter | The park entrance on Bell Avenue
+- Frye Town Forest | Kingston | Frye Road at the end of the pavement, Kingston, from Johnson Road | Where Frye Road turns to dirt | 42.89440607294760, -71.10145668578100 https://www.trailfinder.info/trails/trail/frye-town-forest
+- Londonderry Town Forest | Londonderry | Pillsbury Road at Mammoth Road, south of the Town Common, Londonderry | forest edge by the Town Common
+- North River Preserve | Nottingham | Stage Road, Nottingham | trail entrance on Stage Road
+- Dearborn Forest | Raymond | end of Jama Drive, off Langford Road, Raymond | unpaved parking at the end of Jama Drive
+- Lillian Cassier Memorial Forest | Raymond | 98 Briar Road, Raymond | small lot on Briar Road
+- Seavey Acres | Rye | Pioneer Road, Rye | The small lot off Pioneer Road (approximate pin)
+- Powwow River Woodlands | South Hampton | Jewell Street, South Hampton | The Jewell Street parking area
+- Gage Lands | Windham | Bear Hill Road, Windham | trail entrance on Bear Hill Road
+- Lindsay Flanders Conservation Area | Deerfield | Bicentennial Field, Deerfield center | ball field lot at Bicentennial Field
+- Peg King Park | Deerfield | Ridge Road, Deerfield | parking area on Ridge Road
+
+### places-hillsborough.json
+
+- Great Meadow Stroll | Amherst | Boston Post Road, 200 feet west of New Boston Road, across from Wilkins School, Amherst | Trail entrance on Boston Post Road
+- Bedford Hollow Fairy House Trail | Bedford | 88 North Amherst Road, Bedford (Muller Park) | Muller Park lot
+- Potanipo Rail Trail | Brookline | Ball field, south side of Oak Hill Road at Bohanon Bridge Road, Brookline | Ball field lot on Oak Hill Road
+- Burke Family Wildlife Sanctuary | Deering | Pleasant Pond Road / Old Francestown Road, Deering: from Deering center Route 149 south, right on Pleasant Pond Rd, left on Old Francestown Rd, property on left | roadside pull-off at the sanctuary sign on Old Francestown Rd
+- High Five (Wilson Hill) | Deering | Sky Farm Road, Deering: right side, 0.8 mi from Old County Road (green gate and property sign) | road shoulder at the green gate on Sky Farm Rd
+- Crotched Mountain Town Forest | Francestown | Farrington Road, Francestown, just off Route 136 (Greenfield Road) | trailhead lot on Farrington Rd
+- Crotched Mountain Accessible Trails | Greenfield | Crotched Mountain Road, Greenfield, 1.6 miles from NH-31 | trail parking area on Crotched Mountain Rd | 42.98095,-71.87580 https://www.trailfinder.info/trails/trail/crotched-mountain-accessible-trails
+- Jaquith Rail Trail | Hancock | Jaquith Road, Hancock, just west of the large granite abutment | trailhead lot on Jaquith Rd
+- Senter Falls at the Rice Nature Preserve | Lyndeborough | Lyndeborough Road, Lyndeborough, about 0.4 mi west of Second NH (Francestown) Turnpike, trailhead on right | roadside trailhead on Lyndeborough Rd
+- Lower Purgatory Falls | Lyndeborough | Purgatory Road at the Milford/Lyndeborough line, just past Fitch's Farm | trail parking lot on Purgatory Rd at the town line
+- Wildcat Falls Conservation Area | Merrimack | Currier Road at Hemlock Road, off Baboosic Lake Road, Merrimack | Lot at Currier and Hemlock roads | 42 51'45.38", -71 30'19.57" = 42.86261, -71.50544 (printed on https://www.merrimackoutdoors.org/our-properties/wildcat-falls-conservation-area)
+- Tucker Brook Town Forest | Milford | Savage Road, 1/4 mile south of Whitten Road, Milford | Parking at the power lines on Savage Road
+- Wheeler Trail | Peterborough | Route 101, Peterborough, 0.7 mile east of the Route 101/202 traffic lights | trailhead pull-in on Route 101
+- Hiroshi Loop Trail | Peterborough | Route 137, Peterborough, east side, 2.1 miles north of Route 101 in Dublin, just south of the Harrisville line (across from mailbox 433) | parking in the Hiroshi field
+- Fremont Conservation Land | Peterborough | Old Jaffrey Road near #100, Peterborough, 0.5 mile from Route 202 at Noone Falls | old farm road beside the field on Old Jaffrey Rd
+- Carnival Hill | Wilton | Carnival Hill Recreation Area, Wilton: Park Street uphill from Main Street, two blocks, right at the four way, 0.4 mile, lot on left | Carnival Hill parking lot
+- B&M Trail | Amherst | Walnut Hill Road near Clark Island Road, Amherst | North end of the trail on Walnut Hill Road
+- Benedictine Park | Bedford | Wallace Road, Bedford, across from 340 Wallace Road | Park lot on Wallace Road | 42.947949, -71.530443 (center of the Google map embedded on https://plcnh.org/benedictine-park-trails/)
+- Joppa Hill Farm Loop | Bedford | Joppa Hill Educational Farm, Joppa Hill Road, Bedford | Farm lot, same as the Joppa Hill Educational Farm card | 42.93204, -71.57813 (Google map embedded on https://plcnh.org/joppa-hill-trails/, labeled Joppa Hill Farm)
+- Bedford Heritage Trail | Bedford | Moore's Crossing Road off Daniel Webster Highway, Bedford | Lot on Moore's Crossing Road | 42.93374925156205, -71.45906216087513 (printed on https://www.trailfinder.info/trails/trail/bedford-heritage-trail)
+- Hobart-Fessenden Woods | Brookline | Cider Mill Pond Trailhead, Pepperell Road, Brookline | Cider Mill Pond trailhead lot | 42.72129, -71.65575 (Google map embedded on https://plcnh.org/hobart-fessenden-trails/, labeled Cider Mill Pond Trailhead)
+- Hedgehog Mountain Forest | Deering | Hedgehog Mountain Road, Deering, about 0.5 mi from Old County Road | new parking lot on Hedgehog Mountain Rd
+- Shattuck Pond Town Forest | Francestown | Pleasant Pond Road across from Sleeper Mill Road, Francestown, near the dam | small lot near Pleasant Pond on Pleasant Pond Rd
+- Miller Forest and Dinsmore Brook | Francestown | Old County Road North, Francestown, about 0.5 mile from Pleasant Pond Road, kiosk on the left | small lot at the Miller Forest kiosk on Old County Rd N
+- Lord Town Forest | Francestown | Ferson Road, Francestown, between Route 136 (New Boston Road) and Bible Hill Road | small parking area on Ferson Rd
+- Florence M. Tarr Wildlife Sanctuary | Goffstown | Joppa Hill Road, on the Bedford and Goffstown line | Pull-off on Joppa Hill Road
+- Old Dublin Road Rail Trail | Hancock | 92 Old Dublin Road, Hancock | trailhead at the end of the driveway for #92
+- Boulder Train Loop at the Harris Center | Hancock | Harris Center, Hancock (same lot as the listed Harris Center card) | Harris Center parking lot, same as the live card
+- Robinson Pond Trails | Hudson | 52 Robinson Road, Hudson | Trailhead at 52 Robinson Road
+- Piscataquog Trail | Manchester | West Side Arena, Manchester | West Side Arena access
+- Twin Bridge Park | Merrimack | 487 Daniel Webster Highway, Merrimack | Twin Bridge Park lot
+- Hitchiner Town Forest and Burns Hill | Milford | End of Mullen Road, off Osgood Road, Milford | Lot at the end of Mullen Road
+- Souhegan River Trail at the Milford Fish Hatchery | Milford | Gravel road at the Milford Fish Hatchery land, North River Road, Milford | Parking on the gravel road
+- Mayflower Hill Town Forest | Milford | Shady Lane, about 1,000 feet up on the left, Milford | Main lot on Shady Lane
+- Southwest Park and Lovewell Pond Trails | Nashua | Old Ridge Road, Nashua | Kiosk trail parking on Old Ridge Road
+- Rotary Common Park Labyrinth | Nashua | 315 Main Street, Nashua | Rotary Common Park
+- Tuthill Woodlands Preserve | New Boston | Tucker Mill Road, New Boston, off Route 136 west | small lot in front of the preserve sign on Tucker Mill Rd
+- Skofield Conservation Area | New Boston | Briar Hill Road, New Boston, near the town center | parking area on Briar Hill Rd
+- Mill Pond Conservation Area | New Boston | bottom of Mill Street, New Boston village | parking at the bottom of Mill Street
+- Bailey Pond Conservation Area | New Boston | Bailey Pond Road, New Boston, via Meetinghouse Hill Road and Joe English Road | roadside parking on Bailey Pond Rd
+- Wolven Park Conservation Area | Pelham | Currier Road, Pelham | Entrance on Currier Road (approximate pin)
+- Raymond Memorial Park | Pelham | 35 Keyes Hill Road, Pelham | Park entrance at 35 Keyes Hill Road
+- Evans Flats Trail | Peterborough | end of Evans Road (cul-de-sac), off Elm Street, Peterborough | kiosk at the Evans Rd cul-de-sac
+- Old Railroad Trail | Peterborough | Scott Mitchell Road, Peterborough, just beyond the Town Recycling Center, off Route 202N | rail trail lot on Scott Mitchell Rd
+- Ferrin Pond Nature Preserve | Weare | Mountain Road, Weare, off Perkins Pond Road from Route 149 west; lot on the right where power lines cross | Town of Weare lot at the power lines on Mountain Rd
+- Frye Field | Wilton | Isaac Frye Highway, Wilton, beyond High Mowing School; 1.7 mi up Abbott Hill Road from Route 101 | parking area at Frye Field
+
+### places-grafton.json
+
+- Slim Baker Area | Bristol | 301 New Chester Mountain Road, Bristol | the lodge lot | 43.5779779,-71.7336267 (Slim Baker Lodge) in the directions link on https://newfoundlake.org/hiking
+- Profile Falls | Bristol | Profile Falls Recreation Area, off Route 3A south of downtown Bristol, on the Smith River (Corps of Engineers land, Franklin Falls Dam) | the recreation area lot by the falls
+- Smith Pond Shaker Forest | Enfield | 121 Smith Pond Road, Enfield | Smith Pond Road lot and kiosk
+- Cole Pond Trail | Enfield | Bog Road, 2 miles from Route 4A, Enfield | Trail parking on Bog Road | 43.55498949255637, -72.10788839687870 https://www.trailfinder.info/trails/trail/cole-pond-trail (page metadata)
+- Old Man of the Mountain Profiler Plaza | Franconia | I-93 exit 34B, Franconia Notch State Park, lower lot | the lower (accessible) lot | coordinates in the page's own location data, for the trail, not checked as the lot: 44.165733,-71.678893 on https://www.trailfinder.info/trails/trail/franconia-notch-old-man-plaza-trail
+- Franconia Notch Recreation Path | Franconia | base of the Cannon Mountain Aerial Tramway, I-93 exit 34B, Franconia | the Tramway base lot, exit 34B
+- Franconia Iron Furnace and Interpretive Center | Franconia | Main Street (Route 18) at Route 117, Franconia, by the Sugar Hill bridge, about 0.5 mile from I-93 exit 38 | the interpretive center and picnic area on the Main Street side of the river
+- Hayes Farm Park and the Audrey McCollum Trail | Hanover | 130 Etna Road, Etna, NH (Etna Library lot) | Etna Library parking area
+- Grey Rocks Conservation Area | Hebron | 178 North Shore Road, Hebron, NH 03241 | the lot at 178 North Shore Road | 43.6943455,-71.7920387 in the directions link on https://newfoundlake.org/hiking
+- Hebron Marsh Wildlife Sanctuary | Hebron | North Shore Road, Hebron, south side, about 2.5 miles from Route 3A | the small sanctuary lot on North Shore Road
+- Mascoma River Greenway | Lebanon | Behind City Hall, 51 North Park Street, Lebanon | Lot behind Lebanon City Hall
+- Signal Hill | Lebanon | Stevens Road at Alden Road, Lebanon, NH 03766 | Small lot on Stevens Road at the foot of the lower field
+- Alana Cole Conservation Area | Lebanon | End of East Wilder Road, 0.8 mile off Route 10, Lebanon | Small lot at the end of East Wilder Road
+- The Basin | Lincoln | The Basin pull-off, Franconia Notch Parkway (I-93), Lincoln, between exits 34A and 34B | The Basin parking area, northbound or southbound
+- Kilburn Crags | Littleton | NH Route 18/135, Littleton, about 0.5 mile after the turn west of downtown, on the left | the pull-off at the trail sign
+- The Dells | Littleton | NH Route 18 west of downtown Littleton (north lot), or Dells Road just before the I-93 ramp (south lot) | the Route 18 lot | coordinates in the page's own location data, for the trail, not checked as the lot: 44.312923,-71.795716 on https://www.trailfinder.info/trails/trail/the-dells
+- Littleton Riverwalk | Littleton | Riverglen Lane, Littleton, by the covered bridge | the gravel lot by the covered bridge at Riverglen Lane | coordinates in the page's own location data, for the trail, not checked as the lot: 44.306294,-71.775959 on https://www.trailfinder.info/trails/trail/littleton-riverwalk
+- Trout Pond Forest | Lyme | Hardscrabble Lane, 0.7 mile from Acorn Hill Road, Lyme | Trout Pond lot off Hardscrabble Lane
+- Mountain View Farm and Mason Pond | Orford | Mousley Brook Road, about 1/3 mile from Quinttown Road, Orford (Route 25A east 3.9 miles from Route 10) | Kiosk pull-off on Mousley Brook Road
+- Railroad Park, Woodsville | Woodsville | Railroad Park, Woodsville, near the Haverhill-Bath Covered Bridge | Railroad Park lot (approximate pin)
+- Goose Pond and Little Sugarloaf | Alexandria | West Shore Road, just past the Wellington State Park entrance (1.3 miles from the last turn), across the street from the park | the Elwell trailhead lot
+- Whitten Woods | Ashland | Highland Street, Ashland, about 1 mile from the village, on the right | the Highland Street trailhead lot
+- Cooley-Jericho Community Forest | Easton | end of Trumpet Round Road, Sugar Hill (forest is in Easton) | the lot at the end of Trumpet Round Road
+- Boise Rock | Franconia | Boise Rock pull-off, Franconia Notch Parkway (I-93) northbound, Franconia | the northbound pull-off
+- Lonesome Lake | Franconia | Lafayette Place, Franconia Notch Parkway (I-93) southbound, by the hiker cabin near the campground | Lafayette Place hiker lot, southbound side (approximate pin)
+- Fox Hill Park and Lawrence Forest | Franconia | Dow Avenue, Franconia | the Fox Hill Park entrance and kiosk on Dow Avenue
+- Greensboro Ridge Natural Area | Hanover | End of Velvet Rocks Drive, off Greensboro Road, Hanover | Parking at the end of Velvet Rocks Drive | 43.69790578176797, -72.25517719949403 https://www.trailfinder.info/trails/trail/greensboro-ridge-natural-area-trails
+- Britton Forest and the Black Bear Loop | Hanover | End of Ibey Road, off Three Mile Road, Hanover (Etna) | Parking at the end of Ibey Road
+- South Esker | Hanover | 0.3 mile in through the cemetery from 121 South Main Street, Hanover | Roadside parking just past the cemetery
+- Kendal Riverfront Park and Rinker-Steele Natural Area | Hanover | Kendal Riverfront Park entrance, west side of Route 10 north of the Richmond School, Hanover | Gravel lot at Kendal Riverfront Park
+- Tunis Brook Mill Lot | Hanover | Goose Pond Road, south side, 1.6 miles past the end of the second paved stretch, Hanover | Roadside trailhead with green conservancy sign on Goose Pond Road (approximate pin)
+- Childs Farm Loop at the Trescott Lands | Hanover | Dogford Road trailhead, Hanover (Etna) | Marked trailhead lot and kiosk on Dogford Road (approximate pin)
+- Hanover Conservancy | Hanover | 71 Lyme Road, Hanover, NH 03755 (office) | Office at 71 Lyme Road
+- White Ledges at Mayor-Niles Forest | Hanover | End of Ibey Road, off Three Mile Road, Hanover (Etna) | Small lot at the end of Ibey Road
+- Bedell Bridge State Historic Site | Haverhill | 880 Meadow Lane, Haverhill, NH 03765 (state page); 0.8 mile down Meadow Road from Route 10 | Circular parking area at the end of Meadow Road
+- True's Ledges and Trues Brook Natural Area | Lebanon | Trues Brook Road, Lebanon | Trailhead lot on Trues Brook Road (approximate pin)
+- Two Rivers Conservation Area | Lebanon | Plainfield Road, just north of the I-89 bridge, Lebanon | Trailhead kiosk on Plainfield Road (approximate pin)
+- Chambers Memorial Reserve | Lebanon | Faraway Lane, Lebanon, NH 03766 | Trailhead kiosk on Faraway Lane (approximate pin)
+- Baker's Crossing and the Packard Hill Covered Bridge | Lebanon | Hardy Hill Road near Riverside Drive, Lebanon, NH 03766 | Small lot by the Packard Hill Covered Bridge
+- Pine Hill Trails | Littleton | Pine Hill Road, Littleton, beside Remich Park | the trail start on Pine Hill Road at Remich Park
+- Big Rock Nature Area | Lyme | West side of Market Street, Lyme, 1/8 mile south of the common, at a blue sign near mailboxes | Market Street trailhead (approximate pin)
+- Chaffee Wildlife Sanctuary | Lyme | Route 10, west side, 1.8 miles north of Lyme village | Sanctuary sign on Route 10 | 43.83235018739260, -72.14887300825220 https://www.trailfinder.info/trails/trail/chaffee-wildlife-sanctuary
+- Lower Grant Brook Trail | Lyme | Lyme School, Route 10, just south of the Lyme common | Lyme School lot, east trailhead
+- Clay Brook Trail and Edgell Covered Bridge | Lyme | Route 10, about 3.3 miles north of the Lyme common | Trailhead lot on Route 10
+- Orford Heritage Trail | Orford | Grimes Hill Road, 1 mile from Route 10, Orford | Small lot on Indian Pond Road (gentler side); Grimes Hill Road lot is the other end
+- Fletcher's Cascade | Waterville Valley | Route 49, Waterville Valley, about 1 mile south of the village, east side (ten miles north of I-93 exit 28) | the Sandwich Mountain/Drakes Brook lot | coordinates in the page's own location data, for the trail, not checked as the lot: 43.9294,-71.4923 on https://www.trailfinder.info/trails/trail/fletchers-cascade
+- Corcoran Pond Loop | Waterville Valley | Waterville Valley Ice Arena, Village Road, Waterville Valley | the ice arena lot
+- Haverhill-Bath Covered Bridge | Woodsville | Route 135 over the Ammonoosuc River, Woodsville | The covered bridge on Route 135
+- Bath Covered Bridge | Bath | Route 302/10 at West Bath Road, Bath Village | Bath Village covered bridge
+- Albert Schweitzer Trails at DHMC | Lebanon | 1 Medical Center Drive, Lebanon, NH 03756; trailhead on the Loop Road | Trailhead parking on the left of the Loop Road at DHMC
+- Mill Road Mill Ruins | Lebanon | Mill Road, Lebanon, NH 03766 | Mill Parcel on Mill Road (approximate pin)
+- Lyme Town Forest | Lyme | Orfordville Road, on the left 0.8 mile after turning off Route 10, 1.6 miles north of the Lyme common | Town Forest lot with blue sign, Orfordville Road
+- The Pinnacle, Lyme | Lyme | Highbridge Road, Lyme (2 miles up Pinnacle Road from Route 10, then right) | Parking lot on Highbridge Road
+- Holt's Ledge | Lyme | Dartmouth Skiway lot, Grafton Turnpike, Lyme Center | Dartmouth Skiway parking lot
+
+### places-carroll.json
+
+- Mountain Pond Trail | Chatham | Town Hall Road / Forest Road 17, 3.2 miles past the forest entrance, Chatham | Trailhead on the right | 44.17053,-71.07786 (page metadata, may be the pond) https://www.trailfinder.info/trails/trail/mountain-pond-loop
+- Leita Monroe Lucas Preserve | Conway | Green Hill Road, just south of the Conway/Chatham town line | Trailhead lot
+- Blue Heron and Artemis Trails | Effingham | 236 Huntress Bridge Road, Effingham | Lot with the kiosk
+- Ripley Falls | Hart's Location | Willey Station Road, off Route 302, Hart's Location | Lot at the end of Willey Station Road (Ethan Pond Trail trailhead)
+- Hurricane Point | Madison | East Shore Drive, Silver Lake, Madison | Parking off East Shore Drive
+- Madison Cascades | Madison | Madison Historical Society, Madison | Historical society lot
+- Markus Wildlife Sanctuary | Moultonborough | 183 Lees Mill Road, Moultonborough | Lower lot at the Loon Center, trailhead to its left
+- Alice Bemis Thompson Wildlife Sanctuary | Sandwich | Route 113, 2.9 mi north of the Route 25 junction, left side, Sandwich | Primary lot on Route 113 | 43.83173,-71.38076 (page metadata) https://www.trailfinder.info/trails/trail/alice-bemis-thompson-wildlife-sanctuary
+- Red Hill Pond Trail | Sandwich | North Sandwich Road (Route 113), 0.3 mi from Center Sandwich, right side | Trailhead on the right
+- Red Hill River Conservation Area | Sandwich | Range Road, about 0.3 mi past Great Rock Road, Sandwich | Lot on Range Road | 43.779468,-71.443716 (lot, from the page's own map link) https://lrct.org/property/red-hill-river-conservation-area-sandwich
+- Chocorua Lake: the Grove and the Island | Tamworth | The Grove: Chocorua Lake Road at the Narrows Bridge, Tamworth (Chocorua) | Grove lot, east side of the Narrows Bridge
+- Big Pines Natural Area and Great Hill Tower | Tamworth | Route 113A, 2.8 mi from the four corners in Tamworth village (Hemenway State Forest) | Big Pines trailhead on Route 113A
+- Earle Remick Nature Trail | Tamworth | Route 113, west side, 1 mi south of Tamworth village | Trailhead off Route 113
+- Front Bay Conservation Area | Wolfeboro | Bay Street, Wolfeboro | Lot on Bay Street
+- Bridge Falls Path and Sue Glenn Playground | Wolfeboro | Railroad depot, downtown Wolfeboro (Depot Street) | Depot end, or Foss Field lot
+- Arethusa Falls | Hart's Location | Access road off Route 302, 1/2 mile south of Dry River Campground, Hart's Location | Arethusa Falls trailhead lot | 44.15248,-71.38931 (trailfinder page metadata) https://www.trailfinder.info/trails/trail/crawford-notch-state-park-ripley-and-arethusa-falls
+- Durgin Pond Loop (McNair Conservation Easement) | Madison | East Madison Road at Durgin Pond, Madison | Trail start on East Madison Road
+- Ward Parcel Loop | Madison | Burke Field / Town Offices, Route 113, Madison | Lot behind the Town Offices
+- Jackman Pond Wildlife Area | Tamworth | Jackman Pond Road, 0.7 mi from Route 25, Tamworth | Trailhead sign on the right | 43.83462,-71.33068 (page metadata) https://www.trailfinder.info/trails/trail/jackman-pond-wildlife-area
+- Waterfowl Haven Trail | Tamworth | Route 16, Chocorua, wide shoulder north of the fire station | Parking north of the Fire Station
+- Sewall Woods Conservation Area | Wolfeboro | Clow Road, Wolfeboro | Lot on Clow Road
+- Church Pond Trail | Albany | Passaconaway Campground, Kancamagus Highway (Route 112), 14.2 mi west of Conway | Trailhead past Site 18 | 44.00277,-71.37631 (page metadata) https://www.trailfinder.info/trails/trail/church-pond-trail
+- GMCG Natural Area Trail | Effingham | Green Mountain Road, 0.1 mi south of Route 25, east side, Effingham | Wooden steps, east shoulder
+
+### places-other-counties.json
+
+- Ledges and Iron Mine Trail | Gilford | Belknap Mountain Road, about 100 feet north of the junction with Hoyt Road, Gilford | the six-car lot
+- Piper Mountain | Gilford | Belknap Carriage Road, off Belknap Mountain Road, Gilford (upper lot, about 1.6 miles up) | upper lot on Carriage Road, likely the same lot as the live Belknap Mountain Fire Tower card
+- Kilburn Pond (Pisgah State Park) | Hinsdale | Route 63, 3.5 miles north of Route 119, Hinsdale (east side) | Kilburn trailhead lot on Route 63
+- Kensan Devan Wildlife Sanctuary at Meetinghouse Pond | Marlborough | Meetinghouse Pond Road / Underwood Road, Marlborough | Parking and kiosk by Meetinghouse Pond, as marked on the NH Audubon map
+- The Mooseway (Pondicherry Wildlife Refuge) | Jefferson | Mud Pond trailhead, 543 Bailey Road, Jefferson, NH 03583 | Mud Pond trailhead lot, 543 Bailey Road | 44.38927297779582, -71.51406345017470 (https://www.trailfinder.info/trails/trail/pondicherry-wildlife-refuge-mooseway/1000, page metadata; trail, not the lot)
+- Madbury Nature Trail at Kingman Farm | Madbury | Behind Madbury Town Hall, 13 Town Hall Road, Madbury | Town Hall rear lot and kiosk
+- Mount Rowe Trail | Gilford | Gilford Elementary School, southeast corner of the parking lot, Gilford | kiosk at the southeast corner of the school lot
+- Round Pond in the Belknap Range | Gilford | East Gilford Trail parking (gravel pit), off Wood Road and Bickford Road, Gilford | the gravel pit lot off Wood Road, not the pond
+- Stonedam Island | Meredith | East end of Meredith Bay, Lake Winnipesaukee, across Sally's Gut from Meredith Neck; dock on the northeast shore | the dock on the island's northeast shore
+- Five Mile Island | Meredith | Lake Winnipesaukee, Meredith; landing on the island's southeast side | the southeast landing beach
+- Bear Mountain State Forest | Hinsdale | Route 63 (Chesterfield Road), 3.9 miles north of Hinsdale, just north of the Kilburn Trail lot, west side | trailhead on Route 63 | 42.8410, -72.4858 (Route 63 parking, marked approximate, https://www.monadnockconservancy.org/fileadmin/files/Trail_Maps/WMTC-Map-Aug-102023-1.pdf); trail crosses Route 63 at 42.841667, -72.484457
+- Whittemore Island (Thorndike Pond) | Jaffrey | Launch on the east side of Upper Jaffrey Road, 3 miles south of Route 101, Jaffrey | the launch on Upper Jaffrey Road, not the island | 42.86157989409086, -72.05606707256221 (https://www.trailfinder.info/trails/trail/whittemore-island-trails, page metadata, the island)
+- Bradley Draper Memorial Forest at Gilmore Pond | Jaffrey | Gilmore Pond Road, Jaffrey | the lot shown on the recreation map (approximate pin) | 42.8150633838, -72.0552099681 (https://newenglandforestry.org/explore-our-forests/trail-maps/)
+- Cooper Hill Community Forest | Marlborough | Route 101, Marlborough | the lot shown on the recreation map; coordinates on the page may be the forest center (approximate pin) | 42.912539, -72.163167 (https://newenglandforestry.org/explore-our-forests/trail-maps/)
+- Daniel Upton Forest | Stoddard | Juniper Hill Road, Stoddard, at the Upton Forest sign (farm is 389 Juniper Hill Road) | the Upton Forest sign and parking on Juniper Hill Road (approximate pin) | 43.04672, -72.08966 (https://www.forestsociety.org/property/daniel-upton-forest, directions link; property, maybe not the lot)
+- Cochecho River Conservation Area | Dover | End of Hillside Drive, off Sixth Street, Dover (last parking area on the right) | last lot on Hillside Drive
+- Appel Way Trail | Keene | Wheelock Park, Park Avenue, Keene | Wheelock Park lot by the trail
