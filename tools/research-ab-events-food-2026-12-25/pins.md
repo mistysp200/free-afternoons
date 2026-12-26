@@ -1,0 +1,72 @@
+# Pins to look up
+
+Name | town | address | where to put it
+
+- Skyview Library (Calgary Public Library) | Calgary | Unit 1630, 6004 Country Hills Blvd NE, Calgary, AB T3N 1A8 | main library door, SkyPointe Landing shopping centre
+- Broadmoor Arena | Sherwood Park | 2100 Oak Street (Vic Bidzinski Way), Sherwood Park, AB | main door
+- Moyer Recreation Centre | Josephburg | #4 - 54569 Range Road 215, Josephburg, Strathcona County, AB | main door
+- Strathcona County Family Resource Network | Sherwood Park | 160 Festival Way, Sherwood Park, AB | front door
+- Emerald Hills Regional Park | Sherwood Park | 4501 Emerald Drive, Sherwood Park, AB | Emerald Hills Sports Pavilion
+- Stampede Park and BMO Centre | Calgary | 1912 Flores LaDue Parade SE, Calgary, AB T2G 2W1 | BMO Centre main door
+- WinSport Event Centre | Calgary | 88 Canada Olympic Road SW, Calgary, AB T3B 5R5 | Markin MacPhail Centre main door
+- Central Commons Park (University District) | Calgary | 3956 Perraton Ave NW, Calgary, AB | middle of the park, by the rink
+- Optimist and George Blundun Arenas | Calgary | 5020 26 Avenue SW, Calgary, AB | main door
+- 4th Street Lilac Festival site | Calgary | 4th Street SW from 12th Avenue to Elbow Drive, Calgary, AB | middle of the closed street, about 4 Street and 21 Avenue SW
+- Jubilations Dinner Theatre (Junior shows) | Calgary | 1002 37 Street SW, Calgary, AB T3C 1S1 (Westbrook Mall) | theatre door at Westbrook Mall
+- cSPACE Marda Loop | Calgary | 1721 29 Avenue SW, Calgary, AB T2T 6T7 | main door of the old King Edward School
+- Ponoka Stampede Grounds | Ponoka | 5616 39 Avenue, Ponoka, AB T4J 1R7 | main grandstand
+- Badlands Amphitheatre | Drumheller | 605 17 Street SW, Drumheller, AB T0J 0Y0 | amphitheatre entrance
+- Wainwright Stampede Grounds | Wainwright | 1401 1 Avenue, Wainwright, AB T9W 1L1 | grandstand
+- Sundre Rodeo Grounds | Sundre | 410 2 Avenue NW, Sundre, AB | arena entrance
+- Benalto Fair & Stampede Grounds | Benalto | 38520 Range Road 25A, Benalto, AB T0M 0H0 | rodeo arena
+- JBS Canada Centre | Brooks | 323 1 Street E, Brooks, AB T1R 1B7 | main door
+- Edmonton EXPO Centre | Edmonton | 7515 118 Avenue NW, Edmonton, AB T5B 4M9 | main public entrance off 116 Avenue and 73 Street
+- Sir Winston Churchill Square | Edmonton | 99 to 100 Street between 102 and 102A Avenue NW, Edmonton, AB | middle of the square, in front of City Hall
+- Fringe Theatre Arts Barns | Edmonton | 10330 84 Avenue NW, Edmonton, AB T6E 2G9 | main door
+- Myer Horowitz Theatre | Edmonton | Students' Union Building, 8900 114 Street NW, Edmonton, AB T6G 2J7 | Students' Union Building, west doors
+- Ardrossan Recreation Complex | Ardrossan | 80 First Avenue, Ardrossan, AB T8E 2A2 | main door
+- Glen Allan Recreation Complex | Sherwood Park | 199 Georgian Way, Sherwood Park, AB T8A 2W9 | main door
+- Rapid Fire Exchange | Edmonton | 10437 83 Ave NW, Edmonton, AB | main door
+- Maclab Centre for the Performing Arts | Leduc | 4308 50 St, Leduc, AB T9E 6K8 | main door
+- Horizon Stage | Spruce Grove | 1001 Calahoo Road, Spruce Grove, AB | main door
+- Arden Theatre | St. Albert | 5 St. Anne Street, St. Albert, AB | main door
+- Shell Theatre | Fort Saskatchewan | 8700 84 Street, Fort Saskatchewan, AB T8L 4P5 | main door
+- Jubilations Junior | Edmonton | 2061, 8882 170 Street NW, Edmonton, AB T5T 3J7 | West Edmonton Mall, Phase 1, level 2
+- Family Connection Centre (Canmore) | Canmore | 600A 9 Street, Canmore, AB T1W 3L9 | main door
+- Cochrane Family Resource Network | Cochrane | 127 First Avenue W, Cochrane, AB | main door
+- Okotoks Art Gallery and Museum | Okotoks | 53 North Railway Street, Okotoks, AB | gallery main door (the museum is next door at 49)
+- Millarville Racetrack | Millarville | 306097 192 St W, Millarville, AB T0L 1K0 | main gate / grounds
+- Bert Church LIVE Theatre | Airdrie | 1000 East Lake Boulevard NE, Airdrie, AB T4A 2A1 | main door
+- George Lane Memorial Park | High River | 343 Macleod Trail SW, High River, AB T1V 1B5 | playground / gazebo
+- Festival Place | Sherwood Park | 100 Festival Way, Sherwood Park, AB T8A 5T2 | main door
+- Dow Centennial Centre | Fort Saskatchewan | 8700 84 Street, Fort Saskatchewan, AB T8L 4P5 | main door
+- Millet Agriplex | Millet | 5400 45 Avenue, Millet, AB | arena main door
+- SVF Sports Centre | Legal | 4720 51 Avenue, Legal, AB T0G 1L0 | arena main door
+- Vegreville Pysanka Festival grounds | Vegreville | 4737 45 Avenue, Vegreville, AB T9C 1S1 | festival grounds main entrance
+
+## Food
+
+- Cherry Lane Cafe | Edberg | 19312 Township Road 440, Camrose County, AB | About 5 miles from Edberg by township road math; check the pin. Reservations recommended, and the site asks people to call before the drive. Evenings are the saloon side, so lunch and brunch are the family times.
+- Country Kitchen Restaurant | Holden | 4907 50 Street, Holden, AB
+- Long Branch Trading Company | Irma | 50 Street, Irma, AB
+- Stop Spot Drive-In | Killam | 4805 51 Avenue, Killam, AB
+- LRT Cafe & Go'fer Ice Cream | Forestburg | 4706 43 Avenue, Forestburg, AB
+- Speargrass Golf Course Restaurant | Carseland | 82 Speargrass Blvd, Carseland, AB
+- Horseshoe Canyon Campground Ice Cream Shop | Drumheller | Highway 9, 17 km west of Drumheller, AB | No page says outright that people who aren't camping can stop in, and no hours are printed. One call or email settles it.
+- Mae's Kitchen | Mirror | 5303 50 Avenue, Mirror, AB
+- Eggs & Co. | Sedgewick | 4814 47 Street, Sedgewick, AB
+- MidTown Pizza & Cafe | Lougheed | 5007 51 Avenue, Lougheed, AB
+- Little Apple Café and Bakery | Longview | 140 Morrison Rd, Longview, AB
+- The Old Bank Cafe | Millet | 5002 50 Avenue, Millet, AB
+- Snowshoe Café at Moraine Lake Lodge | Lake Louise | Moraine Lake Lodge, Moraine Lake, Lake Louise, AB
+- Granary Road Cafe & Rooster's Ice Cream Parlour | Priddis | 226066 112 Street West, Foothills County, AB
+- Seba Beach Mini Golf & Ice Cream | Seba Beach | 145 4 St S, Seba Beach, AB
+- Aama Nepalese Cuisine | Cochrane | 100 Horse Creek Rd, Unit 2106, Cochrane, AB | On the northwest edge of town, close to 6 miles from the wolfdogs, so check it on the pin.
+- Jimmy's Grill at Sundre Golf Club | Sundre | 5154 Highway 27, Sundre, AB | Golf season months are not printed; May to September is an assumption. About 5 miles from Saskaberry and 6.5 from Bergen, worked out from the address, so check Bergen on the pin.
+- Two B's Flowers and Bistro | Warburg | 5028 52 Street, Warburg, AB
+- Warburg Corner Restaurant | Warburg | 5007 50 St, Warburg, AB
+- Silver Sands Golf Resort Clubhouse | Silver Sands | Silver Sands Golf and RV Resort, Box 60, Fallis, AB
+- Restaurant Nineteen at Pine Hills Golf Club | Rocky Mountain House | 75074 Township Road 39-5, Rocky Mountain House, AB
+- Boulton Creek Trading Post | Kananaskis | Boulton Creek Campground, Kananaskis Lakes Trail, Peter Lougheed Provincial Park, AB
+- Breton Family Dining | Breton | 4907 50 Ave, Breton, AB
+- Farmhouse Grind | Breton | 5024 50 Avenue, Breton, AB
