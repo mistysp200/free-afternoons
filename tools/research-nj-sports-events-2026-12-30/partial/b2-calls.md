@@ -1,0 +1,27 @@
+# b2 judgment calls
+- Sussex-Wantage Little League: the site gives ages 4 to 15 in one place and 4 to 16 in another; used 4 to 15.
+- Skylands Soccer: two different times are given for the age 3 group, so none is on the card. The live Frankford Township Sports card also mentions this club.
+- Wallkill Valley Recreation Soccer: news says sign-up is open but the public list is empty.
+- High Point Youth Softball: active for spring 2027 travel tryouts, but its recreation dates are from 2023, and the card says so. No ages for Rookies.
+- Hopatcong Youth Wrestling: newest dated text is November 2025; ages come from the borough's sports chart.
+- Hopatcong Hawks Soccer: undated price page; newest news is March 2025.
+- Newton United Soccer: price and dates are fall 2026.
+- Hackettstown Soccer Club: players need the club's approval, which the card says.
+- Jr. Lions Lacrosse: February 15 is the name-on-jersey date, not a closing date.
+- Jr. Lions, Hunterdon Lions Track, Warren Youth Basketball, Metuchen Grapplers: pinned at the school by name; no street address was on their pages.
+- Hunterdon Lions Track: the page says "the high school"; read as North Hunterdon.
+- Central Jersey Flag: spring sign-up "opens in January", entered as January 1. No youngest age or price.
+- Ridge Youth Softball: softball only. The page never says "girls" outright but speaks of daughters. Pinned at the club office.
+- Warren Youth Basketball: the home page says Warren and Watchung only, the program page adds Green Brook; used the program page.
+- Aberdeen Matawan Youth Athletic Association: no season months are given; months left as all year for softball plus basketball.
+- Hoboken United Juniors: the club is mostly travel teams; carded only for its grade 1 and 2 group.
+- Piscataway Soccer: spring opening is "in January", entered as January 15 after last year's mid January. Winter closes January 3, so that line lapses fast.
+- Edison Jets, Watchung Hills Pop Warner, Metuchen Football and Cheer: 2026 prices, labelled as 2026.
+- Metuchen Soccer and Sayreville Soccer: newest prices or text are from 2026 and spring 2025.
+- Edison Boys Baseball: the early price ends December 31, 2026, so that line lapses within a day.
+- Clifton Stallions: January 11 to 31 is the club's late sign-up window.
+- Franklin Township Soccer: April 2 is the late-fee date.
+- SBU Jr. Pioneers: grades come from a camp notice.
+- Edison United: dates repeat each year and carry no year.
+- Edison Midtown Softball: restrooms may be open on game days only.
+- West Milford Little League: the web address is the club's page on its sign-up service. Swap in its own address if it has one.

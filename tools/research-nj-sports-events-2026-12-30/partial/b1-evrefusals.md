@@ -1,0 +1,3 @@
+- www.metuchenlibrary.org | Dec 30, "Rate limit exceeded. Please retry later." on the second page in the browser. Stopped there. The first page (event calendar) opened fine and showed December only.
+- hpplnj.org/events | forwards to hpplnj.events.mylibrary.digital, a host already on the refused list (client error). Not opened again.
+- sclsnj.libnet.info/eeventcaldata | the data address behind the calendar gave a client error to WebFetch. Tried once. The normal calendar pages work in the browser.

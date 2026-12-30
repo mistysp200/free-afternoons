@@ -1,0 +1,10 @@
+- South Mountain and West Essex YMCA: another helper (ua) already has cards, so mine were dropped. Worth adding to theirs: South Mountain Friday Night Hoops, ages 7.5-13, 7-9:30pm January 8 and 22, February 5 and 19 at St. Joseph's Gym, $20 for members; West Essex swim team, 30-minute private swim lessons at any age, Preschool Family Swim January 9, 3:45-5:30pm.
+- Montclair, Fanwood-Scotch Plains and Rahway Ys: ua has cards, so mine were dropped too. Worth adding if theirs lack it: Montclair group swim lessons from 6 months, inclusion class for ages 6 and up with disabilities, winter session 2 January 4 to February 28 (https://www.montclairymca.org/group-swim-lessons/); Fanwood-Scotch Plains winter session starts January 4 with sign-up open now, swim lessons now sold by the session, swim team, middle school girls' volleyball (https://www.fspymca.org/); Rahway 25-yard, six-lane indoor pool.
+- East Orange YMCA: ua had none when I finished, so mine stays.
+- New Jersey Fencing Alliance and Community First Soccer look like private businesses. Kept for real class times and seasons; Community First is about $600 a season.
+- Devils Youth and Dare Devils share Codey Arena with its live card. Separate groups, separate cards.
+- First Tee, Mudturtles, Dare Devils, SOM Baseball, New Providence PAL: some months are inferred from the sport, said in each _note.
+- Linden Pop Warner is run with the city, which has a live umbrella card. Own card because that card says nothing of football.
+- Union County swimming lessons are for families who meet income rules. Said plainly as a heads-up.
+- North Newark Little League early codes end December 31; those lines lapse January 1.
+- Summit Lacrosse: the K and grade 1 closing day was cut off, so the end of March is used.

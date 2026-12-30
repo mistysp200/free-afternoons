@@ -1,0 +1,5 @@
+- Warren Hills Youth Baseball: built from the league's own 2026 flyer on the township school district's site, because whyba.net would not load. Pin is the town only.
+- The Artsy Palette: a studio with prices and hours but no fixed class timetable. Drop it if the owner wants posted class times only.
+- Njswim Sparta: one branch of a New Jersey chain; kept because it has its own pool, ages, hours and prices.
+- Skylands hockey and Mountain Creek ski programs: tags on the live cards, since the rink and the resort run them.
+- Strand Studios and Golden Rule Karate are businesses, kept for posted ages, times and prices.
