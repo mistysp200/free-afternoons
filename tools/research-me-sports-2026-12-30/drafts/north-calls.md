@@ -1,0 +1,8 @@
+- All-Star Gymnastics: two cards, Presque Isle and Houlton, because each building has its own classes and squads. Exact class times sit behind a free account.
+- All-Star: a local business, not a chain; the only gymnastics gym found in Aroostook with its own site.
+- Gracie Fighter Caribou: a business, but with a kids' page, times, price and scholarships. Kids are put in holds and chokes, so the card has a heads-up.
+- Friends of Community Fitness, Guilford: carded for the free homeschool open gym and memberships for ages 17 and under. Days for the homeschool gym are only on a picture, so the card says to call.
+- Aroostook Huskies: carded from USA Football's page about the club, since the club's own site won't load.
+- Boreal Theater: no 2027 camp date yet; the card says when things ran in 2025 and 2026.
+- Center Theatre: second Dover summer camp left off because its dates can't be right.
+- Wintergreen: the center calls the 2027 sessions tentative, so the line says planned.

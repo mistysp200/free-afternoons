@@ -1,0 +1,5 @@
+- dailybulldog.com | 2026-12-30 | robots_disallowed on /events/month/
+- outrightla.org | 2026-12-30 | bot check ("Verifying that you are not a robot")
+- greeneyouthathletics.com | 2026-12-30 | robots_disallowed on /about
+- mainelegendsfc.org | 2026-12-30 | robots_disallowed
+- thebirdofthecircus.com | 2026-12-30 | robots_disallowed

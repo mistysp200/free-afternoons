@@ -1,0 +1,6 @@
+- Acadian Youth Sports: football page says grades 3 to 8, home page says grade 2; used 3. The April 11 draft date on its FAQ falls on a Saturday in 2026, so it's last year's and left out.
+- Saint John Valley Mustangs: newest season posted is 2025; undated since, so written as a yearly pattern.
+- Cobra Rec (Solon): a town program, but Solon wasn't on the town list. Full schedule is fall 2025; basketball and baseball pages say TBD.
+- Eastern Maine Basketball League: based in Penobscot County, carded because Washington, Hancock and Waldo teams play in it. Kids join by town team, and the card says so.
+- Oxford Hills Athletic Boosters: basketball facts come from the school district's notice for 2025-26; its 2020 list of six sports left out.
+- Norway Recreation tag: the live card misses 2027 Cal Ripken, softball and tee ball sign-up, open now.

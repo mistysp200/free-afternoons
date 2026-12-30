@@ -1,0 +1,15 @@
+- Camp Mummichog and Salt Bay Farm are the same land: kept the camp as its own card because it has its own sign-up lottery.
+- Midcoast Youth Center got its own card though it shares an address with the live Bath Skatepark card.
+- Hearty Roots: its therapy program is left off; the newest dated day program on its page is February 2024, but the rest of the site reads as current.
+- Seacoast Youth and Community Orchestras: mixed ages on purpose; kept because school-age players are the core and rehearsals are in a school right after class.
+- Small Point Summer School and Lincoln Academy camps show 2026 dates only; both cards say so.
+- Herring Gut: no camp dates on its site; posted by age group only.
+- Trekkers: no list of schools or towns served, so the tip says to call.
+- Waterman's: filed by its after-school programs; the preschool is mentioned but isn't the card.
+- Midcoast Conservancy: second card beside the live Hidden Valley trail card, because the programs have their own dates and sign-ups. Easy to fold back into a tag.
+- CREA Camp: the page misprints its first week as July 28; the card says June 28.
+- Brightfield Summer Camps: the school's camps and the land trust's nature camp share one card. Sign-up month only, no 2027 day, and the card gives none.
+- C.A.S.T. at Lincoln Theater: session dates have no year on the page; read as 2027.
+- Creative Nature Club: no year on the page, but its weekdays fit 2026.
+- Maine Media Summer Academy: residential and pricey-looking, kept for its Maine-only scholarship. Weakest fit; drop it if it feels off.
+- "Nature Explorers" is the camp group's own name, so the word check on it can be ignored.

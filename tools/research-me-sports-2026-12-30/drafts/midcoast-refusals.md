@@ -1,0 +1,2 @@
+- secure.lglforms.com | 2026-12-30 | robots disallowed (Lincoln Theater's C.A.S.T. sign-up forms)
+- www.camdenrockland.com is on the refused list; one request to it was sent by mistake at 19:01 UTC on Dec 30 and the fetch service turned it away at its own hourly limit, so nothing was read.

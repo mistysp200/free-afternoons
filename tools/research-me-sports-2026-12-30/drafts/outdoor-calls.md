@@ -1,0 +1,10 @@
+- Come Boating! (Belfast): its youth team is suspended, so the card is for all-ages rowing open from 10. Drop it if you want kids-only programs.
+- Adaptive Outdoor Education Center (Brunswick): Cumberland town, added because it serves Sagadahoc and Androscoggin families and runs dated January sessions.
+- Quarry Road Ski Club (Waterville): a Kennebec club kept as its own card beside Quarry Road Trails because it runs the lessons and draws Somerset kids. The live trails card's tip repeats its Youth Nordic price and days; they match.
+- Island Sail (Vinalhaven): newest posted season is 2025. Prices are labeled 2025.
+- Deer Isle Yacht Club: undated page, no price.
+- Boothbay Harbor Yacht Club: the free weeks for second graders come from the 2026 page; 2027 sign-up not open, no date given.
+- Rangeley Alpine Ski Club: the page writes "ages 8*-18" with no footnote; given as 8-18.
+- Black Mountain, Saddleback and Chisholm dates have no year on the page; weekday matches fix them to 2027.
+- Mt. Abram, Titcomb, Black Mountain and Camden Snow Bowl hadn't opened when checked, so January starts could slide.
+- Greenland Point 4-H Camp: I wrote one, then dropped it because clubs and downeast both have it. Make sure only one goes live. Sign-up opens January 11, 2027 at 9 am.

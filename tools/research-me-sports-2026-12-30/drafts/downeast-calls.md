@@ -1,0 +1,17 @@
+# downeast: judgment calls
+- Libitzki School of Dance: the Milbridge classes sit on the Ellsworth card, since no Milbridge class list or address is posted.
+- Neighborhood House: "End of Main Street" is the only address it gives, so the card is a rough pin until it's placed by hand. After-school prices are labeled 2025/26, "unchanged".
+- Kneisel Hall: two short sessions a year, but dated for 2027, priced and open to any Maine student, so it gets a card. Its festival for young professionals was left out.
+- New Surry Theatre and Schoodic Arts: cards rest on summer 2026 camps; no 2027 dates yet. Schoodic's camp pages don't name the building.
+- ArtWaves: thin, one camp at a time. Kept because it's the island's only community art and movement center.
+- Boys & Girls Clubs at Sipayik and Indian Township: hours aren't posted. Both are run by the Border Towns group for the tribal communities. "Free" is the group FAQ, which says there is no membership fee.
+- WHRLigig playgroup: the parents' page shows it weekly, while WHRL's January calendar doesn't list it. One call to WHRL settles it.
+- OWLette camp: heading says June 21 to 24, 2027, one line below still says 2026. The days of the week fit 2027.
+- Acadia Brazilian Jiu-Jitsu: for-profit, allowed because ages, times, prices and address are all posted.
+- Shaw Institute: one-off labs, but a standing 2027 homeschool series, so it has a card.
+- Neighborhood House fees: two copies of its after-school page differ. Used the one headed 2026/2027 ($15 a day, $500 cap); the other says $350 a half year.
+- Castine Golf Club: a member club, but it posts non-member prices for kids' clinics. Undated pages.
+- Taunton Bay camp: two short sessions a summer, both full in 2026; free for Sullivan kids.
+- Camp Beech Cliff tag: resident prices per its 2027 specialty page; 2027 traditional rates were not up. It is live with no xc.
+- Boys & Girls Club hours: the group's FAQ gives 2 to 5 pm on school days and 10 to 4 in summer, but that is written for Presque Isle, so it was left off the two Washington County cards.
+- Woodland Parks & Recreation: a town department, but it was on nobody's list and Washington County is the thinnest.
