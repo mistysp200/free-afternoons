@@ -1,0 +1,10 @@
+- Jersey City Soccer Association: rec league card, its travel side left off. Spring 2027 dates are the club's own "expected" dates.
+- Hoboken Little League: newest season on its site is spring 2026; the card gives last year's sign-up window as last year's.
+- Boys & Girls Clubs of Hudson County: two cards, one per clubhouse building. Grades and hours come from the shared after-school page.
+- Hudson County 4-H: pinned at the main library, where one club meets; no county office address was read. Month-only application openings are entered as the 1st.
+- The Kennedy Dancers: the 2026-27 schedule and prices are pictures. Class days could be added by someone who looks at them.
+- Team Wilderness: two of its pages give different days for the after-school club, so the card gives none.
+- Kids' ages for Hoboken Boys & Girls Club teens are left off; the teen page was not read.
+- Skyline Arts: only 2026 dates and one 2026 price could be read, so the card says 2026 each time. Its own site is mostly pictures.
+- Evidence quotes come through the page reader. Two (Hoboken Clubhouse address, Team Walker grades) were pieced together from its table or list, so they may not match the page word for word.
+- Guessed web addresses were tried for about ten groups; the ones that didn't answer are in the held file, not counted as refusals.

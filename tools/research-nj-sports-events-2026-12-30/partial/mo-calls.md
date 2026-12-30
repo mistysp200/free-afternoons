@@ -1,0 +1,9 @@
+- Middletown is spelled plainly, as on the live Monmouth Museum card. Leonardo, Port Monmouth, Lincroft and Belford programs go under it.
+- Monmouth County 4-H: most clubs meet in Freehold, outside the area. Kept because the county's list puts the Kindness Club in Middletown.
+- New Jersey Sea Grant Consortium: town set to Highlands, like the live Sandy Hook card. Camp dates and prices are 2026's and say so.
+- Atlantic Highlands Sailing: its fees page still shows 2021, so no price or session dates are printed.
+- Middletown Griffins Lacrosse and MYAA Basketball: months are inferred from their sign-up pages.
+- Goldfish Swim School Middletown: a chain, but five others are already live and it is the only indoor pool found in these towns.
+- Poricy Park tag: "every summer" rests on the 2026 page only.
+- Live card Bayshore Lancers: the stored copy of its site shows Keyport High School's football field in the footer, while the live card pins St. John Vianney in Holmdel. No fix written, since the copy has no date.
+- Hazlet United Soccer: the township says spring 2027 sign-up is open, but the club fee sheet calls recreation "fall only". The card says both and tells parents to ask.

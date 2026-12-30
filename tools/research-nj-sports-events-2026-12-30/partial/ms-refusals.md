@@ -1,0 +1,1 @@
+None. No site refused. Client errors (not refusals): edisonmidtownsoftball.com, ridgeyouthsports.com, sbujrpioneers.org, franklinsoccer.com, centraljerseyflag.com. The helpers' shared fetch limit ran out three times.
