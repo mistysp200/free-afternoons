@@ -1,1 +1,0 @@
-None. Not refusals: nnjbsa.org, creationimagination.com, eimdanceschool.dance and kearnythistle.com, robots file could not be read (2026-12-30); hazlettwp.org/521, jcartschool.com and leagues.bluesombrero.com/bayonnell, page error. The fetch service's own hourly limit was reached twice.

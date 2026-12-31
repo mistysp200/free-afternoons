@@ -1,9 +1,0 @@
-- Sparta Youth Lacrosse: the club's sign-up dates carry no year (opens November 1, closes January 15). Taken as every year, so January 15, 2027.
-- Vernon Township Little League: no ages on the home page, so the card says "school-age kids".
-- Kittatinny Little League and Stillwater Fredon Wrestling: facts come from Stillwater Township's page, which is also the web address on the card, so the lint warns that it matches the Stillwater Recreation card. Swap in the leagues' own sites if they open on a PC.
-- Hopatcong Warriors: grades and sign-up months come from the borough's rec sports chart, already a source on the live Hopatcong card.
-- Baseball cards for Vernon, Hawthorne, Clifton and Kittatinny use April to June as the usual spring season; the pages don't print playing months.
-- Furlyn Farm: a business, kept because Kids Saturdays has ages, schedule, price and a fixed address.
-- Clifton Seahawks: serves competitive swimmers but takes ages 6 and up with a junior group, so not treated as an elite team.
-- Newton Roller Hockey: price and dates are spring 2026. 2027 is not posted yet; last year's sign-up opened February 9.
-- Ringwood Hawks ice hockey: run by Ringwood Recreation, so a tag on that card, not its own card.

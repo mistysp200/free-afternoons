@@ -1,8 +1,0 @@
-- Delaware Township Athletic Association: Delaware Township (Hunterdon) isn't on the town list, and "Delaware" there is the Warren one, so it's filed under Stockton. Its baseball prices sit on an older, undated page; the soccer dates are for spring 2027.
-- Hunterdon Hoops and Central Jersey Volleyball Academy also run travel teams. The cards cover only their open beginner programs.
-- Greater Flemington Soccer Club: only fall 2026 is posted, so the card shows fall. "$20 off for each session passed" is read as a late sign-up reduction.
-- Mane Stream: Paddock Pals details are fall 2026. Its camp page is from 2017, so no camp is mentioned.
-- Easton Phillipsburg YMCA is in Easton, PA, but serves Phillipsburg by name.
-- Flemington Raritan Youth Basketball and North Hunterdon Junior Lions: months are inferred from the sport's season, since neither posts dates.
-- Belvidere Barracudas: swimmers must join the town pool, whose own site refuses readers, so the pool fee is left out and no street address is given.
-- Deer Path YMCA: another helper made the card. Facts it could add: 25-meter six-lane pool, home of the Hunterdon County Swim Team (2026-27 tryouts were July and August), membership $40 a month for one child to 12, $61 teen, free swim evaluations.

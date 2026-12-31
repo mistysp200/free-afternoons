@@ -1,7 +1,0 @@
-- Monmouth County Park System: one card for the Thompson Park classes, plus tags on Tatum Park (dance) and Huber Woods (nature) instead of three more cards.
-- Holmdel Swim Club card carries the town's swim team, lessons and day camp together, since Holmdel recreation has no live card. All its prices and dates are 2026 and say so.
-- Operation Optimist: a sailing school's kids' program, kept because it posts ages, 2027 weeks, price and aid.
-- St. Columcille: town pin only. The club it meets at is named, but the page has no street address.
-- Holmdel Theatre Company: summer show dates carry no year. Kept as a plain "early August".
-- Kelly's Dance Loft and Lincroft Music are small businesses; both post ages, class times and prices.
-- Axelrod Academy: part of a larger arts center; the only class address it gives is Bell Works, Holmdel.
