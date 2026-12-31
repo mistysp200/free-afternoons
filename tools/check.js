@@ -222,6 +222,9 @@ try { const r = require("./from-tests.js").run(); r.bad ? fail(`starting locatio
 catch (e) { fail("starting-location tests: " + e.message); }
 /* public holidays, each region's own (tools/holiday-tests.js) */
 { const r = await HOL; r.code ? fail("holidays: " + (r.err || r.out)) : ok(r.out); }
+/* season against hours (tools/season-check.js): a reminder of new disagreements; a backwards day range ("5-0") reads as Closed every day, so that one fails */
+try { const S = require("./season-check.js").run(); S.bad.length ? fail("hours with a backwards day range (write 0,5-6, not 5-0): " + S.bad.join("; ")) : S.open.length ? console.log("! season and hours disagree on " + S.open.length + " cards, to look at: node tools/season-check.js --list, then --accept once each is fixed or fine") : ok("season and hours agree"); }
+catch (e) { fail("season check: " + e.message); }
 /* the parking hint reads the same on the cards and the place pages, and stands only where nothing official is known */
 /* machine hours (h) must be written the way hoursOn reads them ("1-5 9-17;6 9-12,13-16", "* 9-dusk"): anything else shows as closed or as NaN */
 { const R = /^(\*|[0-6](-[0-6])?(,[0-6](-[0-6])?)*)( (dawn|\d+(\.\d+)?)-(dusk|\d+(\.\d+)?)(,\d+(\.\d+)?-(dusk|\d+(\.\d+)?))*)?$/, bad = [];

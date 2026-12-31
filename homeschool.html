@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yzRtdybP1X7r3d9bVB03HfxVjuW+SjwLeAxnGyWqJUA=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zyUg6+V29DKzmit8cD440j57JHN0qUybE+wlZmReI98=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="0a8183a3f0"><meta name="fa-more" content="places-more.js?v=c0c0937ef9"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="88d104b97fd3">
+<meta name="fa-data" content="0a8183a3f0"><meta name="fa-more" content="places-more.js?v=c0c0937ef9"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="47880051d76e">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -30,9 +30,9 @@
 <link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=b6045dbacb" as="script">
+<link rel="preload" href="places-list.js?v=dd9449f28e" as="script">
 <link rel="preload" href="eats.js?v=52fdab2379" as="script">
-<link rel="preload" href="events.js?v=30642efe54" as="script">
+<link rel="preload" href="events.js?v=ec4256f65c" as="script">
 <link rel="preload" href="towns.js?v=2f80e31f53" as="script">
 <link rel="preload" href="homeschool.js?v=728cb8846b" as="script">
 <link rel="preload" href="reading.js?v=2e6def86ce" as="script">
@@ -1726,9 +1726,9 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=b6045dbacb"></script>
+<script src="places-list.js?v=dd9449f28e"></script>
 <script src="eats.js?v=52fdab2379"></script>
-<script src="events.js?v=30642efe54"></script>
+<script src="events.js?v=ec4256f65c"></script>
 <script src="towns.js?v=2f80e31f53"></script>
 <script src="homeschool.js?v=728cb8846b"></script>
 <script src="reading.js?v=2e6def86ce"></script>
@@ -2146,7 +2146,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   /* a term as the token an index holds: its group, or its words run together */
   const term=t=>{const w=fold(t).split(" ").map(stem),g=PH.get(w.join(" "));return g!=null?FACT[g]||"~"+g:stem(w.join(""))};
   [["free","#free"],["indoor","#in"],["outdoor","#out"],["dog","#dog"],["playground","#pg"],["town rec","#rec"]].forEach(([w,f])=>FACT[PH.get(w)]=f);
-  const PGG=PH.get("playground");
+  const PGG=PH.get("playground"),BWL=PH.get("bowling");
   const keyOf=w=>{const g=PH.get(w);return g!=null?"~"+g:w};
   for(const k in ALSO)ALSOT[keyOf(stem(k))]=ALSO[k].split("|").map(term);
   /* the tokens of one field: each word, each pair of words run together, and the group of any SYN term (up to 3 words) */
@@ -2163,7 +2163,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,...(p.sp||[]).map(x=>x[1]),p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0]),...(p.cm||[]).map(c=>c[0]+" summer camp day camp"),...(p.cr||[]).map(c=>cropWords(c[0]))].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
   const eventF=(e,TOP)=>[e.n+" "+e.at,e.p?e.p.t:"",[e.ed,e.ct].filter(Boolean).join(" "),e.p?KIND[e.p.ty]||"":"",e.p?labels(e.p,TOP):"",e.p?facts(e.p):[]];
   const W=[4,3,2,2,1],IX=new WeakMap(),VX=new WeakMap();
-  const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&v[0].has("~"+PGG))v[0].add("#pg");if(v[2].has("#rec"))v[0].add("#rec");v.nm=fold(a[0]);IX.set(x,v)}return v};
+  const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&((REGION==="me"||REGION==="nh")&&x.ty==="play"||v[0].has("~"+PGG)))v[0].add("#pg");if(x.ty==="rec"&&/\b(ten-pin|tenpin|candlepin|bowling (alley|lanes|center)|lanes of)\b/i.test(x.ed||""))v[0].add("~"+BWL);if(v[2].has("#rec"))v[0].add("#rec");v.nm=fold(a[0]);IX.set(x,v)}return v};
   function vocab(list,f){let v=VX.get(list);if(!v){const all=new Set(),one=new Set();
       for(const x of list)for(const S of index(x,f))for(const t of S)if(t[0]!=="~"){all.add(t);if(!/\d/.test(t))one.add(t)}
       v={all,one:[...one],snd:new Map()};for(const t of v.one){const k=sound(t);if(k.length>=2){if(!v.snd.has(k))v.snd.set(k,[]);v.snd.get(k).push(t)}}VX.set(list,v)}
@@ -2245,12 +2245,12 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
      place (open six months a year or fewer) in its months, 0 = neither. Year-round places never get it. */
   const inR=(spec,mon)=>{const[a,b]=String(spec).split("-").map(Number);return isNaN(b)?mon===a:a<=b?mon>=a&&mon<=b:mon>=a||mon<=b};
   const span=spec=>{const[a,b]=String(spec).split("-").map(Number);return isNaN(b)?1:(b-a+12)%12+1};
-  function season(p,mon){if(!mon)return 0;if((p.cr||[]).some(x=>inR(x[1],mon)))return 2;return p.m&&p.m!=="all"&&span(p.m)<=6&&inR(p.m,mon)?1:0}
-  /* the crops usually ready that month */
-  const ripe=(p,mon)=>(p.cr||[]).filter(x=>mon&&inR(x[1],mon)).map(x=>x[0]);
+  function season(p,mon,xm){if(!mon)return 0;if(ripe(p,mon,xm).length)return 2;return p.m&&p.m!=="all"&&span(p.m)<=6&&inR(p.m,mon)?1:0}
+  /* the crops usually ready that month; xm = the day is December 25 to 31, when Christmas trees are done */
+  const ripe=(p,mon,xm)=>(p.cr||[]).filter(x=>mon&&inR(x[1],mon)&&!(xm&&/christmas tree/i.test(x[0]))).map(x=>x[0]);
   /* Seasonal boost: a crop ready +6, a short-season place in season +4, a dated event there in the next two weeks (c.ev) +4.
      Like every bonus it counts for at most a fifth of the drive and 10 minutes (score), so distance still leads. */
-  function bonus(p,c){let b=0;const sz=season(p,c.mon);b+=sz===2?6:sz?4:0;if(c.ev)b+=4;if(c.want&&!c.me)b+=6;if(c.trip)b+=6;if((p.fl||[]).includes("hsprog"))b+=4;if(p.kc===0&&p.ac===0)b+=3;else if(p.kc!=null&&p.kc<=5)b+=1;
+  function bonus(p,c){let b=0;const sz=season(p,c.mon,c.xm);b+=sz===2?6:sz?4:0;if(c.ev)b+=4;if(c.want&&!c.me)b+=6;if(c.trip)b+=6;if((p.fl||[]).includes("hsprog"))b+=4;if(p.kc===0&&p.ac===0)b+=3;else if(p.kc!=null&&p.kc<=5)b+=1;
     if(c.wet!=null){if(c.wet>=60&&p.s==="in")b+=4;else if(c.wet<25&&c.warm>=45&&p.s!=="in")b+=3}
     if(c.topics&&c.topics.length)b+=2*(p.tp||[]).filter(t=>c.topics.includes(t)).length;if(p.hsp||p.tip)b+=1;return b}
   /* no rain penalty: families still go out in the rain, and the indoor filter is there for those who don't (rain only adds the small indoor bonus above) */
@@ -2570,10 +2570,11 @@ const SRCH_PEN={open:0,any:0,likely:15,check:20,closed:30,season:60,sched:0};
 /* the month of the chosen day (this month on Any day), and the places with a dated event (e.d) in the two weeks from it:
    one-off and short-run events, not weekly or monthly series, which run all year */
 const chosenMon=()=>(anyDay()?today():parseYmd(F.day)).getMonth()+1;
+const afterXmas=()=>{const d=anyDay()?today():parseYmd(F.day);return d.getMonth()===11&&d.getDate()>24};
 let EVSOON=new Set(),EVSIG="";
 function evSoon(){const a=ymd(anyDay()?today():parseYmd(F.day));if(a===EVSIG)return EVSOON;const b=ymd(addDays(parseYmd(a),13));
   try{EVSOON=new Set(EVENTS.filter(e=>e.d&&e.d.some(x=>x>=a&&x<=b&&!(e.skip||[]).includes(x))).map(e=>e.p.id));EVSIG=a}catch(_){EVSOON=new Set()}return EVSOON}
-const sugCtx=(p,wet,warm)=>({mon:chosenMon(),ev:evSoon().has(p.id),want:isSaved(p),me:!!(typeof ME!=="undefined"&&ME),max:HOME.unset?null:F.maxMin<ANYMIN?F.maxMin:90,trip:typeof S!=="undefined"&&S.trips.length>0&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
+const sugCtx=(p,wet,warm)=>({mon:chosenMon(),xm:afterXmas(),ev:evSoon().has(p.id),want:isSaved(p),me:!!(typeof ME!=="undefined"&&ME),max:HOME.unset?null:F.maxMin<ANYMIN?F.maxMin:90,trip:typeof S!=="undefined"&&S.trips.length>0&&upTrips().some(x=>x.pid===p.id&&(anyDay()||x.date===F.day)),wet,warm,topics:F.topics});
 function searchScore(p,st){const c=sugCtx(p,null,null);
   return SRCH.searchRank(SRCH.places(F.q,PLACES,TOP).get(p),HOME.unset?0:p.min,SRCH_PEN[st.k]??0,SRCH.bonus(p,c),HOME.unset,c)}
 /* Browsing: drive time leads, and no bonus outranks a clearly closer place (SRCH.score) */
@@ -2600,7 +2601,7 @@ const rdAfter=i=>{const j=RDAT.indexOf(i+1);return RDIN&&!F.q&&!inXC()&&j>=0&&i+
 function cardsHTML(from,to){const nSch=SHOWN.filter(r=>r.st.k==="sched"&&!r.up&&!(r.g>1)).length;
   return SHOWN.slice(from,to).map((r,j)=>{const i=from+j,q=i?SHOWN[i-1]:null;return(q&&r.g>1&&q.g!==r.g?r.g===2?`<div class="schedh"><h3>Closed for the season</h3><p>Not open on ${RANGE?"those days":"the day you chose"}. Each card shows its months.</p></div>`:r.g===4?`<div class="schedh"><h3>Outdoor swimming spots</h3><p>Open to visit, but it isn’t swimming season.</p></div>`:`<div class="schedh"><h3>Looser matches</h3></div>`:!inXC()&&r.st.k==="sched"&&!r.up&&!(r.g>1)&&q&&(q.st.k!=="sched"||q.up)?`<div class="schedh"><h3>Classes, groups, shows, games and markets</h3><p>${nSch} more on set dates – open one for times.</p></div>`:"")+(PIN&&PIN.id===r.p.id?"":cardHTML(r))+rdAfter(i)}).join("")}
 /* "Pick your own" on a card, with what's usually ready on the chosen day */
-function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ripe(p,chosenMon());
+function pyoTag(p){if(!p.fl.includes("pyo"))return"";const r=anyDay()?[]:SRCH.ripe(p,chosenMon(),afterXmas());
   return`<span class="tag pyo">Pick your own${r.length?": "+esc(r.join(", ").toLowerCase()):""}</span>`}
 const monSpan=spec=>{const[a,b]=String(spec).split("-").map(Number);return isNaN(b)||a===b?MN[a-1]:MN[a-1]+"–"+MN[b-1]};
 const costLbl=p=>p.kc===0&&p.ac===0?"Free":p.kc===0?"Kids free":p.kc!=null?"Kids $"+p.kc.toFixed(2):"Fee varies";
@@ -3101,7 +3102,7 @@ function fillDet(p,d){d.innerHTML=detHTML(p);fillPrev(d);const n=d.querySelector
 /* phones: a place's details in a sheet over whatever screen they are on (#psheet), headed like its card in the list. The list
    stays put underneath, and redrawing it doesn't close the sheet. A #go link opens the sheet too, with its card waiting at the top of the list. */
 const psd=$("#psheet");let PSID=null,PSIG="";
-const psig=()=>JSON.stringify([PSID,MOREOK,ME&&ME.id,HOME.label,upTrips().filter(x=>x.pid===PSID).map(x=>[x.id,x.date,x.time,x.n,x.vis,x.going])]);
+const psig=()=>JSON.stringify([PSID,!!DROW,MOREOK,ME&&ME.id,HOME.label,upTrips().filter(x=>x.pid===PSID).map(x=>[x.id,x.date,x.time,x.n,x.vis,x.going])]);
 function fillSheet(){const p=PLACES.find(x=>x.id===PSID),t=document.createElement("div");t.innerHTML=cardHTML({p,st:status(p)});const h=t.querySelector(".chead"),tg=t.querySelector(".tags"),ts=t.querySelector(".tstrip"),n=h.querySelector("h3");
   n.id="psT";n.tabIndex=-1;tg.querySelectorAll(".cmore,.wstar").forEach(x=>x.remove());
   $("#psBody").innerHTML=`<div class="psh">${h.innerHTML}</div>${tg.textContent.trim()?tg.outerHTML:""}${ts?ts.outerHTML:""}<div class="det"></div>`;PSIG=psig();if(psd.open)fillDet(p,$("#psBody .det"))}
