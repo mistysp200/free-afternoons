@@ -7,7 +7,7 @@
    3. The real mistakes that started this stay fixed (CASES). */
 "use strict";
 const fs = require("fs"), path = require("path"), N = require("./build-near.js"), ROOT = path.join(__dirname, "..");
-const MPH = 70, KEY = { me: "me", nj: "nj", ab: "rd", rd: "rd", nh: "nh" };
+const MPH = 70, KEY = { me: "me", nj: "nj", ab: "rd", rd: "rd", nh: "nh", vt: "vt" };
 /* fastest believable minutes for a distance; off = metres from the two pins to their roads */
 const least = (mi, off) => Math.max(0, mi - (off || 0) / 1609) / MPH * 60 - 0.75;
 const CASES = [

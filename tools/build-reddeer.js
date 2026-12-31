@@ -5,9 +5,9 @@
    and reddeer/towns.js; images in reddeer/. Fonts are shared with the Maine site (../fonts/). */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const { setCsp, switcherHTML, placeCount } = require("./build-lib");
-/* regions in the logo menu on the Maine and Alberta pages; add "nj" when North Jersey launches */
-const MENU = ["me", "ab", "nj", "nh"];
+const { setCsp, switcherHTML, placeCount, menu } = require("./build-lib");
+/* regions in the logo menu on the Maine and Alberta pages: every launched one (HIDDEN in build-lib.js) */
+const MENU = menu("me");
 
 /* ---- Red Deer settings ---- */
 const RD = {

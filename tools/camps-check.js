@@ -11,7 +11,7 @@ const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const ROOT = path.join(__dirname, ".."), STATE = path.join(__dirname, "camps-state.json");
 const ALL = process.argv.includes("--all"), yi = process.argv.indexOf("--year"), Y = yi > 0 ? process.argv[yi + 1] : "2027";
 const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, "utf8")) : {};
-const regions = [["me", "."], ["nj", "nnj"], ["ab", "reddeer"], ["nh", "nh"]];
+const regions = [["me", "."], ["nj", "nnj"], ["ab", "reddeer"], ["nh", "nh"], ["vt", "vt"]];
 const camps = [];
 for (const [rk, dir] of regions) {
   const f = path.join(ROOT, dir, "places.js"); if (!fs.existsSync(f)) continue;

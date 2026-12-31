@@ -1,10 +1,10 @@
 "use strict";
 /* Would a parent say "how did you miss that?" Every region must have a place for each kind in region-check.json, and every
-   big name on its list, or a written reason under "reasons". Usage: node tools/region-check.js [nh me nj ab] [--fail]
+   big name on its list, or a written reason under "reasons". Usage: node tools/region-check.js [nh me nj ab vt] [--fail]
    check.js runs it with --fail for all four sites. A name waiting on something (a pin, a page) has the reason written under "reasons".
    A new region needs its list of big names before it launches. The full checklist of kinds: tools/place-types.md. */
 const fs = require("fs"), path = require("path"), ROOT = path.join(__dirname, "..");
-const C = JSON.parse(fs.readFileSync(path.join(__dirname, "region-check.json"), "utf8")), DIR = { nh: "nh/", me: "", nj: "nnj/", ab: "reddeer/" };
+const C = JSON.parse(fs.readFileSync(path.join(__dirname, "region-check.json"), "utf8")), DIR = { nh: "nh/", me: "", nj: "nnj/", ab: "reddeer/", vt: "vt/" };
 const args = process.argv.slice(2), want = args.filter(a => a in DIR); let bad = 0;
 for (const r of want.length ? want : Object.keys(DIR)) {
   const P = new Function(fs.readFileSync(path.join(ROOT, DIR[r] + "places.js"), "utf8") + ";return PLACES")()

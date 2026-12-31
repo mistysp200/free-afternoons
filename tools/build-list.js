@@ -10,7 +10,7 @@ const ROOT = path.join(__dirname, ".."), MORE = ["dy", "src", "pk", "pkm", "res"
 const NOTE = "/* Free Afternoons: built from places.js by tools/build-list.js. Don't edit this file; edit places.js. */\n";
 const obj = o => "{" + Object.entries(o).map(([k, v]) => (/^[a-z]\w*$/i.test(k) ? k : JSON.stringify(k)) + ":" + JSON.stringify(v)).join(",") + "}";
 const kb = s => Math.round(zlib.gzipSync(s).length / 1024);
-for (const dir of ["", "nnj", "nh", "reddeer"]) {
+for (const dir of ["", "nnj", "nh", "reddeer", "vt"]) {
   const at = f => path.join(ROOT, dir, f), src = fs.readFileSync(at("places.js"), "utf8").replace(/\r\n?/g, "\n");
   const a = src.indexOf("\nconst PLACES=["), b = src.indexOf("\n];", a); if (a < 0 || b < 0) throw new Error(at("places.js") + ": can't find the PLACES list");
   const rest = src.slice(b + 3), consts = [...rest.matchAll(/^const ([A-Z]\w*)=/gm)].map(m => m[1]);

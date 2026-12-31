@@ -14,7 +14,7 @@
 const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const root = path.join(__dirname, '..'), dir = path.join(root, '_scan');
 const LIMIT = +(process.env.FA_SCAN_LIMIT_MIN || 150) * 60000;
-const REGIONS = [['maine', 'Maine'], ['nh', 'New Hampshire'], ['nnj', 'North Jersey'], ['reddeer', 'Central Alberta']];
+const REGIONS = [['maine', 'Maine'], ['nh', 'New Hampshire'], ['nnj', 'North Jersey'], ['reddeer', 'Central Alberta'], ['vt', 'Vermont']];
 const stamp = () => { const d = new Date(), z = (n) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}`; };
 
 // the Google calendar key must never reach a file, even inside some other program's error message

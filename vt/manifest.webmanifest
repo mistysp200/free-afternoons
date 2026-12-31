@@ -1,0 +1,16 @@
+{
+  "name": "Free Afternoons Vermont",
+  "short_name": "Free Afternoons",
+  "description": "Family adventures across Vermont.",
+  "start_url": "/vt/",
+  "scope": "/vt/",
+  "id": "/vt/",
+  "display": "standalone",
+  "background_color": "#863618",
+  "theme_color": "#863618",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

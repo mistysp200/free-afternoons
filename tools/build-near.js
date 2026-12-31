@@ -10,13 +10,13 @@
    tools/near-pins.json remembers the pin each row was made from and how far that pin is from the road, so a moved pin is noticed.
 
      node tools/build-near.js            every site: only new places and moved pins (build-drive.js and reroute.js run it)
-     node tools/build-near.js nj --all   one site (me rd nj nh), everything again: about 5 to 10 minutes a site
+     node tools/build-near.js nj --all   one site (me rd nj nh vt), everything again: about 5 to 10 minutes a site
      node tools/build-near.js --check    no network: says what is missing or out of date
 
    One request a second to the public OSRM server; it stops at once if the server refuses. Safe to stop and run again. */
 "use strict";
 const fs = require("fs"), path = require("path"), ROOT = path.join(__dirname, "..");
-const DIRS = { me: ".", rd: "reddeer", nj: "nnj", nh: "nh" }, STATE = path.join(__dirname, "near-pins.json");
+const DIRS = { me: ".", rd: "reddeer", nj: "nnj", nh: "nh", vt: "vt" }, STATE = path.join(__dirname, "near-pins.json");
 const PER = 20, REACH = 25, MOST = 120, CAND = 100, MILES = 25, OFFROAD = 800;   // OFFROAD: metres from pin to road before minutes mean nothing
 /* The router counts a car ferry as road ("20 min" from Portland to Peaks Island, whatever the timetable). Islands where that comes
    within reach, as [name, south, west, north, east]: minutes never cross their edge. BOAT: places close to shore that only a boat

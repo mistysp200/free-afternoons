@@ -6,7 +6,7 @@
    check.js runs the first form as a warning; it never blocks All clear. */
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const ROOT = path.join(__dirname, ".."), FILE = path.join(__dirname, "why-go-checked.json");
-const SITES = [["me", "."], ["nh", "nh"], ["nj", "nnj"], ["ab", "reddeer"]];
+const SITES = [["me", "."], ["nh", "nh"], ["nj", "nnj"], ["ab", "reddeer"], ["vt", "vt"]];
 const print = p => crypto.createHash("sha1").update([p.ed || "", p.tip || ""].join("|")).digest("hex").slice(0, 10);
 const load = dir => new Function(fs.readFileSync(path.join(ROOT, dir, "places.js"), "utf8") + ";return PLACES")();
 function stale() {

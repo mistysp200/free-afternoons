@@ -6,7 +6,7 @@
    says where the text is), near (where the text is, when there's no self)] */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const REG = { me: ".", ab: "reddeer", nj: "nnj" };
+const REG = { me: ".", ab: "reddeer", nj: "nnj", vt: "vt" };
 
 const CASES = [
   // full names, possessives, apostrophe styles and "and" for "&"

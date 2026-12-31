@@ -11,7 +11,7 @@
                                                     refused unless the words really are on that page
      node tools/recheck.js show "Name"              what is stored for a listing
      node tools/recheck.js stats
-   site: me nh nj ab. The report for a session goes to _review/recheck-<site>.md, grouped by the organization that owns the pages.
+   site: me nh nj ab vt. The report for a session goes to _review/recheck-<site>.md, grouped by the organization that owns the pages.
 
    A listing is marked checked only when its hours, its price and its homeschool programs (if it has them) all have backing words
    that are still on the page, and no new notice (closed, moved, new hours) has appeared there. A library's "Free" needs none.
@@ -19,7 +19,7 @@
    words no longer count. `checked` is the day the page was read, never later. */
 const fs = require("fs"), path = require("path"), crypto = require("crypto"), { execFileSync } = require("child_process");
 const M = require("./recheck/match.js"), RP = require("./read-page.js");
-const ROOT = path.join(__dirname, ".."), DIR = { me: ".", nh: "nh", nj: "nnj", ab: "reddeer" }, LABEL = { hs: "hours", ct: "price", pk: "parking", hsp: "homeschool programs" };
+const ROOT = path.join(__dirname, ".."), DIR = { me: ".", nh: "nh", nj: "nnj", ab: "reddeer", vt: "vt" }, LABEL = { hs: "hours", ct: "price", pk: "parking", hsp: "homeschool programs" };
 const args = process.argv.slice(2), cmd = args[0], opt = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; }, flag = k => args.includes(k);
 const sites = args.slice(1).filter(a => DIR[a]); if (!sites.length) sites.push(...Object.keys(DIR));
 const short = s => crypto.createHash("sha1").update(s).digest("hex").slice(0, 10), iso = d => new Date(d).toLocaleDateString("en-CA"), YEAR = new Date().getFullYear(), TODAY = iso(Date.now());

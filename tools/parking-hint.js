@@ -15,7 +15,7 @@ const text = p => p.pkm && NONE.test(p.pk || "") ? p.pk.replace(NONE, () => PKM)
 const open = o => /^(|yes|permissive)$/.test(o.t.access || "") && !o.t.building;
 async function main() {
   const L = require("./local-pins/lib.js"), write = process.argv.includes("--write");
-  await Promise.all([[".", "me"], ["nh", "nh"], ["nnj", "nj"], ["reddeer", "rd"]].map(async ([dir, reg]) => {
+  await Promise.all([[".", "me"], ["nh", "nh"], ["nnj", "nj"], ["reddeer", "rd"], ["vt", "vt"]].map(async ([dir, reg]) => {
     const P = new Function(fs.readFileSync(path.join(ROOT, dir, "places.js"), "utf8") + ";return PLACES")().filter(p => p.n && !p.same && !p.gone);
     const want = P.filter(p => !p.pa && p.ll && NONE.test(p.pk || "") && !/\bfreepark\b/.test([].concat(p.f || []).join(" "))), grid = {}, cell = (a, b) => Math.floor(a * 50) + "," + Math.floor(b * 50);
     for await (const s of rl.createInterface({ input: fs.createReadStream(path.join(L.dataDir(), reg, "osm.ndjson")) })) if (s.startsWith('{"k":"parking"')) { const o = JSON.parse(s); if (open(o)) (grid[cell(o.ll[0], o.ll[1])] = grid[cell(o.ll[0], o.ll[1])] || []).push(o); }

@@ -7,6 +7,7 @@
    node tools/events-scan.js reddeer          scan Alberta feeds
    node tools/events-scan.js nnj              scan North Jersey feeds
    node tools/events-scan.js nh               scan New Hampshire feeds
+   node tools/events-scan.js vt               scan Vermont feeds
    A feed with "floating": true reads iCal times that end in Z as local time (for calendars that label local times as UTC).
    node tools/events-scan.js --days 45        change the window
    node tools/events-scan.js --only "mugo|lee"    scan just the calendars whose name, type or address matches
@@ -384,8 +385,8 @@ async function probe(sites) {
 }
 
 (async () => {
-  if (flag('--probe')) { const list = val('--file') ? fs.readFileSync(val('--file'), 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : args.filter(a => !a.startsWith('--') && a !== 'reddeer' && a !== 'nnj' && a !== 'nh'); return probe(list); }
-  const region = args.includes('reddeer') ? 'reddeer' : args.includes('nnj') ? 'nnj' : args.includes('nh') ? 'nh' : 'maine';
+  if (flag('--probe')) { const list = val('--file') ? fs.readFileSync(val('--file'), 'utf8').split(/\r?\n/).map(x => x.replace(/#.*/, '').trim()).filter(Boolean) : args.filter(a => !a.startsWith('--') && a !== 'reddeer' && a !== 'nnj' && a !== 'nh' && a !== 'vt'); return probe(list); }
+  const region = args.includes('reddeer') ? 'reddeer' : args.includes('nnj') ? 'nnj' : args.includes('nh') ? 'nh' : args.includes('vt') ? 'vt' : 'maine';
   const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, 'event-feeds.json'), 'utf8'))[region];
   const evFile = region === 'maine' ? 'events.js' : region + '/events.js';
   const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, evFile), 'utf8'), ctx);
@@ -439,7 +440,7 @@ async function probe(sites) {
   if (flag('--from-dump')) seenFeeds.push(...JSON.parse(fs.readFileSync(dumpFile, 'utf8')));
   else { const to = only ? dumpFile.replace('.json', '-only.json') : dumpFile; fs.mkdirSync(path.dirname(dumpFile), { recursive: true }); fs.writeFileSync(to, JSON.stringify(seenFeeds)); }
   if (flag('--check') || flag('--from-dump')) {
-    const key = { maine: 'me', nnj: 'nj', nh: 'nh', reddeer: 'ab' }[region];
+    const key = { maine: 'me', nnj: 'nj', nh: 'nh', reddeer: 'ab', vt: 'vt' }[region];
     const okFile = path.join(__dirname, 'event-check-ok.json');
     const ok = fs.existsSync(okFile) ? JSON.parse(fs.readFileSync(okFile, 'utf8')).filter(o => o.region === region) : [];
     const r = check({ events: mine, feeds: seenFeeds, local: (ms) => local(ms, cfg.tz), today: local(now + 864e5, cfg.tz).date, until: local(until, cfg.tz).date, isHoliday: holidays(key), ok });
