@@ -273,6 +273,11 @@ module.exports = {
     ["pyramid mountain", 0, ["Pyramid Mountain Natural Historic Area"], 1],
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
+  nh: [
+    /* rinks and hills with a kids' program (xv) stay ahead of the clubs (Dec 30) */
+    ["skiing", "Lebanon", ["Storrs Hill Ski Area"], 1],
+    ["ice skating", "Dover", ["Public Skating at the Whittemore Center (UNH)"], 1],
+  ],
   /* event searches (Places search shows the soonest few in a box above the places): [search, event names that must match ([] = none)] */
   events: {
     me: [["homeschool social", ["Homeschool Social"]], ["reptile", ["Live Reptile Show"]], ["lego", ["Drop-In Legos"]], ["xqzv", []]],

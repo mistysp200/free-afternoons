@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-H5r4fZJyrjN60VXlPnxcRt2Wxu7RKxJ4yMZBtikN044=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LFxjsPUFtCGQf2FFc31Iyu3RY3VyS6zB4IQNjqzMwZ4=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="dc7fefd10c"><meta name="fa-more" content="places-more.js?v=db06881fa7"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="0508cccc7ac6">
+<meta name="fa-data" content="dc7fefd10c"><meta name="fa-more" content="places-more.js?v=db06881fa7"><meta name="fa-rec" content="rec.js?v=1f282e622b"><meta name="fa-build" content="da4f4bb086b3">
 <title>North Jersey Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="1150+ places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/nnj/">
@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="preload" href="places-list.js?v=950f1910c3" as="script">
 <link rel="preload" href="eats.js?v=67ec714b9d" as="script">
-<link rel="preload" href="events.js?v=a709ad629c" as="script">
+<link rel="preload" href="events.js?v=1ff9839bb6" as="script">
 <link rel="preload" href="towns.js?v=b47b8f18de" as="script">
 <link rel="preload" href="homeschool.js?v=f9c5e9a044" as="script">
 <link rel="preload" href="reading.js?v=e254427ae0" as="script">
@@ -1717,7 +1717,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 
 <script src="places-list.js?v=950f1910c3"></script>
 <script src="eats.js?v=67ec714b9d"></script>
-<script src="events.js?v=a709ad629c"></script>
+<script src="events.js?v=1ff9839bb6"></script>
 <script src="towns.js?v=b47b8f18de"></script>
 <script src="homeschool.js?v=f9c5e9a044"></script>
 <script src="reading.js?v=e254427ae0"></script>
@@ -2209,7 +2209,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const memo=new WeakMap();
   /* every item that matches q, as a Map item -> rank (higher is better). Sound-alikes only if nothing else matches. */
   /* Sports & clubs organizations (xc, on set dates) that are teams, clubs, camps or rec-department programs rather than a class match at half strength, so "swimming" or "hockey" shows pools and rinks first; a club's own name still finds it */
-  const org=x=>!!x.xc&&(x.fl||String(x.f||"").split(" ")).includes("sched")&&(x.ty!=="lesson"||/\b(club|association|league|recreation|youth sports|youth programs)\b/i.test(x.n));
+  const org=x=>!!x.xc&&!x.xv/* a rink, hill, pool or theater first, with a kids' program besides */&&(x.fl||String(x.f||"").split(" ")).includes("sched")&&(x.ty!=="lesson"||/\b(club|association|league|recreation|youth sports|youth programs)\b/i.test(x.n));
   /* everyday filler: "things to do near me", "what's open today", "bowling this weekend". The day, hours and drive are set outside the
      search, so these words say nothing to match on; a search of nothing else shows everything. */
   const FILL=/\b(things? to do|(what|where) (to|can (we|i)) (do|go)|somewhere to go|whats (open|on|happening|going on)|(near|close to|around) (me|us|here)|near ?by|(places? |open )?(right now|now|today|tonight|tomorrow)|this (week ?end|week|morning|afternoon|evening))\b/g;

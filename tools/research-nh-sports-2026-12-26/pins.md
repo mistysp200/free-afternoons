@@ -1,0 +1,212 @@
+# Pins to look up
+
+Name | town | address | what to pin. Every `ll` is null and none was typed by hand.
+
+### places-1-dated-first.json
+
+- Gilford Youth Center | Gilford | 19 Potter Hill Road, Gilford, NH 03249 | the youth center building
+- Mountain Top Music Center | Conway | 34 Main Street, Conway, NH 03818 | the Bolduc Block
+- Mount Washington Valley Skating Club | Conway | 87 West Main Street, Conway, NH 03860 | Ham Arena
+- Arts in Motion Theater Company | Madison | 1513 Route 16, Madison, NH 03849 | Arts in Motion Scene Shop & Studio, 1513 Route 16
+- The Bearcamp Center | Tamworth | 1164 Bunker Hill Road, South Tamworth, NH 03883 | the center's campus
+- Abenaki Ski Team | Wolfeboro | 390 Pine Hill Road, Wolfeboro, NH | Abenaki Ski Area lodge
+- Barry Conservation Camp | Berlin | 3783 York Pond Rd, Berlin, NH 03570 | Barry Conservation Camp, 3783 York Pond Rd
+- Copper Cannon Camp | Bethlehem | 231 Gale River Rd, Bethlehem, NH 03574 | the camp
+- Top Gun Gymnastics Academy | Holderness | 7 Trapper Brown Road, Holderness, NH 03245 | the gym building
+- Squam Lakes Association Youth Camp | Holderness | 534 US Route 3, Holderness, NH | the association's resource center
+- Lightning Soccer Club | Lebanon | 1 Taylor Street, Lebanon, NH 03766 | Sports Park at CCBA, 1 Taylor Street
+- Skating Club at Dartmouth | Lebanon | 394 North Main Street, West Lebanon, NH 03784 | Campion Rink
+- Campion Rink | Lebanon | 394 North Main Street, West Lebanon, NH 03784 | Campion Rink
+- North Country Community Theatre Teens | Lebanon | 31 Hanover Street, Lebanon, NH 03766 | NCCT space, 31 Hanover Street, on the Lebanon mall
+- Avenue A Teen and Community Center | Antrim | 4 Aiken St, Antrim, NH 03440 | Avenue A, 4 Aiken St
+- Bedford Athletic Club Soccer | Bedford | 170 Jenkins Road, Bedford, NH 03110 | Swenson Field, 170 Jenkins Road
+- Southern New Hampshire Skating Club | Manchester | 303 Beech Street, Manchester, NH 03103 | JFK Memorial Coliseum
+- The Granite YMCA, Manchester Family Branch | Manchester | 30 Mechanic St, Manchester, NH 03101 | the Y building
+- YMCA of Greater Nashua, Merrimack Branch | Merrimack | 6 Henry Clay Drive, Merrimack, NH | the Y building
+- Nashua Community Music School | Nashua | 2 Lock Street, Nashua, NH 03064 | the school building
+- YMCA of Greater Nashua, Nashua Branch | Nashua | 24 Stadium Drive, Nashua, NH | the Y building
+- MAxT Makerspace Youth Programs | Peterborough | Noone Falls, 50 Jaffrey Road, Peterborough, NH 03458 | Noone Falls building
+- Flying Gravity Circus | Wilton | 222 Isaac Frye Highway, Wilton, NH 03086 | Circus studio, second floor of the Science Building, 222 Isaac Frye Highway
+- Kimball Jenkins | Concord | 266 North Main Street, Concord, NH 03301 | the Kimball Jenkins estate
+- League of NH Craftsmen Next Generation Program | Concord | 49 South Main Street, Suite 100, Concord, NH 03301 | League of NH Craftsmen headquarters
+- Blackwater Nordic Bill Koch League | Hopkinton | 513 Park Avenue, Hopkinton, NH | Odd Fellows entrance lot at the Hopkinton fairgrounds
+- New London Barn Playhouse Education | New London | 84 Main Street, New London, NH 03257 | New London Barn Playhouse, 84 Main Street
+- Epping Community Theater, Kids and Teens | Epping | Watson Academy, Epping, NH 03042 (street number not given on the site) | Watson Academy, Epping (approximate pin)
+- YMCA Camp Lincoln | Kingston | 67 Ball Road, Kingston, NH 03848 | the camp entrance
+- Ovation Theatre Company | Londonderry | 61 Harvey Road, Londonderry, NH 03053 | Ovation Studios, 61 Harvey Road
+- Boys & Girls Club of Greater Salem | Salem | 3 Geremonty Dr, Salem, NH 03079 | the clubhouse
+- Great Bay Figure Skating Club | Dover | 110 Portland Avenue, Dover, NH 03820 | Dover Ice Arena
+- Wildcat Community Track & Field (UNH) | Durham | 145 Main Street, Durham, NH 03824 | UNH Field House, Paul Sweet Oval
+- New Hampshire Youth Band | Durham | Paul Creative Arts Center, 30 Academic Way, Durham, NH 03824 | Paul Creative Arts Center
+- Summer Youth Music School (SYMS) at UNH | Durham | Paul Creative Arts Center, 30 Academic Way, Durham, NH 03824 | Paul Creative Arts Center
+- Powerhouse Theatre Collaborative | Laconia | Belknap Mill, 25 Beacon Street East, Laconia, NH 03246 | Belknap Mill, Laconia (rehearsal site)
+- Apple Hill Summer Chamber Music Workshop | Nelson | 410 Apple Hill Road, Nelson, NH 03457 | the Apple Hill campus
+- Kathy Blake Dance Studios | Amherst | 3 Northern Boulevard, Amherst, NH 03031 | 3 Northern Boulevard
+- Dream AcadeME Homeschool Co-op | Amherst | Amherst, NH (site not named) | Amherst village (approximate pin)
+- Capital Mineral Club | Canterbury | NH Sno-Shakers Clubhouse, 70 Clough Pond Rd, Canterbury, NH 03224 | 70 Clough Pond Rd
+- New Hampshire Chess Association scholastic tournaments | Hopkinton | Beech Hill School, Hopkinton, NH (January 23 host) | Beech Hill School, Hopkinton
+- Chesterbrook School of Natural Learning | Chester | Chester, NH 03036 (street not listed) | Chester (approximate pin)
+- Seacoast ArtSpot | Portsmouth | 2992 Lafayette Road, Unit 3, Portsmouth, NH 03801 | the storefront
+- Dover Little Green Cheerleading | Dover | Garrison Elementary School, Dover, NH | Garrison Elementary School (August practices)
+- Seven Rivers Enrichment | Durham | Durham, NH (program site not named) | Durham (approximate pin)
+
+### places-north.json
+
+- Advantage Kids | Conway | Kennett High School, 409 Eagle's Way, Conway, NH | Kennett High School tennis courts (approximate pin)
+- Squam Ridge School of Music | Sandwich | 420 Holderness Road, Sandwich, NH 03227 | 420 Holderness Road, where the choir, classes and camps meet
+- Makers Mill Youth Classes | Wolfeboro | 23 Bay Street, Wolfeboro, NH 03894 | Makers Mill building
+- Granite State Adaptive | Wolfeboro | 7 Jennifer Circle, Wolfeboro, NH | the program's barn
+- Northeastern Ballet Theatre, Wolfeboro | Wolfeboro | 26 Glendon Street, Wolfeboro, NH 03894 | 26 Glendon Street
+- Kingswood Youth Center | Wolfeboro | 565 Center Street, Wolfeboro, NH 03894 | the youth center building
+- Berlin Youth Hockey | Berlin | 15 Hillside Avenue, Berlin, NH 03570 | Notre Dame Arena
+- Coös Cycling Club Youth Mountain Biking | Gorham | Moose Brook State Park, Gorham, NH | Moose Brook State Park, where riders meet
+- Taproot Farm and Environmental Education Center | Lancaster | 101 Main Street, Lancaster, NH 03584 | 101 Main Street, Lancaster (office and kitchen)
+- Ford Sayre Ski Programs | Hanover | Oak Hill, Hanover, NH | Roger Burt ski jumps at Oak Hill, Hanover
+- Upper Valley Rowing Foundation Middle School Rowing | Hanover | Kendal Riverfront Park, Hanover, NH | Kendal Riverfront Park dock on the Connecticut River
+- Owl Brook Hunter Education Center Youth Programs | Holderness | 387 Perch Pond Road, Holderness, NH | Owl Brook Hunter Education Center
+- Treehouse Gymnastics | Lebanon | 75 Bank St, Lebanon, NH 03766 | the former Lebanon Junior High building at 75 Bank Street
+- Hanover Hockey Association | Lebanon | 394 North Main Street, West Lebanon, NH 03784 | Campion Rink
+- Trumbull Hall Troupe | Lebanon | Lebanon Opera House, 51 North Park Street, Lebanon, NH 03766 | Lebanon Opera House, where the show plays
+- New England Disabled Sports | Lincoln | 60 Loon Mountain Road, Lincoln, NH | Loon Mountain base area
+- Evergreen Sports Center | Lisbon | 2572 US-302, Lisbon, NH 03585 | the sports center building on Route 302
+- Boys & Girls Club of the North Country | Lisbon | 2572 US-302, Lisbon, NH 03585 | the clubhouse
+- Theatre UP Academy | Littleton | 137 Main Street, Littleton, NH 03561 | Theatre UP on Main, 137 Main Street
+- White Mountain Science, Inc. (WMSI) | Littleton | 23 Ammonoosuc St., Suite #1, Littleton, NH 03561 | the makerspace building
+- Pemi Youth Center | Plymouth | 111 Main Street, Plymouth, NH 03264 | the youth center building
+- Waterville Valley Adaptive Sports | Waterville Valley | 1 Ski Area Road, Waterville Valley, NH | Waterville Valley base lodge
+- Cranmore Race Team | North Conway | 239 Skimobile Road, North Conway, NH | Cranmore Mountain base lodge
+- Advice To The Players Shakesperience Camp | Sandwich | Center Sandwich, NH | the village of Center Sandwich (approximate pin)
+- Boys & Girls Club at Sullivan Street | Berlin | 610 Sullivan Street, Berlin, NH 03570 | the building at 610 Sullivan Street
+- Wildcat Ski Team | Gorham | 542 Route 16, Pinkham Notch, Gorham, NH | Wildcat Mountain base lodge
+- Civil Air Patrol, Whitefield Composite Squadron | Whitefield | 44 Littleton Rd, Whitefield, NH 03598 | American Legion Post 41
+- The Mayhew Program | Bristol | 293 West Shore Rd, Bristol, NH 03222 | the mainland base on West Shore Road
+- Hanover Bears Football | Hanover | Tenney Park, Hanover, NH | Tenney Park
+- Holderness Nordic Club | Holderness | Holderness School, Mount Prospect Road, Holderness, NH | Nordic house at the Holderness School trails
+- Civil Air Patrol, Lebanon Composite Squadron | Lebanon | 10 Rudsboro Rd, Lebanon, NH | Abundant Life Church
+- Jean's Playhouse StageSetters and Broadway Bound | Lincoln | 34 Papermill Drive, Lincoln, NH 03251 | Jean's Playhouse, 34 Papermill Drive
+- Adaptive Sports Partners of the North Country | Littleton | 262 Cottage Street, Littleton, NH | the office on Cottage Street
+- Civil Air Patrol, Woodsville Cadet Squadron | North Haverhill | 175 Morrill Drive, North Haverhill, NH 03774 | Haverhill Cooperative Middle School
+- Circle Program | Plymouth | 85 Main Street, Plymouth, NH 03264 | the office on Main Street; the camp is on Spec Pond
+- Waterville Valley BBTS Ski Club | Waterville Valley | 88 Boulder Path Road, Waterville Valley, NH | the club building on Boulder Path Road
+
+### places-lakes-and-west.json
+
+- Lakes Region Gymnastics Academy | Belmont | 140 Laconia Road, Unit 2, Belmont, NH 03220 | the gym building on Route 106
+- Lakes Region Grizzlies Girls Lacrosse | Gilford | 19 Potter Hill Road, Gilford, NH | Gilford Youth Center, 19 Potter Hill Road
+- Lake Winnipesaukee Sailing Association | Gilford | 25 Davis Road, Gilford, NH 03247 | the sailing school on the lake
+- Boys & Girls Club, Lakes Region Clubhouse | Laconia | 876 N Main St, Laconia, NH 03246 | the clubhouse
+- Giggles & Grins Playgroup and Happy Sounds | Laconia | 719 North Main Street, Laconia, NH 03246 | the main office building
+- New England Fiddle Ensemble | Tilton | Tilton Senior Center, 11 Grange Road, Tilton, NH 03276 | Tilton Senior Center
+- Keene Cal Ripken, Babe Ruth Baseball and Softball | Keene | Keene, NH | League field in Keene (see the divisions page) (approximate pin)
+- Keene Youth Lacrosse | Keene | 312 Washington Street, Keene, NH 03431 | Fields behind Keene Recreation Center, Washington Street
+- Keene Dolphins Swim Team | Keene | 200 Summit Road, Keene, NH 03431 | Keene Family YMCA
+- Kroka Expeditions | Marlow | 767 NH Route 123, Marlow, NH 03456 | Kroka farm, 767 NH Route 123
+- West Claremont Center for Music and the Arts | Claremont | 133 Old Church Rd, Claremont, NH 03743 | Union Church on Old Church Road
+- Alton Youth League | Alton | Jones Field, Alton, NH 03809 | Jones Field, Alton
+- Alton Dance Academy | Alton | 7B School Street, Alton, NH 03809 | 7B School Street
+- Winni Gymnastics | Belmont | 96 Daniel Webster Hwy, Belmont, NH 03220 | Belknap Mall plaza
+- Civil Air Patrol, Laconia Composite Squadron | Gilford | 60 Airport Rd, Gilford, NH 03249 | the SkyRiders hangar at Laconia Municipal Airport
+- Rouleau-Holley's Tae Kwon Do | Keene | 227 Maple Avenue, Door C5, Keene, NH 03431 | the building at 227 Maple Avenue
+- Keene Figure Skating Club | Keene | 380 Marlboro Street, Keene, NH 03431 | Keene Ice
+- Keene Youth Hockey Club | Keene | 380 Marlboro Street, Keene, NH 03431 | Keene Ice
+- Keene Amateur Astronomers | Keene | Young Student Center, Keene State College, Keene, NH | Young Student Center, Keene State College
+- Civil Air Patrol, Keene Composite Squadron | Swanzey | 80 Airport Road, Keene, NH 03431 | Dillant-Hopkins Airport terminal
+- UVAC Summer League Swim Team, Claremont | Claremont | 152 South Street, Claremont, NH 03743 | Claremont Savings Bank Community Center
+- Full Circle Farm Therapeutic Horsemanship | Newport | 80 Edgell Road, Newport, NH | the farm
+- Boys & Girls Club, Newport | Newport | 21 School St, Newport, NH 03773 | Richards School, Newport
+
+### places-merrimack-hillsborough.json
+
+- Gymnastics Village | Amherst | 13 Caldwell Dr., Amherst, NH | the gym building
+- Manchester Girls Softball League | Manchester | Padden Field, Bridge Street Extension, Manchester, NH | Padden Field softball complex
+- Manchester Angels Youth Soccer League | Manchester | 273 Moore Street, Manchester, NH 03102 | League fields at Moore and Mason streets (Rock Rimmon)
+- Healthy Kids Running Series, Manchester | Manchester | 156 Hooksett Road, Manchester, NH 03104 | Gatsas Track and Field Complex, Livingston Park
+- Amoskeag Rookie Rugby | Manchester | 66 Head Street, Manchester, NH | Raco-Theodore Field, 66 Head Street
+- Manchester Community Music School | Manchester | 2291 Elm Street, Manchester, NH 03104 | the school building
+- Girls Inc. of New Hampshire, Manchester Center | Manchester | 340 Varney Street, Manchester, NH 03102 | the center
+- Riverbend Youth Company | Milford | 56 Mont Vernon Street, Milford, NH 03055 | Amato Center for the Performing Arts, 56 Mont Vernon Street
+- Boys & Girls Club of Souhegan Valley | Milford | 56 Mont Vernon Street, Milford, NH | the clubhouse and Amato Center
+- Girls Inc. of New Hampshire, Nashua Center | Nashua | 27 Burke Street, Nashua, NH 03060 | the center
+- Impact Gymnastics Academy | Bow | 301 River Road, Bow, NH 03304 | the gym building
+- Wildwood Foresters | Bradford | Bradford/Sutton area, NH (site not named) | Bradford town center (approximate pin)
+- Concord Youth Hockey Association | Concord | 15 Loudon Road, Concord, NH 03301 | Everett Arena
+- Boys & Girls Club, Bradley Street Clubhouse | Concord | 55 Bradley Street, Concord, NH 03301 | the clubhouse
+- Special Olympics New Hampshire | Concord | Concord, NH (statewide; mailing address only) | Concord town center; statewide program with no public office address (approximate pin)
+- The Outing Club (New London) | New London | 114 Cougar Court, New London, NH 03257 | the Indoor Center
+- Farm + Forest Club (Kearsarge Food Hub) | Sutton | Sunset Hill Education Institute, South Sutton, NH | Sunset Hill Education Institute, South Sutton (approximate pin)
+- Granite State Kids Tennis | Bedford | Bedford Tennis Courts, Bedford, NH | Town tennis courts in Bedford (approximate pin)
+- Bedford Regional XC Ski Club Bill Koch League | Bedford | 224 New Boston Road, Bedford, NH | the hut at Earl Legacy Park
+- UpReach Therapeutic Equestrian Center | Goffstown | 153 Paige Hill Road, Goffstown, NH | the riding center
+- Touchstone Farm and Pony Farm | Lyndeborough | 233 Old Temple Road, Lyndeborough, NH | the farm
+- Manchester Cal Ripken | Manchester | Manchester, NH | League field in Manchester (not named on the home page) (approximate pin)
+- Manchester North Soccer League | Manchester | 242 Hooksett Road, Manchester, NH 03104 | Manchester North fields at Livingston Park
+- Queen City Flag Football | Manchester | 242 Hooksett Road, Manchester, NH 03104 | Livingston Park field across from the Puritan restaurant
+- Manchester Basketball League | Manchester | Smyth Road Elementary School, Manchester, NH | Smyth Road Elementary School (rookie sessions) (approximate pin)
+- Seacoast Fencing Club, Manchester | Manchester | Waumbec Mill, Manchester, NH | the Waumbec Mill building in the Millyard
+- Greater Nashua Little League | Nashua | Nashua, NH | League field in Nashua (not named on the home page) (approximate pin)
+- Nashua Youth Soccer League | Nashua | 485 Main Dunstable Road, Nashua, NH 03062 | Main Dunstable Fields, 485 Main Dunstable Road
+- Actorsingers Teen Program | Nashua | 219 Lake Street, Nashua, NH 03061 | Actorsingers hall, 219 Lake Street
+- STORM Swim Team, YMCA of Greater Nashua | Nashua | 24 Stadium Drive, Nashua, NH 03062 | Nashua YMCA
+- Boys & Girls Club, Suncook Clubhouse | Allenstown | 8 Whitten St, Allenstown, NH 03275 | the clubhouse
+- Andover Outing Club Ski Jumping | Andover | Blackwater Lane, Andover, NH | Proctor Academy ski hill off Blackwater Lane
+- Concord National Youth Softball | Concord | Martin Field, Concord, NH | Martin Field softball diamond, Concord (approximate pin)
+- Healthy Kids Running Series, Concord | Concord | 33 Bow Street, Concord, NH 03301 | Rollins Park
+- Flipz Gymnastics | Concord | 2 Industrial Park Drive, Concord, NH 03301 | the gym building
+- Concord Karate Studio | Concord | 89 Fort Eddy Rd, Suite 3, Concord, NH 03301 | the plaza at 89 Fort Eddy Road
+- NH Golf Junior Tour | Concord | 56 S. State Street, Concord, NH 03301 | NH Golf's office, as a stand-in; events travel (approximate pin)
+- NH Kicks Taekwondo | Concord | 90 Airport Rd., Concord, NH 03301 | the building at 90 Airport Road
+- Concord Dance Academy | Concord | 26 Commercial Street, Concord, NH 03301 | 26 Commercial Street
+- FIRST Robotics Team 5813 Morpheus | Concord | Concord, NH (workshop address not listed) | Concord (approximate pin)
+- Boys & Girls Club at Penacook Community Center | Concord | 76 Community Dr, Concord, NH 03303 | Penacook Community Center
+- Civil Air Patrol, Concord Composite Squadron | Concord | 1 Minuteman Way, Concord, NH 03301 | Concord National Guard Armory
+- Franklin Area Children's Theatre (FACT) | Franklin | 321 Central Street, Unit 2, Franklin, NH 03235 (temporary office) | Franklin Opera House office, 321 Central Street (approximate pin)
+- Amoskeag Rowing Club Youth Team | Hooksett | 101 Merrimack Street, Hooksett, NH | Amoskeag Rowing Club boathouse
+- Boys & Girls Club, New London | New London | 461 Main St, New London, NH 03257 | First Baptist Church, New London
+- UVAC Swim Team, New London | New London | 79 Chargers Road, New London, NH 03257 | Hogan Sports Center
+- New England Healing Sports Association (NEHSA) | Newbury | 180 Mount Sunapee Road, Newbury, NH | Mount Sunapee Resort base area
+
+### places-rockingham-strafford.json
+
+- Derry Diamond Athletic Association | Derry | New England Sports Center, 7 A Street, Derry, NH 03038 (winter workouts); spring fields not named | A Derry league field if one can be confirmed, otherwise the town (approximate pin)
+- Girls on the Run New Hampshire | Exeter | 117 Water Street, Suite 9, Exeter, NH 03833 | Office at 117 Water Street, Exeter (statewide program)
+- Exeter Area YMCA | Exeter | 56 Linden Street, Exeter, NH 03833 | the Y building
+- Phantom Gymnastics and Parkour | Hampstead | 142 State Route 111, Hampstead, NH 03841 | the gym building on Route 111
+- Greater Derry Track Club Kids Summer Fun Runs | Londonderry | 295 Mammoth Road, Londonderry, NH 03053 | Londonderry High School track
+- First Tee New Hampshire | North Hampton | 22 North Road, North Hampton, NH 03862 | Sagamore Golf Center
+- Portsmouth Little League | Portsmouth | Plains Field, Plains Avenue, Portsmouth, NH 03801 | Plains Field ball diamond
+- Cheetah Running Club | Portsmouth | South Mill Pond Playground, Portsmouth, NH | South Mill Pond playground
+- Portsmouth Aikido (kids program) | Portsmouth | 620 Peverly Hill Road, Portsmouth, NH 03801 | the dojo building at 620 Peverly Hill Road
+- Portsmouth Music and Arts Center (PMAC) | Portsmouth | 973 Islington Street, Portsmouth, NH 03801 | the building
+- Arts In Reach | Portsmouth | Portsmouth, NH (sites vary) | downtown Portsmouth (approximate pin)
+- Salem Youth Soccer Association | Salem | 175 Lawrence Road, Salem, NH 03079 | Michelle Memorial Park soccer fields, Lawrence Road
+- UNH Community Sailing Center | Barrington | Recreation Drive, Barrington, NH | UNH Recreation Area waterfront on Mendums Pond
+- Granite Dragons Youth Wrestling | Dover | 85 Industrial Park Drive, Unit 1230, Dover, NH | the building at 85 Industrial Park Drive
+- Garrison City FC | Dover | 1 Shaw's Lane, Dover, NH | Garrison City FC fields, 1 Shaw's Lane
+- Atlantic Gymnastics, Dover | Dover | 10 Progress Drive, Dover, NH 03820 | the gym building
+- Tri-Star Gymnastics | Dover | 66 Third Street, Dover, NH 03820 | the gym building at 66 Third Street
+- Northeastern Ballet Theatre, Dover | Dover | 61 Locust Street, Suite 239, Entrance 8, Dover, NH 03820 | 61 Locust Street, Entrance 8
+- Northeast Passage Youth Sled Hockey | Durham | 121 Technology Drive, Suite 161, Durham, NH 03824 | Northeast Passage office
+- UNH Youth Symphony Orchestras | Durham | Paul Creative Arts Center, 30 Academic Way, Durham, NH 03824 | Paul Creative Arts Center
+- UNH Writers Academy | Durham | McConnell Hall, 15 Academic Way, Durham, NH 03824 | McConnell Hall
+- UNH Tech Camp and EPIC | Durham | Kingsbury Hall, 33 Academic Way, Durham, NH 03824 | Kingsbury Hall
+- Roger Allen Baseball | Rochester | Rochester, NH | Roger Allen ball fields, Rochester (approximate pin)
+- Seacoast Fencing Club, Rochester | Rochester | 261 North Main Street, Rochester, NH | the club building
+- Sole City Dance | Somersworth | 187 Route 108, Somersworth, NH 03878 | 187 Route 108
+- Boys & Girls Club of Greater Derry | Derry | 40 East Derry Road, Derry, NH 03038 | the clubhouse
+- New Hampshire East Hockey | Exeter | 20 Main Street, Exeter, NH 03833 | Phillips Exeter Academy rinks
+- Civil Air Patrol, Portsmouth Composite Squadron | Newington | 302 Newmarket St, Newington, NH 03801 | Pease Air National Guard Base gate, Newmarket Street
+- Atlantic Gymnastics, Portsmouth | Portsmouth | 150 Gosling Road, Portsmouth, NH 03801 | the gym building
+- One World Language School | Portsmouth | Little Harbour Elementary School, Portsmouth, NH | Little Harbour School, Portsmouth
+- Gym-Ken Gymnastics | Windham | 184 Rockingham Road, Windham, NH 03087 | the gym building on Route 28
+- Windham Actors Guild | Windham | Windham High School, 64 London Bridge Road, Windham, NH 03087 | Windham High School
+- Healthy Kids Running Series, Dover Area | Barrington | 570 Calef Highway, Barrington, NH 03825 | Barrington Elementary School
+- Dover Youth Softball League | Dover | Dover, NH | Dover softball field (none named on the home page) (approximate pin)
+- Dover Football League | Dover | County Farm Road, Dover, NH | League home field on County Farm Road, by the courthouse
+- The Aplomb Project Kids' Art Program | Dover | 262 Central Avenue, Dover, NH 03820 | the gallery
+- Dover Teen Center | Dover | 30 St. Thomas Street, Dover, NH 03820 | the teen center
+- UNH Girls Lacrosse Youth Skills | Durham | 145 Main Street, Durham, NH 03824 | Tucker Field, behind the UNH Field House
+- UNH Youth Tennis | Durham | 145 Main St., Durham, NH 03824 | the outdoor tennis courts beside the UNH Field House
+- UNH Therapeutic Riding Program | Durham | UNH, Durham, NH | UNH campus, Durham (barn location to confirm) (approximate pin)
+- Oyster River Otters Swim Team | Durham | UNH Field House, 145 Main St, Durham, NH 03824 | Swasey Indoor Pool, UNH Field House
+- Joy of Dance NH | Lee | 29 Calef Highway, Lee, NH 03861 | 29 Calef Highway
+- Rochester Youth Soccer Association | Rochester | 195 Chestnut Hill Road, Rochester, NH 03867 | Soccer fields at Roger Allen Park

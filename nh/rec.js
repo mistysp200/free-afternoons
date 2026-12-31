@@ -68,7 +68,7 @@ window.REC={
 "Hollis":["Hollis kids play through the Hollis Brookline volunteer leagues, listed by the Town of Hollis.","soccer, baseball, football, lacrosse, and basketball","https://www.hollisnh.gov/1513/Community-Organizations","Hollis Brookline youth sports leagues"],
 "Hooksett":["Hooksett kids play through the Hooksett Youth Athletic Association.","basketball, softball, baseball, T-ball, football, and track and field","https://www.hyaasportsnh.org/","Hooksett Youth Athletic Association"],
 "Hopkinton":["Hopkinton kids play through HYSA and other Hopkinton athletic organizations.","baseball, soccer, basketball, tennis, field hockey, golf, and lacrosse","https://www.hopkinton-nh.gov/recreation/pages/hopkinton-athletic-organizations",0],
-"Hudson":["Run by the Hudson Recreation Department.","soccer, basketball, and lacrosse","https://hudsonrecreation.recdesk.com/community",0],
+"Hudson":["Hudson kids play through volunteer leagues, listed by the Town of Hudson.","baseball, softball, soccer, football, and cheerleading","https://www.hudsonnh.gov/2326/Youth-Sports-Clubs-and-Scouts",0],
 "Jackson":["Jackson kids play through the Bartlett Recreation Department.","basketball","https://www.townofbartlettnh.org/town-services/bartlett-recreation-department/","Bartlett Recreation Department (youth programs)"],
 "Jaffrey":["Run by Jaffrey Parks & Recreation.","soccer and basketball","https://jaffrey.recdesk.com/Community/Program?category=3","Jaffrey Parks & Recreation (youth programs)"],
 "Keene":["Run by Keene Parks & Recreation.","basketball","https://keeneparks.recdesk.com/Community/Program","Keene Parks & Recreation (youth programs)"],

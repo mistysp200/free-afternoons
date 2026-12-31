@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9q4Gta2UJJ7kgCb4x6sGoJ9DIgyL/n06qXFNadgtENM=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5ik7cS1I7+ERFlpoXmjt9vXA/5BtwAIzFLHZoW+WBBk=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="3abf47bf3b"><meta name="fa-more" content="places-more.js?v=1ebce5171f"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="1c663838977f">
+<meta name="fa-data" content="3abf47bf3b"><meta name="fa-more" content="places-more.js?v=1ebce5171f"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="449ed5962703">
 <title>Homeschooling in Maine: Law, Groups &amp; Resources · Free Afternoons</title>
 <meta name="description" content="Thinking about homeschooling in Maine, just starting, or a few years in? The rules, the people to ask and the groups to join, all in one place.">
 <link rel="canonical" href="https://freeafternoons.org/homeschool">
@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="preload" href="places-list.js?v=6ec691fe95" as="script">
 <link rel="preload" href="eats.js?v=52fdab2379" as="script">
-<link rel="preload" href="events.js?v=f4b1ef1dc4" as="script">
+<link rel="preload" href="events.js?v=bace136416" as="script">
 <link rel="preload" href="towns.js?v=2f80e31f53" as="script">
 <link rel="preload" href="homeschool.js?v=728cb8846b" as="script">
 <link rel="preload" href="reading.js?v=2e6def86ce" as="script">
@@ -1728,7 +1728,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 
 <script src="places-list.js?v=6ec691fe95"></script>
 <script src="eats.js?v=52fdab2379"></script>
-<script src="events.js?v=f4b1ef1dc4"></script>
+<script src="events.js?v=bace136416"></script>
 <script src="towns.js?v=2f80e31f53"></script>
 <script src="homeschool.js?v=728cb8846b"></script>
 <script src="reading.js?v=2e6def86ce"></script>
@@ -2220,7 +2220,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const memo=new WeakMap();
   /* every item that matches q, as a Map item -> rank (higher is better). Sound-alikes only if nothing else matches. */
   /* Sports & clubs organizations (xc, on set dates) that are teams, clubs, camps or rec-department programs rather than a class match at half strength, so "swimming" or "hockey" shows pools and rinks first; a club's own name still finds it */
-  const org=x=>!!x.xc&&(x.fl||String(x.f||"").split(" ")).includes("sched")&&(x.ty!=="lesson"||/\b(club|association|league|recreation|youth sports|youth programs)\b/i.test(x.n));
+  const org=x=>!!x.xc&&!x.xv/* a rink, hill, pool or theater first, with a kids' program besides */&&(x.fl||String(x.f||"").split(" ")).includes("sched")&&(x.ty!=="lesson"||/\b(club|association|league|recreation|youth sports|youth programs)\b/i.test(x.n));
   /* everyday filler: "things to do near me", "what's open today", "bowling this weekend". The day, hours and drive are set outside the
      search, so these words say nothing to match on; a search of nothing else shows everything. */
   const FILL=/\b(things? to do|(what|where) (to|can (we|i)) (do|go)|somewhere to go|whats (open|on|happening|going on)|(near|close to|around) (me|us|here)|near ?by|(places? |open )?(right now|now|today|tonight|tomorrow)|this (week ?end|week|morning|afternoon|evening))\b/g;
