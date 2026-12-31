@@ -1,14 +1,25 @@
 # Vermont kids' sports, classes, clubs and town rec: hand-off (PARTIAL)
 
-Snapshot 2026-12-31T21:57Z. Nothing here is live. Built for a future `vt/` folder in the shape `nh/` uses, on main at f7f14373.
+Snapshot 2026-12-31T22:05Z. Nothing here is live. Built for a future `vt/` folder in the shape `nh/` uses, on main at f7f14373.
 
-**State: first reading only.** 0 programs and 0 town rec entries, no map pins yet and not read a second time. Don't add these files to a site before that is done; a later push replaces this note.
+**State: first reading only.** 25 programs and 13 town rec entries, no map pins yet and not read a second time. Don't add these files to a site before that is done; a later push replaces this note.
 
 | County | Programs |
 |---|---|
+| Windsor | 4 |
+| Chittenden | 4 |
+| Washington | 3 |
+| Rutland | 3 |
+| Orange | 2 |
+| Franklin | 2 |
+| Windham | 2 |
+| Caledonia | 1 |
+| Addison | 1 |
+| Lamoille | 1 |
+| Orleans | 1 |
+| Bennington | 1 |
 
-
-- `places-1-dated-first.json`: 0 programs with a sign-up or start date by February 15, soonest first. Add these first.
+- `places-1-dated-first.json`: 8 programs with a sign-up or start date by February 15, soonest first. Add these first.
 - `places-<county>.json`: the rest. Every `ll` is null. `_host` and `_hostTown` name the listed place a program meets at.
 - `town-rec-vt.json`: the `vt` block for `tools/town-rec.json`. Entries with `none` are towns where nothing was found; leave them out.
 - `held.md`, `calls.md`, `refusals.md`: left out and why, judgment calls, sites that refused.
