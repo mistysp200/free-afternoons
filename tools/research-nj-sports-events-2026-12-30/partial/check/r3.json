@@ -1,0 +1,708 @@
+[
+ {
+  "n": "Newton Roller Hockey",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://nrh.leagueapps.com/leagues/roller-hockey/4895671-newton-roller-hockey-youth-spring-2026-season",
+   "https://www.newtontownhall.com/121/Junior-Athletics"
+  ],
+  "fix": {
+   "ed": "Co-ed inline hockey for ages 4 to 18, with every game at the league's rink on South Park Drive. The youngest group takes kids who can't skate yet, and the two older divisions play a full schedule with playoffs in June."
+  },
+  "why": "Nothing read says the rink is the town's own; rest matches (all spring 2026)."
+ },
+ {
+  "n": "Sparta Youth Lacrosse",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://account.usalacrosse.com/web/get/spartalax/commonqu",
+   "https://account.usalacrosse.com/web/get/spartalax/home"
+  ]
+ },
+ {
+  "n": "Clifton Junior Lacrosse Club",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://www.cliftonjrlacrosse.com/",
+   "https://cliftonnj.myrec.com/info/affiliated"
+  ]
+ },
+ {
+  "n": "Hawthorne Soccer Association",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://hawthorne.soccer/instructional/",
+   "https://hawthorne.soccer/",
+   "https://hawthorne.soccer/wp-content/uploads/sites/2823/2026/08/2026-Fall-3-4-Year-Old-Instructional-Soccer.pdf",
+   "https://hawthorne.soccer/wp-content/uploads/sites/2823/2026/08/2026-Fall-5-6-Year-Old-Instructional-Soccer-Schedule.pdf"
+  ],
+  "fix": {
+   "m": "all",
+   "hs": "Instructional soccer in fall, winter and spring. The fall season runs from September into November on most Saturdays, 45 minutes for ages 3 and 4 and an hour for ages 5 to 7. In fall 2026, sessions started between 8:15 AM and 2:15 PM.",
+   "pk": "Rea Field for ages 3 and 4, Wagaraw 4 Field for ages 5 and 6. We've checked but nowhere official lists this information.",
+   "ed": "Co-ed instructional groups introduce soccer to kids ages 3 to 7 on Saturdays. Older players can move on to the travel teams, and there is separate goalkeeper training.",
+   "wg": [
+    "Kids can start at 3",
+    "One Saturday session a week for the youngest players in fall",
+    "Travel teams and goalkeeper training later on"
+   ],
+   "src": [
+    "https://hawthorne.soccer/",
+    "https://hawthorne.soccer/instructional/",
+    "https://hawthorne.soccer/wp-content/uploads/sites/2823/2026/08/2026-Fall-3-4-Year-Old-Instructional-Soccer.pdf",
+    "https://hawthorne.soccer/wp-content/uploads/sites/2823/2026/08/2026-Fall-5-6-Year-Old-Instructional-Soccer-Schedule.pdf"
+   ],
+   "_pin": "Wagaraw Field, Hawthorne (ages 5-6); Rea Field is the other",
+   "_ev": {
+    "what": [
+     "https://hawthorne.soccer/instructional/",
+     "We run Coed Instructional Soccer Programs in the Fall, Winter & Spring"
+    ],
+    "hs": [
+     "https://hawthorne.soccer/instructional/",
+     "The instructional season starts in September and runs through November."
+    ],
+    "ct": [
+     "https://hawthorne.soccer/instructional/",
+     "No fee stated"
+    ],
+    "ag": [
+     "https://hawthorne.soccer/instructional/",
+     "3-Year-Old and 4-Year-Old Instructional Soccer; 5 & 6-Year-Old and 7-Year-Old Instructional Soccer"
+    ]
+   }
+  },
+  "why": "Page now says fall, winter and spring; the 2026 schedule has some Saturdays off and different start times. The 7-year-olds' field was not read."
+ },
+ {
+  "n": "Lenape Valley Lacrosse",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://lenapevalleylacrosse.sportngin.com/home"
+  ]
+ },
+ {
+  "n": "Vernon Township Little League",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "http://www.vernonlittleleague.org/",
+   "https://www.vernontwp.com/index.php/services/recreation-page/sports-activities"
+  ],
+  "fix": {
+   "xt": [
+    [
+     "2027-03-01",
+     "hs",
+     " Spring 2027 sign-up is open now and closes March 1.",
+     " In 2027, sign-up closed March 1."
+    ],
+    [
+     "2027-03-01",
+     "tip",
+     "Register online before March 1.",
+     "Vernon PAL runs T-ball if your child is in kindergarten or 5 years old."
+    ],
+    [
+     "2027-03-01",
+     "wt",
+     "Register online before March 1.",
+     "Vernon PAL runs T-ball for kindergartners."
+    ]
+   ]
+  },
+  "why": "The lapsed sign-up line claimed the date holds every year. League page gives no ages or divisions."
+ },
+ {
+  "n": "Hawthorne Baseball Softball Association",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://hawthornebaseballsoftball.org/registration/"
+  ]
+ },
+ {
+  "n": "Furlyn Farm & Stables",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://furlyn.com/pricing",
+   "https://furlyn.com/"
+  ],
+  "fix": {
+   "ct": "Kids Saturdays $40 each. Weekly lessons are $65 for a private half hour, $85 for a private hour or $75 for a group hour, with 10% off packs of ten private lessons.",
+   "ed": "On Kids Saturdays, ages 6 to 12 get about 90 minutes with the horses. Weekly lessons take beginners through walk and trot and up to jumping, in indoor and outdoor arenas.",
+   "tip": "Kids Saturdays have limited spots, so register ahead. A parent has to sign a waiver.",
+   "wt": "Register ahead for Kids Saturdays, since spots are limited.",
+   "wg": [
+    "Kids Saturdays are $40 a visit",
+    "An indoor arena as well as outdoor ones",
+    "Summer camp by the full or half day"
+   ]
+  },
+  "why": "Page doesn't say Kids Saturdays suit first-time riders; the ten-pack discount is for private lessons; advance registration and a waiver are required."
+ },
+ {
+  "n": "Clifton Seahawks Swim Team",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.cliftonseahawks.org/blog/?p=177",
+   "https://www.cliftonseahawks.org/blog/2027-spring-swim-team/"
+  ],
+  "fix": {
+   "tip": "The team's year has two parts, so April is a second time to join if you miss the September start.",
+   "wt": "The second season starts in April.",
+   "ed": "A year-round swim team for ages 6 and up that swims at 181 Colfax Avenue, the Boys & Girls Club of Clifton. Swimmers are grouped by age and ability, starting with the Junior Seahawks.",
+   "wg": [
+    "Kids can start at 6 in the Junior Seahawks",
+    "Groups are set by ability as well as age",
+    "Seasons in fall and winter, then spring and summer"
+   ]
+  },
+  "why": "The spring team page is an empty heading, so 'separate spring and summer teams' isn't supported."
+ },
+ {
+  "n": "Clifton Baseball",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "http://www.cliftonbaseball.org/",
+   "https://cliftonnj.myrec.com/info/affiliated"
+  ],
+  "fix": {
+   "n": "Clifton Junior Athletic League Baseball",
+   "ed": "Ages 5 to 15 play in one program here, with Buddy-Ball, Cal Ripken and Babe Ruth divisions. Its home park has three ball fields, a batting cage and a fieldhouse.",
+   "_note": "The site's own name is Clifton Junior Athletic League (CJAL) Youth Baseball Organization; the city lists it as Cal Ripken Baseball. Undated page, no news items. Season is the usual spring one, not stated."
+  },
+  "why": "Site's own name is Clifton Junior Athletic League; it doesn't say Buddy-Ball is for beginners (nationally it is the division for players with disabilities)."
+ },
+ {
+  "n": "Clifton Junior Mustangs Wrestling",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://leagues.bluesombrero.com/cliftonrecreationalwrestling",
+   "https://cliftonnj.myrec.com/info/affiliated"
+  ]
+ },
+ {
+  "n": "Hopatcong Warriors Football and Cheer",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://hopatcongwarriors.teamsnapsites.com/",
+   "https://www.hopatcongschools.org/files/hs/_%20Hopatcong%20Rec%20Sports%20INFO%20CHART.pdf"
+  ]
+ },
+ {
+  "n": "Kittatinny Little League",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://stillwatertownshipnj.com/events-attractions/sports/"
+  ]
+ },
+ {
+  "n": "Stillwater Fredon Wrestling",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://stillwatertownshipnj.com/events-attractions/sports/"
+  ],
+  "fix": {
+   "tip": "The club is open to families living in Stillwater and Fredon, and kids can start before kindergarten.",
+   "wt": "For Stillwater and Fredon kids, starting in pre-K."
+  },
+  "why": "Residents only; the tip left that out."
+ },
+ {
+  "n": "Vernon Youth Soccer",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://sports.bluesombrero.com/vernonyouthsoccer",
+   "https://www.vernontwp.com/index.php/services/recreation-page/sports-activities"
+  ],
+  "fix": {
+   "hs": "Fall season, with teams grouped by age.",
+   "pk": "Maple Grange Park and other Vernon fields. We've checked but nowhere official lists this information.",
+   "ed": "The town's soccer club has recreational, developmental and competitive teams for boys and girls from under 9 through under 19. For ages 4 to 6, Vernon PAL runs its own soccer.",
+   "ag": "U9 through U19",
+   "tip": "The club starts at U9, so younger kids can begin with Vernon PAL soccer at ages 4 to 6.",
+   "wt": "Under 7? Vernon PAL has soccer for ages 4 to 6."
+  },
+  "why": "Ages reworded to the page's own U9 to U19; 'short' PAL season not on the page. Fall season is only implied (September pep rally); newest news is Aug 2025 and vernonyouthsoccer.org would not open."
+ },
+ {
+  "n": "North Edison Baseball and Softball",
+  "kind": "place",
+  "verdict": "unread",
+  "read": [],
+  "why": "https://www.northed.com/home refused: robots_disallowed on Dec 31. Ages, March 20 closing and Dec 31 early bird not rechecked. If kept, xt dates should be 2026-12-31 and 2027-03-20 (a line hides the day after its date)."
+ },
+ {
+  "n": "East Brunswick Cricket Club (youth program)",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://ebcricket.org/cricket-registration-youth/",
+   "https://ebcricket.org/"
+  ],
+  "fix": {
+   "kc": 199,
+   "ct": "$199 a child for the fall 2026 program",
+   "hs": "Spring and fall programs. Fall 2026 was six Saturdays from September 19 to October 24, 2 to 4 pm for kids under 10 and 4 to 6 pm for older players. Sign-up for the spring 2027 program hasn't opened yet.",
+   "ed": "Coaching for boys and girls of any skill level, covering batting, bowling and the rules of the game. Younger and older players have separate Saturday sessions.",
+   "tip": "You can sign up more than one child on the same online form, and payment is by card. Fees aren't refunded, and rained-out Saturdays may not be made up.",
+   "wt": "Fees aren't refunded, and rainouts may not be made up.",
+   "wg": [
+    "Open to all skill levels",
+    "Two hours every Saturday, split by age",
+    "On the township's own list of youth athletic groups"
+   ],
+   "xt": [
+    [
+     "2027-04-15",
+     "hs",
+     " Sign-up for the spring 2027 program hasn't opened yet.",
+     ""
+    ]
+   ],
+   "_ev": {
+    "what": [
+     "https://ebcricket.org/",
+     "Our comprehensive cricket training program is for boys and girls of all skill levels."
+    ],
+    "hs": [
+     "https://ebcricket.org/cricket-registration-youth/",
+     "Six Saturdays from Sept 19th to Oct 24th"
+    ],
+    "ct": [
+     "https://ebcricket.org/cricket-registration-youth/",
+     "Fee - $199.00"
+    ],
+    "ag": [
+     "https://ebcricket.org/cricket-registration-youth/",
+     "The age of the Player must be between 7-17 years"
+    ]
+   }
+  },
+  "why": "Price on the page is $199, not $225; real dates and times are posted; tennis-ball practice is nowhere on either page; one form takes up to five children."
+ },
+ {
+  "n": "Watchung Hills Baseball and Softball Association",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://watchunghillsbaseballsoftball.com/rec-programs/"
+  ]
+ },
+ {
+  "n": "Watchung Hills Lacrosse Club",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://watchunghillslacrosseclub.org/"
+  ],
+  "fix": {
+   "xt": [
+    [
+     "2027-02-15",
+     "hs",
+     " Sign-up is open until February 15.",
+     ""
+    ]
+   ]
+  },
+  "why": "Line should hide right after February 15, not a day later. Year not printed; banner is up now."
+ },
+ {
+  "n": "Somerset Hills Ball Club",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://peapackgladstone.org/government/news/345-somerset-hills-ball-club-registration-spring-2026"
+  ],
+  "fix": {
+   "wg": [
+    "Four towns in one league",
+    "Instructional baseball through grade 2",
+    "Pigtails softball for kindergarten and grade 1"
+   ],
+   "tip": "Kids who go to school in one of the four towns can play too. Look for sign-up news on the Peapack and Gladstone borough page in winter.",
+   "wt": "Kids who go to school in the four towns can play too."
+  },
+  "why": "Typo ('on one league'); school attendance also qualifies; instructional baseball includes grade 2."
+ },
+ {
+  "n": "Branchburg Baseball Club",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.branchburgbaseball.com/",
+   "https://d29zpy3g61cicn.cloudfront.net/organization/5775/documents/241845/807-1793212001205.pdf"
+  ],
+  "fix": {
+   "hs": "Spring and fall seasons. In spring 2027, practices begin March 6 and rec games run from April 10 to June 5. Spring sign-up is open, and late fees start January 19.",
+   "m": "3-10",
+   "pk": "White Oak Park, Branchburg Central Middle School and Old York School, Branchburg. We've checked but nowhere official lists this information.",
+   "ed": "Recreation baseball starts with a Rookie group for Pre-K and kindergarten and goes up to a Pony group for grades 8 and 9. Rec softball has its own spring sign-up, and there are travel teams for both.",
+   "tip": "Sign up by January 18 to skip the late fee. Rookie games are Mondays at 6 pm and Saturday mornings.",
+   "wt": "Sign up by January 18 to skip the late fee.",
+   "wg": [
+    "Pre-K kids can play if they start kindergarten in fall 2027",
+    "Baseball and softball in one club",
+    "Six recreation baseball divisions, through grade 9"
+   ],
+   "ag": "Pre-K to grade 9 for rec baseball",
+   "xt": [
+    [
+     "2027-01-18",
+     "hs",
+     " Spring sign-up is open, and late fees start January 19.",
+     ""
+    ],
+    [
+     "2027-01-18",
+     "tip",
+     "Sign up by January 18 to skip the late fee. ",
+     ""
+    ],
+    [
+     "2027-01-18",
+     "wt",
+     "Sign up by January 18 to skip the late fee.",
+     "Rookie games are Mondays at 6 pm and Saturday mornings."
+    ],
+    [
+     "2027-06-05",
+     "hs",
+     " In spring 2027, practices begin March 6 and rec games run from April 10 to June 5.",
+     " In 2027, spring rec games ran from April 10 to June 5."
+    ]
+   ],
+   "_su": [
+    {
+     "what": "Spring 2027 rec baseball and softball early sign-up",
+     "closes": "2027-01-18",
+     "u": "https://d29zpy3g61cicn.cloudfront.net/organization/5775/documents/241845/807-1793212001205.pdf",
+     "q": "Early Bird registration ends January 18; late fees added starting January 19"
+    }
+   ],
+   "src": [
+    "https://www.branchburgbaseball.com/",
+    "https://d29zpy3g61cicn.cloudfront.net/organization/5775/documents/241845/807-1793212001205.pdf",
+    "https://branchburg.nj.us/about/welcome/general_info/related_links.php"
+   ],
+   "_address": "White Oak Park, Branchburg, NJ",
+   "_pin": "White Oak Park ball fields, Branchburg",
+   "_ev": {
+    "what": [
+     "https://www.branchburgbaseball.com/",
+     "REGISTER FOR 2027 SPRING REC BASEBALL HERE; Register for 2027 Spring Softball HERE"
+    ],
+    "hs": [
+     "https://d29zpy3g61cicn.cloudfront.net/organization/5775/documents/241845/807-1793212001205.pdf",
+     "Rec baseball and softball games will begin (Saturday, April 10)"
+    ],
+    "ag": [
+     "https://d29zpy3g61cicn.cloudfront.net/organization/5775/documents/241845/807-1793212001205.pdf",
+     "Pre-K and Kindergarten ... All 8th and 9th graders"
+    ]
+   },
+   "_note": "Site banner is gone and the site shows 2027. No fee amounts posted. Stony Brook School and Old Town Park are on the club's field list too."
+  },
+  "why": "Site now carries spring 2027: dates, an early sign-up cutoff of January 18, six divisions from Pre-K to grade 9 and main fields at White Oak Park."
+ },
+ {
+  "n": "Montgomery Basketball League",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.montgomerybasketball.com/recreation"
+  ],
+  "fix": {
+   "hs": "First weekend of December through the end of February. Grades K-4 play on Saturdays between 9 am and 2:15 pm, with grade 3 and 4 boys on Sundays from 2:30 to 5 pm. Older divisions play Friday to Sunday, with one weeknight practice.",
+   "tip": "For grades 5 and up, sign-up opens around September 30 each year and closes when teams are full. A waitlist is kept, so ask about it if you miss the start.",
+   "wt": "Sign-up for grades 5 and up opens around September 30 and fills up."
+  },
+  "why": "Saturday runs to 2:15; Sunday is only the grade 3 and 4 boys; the September 30 line is for grades 5 to 12."
+ },
+ {
+  "n": "East Brunswick Soccer Club",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://ebsoccer.com/",
+   "https://ebsoccer.com/2020-recreational-league"
+  ],
+  "fix": {
+   "ed": "Recreation soccer from U3 to U15. From U8 up, teams play on Saturdays and get an hour of professional training during the week, and travel teams run from U8 to U18.",
+   "hs": "Fall and spring seasons, with Saturday games from U8 up. Spring sign-up is open now.",
+   "wg": [
+    "Recreation starts at U3",
+    "Weekly hour with a professional trainer from U8",
+    "Saturday games"
+   ]
+  },
+  "why": "The training and Saturday game details on the page are for U8 and older only."
+ },
+ {
+  "n": "YMCA at the Piscataway Community Center youth swim and sports",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://ymcaofmewsa.org/locations/piscataway",
+   "https://ymcaofmewsa.org/programs/swimming",
+   "https://cdnc.heyzine.com/files/uploaded/v3/9a9d11e5aca270154bf8d881b59ab1db92df30d3-1.pdf"
+  ]
+ },
+ {
+  "n": "Ridge Baseball Club",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://ridgebaseballclub.com/our-programs/rec-league/",
+   "https://ridgebaseballclub.com/"
+  ],
+  "fix": {
+   "hs": "Spring recreation season for ages 5 to 12, with games on weeknights and Saturdays by age. Spring 2027 sign-up opens in January. Fall ball runs from early September through October for ages 6 to 12, with sign-up in August.",
+   "tip": "Finish spring sign-up before January 31 to get the early-bird discount. Tee ball is for kids who turn 5 before April 30, 2027.",
+   "wt": "Spring early-bird discount ends January 31.",
+   "wg": [
+    "Tee ball is Monday evenings and Saturday mornings",
+    "Boys and girls, any skill level",
+    "Discount for brothers and sisters, plus financial help"
+   ],
+   "xt": [
+    [
+     "2027-01-31",
+     "hs",
+     " Spring 2027 sign-up opens in January.",
+     ""
+    ],
+    [
+     "2027-01-30",
+     "tip",
+     "Finish spring sign-up before January 31 to get the early-bird discount. ",
+     ""
+    ],
+    [
+     "2027-01-30",
+     "wt",
+     "Spring early-bird discount ends January 31.",
+     "Fall ball sign-up is in August."
+    ]
+   ],
+   "_su": [
+    {
+     "what": "Spring 2027 recreation baseball early-bird discount",
+     "closes": "2027-01-30",
+     "u": "https://ridgebaseballclub.com/our-programs/rec-league/",
+     "q": "All registrations completed before January 31 will receive an early-bird discount."
+    }
+   ],
+   "_note": "Page was updated December 18, 2026 for 2027. Fees go up when sign-up opens in January.",
+   "_ev": {
+    "what": [
+     "https://ridgebaseballclub.com/our-programs/rec-league/",
+     "open to boys and girls ages 5 - 12 of all ability levels."
+    ],
+    "hs": [
+     "https://ridgebaseballclub.com/our-programs/rec-league/",
+     "Fees for 2027 Spring Recreational baseball will be posted in January when registration opens."
+    ],
+    "ct": [
+     "https://ridgebaseballclub.com/our-programs/rec-league/",
+     "all families will be charged $100/family Work Bond."
+    ],
+    "ag": [
+     "https://ridgebaseballclub.com/",
+     "children ages 5 to 18"
+    ]
+   }
+  },
+  "why": "Page is now updated for 2027: January sign-up, tee ball is Monday plus a Saturday morning game (card said one weeknight only)."
+ },
+ {
+  "n": "Metuchen YMCA youth swim and sports",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://ymcaofmewsa.org/locations/metuchen-ymca",
+   "https://ymcaofmewsa.org/programs/swimming",
+   "https://ymcaofmewsa.org/programs/swimming/swim-teams",
+   "https://cdnc.heyzine.com/files/uploaded/v3/9a9d11e5aca270154bf8d881b59ab1db92df30d3-1.pdf"
+  ],
+  "fix": {
+   "ed": "Swim lessons in six stages, from babies of 6 months up, plus adaptive swim lessons from age 3. The Manta Rays swim team takes ages 6 to 18 year-round, and on dry land there is basketball for ages 5 to 11 and karate for ages 6 to 14.",
+   "ag": "6 months to 18",
+   "src": [
+    "https://ymcaofmewsa.org/locations/metuchen-ymca",
+    "https://ymcaofmewsa.org/programs/swimming",
+    "https://ymcaofmewsa.org/programs/swimming/swim-teams",
+    "https://cdnc.heyzine.com/files/uploaded/v3/9a9d11e5aca270154bf8d881b59ab1db92df30d3-1.pdf"
+   ]
+  },
+  "why": "Swim team name and ages added from its own page. Class ages still come from the fall 2025 guide."
+ },
+ {
+  "n": "South Amboy YMCA youth sports and swim",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://ymcaofmewsa.org/locations/south-amboy-ymca",
+   "https://cdnc.heyzine.com/files/uploaded/v3/9a9d11e5aca270154bf8d881b59ab1db92df30d3-1.pdf",
+   "https://ymcaofmewsa.org/schedules/open-swim"
+  ],
+  "fix": {
+   "ty": "lesson",
+   "xc": "sport",
+   "hs": "Basketball clinics and swim lessons run by the session. Open gym has its own weekly schedule.",
+   "ed": "The basketball clinic takes grades 1 to 12 at every skill level. Swim lessons for the Y's Metuchen, Edison and South Amboy branches share one sign-up page, starting with parent-and-baby classes at 6 months.",
+   "tip": "Pick the South Amboy branch when you sign up for swim, since three branches share the page. Full members can register about a week before everyone else.",
+   "wt": "Pick the South Amboy branch when you sign up for swim."
+  },
+  "why": "No South Amboy pool shows on the branch page or in the part of the open swim schedule read, so the open swim line goes and basketball leads. Someone should confirm swim lessons happen in this building."
+ },
+ {
+  "n": "Greater Somerset County YMCA swim lessons and teams",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.gscymca.org/programs/aquatics/swim-lessons/",
+   "https://www.gscymca.org/programs/aquatics/swim-teams/",
+   "https://www.gscymca.org/event/registration-for-winter-programs-is-open-2/"
+  ],
+  "fix": {
+   "hs": "Lessons run by the session, usually 30 to 45 minutes each. The Storm swim team season is September through March, with long course April through July for ages 9 and up.",
+   "xt": null,
+   "_su": [],
+   "ct": "Lesson and team fees; no price listed. Private lessons need a Y membership",
+   "src": [
+    "https://www.gscymca.org/programs/aquatics/swim-lessons/",
+    "https://www.gscymca.org/programs/aquatics/swim-teams/"
+   ]
+  },
+  "why": "The winter sign-up event page is from December 15, 2025, not 2026, so that date comes out. The membership rule on the page is for private lessons."
+ },
+ {
+  "n": "Montgomery Baseball & Softball League",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.leaguelineup.com/welcome.asp?url=mbsl",
+   "https://www.montgomerynj.gov/308/Independent-Leagues"
+  ],
+  "fix": {
+   "ed": "Cougar Cubs is a first taste for Pre-K kids. Baseball goes on from kindergarten through grade 10, and softball teams cover grades 1 to 5.",
+   "tip": "Every division goes by birth date as well as grade, so check both at sign-up. Families who couldn't volunteer paid a $200 opt-out in 2026.",
+   "wt": "Divisions go by birth date as well as grade.",
+   "wg": [
+    "A Pre-K group, Cougar Cubs",
+    "Open to kids from Montgomery and Rocky Hill, and Princeton kids ages 4 to 12",
+    "Spring, summer and fall ball"
+   ]
+  },
+  "why": "Birth-date ranges apply to every division, not just the youngest; softball listed only through grade 5; who can join added. Page still shows spring 2026."
+ },
+ {
+  "n": "Montgomery Youth Lacrosse Club",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.leaguelineup.com/welcome.asp?url=mylc",
+   "https://www.montgomerynj.gov/308/Independent-Leagues"
+  ],
+  "fix": {
+   "wg": [
+    "Scoopers group for grades K-2",
+    "Free fall clinics for boys and girls",
+    "Help with the fee when a family needs it"
+   ]
+  },
+  "why": "Free fall clinics are on the page and worth having; the rest matches."
+ },
+ {
+  "n": "Montgomery Wrestling",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.montgomerynj.gov/308/Independent-Leagues"
+  ],
+  "fix": {
+   "pk": "Upper Middle School cafeteria and Montgomery High School auxiliary gym, Montgomery. We've checked but nowhere official lists this information.",
+   "ed": "An independent winter wrestling program for beginners and experienced wrestlers in kindergarten through grade 6.",
+   "_address": "Montgomery High School, Montgomery Township, NJ",
+   "_pin": "Montgomery High School (auxiliary gym), one of two practice sites"
+  },
+  "why": "Township page names both practice sites (UMS cafeteria, MHS auxiliary gym). Club's own page not read (fetch limit)."
+ },
+ {
+  "n": "Ringwood Recreation Youth Sports",
+  "kind": "tag",
+  "verdict": "ok",
+  "read": [
+   "https://www.ringwoodnj.net/filestorage/5670/5686/Ice_Hockey_2026.pdf"
+  ]
+ },
+ {
+  "n": "Old Bridge Little League",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://clubs.bluesombrero.com/oldbridgelittleleague"
+  ],
+  "why": "Facts match, but the only copy read is old: newest item is November 2024 (spring 2025 sign-up). Look for a 2027 date before it goes up."
+ },
+ {
+  "n": "Junior Warriors Ice Hockey Club",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://jrwarriorshockey.wordpress.com/",
+   "https://bernards.org/recreation-page-list/256-area-sports-leagues-and-community-contacts"
+  ],
+  "why": "Facts match, but nothing on the club's page is dated after 2018 and no rink is named. Bernards Township still lists it, with www.jrwarriorshockey.org as its address. Weak: hold unless a 2026-27 sign shows up."
+ },
+ {
+  "n": "Hillsborough Youth Sports flag and tackle football",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.hillsboroughyouthsports.org/Default.aspx?tabid=1418575",
+   "https://hillsboroughjrraiders.teamsnapsites.com/"
+  ],
+  "fix": {
+   "hs": "Fall season. The K-2 flag group usually runs from mid-August to the end of October, and 7v7 flag for older kids has fall and spring leagues.",
+   "m": "4-11",
+   "ed": "Flag football for kids in kindergarten through grade 8, with all K-2 games in Hillsborough. The club, also known as the Jr. Raiders, runs tackle teams grouped by age with no tryouts, plus cheer.",
+   "wg": [
+    "Flag football from kindergarten",
+    "No tryouts for tackle teams",
+    "Discount for brothers and sisters"
+   ],
+   "ag": "grades K-8",
+   "src": [
+    "https://www.hillsboroughyouthsports.org/Default.aspx?tabid=1418575",
+    "https://hillsboroughjrraiders.teamsnapsites.com/"
+   ]
+  },
+  "why": "The club's Jr. Raiders site gives months, grades and the no-tryout rule. Neither site is dated (2024 footer, 2021 page date), so confirm it ran in 2026."
+ },
+ {
+  "n": "Old Bridge Junior Knights Youth Ice Hockey Club",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://www.oldbridgejuniorknights.com/oldbridgejuniorknightsyouthicehockeyclub/JrRangersLearnToPlayHockey"
+  ],
+  "why": "All Learn to Play facts match. The one sentence on the Rookies league, clinics and travel teams comes from the home page, which I couldn't open (fetch limit)."
+ }
+]

@@ -1,0 +1,761 @@
+[
+ {
+  "i": 0,
+  "n": "Saturday Crafternoon",
+  "at": "Manville Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 1,
+  "n": "LEGO Club",
+  "at": "Manville Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 2,
+  "n": "Kids' Crochet Club",
+  "at": "Manville Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16"
+   ]
+  },
+  "why": "March 16 is on the calendar too"
+ },
+ {
+  "i": 3,
+  "n": "Family Storytime",
+  "at": "Manville Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-11",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08",
+    "2027-03-15"
+   ]
+  },
+  "why": "March 15 is on the calendar too. It also lists February 15 (Presidents' Day), when the other branches show nothing, so that date stays out"
+ },
+ {
+  "i": 4,
+  "n": "Baby Storytime",
+  "at": "Manville Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 5,
+  "n": "Storytime and Craft for the New Year",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 6,
+  "n": "Invisible Winter Watercolor",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 7,
+  "n": "Create and Connect Family Crafts",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-10",
+    "2027-02-17",
+    "2027-02-24",
+    "2027-03-03",
+    "2027-03-24",
+    "2027-03-31"
+   ]
+  },
+  "why": "March 24 and 31 are now on the calendar too (month grid shows start times only)"
+ },
+ {
+  "i": 8,
+  "n": "Friday Fun",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-02-19",
+    "2027-02-26",
+    "2027-03-05",
+    "2027-03-12",
+    "2027-03-19"
+   ]
+  },
+  "why": "March 19 is now on the calendar too. March 26 (Good Friday) is also listed but left out until the library says it is open"
+ },
+ {
+  "i": 9,
+  "n": "Read to a Therapy Dog",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 10,
+  "n": "After School Chess Meet-up",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 11,
+  "n": "Stories and Songs in English and Spanish",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16",
+    "2027-03-23",
+    "2027-03-30"
+   ]
+  },
+  "why": "three more March dates are now posted. January 5 is also listed at 10:30 am but its end time is a typo (11:00 pm), so it stays out"
+ },
+ {
+  "i": 12,
+  "n": "Baby and Toddler Playtime",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 13,
+  "n": "Color Reveal Paint",
+  "at": "Bridgewater Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "Blend colors, learn the science behind art that resists paint, and take home a picture of your own. Sign-up opens January 11."
+  },
+  "why": "page does not say the picture appears by magic"
+ },
+ {
+  "i": 14,
+  "n": "Heart Rockets",
+  "at": "Bridgewater Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "Kids make a flying heart rocket and learn some physics as they play. Sign-up opens January 18."
+  },
+  "why": "registration needed; description now from the page"
+ },
+ {
+  "i": 15,
+  "n": "Art in the Style of Alma Thomas",
+  "at": "Warren Township Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1
+  },
+  "why": "registration needed (open now)"
+ },
+ {
+  "i": 16,
+  "n": "Kids in the Kitchen",
+  "at": "Warren Township Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "Kids build cooking skills together, with a new recipe each session. Sign-up opens February 1."
+  },
+  "why": "registration needed; description now from the page"
+ },
+ {
+  "i": 17,
+  "n": "Make a Pokémon Notebook",
+  "at": "Warren Township Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "Pokémon fans make their own notebook with simple book binding. Supplies are provided. Sign-up opens January 24."
+  },
+  "why": "registration needed; description now from the page"
+ },
+ {
+  "i": 18,
+  "n": "Animal Craft",
+  "at": "Warren Township Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "ag": "ages 4 to 10 with a grown-up",
+   "ed": "Drop in any time from 3 to 5 to make an animal craft, while supplies last."
+  },
+  "why": "page requires parental supervision and says while supplies last"
+ },
+ {
+  "i": 19,
+  "n": "Small Motor Skills Academy",
+  "at": "Warren Township Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-02-26",
+    "2027-02-27"
+   ],
+   "ag": "ages 18 months to 4 with a grown-up",
+   "ed": "Games and activities to do with your child that work on small motor skills.",
+   "_q": "Small Motor Skills Academy, Friday, February 26: 11:00am - 2:00pm; also Saturday, February 27: 11:00am - 2:00pm"
+  },
+  "why": "the same session also runs Friday February 26 (event 18322765)"
+ },
+ {
+  "i": 20,
+  "n": "Science and Craft: Northern Lights",
+  "at": "Peapack & Gladstone Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "A half hour of science and art inspired by the northern lights. Sign-up opens January 4."
+  },
+  "why": "registration needed"
+ },
+ {
+  "i": 21,
+  "n": "Pokémon Escape Room",
+  "at": "Montgomery Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "Find clues and solve puzzles as a team to get out of a Pokémon-themed room before time runs out. Sign-up opens January 26."
+  },
+  "why": "registration needed; description now from the page"
+ },
+ {
+  "i": 22,
+  "n": "Science and Art Stations",
+  "at": "Montgomery Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "Families move between activity stations for science, technology, engineering, art and math, open from 10:30 to 4:30 both days."
+  },
+  "why": "page does not mention building or drop-in"
+ },
+ {
+  "i": 23,
+  "n": "Art Academy: Takashi Murakami",
+  "at": "Montgomery Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "Learn about the artist Takashi Murakami, then make a piece inspired by his work. Supplies are provided, and it helps to dress for a mess. Sign-up opens January 18."
+  },
+  "why": "registration needed"
+ },
+ {
+  "i": 24,
+  "n": "My First Book Club: Stitch's Valentine",
+  "at": "Montgomery Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "Families read Stitch's Valentine together, talk about it and do a matching activity. Books are provided. Sign-up opens January 20."
+  },
+  "why": "registration needed"
+ },
+ {
+  "i": 25,
+  "n": "Kids Craft: Valentine's Day",
+  "at": "Montgomery Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "A guided Valentine's Day craft for grade schoolers. Sign-up opens January 23."
+  },
+  "why": "registration needed"
+ },
+ {
+  "i": 26,
+  "n": "Family Sing-Along: Lovely Lyrics",
+  "at": "Montgomery Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1,
+   "ed": "A short concert and group sing-along of pop songs with live guitar. Sign-up opens January 29."
+  },
+  "why": "registration needed; page does not say the songs are for Valentine's week"
+ },
+ {
+  "i": 27,
+  "n": "Lunar New Year Lanterns",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 28,
+  "n": "Storytime and Craft: The Kissing Hand",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "ok"
+ },
+ {
+  "i": 29,
+  "n": "Local Author Storytime",
+  "at": "North Plainfield Memorial Library (Somerset County Library System)",
+  "verdict": "fixed",
+  "fix": {
+   "reg": 1
+  },
+  "why": "registration button is on the listing"
+ },
+ {
+  "i": 30,
+  "n": "Drinking Straw Day Necklaces",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 31,
+  "n": "Do You Want to Build a Snowman?",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 32,
+  "n": "Winter Clothing Stay and Play",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 33,
+  "n": "Craft and Book Talk: Frank's Red Hat",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 34,
+  "n": "Hot Cocoa Game Night for Teens",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 35,
+  "n": "Once Upon a Time Storytime",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 36,
+  "n": "Night Rhymes",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 37,
+  "n": "Rhythm and Rhyme",
+  "at": "Franklin Township Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 38,
+  "n": "Mini Noon Year's Eve Party",
+  "at": "Franklin Township Public Library",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "A short New Year's party with crafts and activities, then a countdown at noon."
+  },
+  "why": "page gives crafts, activities and a noon countdown; the nap line is not on the calendar"
+ },
+ {
+  "i": 39,
+  "n": "LEGO Club",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ },
+ {
+  "i": 40,
+  "n": "Afternoon Art Club",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ },
+ {
+  "i": 41,
+  "n": "Tinker Time",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "Kids take on a STEM activity for half an hour after school."
+  },
+  "why": "page only says a STEM activity"
+ },
+ {
+  "i": 42,
+  "n": "Mug Cakes for Teens",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ },
+ {
+  "i": 43,
+  "n": "Teen Crochet Club",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ },
+ {
+  "i": 44,
+  "n": "Storytime Adventures",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ },
+ {
+  "i": 45,
+  "n": "Scribble Time",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ },
+ {
+  "i": 46,
+  "n": "Build and Play",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "Toddlers and preschoolers try building, stacking and putting things together."
+  },
+  "why": "page does not mention knocking things down"
+ },
+ {
+  "i": 47,
+  "n": "Morning Rhymes",
+  "at": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ },
+ {
+  "i": 48,
+  "n": "Harvest Rhythms: A Sankranti Celebration",
+  "at": "North Edison Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 49,
+  "n": "Musical Traditions of the Arab World",
+  "at": "North Edison Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 50,
+  "n": "Ceramic Tile Craft",
+  "at": "North Edison Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 51,
+  "n": "Decorate a Rubber Duck",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 52,
+  "n": "Muslim Heritage Month Craft",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 53,
+  "n": "Design Your Own Puzzle",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 54,
+  "n": "Color Changing Cabbage Experiment",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 55,
+  "n": "Chess Club",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 56,
+  "n": "Web Design with 4-H",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 57,
+  "n": "Once Upon a Craft",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-19",
+    "2027-02-23",
+    "2027-03-02"
+   ]
+  },
+  "why": "February 23 and March 2 are on the calendar too, same time"
+ },
+ {
+  "i": 58,
+  "n": "Alphabet Soup",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-26",
+    "2027-02-09"
+   ]
+  },
+  "why": "February 9 is on the calendar too, same time"
+ },
+ {
+  "i": 59,
+  "n": "Muslim Heritage Month Storytime",
+  "at": "Clara Barton Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 60,
+  "n": "Learn to Loom Knit",
+  "at": "Clara Barton Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 61,
+  "n": "Sensory Investigators",
+  "at": "Clara Barton Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 62,
+  "n": "Loose Parts Play",
+  "at": "Clara Barton Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 63,
+  "n": "Family Storytime",
+  "at": "Clara Barton Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 64,
+  "n": "Sewing 101",
+  "at": "New Brunswick Free Public Library",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "A local sewing expert leads a new project each month. The minimum age is 10. Sign-up opens two weeks before each class."
+  },
+  "why": "plainer wording of the age limit; dates and hours match"
+ },
+ {
+  "i": 65,
+  "n": "Cuentos y Canciones",
+  "at": "New Brunswick Free Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 66,
+  "n": "Read and Play",
+  "at": "New Brunswick Free Public Library",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "Stories, songs and playtime for little ones in two languages, in the community room. The library suggests signing up."
+  },
+  "why": "page says it is a bilingual program with songs"
+ },
+ {
+  "i": 67,
+  "n": "Inclusion Club",
+  "at": "New Brunswick Free Public Library",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "Two sixth graders run this club, with stories, crafts and a few basic signs in American Sign Language."
+  },
+  "why": "real content from the page; it does not say all abilities"
+ },
+ {
+  "i": 68,
+  "n": "Family Night",
+  "at": "Keyport Free Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 69,
+  "n": "Family Fun",
+  "at": "Keyport Free Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 70,
+  "n": "Maker Mondays",
+  "at": "Keyport Free Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 71,
+  "n": "Games Galore",
+  "at": "Keyport Free Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 72,
+  "n": "Toddler Tuesdays",
+  "at": "Keyport Free Public Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 73,
+  "n": "Trilogy Repertory: Treasure Island (morning show)",
+  "at": "Bernards Township Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 74,
+  "n": "Trilogy Repertory: Treasure Island (afternoon show)",
+  "at": "Bernards Township Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 75,
+  "n": "Creature Comfort Read to the Dogs",
+  "at": "Bernards Township Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 76,
+  "n": "Preschool Yoga Storytime",
+  "at": "Bernards Township Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 77,
+  "n": "Tweens Fun",
+  "at": "Bernards Township Library",
+  "verdict": "fixed",
+  "fix": {
+   "web": "bernardslibrary.org/event-calendar/"
+  },
+  "why": "the link opened the March 11 sign-up page only; each date has its own page, so it now goes to the calendar"
+ },
+ {
+  "i": 78,
+  "n": "Drop In Chess Club",
+  "at": "Bernards Township Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 79,
+  "n": "Twilight Tales: Snow Fun",
+  "at": "Bernards Township Library",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "An evening family storytime with stories about winter. Kids can come in pajamas and bring a stuffed animal. No sign-up needed."
+  },
+  "why": "reworded to what the page says; Jan 5 is also on the calendar"
+ },
+ {
+  "i": 80,
+  "n": "S.T.E.M. After School",
+  "at": "Bernards Township Library",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "Kids in grades 2 through 5 use everyday household items to do experiments and craft projects after school."
+  },
+  "why": "reworded to what the page says"
+ },
+ {
+  "i": 81,
+  "n": "Book Buddies",
+  "at": "Bernards Township Library",
+  "verdict": "fixed",
+  "fix": {
+   "ed": "A story and a fun activity after school for kids in kindergarten, first and second grade."
+  },
+  "why": "reworded to what the page says"
+ },
+ {
+  "i": 82,
+  "n": "Lunar New Year Fan Decorating",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 83,
+  "n": "Light in a Jar",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 84,
+  "n": "Ramadan Storytime and Craft",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 85,
+  "n": "Pokemon Training Academy",
+  "at": "Edison Public Library (Main Library)",
+  "verdict": "ok"
+ },
+ {
+  "i": 86,
+  "n": "Move & Groove with Miss Jolie",
+  "at": "Clara Barton Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "i": 87,
+  "n": "Family Storytime",
+  "at": "North Edison Branch Library",
+  "verdict": "fixed",
+  "fix": {
+   "d": [
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02"
+   ]
+  },
+  "why": "March 2 is on the calendar too"
+ },
+ {
+  "i": 88,
+  "n": "LEGO Club",
+  "at": "North Edison Branch Library",
+  "verdict": "ok"
+ },
+ {
+  "host": "Franklin Township Public Library, Franklin Park Branch",
+  "verdict": "ok"
+ }
+]

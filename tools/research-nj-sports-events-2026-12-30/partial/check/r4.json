@@ -1,0 +1,290 @@
+[
+ {
+  "n": "North Newark Little League (Newark RBI)",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://nnll.leagueapps.com/",
+   "https://nnll.leagueapps.com/events/4984171-phr-roseville-sports-group-of-north-newark---newark-rbi-pitch-hit--run-2026"
+  ]
+ },
+ {
+  "n": "Just One Soccer League",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://clubs.bluesombrero.com/justonesoccerleague"
+  ],
+  "fix": {
+   "kc": null,
+   "ct": "$125 in 2026, referee fees included",
+   "hs": "Recreation season April through June: 10 weeks of practices, with a game every Saturday.",
+   "pk": "The league's address is 2 Grafton Avenue, Newark. We've checked but nowhere official lists this information.",
+   "wg": [
+    "The 2026 fee covered the season and the referees",
+    "A game every Saturday",
+    "Volunteer coaches with state soccer licenses"
+   ]
+  },
+  "why": "Price comes from a notice dated Dec 29, 2025 (spring 2026); page says both 10 practices and two a week, so that count is out; Grafton Avenue is the league's address, not named as a field."
+ },
+ {
+  "n": "First Tee of Essex County",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://essexcountyparks.org/golf/partners",
+   "https://essexcountyparks.org/_media/_data/EssexResource/golf-programs-and-resources.pdf"
+  ]
+ },
+ {
+  "n": "New Jersey Fencing Alliance",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.njfencingalliance.com/",
+   "https://www.njfencingalliance.com/schedule"
+  ],
+  "fix": {
+   "tip": "Ask at the front desk for the free 20-minute first lesson, no gear or experience needed. New fencers then buy a package of five more introductory lessons before joining the group classes."
+  },
+  "why": "The page says the other five introductory lessons are a paid package required before group classes, which a parent should know."
+ },
+ {
+  "n": "Cougar Soccer Club",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://cougarsoccerclub.teamsnapsites.com/",
+   "https://cougarsoccerclub.com/development-program/"
+  ]
+ },
+ {
+  "n": "South Orange-Maplewood Baseball (SOM Baseball)",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://sombaseball.teamsnapsites.com/",
+   "https://sombaseball.teamsnapsites.com/players/spring-rec-ball/age-levels/",
+   "https://sombaseball.teamsnapsites.com/registration/",
+   "https://sombaseball.teamsnapsites.com/important-dates/"
+  ]
+ },
+ {
+  "n": "Bloomfield Soccer Club",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://bloomfieldsoccerclub.ottosport.ai/"
+  ]
+ },
+ {
+  "n": "New Jersey Dare Devils Special Hockey",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "http://njdaredevils.net/",
+   "https://essexcountyparks.org/parks/codey-arena/partners"
+  ],
+  "fix": {
+   "tip": "Reach the team through its website to ask about joining and when the next skate is."
+  },
+  "why": "Dropped 'no online sign-up form', which no page says. Season months are assumed from the sport; club, ages and rink are confirmed on the county's current page."
+ },
+ {
+  "n": "East Orange YMCA youth swim and sports",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://metroymcas.org/eoy"
+  ],
+  "fix": {
+   "ct": "Class fees; no price listed. Vacation camp days are $36 to $46."
+  },
+  "why": "Page does post a vacation camp price: family $36, member $40, community $46."
+ },
+ {
+  "n": "Summit Lacrosse Club",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://www.summitlacrosseclub.com/registration"
+  ]
+ },
+ {
+  "n": "New Providence PAL",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://newprovidencepal.org/football/",
+   "https://newprovidencepal.org/"
+  ]
+ },
+ {
+  "n": "New Jersey Devils Youth Hockey Club",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "http://www.devilsyouth.com/",
+   "https://ltpdevils.leagueapps.com/events/5030438-codey-arena-with-devils-youth-fall-2026",
+   "https://essexcountyparks.org/parks/codey-arena/partners",
+   "https://www.learntoplay.nhl.com/locations/devils/",
+   "https://vip.sportsengine.com/devils-youth-hockey/?p=944"
+  ],
+  "fix": {
+   "ct": "The fall 2026 Learn to Play session was $295",
+   "hs": "Learn to Play for ages 5-9 ran seven Wednesdays in fall 2026, 4:45-5:45pm. Club teams start at age 6.",
+   "ed": "Beginner hockey at Codey Arena in a co-ed Learn to Play class, with club teams for kids who stick with it. The club also has programs for players with disabilities.",
+   "tip": "Ask whether the fee includes gear before you buy any. The NHL's Learn to Play program gives first-timers a full set to keep.",
+   "wt": "Ask whether Learn to Play includes gear before you buy any.",
+   "wg": [
+    "No skating experience needed for Learn to Play",
+    "Boys and girls learn together",
+    "Teams from age 6 to 19"
+   ],
+   "src": [
+    "https://ltpdevils.leagueapps.com/events/5030438-codey-arena-with-devils-youth-fall-2026",
+    "https://essexcountyparks.org/parks/codey-arena/partners",
+    "https://www.learntoplay.nhl.com/locations/devils/",
+    "https://vip.sportsengine.com/devils-youth-hockey/?p=944"
+   ],
+   "_ev": {
+    "what": [
+     "https://essexcountyparks.org/parks/codey-arena/partners",
+     "A complete range of ice hockey programs from the beginner level"
+    ],
+    "hs": [
+     "https://ltpdevils.leagueapps.com/events/5030438-codey-arena-with-devils-youth-fall-2026",
+     "Wednesdays, 4:45pm to 5:45pm"
+    ],
+    "ct": [
+     "https://ltpdevils.leagueapps.com/events/5030438-codey-arena-with-devils-youth-fall-2026",
+     "Regular 295.0"
+    ],
+    "ag": [
+     "https://ltpdevils.leagueapps.com/events/5030438-codey-arena-with-devils-youth-fall-2026",
+     "5 years old"
+    ]
+   }
+  },
+  "why": "The free clinics, spring girls' sessions and bring-your-own-gear line came from a stored home page titled Summer Camp '22; the NHL's program page says gear is given, so those are out."
+ },
+ {
+  "n": "Westfield PAL",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://westfieldpal.org/tackle-football/",
+   "https://westfieldpal.org/wrestling/",
+   "https://westfieldpal.org/girls-flag-football/",
+   "http://www.westfieldpal.org/"
+  ],
+  "fix": {
+   "ct": "Wrestling was $265 to $300 for 2026-27 with the uniform; no football price listed",
+   "wg": [
+    "Flag football for boys and for girls",
+    "Beginner wrestling for grades K-3",
+    "A flag football team for kids with special needs"
+   ]
+  },
+  "why": "Girls' flag page is a stored copy for fall 2024, so its grades are out of the bullets (the home page still lists the program); the residents-only heads-up is also from 2024."
+ },
+ {
+  "n": "Union County Mudturtles Rugby",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://www.mudturtlerfc.com/",
+   "https://www.mudturtlerfc.com/clubs/youth-flag/cranford/"
+  ],
+  "fix": {
+   "hs": "Youth flag and tackle, with a spring team. Free beginner clinics for U12 and U14 ran on Saturday mornings in October 2026."
+  },
+  "why": "Clinics were for U12/U14 and are over; no season dates are posted beyond a mention of a spring team."
+ },
+ {
+  "n": "Community First Soccer",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://www.communityfirstsoccer.com/",
+   "https://form.jotform.com/262013391066147"
+  ]
+ },
+ {
+  "n": "Linden PAL Little League",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://linden-nj.gov/category/linden-p-a-l/"
+  ]
+ },
+ {
+  "n": "Linden Pop Warner Football",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://linden-nj.gov/?p=40845"
+  ],
+  "fix": {
+   "hs": "Late July into November. In 2026, practice was 6-8pm from July 22 to November 20."
+  },
+  "why": "Page gives November 20 as the last day, not mid-November."
+ },
+ {
+  "n": "Essex County Codey Arena",
+  "kind": "tag",
+  "verdict": "fixed",
+  "read": [
+   "https://essexcountyparks.org/facilities/codey-arena/programs"
+  ],
+  "fix": {
+   "add": {
+    "hs": "Public sessions Fri, Sat and Sun; extra holiday sessions Dec 26-Jan 3. Learn to Skate classes run in seven-week sessions on Fridays, Saturdays and Sundays.",
+    "xt": [
+     [
+      "2027-01-04",
+      "hs",
+      "; extra holiday sessions Dec 26-Jan 3",
+      ""
+     ]
+    ]
+   }
+  },
+  "why": "Learn to Skate confirmed (fall session, 7 weeks); added a lapse for the holiday-session wording, which goes stale January 4."
+ },
+ {
+  "n": "Union County free youth swimming lessons",
+  "kind": "place",
+  "verdict": "ok",
+  "read": [
+   "https://ucnj.org/county-of-union-swimming-lesson-registration-form/"
+  ]
+ },
+ {
+  "n": "Salvation Army Newark Westside Basketball",
+  "kind": "place",
+  "verdict": "fixed",
+  "read": [
+   "https://easternusa.salvationarmy.org/new-jersey/newark/basketball",
+   "https://www.salvationarmyusa.org/nj/newark/springfield-avenue-corps/",
+   "https://www.salvationarmyusa.org/nj/newark/springfield-avenue-corps/youth-services/"
+  ],
+  "fix": {
+   "pa": null,
+   "hs": "Seasonal, with weekly practices and games on the Westside court.",
+   "pk": "699 Springfield Avenue, Newark. We've checked but nowhere official lists this information.",
+   "tip": "Call the Westside center at 973-375-5933 to ask when the next season starts and how to sign up.",
+   "wt": "Call 973-375-5933 to ask about the next season.",
+   "web": "salvationarmyusa.org/nj/newark/springfield-avenue-corps/youth-services",
+   "src": [
+    "https://www.salvationarmyusa.org/nj/newark/springfield-avenue-corps/youth-services/",
+    "https://www.salvationarmyusa.org/nj/newark/springfield-avenue-corps/",
+    "https://easternusa.salvationarmy.org/new-jersey/newark/basketball"
+   ],
+   "_address": "699 Springfield Avenue, Newark, NJ",
+   "_pin": "The Salvation Army building at 699 Springfield Avenue"
+  },
+  "why": "Street address found on the current Salvation Army page, which still lists seasonal youth basketball. The old page's sign-up form is an undated stored copy on a site that now forwards elsewhere; ages and leagues come only from it."
+ }
+]
