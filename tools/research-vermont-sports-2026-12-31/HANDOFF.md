@@ -1,13 +1,13 @@
 # Vermont kids' sports, classes, clubs and town rec: hand-off (PARTIAL)
 
-Snapshot 2026-12-31T22:05Z. Nothing here is live. Built for a future `vt/` folder in the shape `nh/` uses, on main at f7f14373.
+Snapshot 2026-12-31T22:13Z. Nothing here is live. Built for a future `vt/` folder in the shape `nh/` uses, on main at f7f14373.
 
-**State: first reading only.** 25 programs and 13 town rec entries, no map pins yet and not read a second time. Don't add these files to a site before that is done; a later push replaces this note.
+**State: first reading only.** 26 programs and 13 town rec entries, no map pins yet and not read a second time. Don't add these files to a site before that is done; a later push replaces this note.
 
 | County | Programs |
 |---|---|
+| Chittenden | 5 |
 | Windsor | 4 |
-| Chittenden | 4 |
 | Washington | 3 |
 | Rutland | 3 |
 | Orange | 2 |
