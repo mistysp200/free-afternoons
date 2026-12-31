@@ -1,0 +1,337 @@
+# Pins to look up
+
+Name | town | address | what to pin. Every `ll` is null and none was typed by hand.
+
+### places-1-dated-first.json
+
+- Bow Ridge Little League (northwest Calgary baseball) | Calgary | 37 Silver Springs Drive NW, Calgary | Silver Springs ball diamonds (approximate pin)
+- Calgary East Little League | Calgary | Jack James High School, Calgary (ball diamonds) | Ball diamonds at Jack James High School (approximate pin)
+- Calgary Speed Skating Association | Calgary | 288 Collegiate Boulevard NW, Calgary, AB T2N 1N4 | Olympic Oval
+- EMSA North (community and adaptive soccer) | Edmonton | 11113 113 Street NW, Edmonton | Central Lions Recreation Centre
+- Olympian Swim Club (Mini O's) | Edmonton | 2051 Leger Road NW, Edmonton, AB | Terwillegar Community Recreation Centre
+- FliteWay Skating Club | Edmonton | 13025 112 Street NW, Edmonton, AB | Grand Trunk Arena
+- Imagine Gymnastics Olds | Olds | 4210 46 Avenue, Olds, AB T4H 1T9 | the gym at 4210 46 Avenue
+- Rocky Mountain Dive Club | Calgary | 2225 Macleod Trail South, Calgary, AB T2G 5B6 | MNP Community & Sport Centre
+- Strathmore Skating Club | Strathmore | Strathmore, AB | town centre; arena not named by the club (approximate pin)
+- Airdrie Skating Club | Airdrie | Genesis Place, Airdrie, AB | Genesis Place Twin Arena
+- Edmonton Fencing Club | Edmonton | 3925 99 Street NW, Edmonton, AB T6E 6M4 | Edmonton Fencing Club
+- Edmonton Springboard and Platform Diving Club (Learn to Dive) | Edmonton | 9100 Walterdale Hill NW, Edmonton, AB | Kinsmen Sports Centre
+- Kodokwai Judo Club | Edmonton | 7121 104 Street NW, Edmonton, AB T6E 4B7 | Kodokwai Judo Club main dojo
+- St. Albert Gymnastics Club | St. Albert | 2A Riel Drive, St. Albert, AB T8N 3Z7 | the gym at 2A Riel Drive
+- Sherwood Park Ball Hockey | Sherwood Park | Broadmoor Arena, Sherwood Park, AB | Broadmoor Arena (use the waiting card's pin)
+- Sherwood Park Curling Club juniors | Sherwood Park | 199 Georgian Way, Sherwood Park, AB T8A 2W9 | Glen Allan Recreation Complex
+- Ardrossan Strathcona Figure Skating Club | Ardrossan | 80 1st Avenue, Ardrossan, AB T8E 2A2 | Ardrossan Recreation Complex (use the waiting card's pin)
+- Olds Figure Skating Club | Olds | Olds, AB (likely the Olds Sportsplex, 5133 52 Street, but the club's pages don't name it) | the Olds Sportsplex if confirmed, else the town (approximate pin)
+- Volleydome youth volleyball | Calgary | #250, 10 Stonehill Place NE, Calgary, AB T3N 1T7 | Volleydome building
+- CALTAF Cheetahs (Calgary Track and Field Club) | Calgary | Foothills Athletic Park, 2431 Crowchild Trail NW, Calgary | Foothills Athletic Park track
+- CCA Figure Skating Club | Calgary | 2390 47 Avenue SW, Calgary, AB T2T 5W5 | Flames Community Arenas
+- Shumka School of Dance | Edmonton | 10515 111 Street NW, Edmonton, AB T5H 3E8 | Shumka Dance Centre
+- Swamp Donkey Musical Theatre youth courses | Bragg Creek | 6, 16 White Avenue, Bragg Creek, AB T0L 0K0 | the theatre group's space at 6, 16 White Avenue
+- Badminton Academy (Badminton Alberta) | Calgary | 2000 Southland Drive SW, Calgary, AB T2V 4S4 | Southland Leisure Centre (one of five locations)
+- St. Albert Rugby Football Club minis and juniors | St. Albert | 51 Riel Drive, St. Albert, AB T8N 3Z3 | the rugby club at 51 Riel Drive
+- Pumphouse Theatre drama classes | Calgary | 2140 Pumphouse Avenue SW, Calgary, AB | the theatre building
+- Decidedly Jazz Danceworks youth classes | Calgary | 111 12 Avenue SE, Calgary, AB | the DJD Dance Centre building
+- Calgary Junior Chess Centre tournaments | Calgary | Unit 408, 10325 Bonaventure Drive SE, Calgary, AB | 10325 Bonaventure Drive SE (Willow Park Centre)
+- Okotoks Skating Club | Okotoks | 99 Okotoks Drive, Okotoks, AB | Okotoks Recreation Centre arenas
+- Edmonton Synchronized Skating Club (Learn to Skate) | Edmonton | 2704 17 Street NW, Edmonton, AB | The Meadows Community Recreation Centre
+- Edmonton Ski Club Snow School | Edmonton | 9613 96 Avenue NW, Edmonton, AB T6C 2B3 | Edmonton Ski Club
+- Edmonton Rhythmic Gymnastics (ERSGA) | Edmonton | 11160 135 Street NW, Edmonton, AB T5M 3M7 | Coronation Park Sports and Recreation Centre
+- Edmonton Musical Theatre | Edmonton | 13915 115 Avenue NW, Edmonton, AB T5M 4B6 | Woodcroft Community Hall
+- Strathcona Community League art classes | Edmonton | 10140 86 Avenue NW, Edmonton | Strathcona Community League hall
+- St. Albert Skating Centre | St. Albert | 400 Campbell Road, St. Albert, AB T8N 5A3 | the arenas at Servus Credit Union Place
+- UCalgary youth track and field | Calgary | 2500 University Drive NW, Calgary, AB T2N 1N4 | University of Calgary Kinesiology complex; class location not named (approximate pin)
+- Special Olympics Calgary (youth sports) | Calgary | 2225 Macleod Trail SE, Calgary | MNP Community & Sport Centre
+- Edmonton Whitewater Paddlers (youth kayaking) | Edmonton | 9100 Walterdale Hill NW, Edmonton, AB | Kinsmen Sports Centre (winter pool)
+- UCalgary Gymnastics Centre | Calgary | 2500 University Drive NW, Calgary, AB T2N 1N4 | Dr. Roger Jackson Kinesiology B building, University of Calgary
+- Calgary Young People's Theatre classes | Calgary | 2007 10 Avenue SW, Calgary, AB T3C 0K4 | West Village Theatre, the first campus listed
+- Highwood Current Swim Club | High River | High River, AB | High River; the club's pool is not on the pages read (approximate pin)
+- Field Hockey Futures (University of Calgary) | Calgary | 2500 University Drive NW, Calgary, AB T2N 1N4 (Gold Gym, KNA 124) | University of Calgary Kinesiology A building
+- Dynamyx Gymnastics Club | St. Albert | 110-175 Carleton Drive, St. Albert, AB T8N 7X9 | the gym at 175 Carleton Drive
+- Minds in Motion science clubs (University of Calgary) | Calgary | 2500 University Drive NW, Calgary, AB T2N 1N4 | University of Calgary main campus, Kinesiology or Schulich Engineering (approximate pin)
+- Grindstone Theatre School | Edmonton | 9562 82 Avenue NW, Edmonton, AB T6C 1B9 | Grindstone Theatre School Studio
+- GO Sports Edmonton volleyball (Volleyball Alberta) | Edmonton | Saville Community Sports Centre, 11610 65 Avenue NW, Edmonton | Saville Community Sports Centre
+- Leduc Skating Club | Leduc | 4330 Black Gold Drive, Leduc, AB | Leduc Recreation Centre
+- West Hillhurst Community Association youth programs | Calgary | 1940 6 Avenue NW, Calgary, AB T2N 0W3 | West Hillhurst Community Centre
+- Mount Royal University adapted activity program (CAPA) | Calgary | 4825 Mount Royal Gate SW, Calgary, AB T3E 6K6 | Mount Royal University Recreation, Stanley Gym
+- St. Albert Children's Theatre | St. Albert | #105, 125 Carleton Drive, St. Albert, AB | City Arts Space, 125 Carleton Drive
+- Centennial Little League (north Calgary baseball) | Calgary | 375 Sandarac Drive NW, Calgary | Sandarac ball diamonds (approximate pin)
+- Black Boys Code Edmonton | Edmonton | 10215 108 Street NW, Edmonton | NorQuest College
+- Quickdraw Animation Society youth classes | Calgary | 2011 10 Avenue SW, Calgary, AB T3C 0K4 | the building at 2011 10 Avenue SW
+- YouthWrite | Edmonton | 3005 119 Street NW, Edmonton | Providence Centre
+- West Valley Softball | Calgary | 10221 15 Street NE, Calgary (winter training); no diamond address posted | Northwest Calgary; diamonds unnamed. Winter training site is Absolute Sports, 10221 15 Street NE (approximate pin)
+- Calgary Mandarin School | Calgary | 8706 Elbow Drive SW, Calgary, AB T2V 1L2 | Woodman Junior High School
+
+### places-2-calgary.json
+
+- Stamps Flag Football | Calgary | 814 13 Avenue NE, Calgary | Renfrew Athletic Park
+- Foothills Little League (Calgary) | Calgary | Confederation Park, Calgary (Majors and Seniors diamonds) | Confederation Park ball diamonds (approximate pin)
+- Lakeview Bobcats Community Soccer | Calgary | 6110 34 Street SW, Calgary, AB T3E 5L6 | Lakeview Community Association fields
+- Northwest Little League (Calgary) | Calgary | 8901 Nose Hill Drive NW, Calgary, AB T3G 5T3 | Arbour Lake ball diamonds (approximate pin)
+- Calgary Hornets Rugby Club (minis and juniors) | Calgary | Quarry Park YMCA field, 24 Street SE, Calgary | Field at Remington YMCA in Quarry Park (approximate pin)
+- Calgary Foothills Soccer Club | Calgary | 111 Exploration Avenue SE, Calgary, AB T3S 0B6 | Calgary Foothills Soccer Club indoor centre
+- Calgary Blizzard Soccer Club | Calgary | 5563 112 Avenue NW, Calgary | Heidelberg Park soccer fields
+- West Hill Softball | Calgary | Glenbrook diamonds 1 and 3, Calgary | Glenbrook ball diamonds (1 and 3) (approximate pin)
+- Calgary Irish Rugby (minis and juniors) | Calgary | 4334 18 Street NE, Calgary, AB T2E 8P4 | Calgary Irish rugby clubhouse and field
+- Rugby for Kids at Calgary Rugby Park (Southern Alberta Rugby Union) | Calgary | 9025 Shepard Road SE, Calgary | Calgary Rugby Park
+- Soccer City FC (Cavalry FC at Peace Park) | Calgary | 2 Avenue and 8 Street SW, Calgary | Peace Park, downtown Calgary
+- Wolverines Hockey Club | Calgary | 240 90 Avenue SE, Calgary, AB T2J 6P6 | Acadia Recreation Complex
+- Bow View Ringette Association | Calgary | Acadia Recreation Complex, 240 90 Avenue SE, Calgary, AB | Acadia Rec Centre arena (one of the club's rinks) (approximate pin)
+- Calgary Patriots Swim Club | Calgary | Glenmore Aquatic Centre, 5330 19 Street SW, Calgary, AB | Glenmore pool, where the starter squad trains
+- Girls Hockey Calgary | Calgary | Stew Hendry Arena, Calgary, AB | Stew Hendry Arena (Stew Hendry-Henry Viney Arenas)
+- Calgary Gymnastics Centre | Calgary | 179 Canada Olympic Road SW, Calgary, AB T3B 6B7 | CGC West gym
+- Foothills Nordic Ski Club | Calgary | Confederation Park Golf Course, 3204 Collingwood Drive NW, Calgary, AB | Confederation Park Golf Course ski trails
+- Southwest Hockey Association | Calgary | Cardel Rec South, 333 Shawville Boulevard SE, Calgary, AB T2Y 4H3 | Cardel Rec South arenas (one of the club's rinks) (approximate pin)
+- Hiro's Judo Club | Calgary | 1919 27 Avenue NE, Calgary, AB T2E 7E4 | club dojo
+- Trails West Hockey Association | Calgary | 2390 47 Avenue SW, Calgary, AB T2T 5W5 | Flames Community Arenas
+- Bow River Bruins Hockey | Calgary | 7809 43 Avenue NW, Calgary, AB | Bowness Sportsplex
+- McKnight Hockey Association | Calgary | 5206 68 Street NE, Calgary, AB T3J 3P8 | Northeast Sportsplex (approximate pin)
+- Killarney Swim Club | Calgary | 1919 29 Street SW, Calgary, AB | Killarney Aquatic & Recreation Centre
+- Calgary Rowing Club youth programs | Calgary | Calgary Rowing Club, North Glenmore Park, Calgary, AB | Calgary Rowing Club boathouse, North Glenmore Park (approximate pin)
+- CADS Calgary adaptive skiing and snowboarding | Calgary | WinSport, 88 Canada Olympic Road SW, Calgary, AB T3B 5R5 | WinSport ski hill day lodge
+- Altadore Gymnastic Club | Calgary | 128, 10905 48 Street SE, Calgary, AB T2C 1G8 | Altadore Gymnastic Club
+- Calgary Curling Club youth programs | Calgary | 720 3 Street NW, Calgary, AB T2N 1N9 | Calgary Curling Club
+- Calgary Swimming (UCSC Dinos) | Calgary | 5303 Bowness Road NW, Calgary, AB | Shouldice Aquatic Centre, where new members train
+- The Young Canadians School of Performing Arts | Calgary | Stampede Park, Calgary, AB | TransAlta Performing Arts Studios on the Stampede Youth Campus, if the map has it; otherwise Stampede Park (approximate pin)
+- Calgary Round-Up Band | Calgary | 640 14 Avenue SE, Calgary, AB T2G 1E8 | Calgary Arts Academy at 640 14 Avenue SE
+- Calgary Stetson Show Band | Calgary | Stampede Park, Calgary, AB | Stampede Park, Stampede Youth Campus (approximate pin)
+- Calgary Police Cadet Corps | Calgary | 5111 47 Street NE, Calgary, AB | Calgary Police Service Headquarters (Westwinds)
+- Alberta Ballet Community Classes, Calgary | Calgary | 920 12 Avenue SW, Calgary, AB T2R 0J4 | Alberta Ballet's Calgary studio building
+- Alexandra Writers' Centre youth clubs | Calgary | 460, 1721 29 Avenue SW, Calgary, AB T2T 6T7 | cSPACE Marda Loop
+- Youth Singers of Calgary | Calgary | 1371 Hastings Crescent SE, Calgary, AB T2G 4C8 | ATCO Performing Arts Centre
+- Calgary Girls Choir | Calgary | 3704 37 Street SW, Calgary, AB T3E 3C3 | Knox Presbyterian Church
+- Mount Royal University Conservatory youth music and drama | Calgary | 4825 Mount Royal Gate SW, Calgary, AB T3E 6K6 | Taylor Centre for the Performing Arts, Mount Royal University
+- Alliance Française Calgary youth French classes | Calgary | 350, 1721 29 Avenue SW, Calgary, AB T2T 6T7 | cSPACE Marda Loop
+- North Mount Pleasant Arts Centre | Calgary | 523 27 Avenue NW, Calgary, AB | North Mount Pleasant Arts Centre
+- Wildflower Arts Centre | Calgary | 3363 Spruce Drive SW, Calgary, AB | Wildflower Arts Centre
+- Acadia Community Soccer | Calgary | 360 94 Avenue SE, Calgary, AB T2J 0E3 | Soccer fields at École de la Source (approximate pin)
+- Parkland Community Soccer (Calgary) | Calgary | 505 Parkvalley Road SE, Calgary, AB T2J 6M4 | Parkland Community Hall fields
+- Mount Pleasant Community Soccer (Calgary) | Calgary | École de la Rose Sauvage, Calgary | Field at École de la Rose Sauvage (approximate pin)
+- Calgary Rangers Soccer Club | Calgary | Calgary French & International School, Calgary | Calgary French & International School (approximate pin)
+- Calgary Minor Soccer Association | Calgary | 115, 5709 2 Street SE, Calgary, AB T2H 2W4 | Calgary Minor Soccer Association office (approximate pin)
+- Calgary Spartans Track and Field Club | Calgary | 2431 Crowchild Trail NW, Calgary | Foothills Athletic Park track
+- Calgary Minor Softball | Calgary | #306, 809 Manning Road NE, Calgary | Calgary Minor Softball office (approximate pin)
+- West Hillhurst Youth Basketball | Calgary | 1940 6 Avenue NW, Calgary, AB T2N 0W3 | West Hillhurst Community Centre
+- Calgary Wildcats Football | Calgary | No practice field posted; west Calgary | West Calgary; practice field not named (approximate pin)
+- Vecova Adaptive Inclusive Rugby | Calgary | 9025 Shepard Road SE, Calgary | Calgary Rugby Park
+- Northwest Ringette (NW Ringette) | Calgary | Calgary, AB (northwest) | Northwest Calgary; no home arena named (approximate pin)
+- Calgary Crocs Underwater Hockey Club | Calgary | 2225 Macleod Trail SE, Calgary, AB | MNP Community & Sport Centre
+- Cascade Swim Club | Calgary | 9009 Fairmount Drive SE, Calgary, AB | Acadia pool, where the club started
+- Fencing Calgary | Calgary | Unit 12, 6325 12 Street SE, Calgary, AB | Fencing Calgary South
+- Calgary Sledge Hockey Association | Calgary | Calgary, AB | no arena named; use the city (approximate pin)
+- UCalgary adaptive youth programs | Calgary | 2500 University Drive NW, Calgary, AB T2N 1N4 | University of Calgary Kinesiology
+- South Calgary Ringette Association | Calgary | Calgary, AB (southwest) | Southwest Calgary; no home arena named (approximate pin)
+- Calgary Boys Choir | Calgary | 3602 8 Street SW, Calgary, AB T2T 3A7 | Christ Church Elbow Park
+- Silver Springs Community Association dance classes | Calgary | 5720 Silver Ridge Drive NW, Calgary, AB T3B 5E5 | Silver Springs community centre building
+- 2137 Calgary Highlanders Army Cadets | Calgary | 801 11 Street SW, Calgary, AB | Mewata Armouries
+- Tryzub School of Ukrainian Dance | Calgary | 115, 3953 112 Avenue SE, Calgary, AB | the studio unit at 3953 112 Avenue SE
+- JazzYYC Youth Lab Bands | Calgary | 4825 Mount Royal Gate SW, Calgary, AB T3E 6K6 | Taylor Centre for the Performing Arts, Mount Royal University (approximate pin)
+- Math Nite at the University of Calgary | Calgary | Math Sciences Building, 2500 University Drive NW, Calgary, AB T2N 1N4 | Math Sciences Building, University of Calgary
+- 52 City of Calgary Air Cadet Squadron | Calgary | 11 Sackville Drive SW, Calgary, AB | Southwood Community Association
+- North Calgary FC | Calgary | No facility named; north Calgary | North Calgary; no field named (approximate pin)
+- Calgary Field Lacrosse | Calgary | 5020 26 Avenue SW, Calgary | Practice field at 5020 26 Avenue SW (approximate pin)
+- Calgary Pee Wee Football Association | Calgary | No field posted; citywide | Calgary; no field named (approximate pin)
+- Calgary Stampede Showband | Calgary | Stampede Park, Calgary, AB | Stampede Park (approximate pin)
+- Calgary Fiddlers Association | Calgary | Calgary, AB | no rehearsal hall named; use the town pin (approximate pin)
+
+### places-3-edmonton.json
+
+- Edmonton Ultimate Players Association (youth leagues) | Edmonton | Foote Field, 11601 68 Avenue NW, Edmonton | Foote Field
+- Confederation Park Little League | Edmonton | 4430 111 Street NW, Edmonton | Confederation Park ball diamonds
+- EMSA South West (community and adaptive soccer) | Edmonton | 1331 Rutherford Road SW, Edmonton | Johnny Bright School
+- Edmonton Columbians Track and Field Club | Edmonton | Rollie Miles Athletic Field, Edmonton | Rollie Miles Athletic Field
+- Edmonton Harriers Track and Field Club | Edmonton | Rollie Miles Athletic Field, Edmonton | Rollie Miles Athletic Field
+- Greater Edmonton Lacrosse Council (minor box lacrosse) | Edmonton | 6520 Roper Road NW, Edmonton | Edmonton Soccer Centre South (called Southside Soccer Centre by the council)
+- Northeast Zone Baseball and Softball (NEZ Sports) | Edmonton | Edmonton | Northeast Edmonton town pin (approximate pin)
+- Edmonton Rugby Union (mini and junior rugby) | Edmonton | Edmonton | City of Edmonton (fields around the city) (approximate pin)
+- Free After-School Youth Programs (City of Edmonton) | Edmonton | 3804 139 Avenue NW, Edmonton | Clareview Community Recreation Centre
+- Green Shack summer playground program (City of Edmonton) | Edmonton | Edmonton | City of Edmonton (parks around the city) (approximate pin)
+- Free Play for Kids | Edmonton | 11000 Stadium Road NW, Edmonton | Commonwealth Community Recreation Centre
+- Edmonton Nordic Ski Club | Edmonton | 10955 50 Street NW, Edmonton, AB | Gold Bar Park ski area
+- Ortona Gymnastics Club | Edmonton | 11610 65 Avenue NW, Edmonton, AB | Ortona gym, South Campus
+- Edmonton Speed Skating Association | Edmonton | Victoria Park, River Valley Road NW, Edmonton, AB | Victoria Park oval (approximate pin)
+- Crestwood Curling Club Juniors | Edmonton | 14317 96 Avenue NW, Edmonton, AB T5N 0C5 | Crestwood Curling Club
+- Alberta Velodrome Youth Track School | Edmonton | 11160 135 Street NW, Edmonton, AB T5M 3M7 | Coronation Park Sports and Recreation Centre, velodrome
+- Edmonton Youth and Children's Choirs | Edmonton | 10740 19 Avenue NW, Edmonton | Southminster-Steinhauer United Church
+- Edmonton Youth Orchestra | Edmonton | Fine Arts Building, 88 Avenue and 112 Street NW, Edmonton | University of Alberta Fine Arts Building
+- BGCBigs Community Clubs (Edmonton) | Edmonton | 9425 109A Avenue NW, Edmonton | McCauley Club (one of six; the most central)
+- Korora Choirs | Edmonton | 8424 95 Avenue NW, Edmonton | St. Luke's Anglican Church
+- Cheremosh School of Dance | Edmonton | 4005 115 Avenue NW, Edmonton | Cheremosh Studio
+- Free After-School Youth Programs (Edmonton rec centres) | Edmonton | Clareview Community Recreation Centre, 3804 139 Avenue NW, Edmonton | Clareview Community Recreation Centre (the longest list of the eight)
+- Cantilon Choirs | Edmonton | 10209 123 Street NW, Edmonton, AB T5N 1N3 | Robertson-Wesley United Church
+- Edmonton Forest School Society | Edmonton | 10861 50 Street NW, Edmonton, AB T6A 2E5 | Gold Bar Park parking lot (Buffalo Wallow playspace)
+- East Park Little League | Edmonton | 9700 28 Avenue NW, Edmonton | John Fry Sports Park ball diamonds
+- Edmonton Thunder Track and Field Club | Edmonton | Rollie Miles Athletic Field, Edmonton | Rollie Miles Athletic Field
+- Ritchie Community League Sportball | Edmonton | 7727 98 Street NW, Edmonton | Ritchie Community League hall
+- Capital District Minor Football Association | Edmonton | Edmonton | City of Edmonton (fields around the city) (approximate pin)
+- Southwest United Soccer Club | Edmonton | 5990 16 Avenue SW, Edmonton | Ivor Dent Sports Park
+- Juventus Soccer Club | Edmonton | 6850 88 Street NW, Edmonton | Argyll sports fields and clubhouse
+- Edmonton Elks Youth Flag Football League | Edmonton | 11000 Stadium Road NW, Edmonton | Clarke Stadium
+- For Girls, By Girls and girls' drop-in sports (City of Edmonton) | Edmonton | 2051 Leger Road NW, Edmonton | Booster Juice (Terwillegar) Recreation Centre
+- Edmonton Youth Basketball Association | Edmonton | 7111 56 Avenue NW, Edmonton | EYBA Centre
+- EMSA West (community soccer) | Edmonton | 10515 170 Street NW, Edmonton | EMSA West office
+- EMSA South (Mill Woods community soccer) | Edmonton | 84, 4003 98 Street NW, Edmonton | EMSA South office
+- Orcas Artistic Swimming | Edmonton | 2051 Leger Road NW, Edmonton, AB | Terwillegar Community Recreation Centre
+- Edmonton Keyano Swim Club | Edmonton | 9100 Walterdale Hill NW, Edmonton, AB | Kinsmen Sports Centre
+- Nova Artistic Swimming | Edmonton | 9100 Walterdale Hill NW, Edmonton, AB | Kinsmen Sports Centre
+- Tokugawa Judo Club | Edmonton | 9647 62 Avenue NW, Edmonton, AB | Tokugawa Judo Club dojo
+- Edmonton Rowing Club (junior rowing) | Edmonton | Buena Vista Park, Edmonton, AB | Buena Vista Park, boathouse by the river (approximate pin)
+- Confederation Hockey Club | Edmonton | Kinsmen Arena, Edmonton, AB | Kinsmen Arena (also uses Tipton and Terwillegar arenas) (approximate pin)
+- Paralympic Sports Association Junior Sledge Hockey | Edmonton | Edmonton, AB | Edmonton town pin; no rink named for the junior night (approximate pin)
+- Elena's Rhythmic Gymnastics Club | Edmonton | 2111 Haddow Drive NW, Edmonton, AB | The Ridge Community League building, Haddow
+- SWAT Hockey (SWAT Thunder) | Edmonton | 2051 Leger Road NW, Edmonton, AB | Terwillegar Community Recreation Centre arenas (approximate pin)
+- Whitemud West Hockey Association | Edmonton | West Edmonton arenas | A west-end arena; none named yet (approximate pin)
+- Hawks Athletic Club (minor hockey) | Edmonton | Northwest Edmonton arenas | A northwest arena; none named yet (approximate pin)
+- Mill Woods Hockey (SEERA) | Edmonton | 2704 17 Street NW, Edmonton, AB | The Meadows Community Recreation Centre, where U7 usually skates
+- Greater Edmonton Racing Canoe and Kayak Club | Edmonton | Northeast River Valley Park, Edmonton, AB | Northeast River Valley Park boat area (approximate pin)
+- Parkview Karate | Edmonton | 9135 146 Street NW, Edmonton, AB T5R 4L5 | Parkview Community Hall
+- Edmonton Riptides Water Polo Club | Edmonton | 2051 Leger Road NW, Edmonton, AB T6R 0R9 | Terwillegar Community Recreation Centre
+- Kids Run Wild (Edmonton Overlanders Orienteering Club) | Edmonton | 2909 113 Avenue NW, Edmonton, AB | Rundle Park, one of several parks used (approximate pin)
+- La Girandole | Edmonton | 8627 rue Marie-Anne-Gaboury (91 Street), Edmonton, AB T6C 3N1 | La Cité francophone
+- 395 Air Cadet Squadron | Edmonton | 11807 Kingsway NW, Edmonton | 11807 Kingsway NW
+- Alberta Ballet Community Classes, Edmonton | Edmonton | 11205 107 Avenue NW, Edmonton | Alberta Ballet Studios (Ruth Carse Centre for Dance)
+- Nîkânîw Indigenous Youth Leadership Program | Edmonton | 3804 139 Avenue NW, Edmonton | Clareview Community Recreation Centre
+- Alliance Française d'Edmonton youth French classes | Edmonton | 10424 123 Street NW, Edmonton, AB T5N 1N7 | Alliance Française d'Edmonton
+- Edmonton Suzuki Piano School | Edmonton | Edmonton | Town pin; lessons are spread over the city (approximate pin)
+- Africa Centre youth programs | Edmonton | 3804 139 Avenue NW, Edmonton, AB T5Y 3G4 | Clareview Community Recreation Centre (basketball)
+- Edmonton Chess Club | Edmonton | 10840 124 Street NW, Edmonton | Edmonton Chess Club, unit 204
+- Junior Forest Wardens, Edmonton Sasquatches | Edmonton | Edmonton | Town pin; no meeting place is given (approximate pin)
+- 59th Edmonton Scout Group | Edmonton | Edmonton | Town pin; no meeting hall is named (approximate pin)
+- Girl Guides in Edmonton | Edmonton | Edmonton | Town pin; units meet all over the city (approximate pin)
+- 570 Sir Winston Churchill Air Cadet Squadron | Edmonton | 11630 109 Street NW, Edmonton | Brigadier James Curry Jefferson Armoury
+- Forza FC Grassroots Soccer | Edmonton | Edmonton | North Edmonton (no field named) (approximate pin)
+- Mayfield Figure Skating Club | Edmonton | Callingwood Arena, Edmonton, AB | Callingwood Arena (approximate pin)
+- 180 Army Cadet Corps (20th Field Artillery Regiment) | Edmonton | 11410 Kingsway NW, Edmonton, AB T5G 0X4 | Alberta Aviation Museum
+- St. Martin Children's Strings Society | Edmonton | St. Martin Catholic School, Edmonton | St. Martin Catholic School (approximate pin)
+- Zebra Robotics Edmonton Southeast | Edmonton | 2332 Ellwood Drive SW, Edmonton, AB T6X 0A9 | 2332 Ellwood Drive SW
+- HSCF Edmonton (Christian homeschool families) | Edmonton | 10405 142 Street NW, Edmonton | Faith Community Church
+
+### places-4-calgary-ring.json
+
+- Airdrie Edge Gymnastics | Airdrie | 800 East Lake Boulevard, Airdrie, AB T4A 2K9 | the gym at 800 East Lake Blvd
+- BGC Airdrie | Airdrie | 200 East Lake Crescent, Airdrie, AB | Ron Ebbesen Arena (The Centre)
+- Bragg Creek Bears Recreational Hockey League | Bragg Creek | Bragg Creek Community Centre, Bragg Creek, AB | Bragg Creek Community Centre outdoor rink
+- Chestermere Crushers Baseball | Chestermere | 201 West Chestermere Drive, Chestermere, AB T1X 1B2 | ball diamond at the Chestermere Recreation Centre
+- Cochrane Skating Club | Cochrane | 609 4 Ave N, Cochrane, AB | Cochrane Arena
+- UCalgary Gymnastics Cochrane | Cochrane | 800 Griffin Rd E, Cochrane, AB T4C 2B8 | SLS Centre, gymnastics area
+- Cochrane BMX | Cochrane | End of Range Road 43 off Cochrane Lake Road West, near Cochrane, AB | Cochrane BMX track at the dead end of Range Road 43
+- BGC Cochrane and Area | Cochrane | 204 5 Avenue, Unit 3, Cochrane, AB T4C 2E2 | The CLUB teen space
+- Crossfield Minor Baseball | Crossfield | 1802 McCaskill Drive, Crossfield, AB | Crossfield ball diamonds 2 and 3
+- High River Minor Soccer | High River | Senator Riley School, High River, AB | Senator Riley School gym and fields
+- Foothills Minor Hockey Association | High River | 228 12 Avenue SE, High River, AB | Bob Snodgrass Recreation Complex arena
+- High River Minor Baseball Association | High River | Birchwood Park, Happy Trails, High River, AB | Birchwood Park ball diamonds
+- Indus Ringette Association | Indus | 225155A Range Road 281A, Indus, AB | Indus Recreation Centre arena
+- Okotoks United Soccer Club | Okotoks | 209, 11 Elizabeth Street, Okotoks, AB (office) | Okotoks; fields not named (approximate pin)
+- Okotoks Basketball Association | Okotoks | Meadow Ridge School, 21 Chinook Arch Way, Okotoks, AB | Meadow Ridge School
+- 1st Okotoks Scouts | Okotoks | Ecole Percy Pegler School, Okotoks, AB | Percy Pegler School
+- Strathmore Gymnastics Centre | Strathmore | 70 Slater Rd, Bay I, Strathmore, AB T1P 1J3 | the gym building, second red building at 70 Slater Rd
+- Strathmore Polominos Water Polo Club | Strathmore | Strathmore Aquatic Centre, Strathmore, AB | Strathmore Aquatic Centre
+- Wheatland Society of Arts | Strathmore | 115A 3 Ave, Strathmore, AB | the studio at 115A 3 Ave
+- Airdrie BMX Club | Airdrie | Airdrie, AB | Airdrie BMX track (approximate pin)
+- Airdrie and District Soccer Association | Airdrie | 505 Gateway Road NE, Suite 1000, Airdrie, AB T4A 2K9 | club office
+- XC Bragg Creek Ski and Bike Society | Bragg Creek | Bragg Creek, AB | Bragg Creek; meeting place not on the pages (approximate pin)
+- Ice Edge Skating Club | Chestermere | 201 West Chestermere Drive, Chestermere, AB T1X 1B2 | Chestermere Recreation Centre arena
+- Crossfield Figure Skating Club | Crossfield | 920 Mountain Ave, Crossfield, AB | Pete Knight Memorial Arena
+- Crossfield Minor Soccer Association | Crossfield | McCaskill Park, Crossfield, AB | McCaskill Park soccer fields
+- High River Otters Swim Club | High River | 228 12 Avenue SE, High River, AB | Bob Snodgrass Recreation Complex pool
+- High River Skating Club | High River | 228 12 Avenue SE, High River, AB | Bob Snodgrass Recreation Complex arena
+- Nanton Minor Hockey Association | Nanton | 2122 18 St, Nanton, AB T0L 1R0 | Tom Hornecker Recreation Centre
+- Foothills Artistic Swimming | Okotoks | 99 Okotoks Drive, Okotoks, AB | Okotoks Recreation Centre pool
+- Okotoks BMX | Okotoks | Okotoks, AB | Okotoks BMX track; address not on the club's pages (approximate pin)
+- Foothills Minor Ball Association | Okotoks | Okotoks, AB | home diamonds to be found (approximate pin)
+- Foothills Eagles Football | Okotoks | Foothills Composite High School, Okotoks, AB | Foothills Composite High School field
+- Strathmore Minor Baseball Association | Strathmore | Westmount School, Strathmore, AB | Westmount School ball diamonds
+- Strathmore Minor Ringette Association | Strathmore | Strathmore Family Centre Arena, Strathmore, AB | Strathmore Family Centre arena
+- Airdrie Raiders Football | Airdrie | East Lake soccer fields, Airdrie, AB | East Lake soccer fields
+- High River Army Cadets | High River | High River, AB | High River; meeting hall not on the site (approximate pin)
+
+### places-5-edmonton-ring.json
+
+- Strathcona Minor Hockey Association | Ardrossan | 80 1st Avenue, Ardrossan, AB T8E 2A1 | 80 1st Avenue, Ardrossan
+- Beaumont Soccer Association | Beaumont | 5001 Rue Eaglemont, Beaumont, AB | Beaumont Sport and Recreation Centre
+- Rabbit Hill Alpine Ski Club | Devon | 25512 Township Road 510D, Edmonton, AB | Rabbit Hill Snow Resort
+- Fort Saskatchewan Soccer (Arsenal) | Fort Saskatchewan | Fort Saskatchewan, AB | the town; no home field named (approximate pin)
+- Fort Gymnastics Club | Fort Saskatchewan | 9419 94 Avenue, Fort Saskatchewan, AB T8L 1N6 | the gym at 9419 94 Avenue
+- BGC Fort Saskatchewan | Fort Saskatchewan | 10090 93 Avenue, Fort Saskatchewan, AB T8L 1N4 | the club at 10090 93 Avenue
+- Elk Island Wild Minor Hockey | Lamont | 4844 48 Avenue, Lamont, AB T0B 2R0 | Lamont Arena
+- Leduc Soccer Association | Leduc | 3719 48 Avenue, Leduc, AB | Leduc Soccer Association (Lede fields if known)
+- Sturgeon Hockey Club | Morinville | Morinville, AB | the town; rinks not named (approximate pin)
+- Morinville Youth Loft | Morinville | 9502 100 Avenue, Morinville, AB | Morinville Community Cultural Centre
+- Sherwood Park Titans Lacrosse Association | Sherwood Park | Sherwood Park, AB | the town; arenas not named (approximate pin)
+- Sherwood Park Minor Baseball Association | Sherwood Park | Centennial Park, Sherwood Park, AB | the ball diamonds at Centennial Park, Sherwood Park (approximate pin)
+- Salto Gymnastics Club | Sherwood Park | 2025 Oak Street, Sherwood Park, AB T8A 0W9 | the gym at 2025 Oak Street
+- Sherwood Park Ringette | Sherwood Park | Broadmoor Arena, Sherwood Park, AB | Broadmoor Arena (use the waiting card's pin)
+- Sherwood Park Minor Hockey Association | Sherwood Park | 590 Broadmoor Boulevard, Sherwood Park, AB T8A 4Z2 | 590 Broadmoor Boulevard
+- BGC Strathcona County | Sherwood Park | #123, 2016 Sherwood Drive, Sherwood Park, AB | Park Centre, 2016 Sherwood Drive
+- Birch Bay Ranch | Sherwood Park | 51505 Range Road 215, Sherwood Park, AB | the ranch at 51505 Range Road 215
+- Tri Area Skating Club | Spruce Grove | 221 Jennifer Heil Way, Spruce Grove, AB | TransAlta Tri Leisure Centre
+- Spruce Grove Minor Hockey Association | Spruce Grove | Spruce Grove, AB | Spruce Grove town centre (approximate pin)
+- Ryu Senshi Judo Society | Spruce Grove | Unit 6, 100 King Street, Spruce Grove, AB T7X 0J6 | Ryu Senshi Judo dojo
+- Spruce Grove Aerials Gymnastics Club | Spruce Grove | 9 Tri Leisure Way, Suite 3381, Spruce Grove, AB | Spruce Grove Aerials gym
+- St. Albert Minor Hockey Association | St. Albert | 66 Hebert Road, St. Albert, AB | the association office and arena at 66 Hebert Road
+- St. Albert Minor Baseball Association | St. Albert | 215 Sturgeon Road, St. Albert, AB T8N 3G1 | the association office and diamonds at 215 Sturgeon Road
+- St. Albert Soccer Association | St. Albert | 61 Riel Drive, St. Albert, AB T8N 3Z3 | the soccer clubhouse and fields at 61 Riel Drive
+- Stony Plain Minor Hockey Association | Stony Plain | Stony Plain, AB | Glenn Hall Centennial Arena, 5300 52 Street, if a pin is wanted (town arena; not named on the club page) (approximate pin)
+- Beaumont Minor Hockey (BAHA) | Beaumont | Beaumont, AB | Beaumont town centre (approximate pin)
+- Beaumont Society School of Dance | Beaumont | Beaumont, AB | Beaumont town centre (approximate pin)
+- Fort Saskatchewan Skating Club | Fort Saskatchewan | Fort Saskatchewan, AB | the town; rink not named (approximate pin)
+- Redwater Minor Ball | Redwater | Centennial Park, Redwater, AB | the ball diamond at Centennial Park, Redwater
+- Phoenix FC (Sherwood Park soccer) | Sherwood Park | 3001 Buckingham Drive, Sherwood Park, AB T8H 0X5 | 3001 Buckingham Drive
+- Parkland Posse Lacrosse | Spruce Grove | Spruce Grove, AB | Spruce Grove town centre (approximate pin)
+- St. Albert BMX Association | St. Albert | 41 Riel Drive, St. Albert, AB T8N 3Z2 | the BMX track at 41 Riel Drive
+- Sturgeon Kendo Club | St. Albert | 17 Perron Street, St. Albert, AB | 17 Perron Street
+- St. Albert Tennis Club | St. Albert | 9A Mission Avenue, St. Albert, AB T8N 1H5 | the tennis courts at 9A Mission Avenue
+- 533 St. Albert Air Cadet Squadron | St. Albert | 17 Perron Street, St. Albert, AB | St. Albert Community Hall, 17 Perron Street
+- Vegreville and District Minor Hockey Association | Vegreville | Vegreville, AB | the town; arena not readable (approximate pin)
+- Svitlo Ukrainian Dancers (Vegreville Academy of Ukrainian Dance) | Vegreville | 4737 45 Avenue, Vegreville, AB T9C 1S1 | the festival grounds hall at 4737 45 Avenue (use the waiting card's pin)
+- Lamont Minor Ball | Lamont | Lamont, AB | the Lamont ball diamonds (approximate pin)
+- Tofield Skating Club | Tofield | Tofield, AB | the indoor rink in Tofield (approximate pin)
+- Vegreville Skating Club | Vegreville | Vegreville, AB | the town; rink not named (approximate pin)
+- Vegreville and District Youth Curling | Vegreville | Vegreville, AB | the curling rink in Vegreville (approximate pin)
+
+### places-6-west.json
+
+- Banff Minor Hockey Association | Banff | Banff, AB | the town; the rink isn't named on the sign-up page (approximate pin)
+- Canmore Nordic Ski Club | Canmore | Canmore Nordic Centre, Canmore, AB | the day lodge at the Canmore Nordic Centre (live card has coordinates)
+- Olds Minor Soccer Club (Mustangs) | Olds | Rotary Athletic Park, Olds, AB | Rotary Athletic Park soccer fields
+- 185 Olds Air Cadet Squadron | Olds | 5205 52 Street, Olds, AB | the hall at 5205 52 Street
+- BGC Olds & Area (The Zone Youth Centre) | Olds | 4911 51 Avenue, Olds, AB | The Zone at 4911 51 Avenue
+- Drayton Valley Skating Club | Drayton Valley | Drayton Valley, AB | Town centre (club gives only a mailing box; Team Auctions Centre, 5737 45 Avenue, is the town's arena) (approximate pin)
+- Pembina Nordic Ski Club (Bunnies and Jackrabbits) | Drayton Valley | 7010 Township Road 494, Brazeau County, AB | Pembina Nordic trailhead and lodge, Eagle Point Provincial Park
+- Drayton Valley Minor Hockey Association | Drayton Valley | 5737 45 Avenue, Drayton Valley, AB | Team Auctions Centre (Omniplex)
+- Brazeau Gymnastics Club | Drayton Valley | Unit 4, 5105 50 Street, Drayton Valley, AB | Brazeau Gymnastics Club gym
+- Drayton Valley Scouts and Guides (Scout/Guide Hall) | Drayton Valley | 4801 52 Avenue, Drayton Valley, AB | Drayton Valley Scout/Guide Hall
+- Brighter Futures Family Resource Society | Drayton Valley | 4743 46 Street, Drayton Valley, AB | Brighter Futures Family Resource Society
+- Lac Ste. Anne Minor Softball League | Onoway | Onoway, AB | Onoway town centre (approximate pin)
+- Rocky Minor Hockey Association (Rams) | Rocky Mountain House | Rocky Regional Recreation Centre, 5332 50 Street, Rocky Mountain House, AB | the recreation centre (live card has coordinates)
+- Banff Alpine Racers | Banff | Mt. Norquay ski area, Banff, AB | the base of Mt. Norquay
+- Olds Minor Baseball (Spitfires) | Olds | Olds, AB | the town; no diamond named (approximate pin)
+- Drayton Valley Riggers Rugby (youth) | Drayton Valley | Lions Park, Drayton Valley, AB | Lions Park sports fields (approximate pin)
+- Drayton Valley and District Soccer Association | Drayton Valley | Drayton Valley, AB | Town centre (approximate pin)
+- Drayton Valley Lightning Swim Club | Drayton Valley | 4700 West Valley Park Road, Drayton Valley, AB | Ricochet Oil Corp. Aquatic Centre (approximate pin)
+- Drayton Valley Neptunes Summer Swim Club | Drayton Valley | 4700 West Valley Park Road, Drayton Valley, AB | Ricochet Oil Corp. Aquatic Centre (approximate pin)
+- 733 Air Cadet Squadron (Drayton Valley) | Drayton Valley | 4801 43 Street, Drayton Valley, AB | Frank Maddock High School
+- Drayton Valley and District 4-H clubs | Drayton Valley | Drayton Valley, AB | Town centre (approximate pin)
+- Drayton Valley Homeschool Group | Drayton Valley | Drayton Valley, AB | Town centre (approximate pin)
+- Cremona Minor Hockey Association | Cremona | Cremona, AB | the village; no rink named (approximate pin)
+- Drayton Valley Minor Ball | Drayton Valley | Drayton Valley, AB | Town centre (approximate pin)
+
+### places-7-east-and-red-deer.json
+
+- Camrose Skating Club | Camrose | Camrose, AB | Encana Arena / Camrose Recreation Centre (approximate pin)
+- Wainwright Gymnastics Club | Wainwright | 700 2 Avenue, Wainwright, AB | Peace Memorial Multiplex
+- 3003 Battle River Army Cadets | Wainwright | Building 211, Tommy Prince Drill Hall, Base Wainwright, Wainwright, AB | Tommy Prince Drill Hall, or the base entrance if the hall can't be placed
+- Stettler Gymnastics | Stettler | 4902 51 Avenue, Stettler, AB | the gymnastics club's gym in Stettler
+- Three Hills Arts Academy | Three Hills | 201 5 Avenue NE, Three Hills, AB | the arts academy building
+- Millet Minor Hockey Association | Millet | 5400 45 Avenue, Millet, AB | Millet Agriplex (approximate pin)
+- Wainwright Minor Hockey Association | Wainwright | Wainwright, AB | Peace Memorial Multiplex arena, 700 2 Avenue (approximate pin)
+- 140 Cayuga Sea Cadets | Wainwright | Building 627, Base Wainwright, Wainwright, AB | Building 627, or the base entrance if it can't be placed
+- Wainwright Dance Academy | Wainwright | Wainwright, AB | the academy's studio in Wainwright (approximate pin)
+- Wainwright Minor Ball Association | Wainwright | Wainwright, AB | the main ball diamonds in Wainwright (approximate pin)
+- Castor, Consort and Coronation Minor Hockey (3 C's) | Castor | Castor, AB | the arena in Castor (approximate pin)
+- Drumheller Minor Hockey Association | Drumheller | Drumheller, AB | Drumheller Memorial Arena (approximate pin)
+- Hanna Minor Hockey Association | Hanna | Hanna, AB | the town arena in Hanna (approximate pin)
+- Kneehill Minor Hockey Association | Three Hills | Three Hills, AB | Centennial Arena, 202 3 Avenue NE, Three Hills (the town gives this address for the skating club) (approximate pin)
+- Provost Minor Hockey | Provost | Provost, AB | the arena in Provost (approximate pin)
+- Viking Minor Hockey | Viking | Viking, AB | the arena in Viking (approximate pin)
+- Greenshields 4-H Club | Wainwright | Wainwright, AB | town centre, Wainwright (approximate pin)
+- Three Hills/Ghost Pine 4-H Beef Club | Three Hills | Three Hills School, Three Hills, AB | Three Hills School (approximate pin)
