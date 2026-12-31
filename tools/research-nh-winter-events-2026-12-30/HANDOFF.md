@@ -1,6 +1,6 @@
 # New Hampshire winter events: hand-off for a PC session
 
-Made December 30, 2026. Nothing here is live and `main` was not touched. Built and tested against `main` at `1daf582c`.
+Made December 30, 2026. Nothing here is live and `main` was not touched. Built against `main` at `1daf582c`; Stage 1 was tested again on `0462e183`, after the Maine events went up, and passed.
 
 The ask, in the owner's words: "Flesh out areas that are thin etc". Later the same day: "let's finish existing research and then throttle back and focus on getting the site up to date". So the search stopped there, and what wasn't reached is listed below.
 
