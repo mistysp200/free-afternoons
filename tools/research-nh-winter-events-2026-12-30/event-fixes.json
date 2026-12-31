@@ -1,0 +1,196 @@
+[
+ {
+  "n": "Noon Year's Eve",
+  "at": "Cheshire Children's Museum",
+  "set": {
+   "s": [
+    null,
+    "11:00"
+   ],
+   "e": [
+    null,
+    "13:00"
+   ]
+  },
+  "why": "Shows as all day; it runs 11am to 1pm, when the museum closes. December 31 only, so skip it after that.",
+  "url": "https://www.cheshirechildrensmuseum.org/plan-your-visit/calendar"
+ },
+ {
+  "n": "Pre-K Stories & Play",
+  "at": "Whitefield Public Library",
+  "set": {
+   "skip": [
+    [
+     "2026-12-31"
+    ],
+    [
+     "2027-01-05"
+    ]
+   ]
+  },
+  "why": "Closed Tuesday, January 5 for a boiler replacement. It does run on December 31.",
+  "url": "https://whitefieldpubliclibrary.org/this-week-at-wpl"
+ },
+ {
+  "n": "Toddler Tales & Tunes",
+  "at": "Whitefield Public Library",
+  "set": {
+   "skip": [
+    [
+     "2026-12-31"
+    ],
+    null
+   ]
+  },
+  "why": "It runs on December 31; the library closes at noon.",
+  "url": "https://whitefieldpubliclibrary.org/this-week-at-wpl"
+ },
+ {
+  "n": "Cranapalooza",
+  "at": "Cranmore Tubing Park",
+  "set": {
+   "at": [
+    "Cranmore Tubing Park",
+    "Cranmore Mountain Resort"
+   ],
+   "d": [
+    [
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2027-01-01",
+     "2027-01-02",
+     "2027-01-09"
+    ],
+    [
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2027-01-01",
+     "2027-01-02",
+     "2027-01-09",
+     "2027-01-16",
+     "2027-01-17",
+     "2027-01-23",
+     "2027-01-30",
+     "2027-02-06"
+    ]
+   ]
+  },
+  "why": "Stops at January 9; the page goes on to February 6, on the Fairbank Lodge patio, not at the tubing park.",
+  "url": "https://cranmore.com/events/cranapalooza"
+ },
+ {
+  "n": "Music Fridays",
+  "at": "Gafney Library",
+  "set": {
+   "skip": [
+    null,
+    [
+     "2027-01-22"
+    ]
+   ]
+  },
+  "why": "January 22 is story time. Music is January 29, which is already listed.",
+  "url": "https://gafneylibrary.org/calendar-of-events/"
+ },
+ {
+  "n": "NH Maple Weekend at the Sugarhouse",
+  "at": "Remick Country Doctor Museum & Farm",
+  "remove": 1,
+  "why": "The March 20 open house is listed twice. The fuller record stays.",
+  "url": "https://www.remickmuseum.org/event/nh-maple-weekend-open-house/"
+ },
+ {
+  "n": "All-Ages Galactic Bowling",
+  "at": "ELMM Community Center (youth sports)",
+  "set": {
+   "s": [
+    null,
+    "18:00"
+   ],
+   "e": [
+    null,
+    "20:00"
+   ],
+   "ct": [
+    null,
+    "$15 a lane per hour for up to 5 people, shoes included"
+   ]
+  },
+  "why": "Shows as all day.",
+  "url": "https://www.elmmcenter.org/events.html"
+ },
+ {
+  "n": "Youth Valentine's Dance",
+  "at": "ELMM Community Center (youth sports)",
+  "set": {
+   "s": [
+    null,
+    "18:00"
+   ],
+   "e": [
+    null,
+    "20:00"
+   ],
+   "ed": [
+    "A valentine dance for kids at the community center.",
+    "An evening dance with food and music for families and kids through 6th grade."
+   ]
+  },
+  "why": "Shows as all day.",
+  "url": "https://www.elmmcenter.org/events.html"
+ },
+ {
+  "n": "Tiny Riot Baby & Toddler Party",
+  "at": "ELMM Community Center (youth sports)",
+  "set": {
+   "s": [
+    null,
+    "10:00"
+   ],
+   "e": [
+    null,
+    "12:00"
+   ],
+   "ed": [
+    "A party made for the littlest ones.",
+    "Music, bubbles, dancing, snacks and a bounce house for babies and toddlers."
+   ]
+  },
+  "why": "Shows as all day.",
+  "url": "https://www.elmmcenter.org/events.html"
+ },
+ {
+  "n": "February Vacation Drop-Ins",
+  "at": "ELMM Community Center (youth sports)",
+  "set": {
+   "n": [
+    "February Vacation Drop-Ins",
+    "Vacation Week Nerf Night"
+   ],
+   "d": [
+    [
+     "2027-02-22",
+     "2027-02-23",
+     "2027-02-24",
+     "2027-02-25",
+     "2027-02-26"
+    ],
+    [
+     "2027-02-22"
+    ]
+   ],
+   "ed": [
+    "A different activity each day of break: Nerf, galactic bowling, sledding, cupcake decorating and a bonfire with cocoa.",
+    "A Nerf night to open vacation week, with blasters, darts and eye protection to borrow. You can bring your own if it takes standard darts. Call 603-239-4316 for the start time."
+   ]
+  },
+  "why": "One all day record for five different days. The other four days are in events-stage1.json with their own hours. The Nerf flyer shows no time.",
+  "url": "https://www.elmmcenter.org/events.html"
+ }
+]
