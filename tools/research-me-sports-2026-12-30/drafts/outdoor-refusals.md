@@ -1,3 +1,0 @@
-- cobscookinstitute.org | 2026-12-30 | robots, on the filtered events list only (/events?tag=); other pages open
-- deerisleyachtclub.wildapricot.org | 2026-12-30 | robots, on /events only; other pages open
-- facebook.com/valleyracingteam | 2026-12-30 | robots
