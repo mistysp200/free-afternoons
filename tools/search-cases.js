@@ -117,6 +117,7 @@ module.exports = {
     ["train", 0, ["Wiscasset, Waterville & Farmington Railway"], 2],
     ["maritime", 0, ["Maine Maritime Museum"], 1],
     ["skool", 0, ["Abbot Fletcher Sailing School"], 3, { sounds: 1 }],
+    ["curling", "Belfast", ["Belfast Curling Club"], 1],
     ["xqzv", 0, [], 0, { none: 1 }],
   ],
   ab: [
