@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zyUg6+V29DKzmit8cD440j57JHN0qUybE+wlZmReI98=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9q4Gta2UJJ7kgCb4x6sGoJ9DIgyL/n06qXFNadgtENM=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="0a8183a3f0"><meta name="fa-more" content="places-more.js?v=c0c0937ef9"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="fe6a681d335a">
+<meta name="fa-data" content="3abf47bf3b"><meta name="fa-more" content="places-more.js?v=1ebce5171f"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="412137eb71af">
 <title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>
 <meta name="description" content="2600+ places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
 <link rel="canonical" href="https://freeafternoons.org/">
@@ -32,9 +32,9 @@
 <link rel="preload" href="fonts/fraunces-wordmark.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-wordmark-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="preload" href="places-list.js?v=dd9449f28e" as="script">
+<link rel="preload" href="places-list.js?v=6ec691fe95" as="script">
 <link rel="preload" href="eats.js?v=52fdab2379" as="script">
-<link rel="preload" href="events.js?v=66d7890009" as="script">
+<link rel="preload" href="events.js?v=f4b1ef1dc4" as="script">
 <link rel="preload" href="towns.js?v=2f80e31f53" as="script">
 <link rel="preload" href="homeschool.js?v=728cb8846b" as="script">
 <link rel="preload" href="reading.js?v=2e6def86ce" as="script">
@@ -1727,9 +1727,9 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="places-list.js?v=dd9449f28e"></script>
+<script src="places-list.js?v=6ec691fe95"></script>
 <script src="eats.js?v=52fdab2379"></script>
-<script src="events.js?v=66d7890009"></script>
+<script src="events.js?v=f4b1ef1dc4"></script>
 <script src="towns.js?v=2f80e31f53"></script>
 <script src="homeschool.js?v=728cb8846b"></script>
 <script src="reading.js?v=2e6def86ce"></script>
@@ -1977,6 +1977,7 @@ const SRCH=(()=>{
   const SYN=`birthday|bday|b day|birthday party|bday party
 thrift|thrift store|thrift shop|secondhand|second hand|secondhand store|resale|resale shop|consignment|consignment shop
 disc golf|discgolf|frisbee golf|frisbeegolf|frolf|folf|disk golf
+mine|mining|mine tour
 mini golf|minigolf|miniature golf|mini putt|miniputt|putt putt|puttputt|adventure golf|crazy golf
 skatepark|skate park|skateboard park|skate plaza|skateboarding park|bmx park
 playground|play ground|play area|play structure|tot lot|jungle gym|play equipment|adventure playground|nature playground|natural playground|swings|swing set|swingset|playscape|parquinho|parque infantil|aire de jeux|palaruan|plac zabaw|ملعب|놀이터|游乐场
@@ -2159,12 +2160,14 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
     ...(p.fl||[]).map(k=>AMEN[k]||"")].join(" ");
   /* a pick-your-own crop as search words: apples are "apple picking", pumpkins a "pumpkin patch", any berry "berries" */
   const cropWords=n=>[n,/apple/i.test(n)?"apple picking":"",/pumpkin/i.test(n)?"pumpkin patch":"",/berr/i.test(n)?"berries berry picking":""].join(" ");
+  /* picking is what such a farm is, not a detail in its text, so these phrases go in with the town, at weight 3: under a farm with the words in its name, over a place that only mentions them */
+  const PICK=[[/pumpkin/i,"pumpkin patch"],[/apple/i,"apple picking"],[/berr/i,"berry picking"]].map(([r,t])=>[r,stem(t.split(" ").map(stem).join(""))]);
   const facts=p=>[p.kc===0&&p.ac===0?"#free":"",p.s==="in"||p.s==="both"?"#in":"",p.s==="out"||p.s==="both"?"#out":"",(p.fl||[]).includes("dogs")?"#dog":"",(p.fl||[]).includes("playground")?"#pg":"",p.rec?"#rec":""].filter(Boolean);
   /* name, town, description, kind of place, other labels (and facts, kept with the description) */
   const placeF=(p,TOP)=>[p.n,p.t,[p.ed,p.tip,p.hsp,...(p.sp||[]).map(x=>x[1]),p.ct,...(p.hu||[]),...(p.dl||[]).map(d=>d[0]),...(p.cm||[]).map(c=>c[0]+" summer camp day camp"),...(p.cr||[]).map(c=>cropWords(c[0]))].filter(x=>typeof x==="string").join(" "),KIND[p.ty]||"",labels(p,TOP),facts(p)];
   const eventF=(e,TOP)=>[e.n+" "+e.at,e.p?e.p.t:"",[e.ed,e.ct].filter(Boolean).join(" "),e.p?KIND[e.p.ty]||"":"",e.p?labels(e.p,TOP):"",e.p?facts(e.p):[]];
   const W=[4,3,2,2,1],IX=new WeakMap(),VX=new WeakMap();
-  const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&((REGION==="me"||REGION==="nh")&&x.ty==="play"||v[0].has("~"+PGG)))v[0].add("#pg");if(x.ty==="rec"&&/\b(ten-pin|tenpin|candlepin|bowling (alley|lanes|center)|lanes of)\b/i.test(x.ed||""))v[0].add("~"+BWL);if(v[2].has("#rec"))v[0].add("#rec");v.nm=fold(a[0]);IX.set(x,v)}return v};
+  const index=(x,f)=>{let v=IX.get(x);if(!v){const a=f(x);v=a.slice(0,5).map((s,i)=>toks(s,i!==1));(a[5]||[]).forEach(t=>v[2].add(t));if(v[2].has("#pg")&&((REGION==="me"||REGION==="nh")&&x.ty==="play"||v[0].has("~"+PGG)))v[0].add("#pg");if(x.ty==="rec"&&/\b(ten-pin|tenpin|candlepin|bowling (alley|lanes|center)|lanes of)\b/i.test(x.ed||""))v[0].add("~"+BWL);if(v[2].has("#rec"))v[0].add("#rec");(Array.isArray(x.cr)?x.cr:[]).forEach(c=>PICK.forEach(([r,t])=>{if(r.test(c[0]))v[1].add(t)}));v.nm=fold(a[0]);IX.set(x,v)}return v};
   function vocab(list,f){let v=VX.get(list);if(!v){const all=new Set(),one=new Set();
       for(const x of list)for(const S of index(x,f))for(const t of S)if(t[0]!=="~"){all.add(t);if(!/\d/.test(t))one.add(t)}
       v={all,one:[...one],snd:new Map()};for(const t of v.one){const k=sound(t);if(k.length>=2){if(!v.snd.has(k))v.snd.set(k,[]);v.snd.get(k).push(t)}}VX.set(list,v)}

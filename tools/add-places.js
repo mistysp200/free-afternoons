@@ -10,6 +10,6 @@ const lines=a.filter(e=>!(fix[e.n]&&fix[e.n].drop)).map(e=>{Object.assign(e,fix[
  if(e.web)e.web=e.web.replace(/^https?:\/\//,'').replace(/\/$/,'');
  if(e.f)e.f=String(e.f).split(/[\s,]+/).filter(Boolean).join(' '); // flags are space-separated
  return '{'+K.filter(k=>e[k]!==undefined&&!(k==='hu'&&!e[k].length)).map(k=>k+':'+JSON.stringify(e[k])).join(',')+'}'});
-let s=fs.readFileSync(file,'utf8');const i=s.indexOf('\n];\n',s.indexOf('const PLACES=['));if(i<0)throw 'end';
+let s=fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n'); /* git can leave Windows line endings after a merge */const i=s.indexOf('\n];\n',s.indexOf('const PLACES=['));if(i<0)throw 'end';
 const before=s.slice(0,i).replace(/,?\s*$/,'');s=before+(before.endsWith('[')?'\n':',\n')+lines.join(',\n')+s.slice(i);fs.writeFileSync(file,s);
 console.log('added',lines.length,'now',new Function(s+';return PLACES')().length);

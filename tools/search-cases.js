@@ -84,7 +84,7 @@ module.exports = {
     ["light house", 0, ["Pemaquid Point Lighthouse Park"], 2],
     ["lite house", 0, ["Pemaquid Point Lighthouse Park"], 2],
     ["waterfall", 0, ["Bass Falls Preserve"], 1, { first: 1 }],
-    ["park", 0, ["Pemaquid Beach Park"], 5, { not: NOPARK }],
+    ["park", 0, ["Pemaquid Beach Park"], 6, { not: NOPARK }], // 6 since Dec 30: Grace Park in Bath is nearer
     ["beach", 0, ["Pemaquid Beach Park", "Peacock Beach"], 8],
     ["state park", 0, ["Reid State Park"], 1, { not: NOPARK }],
     ["free", 0, [], 10, { free: 1 }],
