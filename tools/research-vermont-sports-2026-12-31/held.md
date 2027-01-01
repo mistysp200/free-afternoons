@@ -112,6 +112,47 @@
 # Northwest helper (Franklin, Grand Isle, Lamoille)
 Lists walked: official map names for the three counties (about 6,000 rows filtered to kids' programs), Morristown's summer camp and youth resource page, Champlain Islands resource guide.
 
+## south
+
+# south: held (Windham and Bennington counties)
+
+## Held, with what would settle it
+- Wings Community Programs | Wilmington, Whitingham, Halifax, Readsboro, Stamford | https://sites.google.com/wswsu49.org/wingscommunityprograms/home | run by the Windham Southwest school district, so no card; session 2 runs December 7 to February 19 | owner's word on district after-school programs
+- Putney Recreation League | Putney | https://www.putneyrecreationleague.org/ | its site could not be read (robots file unreachable); newest readable notice is 2022 | a browser look at the site
+- Manchester Youth Baseball | Manchester | http://www.mybvt.org/ | site could not be read | a browser look; spring 2027 sign-up
+- Equinox Lacrosse Association | Manchester | http://www.equinoxlacrosse.org/ | home page text is from the 2021 season; Riley Rink says grades 1-8 | a page with a 2026 or 2027 season
+- Bennington Wrestling Club | Bennington | https://form.jotform.com/262788740722062 | a waiver form only: no state, place, ages or times | its own page or the school gym it uses
+- Bennington Marauders Swim Team | Bennington | https://www.sportsengine.com/org/bennington-marauders-swim-team | page would not open, second address closed to automated readers | a browser look
+- Vermont Muay Thai, youth class ages 6-14 | Brattleboro | http://www.vermontmuaythai.com/ | class times don't load; would be a third martial arts business in town | owner's choice
+- Aikido of River Valley | Brattleboro | http://www.rvaikido.org | kids' class is on hold
+- Camp W | Brattleboro | https://campw.org | newest season on the site is 2024 | a 2026 or 2027 page
+- Deerfield Valley Soccer Camp | Wilmington | listed at https://johnwernerysl.org/soccer-camp/ | 2026 camp, grades K-9, own site not found | its own page
+- Guilford Recreation Commission | Guilford | https://guilfordvt.gov/sports/ | lends kids' Nordic skis by form; free spring soccer was May and June 2025 with no 2026 listing | a 2026 or 2027 soccer date
+- Rockingham Recreation Department | Rockingham | https://www.rockinghamvt.org/recreationcenter | no named youth programs on the page; they go out on Facebook | its current program list
+- Dummerston Recreation Board | Dummerston | https://dummerston.org/boards/recreation.asp | no named programs; minutes are scanned pictures
+- Twin State Martial Arts Association | Londonderry | http://twinstatemaa.com/ | a tournament circuit, no kids' class details
+- Catamount Tae Kwon Do, Okinawan Karate Dojo | Bennington | no websites found
+- Southmowing Stables (Guilford), Winchester Stables (Newfane) | no kids' program details on their sites
+- Southern Vermont Therapeutic Riding Center | Wilmington | its web address now leads to an unrelated site; don't link it
+- Green Mountain Girls Hockey, Little Superstars Soccer at Riley Rink | only old seasons
+
+## Shooting, for the owner to decide
+- Deerfield Valley Sportsmen's Club, Whitingham, http://deerfieldvalleysportsmensclub.org (family shooting activities; site not opened)
+- Vernon Recreation's summer archery lessons are inside its card's source page but left out of the card.
+
+## For others
+- snow: Northshire Skating Academy and Figure Skating Club, Riley Rink, Manchester, https://www.rileyrink.com/program/northshire-skating-academy/27282 (winter session Sundays January 3 to February 28, Wednesdays January 6 to March 3, 2027, $99, age 3 up, rental skates included)
+- snow: Northshire Hockey Association (Riley Rink), http://www.northshirehockey.org/ ; Brattleboro Hockey Association and Little Bruins, https://www.brattleborohockey.org/ ; West River Nordic, https://www.mountaintownsrecreation.org/youthnordic ; Bromley Outing Club JISP ; Marlboro Nordic Ski Club, http://www.marlboronordicskiclub.org/ ; Brattleboro Outing Club ski programs, https://brattleborooutingclub.org/winter-programs-events/
+- league: John Werner Youth Soccer League, https://johnwernerysl.org/ (its five Vermont clubs: four have cards here, West River is inside Mountain Towns Recreation)
+- arts: New England Center for Circus Arts youth camps, https://necenterforcircusarts.org/youth-camps/ ; New England Youth Theatre ; In-Sight Photography Project, https://www.insightphotography.org/ ; GNAT-TV youth media, ages 8 up, Sunderland, https://gnat-tv.org/youthprograms/ ; Southern Vermont Ballet, Brattleboro School of Dance
+- club: Vermont Wilderness School, https://vermontwildernessschool.org/ ; Bonnyvale Environmental Education Center day camps, https://www.beec.org/what-we-do/youth-programs/day-camp-programs/summer-camp/ ; Fiddleheads Farm and Forest School, https://www.fiddleheadsfarmandforestschool.com/summer-program ; Cub Scout Pack 447 ; Girls on the Run Vermont
+- places: BrattCave bouldering, Brattleboro, https://www.brattcavebouldering.com/ (kids' memberships, no youth classes) ; Riley Rink at Hunter Park isn't on the places list yet but is the `_host` of four cards
+
+## Lists walked
+- Manchester town's recreation links (9 names), Bennington town's clubs page (7), the Bennington Y's program list (10 names, no details), John Werner league members (8 clubs, 5 in Vermont), Riley Rink programs, Mountain Towns Recreation menus and camp list, Brattleboro chamber's camp list (7), Whitingham civic groups, and every sports, youth and martial arts name on the local map for both counties (about 150).
+- Not reached: the Brattleboro 2026-27 brochure (a Google Drive file), the Bennington Y's sign-up catalog and Manchester's rec1 catalog (both run on scripts or are closed to automated readers).
+- Searches stopped turning up anything new for Athens, Grafton, Somerset, Dover, Readsboro, Stamford and Pownal.
+
 ## west
 
 # west held (Rutland and Addison counties)

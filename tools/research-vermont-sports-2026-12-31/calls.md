@@ -39,6 +39,21 @@
 
 - 2026-12-31 fetch limit used up within 2 minutes of the hour (22:00 UTC); shared, not a refusal
 
+## south
+
+# south: edge cases
+- Manchester's 2027 page says camp starts Monday June 22, a 2026 weekday: only the late June to mid-August span is used, no camp dates.
+- Brattleboro's prices and class times come from fall 2025, winter 2025-26 and spring 2025 pages; the newest page names fall 2026 sports without prices.
+- The homeschool gymnastics hour in Brattleboro is from the fall 2025 schedule.
+- Brattleboro Swim Team: $265 from the team's 2026 page, over $225 on the town's older page.
+- Southshire and Manchester Youth Soccer rest on the John Werner league's own 2026 pages because the clubs' sites are down or years old.
+- Tae kwon do and jiu-jitsu at 55 Marlboro Road are two businesses at one address; both post kids' classes. The limit of two in Brattleboro is used up.
+- Meeting Waters YMCA is one card in Rockingham; its camp is in Springfield (Windsor County), so nobody should write the camp again.
+- Kimberly Farms is a family business, kept because it posts ages, times and prices.
+- Town rec lines for Sandgate, Sunderland, Searsburg, Dover, Woodford, Pownal, Marlboro, Rupert, Stratton, Wardsboro and Windham point to the nearest program that takes them; the program doesn't name the town. Rupert and Marlboro are the weakest.
+- Dorset pays residents back 25 percent (up to $150 a child) for Manchester programs: worth a line on the Dorset town page.
+- No camp week is given as day or overnight for Green Mountain Camp because its page doesn't say which is which.
+
 ## west
 
 # west calls

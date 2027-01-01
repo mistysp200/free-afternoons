@@ -21,6 +21,14 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 
 - gomotionapp.com | 2026-12-31 | robots_disallowed (New England Swimming club list, https://www.gomotionapp.com/team/lscnes/page/clubsteams1/vermont-based-teams). Left the whole host alone, so Kingdom Gymnastics and Central Vermont Swim Club stay held.
 
+## south
+
+# south: refusals (January 1, 2027)
+- ops1.operations.daxko.com (Berkshire Family YMCA sign-up catalog): robots rules
+- gomotionapp.com (Bennington swim team page): robots rules
+- deerfieldvalleynews.org and dvalnews.com/sports: client error; robots rules
+- Not refusals, errors only: southshireyouthsoccer.org, leagues.bluesombrero.com inner pages, rileyrink.com/registration, sportsengine.com/org page (client errors, no wording given); mybvt.org, putneyrecreationleague.org, gemstarz-vt.com, kidsplaycevt.org, townshendvt.net, townofreadsboro.org, pownalvt.org, fiddleheadsfarmandforestschool.com (robots file could not be reached)
+
 ## west
 
 # west refusals
