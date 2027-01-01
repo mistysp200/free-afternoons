@@ -39,3 +39,9 @@
 
 ## Live cards to check
 - None looked wrong from what was read. Bread Lock Park is described as open on explorewarren.org, against the earlier ruling that it is closed until October 2027.
+
+## Second reader, Jan 1 2027
+- Orchard View Lavender Farm has closed, by its own home page. Moved to held, with Allamuchy Township Playground. 13 places stay.
+- phillipsburgnj.org: the rules PDF under /wp-content/uploads/2020/12/ now refuses (robots rule); its normal pages open.
+- washboropl.org opens at https without www; the http www address failed.
+- Walters Park pool: last notice says weekends only; no price or day pass on any page. The town posts 2027 details in April.

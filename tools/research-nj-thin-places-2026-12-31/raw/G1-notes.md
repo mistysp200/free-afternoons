@@ -31,3 +31,7 @@
 ## Live cards to check
 - Hamburg, Byram and Oxford cards: nothing read today contradicts them.
 - pillarlibraries.org gives current hours for all nine live county branches; not compared with the live cards. The Hofman Branch row there has a typing slip (9:00 PM to 8:00 PM on Monday and Wednesday).
+
+## Second reader, Jan 1 2027
+- Moved to held: Green Street Park, White Township Recreation Fields, Mansfield Park, Jefferson Park (Hopatcong), Skylands Museum of Art. 15 places stay.
+- phillipsburgnj.org: the rules PDF refused (robots rule), so the skate park and dog park rules rest on the first reader.

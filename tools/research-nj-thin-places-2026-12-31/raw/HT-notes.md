@@ -49,3 +49,15 @@ Source for all: https://pillarlibraries.org/libraries-hours-and-contact/
 - Three Bridges Library: card says Wed 9-5. Page: Wed 9-6.
 - Frenchtown Library: card says Mon-Tue 3:30-7, Wed-Thu 9:30-1. Page: Mon 3:30-6:30, Tue-Wed 3:30-7:30, Thu 9:30-12:30.
 The last three disagree with the card, so check hclibrary.us before changing them.
+
+## Second reader, Jan 1 2027
+Exact hours for live cards, read on https://pillarlibraries.org/libraries-hours-and-contact/:
+- Hunterdon County Library Headquarters, 314 State Route 12, Bldg. 3, Flemington 08822: Monday to Thursday 9 to 9, Friday and Saturday 9 to 5, Sunday 1 to 5. h: "1-4 9-21;5-6 9-17;0 13-17"
+- South County Branch, 1108 Old York Rd, East Amwell 08551: Monday 9 to 5, Tuesday and Wednesday 9 to 9, Thursday to Saturday 9 to 5, closed Sunday. h: "1,4-6 9-17;2-3 9-21"
+- Same page: Readington Mon-Tue 9-5, Wed 9-7, Thu-Fri 9-5, Sat 9-12. Three Bridges Mon 9-5, closed Tue, Wed 9-6, Thu-Fri 9-5, Sat 9-12. Frenchtown Mon 3:30-6:30, Tue-Wed 3:30-7:30, Thu 9:30-12:30.
+- Headquarters and South County Branch hours above match https://www.hclibrary.us/about/Affiliates exactly.
+- For Readington, Three Bridges and Frenchtown the two official pages disagree. The county library's own page (hclibrary.us) matches the live cards: Readington and Three Bridges Mon 9-5, closed Tue, Wed-Fri 9-5, Sat 9-12 (closed Saturdays in August); Frenchtown Mon-Tue 3:30-7, Wed-Thu 9:30-1. Leave those cards alone, apart from the August note.
+- NJAA Observatory: its directions page prints GPS 40.681793, -74.898047. The pin set now is about a third of a mile west of that.
+- County hunting list, for every live or waiting Hunterdon trail card: https://www.co.hunterdon.nj.us/1246/Controlled-Hunting-Program. It names Teetertown, Musconetcong Gorge, Cushetunk Mountain, Sourland Mountain, Point Mountain, Round Mountain at Deer Path Park, Wescott, South County Park, Cold Brook, Schick, Union Furnace and others. Season September 12, 2026 to February 20, 2027; no Sunday bow hunting.
+- Moved to held: Tuxhorn Park, Cornhuskers Park.
+- Counts above are from before the second read: 18 places stay.
