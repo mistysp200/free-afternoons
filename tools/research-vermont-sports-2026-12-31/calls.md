@@ -4,10 +4,15 @@
 
 - Studio Place Arts, Middlebury Studio School and The Current print dates with no year; weekdays match 2027.
 - Chandler chorale prints January 20, 2026 as its first rehearsal; read as 2027 because the weekday and the May 2, 2027 concert fit.
+- Shelburne Craft School says sign-up opens January 12 at noon and also that it is open now; the date is used, for a second look.
 - Young Writers Project is online, with an office in Burlington; it may not suit a map pin.
 - Vermont Folklife runs around the state; map data shows offices in Middlebury and Burlington.
+- Davis Studio has a full weekday art day but never says homeschool, so no homeschool flag.
 - Montpelier has two dance studios carded, the limit.
+- Burlington has several arts cards because most are nonprofits or different kinds; Taiko and Murmurations share a building.
 - Vermont Ballet Theater School is at 21 Carmichael Street, which is in Essex town, not Essex Junction city.
+- Bennington Theater, Brattleboro Community Television and ORCA Media cards rest on summer 2026 camps.
+- Rutland Youth Theatre's page gives no ages.
 
 ## central
 
@@ -48,12 +53,19 @@
 ## club
 
 # club: edge cases
-- Green Mountain Conservation Camp (state Fish & Wildlife, overnight, ages 12-14): teaches hunter education with live .22 rifles, 20 gauge shotguns and bows. Said plainly on the card. Owner to decide whether it stays. Its 2027 dates aren't up.
-- Vermont 4-H: about a dozen of its clubs are shooting clubs (Caledonia Sharp Shooters, Pownal Valley Sharpshooters, Oxbow Mountain and others). None named on a card.
+- Green Mountain Conservation Camp (state Fish & Wildlife, overnight, ages 12-14): teaches hunter education with live .22 rifles, 20 gauge shotguns and bows, and trapping in the advanced week. Said plainly on the card. Owner to decide whether it stays. Its 2027 dates aren't up.
+- Camp Downer (Sharon) has shooting sports among its activities. Said on the card.
+- Vermont 4-H: about a dozen of its 70 or so clubs are shooting clubs. None named on a card.
 - Vermont Wilderness School runs a teen hunting camp in Putney (ages 13-17) beside its nature programs; not mentioned on the card.
-- Weekday programs in school hours that don't use the word homeschool on their page, but carry the homeschool line: Crow's Path Field School, EarthWalk forest school, Vermont Wilderness School.
-- Aloha Foundation camps cost $6,000 to $14,475. Kept because it's a nonprofit with aid; easy to drop.
-- Girl Scouts and Scouting are one card each for the whole state, pinned at a camp and at the council office.
+- Weekday programs in school hours that don't use the word homeschool on their own page, but carry the homeschool line: Crow's Path Field School, EarthWalk forest school, Vermont Wilderness School.
+- Costly overnight camps kept because they're nonprofits with aid: Aloha ($6,000 and up), Farm & Wilderness ($7,600), Camp Billings ($2,700). Easy to drop.
+- Girl Scouts and Scouting are one card each for the whole state, pinned at a day camp and at the council office. Camp Farnsworth has its own card.
+- Governor's Institutes is pinned at UVM; its eight programs are on five campuses.
+- Camp Thorpe is for teens and adults with disabilities; the youngest age isn't on its page.
+- Bethany Birches may be church-related; the page read doesn't say. Worth a look so the card can state it.
+- Camp Billings and Horizons have Fairlee mail but sit in Thetford and West Fairlee by the state's address data.
+- Rutland Area Robotics: LEGO teams are full with a 2027-28 waiting list. Kept for the older teams.
+- Spectrum mentoring is by referral, ages 12-22. Its drop-in centers (ages 14-25) have no card.
 
 ## league
 

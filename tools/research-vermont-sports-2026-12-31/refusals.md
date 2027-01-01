@@ -3,7 +3,6 @@
 ## arts
 
 - www.lyrictheatrevt.org | 2027-01-01 | robots rules disallow
-- www.burlingtoncityarts.org/kids | 2027-01-01 | no such page (not a refusal; the rest of the site opens)
 - marblecitydance.weebly.com | 2027-01-01 | robots rules disallow
 
 ## central
@@ -27,8 +26,9 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 ## club
 
 # club: refusals
-- No site has refused (no 403, bot check or robots rule) so far.
-- Errors only: earthwalkvermont.org (client error; the group's new site is earthwalktogethervt.org), fourwindsinstitute.org and girlscoutsgwm.org without www (robots file couldn't be read).
+- None: no 403, bot check or robots rule in this part.
+- Errors only: earthwalkvermont.org and vtwg.cap.gov/squadron-locations/rutland (client errors), fourwindsinstitute.org, campdowner.org and girlscoutsgwm.org without www (robots file couldn't be read). The groups' real sites opened: earthwalktogethervt.org, campdowner.com, www.girlscoutsgwm.org.
+- Two sites have been taken over by other content: bristolhub.org (gambling) and creativeimagination.org (planted links). Don't link either.
 
 ## league
 

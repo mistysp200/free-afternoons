@@ -3,14 +3,43 @@
 ## arts
 
 # Arts: held and walked (January 1, 2027)
-- Very Merry Theatre | Burlington | https://www.verymerrytheatre.org/programs | winter sessions begin January 3, but ages, dates and prices sit in an embedded page the reader can't open | its program page in a browser
-- Flynn youth classes and camps | Burlington | https://flynnvt.org/Education/Classes | no kids' class or camp listed now, only family workshops | summer camp list, often up in January
-- Green Mountain Chamber Music Festival Suzuki Institute | Colchester | https://gmcmf.org/gmcmf-suzuki-institute | newest dates on the page are 2024 | 2027 dates
-- Summit School | Montpelier | https://www.summit-school.org/classes | one teen band (ages 11 and up), otherwise all ages with no kids' class | a kids' class or 2027 strings week
-- Carving Studio | West Rutland | https://www.carvingstudio.org/ | home page errors for the reader | a youth program page
-- Essex Children's Choir | Essex | https://www.essexchildrenschoir.org/ | site did not answer | a second try
-- Spruce Peak Arts | Stowe | https://sprucepeakarts.org/arts-in-education/ | daytime shows open to homeschoolers (February 9, April 30, May 7, 2027), not a class | for the events job
-- Lyric Theatre | South Burlington | its site's rules turn readers away | owner's choice in a browser
+- Flynn youth camps | Burlington | https://www.flynnvt.org/creative-learning/camps/ | the page says no camps are offered now; ages 5 to 17 in past years | the page again in February
+- Barre Opera House theater camps | Barre | https://barreoperahouse.org/theatre-camps.html | "2027 Theatre Camps" page is up, but ages, dates and prices are in a picture | a browser look (strong lead)
+- ONE Arts Studio | Middlesex | https://www.oneartsstudio.org/ | school-holiday camps open; Friday kids nights 4:30 to 8:30pm on January 15, February 19, March 19, April 16, May 21, June 18; no ages or prices readable | ages and prices in a browser (strong lead)
+- Southern Vermont Ballet | Manchester or Arlington | https://www.southernvermontballet.com/ | winter and spring classes January 11 to May 27, 2027; ages, days and address on a page that errors | https://www.southernvermontballet.com/dates
+- Poker Hill Arts | Underhill | https://www.pokerhillarts.com/after-school | after-school art Monday to Wednesday, $35 a day; home page also names home school classes; reads as one teacher's studio, possibly at a house | owner's choice
+- Vermont Youth Dancers | Jericho | https://vermontyouthdancers.org/ | ages 8 to 18, show April 10 and 11, 2027; no sign-up, place or price | how to join
+- Full Circle Theater Collaborative | South Hero | https://fullcircletheatervt.squarespace.com/theater-programs | youth shows, classes and middle school camps, all undated | a 2026 or 2027 date
+- Vermont Stage Youth Theatre Lab | Burlington | https://www.vermontstage.org/youth-theatre-lab-vt.html | ages 12-18, newest dates June 2025 | 2027 dates
+- Get Thee to the Funnery Shakespeare camps | Craftsbury and Chelsea | https://gettheetothefunnery.com/ | ran in summer 2026 by news reports; its own site has no ages, dates or prices on the front page | its camp pages
+- Village Harmony teen singing camps | https://villageharmony.org/ | 2027 camps June 25-July 11 and July 9-25, but they rehearse in Hawley, Massachusetts | no Vermont base shown
+- Theatre Adventure | Brattleboro (West Brattleboro) | https://theatre-adventure.squarespace.com/summer | theater for youth and adults with disabilities; no 2026 summer session, plans due January 2027; school-year troupes have no ages | its January news
+- Music-COMP online composing for students | statewide | https://music-comp.org/ | takes independent students, no grades or prices | its independent students page
+- Green Mountain Chamber Music Festival Suzuki Institute | Colchester | https://gmcmf.org/gmcmf-suzuki-institute | newest dates are 2024 | 2027 dates
+- Summit School | Montpelier | https://www.summit-school.org/classes | one teen band (11 and up), otherwise all ages | a kids' class
+- Essex Children's Choir | Essex | site did not answer on two addresses | its site in a browser
+- Joni's School of Dance | Barre Town | http://jonisschoolofdance.com/ | site did not answer, three tries | a browser
+- St. Johnsbury Ballet Studio | http://www.stjballet.com/ | site did not answer, two tries | a browser
+- Elan Academy of Classical Ballet | Essex Junction | https://www.elanacademyofclassicalballet.com/classes | ages 4 and up, 2026-27; no days, times or address | its calendar
+- North Country School of Dance | Newport | https://ncschoolofdance.wordpress.com/ | ages 2 and up; newest news is fall 2025 | its class schedule page
+- Studio 3 Dance, Colchester | http://www.vtstudio3.com/ | $65 a month, $270 January to May, ages 3 and up, schedule only as a picture; the Swanton studio already has a card | owner's choice on a second card
+- White River Ballet Academy | Hartford | http://wrbacademy.org | no ages, dates or times | a class page
+- Garrett School of Irish Dance | Montpelier | http://garrettirishdance.com/ | would be the third dance school in Montpelier | owner's choice
+- Spotlight Vermont | South Burlington and Vergennes | https://spotlightvermont.com/who | dance and acting, preschool up; no dates or times | its class list
+- Carving Studio | West Rutland | https://www.carvingstudio.org/ | home page errors | a youth page
+- Sandglass Theater puppet camp | Putney | https://www.sandglasstheater.org/summer-camp | ages 8-14, no 2026 camp | 2027 news
+- Opera Theatre of Weston, Main Street Arts (Saxtons River), Taconic Music, TURNyouth, Vermont Jazz Center, Valley Players, Springfield Community Players, Bald Mountain area theaters | no kids' program with ages or dates on the pages read
+- Upper Valley Music Center | Lebanon, New Hampshire | https://uvmusic.org/programs/ages/children-teens | no Vermont class place shown
+- MAYCA Studio | Bennington | http://themaycastudio.com/ | cheer, baton and tumbling, ages 2 to 18 | for the league or gym helper
+
+## For others
+- Events: Flynn family nights, free, booking needed (Family Marionette Making January 21 at 5:30pm, ages 5 to 10, https://www.flynnvt.org/classes-workshops/family-marionette-making/); Chaffee Family Art Night February 19 (sign up by noon February 17); Spruce Peak daytime shows homeschoolers can buy tickets to (February 9, April 30, May 7, https://sprucepeakarts.org/arts-in-education/).
+- Warning: girlsrockvermont.org and inclusiveartsvermont.org now show gambling pages. Link neither.
+
+## Walked
+- Every name in the brief except Weston (suspended) and programs already carded by county helpers. The dance, music, theater, ballet, studio and players names on the state map (about 150, about 40 opened). findandgoseek.net music (64), dance (72) and the first 145 of its art list, as leads only.
+- Searches used: 33 of 40. Not reached on their own sites: Footworks and Up North Dance (both Milton), Dance and Movement Center (Barre), Shelburne Music School, Wingspan Studio (Burlington).
+- No new arts card in Orleans, Essex, Caledonia, Franklin, Grand Isle or Windsor counties: what was found there is already on county cards or held above.
 
 ## central
 
@@ -120,16 +149,55 @@
 ## club
 
 # club: held (January 1, 2027)
-- Open Path Homeschooling | Plainfield | no site found | only a homeschool directory lists it, with a link that goes to an unrelated art center | its own page with class days
-- Four Winds Nature Institute | Chittenden | https://www.fwni.org/ | fourwindsinstitute.org's robots file couldn't be read; its work is in schools | a public kids' program
-- Billings Farm & Museum homeschool programs | Woodstock | https://billingsfarm.org/homeschool-programs | ages 6-13, 9:30 am to 12:30 pm, $20 a child, $15 members, $10 siblings, but no dates or days, and the home page doesn't link to it | 2027 dates. Strong card once dated
-- Kellogg-Hubbard Library Homeschool Book Group | Montpelier | https://kellogghubbard.org/?p=10006360 | ages 12-16, 1 to 2 pm in the Hayes Room, January 13, 2027; part of a series with no pattern shown | the next dates
-- Old Stone House Museum family and homeschool classes | Brownington | https://oldstonehousemuseum.org/cep/ | a winter list ran January to March in 2026 ($12 a class, ages 5-12); this winter's isn't up | the winter 2027 flyer. Its Time Traveler's Day Camp (ages 7-12) was full in 2026, no 2027 dates
+name | town | url | why | what would settle it
+- Billings Farm & Museum homeschool programs | Woodstock | https://billingsfarm.org/homeschool-programs | ages 6-13, 9:30 am to 12:30 pm, $20 a child, $15 members, $10 siblings, but no dates or days, and the home page doesn't link to it | 2027 dates (office 802-457-5330). Strong card once dated
+- Open Path Homeschooling | Plainfield | no site found | only a homeschool directory lists it, and its link goes to an unrelated art center | its own page with class days
+- Green Mountain Homeschool Robotics | Williston area | no site of its own, only news | a page that says how to join
+- Murmurations homeschool aerial class | Burlington | https://murmurationsaerial.org/youth-aerial | the directory lists one, the studio's page doesn't (the studio has an arts card) | the studio's word
+- Explorer's Path at Davis Studio | South Burlington | https://davisstudiovt.com/youth-art/ | a full art day for grades K-9, Tuesday, Wednesday or Thursday, 9 am to 2:30 pm, September to May; the page doesn't say homeschool, but it fits. For the arts card | price
 - VINS homeschool page | Hartford | https://vinsweb.org/homeschool-program/ | backpacks and group trips of ten or more, no standing class; VINS camps have a card | a repeating class
+- Homeschool Huddle at the Castleton library | Castleton | 2024 listing only | a 2026 or 2027 date
+- Brownell Library home-school events | Essex Junction | https://brownelllibrary.org/events/tag/home-school/list/ | the library keeps a home-school tag, none upcoming | a new date
+- Youth Chess Club, Deborah Rawson Memorial Library | Jericho | https://www.drml.org/event/youth-chess-club-2/ | ages 6 and up, two Fridays a month, 3 to 4 pm; newest read May 2026 | a 2027 date
+- Four Winds Nature Institute | Chittenden | https://fwni.org/ | not opened; its work is in schools | a public kids' program
 - Vermont Destination Imagination | statewide | https://creativeimagination.org/ | the site carries a planted block of links that have nothing to do with it, so don't link it | a clean site and a 2027 tournament date
-- The Nature Museum camps and preschool group | Grafton | https://www.nature-museum.org/summer-and-vacation-camps | not read yet
-- ROOTS Farm & Forest School sign-up forms on jotform are a Delaware school, not Vermont's ROOTS School
-- Green Mountain Homeschool Robotics | Williston area | no site of its own found, only news | a page that says how to join
+- The Bristol Hub | Bristol | bristolhub.org is now a gambling site; never link it. The west helper's note has the town page
+- Civil Air Patrol, Barre (2081 Airport Road, Berlin) and North Clarendon (1002 Airport Road) | https://local.gocivilairpatrol.com/vt/ | no meeting night on the pages read | meeting night
+- Lotus Lake Camp | Williamstown | http://lotuslakecamp.com/ | 2027 dates "coming soon", sign-up not open | dates
+- Rosie's Girls Camp (Vermont Works for Women) | several towns | https://vtworksforwomen.org/program/rosies-girls-camp | trades and science camp for middle school girls; no dates, towns or price | 2027 list
+- Hosmer Point | Craftsbury | https://www.hosmerpoint.com/ | overnight ages 9-16, day camp ages 5-8; no 2027 dates | dates
+- Keewaydin Dunmore and Songadeewin | Salisbury | https://keewaydin.org/our-camps/ | nonprofit, ages 8-16; rates page read is from 2023 | 2027 rates
+- Night Eagle Wilderness Adventures | Wallingford | https://www.nighteaglewilderness.com/ | boys ages 10-14, dates page not opened
+- FIRST in Vermont | statewide | https://www.firstinvermont.org | no list of open teams; Rutland and Bennington teams have cards | its contact page's team list
+- Growth Points | Cambridge | https://www.growthpointsed.com/classes | page needs scripts | a browser look
+- Girls in STEM and summer LEGO camps by Rutland Area Robotics | newest dates are 2026
+- STARBASE Vermont | South Burlington, Rutland | school classes only
+- Cub Scout Packs 620, 621, 630, 447 and Williston, Troop 260 | the council card covers them; Pack 630's page has no meeting facts
+- Camp Akeela (Strafford), Empower with Horsepower (Vershire, $1,575 a week) | for-profit and costly, left out
+- A sign-up form called ROOTS Farm & Forest School is a Delaware school, not Vermont's ROOTS School
+## Homeschool daytime list (day, ages, price), all on cards
+- Norwich, Montshire: Tuesday 1:30 ages 12-15; Thursday 10:30 ages 6-8; Thursday 1:30 ages 8-11; $100 to $200 a course
+- Montpelier, North Branch: Mondays from March 8, ages 6-12, $440 or $525; half days $50
+- Montpelier, Vermont History Museum: second Wednesday 1 to 3 pm, ages 7-12, $60 for the series
+- Montpelier, Kellogg-Hubbard: Friday meetup noon to 2, all ages; Wednesday book group 1 to 2, ages 12-16; free
+- Thetford, Cedar Circle: Wednesdays 10 to 2 from February 3, ages 6-11, $60 a class
+- St. Johnsbury, Fairbanks: Tuesdays 10 am by grade, K-8, $10
+- Danville, EarthWalk: Tuesday ages 10-14, Wednesday ages 6-10, $420 for six weeks
+- Roxbury, Vermont Farm and Forest School: Mon/Wed, Tue/Thu or Friday, grades K-5, $2,800 to $5,800 a year
+- Bradford, ROOTS School: Wednesdays 9 to 3 (fall), ages 7-15, $1,000 a semester
+- Burlington, Crow's Path: Tuesday to Friday, pick one, grades 1-8, $2,125 a year
+- Huntington, Audubon: Monday forest classroom grades K-4; monthly UnSchool ages 6-12
+- Monkton, Willowell: Thursdays 8 to 3, ages 7-11, $550 for ten
+- Putney, West Brattleboro, Dummerston, Vermont Wilderness School: Tuesday, Wednesday, Thursday; ages 5-7 and 7-15
+- Brownington, Old Stone House: weekday workshops by the season, ages 6-12, $12
+- Ferrisburgh, Maritime Museum: free homeschool day each spring and fall; Shelburne Museum: one in late spring
+- On other helpers' cards: The Current (Stowe), Southern Vermont Arts Center (Manchester), Lamoille Valley Farm and Forest School, and a few gyms and rinks
+## Lists walked
+UVM 4-H clubs (about 70 names), UVM's list of science groups (44), homeschool directory pages (14 classes, 11 arts and sports), Vermont Camp Association day (12) and overnight (10) lists, Scouting and Girl Scout camp pages, Civil Air Patrol squadrons (5), the county helpers' club notes. About 38 searches.
+Not reached: Camp Killooleet, Hulbert Outdoor Center, Retreat Farm's forest programs (page empty), Hack Club, Spruce Peak school shows.
+## For others
+- snow: Middlebury Snowbowl homeschool group needs a 2027 page (already in snow's held file)
+- events: Spring Homeschool Day at the Maritime Museum (May 8 in 2026), Shelburne Museum homeschool day (May 26 in 2026)
 
 ## league
 
