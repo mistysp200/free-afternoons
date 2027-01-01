@@ -17,6 +17,7 @@ const REGIONS = [
   { key: "ab", dir: "reddeer/", place: "Central Alberta", lang: "en-CA" },
   { key: "nj", dir: "nnj/", place: "North Jersey", lang: "en" },
   { key: "nh", dir: "nh/", place: "New Hampshire", lang: "en" },
+  { key: "vt", dir: "vt/", place: "Vermont", lang: "en" },
 ];
 /* every phone number in the text becomes its own link */
 const tel = t => `<span class="tel">${esc(t).replace(/(?<![-\d])(?:(?:1[-. ])?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}|310[-. ]\d{4}|[2-9]11|988)(?![-\d])/g, m => `<a href="tel:${m.replace(/\D/g, "")}">${m}</a>`)}</span>`;
@@ -29,7 +30,7 @@ for (const r of REGIONS) {
   const cats = Object.keys(CATS).filter(c => live.some(x => x.cat === c));
   const card = x => `<li${x.from ? ` data-from="${x.from}" hidden` : ""}${x.until ? ` data-until="${x.until}"` : ""}><a class="nm" href="${https(x.url, x.n)}" target="_blank" rel="noopener">${esc(x.n)}</a><p>${esc(x.d)}</p>${x.who ? `<p class="who">${esc(x.who)}</p>` : ""}${x.tel ? tel(x.tel) : ""}</li>`;
   const style = fs.readFileSync(path.join(ROOT, r.dir, "privacy.html"), "utf8").replace(/\r\n/g, "\n").match(/<style>([\s\S]*?)<\/style>/)[1];
-  const hidden = r.key === "nj" && !/launched: true,/.test(fs.readFileSync(path.join(__dirname, "build-nnj.js"), "utf8"));
+  const hidden = require("./build-lib").hidden(r.key);
   const desc = `Free help for families in ${r.place}: food, health, housing, heat and legal help, linked to official sources.`;
   const html = `<!DOCTYPE html>
 <html lang="${r.lang}">

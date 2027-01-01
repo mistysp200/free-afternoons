@@ -7,7 +7,7 @@
    give those a state, st:"NY" or st:"PA" (default NJ), so maps and calendars find the right town. */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const { setCsp, switcherHTML, placeCount, replacer } = require("./build-lib");
+const { setCsp, switcherHTML, placeCount, replacer, menu } = require("./build-lib");
 
 /* ---- North Jersey settings ---- */
 const NJ = {
@@ -120,7 +120,7 @@ rep(`if(!best||bd>50){toast("That looks outside Maine. Type a Maine town or ZIP 
 rep(`HOME.unset means show all of Maine,`, `HOME.unset means show all of North Jersey,`);
 
 /* ---- region switcher: tap the logo (this page lists every region; the others add North Jersey at launch) ---- */
-rep(switcherHTML("me", ["me", "ab", "nj", "nh"]), switcherHTML("nj", ["me", "ab", "nj", "nh"]));
+rep(switcherHTML("me", menu("me")), switcherHTML("nj", menu("nj")));
 rep(`<link rel="icon" href="logo.svg" type="image/svg+xml">`, `<link rel="icon" href="icon.png" type="image/png">`);
 /* Maine's PNG icon and its WebSite/Organization data are Maine only */
 rep(`<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">\n`, ``);

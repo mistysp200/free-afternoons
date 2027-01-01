@@ -10,7 +10,7 @@ const { spawn } = require("child_process"), fs = require("fs"), os = require("os
 const A = process.argv.slice(2), take = (f, d) => { const i = A.indexOf(f); if (i < 0) return d; const v = A[i + 1]; A.splice(i, 2); return v; };
 const RUNS = +take("--runs", 3), li = A.indexOf("--local"); let root = null;
 if (li >= 0) { const next = A[li + 1]; const isDir = next && !/^\/$/.test(next) && !next.endsWith("/") && fs.existsSync(path.join(next, "index.html")); root = path.resolve(isDir ? next : path.join(__dirname, "..")); A.splice(li, isDir ? 2 : 1); }
-const PAGES = A.length ? A : ["/", "nnj/", "nh/", "reddeer/"];
+const PAGES = A.length ? A : ["/", "nnj/", "nh/", "reddeer/", "vt/"];
 const CHROME = process.env.CHROME || ["C:/Program Files/Google/Chrome/Application/chrome.exe", "/usr/bin/google-chrome", "/opt/pw-browsers/chromium"].find(f => fs.existsSync(f));
 const sleep = ms => new Promise(r => setTimeout(r, ms)), med = a => a.slice().sort((x, y) => x - y)[a.length >> 1];
 const T = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css", ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".webp": "image/webp", ".png": "image/png", ".json": "application/json", ".woff2": "font/woff2", ".webmanifest": "application/manifest+json" };

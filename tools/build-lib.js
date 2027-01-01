@@ -19,7 +19,15 @@ const REGIONS = {
   ab: { label: "Central Alberta", dir: "reddeer/", logo: "reddeer/logo.jpg" },
   nj: { label: "North Jersey", dir: "nnj/", logo: "nnj/logo.jpg" },
   nh: { label: "New Hampshire", dir: "nh/", logo: "nh/logo.jpg" },
+  vt: { label: "Vermont", dir: "vt/", logo: "vt/logo.jpg" },
 };
+/* THE SWITCH. A region named here is built and tested but kept out of public view: every one of its pages is marked noindex, it is left
+   out of the sitemap and the 404 page, and no other site's logo menu names it (only its own pages do). Anyone with the address can still
+   open it. To launch Vermont: take "vt" out of this list, run node tools/check.js, publish on All clear. To hide it again: put it back. */
+const HIDDEN = ["vt"];
+const hidden = k => HIDDEN.includes(k);
+/* the regions in the logo menu on region `here`, in order: all that are launched, plus itself */
+const menu = here => ["me", "ab", "nj", "nh", "vt"].filter(k => !hidden(k) || k === here);
 /* the menu under the logo on region `here`, listing `list` (region keys, in order) */
 function switcherHTML(here, list) {
   const R = REGIONS[here], base = R.dir ? "../" : "";
@@ -51,4 +59,4 @@ function replacer(box) {
   return { rep, repRe };
 }
 
-module.exports = { setCsp, REGIONS, switcherHTML, placeCount, replacer };
+module.exports = { setCsp, REGIONS, hidden, menu, switcherHTML, placeCount, replacer };

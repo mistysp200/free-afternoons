@@ -20,15 +20,17 @@ try { execFileSync(process.execPath, ["tools/build-nnj.js"], { stdio: "inherit" 
 catch (e) { fail("build-nnj failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-nh.js"], { stdio: "inherit" }); ok("New Hampshire page built"); }
 catch (e) { fail("build-nh failed (see above)"); }
+try { execFileSync(process.execPath, ["tools/build-vt.js"], { stdio: "inherit" }); ok("Vermont page built"); }
+catch (e) { fail("build-vt failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-list.js"], { stdio: "inherit" }); ok("places.js split for the pages (list and card details), and the two add up"); }
 catch (e) { fail("build-list failed (see above)"); }
-try { execFileSync(process.execPath, ["tools/town-rec.js"], { stdio: "inherit" }); ok("town rec by town written for all four sites"); }
+try { execFileSync(process.execPath, ["tools/town-rec.js"], { stdio: "inherit" }); ok("town rec by town written for every site"); }
 catch (e) { fail("town rec data (tools/town-rec.json)"); }
 try { execFileSync(process.execPath, ["tools/stamp-assets.js"], { stdio: "inherit" }); ok("data file fingerprints stamped (cache-busting)"); }
 catch (e) { fail("stamp-assets failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-hspage.js"], { stdio: "inherit" }); ok("Homeschool Resources pages built"); }
 catch (e) { fail("build-hspage failed (see above)"); }
-try { execFileSync(process.execPath, ["tools/stamp-build.js"], { stdio: "inherit" }); ok("build ids stamped, one service worker on all four sites"); }
+try { execFileSync(process.execPath, ["tools/stamp-build.js"], { stdio: "inherit" }); ok("build ids stamped, one service worker on every site"); }
 catch (e) { fail("stamp-build failed (see above)"); }
 try { execFileSync(process.execPath, ["tools/build-places.js"], { stdio: "inherit" }); ok("place pages built"); }
 catch (e) { fail("build-places failed (see above)"); }
@@ -51,14 +53,14 @@ const LINKS = later("tools/link-tests.js"), DYK = later("tools/dyk-tests.js"), H
    tools/place-order.json holds every place's name by position. Appending is fine (the file grows); anything that moves,
    removes or renames an existing position fails. A deliberate rename: node tools/check.js --accept-order. */
 { const f = "tools/place-order.json", old = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}, next = {}, accept = process.argv.includes("--accept-order"); let moved = 0;
-  for (const dir of [".", "reddeer", "nnj", "nh"]) {
+  for (const dir of [".", "reddeer", "nnj", "nh", "vt"]) {
     const names = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")().map(p => p.n), was = old[dir] || [];
     next[dir] = names;
     if (!accept) for (let i = 0; i < was.length; i++) if (names[i] !== was[i]) { moved++; fail(`${dir}/places.js: position ${i} (id p${i}) was "${was[i]}", now "${names[i] === undefined ? "(missing)" : names[i]}". Places must only be added at the end; to merge use {n,same}, to drop use {n,gone:1}`); if (moved > 5) break; }
   }
   if (!moved) { fs.writeFileSync(f, JSON.stringify(next)); ok("place order intact (" + Object.values(next).map(a => a.length).join(" / ") + " places)"); } }
 
-for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index.html"]) {
+for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index.html", "vt/index.html"]) {
   const s = fs.readFileSync(f, "utf8"), m = s.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/);
   try { new Function(m[1]); ok(f + " script parses"); } catch (e) { fail(f + ": " + e.message); }
   /* a function in a { } block also lands on window: one called open() replaced window.open and broke Google sign-in for a week (Dec 22) */
@@ -66,7 +68,7 @@ for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index
   if (own.length) fail(f + ": a function named like one of the browser's own, which it would replace: " + own.join(", "));
 }
 
-for (const dir of [".", "reddeer", "nnj", "nh"]) {
+for (const dir of [".", "reddeer", "nnj", "nh", "vt"]) {
   const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")();
   const live = new Set(P.filter(p => !p.same && !p.gone).map(p => p.n));
   const W = {}; new Function("window", fs.readFileSync(path.join(dir, "events.js"), "utf8"))(W);
@@ -90,7 +92,7 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
 
 /* "Did you know?": no repeats. One fact belongs to one listing, across all three sites (tools/did-you-know.md). */
 { const seen = new Map(), twice = [];
-  for (const dir of [".", "reddeer", "nnj", "nh"]) for (const p of new Function(fs.readFileSync(`${dir}/places.js`, "utf8") + ";return PLACES")()) {
+  for (const dir of [".", "reddeer", "nnj", "nh", "vt"]) for (const p of new Function(fs.readFileSync(`${dir}/places.js`, "utf8") + ";return PLACES")()) {
     if (p.same || p.gone || !p.dy) continue;
     for (const [text] of p.dy) { const k = text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       if (seen.has(k)) twice.push(`${seen.get(k)} and ${p.n}`); else seen.set(k, p.n); } }
@@ -113,13 +115,13 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
   const norm = s => s.toLowerCase().replace(/’/g, "'").replace(/'s\b/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
   const re = new RegExp("((?:[A-Z][\\w'’-]*\\s+(?:of\\s+)?){2,6}(?:" + KIND + "))\\b", "g");
   const list = process.argv.includes("--gaps");
-  for (const dir of [".", "reddeer", "nnj", "nh"]) {
+  for (const dir of [".", "reddeer", "nnj", "nh", "vt"]) {
     const src = fs.readFileSync(path.join(dir, "places.js"), "utf8").replace(/ll:\[\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\]/g, 'll:["$1","$2"]');
     const { P, T } = new Function(src + ";return{P:PLACES,T:typeof TOWNS==='object'?TOWNS:{}}")();
     const live = P.filter(p => !p.same && !p.gone);
     const rough = live.filter(p => Array.isArray(p.ll) && p.ll.some(v => (String(v).split(".")[1] || "").length < 4));
     /* (a2) out-of-town pins: more than FAR km from the nearest centre of the listing's town (towns.js); towns not in the table are skipped */
-    const TW = new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + { ".": "ME_TOWNS", reddeer: "AB_TOWNS", nnj: "NJ_TOWNS", nh: "NH_TOWNS" }[dir])();
+    const TW = new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + { ".": "ME_TOWNS", reddeer: "AB_TOWNS", nnj: "NJ_TOWNS", nh: "NH_TOWNS", vt: "VT_TOWNS" }[dir])();
     const FAR = dir === "nnj" ? 10 : 15, kmTo = (a, b) => { const R = Math.PI / 180, x = Math.sin((b[0] - a[0]) * R / 2) ** 2 + Math.cos(a[0] * R) * Math.cos(b[0] * R) * Math.sin((b[1] - a[1]) * R / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
     const far = live.filter(p => Array.isArray(p.ll) && !p.st).map(p => { const ll = p.ll.map(Number), ts = TW.filter(t => t[0] === p.t); return ts.length ? [p, Math.min(...ts.map(t => kmTo(ll, [t[t.length - 2], t[t.length - 1]])))] : null; }).filter(x => x && x[1] > FAR);
     const known = [...P.map(p => p.n), ...Object.keys(T), ...live.map(p => p.t || "")].map(norm).filter(Boolean);
@@ -147,14 +149,14 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
   const inMon = (e, M) => { if (!e.m || e.m === "all") return true; const [a, b = a] = e.m.split("-").map(Number); return a <= b ? M >= a && M <= b : M >= a || M <= b; };
   const side = new Function(fs.readFileSync("index.html", "utf8").match(/^const foodSide=.*$/m)[0] + ";return foodSide")();
   const mi = (a, b) => { const r = Math.PI / 180, dl = (b[0] - a[0]) * r, dg = (b[1] - a[1]) * r, x = Math.sin(dl / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dg / 2) ** 2; return 7917.6 * Math.asin(Math.sqrt(x)); };
-  for (const [dir, tv] of [[".", "ME_TOWNS"], ["nnj", "NJ_TOWNS"], ["nh", "NH_TOWNS"], ["reddeer", null]]) {
+  for (const [dir, tv] of [[".", "ME_TOWNS"], ["nnj", "NJ_TOWNS"], ["nh", "NH_TOWNS"], ["reddeer", null], ["vt", "VT_TOWNS"]]) {
     const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")().filter(p => !p.same && !p.gone && Array.isArray(p.ll));
     const F = {}; new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F);
     const E = F.EATS.filter(e => e.ll);
     const TW = tv ? new Function(fs.readFileSync(path.join(dir, "towns.js"), "utf8") + ";return " + tv)() : [];
     const area = p => {
       if (!tv) return p.t || "?";
-      if (p.st && p.st !== ({ NJ_TOWNS: "NJ", NH_TOWNS: "NH" }[tv] || "ME")) return p.st;
+      if (p.st && p.st !== ({ NJ_TOWNS: "NJ", NH_TOWNS: "NH", VT_TOWNS: "VT" }[tv] || "ME")) return p.st;
       const byName = TW.find(t => t[0] === p.t); if (byName) return byName[1];
       let best = null, bd = 1e9; for (const t of TW) { const d = mi(p.ll, [t[2], t[3]]); if (d < bd) { bd = d; best = t[1]; } } return best || "?";
     };
@@ -179,14 +181,14 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
 {
   const L = require("./filter-lib.js"), prints = new Set();
   const real = [];                                   // every real name on the three sites: places, towns, events, food spots
-  for (const dir of [".", "reddeer", "nnj", "nh"]) {
+  for (const dir of [".", "reddeer", "nnj", "nh", "vt"]) {
     const P = new Function(fs.readFileSync(path.join(dir, "places.js"), "utf8") + ";return PLACES")();
     const W = {}, F = {}; new Function("window", fs.readFileSync(path.join(dir, "events.js"), "utf8"))(W);
     new Function("window", fs.readFileSync(path.join(dir, "eats.js"), "utf8"))(F);
     real.push(...P.flatMap(p => [p.n, p.t]), ...W.EVENTS.map(e => e.n), ...F.EATS.map(e => e.n));
   }
   const names = [...new Set(real.filter(s => typeof s === "string" && s))];
-  for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index.html"]) {
+  for (const f of ["index.html", "reddeer/index.html", "nnj/index.html", "nh/index.html", "vt/index.html"]) {
     try {
       const T = L.load(f), miss = [];
       for (const s of [...L.PASS, ...names]) if (T.problem(s)) miss.push(`"${s}" refused (${T.problem(s)})`);
@@ -208,7 +210,7 @@ for (const dir of [".", "reddeer", "nnj", "nh"]) {
 }
 
 /* search: real searches on each built page must still put the right places on top (tools/search-tests.js, cases in search-cases.js) */
-try { const r = require("./search-tests.js").run(); r.bad ? fail(`search: ${r.bad} of ${r.n} tests fail:\n` + r.out.join("\n")) : ok(`search (${r.n} tests on the four sites)`); }
+try { const r = require("./search-tests.js").run(); r.bad ? fail(`search: ${r.bad} of ${r.n} tests fail:\n` + r.out.join("\n")) : ok(`search (${r.n} tests on every site)`); }
 catch (e) { fail("search tests: " + e.message); }
 /* place links: names of listed places in listing, event and food text link to their small card (tools/link-tests.js) */
 (async () => {
@@ -218,7 +220,7 @@ catch (e) { fail("search tests: " + e.message); }
 { const r = await NEAR; r.code ? fail("nearby times: " + (r.err || r.out)) : r.out.split("\n").forEach(l => l.startsWith("!") ? console.log(l) : ok(l)); }
 
 /* the starting-location box: every town, village and ZIP finds itself (tools/from-tests.js) */
-try { const r = require("./from-tests.js").run(); r.bad ? fail(`starting location: ${r.bad} of ${r.n} tests fail:\n` + r.out.slice(0, 20).join("\n")) : ok(`starting location (${r.n} tests on the four sites)`); }
+try { const r = require("./from-tests.js").run(); r.bad ? fail(`starting location: ${r.bad} of ${r.n} tests fail:\n` + r.out.slice(0, 20).join("\n")) : ok(`starting location (${r.n} tests on every site)`); }
 catch (e) { fail("starting-location tests: " + e.message); }
 /* public holidays, each region's own (tools/holiday-tests.js) */
 { const r = await HOL; r.code ? fail("holidays: " + (r.err || r.out)) : ok(r.out); }
@@ -228,10 +230,10 @@ catch (e) { fail("season check: " + e.message); }
 /* the parking hint reads the same on the cards and the place pages, and stands only where nothing official is known */
 /* machine hours (h) must be written the way hoursOn reads them ("1-5 9-17;6 9-12,13-16", "* 9-dusk"): anything else shows as closed or as NaN */
 { const R = /^(\*|[0-6](-[0-6])?(,[0-6](-[0-6])?)*)( (dawn|\d+(\.\d+)?)-(dusk|\d+(\.\d+)?)(,\d+(\.\d+)?-(dusk|\d+(\.\d+)?))*)?$/, bad = [];
-  for (const d of [".", "nh", "nnj", "reddeer"]) for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")())
+  for (const d of [".", "nh", "nnj", "reddeer", "vt"]) for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")())
     for (const h of p.h && typeof p.h === "object" ? Object.values(p.h) : [p.h]) if (h != null && !String(h).split(";").every(g => R.test(g.trim()))) bad.push(d + ": " + p.n + " " + JSON.stringify(h));
   bad.length ? fail("hours (h) the page can't read:\n  " + bad.join("\n  ")) : ok("machine hours are readable"); }
-{ const H = require("./parking-hint.js"), bad = []; for (const d of [".", "nh", "nnj", "reddeer"]) { if (!fs.readFileSync(path.join(d, "index.html"), "utf8").includes(JSON.stringify(H.PKM))) bad.push(d + "/index.html words differ");
+{ const H = require("./parking-hint.js"), bad = []; for (const d of [".", "nh", "nnj", "reddeer", "vt"]) { if (!fs.readFileSync(path.join(d, "index.html"), "utf8").includes(JSON.stringify(H.PKM))) bad.push(d + "/index.html words differ");
     for (const p of new Function(fs.readFileSync(path.join(d, "places.js"), "utf8") + ";return PLACES")()) if (p.pkm && (p.pa || !H.NONE.test(p.pk || ""))) bad.push(p.n); }
   bad.length ? fail("parking hint (run tools/parking-hint.js --write): " + bad.slice(0, 5).join("; ")) : ok("parking hints match"); }
 /* restrooms by common sense (tools/restroom-rule.js): a reminder, not a failure; an official "no" on an assumed one does fail */
@@ -243,6 +245,14 @@ catch (e) { fail("restroom rule: " + e.message); }
 /* would a parent say "how did you miss that?" (tools/region-check.js): a region with a list of big names must have every kind of outing and every big name */
 try { ok("big attractions: " + execFileSync(process.execPath, ["tools/region-check.js", "me", "nh", "nj", "ab", "--fail"], { encoding: "utf8" }).trim().split("\n").map(l => l.split(":")[0]).join(" and ") + " have every kind of outing and every big name"); }
 catch (e) { fail("big attractions missing (add them, or a written reason in tools/region-check.json):\n" + (e.stdout || e.message)); }
+/* a site not launched yet (HIDDEN in tools/build-lib.js): the same list, as a reminder; and nothing public may point to it */
+{ const { REGIONS, hidden } = require("./build-lib.js"), pages = ["index.html", "homeschool.html", "404.html", "sitemap.xml", "nnj/index.html", "nnj/homeschool.html", "nh/index.html", "nh/homeschool.html", "reddeer/index.html", "reddeer/homeschool.html"];
+  for (const k of Object.keys(REGIONS).filter(hidden)) { const d = REGIONS[k].dir, bad = [];
+    for (const f of pages) if (new RegExp(`(?:href="(?:\\.\\./|/)?|freeafternoons\\.org/)${d}`).test(fs.readFileSync(f, "utf8"))) bad.push(f + " links to it");
+    const walk = x => fs.readdirSync(x, { withFileTypes: true }).forEach(e => { const f = x + "/" + e.name; if (e.isDirectory()) walk(f); else if (e.name.endsWith(".html") && !/<meta name="robots" content="[^"]*noindex/i.test(fs.readFileSync(f, "utf8"))) bad.push(f + " is open to search engines"); });
+    walk(d.slice(0, -1));
+    bad.length ? fail(`${REGIONS[k].label} is still hidden, but ${bad.slice(0, 6).join("; ")}`) : ok(`${REGIONS[k].label} is kept out of view (not linked, not in the sitemap, every page noindex)`);
+    try { console.log("! before launch: " + execFileSync(process.execPath, ["tools/region-check.js", k], { encoding: "utf8" }).trim()); } catch (e) { fail("region check " + k + ": " + e.message); } } }
 /* the listing rechecker's matching rules (tools/recheck/match.js) */
 { const r = await RCK; r.code ? fail("rechecker: " + (r.err || r.out)) : ok(r.out); }
 /* the events-against-calendars comparison (tools/event-check.js) */
@@ -251,7 +261,7 @@ catch (e) { fail("big attractions missing (add them, or a written reason in tool
 { const r = await DYK; r.code ? fail("did you know: " + (r.err || r.out)) : ok(r.out); }
 
 /* listed-places SQL: each file may delete only its own region's rows, never the whole table, never TRUNCATE (the database refuses cross-region deletes) */
-{ const want = { maine: "me", nnj: "nj", reddeer: "ab", nh: "nh" };
+{ const want = { maine: "me", nnj: "nj", reddeer: "ab", nh: "nh", vt: "vt" };
   for (const [f, rg] of Object.entries(want)) {
     const file = `supabase/listed-places-${f}.sql`;
     if (!fs.existsSync(file)) { console.log(`! ${file} missing: node tools/listed-places-sql.js`); continue; }

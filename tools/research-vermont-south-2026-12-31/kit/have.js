@@ -1,0 +1,4 @@
+// node have.js "name words" ... : is it on the New Hampshire site, or already written today by any helper (yours included), or held?
+const fs=require('fs'),W='/home/claude/w/';const P=new Function(fs.readFileSync('/home/claude/free-afternoons/nh/places.js','utf8')+';return PLACES')().filter(p=>p.n&&!p.same&&!p.gone).map(p=>['NH site',p.n,p.t+(p.st?' '+p.st:''),p.web||'']);
+for(const f of fs.readdirSync(W+'out'))try{if(/-(new|held)\.json$/.test(f))JSON.parse(fs.readFileSync(W+'out/'+f)).forEach(p=>P.push([f,p.n,p.t||'',p.web||p.url||'']))}catch(e){}
+for(const q of process.argv.slice(2)){const w=q.toLowerCase().split(/\s+/);const h=P.filter(p=>w.every(x=>(p[1]+' '+p[3]).toLowerCase().includes(x)));console.log((h.length?'HAVE ':'NEW  ')+q+(h.length?'  ->  '+h.slice(0,4).map(x=>x.join(' / ')).join(' ; '):''))}

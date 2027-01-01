@@ -1,5 +1,5 @@
 /* Add "Did you know?" facts to existing places. Usage: node tools/add-facts.js <dir> facts.json [--dry]
-   <dir> is . (Maine), nnj, reddeer or nh. facts.json is a list of
+   <dir> is . (Maine), nnj, reddeer, nh or vt. facts.json is a list of
      {"n":"Place name","t":"Town","facts":[["One fact, in our own words.","https://source"],…],"mode":"add"}
    mode "add" (default) appends to the place's dy; "replace" swaps out the current dy (for generic facts a harvest replaces).
    Harvest files (tools/research-facts-harvest-DATE/xx-facts.json) work as they are: action add/replace is the mode, keep is skipped,
@@ -18,7 +18,7 @@ const close=(a,b)=>{let n=0;for(const w of a)if(b.has(w))n++;const small=Math.mi
 /* facts taken off because they didn't connect to their place (Dec 19): never add them again */
 const BANNED=new Set((JSON.parse(fs.readFileSync(path.join(__dirname,'dy-dropped.json'),'utf8')).facts||[]).map(f=>f.t));
 const seen=[];/* [words, text, where] for every fact live on any of the four sites */
-for(const d of['.','nnj','reddeer','nh'])load(d).forEach(p=>{if(p.same||p.gone)return;(p.dy||[]).forEach(f=>seen.push([words(f[0]),f[0],d+': '+p.n]))});
+for(const d of['.','nnj','reddeer','nh','vt'])load(d).forEach(p=>{if(p.same||p.gone)return;(p.dy||[]).forEach(f=>seen.push([words(f[0]),f[0],d+': '+p.n]))});
 const rows=JSON.parse(fs.readFileSync(file,'utf8')),out=[],rep={places:0,facts:0,dropped:[],handMerge:[],skipped:[],missing:[]};
 for(const e of rows){const mode=e.mode||(e.action==='replace'?'replace':e.action==='add'?'add':e.action?null:'add');
   if(!mode||!e.facts||!e.facts.length)continue;

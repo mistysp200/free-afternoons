@@ -15,6 +15,7 @@ const ROOT = path.join(__dirname, ".."), BASE = "https://freeafternoons.org/", S
 const SITES = [
   { dir: "", key: "me", region: "Maine", st: "ME", country: "US", hs: "Homeschool programs", km: false },
   { dir: "nh/", key: "nh", region: "New Hampshire", st: "NH", country: "US", hs: "Homeschool programs", km: false },
+  { dir: "vt/", key: "vt", region: "Vermont", st: "VT", country: "US", hs: "Homeschool programs", km: false },
   { dir: "nnj/", key: "nj", region: "North Jersey", st: "NJ", country: "US", hs: "Homeschool programs", km: false },
   { dir: "reddeer/", key: "ab", region: "Central Alberta", st: "AB", country: "CA", hs: "Home-ed programs", km: true },
 ];
@@ -80,7 +81,8 @@ for (const S of SITES) {
   }
   /* a listing for a whole region (Across Maine, Central Alberta) has no town to name and no neighbours */
   function wide(p) { return /^(Across |Statewide|Online)/.test(p.t) || p.t === S.region; }
-  const index = p => !((!p.ed && !p.tip) || (!p.hs && !p.pk));
+  const off = require("./build-lib").hidden(S.key); /* a site not launched yet: every page noindex */
+  const index = p => !off && !((!p.ed && !p.tip) || (!p.hs && !p.pk));
   const dirOut = path.join(ROOT, S.dir, "places"), home = BASE + S.dir, icon = S.dir ? "icon.png" : "icon-192.png";
   const theme = (fs.readFileSync(path.join(ROOT, S.dir, "index.html"), "utf8").match(/name="theme-color" content="([^"]+)"/) || [])[1] || "#0f5c3f";
   const where = p => wide(p) ? p.t : `${p.t}, ${STATE[p.st || S.st] || S.region}`;
@@ -153,7 +155,7 @@ ${near.length ? `<h2>Nearby</h2>\n<ul class="near">${near.map(({ q, d }) => `<li
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(t2)}</title>
 <meta name="description" content="${esc(`${n} places for family adventures and ${S.key === "ab" ? "home-ed" : "homeschool"} field trips around ${S.region}, town by town.`)}">
-<link rel="canonical" href="${home}places/">
+${off ? `<meta name="robots" content="noindex">\n` : ""}<link rel="canonical" href="${home}places/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">
 <meta property="og:title" content="${esc(t2)}">

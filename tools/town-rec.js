@@ -1,4 +1,4 @@
-/* Town rec and sports: who runs kids' sports in each town. tools/town-rec.json holds it, one block per site (me, nh, nnj, reddeer):
+/* Town rec and sports: who runs kids' sports in each town. tools/town-rec.json holds it, one block per site (me, nh, nnj, reddeer, vt):
      "Town": { by: who runs it, kind: "own" | "regional" | "neighbor" | "league" | "school" | "y", serves: [towns it takes], sports: [...],
                url: official sign-up or sports page, listing: the place in places.js (when there is one), checked }
    Two towns with one name are told apart by county, "Union (Hunterdon)". A listing named here also carries rec:1 in places.js, for the
@@ -7,7 +7,7 @@
                                The page fetches it when Sports & clubs opens. check.js runs this before stamp-assets.
    Stops when a named listing has closed, moved or lacks rec:1. build-towns.js takes the same data from here for the town pages. */
 const fs = require("fs"), path = require("path"), ROOT = path.join(__dirname, "..");
-const SITES = { me: ["", "ME_TOWNS"], nh: ["nh", "NH_TOWNS"], nnj: ["nnj", "NJ_TOWNS"], reddeer: ["reddeer", "AB_TOWNS"] };
+const SITES = { me: ["", "ME_TOWNS"], nh: ["nh", "NH_TOWNS"], nnj: ["nnj", "NJ_TOWNS"], reddeer: ["reddeer", "AB_TOWNS"], vt: ["vt", "VT_TOWNS"] };
 const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, "town-rec.json"), "utf8"));
 /* one name per sport, whatever each town's page calls it */
 const SAME = { "t-ball": "T-ball", "tee ball": "T-ball", "tee-ball": "T-ball", cheer: "cheerleading", cheering: "cheerleading", "basketball cheer": "cheerleading", "competition cheer": "cheerleading",
@@ -20,7 +20,7 @@ const the = by => /^(Volunteer|Local|Private|Shared|Other|the|City of|Town of|To
 const who = (town, e, own) => own && e.kind === "own" ? `Run by ${the(e.by)}.` : `${town} kids play through ${the(e.by)}.`;
 /* every town of a site: its own entry, or the entry of a program that says it takes that town */
 function towns(site) {
-  const [dir, tv] = SITES[site], bad = [], read = f => fs.readFileSync(path.join(ROOT, dir, f), "utf8"), T = DATA[site], out = {};
+  const [dir, tv] = SITES[site], bad = [], read = f => fs.readFileSync(path.join(ROOT, dir, f), "utf8"), T = DATA[site] || {}, out = {};
   const P = new Function(read("places.js") + ";return PLACES")(), TW = new Function(read("towns.js") + ";return " + tv)(), by = new Map(P.map(p => [p.n, p]));
   const names = new Map(); TW.forEach(t => names.set(t[0], [...(names.get(t[0]) || []), t[1]]));
   const key = k => names.has(k) || /^(.+) \((.+)\)$/.test(k) && (names.get(RegExp.$1) || []).includes(RegExp.$2);

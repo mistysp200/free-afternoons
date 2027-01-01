@@ -35,6 +35,11 @@ const REGIONS = {
     db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-17",
     tides: true, shared: true, emergency: "911",
   },
+  vt: {
+    dir: "vt/", place: "Vermont", where: "across Vermont", ca: false, accounts: true, noindex: require("./build-lib").hidden("vt"),
+    db: "Supabase, on servers in Oregon, in the United States", effective: "2026-12-17",
+    tides: false, shared: true, emergency: "911",
+  },
 };
 
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -61,7 +66,7 @@ function page(r, kind, title, description, body) {
 ${icon}
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
-${r.dir===""?`:root{color-scheme:light dark;--bg:light-dark(#fbf8ee,#0f1a14);--ink:light-dark(#18291f,#e6efe8);--mute:light-dark(#566a5c,#a6b8ac);--line:light-dark(#e2dcc2,#25382d);--soft:light-dark(#f3efdc,#15241b);--sea:light-dark(#0f5c3f,#0b4330);--link:light-dark(#0c7a52,#4fd39a);--gold:#f2b33d}`:r.dir.startsWith("nh")?`:root{color-scheme:light dark;--bg:light-dark(#f8f9f9,#0e1418);--ink:light-dark(#1b2a33,#e8eef2);--mute:light-dark(#566670,#a6b4bd);--line:light-dark(#dfe4e6,#33434d);--soft:light-dark(#eef1f2,#141d23);--sea:light-dark(#34526b,#223646);--link:light-dark(#2f5f84,#a9cbe6);--gold:#e8c46a}`:r.dir.startsWith("nnj")?`:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--sea:light-dark(#1b2a8a,#152068);--link:light-dark(#2438b0,#9db1ff);--gold:#ffc61a}`:`:root{color-scheme:light dark;--bg:light-dark(#ffffff,#100f1b);--ink:light-dark(#1d1b33,#e7e5f3);--mute:light-dark(#5d5a78,#a9a5c4);--line:light-dark(#dedbeb,#29263f);--soft:light-dark(#f4f3fa,#17152a);--sea:light-dark(#7a3b8f,#3d2049);--link:light-dark(#8b3fa3,#cf93de);--gold:#f2b33d}`}
+${r.dir===""?`:root{color-scheme:light dark;--bg:light-dark(#fbf8ee,#0f1a14);--ink:light-dark(#18291f,#e6efe8);--mute:light-dark(#566a5c,#a6b8ac);--line:light-dark(#e2dcc2,#25382d);--soft:light-dark(#f3efdc,#15241b);--sea:light-dark(#0f5c3f,#0b4330);--link:light-dark(#0c7a52,#4fd39a);--gold:#f2b33d}`:r.dir==="vt/"?`:root{color-scheme:light dark;--bg:light-dark(#fcfaf6,#17110d);--ink:light-dark(#2c211b,#f3ebe4);--mute:light-dark(#6b5a50,#bfaea2);--line:light-dark(#e8ddd2,#48382e);--soft:light-dark(#f7efe7,#221914);--sea:light-dark(#863618,#4a2010);--link:light-dark(#9c421d,#f0b08c);--gold:#ffc98a}`:r.dir.startsWith("nh")?`:root{color-scheme:light dark;--bg:light-dark(#f8f9f9,#0e1418);--ink:light-dark(#1b2a33,#e8eef2);--mute:light-dark(#566670,#a6b4bd);--line:light-dark(#dfe4e6,#33434d);--soft:light-dark(#eef1f2,#141d23);--sea:light-dark(#34526b,#223646);--link:light-dark(#2f5f84,#a9cbe6);--gold:#e8c46a}`:r.dir.startsWith("nnj")?`:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1322);--ink:light-dark(#16233d,#e9eef7);--mute:light-dark(#56627a,#a8b3c7);--line:light-dark(#e6e0cc,#354568);--soft:light-dark(#f7f1dd,#141e33);--sea:light-dark(#1b2a8a,#152068);--link:light-dark(#2438b0,#9db1ff);--gold:#ffc61a}`:`:root{color-scheme:light dark;--bg:light-dark(#ffffff,#100f1b);--ink:light-dark(#1d1b33,#e7e5f3);--mute:light-dark(#5d5a78,#a9a5c4);--line:light-dark(#dedbeb,#29263f);--soft:light-dark(#f4f3fa,#17152a);--sea:light-dark(#7a3b8f,#3d2049);--link:light-dark(#8b3fa3,#cf93de);--gold:#f2b33d}`}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
 header{background:var(--sea);padding:14px max(4vw,18px)}

@@ -1,4 +1,4 @@
-/* Writes sitemap.xml and robots.txt at the site root, covering all four sites
+/* Writes sitemap.xml and robots.txt at the site root, covering every launched site (a site in HIDDEN, build-lib.js, is noindex and so left out)
    (Maine at /, New Hampshire /nh/, North Jersey /nnj/, Central Alberta /reddeer/).
    Lists each site's main page and whichever of homeschool, help, privacy and terms exist, then the place pages from
    tools/build-places.js (each site's places/ list and every place, lastmod = the listing's checked date), skipping any page
@@ -6,7 +6,7 @@
    Run from the project folder:  node tools/build-sitemap.js   (check.js runs it after the page builds). */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), BASE = "https://freeafternoons.org/";
-const SITES = ["", "nh/", "nnj/", "reddeer/"], PAGES = ["homeschool", "help", "privacy", "terms"];
+const SITES = ["", "nh/", "vt/", "nnj/", "reddeer/"], PAGES = ["homeschool", "help", "privacy", "terms"];
 const noindex = f => /<meta name="robots" content="[^"]*noindex/i.test(fs.readFileSync(f, "utf8"));
 const urls = [], lastmod = {};
 for (const d of SITES) {
@@ -30,5 +30,10 @@ for (const d of SITES) {
   for (const p of PAGES) { const f = path.join(ROOT, d, p + ".html"); if (fs.existsSync(f) && !noindex(f)) urls.push(BASE + d + p + (p === "homeschool" ? "" : ".html")); }
 }
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ""}</url>`).join("\n")}\n</urlset>\n`);
+/* the 404 page offers every launched site, and no other */
+{ const { REGIONS, hidden } = require("./build-lib"), f = path.join(ROOT, "404.html"), s = fs.readFileSync(f, "utf8"), re = /<p><a href="\/">Maine<\/a>[^\n]*<\/p>/g;
+  if ((s.match(re) || []).length !== 1) throw new Error("404.html: expected one line of regions");
+  const out = s.replace(re, `<p>${["me", "nh", "vt", "nj", "ab"].filter(k => !hidden(k)).map(k => `<a href="/${REGIONS[k].dir}">${REGIONS[k].label}</a>`).join(" · ")}</p>`);
+  if (out !== s) fs.writeFileSync(f, out); }
 fs.writeFileSync(path.join(ROOT, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /tools/\nDisallow: /research/\nDisallow: /android/\n\nSitemap: ${BASE}sitemap.xml\n`);
 console.log(`sitemap.xml: ${urls.length} pages; robots.txt written.`);

@@ -1,0 +1,176 @@
+# Event calendars passed on the way (172)
+
+place | address | kind | did the cloud reader open it
+
+- Abbott Memorial Library | https://www.abbottmemoriallibrary.org/programs | plain page | opened by WebFetch: yes, no dates
+- Ainsworth Public Library | https://ainworthpubliclibrary.org/ | Google Calendar embed, plus monthly newsletter PDF | opened by WebFetch: PDF yes, calendar not tried
+- American Precision Museum | https://americanprecision.org/events/ | WordPress, The Events Calendar style (list and month views) | yes, none upcoming on Dec 31
+- Arlington community events | https://gnat-tv.org/arlington-events/ | regional TV station calendar | opened by WebFetch: no, not tried
+- ArtisTree special events | https://artistreevt.org/special-events | Squarespace | not tried
+- ArtisTree | https://artistreevt.org/artistree-events | Squarespace | not tried
+- Ashley Community Forest walks | https://www.alliancevermont.org/ashley-outings/ | WordPress page | opened by WebFetch: no
+- BEEC | https://www.beec.org/ | unknown | not opened
+- Baxter Memorial Library, Sharon | https://sharonvtlibrary.com/events/ and https://sharonvtlibrary.com/wp-content/uploads/2026/12/2027-1-calendar.pdf | WordPress page plus monthly PDF | opened by WebFetch: page yes, PDF not tried
+- Bellows Falls Opera House | https://www.bellowsfallsoperahouse.com/whats-playing-2/ | WordPress plus ticket site | home page yes
+- Bennington Museum | https://benningtonmuseum.org/events-and-programs/ | WordPress, The Events Calendar (has ?ical=1) | opened by WebFetch: no (not tried), site opens
+- Bennington TrailFest | https://benningtonvt.org/services/parks___recreation/bennington_trailfest.php | plain page | opened by WebFetch: no, not tried
+- Bennington area chamber | https://business.bennington.com/events/ | chamber calendar | opened by WebFetch: no, not tried
+- Bethel Public Library | https://bethelpubliclibrary.org/events-and-calender | plain page | opened by WebFetch: yes, but no events in the text
+- Bethel Recreation Center | https://townofbethelvt.com/index.asp?MODE=LIST&SEC=%7BE0E7EA78-D35F-4516-91BC-C138C2207B93%7D&Type=B_EV | Catalis town site | opened by WebFetch: no
+- Bethel Strong events (Trail Fest, village walks) | https://bethelstrong.squarespace.com/events/trail-fest | Squarespace | opened by WebFetch: no
+- Bixby Memorial Free Library | https://bixbylibrary.org/events/ | WordPress calendar | opened by WebFetch: no, not tried
+- Black River Academy Museum | https://bramvt.org/upcoming-events/ | WordPress | not tried
+- Blake Memorial Library | https://blakememorial.org/events/ | WordPress events pages | opened by WebFetch: no, not tried
+- Bradford Parks and Recreation, ice skating schedule | https://bradford-vt.us/parks_and_recreation/recreation/ | plain page | opened by WebFetch: no
+- Bradford Public Library | https://bradfordvtlibrary.org/calendar/ | Google Calendar embed | opened by WebFetch: page yes, events no
+- Brattleboro Museum & Art Center | https://www.brattleboromuseum.org/events | WordPress | home page yes, calendar page not tried
+- Brattleboro Recreation and Parks | https://brattleboro.gov/departments/recreation/seasonal-brochures | seasonal brochures; sign-up on WebTrac | not opened
+- Bridport | https://bridportvt.org/town-events | Squarespace events | event page opened: yes
+- Bristol Recreation (pottery) | https://bristolvt.myrec.com/info/activities/default.aspx | MyRec | opened by WebFetch: yes
+- Bristol Recreation Club | https://bristolrecclub.org/calendar/ | WordPress | not tried; site opens
+- Bristol Recreation Department | https://bristolvt.myrec.com/info/default.aspx | MyRec | not tried; other MyRec pages there open
+- Brookfield Free Public Library | https://www.brookfieldvt.org/calendar/action~month/cat_ids~10/ | All-in-One Event Calendar style address (WordPress) | opened by WebFetch: no, not tried
+- Calef Memorial Library | https://www.google.com/calendar/embed?src=caleflibrary%40gmail.com&ctz=America/New_York | Google Calendar | opened by WebFetch: no, not tried
+- Castleton Recreation calendar | https://www.castletonvermont.org/node/536/events/month/2025-01 | town site month calendar | opened by WebFetch: no (not tried; host opens)
+- Cavendish Fletcher Community Library | https://www.cavendishlibrary.org/calendar-of-events | plain page (Wix) | opened by WebFetch: not tried
+- Cedar Circle Farm | https://cedarcirclefarm.org/events | plain page | no
+- Chaffee Art Center | https://www.chaffeeartcenter.org/calendar-of-events/ | WordPress | opened by WebFetch: no (not tried), site opens
+- Chandler Center for the Arts | https://www.chandler-arts.org/ | Wix | yes, 12 shows Jan to May 2027
+- Chelsea Public Library | https://www.chelsealibrary.com/calendar.html | embedded event widget | opened by WebFetch: no, not tried
+- Chester town newsletters | https://www.chestervt.gov/recreation.html | quarterly PDFs | opened by WebFetch: yes
+- Deerfield Valley chamber | https://www.visitvermont.com/events/ | chamber calendar | not opened
+- Experience Middlebury (monthly Otter Creek Audubon and land trust wildlife walk) | https://experiencemiddlebury.com/events/monthly-wildlife-walk/ | WordPress/The Events Calendar by its address | not tried
+- Fairlee Community Arts, free Tuesday concerts July and August | https://www.fairleearts.org/events | plain page | opened by WebFetch: no
+- Fairlee Public Library | https://www.fairleelibrary.com/upcoming-events.html | plain page, events are an image | opened by WebFetch: yes, no events readable
+- Fairlee town calendar | https://fairleevt.gov/town-calendar | Catalis town site | opened by WebFetch: no
+- Fletcher Memorial Library | https://www.fmlnews.org/youth.html | plain page with dated kids' programs | opened by WebFetch: yes
+- Giorgetti Arena schedule | linked from https://www.rutlandrec.com/giorgetti | Google Calendar embed (agenda, group calendar) | opened by WebFetch: no (page opens, calendar text does not show)
+- Guilford Community Park | https://www.guilfordcommunitypark.org/events.html | plain page with an embedded calendar | site opens: yes, calendar page not opened
+- Hartford Historical Society | http://www.hartfordvthistory.com/ | plain page | yes, talks for adults
+- Hartford Library | https://www.hartfordvtlibrary.org/calandar | plain page (kind not seen) | opened by WebFetch: not tried
+- Hartford Parks & Recreation | https://hartfordvt.myrec.com/info/calendar/default.aspx | MyRec | no (program pages open fine)
+- Hartford Parks and Recreation | https://hartfordvt.myrec.com/info/calendar/default.aspx | MyRec | opened by WebFetch: yes, but events don't show
+- Hartland Farmers Market | https://hartlandfarmersmarket.com/calendar/ | WordPress | no
+- Hartland Public Library | https://www.hartlandlibraryvt.org/calendar/ | WordPress, kind not seen | opened by WebFetch: not tried
+- Henry Sheldon Museum | https://www.henrysheldonmuseum.org/events | Squarespace style page | opened by WebFetch: no (not tried), site opens
+- Hildene | https://hildene.org/pages/events | Shopify page | opened by WebFetch: no (not tried), site opens
+- Hogback Mountain Conservation Association | https://www.hogbackvt.org/hmca-events | Wix | not opened, site opens: yes
+- Hubbardton Battlefield events | https://historicsites.vermont.gov/event-locations/hubbardton-battlefield?page=0 | plain page | opened by WebFetch: yes (full 2026 list)
+- Ilsley and Sarah Partridge | https://libcal.ilsleypubliclibrary.org/calendar/Ilsley-Public-Library-Events?cid=22357&t=m&d=0000-00-00&cal=22357 | LibCal | opened by WebFetch: no, fetch limit
+- Killington Recreation | https://www.killingtonrec.com/ | MyRec | opened by WebFetch: no (robots rules unreadable)
+- Kimball Public Library | https://kimballlibrary.org/calendar | kind not named, full text on page | opened by WebFetch: yes
+- Lake Champlain Maritime Museum | https://www.lcmm.org/calendar/ | WordPress, The Events Calendar (has ?ical=1) | opened by WebFetch: yes, 35 events found
+- Lake Morey Resort summer events | https://www.lakemoreyresort.com/events/summer-events/ | plain page | opened by WebFetch: no
+- Lake Paran Stone Skipping Festival | https://www.lakeparanvt.org/stoneskippingfestival | plain page | opened by WebFetch: no, not tried
+- Lake Paran | https://www.lakeparanvt.org/ | Wix site plus Mailchimp newsletters, free Friday suppers May to September | opened by WebFetch: yes
+- Latchis Theatre | https://latchis.com/events/ and https://latchis.com/kids-flix/ | WordPress, The Events Calendar | kids page yes, calendar not tried
+- Latham and Peabody Libraries | https://thetfordlibrary.org/calendar/ | Timely All-in-One Event Calendar (WordPress) | opened by WebFetch: yes
+- Lawrence Memorial Library | https://www.lawrencelibraryvt.org/kids-events | site's own page | opened by WebFetch: no, server error
+- Ludlow local events | https://ludlow.vt.us/local-event | Catalis town site | opened by WebFetch: no
+- Manchester Parks and Recreation | https://apm.activecommunities.com/manchestervtrecreation/Home | ActiveNet sign-up | opened by WebFetch: no, not tried
+- Manchester experiences | https://www.manchestervermont.com/experiences/ | tourism site | opened by WebFetch: no, not tried
+- Marsh-Billings-Rockefeller ranger programs | https://www.nps.gov/mabi/planyourvisit/hours.htm | NPS page, tours booked on Recreation.gov | opened: yes, no list
+- Memorial Sports Center | https://memorialsportscenter.org/schedules/public-skating-and-stick-puck/ | WordPress with a calendar | no
+- Memorial Sports Center, Middlebury | https://memorialsportscenter.org/schedules/public-skating-and-stick-puck/ | plain page with embedded calendar, kind not seen | opened by WebFetch: no (not tried)
+- Merck Forest & Farmland Center | https://www.merckforest.org/programs-and-events | Squarespace-style page | opened by WebFetch: no (home page shows the next event)
+- Middlebury College events | https://www.middlebury.edu/events | college calendar | opened by WebFetch: no (not tried)
+- Middlebury Farmers Market | https://www.middleburyfarmersmarket.org | calendar on its site | home page yes, calendar no
+- Middlebury Parks & Recreation | https://middleburyvt.myrec.com/info/calendar/default.aspx?FacilityID=14697&AreaID=14698 | MyRec | not tried; other MyRec pages there open
+- Middletown Springs Historical Society | https://mshsvt.org | plain page | opened by WebFetch: yes
+- Minibury (Middlebury family calendar, community run) | https://minibury.com/event/monthly-wildlife-walk/ | WordPress/The Events Calendar | not tried; lead only, not an official source
+- Morrill Memorial & Harris Library | https://www.straffordlibrary.org/programs.php | plain page, empty now | opened by WebFetch: yes
+- Mount Ascutney State Park events | https://fpr.vermont.gov/event-location/mount-ascutney-state-park?page=4 | plain page | not opened
+- Mount Independence events | https://historicsites.vermont.gov/event-locations/mount-independence?page=1 | plain page | opened by WebFetch: yes (2025 items)
+- Mountain Towns Recreation (Londonderry area) | https://www.mountaintownsrecreation.org/events-calendar | unknown | not opened
+- NOFA-VT events | https://www.nofavt.org/events | Drupal | no
+- New England Center for Circus Arts | https://necenterforcircusarts.org/performances-events/ | WordPress | not tried
+- New England Youth Theatre | https://neyt.org/our-programs | plain page with show dates | yes
+- Norman Williams Public Library | https://normanwilliams.org/events/month/ | WordPress/The Events Calendar | opened by WebFetch: not tried (home and youth pages list dated events: yes)
+- Northern Stage | https://northernstage.org/events/today/ | WordPress, The Events Calendar | not tried
+- Norwich Historical Society | https://calendar.google.com/calendar/embed?src=norwichhistory%40gmail.com&ctz=America%2FNew_York | Google Calendar | not tried
+- Norwich Public Library | https://www.norwichlibrary.org/januaryevents/ | WordPress post per month | opened by WebFetch: not tried (home page yes)
+- Norwich Recreation | https://norwichvt.myrec.com/info/calendar/default.aspx | MyRec (address follows the Hartford one, not seen linked) | opened by WebFetch: no
+- Orwell Free Library | https://orwellfreelibrary.org/calendar-of-events/ | kind unknown (youth page /children/ is plain text) | opened by WebFetch: youth page yes, calendar not tried
+- Paramount Theatre | https://paramountvt.org/all-shows/ | WordPress, The Events Calendar | opened by WebFetch: yes
+- Park-McCullough | https://parkmccullough.org/2026-calendar-of-events | Squarespace | opened by WebFetch: no (not tried), site opens
+- Pentangle Arts | https://pentangle.org/events | plain page | home page yes, 4 January events
+- Pittsford Recreation | https://pittsfordvt.myrec.com/ | MyRec | opened by WebFetch: yes (facilities page)
+- Platt Memorial Library | https://www.plattlib.org/programs-and-events | plain page | opened by WebFetch: yes
+- Playhouse Movie Theatre | http://www.playhouseflicks.com/ | plain page | yes
+- Poultney town news and Rec posts | https://www.poultneyvt.gov/news/page-2 | plain page | opened by WebFetch: no (not tried)
+- Quechee and Wilder libraries | https://www.quecheeandwilderlibraries.com/home?post_type=tribe_events | WordPress/The Events Calendar | opened by WebFetch: not tried (home page yes)
+- Quechee and other state park programs | https://fpr.vermont.gov/event-location/quechee-state-park | Vermont FPR events | opened by WebFetch: no
+- Randolph Recreation | https://randolphvt.myrec.com/info/calendar/list.aspx | MyRec | opened by WebFetch: no
+- Reading Public Library | https://readinglibrary.org/events/ | embedded Google Calendar | opened by WebFetch: yes, calendar contents not shown
+- Retreat Farm | https://www.retreatfarm.org/events | Squarespace, series pages without dates | opened by WebFetch: yes
+- Riley Rink | https://www.rileyrink.com/schedule/facilities | sports platform schedule | no
+- Rochester Public Library | https://rochestervtpubliclibrary.com/calendar/ | WordPress/All-in-One Event Calendar, with an iCal export link | opened by WebFetch: not tried (home page lists events: yes)
+- Rochester Winterfest | https://rochestervermont.org/winterfest/ | WordPress page | opened by WebFetch: no
+- Rockingham Recreation | https://www.rockinghamvt.org/recreation-center | plain page, news on Facebook | opened by WebFetch: yes
+- Rokeby Museum | https://rokeby.org/events/ | WordPress, The Events Calendar | opened by WebFetch: no (not tried), site opens
+- Royalton Memorial Library | https://sites.google.com/view/royalton-memorial-library/events | newsletter sign-up only | opened by WebFetch: yes, no events
+- Royalton green events | https://royaltonvt.gov/about/town_green.php | points to a town calendar, no address seen | opened by WebFetch: yes
+- Russell Memorial Library | https://monktonlibrary.org/ | Google Calendar embed on home page | opened by WebFetch: page yes, one event readable
+- Rutland County Audubon walks | https://www.rutlandcountyaudubon.org/new-events-1 | Squarespace events | opened by WebFetch: no (not tried; other pages on the host open)
+- Rutland Historical Society | https://www.rutlandhistory.com | plain page | opened by WebFetch: yes
+- Rutland Recreation community events | https://www.rutlandrec.com/communityevents | Squarespace | opened by WebFetch: no (not tried)
+- Rutland Winter Fest | https://www.rutlandrec.com/winter-fest-events | Squarespace | opened by WebFetch: no (not tried)
+- Rutland Youth Theatre | https://www.rutlandrec.com/ryt | plain page | opened by WebFetch: yes
+- Salisbury Free Public Library | https://www.salisburypubliclibrary.org/events-1 | plain page | opened by WebFetch: yes
+- Sandglass Theater summer | https://www.sandglasstheater.org/summer-series | Squarespace, plain page | not tried
+- Sandglass Theater | https://www.sandglasstheater.org/winter-sunshine-series | Squarespace, plain page (Feb 6, 13, 20, 27, 2027 at 11 and 2) | yes
+- Scott Farm Orchard | https://www.scottfarmvermont.com/upcoming-events-1 | Squarespace | no
+- Seven to Sunset concerts | https://www.rutlandrec.com/7tosunset | Squarespace | opened by WebFetch: no (not tried)
+- Slate Valley Trails calendar and group hikes | https://slatevalleytrails.org/ | WordPress | opened by WebFetch: no (not tried; host opens)
+- Southern Vermont Arts Center | https://www.svac.org/ | own site, class lists by age | opened by WebFetch: visit pages yes
+- Southern Vermont Natural History Museum | https://www.vermontmuseum.org/public-events | Wix | not tried
+- Spartan Arena | https://vermontstate.edu/?p=12748 | Google Calendar, embedded | page yes, calendar not readable
+- Springfield Town Library | https://www.springfieldtownlibrary.org/calendar | Squarespace | opened by WebFetch: not tried (home page lists dated January events: yes)
+- Springfield VT events | not found on the pages read | unknown | opened by WebFetch: no
+- Starksboro Public Library | https://starksborolibrary.wordpress.com/news-and-events/ | WordPress page | opened by WebFetch: no, not tried
+- State historic sites, 250th events | https://historicsites.vermont.gov/event/type/250th-anniversary | plain page | not opened
+- Stellafane | https://stellafane.org/news/index.html#events | plain page (convention Aug 5-8, 2027) | home page yes
+- Stone Valley Arts | https://stone-valley-arts.loxi.io/ | Loxi | opened by WebFetch: no (robots.txt unreadable)
+- Sustainable Woodstock | https://www.sustainablewoodstock.org/ | WordPress | opened by WebFetch: no
+- Tenney Memorial Library | https://tenneymemoriallibrary.org/ | plain page, events on home page | opened by WebFetch: yes
+- Town Hall Theater youth classes | https://www.townhalltheater.org/basicsec-3 | plain page | opened by WebFetch: yes
+- Town Hall Theater | https://twnht.arts.neonone.com/calendar | Neon One ticketing | opened by WebFetch: no (not tried)
+- Town of Benson | https://www.bensonvermont.gov/events/ | WordPress/The Events Calendar | no
+- Town of Brookfield | https://www.brookfieldvt.org/calendar/ | WordPress | not tried
+- Town of Brookfield | https://www.brookfieldvt.org/calendar/ | WordPress | opened by WebFetch: no
+- Town of Dover | https://www.doververmont.com/calendar | municipal site calendar | not opened, site opens: yes
+- Town of Guilford | https://guilfordvt.gov/events/ | WordPress, The Events Calendar (has a recreation category) | seen in search only
+- Town of Ludlow | http://www.calendarwiz.com/ludlowcalendar | CalendarWiz | opened by WebFetch: no
+- Town of Middlebury news | https://www.townofmiddlebury.org/news_detail_T15_R185.php | Revize | not tried
+- Town of Newfane | https://newfanevt.com/calendar/ | town site calendar | not opened, site opens: yes
+- Town of Putney | https://www.putneyvt.gov/calendar.php | municipal site calendar | not opened, site opens: yes
+- Town of Rochester | https://rochestervermont.org/events/ | WordPress | opened by WebFetch: no
+- Town of Vernon | https://vernonvt.org/events | town site calendar | not opened
+- Town of Williamstown | https://williamstownvt.org/events | WordPress | opened by WebFetch: no
+- Town of Wilmington | https://wilmingtonvermont.us/about/calendar/ | WordPress | not opened, site opens: yes
+- Tunbridge Public Library | https://www.tunbridgelibrary.org/events | site's own events page (weekly programs at /new-page-2) | opened by WebFetch: no, not tried
+- UVM Morgan Horse Farm | https://www.uvm.edu/cals/morganhorsefarm/visitor-information | plain page (Foal Days) | opened by WebFetch: yes
+- Union Arena | https://unionarena.net/schedules | GoDaddy-style page, holiday schedule is a picture | no
+- Upper Valley Trails Alliance | https://www.uvtrails.org/ | WordPress | opened by WebFetch: no
+- Vail Field rink calendar | https://vailrink.net/ | plain site with a calendar | opened by WebFetch: yes, dates not shown
+- Vergennes Opera House | https://www.vergennesoperahouse.org/ | own site | opened by WebFetch: yes
+- Vergennes Parks & Recreation | https://vergennesvt.myrec.com/info/calendar/default.aspx | MyRec | not tried; other MyRec pages there open
+- Vermont Farmers Market, Rutland | http://www.vtfarmersmarket.org/ | plain page | opened by WebFetch: no (not tried)
+- Vermont Farmers Market, Rutland | https://vtfarmersmarket.org/?page_id=3524 | WordPress | no
+- Vermont Fish & Wildlife (Dead Creek talks, storytimes) | https://www.vtfishandwildlife.com/event-types/presentation | state site (Drupal) | not tried; site opens but is often rate limited
+- Vermont Maple events | https://vermontmaple.org/visit/maple-open-house-weekend | plain page | yes
+- Vermont Public community calendar | https://www.vermontpublic.org/vermont-events-calendar | statewide list, many Brattleboro and Putney family events | search only
+- Vermont Public community calendar | https://www.vermontpublic.org/vermont-events-calendar | statewide, reader-submitted | seen in search only; good lead for Poultney and Rutland kids events
+- Vermont State Historic Sites | https://historicsites.vermont.gov/calendar | Drupal calendar, plain page | opened: yes, but the list came back empty
+- Weathersfield Proctor Library | https://www.weathersfieldproctorlibrary.org/news/ | plain page, flyers as images | opened by WebFetch: not tried
+- Wellwood Orchards | https://wellwoodorchards.com/wellwood-orchards/events-seasons-and-in-cider-news/ | WordPress | no
+- West Fairlee Public Library | https://westfairleevt.gov/library | plain town page | opened by WebFetch: yes
+- West Hartford Library | https://www.westhartfordlibraryvt.org/calendar | Squarespace | opened by WebFetch: not tried (home page yes)
+- Whiting Library, Chester | https://whitinglibrary.org/events/ | WordPress, kind not seen | opened by WebFetch: not tried (kids page with weekly times: yes)
+- Wilder Memorial Library, Weston | https://wildermemoriallibrary.org/events-2/ | plain page | opened by WebFetch: yes, no dated kids' events
+- Windmill Hill Pinnacle Association | http://www.windmillhillpinnacle.org | plain page | opened by WebFetch: yes
+- Windsor Recreation | https://windsorvt.myrec.com/info/calendar/default.aspx | MyRec | opened by WebFetch: no
+- Wonderfeet Kids' Museum | https://www.wonderfeetkidsmuseum.org (Monthly Calendar) | Squarespace | opened by WebFetch: other pages yes
+- Woodstock History Center | https://www.woodstockhistorycenter.org/calendar/ | Squarespace | not tried
+- Woodstock Recreation Center | https://woodstockvt.myrec.com/info/calendar/default.aspx | MyRec | opened by WebFetch: no
+- place | url | kind | opened by WebFetch

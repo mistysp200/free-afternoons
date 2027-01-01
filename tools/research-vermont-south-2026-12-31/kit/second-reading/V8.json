@@ -1,0 +1,824 @@
+[
+ {
+  "n": "Ainsworth Public Library",
+  "v": "ok",
+  "read": [
+   "https://ainworthpubliclibrary.org/library-hours/",
+   "https://ainworthpubliclibrary.org/vermont-historic-sites-pass/",
+   "https://ainsworthpubliclibrary.wordpress.com/wp-content/uploads/2026/12/newsletter-january-2027.pdf"
+  ]
+ },
+ {
+  "n": "Blake Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://blakememorial.org/",
+   "https://corinthvt.org/?p=245",
+   "https://blakememorial.org/kids-young-adults/",
+   "https://blakememorial.org/events/",
+   "https://blakememorial.org/vermont-museum-park-passes/"
+  ],
+  "fix": {
+   "ed": "East Corinth's library has a Thursday morning of play, stories and crafts, and 14 toy sets that families can borrow for two weeks. Outside there are picnic tables and games you can use even when the library is closed.",
+   "tip": "Story hour is Thursdays at 10 am in the children's area. Toys go out one at a time per family, and each is marked with the ages it suits.",
+   "wg": [
+    "Borrow a toy for two weeks",
+    "Picnic tables and games outside",
+    "Passes to VINS, ECHO and the Fairbanks",
+    "About 20,000 books and videos"
+   ],
+   "wt": "Story hour Thursdays at 10 am",
+   "f": "bath libpass picnic",
+   "src": [
+    "https://blakememorial.org/",
+    "https://blakememorial.org/kids-young-adults/",
+    "https://blakememorial.org/events/",
+    "https://blakememorial.org/vermont-museum-park-passes/",
+    "https://corinthvt.org/?p=245",
+    "https://libraries.vermont.gov/services/public-libraries/state-park-and-historic-site-passes"
+   ]
+  },
+  "why": "Homeschool meet-ups, films and storytelling are on none of its pages, so they and the hsprog flag go; start time, toy lending and outdoor play area added from its kids' page."
+ },
+ {
+  "n": "Boch Park",
+  "v": "fixed",
+  "read": [
+   "https://bradford-vt.us/parks_and_recreation/parks_/boch_park.php"
+  ],
+  "fix": {
+   "ed": "A small picnic park at the south end of downtown, facing the waterfall at the dam. A short walk leads to a shaded picnic spot in the trees.",
+   "tip": "Pick up lunch downtown, and take your trash home with you.",
+   "hu": [
+    "No camping or open fires",
+    "Groups over 10 need a town park application"
+   ]
+  },
+  "why": "Rule on fires and camping was missing; lunch line was in tip and wt both."
+ },
+ {
+  "n": "Bugbee Landing",
+  "v": "ok",
+  "read": [
+   "https://bradford-vt.us/parks_and_recreation/parks_/bugbee_landing.php"
+  ]
+ },
+ {
+  "n": "Elizabeth's Park",
+  "v": "ok",
+  "read": [
+   "https://bradford-vt.us/parks_and_recreation/parks_/elizabeth_s_park.php",
+   "https://bradford-vt.us/parks_and_recreation/parks_/skate_park.php"
+  ]
+ },
+ {
+  "n": "Bradford Public Library",
+  "v": "fixed",
+  "read": [
+   "https://bradfordvtlibrary.org/",
+   "https://bradfordvtlibrary.org/about-us/",
+   "https://bradfordvtlibrary.org/services/",
+   "https://bradfordvtlibrary.org/kids-corner/",
+   "https://bradfordvtlibrary.org/story-hour/"
+  ],
+  "fix": {
+   "ed": "A brick library from the 1890s with a children's corner and a bulletin board that young visitors help decorate.",
+   "tip": "Story hour is listed for Fridays at 10 am, when the doors open. Call 802-222-4536 first, since the library has been putting in new carpet.",
+   "wg": [
+    "A grand old brick library downtown",
+    "Passes to VINS, ECHO and the Fairbanks",
+    "Open until 8 on Thursdays"
+   ],
+   "src": [
+    "https://bradfordvtlibrary.org/",
+    "https://bradfordvtlibrary.org/about-us/",
+    "https://bradfordvtlibrary.org/services/",
+    "https://bradfordvtlibrary.org/kids-corner/",
+    "https://libraries.vermont.gov/services/public-libraries/state-park-and-historic-site-passes",
+    "https://bradfordvtlibrary.org/story-hour/"
+   ]
+  },
+  "why": "Home page carries a December 2026 picture named CLOSED-FOR-NEW-CARPET that would not open, so the closing dates are unknown: check before publishing. Story hour page is undated (2020 links)."
+ },
+ {
+  "n": "Calef Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://caleflibrary.com/"
+  ],
+  "fix": {
+   "ed": "A village library with a large selection of books for children and young adults, open into the evening three days a week.",
+   "tip": "Tuesday, Wednesday and Thursday run until 7 pm, handy after practice or supper. Call 802-883-2343 to ask about kids' events.",
+   "wg": [
+    "Open until 7 three nights a week",
+    "Big children's and teen shelves",
+    "Saturday hours until 1"
+   ],
+   "wt": "Open until 7 pm Tuesday to Thursday"
+  },
+  "why": "The free school supplies post is from August 2025, too old to promise."
+ },
+ {
+  "n": "Cedar Circle Farm",
+  "v": "fixed",
+  "read": [
+   "https://cedarcirclefarm.org/pyo",
+   "https://cedarcirclefarm.org",
+   "https://cedarcirclefarm.org/visit-faq"
+  ],
+  "fix": {
+   "ct": "Free to visit. Picking in 2026: apples $0.99 a pound, pumpkins $0.75, strawberries $5, blueberries $7, sunflowers $6, most other flowers $20 a pound",
+   "ed": "An organic farm on the Connecticut River with berries, flowers, apples and pumpkins to pick from June to October. Wagons are there for hauling pumpkins, and a cafe by the farmstand runs May through October.",
+   "tip": "Check the picking page before you drive, because a crop can close early: blueberries were done by August 3 in 2026. Most of the apples are for cooking and cider, and two poles do the reaching, since ladders and climbing aren't allowed.",
+   "wg": [
+    "Something to pick from June to October",
+    "Wagons in the pumpkin patch",
+    "Picnic tables by the farmstand"
+   ]
+  },
+  "why": "Flowers 'from $6' hid the usual $20; cafe closes for winter on November 1; apples are mostly cooking quality; 'both berry seasons cut short' was not on the page."
+ },
+ {
+  "n": "Shea Town Forest",
+  "v": "ok",
+  "read": [
+   "https://corinthvt.org/wp-content/uploads/2022/07/Corinth-Town-Forest-MapInfo.pdf"
+  ]
+ },
+ {
+  "n": "Thetford Covered Bridges",
+  "v": "ok",
+  "read": [
+   "https://crjc.org/heritage/V13-19.htm",
+   "https://crjc.org/heritage/V13-20.htm"
+  ]
+ },
+ {
+  "n": "Kimball Public Library",
+  "v": "fixed",
+  "read": [
+   "https://kimballlibrary.org/",
+   "https://kimballlibrary.org/calendar",
+   "https://kimballlibrary.org/museum-passes"
+  ],
+  "fix": {
+   "cx": [
+    [
+     "2027-01-01"
+    ],
+    [
+     "2027-01-18"
+    ],
+    [
+     "2027-02-15"
+    ]
+   ]
+  },
+  "why": "Calendar also prints January 18 and February 15 closings."
+ },
+ {
+  "n": "Lake Morey Skating Trail",
+  "v": "fixed",
+  "read": [
+   "https://lakemoreyresort.com/ICE",
+   "https://lakemoreyresort.com/activities/the-lake/faqs",
+   "https://www.lakemoreyresort.com/activities/the-lake/rentals/",
+   "https://fairleevt.gov/lakemorey",
+   "https://fairleevt.gov/uploads/dm/1915/Lake_Morey_Skating_Trail_Rules.pdf",
+   "https://www.trailfinder.info/trails/trail/lake-morey-ice-skating-trail"
+  ],
+  "fix": {
+   "ct": "Free to skate. Rentals in 2026: hockey or figure skates $25, helmets $10, Nordic skates $40 for two hours",
+   "hs": "8 am to 5 pm when the ice is safe, usually mid-January to late February. Rentals 10 am to 4 pm, back by 4:45.",
+   "pk": "Fairlee Town Beach, 226 Clubhouse Road, Fairlee, or the field at Clubhouse Road and Lake Morey East Road. Free.",
+   "ed": "A groomed skating trail of more than 4 miles around a real lake, kept up by the town of Fairlee, with benches at the town beach for lacing up. Skates, helmets and hockey sticks rent at the clubhouse across from the resort.",
+   "tip": "Look at the town's ice report before you drive, since warm days close the trail. Fill in the rental waiver online at home, and warm up with cocoa at the clubhouse, 179 Clubhouse Road.",
+   "wg": [
+    "4.3 miles of cleared lake ice",
+    "Free, even on weekends",
+    "Kids' skates and helmets to rent"
+   ],
+   "wt": "Check the town's ice report before you go.",
+   "hu": [
+    "Skate at your own risk, and only when the trail is posted as open",
+    "Skates only on the cleared ice: no walking, biking or fishing there"
+   ],
+   "dg": [
+    "leash",
+    "On a leash on the ice; the resort buildings take only service animals",
+    "https://fairleevt.gov/uploads/dm/1915/Lake_Morey_Skating_Trail_Rules.pdf"
+   ],
+   "res": [
+    [
+     "Ice report (Town of Fairlee)",
+     "https://fairleevt.gov/lakemorey"
+    ],
+    [
+     "Skating trail rules (PDF)",
+     "https://fairleevt.gov/uploads/dm/1915/Lake_Morey_Skating_Trail_Rules.pdf"
+    ]
+   ],
+   "_address": "Fairlee Town Beach, 226 Clubhouse Road, Fairlee, VT 05045",
+   "_pin": "Fairlee Town Beach, where you step onto the ice (find.py f45167)",
+   "src": [
+    "https://lakemoreyresort.com/ICE",
+    "https://lakemoreyresort.com/activities/the-lake/faqs",
+    "https://www.lakemoreyresort.com/activities/the-lake/rentals/",
+    "https://fairleevt.gov/lakemorey",
+    "https://fairleevt.gov/uploads/dm/1915/Lake_Morey_Skating_Trail_Rules.pdf",
+    "https://www.trailfinder.info/trails/trail/lake-morey-ice-skating-trail"
+   ]
+  },
+  "why": "Access moved from the resort to the town beach, so MOVE THE PIN to find.py row f45167; prices, trail hours and the leash rule added; cleared hockey rinks by the start not on any page."
+ },
+ {
+  "n": "Randolph Ice Rink",
+  "v": "fixed",
+  "read": [
+   "https://randolphvt.myrec.com/info/activities/program_details.aspx?ProgramID=29952",
+   "https://randolphvt.myrec.com/info/facilities/details.aspx?FacilityID=14700",
+   "https://randolphvt.myrec.com/info/dept/default.aspx"
+  ],
+  "fix": {
+   "kc": 4,
+   "ac": 6,
+   "ct": "Last posted prices, from about 2022: kids $3, or $4 from out of town; adults $5 or $6; skate rental $3",
+   "hs": "January to early March, when the open flag is up. Last posted, from about 2022: weekdays 2:45 to 7 pm, weekends noon to 7 pm.",
+   "tip": "Call the recreation department at 802-728-5433 for this winter's hours and prices. Skate sharpening was $6 a pair."
+  },
+  "why": "Page is from about 2022 (mask rule; March 6 was a Sunday) and nothing newer exists; prices now shown with their year. The town still lists the rink among its facilities; 'closed' there is today's status only."
+ },
+ {
+  "n": "Randolph Town Pool and Playfields",
+  "v": "fixed",
+  "read": [
+   "https://randolphvt.myrec.com/info/activities/program_details.aspx?ProgramID=29939",
+   "https://randolphvt.myrec.com/info/facilities/details.aspx?FacilityID=14697",
+   "https://randolphvt.myrec.com/info/facilities/default.aspx",
+   "https://randolphvt.myrec.com/info/dept/default.aspx"
+  ],
+  "fix": {
+   "ct": "Pool, per day, last posted in 2023: under 18 $4 for residents, $5 for others; adults $5 and $6. Courts and disc golf: free",
+   "hs": "Pool in summer, last posted in 2023: weekdays 10 am to 6 pm, weekends until 7 pm. Lanes are for adult lap swimmers on weekdays from 11 am to 12:30 pm. The fields have no hours posted, so plan a daylight visit.",
+   "tip": "Call the pool in summer at 802-728-4647 for the year's hours and prices. Bring your own Coast Guard approved life jacket, since the pool has very few."
+  },
+  "why": "Hours and prices are on a page with 2023 memberships and nothing newer is posted, so both now carry the year. Nonresidents may swim by the day. Recheck in June."
+ },
+ {
+  "n": "Union Village Dam Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://www.recreation.gov/camping/campgrounds/251045",
+   "https://www.trailfinder.info/trails/trail/union-village-dam",
+   "https://www.nae.usace.army.mil/Missions/Recreation/Union-Village-Dam/",
+   "https://www.nae.usace.army.mil/Portals/74/docs/Recreation/Recreational-Opportunities-2022.pdf"
+  ],
+  "fix": {
+   "kc": 0,
+   "ac": 0,
+   "ct": "Free. The picnic pavilion rents through Recreation.gov, $65 when last posted",
+   "hs": "Gates are open in daylight from about Memorial Day weekend to mid-September. The rest of the year, park on Buzzell Bridge Road and walk in.",
+   "pk": "Summer: lots by the picnic pavilion on Academy Road, just past the covered bridge, Union Village, Thetford. All year: the large lot on Buzzell Bridge Road, off Route 113.",
+   "wg": [
+    "Sandy river beach",
+    "Drive in through a covered bridge",
+    "An interpretive trail past an old mill site"
+   ],
+   "src": [
+    "https://www.recreation.gov/camping/campgrounds/251045",
+    "https://www.trailfinder.info/trails/trail/union-village-dam",
+    "https://www.nae.usace.army.mil/Missions/Recreation/Union-Village-Dam/",
+    "https://www.nae.usace.army.mil/Portals/74/docs/Recreation/Recreational-Opportunities-2022.pdf"
+   ]
+  },
+  "why": "The Corps closes the gates and recreation areas for the season and the card had no season; Trail Finder says no fee. Mid-September end is the Corps' 2022 general rule for its areas."
+ },
+ {
+  "n": "Tenney Memorial Library",
+  "v": "ok",
+  "read": [
+   "https://tenneymemoriallibrary.org/",
+   "https://tenneymemoriallibrary.org/about-us/"
+  ]
+ },
+ {
+  "n": "George Peabody Library",
+  "v": "fixed",
+  "read": [
+   "https://thetfordlibrary.org/",
+   "https://thetfordlibrary.org/peabody/",
+   "https://thetfordlibrary.org/calendar/"
+  ],
+  "fix": {
+   "tip": "After School Fun runs Wednesdays 3:30-4:30 pm when Thetford Elementary has a full day of school. Call 802-333-9724 before a special trip in 2027, since foundation repairs are due to begin.",
+   "wg": [
+    "Wednesday stories, crafts and snack",
+    "Open Saturday afternoons",
+    "Open until 7 on Wednesdays"
+   ]
+  },
+  "why": "Its page says a grant-funded foundation and indoor climate project starts in 2027, so a closing is possible; one card for both libraries not confirmed on the pages read."
+ },
+ {
+  "n": "Latham Library",
+  "v": "ok",
+  "read": [
+   "https://thetfordlibrary.org/",
+   "https://thetfordlibrary.org/latham/",
+   "https://thetfordlibrary.org/calendar/",
+   "https://thetfordlibrary.org/museum-passes/"
+  ]
+ },
+ {
+  "n": "Treasure Island Beach",
+  "v": "fixed",
+  "read": [
+   "https://thetfordvt.myrec.com/info/facilities/details.aspx?FacilityID=12969",
+   "https://thetfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=29065",
+   "https://thetfordlibrary.org/museum-passes/"
+  ],
+  "fix": {
+   "ct": "Day or season pass sold at the gate, with one rate for Thetford residents and another for everyone else; no price listed. Pedal boats, kayaks and canoes $5 a session; pickleball $2 a session.",
+   "ed": "Thetford's town beach on Lake Fairlee, open to people from any town. There's swimming, boats to rent, a pickleball court and changing rooms.",
+   "tip": "Latham Library in Thetford and the West Fairlee Public Library each lend a free day pass, first come, first served; Latham's covers two adults and up to four kids. At the gate pay by check or card, since they don't take cash.",
+   "res": [
+    [
+     "Pass prices",
+     "https://thetfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=29065"
+    ]
+   ],
+   "src": [
+    "https://thetfordvt.myrec.com/info/facilities/details.aspx?FacilityID=12969",
+    "https://thetfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=29065",
+    "https://thetfordlibrary.org/museum-passes/"
+   ]
+  },
+  "why": "Settled: nonresidents welcome, with their own day and season pass prices. The 2026 prices exist only as pictures on the linked page and the pictures would not open; someone looking at that page in a browser can fill in kc and ac."
+ },
+ {
+  "n": "Tunbridge Covered Bridges",
+  "v": "fixed",
+  "read": [
+   "https://tunbridgevt.org/"
+  ],
+  "fix": {
+   "tip": "Let kids keep count from the back seat, and watch both sides of the road."
+  },
+  "why": "'Most are a turn off the main road' is not on the town page. Route 110 bridge near Monarch Hill Road is due for replacement, no closing posted."
+ },
+ {
+  "n": "Morey Mountain Conservation Area",
+  "v": "fixed",
+  "read": [
+   "https://uvlt.org/conservation-areas/morey-mountain/",
+   "https://uvlt.org/wp-content/uploads/2022/04/Morey-Mountain-Brochure_Trail-Map.pdf"
+  ],
+  "fix": {
+   "wg": [
+    "A river lookout at the top",
+    "Sign boards to find along the way",
+    "Loops, so you can keep it short"
+   ],
+   "hu": [
+    "Hunting is allowed, so wear blaze orange in season",
+    "Peregrine falcons nest on the cliffs to the east, so obey any closure signs",
+    "Steep drops near the lookout, so keep kids close"
+   ]
+  },
+  "why": "The land trust's brochure says hunting is encouraged on all land it owns; the card said nothing. Signs are not said to be numbered."
+ },
+ {
+  "n": "Zebedee Wetland",
+  "v": "ok",
+  "read": [
+   "https://uvlt.org/conservation-areas/zebedee-wetland/",
+   "https://uvlt.org/trail-use-guidelines/"
+  ]
+ },
+ {
+  "n": "Valley Bowl",
+  "v": "fixed",
+  "read": [
+   "http://valleybowlvermont.com/"
+  ],
+  "fix": {
+   "wg": [
+    "10 lanes with electronic scoring",
+    "Arcade games",
+    "Birthday parties and group rates"
+   ],
+   "tip": "The cafe is open 7 am to 2 pm every day, so bowl at noon if you want lunch with it."
+  },
+  "why": "Arcade and birthday parties were on the page and left out."
+ },
+ {
+  "n": "Tucker Mountain Town Forest",
+  "v": "fixed",
+  "read": [
+   "https://vlt.org/featured-properties/tucker-mountain-town-forest/"
+  ],
+  "fix": {
+   "ed": "A 635-acre town forest with an open summit and views in every direction, out to the Presidential Range on a clear day. The Vance Brook loop is half a mile, with a StoryWalk on 20 wooden sign boards.",
+   "tip": "Three Ponds and Vance Brook are the easy half-mile walks; the west side road to the summit is an easy mile. Gates close to cars December 1 to June 1, so it's a longer walk in then.",
+   "wg": [
+    "A picture book to read along the trail",
+    "A summit that looks all the way around",
+    "About 10 miles of trail for bikes, skis and snowshoes"
+   ]
+  },
+  "why": "StoryWalk was missing; Oliver Spring is rated moderate, not for the smallest legs."
+ },
+ {
+  "n": "Allis State Park",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/allis-state-park",
+   "https://www.vtstateparks.com/day-use",
+   "https://www.vtstateparks.com/fees"
+  ]
+ },
+ {
+  "n": "West Fairlee Public Library",
+  "v": "fixed",
+  "read": [
+   "https://westfairleevt.gov/library",
+   "https://thetfordvt.myrec.com/info/facilities/details.aspx?FacilityID=12969"
+  ],
+  "fix": {
+   "hs": "Tue 9 am-noon, Fri 1-6 pm.",
+   "tip": "Friday club is 3:30-4:30 pm: LEGO on the first and third Fridays, crafts on the second and fourth. Call 802-333-3502 for the next story time.",
+   "wg": [
+    "LEGO club twice a month",
+    "Friday craft club",
+    "Free day pass to Treasure Island Beach in summer"
+   ],
+   "src": [
+    "https://westfairleevt.gov/library",
+    "https://thetfordvt.myrec.com/info/facilities/details.aspx?FacilityID=12969",
+    "https://libraries.vermont.gov/services/public-libraries/state-park-and-historic-site-passes"
+   ]
+  },
+  "why": "The page gives the same hours as its regular ones, so 'winter hours' misleads; story time has no day posted."
+ },
+ {
+  "n": "Ashley Community Forest",
+  "v": "fixed",
+  "read": [
+   "https://www.alliancevermont.org/acf-map/",
+   "http://www.alliancevermont.org/ashley-community-forest/"
+  ],
+  "fix": {
+   "ed": "Stone foundations and fine old stonework from 19th-century farms sit in the woods here, with views, on 256 acres shared by Sharon and Strafford.",
+   "wg": [
+    "Stone foundations of an old farm",
+    "Only 0.3 miles up to the ruins",
+    "Room for a picnic or a winter ski"
+   ]
+  },
+  "why": "'Old farm roads', stone walls and 'height of land' are not on either page."
+ },
+ {
+  "n": "Brookfield Floating Bridge",
+  "v": "fixed",
+  "read": [
+   "https://www.brookfieldvt.org",
+   "https://www.brookfieldvt.org/wp/wp-content/uploads/2025/09/Brookfield-Town-Plan_Selectboard-Hearing-Draft_8-26-2025-1.pdf"
+  ],
+  "fix": {
+   "ed": "A road that floats. The bridge rests on pontoons across Sunset Lake, and people swim, fish and launch kayaks around it. The tiny town park beside it has a hippo sculpture, so everyone calls it Hippo Park.",
+   "tip": "Bring water shoes, because the way into the lake at the park is over boulders. Come back in winter for the ice harvest festival.",
+   "wg": [
+    "Cross a lake on a road held up by pontoons",
+    "Swim and fish next to the bridge",
+    "A hippo to find in the park",
+    "A good puzzle to work out: why doesn't it sink?"
+   ],
+   "wt": "Look for the pontoons, then for the hippo",
+   "hu": [
+    "Rocky way into the water, and nothing set up for swimmers"
+   ],
+   "tp": [
+    "eng",
+    "hist",
+    "eco"
+   ],
+   "_pin": "the bridge; Hippo Park is beside it",
+   "src": [
+    "https://www.brookfieldvt.org",
+    "https://www.brookfieldvt.org/wp/wp-content/uploads/2025/09/Brookfield-Town-Plan_Selectboard-Hearing-Draft_8-26-2025-1.pdf"
+   ]
+  },
+  "why": "Takes in the swimming from Hippo Park Beach, which is the same spot. Keep this card."
+ },
+ {
+  "n": "Brookfield Free Public Library",
+  "v": "ok",
+  "read": [
+   "https://www.brookfieldvt.org/brookfield-free-public-library/"
+  ]
+ },
+ {
+  "n": "Hippo Park Beach on Sunset Lake",
+  "v": "drop",
+  "read": [
+   "https://www.brookfieldvt.org/wp/wp-content/uploads/2025/09/Brookfield-Town-Plan_Selectboard-Hearing-Draft_8-26-2025-1.pdf"
+  ],
+  "why": "Same spot as Brookfield Floating Bridge: keep the bridge card, which now carries the swimming, the rocks and the hippo. The town plan calls the park very small and says most swimming happens from the bridge, with nothing set up for it."
+ },
+ {
+  "n": "Chandler Center for the Arts",
+  "v": "fixed",
+  "read": [
+   "https://www.chandler-arts.org/visit-us",
+   "https://www.chandler-arts.org/",
+   "https://www.chandler-arts.org/summer-youth-musical"
+  ],
+  "fix": {
+   "hs": "Open Tue-Sat noon-5 pm. Shows on set dates.",
+   "wg": [
+    "A summer musical cast with local kids",
+    "An art gallery in the same building",
+    "Fiddle bands and world music in winter and spring"
+   ]
+  },
+  "why": "The page prints Tuesday to Saturday hours without saying they are the gallery's."
+ },
+ {
+  "n": "Chelsea Public Library",
+  "v": "fixed",
+  "read": [
+   "https://www.chelsealibrary.com/",
+   "https://www.chelsealibrary.com/museum--park-passes.html"
+  ],
+  "fix": {
+   "ed": "The library shares Town Hall and opens five days a week, Saturdays included. Its museum passes go out for five days at a time."
+  },
+  "why": "'Longer than most' was the first reader's own claim."
+ },
+ {
+  "n": "Fairlee Public Library",
+  "v": "fixed",
+  "read": [
+   "https://www.fairleelibrary.com/",
+   "https://www.fairleelibrary.com/museum-passes.html"
+  ],
+  "fix": {
+   "tip": "Call 802-333-4716 for story time and after-school times. Museum passes go out for three days and can't be reserved.",
+   "wg": [
+    "Open until 7 on Wednesdays",
+    "Free state park pass for Fairlee families",
+    "Billings Farm free with the pass"
+   ],
+   "wt": "Call 802-333-4716 for story time"
+  },
+  "why": "Reasons repeated the description word for word."
+ },
+ {
+  "n": "Chelsea Farmers Market",
+  "v": "ok",
+  "read": [
+   "https://www.nofavt.org/chelsea-farmers-market",
+   "https://www.nofavt.org/chelsea-holiday-market"
+  ]
+ },
+ {
+  "n": "Randolph Farmers Market",
+  "v": "fixed",
+  "read": [
+   "https://www.nofavt.org/randolph-farmers-market",
+   "https://www.nofavt.org/randolph-farmers-market-winter"
+  ],
+  "fix": {
+   "ed": "Saturday mornings on the green in front of Gifford Medical Center, on South Main Street.",
+   "wg": [
+    "Saturday mornings on the green",
+    "Cards and checks work, not just cash"
+   ],
+   "tip": "SNAP/EBT and Crop Cash are accepted. A one-day holiday market in December is at Vermont State University in Randolph Center."
+  },
+  "why": "'Steps from downtown' was not on the page."
+ },
+ {
+  "n": "Northeast Slopes",
+  "v": "fixed",
+  "read": [
+   "https://www.northeastslopes.org",
+   "https://northeastslopes.org/visit/",
+   "https://northeastslopes.org/nes-vermont-ski-history/",
+   "https://northeastslopes.org/skiing-events/",
+   "https://skivermont.com/kid-deals"
+  ],
+  "fix": {
+   "f": "bath",
+   "ed": "A volunteer-run hill with 12 trails, rope tows and a T-bar, plus the Little Tow on a gentle slope for beginners. The lodge is known for its Nor'easter Burgers.",
+   "hs": "Open when there is enough snow; opening day is announced each winter",
+   "wg": [
+    "A full ski day for $10 or $15",
+    "Little Tow for first timers",
+    "Season passes drop to half price in a winter with 10 days or fewer"
+   ],
+   "dy": [
+    [
+     "It began in 1936 as a rope tow on a hill in Bradford, then moved to East Corinth after a winter with no snow.",
+     "https://northeastslopes.org/nes-vermont-ski-history/"
+    ]
+   ],
+   "src": [
+    "https://www.northeastslopes.org",
+    "https://northeastslopes.org/visit/",
+    "https://northeastslopes.org/nes-vermont-ski-history/",
+    "https://skivermont.com/kid-deals"
+   ]
+  },
+  "why": "The 1936 tow was in Bradford, not on this hill; 'weekends' is not stated anywhere, and open days and hours are not posted. Restroom by the ski area rule."
+ },
+ {
+  "n": "Playhouse Movie Theatre",
+  "v": "ok",
+  "read": [
+   "http://www.playhouseflicks.com/",
+   "http://playhouseflicks.com/showtimes"
+  ]
+ },
+ {
+  "n": "Silloway Maple",
+  "v": "fixed",
+  "read": [
+   "http://www.sillowaymaple.com/"
+  ],
+  "fix": {
+   "hs": "Winter hours: Monday to Saturday 10 am to 5 pm. Tours run all year, so call for other seasons.",
+   "ed": "A family sugarhouse that gives free tours any time of year and makes its syrup with a wood fire and solar power. You can taste all four Vermont grades and the infused syrups.",
+   "wg": [
+    "A free tour and free samples",
+    "A wood fire under the sap in sugaring season",
+    "Maple creemees, though not every day"
+   ]
+  },
+  "why": "Creemees are posted for certain days only, up to Christmas; winter hours are the only ones posted."
+ },
+ {
+  "n": "Morrill Memorial & Harris Library",
+  "v": "fixed",
+  "read": [
+   "https://www.straffordlibrary.org/",
+   "https://www.straffordlibrary.org/about-us.php",
+   "https://www.straffordlibrary.org/programs.php"
+  ],
+  "fix": {
+   "ed": "Strafford's library keeps about 3,400 books and other picks just for children, in a building put up to hold Senator Justin Morrill's own books and paintings.",
+   "wg": [
+    "The senator's paintings, shown if you ask",
+    "Open late on Mondays",
+    "Movie streaming for cardholders"
+   ]
+  },
+  "why": "Reasons repeated the description; the paintings can be seen on request."
+ },
+ {
+  "n": "Old City Falls Nature Preserve",
+  "v": "fixed",
+  "read": [
+   "https://www.straffordvt.org/old-city-falls",
+   "https://outside.vermont.gov/agency/ACCD/bylaws/Bylaws%20and%20Plans%20Approved/Strafford_Adopted_MunicipalPlan_October_2021.pdf",
+   "https://www.straffordvt.org/_files/ugd/0580b2_bc467d97635246769ef7eaf080abbaef.pdf",
+   "https://www.trailfinder.info/trails/trail/cross-town-trail"
+  ],
+  "fix": {
+   "ed": "A 40-foot waterfall tumbles over boulders in a gorge a hundred feet deep. The town's preserve also has a picnic shelter with a fireplace, tables and restrooms.",
+   "tip": "The path to the foot of the falls is steep, so hold hands going down and save the picnic for after the climb back.",
+   "wt": "See the falls first, then eat.",
+   "src": [
+    "https://www.straffordvt.org/old-city-falls",
+    "https://outside.vermont.gov/agency/ACCD/bylaws/Bylaws%20and%20Plans%20Approved/Strafford_Adopted_MunicipalPlan_October_2021.pdf"
+   ]
+  },
+  "why": "Access settled: the town plans say Strafford owns it as a recreation area with a path to the falls. No page gives the entrance or parking, so the pin stays approximate; 'short' and 'at the top' were guesses."
+ },
+ {
+  "n": "Bill Hill",
+  "v": "ok",
+  "read": [
+   "https://thetfordvt.gov/home/showpublisheddocument/362/637337704015500000"
+  ]
+ },
+ {
+  "n": "Mimi's Trail",
+  "v": "fixed",
+  "read": [
+   "https://thetfordvt.gov/home/showpublisheddocument/362/637337704015500000"
+  ],
+  "fix": {
+   "ed": "A wide, groomed 2.6-mile trail climbs Houghton Hill at an easy grade, with a few steeper switchbacks near the view at the top.",
+   "wg": [
+    "Wide enough to walk side by side",
+    "A view at the summit",
+    "Right across the road from the school lot"
+   ]
+  },
+  "why": "Guide says the switchbacks are the steep part, not the easy one."
+ },
+ {
+  "n": "Post Mills Nature Area",
+  "v": "fixed",
+  "read": [
+   "https://thetfordvt.gov/home/showpublisheddocument/362/637337704015500000"
+  ],
+  "fix": {
+   "tip": "Keep it short and turn back when you like. Alder thickets like the one here are where woodcock live, so listen at dusk in spring.",
+   "wt": "No marked loop, so follow the path through the fields."
+  },
+  "why": "Open to all, owned by the town; no formal trails or lot, hunting allowed. Kept, but the thinnest card in the batch: first to go if you want fewer."
+ },
+ {
+  "n": "Woods Trail at Thetford Academy",
+  "v": "fixed",
+  "read": [
+   "https://thetfordvt.gov/home/showpublisheddocument/362/637337704015500000"
+  ],
+  "fix": {
+   "tip": "Follow the black arrows on yellow diamonds. The high point is called Morty's Monster. In winter people ski and snowshoe here."
+  },
+  "why": "The guide does not say the lower loop is a shorter way round."
+ },
+ {
+  "n": "Boltonville Nature Trail and Rail Trail",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/cross-vermont-trail-boltonville-nature-trail",
+   "https://trailfinder.info/trails/trail/wells-river-rail-trail-newbury"
+  ]
+ },
+ {
+  "n": "Cobb Town Forest and Wild Orchid Sanctuary",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/cobb-town-forest",
+   "https://www.straffordvt.org/strafford-town-forest"
+  ],
+  "fix": {
+   "ed": "A boardwalk crosses a wet fen where showy lady slippers and purple fringed orchids grow wild. The Fen Loop is 0.7 miles and the East Loop 0.8, both easy.",
+   "tip": "Late May is the time for the East Loop, when more than 50 yellow lady slippers bloom about halfway round. The showy ones on the Fen Loop come in late June.",
+   "wg": [
+    "Wild orchids right beside a boardwalk",
+    "Two easy loops under a mile",
+    "Old stone walls and foundations to find"
+   ],
+   "wt": "Late May for yellow lady slippers, late June for showy ones.",
+   "hu": [
+    "Hunting is allowed, so wear bright colors in season",
+    "Trails are rough and sometimes wet, so leave strollers and bikes at home",
+    "No motor vehicles"
+   ]
+  },
+  "why": "The town page says hunting is allowed and gives bloom dates; bikes are allowed but the trails don't suit wheels, and no page bans strollers."
+ },
+ {
+  "n": "Ellis Lot Town Forest",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/ellis-lot-town-forest"
+  ],
+  "fix": {
+   "ed": "About six miles of connected trails for walking, mountain biking and snowshoeing just outside Randolph village, rated from easy to advanced.",
+   "tip": "Some trails have a suggested direction for bikes, usually downhill, so keep kids to one side. If the lot is full, come back another time.",
+   "wg": [
+    "Easy trails mixed in with harder ones",
+    "Bikes, boots and snowshoes all welcome",
+    "Minutes from downtown Randolph"
+   ]
+  },
+  "why": "'Good first mountain bike rides' and 'steep bike runs' were guesses."
+ },
+ {
+  "n": "Wright's Mountain and Devil's Den",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/wright-s-mountain-trails",
+   "https://www.nrtapplication.org/trails/wrights-mountain-trails"
+  ],
+  "fix": {
+   "tip": "Linking the cabin, a vernal pool and the cave makes about 4 miles, which is plenty for most kids. The Wrights Mountain Road lot is the one to use in winter."
+  },
+  "why": "Flashlight was said twice; winter access added."
+ },
+ {
+  "n": "Tunbridge Public Library",
+  "v": "unread",
+  "read": [
+   "https://www.tunbridgelibrary.org/",
+   "https://www.tunbridgelibrary.org/new-page-2",
+   "https://www.tunbridgelibrary.org/contact-us",
+   "https://www.tunbridgelibrary.org/events",
+   "https://tunbridgevt.org/?p=429"
+  ],
+  "fix": {
+   "wg": [
+    "Thursday playgroup and stories",
+    "Friday tabletop games",
+    "ECHO for $4 with the pass"
+   ]
+  },
+  "why": "Programs, passes and address check out, but not the hours: the home page reached me only as an undated stored copy (Mon and Wed 3-8, Thu and Fri 3-6, Sat 10-4) and the town page has a third set. The card's hours fit its Thursday 10 am playgroup, so they look like the newest; confirm by phone, 802-889-9404. New Year's event is past."
+ }
+]

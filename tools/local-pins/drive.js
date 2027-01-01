@@ -6,7 +6,7 @@
    every answer has arrived. */
 "use strict";
 const fs = require("fs"), path = require("path"), L = require("./lib.js"), REGIONS = require("./regions.js");
-const TOWNS = { me: "ME_TOWNS", nh: "NH_TOWNS", nj: "NJ_TOWNS", rd: "AB_TOWNS" }, sleep = ms => new Promise(r => setTimeout(r, ms));
+const TOWNS = { me: "ME_TOWNS", nh: "NH_TOWNS", nj: "NJ_TOWNS", rd: "AB_TOWNS", vt: "VT_TOWNS" }, sleep = ms => new Promise(r => setTimeout(r, ms));
 async function table(from, to) {
   const url = "https://router.project-osrm.org/table/v1/driving/" + from.concat(to).map(([a, o]) => o.toFixed(5) + "," + a.toFixed(5)).join(";") + `?sources=${from.map((_, i) => i).join(";")}&destinations=${to.map((_, i) => i + from.length).join(";")}&annotations=duration,distance`;
   for (let n = 0; n < 3; n++) {

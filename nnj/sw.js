@@ -111,7 +111,7 @@ self.addEventListener("fetch", e => {
   }
   if (!url.pathname.startsWith(PATH) && !url.pathname.startsWith("/fonts/")) return; /* the shared wordmark font */
   /* the Maine worker leaves the other regions' pages to their own workers */
-  if (PATH === "/" && /^\/(reddeer|nnj|nh)\//.test(url.pathname)) return;
+  if (PATH === "/" && /^\/(reddeer|nnj|nh|vt)\//.test(url.pathname)) return;
   const nav = req.mode === "navigate", key = nav && pageOf(url);
   if (key) return e.respondWith(page(e, key, url));
   if (/^\?v=[0-9a-f]+$/.test(url.search)) return e.respondWith(versioned(e, req.url));
@@ -152,7 +152,7 @@ self.addEventListener("notificationclick", e => {
   const url = self.registration.scope + hash;
   e.waitUntil((async () => {
     const wins = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
-    const sc = self.registration.scope, other = /\/(reddeer|nnj|nh)\//, w = wins.find(c => c.url.startsWith(sc) && (other.test(new URL(sc).pathname) || !other.test(new URL(c.url).pathname)));
+    const sc = self.registration.scope, other = /\/(reddeer|nnj|nh|vt)\//, w = wins.find(c => c.url.startsWith(sc) && (other.test(new URL(sc).pathname) || !other.test(new URL(c.url).pathname)));
     if (w) { await w.focus(); if (hash) w.postMessage({ hash }); return; }
     await self.clients.openWindow(url);
   })());

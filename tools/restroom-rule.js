@@ -15,7 +15,7 @@
    trampolines and water parks by name; theaters, ski areas, college arenas and the rest by YES below. A new place the rule
    should cover but can't tell by itself goes in YES; one it should leave alone goes in HOLD with the reason. */
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.join(__dirname, ".."), DIRS = { me: ".", nh: "nh", nj: "nnj", ab: "reddeer" };
+const ROOT = path.join(__dirname, ".."), DIRS = { me: ".", nh: "nh", nj: "nnj", ab: "reddeer", vt: "vt" };
 const LEDGER = path.join(__dirname, "restroom-assumed.json");
 
 const YES = {
@@ -39,6 +39,7 @@ const YES = {
     "Splitsville Edmonton Northwest", "Fun Park Canada South Edmonton", "Fun Park Canada North Edmonton", "Innisfail Aquatic Centre", "Olds Aquatic Centre",
     "Marchant Crane Centrium at Westerner Park", "Gary W. Harris Canada Games Centre", "Olds Sportsplex (Grizzlys hockey)", "Encana Arena", "Drumheller Memorial Arena", "Max Bell Centre, Ken Bracko Arena", "GFL Twin Arena", "Father David Bauer Arena",
     "Stony Plain & Parkland Pioneer Museum", "Fort Heritage Precinct (NWMP Fort)", "Lougheed House"],
+  vt: [],
 };
 const TINY = "one room or a very small building", FEW = "small and volunteer-run, open a few hours a week or by appointment", OLD = "museum in an old house, station or lighthouse, open only at set times", CLUB = "a club or team, not a building";
 const HOLD = {
@@ -51,6 +52,7 @@ const HOLD = {
   nj: { "Whippany Railway Museum": FEW, "Canal Museum at Waterloo Village": FEW, "Hope Historical Society Museum": TINY },
   ab: { "Alliance and District Museum": FEW, "Edmonton Radial Railway Society Museum": FEW, "Breton and District Historical Museum": "two-room schoolhouse, by appointment", "Irma Museum": OLD, "Ryley District Museum": FEW, "Holden Historical Society Museum": FEW, "Alberta Beach Heritage Village and Museum": FEW,
     "Red Deer Catalina Swim Club": CLUB, "Red Deer Silhouettes Artistic Swim Club": CLUB, "Camrose Sea Serpents Swim Club": CLUB, "Innisfail Dolphins Swim Club": CLUB, "Stettler Swim Club": CLUB, "Wetaskiwin Orcas Lifesaving Club": CLUB },
+  vt: {}
 };
 
 /* "no restrooms", "no public washrooms", "there is no toilet"; "nearest restroom is…" says no too */

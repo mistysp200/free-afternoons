@@ -18,7 +18,7 @@ exports.why = (p, ca) => { const hs = p.hs || "", ms = months(p.m), part = ms.si
   return null; };
 exports.key = p => crypto.createHash("sha1").update(JSON.stringify([p.n, p.t, p.m, p.h ?? null, p.hs])).digest("hex").slice(0, 10);
 exports.run = (root = ROOT) => { const OK = fs.existsSync(OKF) ? JSON.parse(fs.readFileSync(OKF, "utf8")) : {}, open = [], bad = [];
-  for (const [d, r] of [[".", "me"], ["nh", "nh"], ["nnj", "nj"], ["reddeer", "ab"]]) for (const p of new Function(fs.readFileSync(path.join(root, d, "places.js"), "utf8") + ";return PLACES")()) { if (p.gone || p.same) continue;
+  for (const [d, r] of [[".", "me"], ["nh", "nh"], ["nnj", "nj"], ["reddeer", "ab"], ["vt", "vt"]]) for (const p of new Function(fs.readFileSync(path.join(root, d, "places.js"), "utf8") + ";return PLACES")()) { if (p.gone || p.same) continue;
     if (exports.backwards(p.h)) bad.push(`${r}: ${p.n} (${p.t}) ${JSON.stringify(p.h)}`);
     const y = exports.why(p, r === "ab"), k = exports.key(p); if (y && !OK[k]) open.push({ r, k, n: p.n, t: p.t, y, m: p.m, hs: p.hs }); }
   return { open, bad, OK }; };

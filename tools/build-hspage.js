@@ -10,7 +10,7 @@ const ROOT = path.join(__dirname, "..");
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 let made = 0;
 /* the page's search title names the state or province whose law it explains */
-const SEO = { "": "Homeschooling in Maine", "nnj/": "Homeschooling in New Jersey", "nh/": "Homeschooling in New Hampshire", "reddeer/": "Home Education in Alberta" };
+const SEO = { "": "Homeschooling in Maine", "nnj/": "Homeschooling in New Jersey", "nh/": "Homeschooling in New Hampshire", "reddeer/": "Home Education in Alberta", "vt/": "Homeschooling in Vermont" };
 /* The whole page as plain HTML, so search engines and readers without scripts get every tab's text. The page script
    hides it (#hsStatic) and draws the tabbed version. Group cards come from places.js gp, like the Groups tab. */
 function staticPage(dir, H) {
@@ -40,7 +40,7 @@ function staticPage(dir, H) {
   o += `<section><h2>${tab("resources")}</h2><p>${fmt(H.resLead)}</p>` + H.res.map(r => `<h3>${esc(r.h)}</h3><ul>${r.items.map(([b, t, sr]) => `<li><b>${fmt(b)}</b>: ${fmt(t)}${src(sr)}</li>`).join("")}</ul>`).join("") + "</section>";
   return o + `<p class="hsfoot">${fmt(H.foot)}</p><p><a href="./">Back to places and events</a></p></main>\n`;
 }
-for (const dir of ["", "reddeer/", "nnj/", "nh/"]) {
+for (const dir of ["", "reddeer/", "nnj/", "nh/", "vt/"]) {
   const hsFile = path.join(ROOT, dir, "homeschool.js"), src = path.join(ROOT, dir, "index.html"), out = path.join(ROOT, dir, "homeschool.html");
   if (!fs.existsSync(hsFile)) { if (fs.existsSync(out)) fs.unlinkSync(out); continue; }
   const win = {}; vm.runInNewContext(fs.readFileSync(hsFile, "utf8"), { window: win });
