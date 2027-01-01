@@ -57,6 +57,8 @@ Second reader, Jan 1 2027
 - No town playground found for Westford, Jericho or Underhill. Milton (Bombardier), Hinesburg (Wainer) and Richmond (Volunteers Green) have one.
 - Refused or failed this time: the Misty Meadows map picture (server error) only.
 
+- Third pass: the 8 added records checked at their pages. Sucker Brook Hollow is 5035 St. George Road (Route 2A). Misty Meadows stays open during the town's fall trail closure.
+
 
 ## Batch F1
 
@@ -80,6 +82,8 @@ Second reader, Jan 1 2027
 - New cards rest partly on the state maple association's listings, which the farms fill in themselves (Benoit, Branon).
 - No answer from the site again: allenholm.com (server error), enosburgoperahouse.org, riverberryfarm.com (robots file unreachable).
 - Ready to add if wanted (facts in the held list): Swanton depot museum, Montgomery covered bridges.
+
+- Third pass: the 4 added records checked. Benoit tap count corrected; Branon has restrooms, wheelchair access and bus parking on its listing.
 
 
 ## Batch GB
@@ -167,6 +171,8 @@ About 65 fetches and all 18 searches used. The shared hourly fetch limit stopped
 - Great River Hydro recreation maps (Moore, Comerford) are image PDFs: need a look by eye.
 - No refusals this time. cmnekvermont.org/visitor-policies failed once (robots file unreachable), then opened. catamountarts.org Studio Saturdays page: client_error.
 - Lyndon State Forest is ready to list if wanted; facts are in held.
+
+- Third pass: 5 added records checked (West Burke Village Park left alone). Kiwanis Pool moved to held: no season, hours or price on any official page.
 
 
 ## Batch LA
@@ -309,6 +315,8 @@ Best next lookups: Moose Bog, Concord parks page, Craftsbury town beach location
 - Not readable: Trail Finder's Mount Hor page (address gave a general list), a guessed Barton museum hours page (client error). No host refused. The hourly fetch limit was hit twice.
 - Six searches used for the check; about 23 fetches on the gaps.
 
+- Third pass: 3 added records checked. MAC Center and Guildhall moved to held. Fox Field no longer uses facts from the flyer on irp.cdn-website.com (refused host).
+
 
 ## Batch PK
 
@@ -363,3 +371,5 @@ For other batches:
 - Waitsfield market: the page copy read shows 2026 dates only; the 2027 dates in the first read could not be found.
 - Time-limited words: BOR theme skates (to February 27, 2027), Barre Opera House (January 24, 2027), Skatium opening (December 31, 2026), Mad River Glen holiday dates.
 - Fetch failures: mrvrd.org and cabotrecsports.com (robots.txt could not be read). Northfield park map PDF is a picture with no text.
+
+- Third pass: the 5 added records checked. Irish Hill now has the May 2025 town trail map. Pages at berlinvt.gov/s/ forward to the town's Squarespace files and open fine.

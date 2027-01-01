@@ -1,6 +1,6 @@
 # Northern Vermont family places: hand-off (finished January 1, 2027)
 
-**Ready to add to the Vermont page: 434 places in eight counties.** Every card was read twice and every one has a map pin. The Vermont page itself is not public yet and lives on branch `research/vermont-site-dec-31`, so this waits for that branch. `main` was not touched, nothing was published, and no database was changed.
+**Ready to add to the Vermont page: 431 places in eight counties.** Every one has a map pin. Every card was read and then checked a second time, except that the second check of about a dozen could only compare the card with the words saved from the first reading, because the page opens only in a browser: the three fish hatcheries, the two Champlain Islands markets, Vermont Teddy Bear, FunZone 2.0, Smugglers' Notch Resort, and parts of Petra Cliffs, The Ice Center, Madsonian and Cutler Library. The Vermont page itself is not public yet and lives on branch `research/vermont-site-dec-31`, so this waits for that branch. `main` was not touched, nothing was published, and no database was changed.
 
 | County | Libraries | Places to visit | File |
 |---|---|---|---|
@@ -9,14 +9,14 @@
 | Franklin | 10 | 32 | `places-franklin.json` |
 | Grand Isle | 4 | 20 | `places-grand-isle.json` |
 | Lamoille | 6 | 47 | `places-lamoille.json` |
-| Orleans | 13 | 42 | `places-orleans.json` |
-| Essex | 4 | 16 | `places-essex.json` |
-| Caledonia | 12 | 45 | `places-caledonia.json` |
-| **All** | **78** | **356** | |
+| Orleans | 13 | 41 | `places-orleans.json` |
+| Essex | 4 | 15 | `places-essex.json` |
+| Caledonia | 12 | 44 | `places-caledonia.json` |
+| **All** | **78** | **353** | |
 
-Orleans shows 42 because the Jay Peak water park is already on the Vermont page (43 with it). Grand Isle and Essex stay under 25: their towns' own pages gave nothing more worth a card.
+Orleans shows 41 because the Jay Peak water park is already on the Vermont page (42 with it). Grand Isle and Essex stay under 25: their towns' own pages gave nothing more worth a card.
 
-Other files: `held.json` (328 left out, with reasons), `calendars.json` (169 event calendars, for the events job), `library-passes.json` (37 libraries' museum passes), `evidence.json` and `evidence-by-hand.json` (exact page words), `notes.md` (doubts and refusals by batch), `restroom-hold.txt` (one edit for step 4).
+Other files: `held.json` (331 left out, with reasons), `calendars.json` (169 event calendars, for the events job), `library-passes.json` (37 libraries' museum passes), `evidence.json` and `evidence-by-hand.json` (exact page words), `notes.md` (doubts and refusals by batch), `restroom-hold.txt` (one edit for step 4).
 
 ## Steps on the PC
 
@@ -34,7 +34,7 @@ Run from `Project Free Afternoons`, on a working branch that already has `resear
    node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-essex.json
    node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-caledonia.json
    ```
-   `vt/places.js` goes from 5 to 439. Add the southern places after these, never in between: place IDs go by position.
+   `vt/places.js` goes from 5 to 436. Add the southern places after these, never in between: place IDs go by position.
 3. `node tools/build-drive.js vt` (drive times and nearby minutes; needs the internet, about one request a second).
 4. Make the edit in `restroom-hold.txt`, then `node tools/restroom-rule.js --write`. It adds the restroom tag to one place, the Old Red Mill.
 5. `node tools/season-check.js --list`. Five Vermont lines are right as they are (Catamount, Shelburne Museum, Capital City Farmers Market, Hazen's Notch, FunZone 2.0): accept them.
@@ -44,20 +44,21 @@ Run from `Project Free Afternoons`, on a working branch that already has `resear
 
 ## Test result
 
-On a copy of the Vermont site branch with all 434 added, `node tools/check.js` ended "All clear. Preview, then publish." Steps 2, 4 and 7 were run there. Steps 3 and 6 were not, and nobody has looked at the cards in a browser. The check warned that no Vermont place has a food pick nearby yet: that is the food job (`research/vermont-food-dec-31`). No search test was changed.
+On a copy of the Vermont site branch with all 431 added, `node tools/check.js` ended "All clear. Preview, then publish." Steps 2, 4 and 7 were run there. Steps 3 and 6 were not, and nobody has looked at the cards in a browser. The check warned that no Vermont place has a food pick nearby yet: that is the food job (`research/vermont-food-dec-31`). No search test was changed.
 
 ## Pins
 
-407 exact, 27 approximate (`"pa": 1`), none missing. Each card's `_pin_src` says where its pin came from: the National Address Database, OpenStreetMap or Overture Maps (December 16, 2026 release), or the point printed on the trail's own page. The approximate ones worth a look first: Fox Field (Gilman), Swanton and Cambridge Junction rail trail lots, Ticklenaked Pond beach, Chester Arthur site. Credit for the three map sources belongs wherever the other sites give theirs.
+404 exact, 27 approximate (`"pa": 1`), none missing. Each card's `_pin_src` says where its pin came from: the National Address Database, OpenStreetMap or Overture Maps (December 16, 2026 release), or the point printed on the trail's own page. The approximate ones worth a look first: Fox Field (Gilman), Swanton and Cambridge Junction rail trail lots, Ticklenaked Pond beach, Chester Arthur site. Credit for the three map sources belongs wherever the other sites give theirs.
 
 ## Calls made, worth knowing
 
 - **Lake Willoughby:** the card covers Mount Pisgah and Mount Hor only. The south shore loop is left out because it ends at a cove known for nude bathing.
 - **Newport path and Beebe Spur:** one trail, two cards, and each names the other.
-- **Left out:** Bayside Park in Colchester (the town's site refuses our readers, so it could not be read twice; facts are in `held.json`), Shelburne Town Beach (residents and their guests), White's Beach in South Hero (permit by lottery for visitors), Prospect Rock in Johnson (no official parking, falcon closures), Guildhall library (summer hours only, from a town report).
+- **Left out:** Bayside Park in Colchester (the town's site refuses our readers, so it could not be read twice; facts are in `held.json`), Shelburne Town Beach (residents and their guests), White's Beach in South Hero (permit by lottery for visitors), Prospect Rock in Johnson (no official parking, falcon closures), Guildhall library (summer hours only, from a town report), Guildhall's green (its concerts rest on an old town plan), Kiwanis Pool in St. Johnsbury (no season, hours or price posted), MAC Center in Newport (nothing for kids on its pages).
 - **Yates Family Orchard** uses a Hinesburg address, but its pin is just over the line in Monkton, Addison County. It is not in the southern files.
 - **Waterville library:** winter hours are not posted, so the card says to email the library.
-- **Thin cards kept:** Sheldon school playground and forest, Kiwanis Pool, MAC Center for the Arts, Spruce Peak Performing Arts Center, York Branch library.
+- **Thin cards kept:** Sheldon school playground and forest, Davis Park in Richford (a riverside green, no playground), Spruce Peak Performing Arts Center, York Branch library.
+- **Greenbank's Hollow** in Danville: no page says what shape its trail is in after the 2023 and 2024 floods.
 - **Never link** flemingmuseum.org or hardwicktownhouse.com. Both old addresses now lead to gambling pages. The Fleming Museum card links uvm.edu.
 
 ## Dates that go stale
@@ -75,4 +76,4 @@ On a copy of the Vermont site branch with all 434 added, `node tools/check.js` e
 
 ## Later, if wanted
 
-Lyndon State Forest (facts in `held.json`, ready to write up), Montgomery's covered bridges, Northfield's pool and parks (one call to the town), Wolcott's rink, St. Johnsbury's skatepark. Kids' sports and classes are on `research/vermont-sports-dec-31`.
+Kiwanis Pool in June, Lyndon State Forest (facts in `held.json`, ready to write up), Montgomery's covered bridges, Northfield's pool and parks (one call to the town), Wolcott's rink, St. Johnsbury's skatepark. Kids' sports and classes are on `research/vermont-sports-dec-31`.
