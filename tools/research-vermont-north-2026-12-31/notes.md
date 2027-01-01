@@ -49,6 +49,14 @@ Second reader, Jan 1 2027
 - Dated words to trim in January: Shelburne Museum (Winter Lights to January 3), Bolton Valley (January 1-4 hours), Get Air (closed through January 3).
 - Old Red Mill: admission not on either page read, so the card says to call.
 
+### Second reading, January 1, 2027
+- All 36 read again; 8 new records added from the held list (tag "ok: read once, new"). Coordinates on the Trail Finder ones are trail points, maybe not the lot.
+- Residents-only or residents-first: Shelburne Town Beach is residents and their guests only. Charlotte Town Beach and Lake Iroquois take non-residents at a higher price.
+- Still a judgment: Cochran's weekend hours (an unlabelled "9am to 4pm"; its schedule is an embedded sheet), months for Cochran's, Bolton, Isham, Yates, Moore Park.
+- dg left off where the town asks only for "control" (LaPlatte, Eagle Mountain, Lamoille River Walk, Milton Town Forest); the words are in hu.
+- No town playground found for Westford, Jericho or Underhill. Milton (Bombardier), Hinesburg (Wainer) and Richmond (Volunteers Green) have one.
+- Refused or failed this time: the Misty Meadows map picture (server error) only.
+
 
 ## Batch F1
 
@@ -117,6 +125,10 @@ Second reader, Jan 1 2027
 - The Ice Center's rink schedule: its link carries a password, so it was left alone.
 ### Lint
 - One flag left on purpose: "Monkey Do!" is the owner's own name.
+### Second reader, Jan 1 2027
+- Would not load in WebFetch: vtfishandwildlife.com, smuggs.com and petracliffs.com/pricing (client_error); petracliffs.com/hours and hartshornfarm.com/contact (server error); champlainislandsfarmersmarket.org/visit, canaan-vthistoricalsociety.org and the Craftsbury Woodlot map (robots.txt unreachable).
+- Vermont Teddy Bear: WebFetch serves an older copy with other prices; the live page was used.
+- FunZone 2.0 keeps its own card.
 
 
 ## Batch K1
@@ -146,6 +158,15 @@ About 65 fetches and all 18 searches used. The shared hourly fetch limit stopped
 - hardwickagriculture.org now forwards to caevt.org.
 - Danville Farmers Market has ended. St. Johnsbury's Wednesday market moved to Main Street in 2026; the town page still says Four Seasons Park.
 - Free admission weekend at the Children's Museum of the NEK: January 15-17, 2027.
+
+## Second reader (January 1, 2027)
+- All 31 records read again at their own pages; Buck Memorial Park moved to held; 6 added from the allowed gap list (Darling Park, West Burke Village Park, Ticklenaked Pond Town Beach, Greenbank's Hollow, Hardwick Farmers Market, Kiwanis Pool).
+- Town plans on nvda.net (the regional planning commission) are readable and give street numbers and park features for towns with thin sites. Good lead for Orleans and Essex towns too.
+- Powers Park was missing its playground and pump track; Trail Finder has the Lyndon river path, whose lot is behind the town offices, not at Lyndon Institute.
+- Joe's Pond rules sheet: https://danvillevt.gov/danville/wp-content/uploads/2025/08/Rules1-801525.pdf (the Town Beach Policy PDF is an image).
+- Great River Hydro recreation maps (Moore, Comerford) are image PDFs: need a look by eye.
+- No refusals this time. cmnekvermont.org/visitor-policies failed once (robots file unreachable), then opened. catamountarts.org Studio Saturdays page: client_error.
+- Lyndon State Forest is ready to list if wanted; facts are in held.
 
 
 ## Batch LA
@@ -227,6 +248,14 @@ Lists read: Stowe town Parks & Facilities; Stowe Land Trust hiking and walking l
 - Bingham Falls, Moss Glen Falls and Stowe Pinnacle are state land: PK batch.
 - Smugglers' Notch Resort card needs a current page before it is published.
 - Fetches: about 60 pages read plus failures, slightly over the 65 tries; 18 searches.
+### Second reader, Jan 1 2027
+- smuggs.com ticket and hours pages: client_error again; card left as read in a browser Dec 31.
+- www.cambridge.vermont.gov: robots rules refuse. morristownvt.org: robots file unreachable.
+- Prospect Rock (Johnson) moved to held: no official parking, and a yearly falcon closure at the cliff.
+- Gaps: about 16 fetches on town parks gave nothing with a place, a playground and current words, so no new card. Wolcott's rink is the best lead (town office 802-888-2746).
+- stowe.com gondola and toll road pages answer with 2019 copies: read them in a browser in spring for 2027 dates and prices.
+- stowefarmersmarket.com: bare address gives a 2016 copy, /home gives 2026.
+- arbortrek.com: two stored copies with different prices; the one matching the course page is used.
 
 
 ## Batch O1
@@ -275,6 +304,11 @@ Best next lookups: Moose Bog, Concord parks page, Craftsbury town beach location
 - FIRST JOB for the second reader: Hyde Log Cabin (Grand Isle), three pages found but unread, see PK-held.json. Then hatchery visiting hours (vtfishandwildlife.com needs a browser or the PC page reader).
 - Smugglers' Notch road: opening date is not printed; card uses May to October.
 - WebFetch limit also hit at 22:02 UTC.
+### Second reader, Jan 1 2027
+- 21 cards read again; Willoughby South Shore moved to held. vtstateparks.com and vtfishandwildlife.com still do not open in WebFetch.
+- railtrails.vermont.gov/trail-updates (Dec 17, 2026): all trails open, no closure at any trailhead. The May 2026 guide's Kittredge Rd detour in West Danville was 2026 construction.
+- Owl's Head: main lot sits on the New Discovery park road; whether the booth charges hikers is not on an official page. Ask the park in May.
+- Cross Vermont Trail, East Montpelier: the owner's page overrules Trail Finder (bypass and bridge open since 2021). Route 2 to Route 14 section opens early summer 2027.
 
 
 ## Batch W1
