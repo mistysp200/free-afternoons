@@ -10,14 +10,11 @@
 - Mad River Riders Rippers and Devos | Waitsfield | https://www.madriverriders.org/youth-cycling-programs.html | newest dates are summer 2024 | a 2026 or 2027 page
 - Montpelier Marlins Swim Team | Montpelier | https://montpeliermarlins.swimtopia.com/ | ages 5-18, no year, dates or price on the copy read | season page for 2026 or 2027
 - Acorn Youth Arts | Corinth | http://www.acornyoutharts.org/ | newest show undated, looks like 2024 | a current program
-- Villari's Martial Arts of Barre | Barre | https://villarisvt.com/ | franchise-style studio, kids' schedule at /schedules/ still to read
 - Northfield Dynamos Soccer Club | Northfield | https://sites.google.com/view/northfielddynamos/home | all-volunteer, for Northfield and nearby; ages, fees and dates sit in linked Google documents the reader could not open | opening those documents
 - Waterbury Youth Soccer | Waterbury | https://waterburysoccer.com/ | fall 2026 recreational league; own site gives no grades or fees (a news notice says K-6, $70-80) | its GotSport sign-up page
-- Waterbury Recreation summer camp | Waterbury | https://waterburyvt.myrec.com/info/default.aspx | 2026 camp June 29 to August 14, 8am to 5pm, $50 deposit, swim lessons included; 2027 camp hours posted, no grades, price or sign-up date | the 2027 camp page
 - Harwood Youth Basketball | Waterbury, Duxbury, Mad River Valley | no site of its own found, TeamSnap forms only | grades 1-6, sign-up to October 1, 2026 per local news | an official page
 - Central Vermont Little League | Montpelier | https://www.cvtll.org/ | site did not open twice | a working page; East Montpelier Recreation sends families there
 - VerShare Vershire Community Camp | Vershire | https://vershare.org/summer-camp/ | free day camp, 2027 camp being planned, no ages, dates or place | the camp details file linked from vershare.org
-- All Together Now camps | East Montpelier | https://www.alltogethernowvt.org/summer_camps.html | not opened, fetch budget ran out | one fetch
 - Boys & Girls Club of the White River Valley | Randolph | http://www.bgcwrv.org/ | undated old page, no hours or places | a current page
 - Youth First Mentoring | Montpelier | http://youthfirstmentoring.org/ | free-standing mentoring group for central Vermont, no ages given
 - Twinfield Together Mentoring | Plainfield | https://www.twinfieldtogether.net/ | based at the school, grades 3-9 | owner's call on school-based mentoring
@@ -33,6 +30,13 @@
 - league: East Montpelier and Barre lacrosse play in Northern Vermont Youth Lacrosse
 ## Lists walked
 - State map data for both counties (sports, youth, community groups), town websites for about 25 towns, MyRec lists for Randolph, Waterbury, Thetford and Barre City. Not opened: Moretown, Braintree, West Fairlee and Topsham town sites (no answer).
+- Clyde Whittemore Little League | Waterbury, Moretown, Duxbury | http://clydewhittemore.com | site did not open; only a 2021 notice found | a working page
+- Mad River Path summer camps | Waitsfield | https://madriverpath.org/summer-programs | ages 9-15, no year, dates or price
+- Living Tree Alliance farm camp | Moretown | https://livingtreealliance.com/farm-camp/ | dates fit 2024 (July 22-24, August 12-16) | 2027 camp page
+- Sugarbush junior golf camp | Warren | https://www.sugarbush.com/plan-your-trip/summer-camps/junior-golf-camp | ages 6-17, dates fit 2025, no price | 2027 dates. Sugarbush has ended its Adventure and Mini camps.
+- Sugarbush Soaring youth flying | Warren | https://sugarbushsoaring.com/youth-programs/flight-experience-for-youth | glider scholarships to age 21, no dates or ages from
+- Mad River Valley Arts camp (arts helper) | Waitsfield | https://www.madrivervalleyarts.org/summer-camps | 2026 camp only
+- Searches for Orange County (Randolph baseball and soccer, Bradford and Newbury, First Branch towns, homeschool groups) brought nothing new in the last three tries.
 
 ## chita
 
@@ -47,7 +51,7 @@
 - Colchester Parks & Recreation | Colchester | https://colchestervt.gov/335/Program-Registration | not opened, town site refused another job December 31; no MyRec or RecDesk site found | browser
 - Colchester Youth Football | Colchester | https://leaguefinder.usafootball.com/leagues/colchester-youth-football | listing only (2026 sign-up May 17 to August 15), no own site found | own site
 - Saint Michael's College Purple Knight Camps | Colchester | https://purpleknightcamps.com/ | no camps, ages or dates posted yet | recheck in February
-- Burlington American Little League (South End) | Burlington | http://www.burlingtonamerican.com | would not load twice | try again in late January
+- Burlington American Little League (South End) | Burlington | http://www.burlingtonamerican.com | would not load, three tries over two hours | try again in late January
 - Burlington North End Little League | Burlington | http://www.nbllvt.org | forwards to a dead sign-up page | new address
 - Center City Little League | Burlington | http://www.centercityllburlington.org | did not answer, three tries | try again in late January
 - Burlington Waves girls' softball | Burlington | Facebook only | not checked for a recent post
@@ -71,8 +75,8 @@
 - league: Northern Vermont Youth Lacrosse (leagues.teamlinkt.com/nvtyll); Vermont Patriots Soccer plays in Winooski; EDGE Swim Team (teamunify neesc).
 - chitb: Far Post's office is in Essex Junction; its card is here because the play is in South Burlington.
 ## Lists walked
-- City sports pages for Burlington (all), Winooski 2026 newsletters (February, August), South Burlington programs pages, Milton rec pages, Burlington partner list (13 groups), Kids VT 2026 camp guide (17 names in these towns), YMCA program menu.
-- Not reached: Y vacation camps, Spectrum youth center, Burlington adaptive programs, Winooski January 2026 newsletter.
+- City sports pages for Burlington (all), Winooski 2026 newsletters (January, February, August), South Burlington programs pages, Milton rec pages, Burlington partner list (13 groups), Kids VT 2026 camp guide (17 names in these towns), YMCA program menu.
+- Not reached: Spectrum youth center, Burlington adaptive programs.
 
 ## chitb
 

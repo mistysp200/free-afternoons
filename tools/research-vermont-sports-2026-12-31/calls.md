@@ -8,6 +8,7 @@
 - Capital Soccer Club: card is about its open clinics and camps; its teams are picked by tryout.
 - Thetford ski Fridays are at the Dartmouth Skiway in New Hampshire, run by the Vermont town.
 - Central Vermont Little League town list and the Newbury, Corinth, Braintree and Duxbury entries rest on leads or inference; each has a _note.
+- Neck of the Woods is also a day care; card is only its after-school program and camp.
 
 ## chita
 
@@ -53,6 +54,7 @@
 - Town rec lines for Sandgate, Sunderland, Searsburg, Dover, Woodford, Pownal, Marlboro, Rupert, Stratton, Wardsboro and Windham point to the nearest program that takes them; the program doesn't name the town. Rupert and Marlboro are the weakest.
 - Dorset pays residents back 25 percent (up to $150 a child) for Manchester programs: worth a line on the Dorset town page.
 - No camp week is given as day or overnight for Green Mountain Camp because its page doesn't say which is which.
+- Brattleboro Rec also has one-off classes: Minds in Motion building science, ages 6-10, Tuesdays January 12 to February 16, $150 resident; sign-up closed January 4, so it is not on the card. https://brattleboro.gov/blog/minds-in-motion-2027
 
 ## west
 

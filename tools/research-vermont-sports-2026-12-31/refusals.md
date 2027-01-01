@@ -6,6 +6,7 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 - basementteencenter.org | 2027-01-01 | robots_disallowed (used the parent group's own page on elevateyouthvt.org instead)
 - blackbearhockey.org | 2027-01-01 | robots_disallowed
 - barreyouthsports1.sportngin.com/register | 2027-01-01 | robots_disallowed on that page; the home page opened
+- system.gotsport.com | 2027-01-01 | robots_disallowed (Waterbury Youth Soccer's sign-up page)
 
 ## chita
 
