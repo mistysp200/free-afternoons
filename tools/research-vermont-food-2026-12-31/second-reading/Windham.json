@@ -1,0 +1,261 @@
+[
+ {
+  "n": "TC's Family Restaurant",
+  "t": "West Dover",
+  "v": "ok",
+  "set": {},
+  "why": "Page prints the address with ZIP, flatbread pizza, pasta, steaks, 'Great children's menu available', noon opening through January 2nd, then 4-9 and closed Wednesdays. No sale or closing notice",
+  "url": "http://tcsrestaurantvt.com/"
+ },
+ {
+  "n": "Dari Joy",
+  "t": "Bellows Falls",
+  "v": "ok",
+  "set": {
+   "note": "Own page is Facebook only. Map data says 140 Rockingham Road"
+  },
+  "why": "Downtown alliance page prints the address with ZIP 05101, 'Open April to October', burgers, fish, hot dogs, wraps, ice cream, 'family friendly, affordable'",
+  "url": "https://bellowsfallsvt.org/business/dari-joy/"
+ },
+ {
+  "n": "Flat Iron Cooperative",
+  "t": "Bellows Falls",
+  "v": "ok",
+  "set": {
+   "hours": "Tue-Thu 9am-2pm, Fri-Sun 9am-3pm, closed Mon"
+  },
+  "why": "Own page updated December 12, 2026: address with ZIP, hours, pastries, daily soups and wraps",
+  "url": "https://flatiron.coop/"
+ },
+ {
+  "n": "Lisai's Corner Deli and Bakery",
+  "t": "Bellows Falls",
+  "v": "ok",
+  "set": {},
+  "why": "Listing prints address with ZIP, weekday hours 8-2, family run, soups, baked goods, hot meals, made-to-order sandwiches, dine-in and takeout; 2025 under new management",
+  "url": "https://bellowsfallsvt.org/business/lisais-corner-deli-bakery-stuff/"
+ },
+ {
+  "n": "Allen Brothers Farm Market",
+  "t": "Westminster",
+  "v": "fix",
+  "set": {
+   "w": "Farm market with a deli and bakery, apple cider donuts and maple creemees in summer",
+   "note": "Also sells gas, but the deli, bakery and farm stand are the main thing. Its own site (2023) prints slightly different hours from the downtown listing"
+  },
+  "why": "Downtown listing supports address with ZIP, deli, bakery, cider donut, 'Best Maple Creemees'. Its own site says the ice cream stand is a summer thing, so the year-round card should say so",
+  "url": "https://bellowsfallsvt.org/business/allen-brothers/"
+ },
+ {
+  "n": "Saxtons River Village Market",
+  "t": "Saxtons River",
+  "v": "ok",
+  "set": {},
+  "why": "Listing prints address with ZIP, homemade soups, sandwiches, pastries, inside and outdoor seating; no closing notice, no hours",
+  "url": "https://bellowsfallsvt.org/business/saxtons-river-village-market/"
+ },
+ {
+  "n": "MKT Grafton",
+  "t": "Grafton",
+  "v": "ok",
+  "set": {
+   "hours": "7am-7pm, 7 days a week; closed Thanksgiving and Christmas"
+  },
+  "why": "Own page prints address with ZIP, daily hours and prepared foods; downtown alliance listing supports deli, daily specials, home-cooked meals and outdoor seating",
+  "url": "https://mktgrafton.com"
+ },
+ {
+  "n": "Base Cafe at Magic Mountain",
+  "t": "Londonderry",
+  "v": "ok",
+  "set": {},
+  "why": "Page prints address with ZIP, winter Thursday-Sunday 8-3 plus holidays, breakfast sandwich, then burgers, sandwiches and soups",
+  "url": "https://www.magicmtn.com/base-cafe"
+ },
+ {
+  "n": "Chelsea Royal Diner",
+  "t": "West Brattleboro",
+  "v": "fix",
+  "set": {
+   "n": "The Royal Diner & Saffron",
+   "w": "Breakfast and lunch classics by day, family-style Afghan dinners in the evening",
+   "web": "saffronvt.com",
+   "addr": "487 Marlboro Rd, Brattleboro, VT 05301",
+   "hours": "Wed-Sun: Royal Diner 8am-2pm, Saffron dinner 4pm-9pm",
+   "season": "not stated",
+   "kids": "a place for friends and families to come together over a good meal",
+   "now": "Own page published May 26, 2026, last changed October 7, 2026",
+   "conf": "high",
+   "note": "The Chelsea Royal Diner itself closed. New owners reopened the building in late May 2026. Closed Monday and Tuesday. The state tourism listing is out of date: do not link or quote it. Never link chelsearoyaldiner.com",
+   "src": [
+    {
+     "fact": "address, hours, food, family wording",
+     "url": "https://saffronvt.com/"
+    }
+   ],
+   "quotes": {
+    "location": "487 Marlboro Rd",
+    "menu": "Timeless roadside breakfast and lunch classics",
+    "hours": "8:00 AM – 2:00 PM",
+    "season": ""
+   }
+  },
+  "why": "Old business is gone: closed 2023, its successor closed January 2026, then Saffron reopened the site as Royal Diner by day and Saffron at night (Reformer, May 29, 2026). The grass-fed beef and 'daily' words came from the stale state listing",
+  "url": "https://saffronvt.com/"
+ },
+ {
+  "n": "Fast Eddie's",
+  "t": "Brattleboro",
+  "v": "ok",
+  "set": {
+   "note": "Own site fasteddiesbakery.com agrees it is open year round but prints two sets of hours and no address, so keep the state listing as the link"
+  },
+  "why": "State listing: address, family friendly, open year round, burgers, lobster rolls, haddock. Own site: fish, 35 hard ice creams, breakfast, 2026 job openings",
+  "url": "https://plan.vermontvacation.com/listings/143"
+ },
+ {
+  "n": "Amy's Café & Bakery",
+  "t": "Brattleboro",
+  "v": "ok",
+  "set": {},
+  "why": "Downtown page prints 113 Main St with ZIP, pastries, soups, salads, sandwiches. Two searches found no sign of closing or sale after 2015. No dated 2026 sign, so still medium",
+  "url": "https://www.brattleboro.com/downtown/amys-bakery-arts-cafe/"
+ },
+ {
+  "n": "Blueberry Haus",
+  "t": "Guilford",
+  "v": "ok",
+  "set": {},
+  "why": "Own page: closed for the season, reopens April 9, 2027; directions match Guilford Center Road. Street number is still map data only; fall closing date not printed",
+  "url": "https://www.blueberryhaus.com/hours.html"
+ },
+ {
+  "n": "Scoops at Kampfires",
+  "t": "Dummerston",
+  "v": "ok",
+  "set": {},
+  "why": "Page prints address with ZIP, May 1 to October 31, floats, sundaes, homemade ice cream sandwiches, Putters Mini Golf alongside",
+  "url": "https://www.kampfires.com/scoops-ice-cream-stand/"
+ },
+ {
+  "n": "Putney General Store",
+  "t": "Putney",
+  "v": "fix",
+  "set": {
+   "w": "Village store open every day, with a bakery café for muffins, croissants and cookies"
+  },
+  "why": "Own page prints address with ZIP and 7am-7pm every day; the Bakery & Café page lists muffins, scones, croissants, cookies, carrot cake. Burritos and prepared foods were not on the pages I could open today (the prepared foods page failed)",
+  "url": "https://www.putneygeneralstore.com/"
+ },
+ {
+  "n": "River Bend Farm Market",
+  "t": "Townshend",
+  "v": "ok",
+  "set": {},
+  "why": "Own page: address with ZIP, open 365 days a year, deli sandwiches, wraps, salads, pizza, fried chicken; copyright 2026",
+  "url": "https://www.riverbendfarmmarket.com/"
+ },
+ {
+  "n": "West Townshend Country Store",
+  "t": "West Townshend",
+  "v": "ok",
+  "set": {},
+  "why": "Own page: address with ZIP, café hours, breakfast and lunch daily but Wednesday, wood-fired pizza Fridays 5-7, events December 28 to January 3",
+  "url": "https://westtownshend.org/"
+ },
+ {
+  "n": "The Newfane Store",
+  "t": "Newfane",
+  "v": "ok",
+  "set": {},
+  "why": "State listing: address, open year round, family friendly, sandwiches, salads, breakfast items; no dated sign",
+  "url": "https://plan.vermontvacation.com/listings/5740"
+ },
+ {
+  "n": "Sticky Fingers Bakery",
+  "t": "West Dover",
+  "v": "fix",
+  "set": {
+   "web": "plan.vermontvacation.com/listings/318",
+   "note": "Closed Tuesday and Wednesday. Own site stickyfingersvtbakery.com did not answer on January 1, 2027; switch the link back if it loads in a browser"
+  },
+  "why": "State listing supports address with ZIP, hours, year round, pastries, breads, desserts, ice cream. Own site could not be reached, so link the page that opens",
+  "url": "https://plan.vermontvacation.com/listings/318"
+ },
+ {
+  "n": "The Market at Stratton Base Lodge",
+  "t": "Stratton",
+  "v": "ok",
+  "set": {},
+  "why": "Resort page: address with ZIP, daily hours, soups, sandwiches, chicken fingers and fries. No season printed, so winter months are the safe choice",
+  "url": "https://www.stratton.com/things-to-do/dining/the-market-in-base-lodge"
+ },
+ {
+  "n": "MarketFresh at Mount Snow",
+  "t": "West Dover",
+  "v": "ok",
+  "set": {},
+  "why": "Resort page: Winter Only, menu for winter 2026-2027, breakfast and lunch, grab and go, Main Base Lodge",
+  "url": "https://www.mountsnow.com/explore-the-resort/during-your-stay/dining/marketfresh.aspx"
+ },
+ {
+  "n": "West River Coffee Barn",
+  "t": "Londonderry",
+  "v": "fix",
+  "set": {
+   "w": "Croissants, quiche, bagels and cookies daily, with Friday food trucks May to October"
+  },
+  "why": "Page prints address with ZIP, daily 7:30-2:30 and Food Truck Friday from May to October, longer than 'summer'; copyright 2026",
+  "url": "https://www.wrcbvt.com/"
+ },
+ {
+  "n": "North Star Bowl & Pizza",
+  "t": "Wilmington",
+  "v": "ok",
+  "set": {
+   "note": "For sale since January 2026 and unsold in April 2026 (Deerfield Valley News, via a news index); still open daily with a 2027 footer. Check again in spring. Two guides print 30 West Main Street; its own site says 179 Route 100. NEVER link northstarpizza.com: that domain is for sale"
+  },
+  "why": "Own page prints address with ZIP, daily 11:30-10, family-friendly pizza, six candlepin lanes, 18-hole covered mini golf, arcade, and the for-sale banner. Nothing says it is closing",
+  "url": "http://northstarpizzawilmington.com/"
+ },
+ {
+  "n": "Guilford Country Store",
+  "t": "Guilford",
+  "v": "ok",
+  "set": {},
+  "why": "Menu page: breakfast every day with buttermilk pancakes and egg sandwiches, sandwich and deli menus, address with ZIP; copyright 2026",
+  "url": "https://www.guilfordcountrystore.com/menu"
+ },
+ {
+  "n": "Village Trading Post",
+  "t": "Jacksonville",
+  "v": "fix",
+  "set": {
+   "w": "Hot breakfast, deli food and soft-serve ice cream on Route 100",
+   "note": "Hours and the soft-serve season are not printed. Own page is Facebook only, which could not be read. A phone call would settle hours: the number is on the town page"
+  },
+  "why": "Town page prints address with ZIP and 'hot breakfast favorites, custom deli creations, classic soft-serve ice cream', no closing notice. It does not say sandwiches. No other source found in two searches",
+  "url": "https://whitinghamvt.gov/local-businesses/village-trading-post"
+ },
+ {
+  "n": "Grand Country Deli",
+  "t": "West Dover",
+  "v": "ok",
+  "set": {},
+  "why": "Resort pages: ground floor of the Grand Summit Resort Hotel, quick breakfast or lunch, the only spot listed as Year Round",
+  "url": "https://www.mountsnow.com/explore-the-resort/during-your-stay/dining.aspx"
+ },
+ {
+  "n": "Dot's Restaurant",
+  "t": "Wilmington",
+  "v": "fix",
+  "set": {
+   "addr": "Routes 9 and 100, Wilmington village, VT 05363",
+   "hours": "Opens at 6 a.m.; breakfast and lunch",
+   "now": "State tourism Wilmington guide, changed December 15, 2026, says any trip should start here",
+   "note": "No official page prints a street number: 3 West Main Street is map data only, so it is left out. A state report puts it at the crossing of Routes 9 and 100, and the chamber page's own map pin is 42.86874, -72.87126, matching ours"
+  },
+  "why": "Food words hold (chamber: pancakes, sandwiches, classic American breakfast; state guide: 6 a.m., chili at lunch). Town and state pages give no number, only the crossroads",
+  "url": "https://vermontvacation.com/things-to-do-in-wilmington/"
+ }
+]

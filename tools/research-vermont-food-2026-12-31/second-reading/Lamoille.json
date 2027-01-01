@@ -1,0 +1,122 @@
+[
+ {
+  "n": "Thompson's Flour Shop",
+  "t": "Morrisville",
+  "v": "ok",
+  "set": {},
+  "why": "Address with ZIP, breakfast sandwiches, soup, pot pies and a Kids' Menu on the live ordering page. Hours still not printed",
+  "url": "https://thompsonsflourshop.com/"
+ },
+ {
+  "n": "Stowe Bee Bakery & Café",
+  "t": "Stowe",
+  "v": "ok",
+  "set": {},
+  "why": "Tourism office listing: address, winter hours Wednesday-Sunday, morning pastries, lunch specials, treats and cakes; a live ordering page also turns up in search",
+  "url": "https://gostowe.com/listing/stowe-bee-bakery-cafe"
+ },
+ {
+  "n": "Johnson General Store",
+  "t": "Johnson",
+  "v": "fix",
+  "set": {
+   "addr": "Lower Main Street at Stearns Street, Johnson, VT 05656",
+   "note": "Its own site never prints a street number; it says the corner of Lower Main and Stearns, across from Maplefields, and maps 44.633587, -72.675828"
+  },
+  "why": "Own site: store daily 7-8, kitchen seven days, prepared meals, fresh produce, local products. Location settled by corner and its own map point; the 199 Lower Main St W pin in the leads is wrong",
+  "url": "https://www.johnsonvtgeneralstore.com/about"
+ },
+ {
+  "n": "The Cupboard Deli",
+  "t": "Jeffersonville",
+  "v": "ok",
+  "set": {},
+  "why": "Address printed, 5am-9pm every day, big wrap list, breakfast sandwich, muffins and doughnuts; the resort's dining list has it open all seasons. ZIP not printed",
+  "url": "https://thecupboarddeli.com/"
+ },
+ {
+  "n": "Piecasso Pizzeria",
+  "t": "Stowe",
+  "v": "ok",
+  "set": {},
+  "why": "Address with ZIP, daily hours, pizza and pasta, 'we value children, providing them with areas for play'; footer 2027. Coloring kids' menu rests on the tourism office listing",
+  "url": "http://www.piecasso.com/"
+ },
+ {
+  "n": "Jenna's Café",
+  "t": "Johnson",
+  "v": "fix",
+  "set": {
+   "w": "Kids' grilled cheese with apple slices, house-baked biscuit sandwiches and soup",
+   "hours": "Wednesday-Friday 7am-3pm, Saturday-Sunday 8am-3pm; closed Monday and Tuesday",
+   "kids": "Kids section on the menu: Kids' Grilled Cheese with apple slices, Kids' Hot Chocolate",
+   "note": "Closed Monday and Tuesday by its own hours page (copy from December 18, 2026); the nonprofit's page gave other hours and would not open this time"
+  },
+  "why": "Its own menu has a Kids section, in-house baked biscuits, soup and lunch sandwiches, but no cinnamon buns and no 'scratch-made'; hours page now shows five days, not seven",
+  "url": "https://www.jennascafe.com/menu"
+ },
+ {
+  "n": "Two Sons Bakehouse",
+  "t": "Hyde Park",
+  "v": "ok",
+  "set": {
+   "web": "twosonsbakehouse.com/hyde-park",
+   "note": "A bakery by day, open to 9pm Thursday-Saturday. Hyde Park is the only location its hours page lists"
+  },
+  "why": "Address with ZIP, daily hours on its own hours page and ordering page agree; fresh bread, breakfast, sandwiches, pizza, a garlic bagel pictured",
+  "url": "https://www.twosonsbakehouse.com/locations-hours"
+ },
+ {
+  "n": "Morse Mountain Grille",
+  "t": "Jeffersonville, at Smugglers' Notch",
+  "v": "ok",
+  "set": {},
+  "why": "Resort list still gives Fall, Winter, Summer, so leaving out April and May holds; page names pancakes, burgers and sandwiches. Kids' menu rests on the resort's fall 2025 PDF",
+  "url": "https://smuggs.com/facility/category/dining"
+ },
+ {
+  "n": "von Trapp Brewing Bierhall",
+  "t": "Stowe",
+  "v": "ok",
+  "set": {},
+  "why": "Address, daily 11:30-9, pretzels, chicken schnitzel, burgers and a kids' menu; 'All kids meals come with fruit'",
+  "url": "https://www.vontrappresort.com/von-trapp-brewing-bierhall.htm"
+ },
+ {
+  "n": "von Trapp Kaffeehaus",
+  "t": "Stowe",
+  "v": "ok",
+  "set": {},
+  "why": "'Kaffeehaus Open Daily 7:00 am - 4:00 pm', Austrian bakery, breakfast sandwiches, quiche, soup; address with ZIP; Christmas Day tea listed",
+  "url": "https://vontrappresort.com/dining.htm"
+ },
+ {
+  "n": "Midway Café",
+  "t": "Stowe, at the mountain",
+  "v": "ok",
+  "set": {},
+  "why": "116 Mansfield Base, 'Open Winter-only', 'Families Welcome', Winter 2026-2027 menu with pizza, sandwiches and hot meals",
+  "url": "https://www.stowe.com/explore-the-resort/during-your-stay/dining/midway-cafe.aspx"
+ },
+ {
+  "n": "The Beanery at Spruce Peak",
+  "t": "Stowe, at the mountain",
+  "v": "fix",
+  "set": {
+   "web": "sprucepeak.com/dine/the-pantry",
+   "w": "Espresso bar with pastries, baked goods and sandwiches in Spruce Peak village",
+   "hours": "Café daily from 6:30am, closing printed as 2pm on one page and 5pm on another; Pantry market 9-9",
+   "note": "Address confirmed on the Lodge at Spruce Peak's own hotel page: 7412 Mountain Rd. Cards only since October 5, 2026"
+  },
+  "why": "The café's own page names pastries, baked goods and cafe sandwiches; better link than the full dining list. Address doubt settled; no season printed",
+  "url": "https://www.sprucepeak.com/dine/the-pantry"
+ },
+ {
+  "n": "The Family Table",
+  "t": "Jeffersonville",
+  "v": "ok",
+  "set": {},
+  "why": "Address with ZIP, Thursday-Monday dinner from 4, pizza from an Italian pizza oven, footer 2026. Resort list says closed October 28 to December 10, 2026: January to October is right; it is open again for the second half of December",
+  "url": "http://www.familytablevt.com/"
+ }
+]
