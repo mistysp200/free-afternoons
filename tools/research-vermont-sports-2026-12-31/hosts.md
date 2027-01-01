@@ -1,0 +1,118 @@
+# Places these programs meet at
+
+Compared with the north, south and site branches. "NOT LISTED" means no place card by that name, so it may be worth one.
+
+- Anderson Field and Waterbury Pool, Waterbury: Waterbury Recreation summer camp
+- ArtisTree Community Arts Center, Pomfret: Artistree youth classes and camps
+- BOR Ice Arena, Barre: Barre Figure Skating Club
+- Barre City Pool, Barre: Barre City Recreation (youth programs)
+- Bennington Recreation Center, Bennington: Bennington Recreation Center (youth programs)
+- Bolton Valley, Bolton: Bolton Valley season-long kids' programs
+- Bombardier Park, Milton: Milton Recreation Department (youth programs)
+- Bonnyvale Environmental Education Center, Brattleboro: Bonnyvale Environmental Education Center day camps and after-school
+- Bromley Mountain, Peru: Bromley Outing Club Junior Instructional Ski Program
+- Burke Mountain, East Burke: Burke Mountain Explorer programs
+- Casey's Hill and Tomasi Meadow, Underhill: Mansfield Nordic Club Bill Koch League
+- Caspian Lake Public Beach, Greensboro: Caspian Lake Swim Program
+- Catamount Arts, St. Johnsbury: Catamount Arts youth classes and EPIC Music
+- Catamount Outdoor Family Center, Williston: Catamount Youth MTB Club; Catamount Trail Association Ski Cubs
+- Cedar Circle Farm, Thetford: Cedar Circle Farm homeschool classes and camps
+- Chaffee Art Center, Rutland: Chaffee Art Center kids' classes
+- Chandler Center for the Arts, Randolph: Chandler youth music and theater
+- Cochran's Ski Area, Richmond: Cochran's Ski Club; Cochran's Ski Area kids' lessons
+- Collins Perley Sports and Fitness Center, St. Albans: St. Albans Skating Association youth hockey
+- Craftsbury Outdoor Center, Craftsbury Common: Craftsbury Outdoor Center Summer Bike Club; Craftsbury Outdoor Center youth ski programs
+- Dana L. Thompson Memorial Park, Manchester: Manchester Parks and Recreation (youth programs); Manchester Tritons Swim Team; Manchester Youth Soccer League
+- ECHO, Leahy Center for Lake Champlain, Burlington: ECHO vacation and summer camps
+- Edgar May Health and Recreation Center, Springfield: Edgar May Center swim lessons, swim team and kids' camps
+- Fairbanks Museum & Planetarium, St. Johnsbury: Fairbanks Museum homeschool classes and vacation camps
+- Fenton Chester Arena, Lyndonville: Fenton Chester Skating School; Caledonia Girls Hockey Club; Northeast Kingdom Hockey Association
+- Gardner Memorial Park (Newport), Newport: Newport Recreation Department (youth programs)
+- Gordon H. Paquette Ice Arena at Leddy Park, Burlington: Leddy Park skating lessons
+- Green Mountain Audubon Center, Huntington: Green Mountain Audubon Center kids' programs
+- Green Mountain Rock Climbing Center, Rutland: Green Mountain Rock Climbing Center youth teams
+- Hard'ack Pool, St. Albans: St. Albans Recreation swim lessons and Sharks swim team
+- Hard'ack Recreation Area and Aldis Hill, St. Albans: St. Albans Recreation Department (youth programs); St. Albans Nordic youth ski program
+- Herbert I. Johnson Recreation Area, Killington: Killington Sharks Swim Team
+- Jay Peak Resort (Skiing and Riding), Jay: Jay Peak Adaptive Program; Jay Peak Adventurers
+- Kellogg-Hubbard Library, Montpelier: Basement Teen Center; Kellogg-Hubbard Library homeschool meetup and book group
+- Lake Champlain Maritime Museum, Ferrisburgh: Lake Champlain Maritime Museum youth rowing; Lake Champlain Maritime Museum day camps and teen expeditions
+- Lamoille County Nature Center, Morristown: Lamoille County Conservation District forest camps
+- Leddy Park, Burlington: Burlington Parks, Recreation & Waterfront (youth programs)
+- Living Memorial Park, Brattleboro: Brattleboro Swim Team
+- Mad River Glen, Fayston: Mad River Glen seasonal kids' programs
+- Magic Mountain, Londonderry: Magic Mountain youth seasonal programs
+- Memorial Sports Center, Middlebury: Middlebury Amateur Hockey Association
+- Memphremagog Trails, Newport: Memphremagog Trails Bill Koch League
+- Merck Forest & Farmland Center, Rupert: Merck Forest & Farmland Center summer day camps
+- Montshire Museum of Science, Norwich: Montshire Museum of Science homeschool courses
+- Mount Snow, Dover: Adaptive Sports at Mount Snow
+- Myers Memorial Pool, Winooski: Winooski Recreation and Parks (youth programs); Winooski Waves Swim Team
+- NOT LISTED: BCA Studios, Burlington: BCA Studios youth classes and camps (Burlington City Arts)
+- NOT LISTED: Bennington Theater, Bennington: Bennington Theater summer camp
+- NOT LISTED: Brattleboro Music Center, Brattleboro: Brattleboro Music Center youth classes and ensembles
+- NOT LISTED: Calahan Park, Burlington: Greater Burlington Girls Soccer League
+- NOT LISTED: Cambridge Community Center, Cambridge: Little Dragons at the Cambridge Community Center
+- NOT LISTED: Capital City Grange, Berlin: Green Mountain Youth Symphony
+- NOT LISTED: Central Vermont Memorial Civic Center, Montpelier: Capital Soccer Club clinics and camps
+- NOT LISTED: Curtis Pond, Calais: Calais swim lessons at Curtis Pond
+- NOT LISTED: Elley-Long Music Center, Colchester: Vermont Youth Orchestra Association
+- NOT LISTED: Greater Burlington YMCA, Burlington: Greater Burlington YMCA (youth programs); Dynamo Swim Team, Greater Burlington YMCA
+- NOT LISTED: Green Mountain Community Fitness, Berlin: Green Mountain Community Fitness swim lessons
+- NOT LISTED: Island Arts Center, North Hero: Island Arts youth camps
+- NOT LISTED: Lost Nation Theater, Montpelier: Lost Nation Theater youth camps and classes
+- NOT LISTED: Mad River Park, Waitsfield: Mad River Valley Soccer Association; Highlander Lacrosse
+- NOT LISTED: Milton Grange, Milton: Special Olympics Vermont Young Athletes
+- NOT LISTED: Montpelier Recreation Field, Montpelier: Vermont Mountaineers youth baseball camps
+- NOT LISTED: Norwich University Goodyear Pool, Northfield: Central Vermont Swim Club
+- NOT LISTED: Riley Rink at Hunter Park, Manchester: Vermont Fusion Soccer Club; Northshire Youth Field Hockey at Riley Rink; Northshire Skating Academy at Riley Rink; Northshire Youth Hockey
+- NOT LISTED: River Arts, Morristown: River Arts youth classes
+- NOT LISTED: Sage Mountain Botanical Sanctuary, Orange: Sage Mountain after-school program and summer camp
+- NOT LISTED: Sleepy Hollow Inn, Ski and Bike Center, Huntington: Sleepy Hollow Bill Koch ski program
+- NOT LISTED: Spartan Arena, Rutland Town: Rutland Amateur Hockey Association Jr. Spartans
+- NOT LISTED: Studio Place Arts, Barre: Studio Place Arts Art's First Sessions
+- NOT LISTED: Sunrise Gymnastics, Berlin: Sunrise Gymnastics
+- NOT LISTED: The Hub: Bradford Teen Center, Bradford: The Hub: Bradford Teen Center
+- NOT LISTED: Upper Valley Aquatic Center, Hartford: Upper Valley Aquatic Center swim lessons, swim team and Splash Camp
+- NOT LISTED: Very Merry Theatre, Burlington: Very Merry Theatre youth programs
+- NOT LISTED: Woodstock Recreation Center, Woodstock: Woodstock Recreation Center (youth programs)
+- New England Center for Circus Arts, Brattleboro: New England Center for Circus Arts youth classes and camps
+- North Branch Nature Center, Montpelier: North Branch Nature Center homeschool program (ECO)
+- NorthWoods Stewardship Center Trails, East Charleston: NorthWoods Stewardship Center kids' camps
+- Northern Stage, Hartford: Northern Stage youth theater classes and camps
+- Old Stone House Museum & Historic Village, Brownington: Old Stone House Museum homeschool workshops and day camp
+- Ole's Cross Country Center, Warren: Ole's free skiing for local kids
+- Pentangle Arts at Woodstock Town Hall Theatre, Woodstock: Pentangle Arts after-school performing arts
+- Petra Cliffs, Burlington: Petra Cliffs kids' climbing programs
+- Pico Mountain, Killington: Vermont Adaptive Ski and Sports
+- Powers Park & Pool, Lyndonville: Powers Park swim and tennis lessons
+- Prospect Mountain Nordic Center, Woodford: Prospect Mountain Bill Koch Youth Ski League
+- Rock Point, Burlington: Crow's Path nature camps and Field School
+- Rutland Recreation Community Center, Rutland: Rutland Recreation and Parks Department (youth programs)
+- Sam Fishman Pool, Vergennes: Vergennes Swim Team
+- Sand Hill Park and Pool, Essex: Town of Essex Swim Team (TEST)
+- Saskadena Six, Pomfret: Saskadena Six kids' programs
+- Shelburne Farms, Shelburne: Shelburne Farms summer camps and youth programs
+- Shelburne Museum, Shelburne: Shelburne Museum summer camps
+- Slate Valley Trails, Fairgrounds Trailhead, Poultney: Slate Valley Trails youth mountain biking
+- Smugglers' Notch Resort, Jeffersonville: Smugglers' Notch Mini Mites and Mitey Mites
+- South Hero Recreation Park, South Hero: South Hero Recreation Commission (youth programs)
+- Southern Vermont Arts Center, Manchester: Southern Vermont Arts Center youth classes and camps
+- Stowe Arena, Stowe: Stowe Youth Hockey
+- Sugarbush Resort, Warren: Sugarbush seasonal kids' programs
+- The Current, Stowe: The Current youth classes and camps
+- The Nature Museum, Grafton: The Nature Museum camps and preschool mornings
+- The Swimming Hole, Stowe: The Swimming Hole swim lessons and Stowe Swimmers
+- Town Hall Theater, Middlebury: Town Hall Theater youth classes
+- Union Arena, Woodstock: Woodstock Youth Hockey; Union Arena Skating Club
+- VINS Nature Center, Hartford: VINS Nature Camp
+- Vail Field and Ice Rink, Woodstock: Woodstock Area Youth Baseball
+- Vermont History Museum, Montpelier: History for Homeschoolers at the Vermont History Museum
+- Vernon Recreation Area and Pool, Vernon: Vernon Recreation Department (youth programs)
+- Veterans Memorial Park, South Burlington: Far Post Soccer Club (Juniors and U8); South Burlington Boys Youth Lacrosse
+- Viking Nordic Center, Londonderry: West River Sports Nordic skiing
+- Village Community Park, Williston: Williston Soccer Club
+- Willow Park, Bennington, Bennington: Southshire Youth Soccer; Catamount BMX
+- Withington Skating Facility, Brattleboro: Brattleboro Skating FUNdamentals
+- Woodstock Nordic Center, Woodstock: Woodstock Ski Runners kids' programs
+- von Trapp Family Lodge Outdoor Center and Trails, Stowe: Stowe Nordic youth winter ski program
