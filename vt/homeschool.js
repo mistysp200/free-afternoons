@@ -50,7 +50,7 @@ window.HSR = {
     ["Through the year", "The equivalent of at least 175 days of instruction in the required subjects. See [The law, section 3](#law:3).", ["B"]],
     ["Fall, high school", "Planning on an AP exam? Contact schools as early in the school year as you can. They order exams in mid-November.", ["AP"]],
     ["End of the school year", "Assess your child's progress in one of the [five ways the law allows](#law:4), and keep the record at home.", ["B", "FAQP"]],
-    ["Before each new year", "Send the shorter annual notice at least 10 business days before the date you plan to start again.", ["B", "ANN"]],
+    ["Before each new year", "Send the shorter annual notice at least 10 business days before the date you plan to start again. For 2027 to 2028 the Agency opens enrollment on March 1, 2027, and it takes notices for 2026 to 2027 through March 31.", ["B", "ANN", "HS"]],
     ["If you stop", "Tell the Agency in writing within 10 business days after your child leaves home study.", ["B"]]
   ] },
   tabs: [["start", "Start here"], ["law", "The law"], ["advice", "Advice"], ["groups", "Groups"], ["resources", "Resources"]],
@@ -61,7 +61,7 @@ window.HSR = {
     ["Is homeschooling legal in Vermont?", "Yes. A home study program is one of the ways the attendance law lets you meet the school requirement. The rules are in [16 V.S.A. § 166b](https://legislature.vermont.gov/statutes/section/16/003/00166b).", ["C", "B"]],
     ["Which kids does the law cover?", "Children between 6 and 16. The attendance law makes an exception for a child who has finished 10th grade, and a few others.", ["C"]],
     ["How do I start?", "Send the Agency of Education a notice of intent, on its form, at least 10 business days before you begin. There's a PDF form, and the Agency says there's an online version on its [home study page](https://education.vermont.gov/home-study). Each child needs a separate notice. What goes in it is in [The law, section 2](#law:2).", ["B", "NOI", "https://education.vermont.gov/document/home-study-enrollment-notice-intent"]],
-    ["My child is in school now. When can they leave?", "Send the notice first and keep them in school until home study begins. The attendance law still applies until then. The Agency's written acknowledgment is your proof of enrollment, so it's worth having in hand before the last day.", ["B", "C"]],
+    ["My child is in school now. When can they leave?", "Send the notice first and keep them in school until the Agency confirms they're enrolled. The attendance law still applies until then. The Agency says that can take up to 10 business days, and that it lets you know by email and then sends an official letter.", ["B", "C", "HS"]],
     ["Do I have to do it again every year?", "Yes. After the first notice there's a shorter annual notice, due at least 10 business days before you plan to start the new year.", ["B", "ANN"]],
     "Teaching and records",
     ["What do I have to teach?", "Under 13: reading, writing and numbers, citizenship, history and government, physical education and health, literature, science and fine arts. At 13 and up, physical education, health and fine arts drop off the required list. [The law, section 3](#law:3) links each one to places around Vermont.", ["B", "MCS"]],
@@ -89,7 +89,7 @@ window.HSR = {
     { h: "Telling the state", p: ["Notices go to the Agency of Education, not your school district. The Agency tells superintendents each week which students have enrolled."], ul: [
         "**First notice:** at least 10 business days before home study begins, on the Agency's form. It asks for your child's name, age and date of birth, and the contact details and town of residence of every parent or guardian with the legal right to make education decisions.",
         "**What you attest to:** the equivalent of at least 175 days of instruction in the required subjects, an assessment at the end of each school year with the record kept, and, if your child has a documented disability, adaptations to support them in home study.",
-        "**New to Vermont's system:** if your child has never been in a Vermont public school or home study program, include independent professional evidence on whether they have a documented disability and how it may affect their progress. The Agency has a form for it.",
+        "**New to Vermont's system:** if your child has never been in a Vermont public school or home study program, include independent professional evidence on whether they have a documented disability and how it may affect their progress. The Agency has a form for it. If your child has been in a Vermont public school, the Agency asks for a copy of a report card from there instead.",
         "**Signatures:** every parent or guardian with legal custody and the right to make education decisions signs. A parent who has sole authority can attest to that instead.",
         "**What comes back:** a written acknowledgment within 10 business days of a complete notice. The law says it's enough to show your child is enrolled.",
         "**Every year after:** a shorter annual notice, at least 10 business days before you plan to start."], s: ["B", "NOI", "ANN", "FAQP"] },
@@ -116,12 +116,12 @@ window.HSR = {
         "**Early College:** a full year of college in place of 12th grade, tuition free, for students a participating college accepts. Home study students take part.",
         "**Career and technical centers:** home study students can attend, with public funding for the part of the day they're at the center. Students apply to the center and have to be accepted.",
         "**After 16:** the attendance law no longer requires school, but public school classes and dual enrollment are for students enrolled in home study. Keep sending the annual notice if your teen wants either one."], s: ["HS", "DE", "CH23", "DER", "CH37", "C", "R44"] },
-    { h: "Stopping, or going back to school", p: ["When your child leaves home study, tell the Agency in writing within 10 business days. The Agency says an email to the [home study office](#advice) is the easiest way.", "At a public school, grade level and credits are the school's decision. The principal may ask to see what you covered and your year-end assessments."], s: ["B", "FAQP"] },
+    { h: "Stopping, or going back to school", p: ["When your child leaves home study, tell the Agency in writing. The law gives you 10 business days afterward, but the Agency asks to hear 10 days before. It says an email to the [home study office](#advice) is the easiest way.", "At a public school, grade level and credits are the school's decision. The principal may ask to see what you covered and your year-end assessments."], s: ["B", "FAQP"] },
     { h: "What has changed, and what may", ul: [
         "**July 1, 2023:** home study moved to a notice. Families stopped sending in a course outline and year-end results. Advice written before then, including some older state pages and forms, describes the old rules.",
         "**July 1, 2026:** [Act 122](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT122/ACT122%20As%20Enacted.pdf) rewrote the rules on school absences and truancy. Home study is still one of the ways to meet the attendance law, and the home study section wasn't changed.",
         "**Next:** Act 122 told the Agency of Education to send lawmakers its recommendations for updating home study law by December 1, 2026. Any change would take a new law, so check the statute before each new year.",
-        "**Religious waiver:** if a program can't meet a specific requirement because of a deep religious conviction shared by an organized group, the Secretary of Education may waive it after the notice is filed."], s: ["B", "FAQP", "ACT", "ACTS"] }
+        "**Religious waiver:** if a program can't meet a specific requirement because of a deep religious conviction shared by an organized group, the Secretary of Education may waive it after the notice is filed, if the purposes of the law will still be substantially met."], s: ["B", "FAQP", "ACT", "ACTS"] }
   ],
   lawLinks: [
     ["16 V.S.A. § 166b: Home study program", "B"],

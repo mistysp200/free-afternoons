@@ -1,24 +1,44 @@
-# Vermont site: hand-off (UNFINISHED, paused Dec 31, 2026, 5:31 PM ET)
+# Vermont site: hand-off
 
-Branch: research/vermont-site-dec-31. Nothing here is live. Do not merge yet.
+Finished January 1, 2027, on `main` at `ad421226`. Branch `research/vermont-site-dec-31`. Nothing here is live, no database was touched, and Vermont stays hidden until Ryan says yes.
 
-## Done
-- vt/ builds with `node tools/build-vt.js`: 255 towns, colors, icons, invite, privacy, terms, homeschool, help (43 entries), 16 reading stories.
-- It holds 5 places (the Vermont ones the New Hampshire site already lists) and no events or food yet.
-- Hidden: `HIDDEN = ["vt"]` in tools/build-lib.js is the one switch. While "vt" is there: noindex, not in the sitemap, not in any region menu. check.js fails if a public page links to it.
-- `node tools/check.js` said All clear on this branch (Dec 31).
-- Maine, New Hampshire, North Jersey and Alberta index.html are byte for byte the same as main f7f14373e.
-- Live files that do change: sw.js, nh/sw.js, nnj/sw.js, reddeer/sw.js, signed-in.html, 404.html (each only learns the /vt/ address).
+**The Vermont page works.** It has 255 towns, 478 places (the 473 southern ones are already added here), 16 stories with 14 photos, a homeschool page, 43 free-help entries, privacy, terms and invite pages. `node tools/check.js` says All clear.
 
-## Not done
-1. Banner: vt/hero.*, vt/preview.jpg and vt/invite/card.jpg are New Hampshire's pictures as STAND-INS. Must be replaced. Needs 6 to 10 open-license candidates, a contact sheet, banners.json, use-banner.js, and vt/hero.json (y, by, credit).
-2. Reading photos: reading/images.json is a first list, pictures not yet looked at. No vt/read/ folder.
-3. Second fact check of reading stories 1, 3, 5, 7, 8, 10, 11, 12 (index from 0), of the holidays in 1 V.S.A. 371, and of the open points in homeschool/NOTES.md. If factcheck/ is here, it is partial.
-4. Settings: region-check.json names.vt, holiday-tests.js, local-pins/regions.js, event-feeds.json, town-rec.json.
-5. Database SQL for region "vt": not written. It goes in the private project files, never on this public branch. Not run.
-6. Place, event, food and sports files from the other Vermont branches; then build-drive.js, build-near.js.
-7. Phone and desktop pictures of the page. The page has not been looked at in a browser yet.
+## The one switch
+`const HIDDEN = ["vt"];` in `tools/build-lib.js`. While "vt" is in it, every Vermont page is noindex, out of the sitemap and linked from nowhere, and `check.js` fails if a public page links to it. To launch: make it `[]`, run `node tools/check.js`, look at the pages, publish. Once the branch is merged the pages can be opened by anyone who types the address, even while hidden.
 
-## Other notes
-- H.930 became Act 122 of 2026; it did not change 16 V.S.A. 166b. Details in homeschool/NOTES.md.
-- Town list is made by make-towns.py from census/.
+## What changes on the live sites
+The four main pages are byte for byte the same as `main`. Six files each gain the `/vt/` address and nothing else: `sw.js`, `nh/sw.js`, `nnj/sw.js`, `reddeer/sw.js`, `signed-in.html`, `404.html`. Region menus change only at launch.
+
+## Steps for a PC session
+1. Read `CLAUDE.md`, `git pull`, `git status`, no other session in the folder, `node tools/agenda-backup.js`. Change `AGENDA.md` only by adding at the end or replacing exact text.
+2. `git fetch origin research/vermont-site-dec-31`, then `git merge origin/research/vermont-site-dec-31`. If `tools/place-order.json` or `tools/place-slugs.json` conflict, keep main's copy; `check.js` rebuilds them.
+3. Banner: if Ryan picks another number, `node tools/research-vermont-site-2026-12-31/use-banner.js <number>`. For the sharpest picture download the original ("file" in `banners.json`) and give its path second. Then `node tools/build-invite.js --images`, and put the other four `invite/card.jpg` files back with `git checkout`.
+4. Southern places are in: skip steps 2 and 3 of the southern hand-off and the restroom and why-go parts of step 4. Still to run from it: `parking-hint.js --write`, `recheck.js add`.
+5. Add the other Vermont batches when their own hand-offs say they're ready: northern places, sports, food, events. `town-rec-vt.json` goes in `tools/town-rec.json` as `vt`.
+6. `node tools/build-drive.js vt` (drive times and nearby minutes; the cloud can't reach the road server).
+7. `node tools/check.js`, then publish hidden.
+
+## Before launch
+- Northern Vermont places. Big names still missing are almost all there: ECHO, Shelburne Museum, Ben & Jerry's, Stowe, Smugglers' Notch and more (`node tools/region-check.js vt`).
+- Food, events and sports. Drive times.
+- The database: three files in the private project folder `free-afternoons/vermont-2026-12-31/database` (not here, because this repo is public). Needs Ryan's yes. Compare with `supabase/031_new_hampshire.sql` first. Until it runs, signing in, trips and tips won't work on the Vermont page.
+- Sign-in, the map and weather on the Vermont page: the cloud can't reach those servers, so they weren't tried.
+- Homeschool page: have the lawyer look with the other legal questions. Open points are in `homeschool/NOTES.md` and `factcheck/FINDINGS.md`. The Agency's December 1, 2026 report on home study law isn't posted yet; it could lead to changes in 2027.
+- Free help: recheck entries with end dates (`help/NOTES.md`): no-heat line April 4, Crop Cash and Crisis Fuel April 30, 2027.
+- Search tests for Vermont start by themselves at launch; add typed cases to `search-tests.js` then.
+
+## Calls made
+- Banner in place: Lake Willoughby (1). It is the only one nothing like Maine's and New Hampshire's mountain views. Small campers show at its lower right.
+- `banners.json` notes a doubt or two: photo 2's page says only "Vermont"; photo 8's page names Chittenden Reservoir, not the state.
+- "Barre" and "Barre Town" (also Rutland, St. Albans, Newport) are two towns each, as Vermont has them. Warner's Grant is left out: one address.
+- Story photos that aren't the very thing in the story say so in their description: Davenport's 1837 motor, the Philadelphia gunboat, belugas in Alaska, limestone photographed in Ohio. The turnip story and the maple story have no photo.
+- Holidays follow 1 V.S.A. 371, read January 1: Town Meeting Day, Bennington Battle Day and Indigenous Peoples' Day are added.
+- No story on the Abenaki yet. It deserves its own careful research with Abenaki sources.
+- Story lines still resting on one source are listed in `factcheck/FINDINGS.md`.
+
+## Sites that turned the cloud away
+UPI (human check), nrm.org and vermont211.org (refused the browser). Nothing waits on them.
+
+## Clean-up after the pick
+`banners/` (5.5 MB) can be deleted once Ryan has chosen.
