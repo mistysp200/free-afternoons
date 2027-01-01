@@ -1,5 +1,17 @@
 # held
 
+## arts
+
+# Arts: held and walked (January 1, 2027)
+- Very Merry Theatre | Burlington | https://www.verymerrytheatre.org/programs | winter sessions begin January 3, but ages, dates and prices sit in an embedded page the reader can't open | its program page in a browser
+- Flynn youth classes and camps | Burlington | https://flynnvt.org/Education/Classes | no kids' class or camp listed now, only family workshops | summer camp list, often up in January
+- Green Mountain Chamber Music Festival Suzuki Institute | Colchester | https://gmcmf.org/gmcmf-suzuki-institute | newest dates on the page are 2024 | 2027 dates
+- Summit School | Montpelier | https://www.summit-school.org/classes | one teen band (ages 11 and up), otherwise all ages with no kids' class | a kids' class or 2027 strings week
+- Carving Studio | West Rutland | https://www.carvingstudio.org/ | home page errors for the reader | a youth program page
+- Essex Children's Choir | Essex | https://www.essexchildrenschoir.org/ | site did not answer | a second try
+- Spruce Peak Arts | Stowe | https://sprucepeakarts.org/arts-in-education/ | daytime shows open to homeschoolers (February 9, April 30, May 7, 2027), not a class | for the events job
+- Lyric Theatre | South Burlington | its site's rules turn readers away | owner's choice in a browser
+
 ## central
 
 # Central held (Washington and Orange counties)
@@ -105,6 +117,77 @@
 - Sites that gave "client_error" (may be a bot block, not stated): essextownlittleleague.org, essexchargersfootball.com, camelshumplittleleague.org (two pages opened, the rest didn't), part of mmybl.org, some essexjunction.org pages, the CHMS news page. robots.txt unreachable: essexyouthfootball.com, northernvermontyouthfootball.com.
 - Not read before the hourly fetch limit ran out: Williston's 2026 camp guide (https://willistonvt.myrec.com/forms/6054_camp_guide_2026.pdf) for when camp sign-up opened last January, and Charlotte Recreation's news page. Worth one fetch each: Williston says its camp sign-up season starts in January.
 
+## club
+
+# club: held (January 1, 2027)
+- Open Path Homeschooling | Plainfield | no site found | only a homeschool directory lists it, with a link that goes to an unrelated art center | its own page with class days
+- Four Winds Nature Institute | Chittenden | https://www.fwni.org/ | fourwindsinstitute.org's robots file couldn't be read; its work is in schools | a public kids' program
+- Billings Farm & Museum homeschool programs | Woodstock | https://billingsfarm.org/homeschool-programs | ages 6-13, 9:30 am to 12:30 pm, $20 a child, $15 members, $10 siblings, but no dates or days, and the home page doesn't link to it | 2027 dates. Strong card once dated
+- Kellogg-Hubbard Library Homeschool Book Group | Montpelier | https://kellogghubbard.org/?p=10006360 | ages 12-16, 1 to 2 pm in the Hayes Room, January 13, 2027; part of a series with no pattern shown | the next dates
+- Old Stone House Museum family and homeschool classes | Brownington | https://oldstonehousemuseum.org/cep/ | a winter list ran January to March in 2026 ($12 a class, ages 5-12); this winter's isn't up | the winter 2027 flyer. Its Time Traveler's Day Camp (ages 7-12) was full in 2026, no 2027 dates
+- VINS homeschool page | Hartford | https://vinsweb.org/homeschool-program/ | backpacks and group trips of ten or more, no standing class; VINS camps have a card | a repeating class
+- Vermont Destination Imagination | statewide | https://creativeimagination.org/ | the site carries a planted block of links that have nothing to do with it, so don't link it | a clean site and a 2027 tournament date
+- The Nature Museum camps and preschool group | Grafton | https://www.nature-museum.org/summer-and-vacation-camps | not read yet
+- ROOTS Farm & Forest School sign-up forms on jotform are a Delaware school, not Vermont's ROOTS School
+- Green Mountain Homeschool Robotics | Williston area | no site of its own found, only news | a page that says how to join
+
+## league
+
+# Held (league)
+## Little League and baseball: leagues whose sites gave this reader an error again on January 1 (most sit on bluesombrero). First in line for a browser look, because spring sign-up usually runs January to March
+- Central Vermont Little League | Montpelier | https://www.cvtll.org/ | error | ages, 2027 dates
+- St. Johnsbury Baseball & Softball | St. Johnsbury | https://www.stjbaseballsoftball.com/ | error | same
+- Middlebury Area Little League | Middlebury | https://www.middleburyarealittleleague.com/ | error | same
+- Mt. Abe Little League | Bristol | https://clubs.bluesombrero.com/mtabell | error | same
+- Burlington American Little League | Burlington | http://www.burlingtonamerican.com | error | same
+- Essex Town Little League | Essex | https://www.essextownlittleleague.org/ | error | same
+- St. Albans Baseball | St. Albans | https://www.stabaseball.org/ | no answer | may be the same league as the next one
+- Champlain Little League | St. Albans | https://leagues.bluesombrero.com/champlainlittleleague | baseball and softball for St. Albans and Georgia at Cioffi Park, St. Albans Bay Park and Georgia Beach Park; page opens but the newest date is June 2025, with no ages or sign-up | 2026 or 2027 page; then also Georgia's town rec line
+- Clyde Whittemore Little League | Waterbury | http://clydewhittemore.com | no answer
+- Manchester Youth Baseball | Manchester | http://www.mybvt.org/ | no answer
+## Lacrosse (all ten clubs in the league's own sign-up finder were opened; none had a 2027 form up)
+- Central Vermont Raiders Youth Lacrosse | East Montpelier | https://leagues.teamlinkt.com/centralvermontraiders | 2027 site is an empty template | grades, field, sign-up date
+- Phantoms Youth Lacrosse | St. Albans | https://leagues.teamlinkt.com/phantomsyouthlacrosse | empty template; St. Albans home fields are at Hard'ack | same
+- Shelburne Youth Lacrosse | Shelburne | https://leagues.teamlinkt.com/shelburneyouthlacrosse | empty template, run from the town office | same
+- Mount Mansfield Youth Lacrosse | Jericho | https://app.teamlinkt.com/register/find/mmutest | no form yet; fields at Browns River Middle School | same
+- Stowe, Colchester, Milton, Burlington lacrosse | named as home fields by the league; no club page found. Colchester takes sign-ups through its recreation department.
+## Soccer
+- Vermont United Soccer Academy | Stowe and Waterbury | https://vusa.ottosport.ai/public-programs/spring-program-at-vtusa-2027 | spring March 31 to July 1, 2027, U6 to U19, training twice a week; every player pays a $500 base fee before any scholarship | owner's call: reads as a travel academy, though it takes U6
+- Burlington Tennis Club's BTC Barracudas are under swimming below.
+- On the state soccer association's member list with no readable site: Atletico Middlebury, Barre SC, Brattleboro Storm, Burlington FC, Cambridge SC, Colchester SC, Georgia United SC, Monarch SC (site didn't answer), Northeast FC Wildcats (Derby), Northeast Kingdom SC, Northfield Dynamos, Onion River Youth Soccer, Rivers Edge SC, Soccer Roots (page empty to the reader: https://soccerroots.org), Summit FC, Vermont Patriots (Winooski), Vermont Northern United. Peak Football Academy and Plattsburgh FC left out.
+## Swimming
+- BTC Barracudas | South Burlington | https://btcvt.swimtopia.com/ | summer team at Burlington Tennis Club, 45 Tennis Court; 2026 season ran from June 15 | whether families outside the club can join, ages, price
+- Upper Valley Rapids | Hanover, NH | https://uppervalleyrapids.swimtopia.com/ | ages 6-18, practices at Storrs Pond in New Hampshire, so no card; Norwich and Thetford kids likely swim there. 2027 sign-up not open yet
+- Middlebury Marlins (summer team, town rec) and EdgarMay Stingrays: inside the Middlebury rec and Edgar May Center cards, as far as seen.
+- Special Olympics, adaptive swimming: see cards.
+## Bikes
+- Little Bellas, Williston | https://littlebellas.configio.com/search?cid=2483 | three Vermont 2027 listings exist by name (weekly for ages 7-13, half-day camps for ages 8-10, full-day camp for ages 11-13) but the site shows the reader only its first page, without them. Other states' weekly programs open January 13 or February 10 at 9am and cost $192 to $258 | a browser with State set to Vermont, BEFORE JANUARY 13
+- Woodstock Area Mountain Bike Association kids' rides | Woodstock | May to September in its 2025 report, no age or day | its own page
+- Craftsbury Cycling Development | Craftsbury | https://www.craftsbury.com/craftsbury-cycling-development | grades 5-12, late June to late August, $150 | add to the Craftsbury bike card (nek), not a card of its own
+## Other sports
+- Northern Vermont Wrestling Club | Essex Junction | http://www.vtwrestling.org | grades 7-12, spring and fall sessions at $100, aid on request; no address or dates, and its two notes on a grades 3-6 group disagree | location page
+- Franklin County Nomadic Yetis Wrestling | St. Albans | http://www.yetiwrestling.org | no answer
+- Essex Youth Wrestling (Facebook only), No Limits Wrestling (Middlebury), Kingdom Ridge Wrestling (Morgan), Castleton RTC | on USA Wrestling's Vermont list, no sites
+- Vibe Volleyball Club | South Burlington | https://www.vibevolleyballclub.com/ | its 2027 in-house team has no tryout but is for ages 15 and up with high school team experience; the rest are travel teams | a clinic for younger kids
+- Fusion Volleyball Club | tryout teams only, left out
+- 802 Rugby | South Burlington | https://www.sbvt.gov/news_detail_T7_R335.php | coed flag rugby for grades 4-7, no year, price or place | its own page
+- Golf Garage junior program | Burlington | https://clients.uschedule.com/golfgarage/booking/event/eventdates/62613 | ages 12 and under and 13 and up, $300 a month June to September 2026 | for-profit and pricey; owner's call
+- First Tee: no Vermont program found in one search. Youth on Course in Vermont is a $60 yearly card for $5 rounds (https://youthoncourse.org), not a class, so no card; could be a discounts line.
+- Vermont Elite Track and Field | Burlington | https://vtelitetrack.squarespace.com/winter-2026 | high school and a few middle school athletes, capped, apply by email | left out under the no-elite rule
+- Vermont Recreation and Parks Association State Track Meet | St. Johnsbury | https://vrpa.wildapricot.org/State-Track-Meet | ages 7-15, was July 18, 2026 | an EVENT for the events job, once 2027 is dated
+- Green Mountain Rowing | Milton | youth page has no grades, dates or price | a current page
+- Brattleboro Outing Club rowing | juniors start at 16, so no card of its own
+- Ultimate: the Vermont Youth Ultimate League is school teams; the state group's site gave an error.
+- High Horses | Sharon | https://www.highhorses.org | no answer | ages, session dates, prices. Likely a strong card
+- Northeast Disabled Athletics Association | Burlington | https://disabledathletics.org/ | sled hockey, sailing, power soccer; no ages, times or places | its programs page
+- Partners in Adventure | Essex area | https://www.partnersinadventure.org/ | camps for young people with and without disabilities; summer page still shows 2022 | a 2027 camp page
+- Healthy Kids Running Series: Bennington is the only Vermont site found, and it has a card (south).
+## Lists walked
+Vermont Soccer Association club list (42 names), Northern Vermont Youth Lacrosse sign-up finder (10) and field list (about 20 towns), Northern Vermont Youth Football team list (17), USA Wrestling's Vermont clubs (6), three regional pages of an adaptive sports list (about 30), Vermont Youth Cycling's 2024-2026 races, CVU's volleyball club list (3). New England Swimming's Vermont list is closed to automated readers.
+## For others
+- snow: Bart Adaptive Sports Center, Bromley and Stratton, https://www.bartadaptive.org/winter-program.html ; Mount Snow Adaptive, https://adaptiveatsnow.org/ ; Smugglers' Notch adaptive, https://www.smuggs.com/lessons/adaptive-programs/ ; Green Mountain Adaptive Sports ski and Nordic programs, https://greenmtnadaptive.org/
+- events: Girls on the Run 5Ks, June 5, 2027 in Essex Junction and June 6 in Manchester, open to community runners, sign-up from March 29, https://www.gotrvt.org/5K-Essex
+
 ## nek
 
 # NEK held (Orleans, Essex, Caledonia)
@@ -171,6 +254,31 @@ For others
 - league: Vermont United Soccer Academy, https://vusa.demosphere-secure.com/ ; Central Vermont Swim Club practices at the Johnson SHAPE pool
 - club: Spectrum mentoring, St. Albans, https://www.spectrumvt.org/what-we-do/mentoring/
 - owner to decide (shooting): Lamoille Valley Fish & Game Club, Alburgh Rod and Gun Club and the Franklin County sportsman's club weren't opened
+
+## snow
+
+# snow held (kids' winter programs, statewide), January 1, 2027
+- Frost Mountain Nordic | Ripton | https://www.frostmountainnordic.org/programs | newest season on the page is 2023-24 | a 2026-27 page or Rikert's own program list
+- Chittenden Nordic Bill Koch League | Chittenden | https://www.skireg.com/chittenden-nordic-bkl-registration | registration page runs January 9 to March 13, 2027, but ages, days and price load by script | the same page in a browser
+- Onion River Nordic Bill Koch League | Montpelier | https://onionrivernordic.org/bill-koch-league/ | page dated 2021-22, sign-up through Montpelier Recreation | the city's winter 2027 list
+- Mad River Valley Bill Koch League | Waitsfield | https://www.mrvrd.org/bill-koch-league | names four places, gives no ages, days or price | a current sign-up page
+- Marlboro Nordic Ski Club | Marlboro | https://marlboronordicskiclub.org/ | says youth programs, no details; its .com address could not be read | a youth page
+- Middlebury Snowbowl kids' season programs and Wednesday HOMESCHOOLERS group (ages 7 to 16) | Hancock | https://www.middleburysnowbowl.com/?p=31 | newest dates on the page read are winter 2025 | the 2027 Snow School page or a call to 802-443-7669
+- Smugglers' Notch multi-week programs (Mini Mites, Mitey Mites, Freeriders; Tiny Mites for Vermont kids 3 to 4) | Cambridge | https://www.smuggs.com/?p=127 | no days, ages or 2027 dates on the pages read | the program pages
+- Stowe Mountain Resort Stowe Busters | Stowe | https://www.stowe.com/plan-your-trip/ski-and-ride-lessons/seasonal-early-registration.aspx | ages 5 to 16, no dates or price | the program page
+- Killington and Pico seasonal programs | Killington | https://killington.helpjuice.com/kl-season-pass/2425-seasonal-lesson-programs | newest page found is 2024-25 | a 2026-27 page
+- Quechee Ski and Sports School | Hartford | https://quecheeskiandsportsschool.squarespace.com | 2025-26 dates, members first, no season group | a 2027 kids' program open to everyone
+- Burlington Amateur Hockey Association | Burlington | http://www.bahabobcats.com | copy read is from 2022-23; the club ran a free try-hockey day in September 2025 | a 2026-27 page
+- Brattleboro Hockey Association and Little Bruins | Brattleboro | https://www.brattleborohockey.org/ | copy read is from 2021-22 | a 2026-27 page
+- Essex Youth Hockey Association | Essex | https://essexyouthhockey.sportngin.com/ | copy read is from 2017-18 | a 2026-27 page
+- Barre Youth Sports Association and Central Vermont hockey (Black Bears) | Barre | https://barreyouthsports.sportngin.com/ , https://www.cvhockey.org/ | newest season named is 2022-23 | a 2026-27 page
+- Northeast Slopes | Corinth | https://www.northeastslopes.org | $10 day tickets for kids, no lessons or kids' program: a place, not a program
+- Ascutney Outdoors | West Windsor | https://www.ascutneyoutdoors.org/skiing/ | says it offers no lessons or rentals; a news story describes a volunteer learn-to-ski program | the group's own page on it
+- Catamount SnowSchool | Williston | https://catamountoutdoor.org/camps/snow-school/ | booked by groups at $225 and up, not by a family; useful to a homeschool co-op
+- Bolton Valley after-school and home-school program | Bolton | https://www.boltonvalley.com/winter/lessons-teams-guiding/after-school-home-school-programs/ | the address says home-school but the page only speaks to schools; three four-week runs, December to March | a homeschool rate or sign-up
+- Brattleboro Outing Club | Brattleboro | https://brattleborooutingclub.org/winter-programs-events/ | no kids' programs listed
+- Central Vermont Pioneers sled hockey | Northfield | news stories only | an official page with ages
+- Lyndon Outing Club | Lyndon | https://skilyndon.com | page comes back empty
 
 ## south
 

@@ -1,5 +1,10 @@
 # refusals
 
+## arts
+
+- www.lyrictheatrevt.org | 2027-01-01 | robots rules disallow
+- www.burlingtoncityarts.org/kids | 2027-01-01 | no such page (not a refusal; the rest of the site opens)
+
 ## central
 
 montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your browser" (CivicPlus browser check) | city rec page /1180/Recreation
@@ -18,9 +23,16 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 - vtshelburneweb.myvscloud.com | 2027-01-01 | robots_disallowed
 - vermontgymnastics.com | 2027-01-01 | robots_disallowed
 
+## club
+
+# club: refusals
+- No site has refused (no 403, bot check or robots rule) so far.
+- Errors only: earthwalkvermont.org (client error; the group's new site is earthwalktogethervt.org), fourwindsinstitute.org and girlscoutsgwm.org without www (robots file couldn't be read).
+
 ## league
 
 - gomotionapp.com | 2026-12-31 | robots_disallowed (New England Swimming club list, https://www.gomotionapp.com/team/lscnes/page/clubsteams1/vermont-based-teams). Left the whole host alone, so Kingdom Gymnastics and Central Vermont Swim Club stay held.
+- pinwheel.us | 2027-01-01 | robots_disallowed (Girls on the Run Vermont sign-up form)
 
 ## nek
 
@@ -38,6 +50,11 @@ frontporchforum.com/d/ | 2027-01-01 | robots_disallowed on directory pages (cale
 cambridge.vermont.gov | 2027-01-01 | robots_disallowed (recreation board page)
 northherovt.com | 2027-01-01 | robots_disallowed (activities page)
 - Not refusals, errors only: lyradancecompany.com, theroxydancestudio.com, vtmartialarts.com, cambridgemartialartsvt.com, balletwolcott.com, methodjiujitsuvt.com, morrisvillebasketballassociation.com, cambridgeyouthsoccer.net, stabaseball.org, northernvermontyouthfootball.com team tab, ywcavt.org/camp-hochelaga (robots file could not be reached); leagues.bluesombrero.com/northwestlittleleaguevt, 2026-islands-recreation-soccer.cheddarup.com, townofjohnson.com/recreation, morristownvt.myrec.com (client errors)
+
+## snow
+
+- csbhockey.sportngin.com | 2027-01-01 | robots_disallowed (Chittenden South Burlington hockey)
+- stoweyouthhockey.com | 2027-01-01 | robots_disallowed (Stowe Youth Hockey, card is in northwest-places.json)
 
 ## south
 

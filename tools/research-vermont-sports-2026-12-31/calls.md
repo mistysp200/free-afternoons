@@ -1,5 +1,14 @@
 # calls
 
+## arts
+
+- Studio Place Arts, Middlebury Studio School and The Current print dates with no year; weekdays match 2027.
+- Chandler chorale prints January 20, 2026 as its first rehearsal; read as 2027 because the weekday and the May 2, 2027 concert fit.
+- Young Writers Project is online, with an office in Burlington; it may not suit a map pin.
+- Vermont Folklife runs around the state; map data shows offices in Middlebury and Burlington.
+- Montpelier has two dance studios carded, the limit.
+- Vermont Ballet Theater School is at 21 Carmichael Street, which is in Essex town, not Essex Junction city.
+
 ## central
 
 - Rivendell Recreation Association: page lives on the school district's sites but calls itself an association open to everyone. Carded as the towns' youth sports body; drop if it counts as school-run.
@@ -36,6 +45,27 @@
 - Essex swim team price and dates look like 2025's.
 - The Conestoga Valley lacrosse page, which comes up in Vermont searches, is in Pennsylvania.
 
+## club
+
+# club: edge cases
+- Green Mountain Conservation Camp (state Fish & Wildlife, overnight, ages 12-14): teaches hunter education with live .22 rifles, 20 gauge shotguns and bows. Said plainly on the card. Owner to decide whether it stays. Its 2027 dates aren't up.
+- Vermont 4-H: about a dozen of its clubs are shooting clubs (Caledonia Sharp Shooters, Pownal Valley Sharpshooters, Oxbow Mountain and others). None named on a card.
+- Vermont Wilderness School runs a teen hunting camp in Putney (ages 13-17) beside its nature programs; not mentioned on the card.
+- Weekday programs in school hours that don't use the word homeschool on their page, but carry the homeschool line: Crow's Path Field School, EarthWalk forest school, Vermont Wilderness School.
+- Aloha Foundation camps cost $6,000 to $14,475. Kept because it's a nonprofit with aid; easy to drop.
+- Girl Scouts and Scouting are one card each for the whole state, pinned at a camp and at the council office.
+
+## league
+
+# Calls (league)
+- Two league-wide cards (northern lacrosse, northern football) have no field of their own; kept because they're the only way in for towns whose clubs have no page. Fine to turn into town rec lines instead.
+- Girls on the Run and Special Olympics are statewide; pinned at their offices.
+- Vermont Youth Cycling has no base; Woodstock is a stand-in, one of its race sites.
+- Stowe Mountain Bike Academy is the second bike program in Stowe beside Mud City Adventures. Prices are from fall 2025, said so on the card.
+- Special Olympics Vermont has two cards: a dated free session for ages 2-7 in Milton, and the local teams from age 8.
+- Montpelier Marlins moved from held (central) to a card: its site now shows summer 2026.
+- Stowe and Fairfax-Fletcher soccer cards dropped here; the northwest file has both.
+
 ## nek
 
 # NEK calls
@@ -67,6 +97,17 @@
 - St. Albans homeschool line: Sports Spectacular is for ages 3 and a half to 5 not yet in school or homeschooled.
 - Town rec lines on thin evidence: Cambridge (community center booking), Johnson (site last dated 2023), Montgomery (board minutes of December 7, 2026), Grand Isle and Fairfield (committee pages that name no sport).
 - Northwest Little League: 2026 dates only, from Swanton Rec's page; 2027 sign-up probably opened January 1.
+
+## snow
+
+- Ford Sayre (Norwich and Hanover kids) is already a live New Hampshire card, so no Vermont card.
+- Ski hills' season-long programs: kept to one card a hill, and only where 2026-27 dates and prices were readable. Sugarbush and Magic cost about $1,900 to $3,300 a winter; owner may want to drop them.
+- Bromley Outing Club's low-cost program works through participating schools; whether a homeschooler can join isn't said.
+- Woodstock Ski Runners' Friday learn to ski is only for one school district's pupils, so it is a heads-up on the card, not a listing.
+- Ole's free skiing for local kids is a standing free benefit, not a class.
+- Northshire Youth Hockey and Burke Explorer use 2025-26 prices, labeled as such.
+- Woodstock Youth Hockey: the Windsor helper's card stands.
+- "Mansfield Ski Club" in search results is in Ontario and "Snowbowl Snowburners" is in Arizona: not ours.
 
 ## south
 
