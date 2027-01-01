@@ -1,3 +1,5 @@
+# UPDATE January 1, 2027, 3:10 AM: first pass finished, 476 places (the counts and steps below are the December 31 ones). Second reading is under way.
+
 # Southern Vermont family places: saved partway, December 31, 2026
 
 **Not ready to add.** 286 places, each read once against its official page. None has had its second reading. Nothing is live, and `main` was not touched (built on `f7f14373e`).

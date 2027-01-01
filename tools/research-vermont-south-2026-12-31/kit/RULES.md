@@ -42,3 +42,9 @@ For people who live here: warm, plain, specific, American spelling. Your own wor
 - /home/claude/w/out/<KEY>-held.json: [{"n","t","why","url"}] everything looked at and left out, and what would settle it. Names you never got to: why "not opened".
 - /home/claude/w/out/<KEY>-notes.md: official lists read (url, how many names); hosts that refused (host, what it answered); judgment calls; anything on the New Hampshire site that looks wrong; strong places that belong to another helper; and a section "## Event calendars": every events calendar you pass, one line each: `place | url | kind (LibCal, Google Calendar, WordPress/The Events Calendar, MyRec, Squarespace, plain page...) | opened by WebFetch: yes/no`. Events are the next job, so this list matters.
 Save after every 3 or 4 records, so nothing is lost if you are cut off (write with small node or python scripts, valid JSON). Final message, 8 lines at most: places by county, weakest picks, refusals, what is left unwalked.
+
+## Added January 1, 2027
+- Put "checked":"2027-01-01". Sports leagues, classes, camps, clubs and food are other jobs: skip them.
+- 286 places are already written in /home/claude/w/out (names: `node have.js "word"`). Check before each record.
+- The shared fetch limit often runs out early in each hour. Spend fetches on pages that cover many places (a town's parks page, a land trust's property list, a trail guide PDF). When told the limit is reached, run `sleep 540` in Bash (timeout 600000) and try again, as often as needed; write records in the meantime.
+- Put any name you read about a living person out of the files, and no phone numbers unless it is the only way to check that day's conditions.
