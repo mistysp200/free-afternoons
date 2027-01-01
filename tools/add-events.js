@@ -23,6 +23,6 @@ for(const f of J)for(const e of JSON.parse(fs.readFileSync(f,'utf8'))){
 }
 if(process.env.DRY){console.log('would add',add.length);console.log(bad.join('\n'));process.exit(0)}
 if(!add.length){console.log('added 0');if(bad.length)console.log('skipped:\n'+bad.join('\n'));process.exit(0)} /* nothing new: leave the file alone */
-src=src.replace(/(\[)?\n\];\s*$/,(m,open)=>(open?'[\n':',\n')+add.join(',\n')+'\n];\n');
+src=src.replace(/(\[)?\r?\n\];\s*$/,(m,open)=>(open?'[\n':',\n')+add.join(',\n')+'\n];\n');
 if(!src.includes(add[0]||''))throw new Error('append failed');
 fs.writeFileSync(F,src);console.log('added',add.length);if(bad.length)console.log('skipped:\n'+bad.join('\n'));
