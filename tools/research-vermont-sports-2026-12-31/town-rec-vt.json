@@ -10,6 +10,10 @@
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
  },
+ "Albany": {
+  "none": 1,
+  "looked": "County-wide searches and the Orleans Central Supervisory Union athletics page: no youth program named."
+ },
  "Alburgh": {
   "by": "the Northwest Valley Ducks for football, run through Swanton Recreation",
   "kind": "regional",
@@ -40,6 +44,14 @@
   "looked": "Town name in searches, Rockingham Recreation, West River and Mountain Towns pages: nothing names Athens.",
   "checked": "2027-01-01"
  },
+ "Averill": {
+  "none": 1,
+  "looked": "Unorganized town or gore with no town government of its own; county searches found nothing."
+ },
+ "Avery's Gore": {
+  "none": 1,
+  "looked": "Unorganized town or gore with no town government of its own; county searches found nothing."
+ },
  "Bakersfield": {
   "by": "the Northwest Valley Ducks for football, run through Swanton Recreation",
   "kind": "regional",
@@ -49,6 +61,10 @@
   "url": "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30073",
   "listing": "Northwest Valley Ducks Youth Football",
   "checked": "2027-01-01"
+ },
+ "Barnet": {
+  "none": 1,
+  "looked": "Town website: beach and school, no youth program named."
  },
  "Barre Town": {
   "by": "the Barre Youth Sports Association",
@@ -71,6 +87,10 @@
   "url": "https://www.barrecity.org/barre-youth-sports-association.html",
   "_note": "Newest season on the copy read was 2024.",
   "checked": "2027-01-01"
+ },
+ "Barton": {
+  "none": 1,
+  "looked": "Village Pageant Park page and Orleans Central Supervisory Union athletics page: no youth program named."
  },
  "Bennington": {
   "by": "Bennington Recreation Center, run by the Berkshire Family YMCA",
@@ -101,6 +121,10 @@
   "listing": "Paine Mountain Little League",
   "_note": "The league says West Berlin. The rest of Berlin may go to Central Vermont Little League.",
   "checked": "2027-01-01"
+ },
+ "Bloomfield": {
+  "none": 1,
+  "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
  },
  "Bolton": {
   "by": "Mansfield United Soccer Club and the Mount Mansfield Youth Basketball League",
@@ -177,6 +201,16 @@
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
  },
+ "Brighton": {
+  "by": "Brighton Recreation",
+  "kind": "own",
+  "sports": [
+   "open gym"
+  ],
+  "url": "https://brightonrecreationvt.org/",
+  "checked": "2027-01-01",
+  "listing": "Brighton Recreation (youth programs)"
+ },
  "Bristol": {
   "by": "Bristol Recreation Department",
   "kind": "own",
@@ -210,6 +244,27 @@
   "listing": "Mountain Towns Recreation (youth programs)",
   "_note": "NewBrook School, shared by Newfane and Brookline, hosts West River soccer practice.",
   "checked": "2027-01-01"
+ },
+ "Brownington": {
+  "none": 1,
+  "looked": "County-wide searches and the Orleans Central Supervisory Union athletics page: no youth program named."
+ },
+ "Brunswick": {
+  "none": 1,
+  "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
+ },
+ "Burke": {
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. "
  },
  "Burlington": {
   "by": "Burlington Parks, Recreation & Waterfront",
@@ -246,6 +301,10 @@
   "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
   "checked": "2027-01-01"
  },
+ "Canaan": {
+  "none": 1,
+  "looked": "Town recreation park and calendar pages and Canaan Schools clubs page: fields, no youth program named."
+ },
  "Cavendish": {
   "by": "the Cavendish Recreation Department",
   "kind": "own",
@@ -258,6 +317,10 @@
   "url": "https://www.cavendishvt.com/recreation",
   "_note": "Ludlow's September 2026 minutes count Cavendish kids in Ludlow's soccer sign-ups.",
   "checked": "2027-01-01"
+ },
+ "Charleston": {
+  "none": 1,
+  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
  },
  "Charlotte": {
   "by": "Charlotte Recreation",
@@ -308,6 +371,19 @@
   "note": "Town site refused another job Dec 31, so the page was not opened; address, name and the two sports come from search result titles only.",
   "checked": "2027-01-01"
  },
+ "Concord": {
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. "
+ },
  "Corinth": {
   "by": "Bradford Parks and Recreation",
   "kind": "neighbor",
@@ -326,6 +402,37 @@
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
+ },
+ "Coventry": {
+  "none": 1,
+  "looked": "Town recreation committee and community center pages: one basketball camp flyer with no readable text or date."
+ },
+ "Craftsbury": {
+  "by": "Craftsbury Recreation Committee",
+  "kind": "own",
+  "sports": [
+   "open gym",
+   "swimming",
+   "biking"
+  ],
+  "url": "https://craftsbury.gov/boards/recreation-committee/",
+  "checked": "2027-01-01",
+  "listing": "Craftsbury Recreation Committee (youth programs)",
+  "_note": "Craftsbury Schools run K-6 soccer and basketball: https://craftsbury.ossu.org/en-us/athletics"
+ },
+ "Danville": {
+  "by": "Danville School athletics",
+  "kind": "school",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://danville.ccsuvt.net/athletics",
+  "checked": "2027-01-01",
+  "_note": "Grades 3-4 and 5-6 basketball schedules, 2025-26."
+ },
+ "Derby": {
+  "none": 1,
+  "looked": "Town recreation page (fields, courts, rink and beach, no kids' programs). Derby Wildcats Soccer Club, North Country Jr Hoops and Junior Falcon Football exist but no site of theirs was found."
  },
  "Dorset": {
   "by": "Manchester Parks and Recreation",
@@ -374,6 +481,10 @@
   "url": "https://waterburysoccer.com/",
   "_note": "A local news notice says it takes surrounding towns; Duxbury is not named. Inferred.",
   "checked": "2027-01-01"
+ },
+ "East Haven": {
+  "none": 1,
+  "looked": "Kingdom East athletics page doesn't name the town."
  },
  "East Montpelier": {
   "by": "East Montpelier Recreation",
@@ -483,6 +594,10 @@
   "listing": "Mad River Valley Soccer Association",
   "checked": "2027-01-01"
  },
+ "Ferdinand": {
+  "none": 1,
+  "looked": "Unorganized town or gore with no town government of its own; county searches found nothing."
+ },
  "Ferrisburgh": {
   "by": "Addison United Soccer Club",
   "kind": "league",
@@ -523,6 +638,10 @@
   "looked": "Five addresses in the town. It sits inside the Bennington school district area that Bennington Little League names, but nothing official mentions it.",
   "checked": "2027-01-01"
  },
+ "Glover": {
+  "none": 1,
+  "looked": "Town website: a trails committee only."
+ },
  "Goshen": {
   "by": "Addison United Soccer Club",
   "kind": "league",
@@ -539,6 +658,10 @@
   "looked": "graftonvt.org and searches for Grafton and Saxtons River youth sports: nothing on kids' sports.",
   "checked": "2027-01-01"
  },
+ "Granby": {
+  "none": 1,
+  "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
+ },
  "Granville": {
   "by": "Addison United Soccer Club",
   "kind": "league",
@@ -549,6 +672,29 @@
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
+ },
+ "Greensboro": {
+  "by": "the Caspian Lake Swim Program",
+  "kind": "regional",
+  "sports": [
+   "swimming"
+  ],
+  "url": "http://www.teachamericatoswim.com/GreensboroVT",
+  "checked": "2027-01-01",
+  "listing": "Caspian Lake Swim Program",
+  "serves": [
+   "Hardwick",
+   "Craftsbury"
+  ],
+  "_note": "The town's own recreation committee is restarting and lists no kids' programs."
+ },
+ "Groton": {
+  "none": 1,
+  "looked": "Town website didn't load; a search for Groton, Ryegate and Blue Mountain youth sports found nothing."
+ },
+ "Guildhall": {
+  "none": 1,
+  "looked": "A search for Lunenburg, Guildhall and Lancaster youth sports: nothing that names the town."
  },
  "Guilford": {
   "by": "Guilford Recreation Commission",
@@ -581,6 +727,17 @@
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
+ },
+ "Hardwick": {
+  "by": "the Caspian Lake Swim Program",
+  "kind": "regional",
+  "sports": [
+   "swimming"
+  ],
+  "url": "http://www.teachamericatoswim.com/GreensboroVT",
+  "checked": "2027-01-01",
+  "listing": "Caspian Lake Swim Program",
+  "_note": "Town-discounted rate for Hardwick kids. The town recreation committee lists no youth sports. NEK Warriors Soccer Club also draws Hardwick kids but has only a Facebook page."
  },
  "Hartford": {
   "by": "Hartford Parks & Recreation",
@@ -633,6 +790,10 @@
   "serves": [],
   "checked": "2027-01-01"
  },
+ "Holland": {
+  "none": 1,
+  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+ },
  "Huntington": {
   "by": "the Huntington Recreation Committee, with Mansfield United Soccer Club for older players",
   "kind": "own",
@@ -656,6 +817,10 @@
   "listing": "Hyde Park Youth Sports",
   "checked": "2027-01-01"
  },
+ "Irasburg": {
+  "none": 1,
+  "looked": "County-wide searches and the Orleans Central Supervisory Union athletics page: no youth program named."
+ },
  "Isle La Motte": {
   "none": 1,
   "looked": "The town recreation department's page lists meetings, board games and adult classes but no kids' sports.",
@@ -676,6 +841,10 @@
   "listing": "Mountain Towns Recreation (youth programs)",
   "_note": "Jamaica's town site pointed families to West River Youth Soccer, which Mountain Towns Recreation now runs.",
   "checked": "2027-01-01"
+ },
+ "Jay": {
+  "none": 1,
+  "looked": "Town website and Jay Community Recreational Centre: trails, no kids' programs."
  },
  "Jericho": {
   "by": "the Mount Mansfield Youth Basketball League and Mansfield United Soccer Club",
@@ -719,6 +888,10 @@
   "listing": "Killington Parks and Recreation (youth programs)",
   "checked": "2027-01-01"
  },
+ "Kirby": {
+  "none": 1,
+  "looked": "Kingdom East athletics page doesn't name the town."
+ },
  "Landgrove": {
   "by": "Mountain Towns Recreation",
   "kind": "regional",
@@ -746,6 +919,14 @@
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
+ },
+ "Lemington": {
+  "none": 1,
+  "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
+ },
+ "Lewis": {
+  "none": 1,
+  "looked": "Unorganized town or gore with no town government of its own; county searches found nothing."
  },
  "Lincoln": {
   "by": "Lincoln Sports",
@@ -781,6 +962,10 @@
   "listing": "Mountain Towns Recreation (youth programs)",
   "checked": "2027-01-01"
  },
+ "Lowell": {
+  "none": 1,
+  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+ },
  "Ludlow": {
   "by": "Ludlow Parks & Recreation",
   "kind": "own",
@@ -793,6 +978,36 @@
   "url": "https://ludlow.vt.us/parks-rec",
   "_note": "Its own sign-up site is closed to automated readers; soccer had 91 kids from Ludlow, Mount Holly and Cavendish in fall 2026.",
   "checked": "2027-01-01"
+ },
+ "Lunenburg": {
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. "
+ },
+ "Lyndon": {
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. Lyndon Area Youth Soccer and Lyndon Youth Baseball & Softball are named on the town page, but neither has a working site."
+ },
+ "Maidstone": {
+  "none": 1,
+  "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
  },
  "Manchester": {
   "by": "Manchester Parks and Recreation",
@@ -911,6 +1126,10 @@
   "listing": "Mad River Valley Soccer Association",
   "checked": "2027-01-01"
  },
+ "Morgan": {
+  "none": 1,
+  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+ },
  "New Haven": {
   "by": "Addison United Soccer Club",
   "kind": "league",
@@ -921,6 +1140,19 @@
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
+ },
+ "Newark": {
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. "
  },
  "Newbury": {
   "by": "Bradford Parks and Recreation",
@@ -942,6 +1174,22 @@
   "_note": "NewBrook School's soccer page: weekday practice at the school, Saturday games at Leland and Gray, grades K-6, $35, open to all local youth.",
   "checked": "2027-01-01"
  },
+ "Newport Town": {
+  "none": 1,
+  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+ },
+ "Newport": {
+  "by": "Newport Recreation Department",
+  "kind": "own",
+  "sports": [
+   "skating",
+   "tennis",
+   "soccer"
+  ],
+  "url": "https://newportvt.myrec.com/info/activities/default.aspx?type=activities",
+  "checked": "2027-01-01",
+  "listing": "Newport Recreation Department (youth programs)"
+ },
  "Northfield": {
   "by": "Paine Mountain Little League, with the volunteer Dynamos club for soccer",
   "kind": "league",
@@ -953,6 +1201,10 @@
   "url": "https://sites.google.com/view/painemtnll/programs/registration",
   "listing": "Paine Mountain Little League",
   "checked": "2027-01-01"
+ },
+ "Norton": {
+  "none": 1,
+  "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
  },
  "Norwich": {
   "by": "the Norwich Recreation Department",
@@ -990,6 +1242,10 @@
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
+ },
+ "Peacham": {
+  "none": 1,
+  "looked": "Town website: town gym calendar, no youth program named."
  },
  "Peru": {
   "by": "Mountain Towns Recreation",
@@ -1215,6 +1471,10 @@
   "listing": "Rutland Recreation and Parks Department (youth programs)",
   "checked": "2027-01-01"
  },
+ "Ryegate": {
+  "none": 1,
+  "looked": "A search for Groton, Ryegate and Blue Mountain youth sports found nothing."
+ },
  "Salisbury": {
   "by": "Town of Salisbury",
   "kind": "own",
@@ -1277,6 +1537,19 @@
   ],
   "url": "https://www.sharonvt.gov/your_government/boards_commissions/recreation_committee.php",
   "checked": "2027-01-01"
+ },
+ "Sheffield": {
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. Miller's Run School is the town's school."
  },
  "Shelburne": {
   "by": "Shelburne Parks & Recreation",
@@ -1394,6 +1667,20 @@
   "serves": [],
   "checked": "2027-01-01"
  },
+ "St. Johnsbury": {
+  "by": "St. Johnsbury Recreation Department",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "cross country",
+   "cheerleading",
+   "football skills"
+  ],
+  "url": "https://secure.rec1.com/VT/st-johnsbury-vt/catalog",
+  "checked": "2027-01-01",
+  "listing": "St. Johnsbury Recreation Department (youth programs)",
+  "_note": "Sports from the fall 2025 planner."
+ },
  "Stamford": {
   "by": "Wings Community Programs at Stamford Elementary",
   "kind": "school",
@@ -1402,6 +1689,10 @@
   "url": "https://sites.google.com/wswsu49.org/wingscommunityprograms/home",
   "_note": "After-school sessions run by the Windham Southwest school district; no sports named. Nothing found for a town league.",
   "checked": "2027-01-01"
+ },
+ "Stannard": {
+  "none": 1,
+  "looked": "Searches for Hardwick and Greensboro area youth sports: nothing that names the town."
  },
  "Starksboro": {
   "by": "Starksboro Sports Program",
@@ -1463,6 +1754,19 @@
   "_note": "Club takes kids from Arlington and the surrounding areas; Sunderland isn't named.",
   "checked": "2027-01-01"
  },
+ "Sutton": {
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. "
+ },
  "Swanton": {
   "by": "Swanton Recreation Department",
   "kind": "own",
@@ -1503,6 +1807,10 @@
   "listing": "Mountain Towns Recreation (youth programs)",
   "_note": "West River youth soccer plays grade K-3 games at Leland and Gray in Townshend.",
   "checked": "2027-01-01"
+ },
+ "Troy": {
+  "none": 1,
+  "looked": "Town website doesn't allow automated reading; one county-wide search found nothing."
  },
  "Tunbridge": {
   "by": "the Tunbridge Recreation Committee",
@@ -1586,6 +1894,10 @@
   "_note": "Page says it serves students in the Rivendell district and is posted by the schools in Fairlee and West Fairlee.",
   "checked": "2027-01-01"
  },
+ "Victory": {
+  "none": 1,
+  "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
+ },
  "Waitsfield": {
   "by": "the Mad River Valley Soccer Association",
   "kind": "regional",
@@ -1601,6 +1913,10 @@
   "url": "https://madrivervalleysoccer.org/programs/",
   "listing": "Mad River Valley Soccer Association",
   "checked": "2027-01-01"
+ },
+ "Walden": {
+  "none": 1,
+  "looked": "Town website: no recreation or youth program."
  },
  "Wallingford": {
   "by": "Town of Wallingford",
@@ -1635,6 +1951,14 @@
   "_note": "A Wardsboro business sponsors West River soccer; the town isn't named as a member.",
   "checked": "2027-01-01"
  },
+ "Warner's Grant": {
+  "none": 1,
+  "looked": "Unorganized town or gore with no town government of its own; county searches found nothing."
+ },
+ "Warren's Gore": {
+  "none": 1,
+  "looked": "Unorganized town or gore with no town government of its own; county searches found nothing."
+ },
  "Warren": {
   "by": "the Mad River Valley Soccer Association",
   "kind": "regional",
@@ -1659,6 +1983,18 @@
   "_note": "Town department runs camp and swim lessons; soccer is the separate Waterbury Youth Soccer, waterburysoccer.com.",
   "checked": "2027-01-01",
   "listing": "Waterbury Recreation summer camp"
+ },
+ "Waterford": {
+  "by": "Waterford School's winter activities",
+  "kind": "school",
+  "sports": [
+   "skiing",
+   "snowboarding",
+   "gymnastics"
+  ],
+  "url": "https://app.smore.com/n/ztj3nw-the-waterford-eagle",
+  "checked": "2027-01-01",
+  "_note": "Six Thursdays from January 2026, K-8."
  },
  "West Fairlee": {
   "by": "Rivendell Recreation Association",
@@ -1692,6 +2028,10 @@
   "listing": "West Rutland Recreation Department (youth programs)",
   "checked": "2027-01-01"
  },
+ "Westfield": {
+  "none": 1,
+  "looked": "Town recreation page: courts and playground, no kids' programs."
+ },
  "Westford": {
   "by": "the Westford Recreation Department",
   "kind": "own",
@@ -1708,6 +2048,10 @@
   "none": 1,
   "looked": "westminstervt.org and its Activities Committee list no youth sports. Twin Falls Training Center (gymnastics) and the Boys & Girls Club's after-school site at Westminster Central School are in town.",
   "checked": "2027-01-01"
+ },
+ "Westmore": {
+  "none": 1,
+  "looked": "County-wide searches and the Orleans Central Supervisory Union athletics page: no youth program named."
  },
  "Weston": {
   "by": "Mountain Towns Recreation",
@@ -1736,6 +2080,10 @@
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
+ },
+ "Wheelock": {
+  "none": 1,
+  "looked": "Kingdom East athletics page names Miller's Run School, but not Wheelock."
  },
  "Whiting": {
   "by": "Addison United Soccer Club",

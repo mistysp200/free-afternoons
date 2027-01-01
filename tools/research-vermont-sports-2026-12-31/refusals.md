@@ -22,6 +22,21 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 
 - gomotionapp.com | 2026-12-31 | robots_disallowed (New England Swimming club list, https://www.gomotionapp.com/team/lscnes/page/clubsteams1/vermont-based-teams). Left the whole host alone, so Kingdom Gymnastics and Central Vermont Swim Club stay held.
 
+## nek
+
+# NEK refusals
+- troyvt.org | 2027-01-01 | robots rules
+- pinwheel.us (WonderKids sign-up) | 2027-01-01 | robots rules
+- gomotionapp.com, one page only (class-schedule) | 2027-01-01 | robots rules; its other pages open
+
+## northwest
+
+# northwest refusals
+frontporchforum.com/d/ | 2027-01-01 | robots_disallowed on directory pages (calendar pages opened)
+cambridge.vermont.gov | 2027-01-01 | robots_disallowed (recreation board page)
+northherovt.com | 2027-01-01 | robots_disallowed (activities page)
+- Not refusals, errors only: lyradancecompany.com, theroxydancestudio.com, vtmartialarts.com, cambridgemartialartsvt.com, balletwolcott.com, methodjiujitsuvt.com, morrisvillebasketballassociation.com, cambridgeyouthsoccer.net, stabaseball.org, northernvermontyouthfootball.com team tab, ywcavt.org/camp-hochelaga (robots file could not be reached); leagues.bluesombrero.com/northwestlittleleaguevt, 2026-islands-recreation-soccer.cheddarup.com, townofjohnson.com/recreation, morristownvt.myrec.com (client errors)
+
 ## south
 
 # south: refusals (January 1, 2027)

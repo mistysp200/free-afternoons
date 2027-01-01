@@ -109,12 +109,65 @@
 
 # NEK held (Orleans, Essex, Caledonia)
 - Encore After School and Summer Programs | Newport area | school-district run (21st Century grant), serves Brighton, Charleston, Coventry, Derby, Holland, Jay/Westfield, Lowell, Newport Town, Troy, Newport City schools | no card: run by the school district
-- REACH / WonderKids | Hardwick, Craftsbury | https://ossu.org/en/wonderkids | school-district page | no card unless run by the nonprofit WonderArts itself
+- Kingdom East after-school (KEAP), free cross-country skiing from January 5 | Burke and district | https://www.kingdomeast.org/keap-xc-skiing-2027 | school-district run | no card
+- Northeast Kingdom Hockey Association, NEKHA Guardians (was LAYHA) | Lyndon | https://www.chesterarena.org/youth-hockey/ | the arena page says 8U to 16U, beginner to advanced; the club's own site https://www.layha.org/ stops in September 2024 | a current club page with registration or learn-to-play
+- Northeast Kingdom Aquatics swim team | Lyndon | https://northeastkingdomaquatics.org/ | ages 6-18, September to February at the Lyndon college pool, but the site's text looks like 2022 and the newest sign-up seen was 2024-25 | a 2026-27 date
+- NEK Warriors Soccer Club | Craftsbury, Hardwick area | https://www.facebook.com/NortheastKingdomWarriors | U8 to U14+, six teams in June 2026 by the Hardwick Gazette, home games at Dustan Field in Craftsbury; no website, only Facebook | the Facebook page opened in a browser
+- Craftsbury Little League | Craftsbury | https://clubs.bluesombrero.com/craftsburybaseball | site opens with only a field and an address; a 2025 news piece says T-ball to Majors, ages 4-12, as a division of Lamoille County Little League | ages and 2027 sign-up on its own page
+- St. Johnsbury Baseball & Softball | St. Johnsbury | https://www.stjbaseballsoftball.com/ | linked from the town page, but the site would not open | the site opened in a browser; likely a strong card with a spring sign-up
+- Lyndon Area Youth Soccer | Lyndon | http://www.lyndonareayouthsoccer.com | named on the town page, site did not answer | a working page
+- Lyndon Youth Baseball & Softball | Lyndon | Facebook only | named on the town page | a recent post
+- Kingdom Trails youth programs (bike club, KT Kids Ride, Singletrack Sisters) | Burke | https://www.kingdomtrails.org/youth-programming | after-school clubs run through schools; no dates, ages or prices for the summer rides | a 2027 summer page
+- Derby Wildcats Soccer Club, North Country Jr Hoops, Junior Falcon Football | Derby and Newport | no website found | Derby approved more soccer fields for the Wildcats in November 2026, so they're active | any page of their own
+- Orleans County FC, Caledonia Flood | Orleans and Caledonia | no website found | soccer clubs named as opponents in a June 2026 Hardwick Gazette piece | their own pages
+- Coventry basketball camps | Coventry | https://coventryvt.org/basketball-camps-2/ | a picture flyer with no readable text | the flyer read by eye
+- Dynamic Defensive Dojo | Glover | Facebook only | kids' karate at Glover Town Hall, newest word 2014 | a recent post
+- Lyndon Outing Club kids' lessons | Lyndon | https://skilyndon.com | page comes back empty | a browser
+- Highland Center for the Arts youth classes | Greensboro | https://highlandartsvt.org/classes-workshops-2/ | nothing for kids listed now | the events calendar
+- Circus Smirkus April vacation day camp at Highland Center | Greensboro | https://www.smirkus.org/winter-camp/ | April 22-27 Monday to Saturday fits 2024, so old | a 2027 notice
+- Newport archery classes and Brighton children's archery | owner to decide, not in any card | https://www.newportrecreation.org/hobbies-and-skills-classes.html
+- Scout Troop 219 and Cub Pack 219 (Lancaster NH) and a Girl Scout troop take Lunenburg kids | https://lunenburg-gilmanvt.gov/community | New Hampshire groups, no card
+- Coutts-Moriarty Camp | Derby | no site opened | 4-H camp, age and dates not read
+
+## For others
+- snow: Burke Mountain and Jay Peak seasonal kids' programs, Lyndon Outing Club https://skilyndon.com , Adaptive Sports Partners at Burke and Jay https://adaptivesportspartners.org/ , Memphremagog Ski Touring Foundation (Derby), Ice Haus learn-to-skate (private rentals only on its page)
+- snow: skating school, girls' hockey and the Craftsbury bike club are already in nek-places.json
+- arts: EPIC Music, Circus Smirkus Camp, Vermont Children's Theater and Kingdom Community Ballet are in nek-places.json. North Country Chorus youth chorus (Wells River area) https://www.vermontpublic.org/vermont-events-calendar/event/north-country-chorus-holiday-concerts-with-royal-towne-brass-quintet-and-youth-chorus-14-11-2026-18-27-03
+- club: NorthWoods Stewardship Center camps are in nek-places.json. Coutts-Moriarty 4-H camp (Derby)
+
+## Walked
+- 40 searches used. Lists walked: Newport sign-up system (11 programs), Catamount Arts class list (2 for kids), Lyndon town recreation page (10 groups), Derby nonprofit list (5), Fenton Chester Arena menu (8), Lunenburg community groups (6), NEK chamber sports list (11, no clubs).
+- Not readable: St. Johnsbury sign-up catalog (runs on scripts), Kids VT camp guide on issuu, Powers Park calendar (picture).
 
 ## northwest
 
 # Northwest helper (Franklin, Grand Isle, Lamoille)
 Lists walked: official map names for the three counties (about 6,000 rows filtered to kids' programs), Morristown's summer camp and youth resource page, Champlain Islands resource guide.
+Also walked January 1, 2027: St. Albans, Swanton, Highgate, Fairfax, Enosburgh and Cambridge Community Center MyRec lists; Stowe and Morristown rec catalogs (run on scripts, read empty); St. Albans Town's league links; Healthy Lamoille Valley's youth sports directory (about 30 names); Northern Vermont Youth Football's team list (17).
+- Dance in the Isle | Grand Isle | https://danceintheislevt.com/timetable/ | real kids' classes with ages and times at 6 Reynolds Road, but its home page carries a hidden-looking block of links to illegal marketplaces, so the site looks hacked | settle: owner looks at the site, or the studio cleans it
+- Lyra Dance Company | Enosburgh | https://www.lyradancecompany.com/ | site wouldn't open | one more try
+- The Roxy Dance Studio | Swanton | http://www.theroxydancestudio.com/ | site wouldn't open | one more try
+- Ballet Wolcott | Wolcott | http://www.balletwolcott.com/ | site wouldn't open | one more try
+- Martial Way Self Defense Center | St. Albans Town | http://vtmartialarts.com | site wouldn't open | one more try
+- Dunlavey's Black Belt Academy | Morristown | http://www.dunlaveybba.com | says classes from age 3 and a new home at 559 Harrel Street, but no year, times or prices | a dated schedule
+- Method Brazilian Jiu Jitsu | Morristown | http://methodjiujitsuvt.com | site wouldn't open | a live page
+- Northwest Little League | Swanton | leagues.bluesombrero.com/northwestlittleleaguevt | page errors; the newest word is Swanton Rec's January 2024 note that sign-up closes March 1 | a live 2027 page
+- St. Albans Little League | St. Albans | https://www.stabaseball.org/ | named by St. Albans Town as the town's league; site wouldn't open | one more try
+- St. Albans Steelers youth football | St. Albans | northernvermontyouthfootball.com | named by St. Albans Town; team tab wouldn't open | the team page with a season
+- Patriots Youth Football | Fairfax | https://sites.google.com/view/patriotsyouthfootball/home | takes 14 towns (Fairfax, Georgia, Fletcher, Fairfield, Bakersfield, Enosburg, Waterville, Westford, Cambridge, Jeffersonville, Johnson, Hyde Park, Morrisville, Stowe) but its newest date is August 2021; still on the league's team list | any 2026 page
+- Morrisville Baseball Softball Association | Morristown | https://mbsavt.wordpress.com/ | newest date is 2018 | a 2026 page or post
+- Cambridge Youth Soccer | Cambridge | http://www.cambridgeyouthsoccer.net/ | site wouldn't open | one more try
+- Morrisville Basketball Association | Morristown | https://www.morrisvillebasketballassociation.com/ | site wouldn't open | one more try
+- Frequency & Sound music lessons | South Hero | http://www.frequencyandsound.com/lessons | private lessons from age 6 by a small studio, no prices | owner's call, reads like private teaching
+- Mary Elizabeth Farm School farm and forest programs | Cambridge | http://maryelizabethfarmschool.com/ | after school, vacation days and camps through age 15 at 1867 Lower Pleasant Valley Road; the program pages wouldn't open | the after-school page with days and price
+- Northwestern Riding and Driving Club | Fairfax | http://www.nwrdcvt.com | a Pee Wee Gymkhana is named with no dates or ages | a 2027 calendar
+- FNESU LEAPS after-school and summer camps (Bakersfield, Berkshire, Enosburgh, Montgomery, Richford, Sheldon) | https://sites.google.com/fnesu.org/fnesuleapsafterschool/summer-camps | run by the school district, so no card
+For others
+- arts: Spruce Peak Arts (Stowe), https://sprucepeakarts.org/arts-in-education/
+- snow: Morristown Ski/Snowboard Program and Cambridge Recreation ski program have Facebook pages only
+- league: Vermont United Soccer Academy, https://vusa.demosphere-secure.com/ ; Central Vermont Swim Club practices at the Johnson SHAPE pool
+- club: Spectrum mentoring, St. Albans, https://www.spectrumvt.org/what-we-do/mentoring/
+- owner to decide (shooting): Lamoille Valley Fish & Game Club, Alburgh Rod and Gun Club and the Franklin County sportsman's club weren't opened
 
 ## south
 

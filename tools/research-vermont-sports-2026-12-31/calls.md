@@ -38,7 +38,30 @@
 
 ## nek
 
-- 2026-12-31 fetch limit used up within 2 minutes of the hour (22:00 UTC); shared, not a refusal
+# NEK calls
+- Newport day camp: page gives June 21 to August 13 with no year. Those Mondays fit 2027, not 2026, so listed as 2027. Same page's Challenger soccer camp (July 19-23) also fits 2027 but is left out because the tennis camp beside it is July 2026.
+- Newport learn-to-skate starts January 26, 2027, $40. Inside the rec card, not its own card.
+- Fenton Chester Skating School: winter session starts January 8, so the card's start line lapses February 20.
+- Caledonia Girls Hockey: page dates are last season's (October 19 to March 1), so only months are used.
+- St. Johnsbury: fees and sports are from the fall 2025 planner, the newest readable.
+- Catamount Arts: EPIC Music and the workshops share one card.
+- Craftsbury Outdoor Center Summer Bike Club is separate from the snow helper's ski card. Merge if one card per place is wanted.
+- WonderKids: kept as a card because the nonprofit Rural Arts Collaborative runs it, though it meets in public schools.
+- Brighton Recreation: weekly gym facts come from the town's 2025 annual report.
+- Kingdom Gymnastics and Kingdom Community Ballet are businesses. The ballet school shows no dated 2026-27 schedule (tier 3).
+- Town rec entries of kind "school" are used only where the school's own page names youth sports for that town.
+
+## northwest
+
+# northwest edge cases
+- St. Albans: city rec department and its pool programs are two cards; fold into one if you want one card per organization.
+- Hard'ack and Collins Perley sit in St. Albans Town by the address map; cards say St. Albans, as the places job does.
+- Northwest Valley Ducks: sign-up April 1 to August 26 has no year printed; taken as the yearly window.
+- Island Arts: August 2 to 6 has no year printed; the weekday fits 2027 only (2026's week was August 3 to 7).
+- Ducks' town list stands as the town rec line for Franklin, Sheldon, Bakersfield, Enosburgh, Richford, Montgomery and Alburgh: football only.
+- Conservation district, animal league, Humble Heart and Mud City cards rest on 2026 camp pages.
+- Hyde Park's sports pages are from 2023-24; its March 2026 minutes show the seasons still run.
+- St. Albans Skating Association written here though hockey belongs to the snow helper.
 
 ## south
 
