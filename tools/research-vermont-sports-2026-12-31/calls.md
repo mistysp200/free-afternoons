@@ -65,6 +65,10 @@
 - Special Olympics Vermont has two cards: a dated free session for ages 2-7 in Milton, and the local teams from age 8.
 - Montpelier Marlins moved from held (central) to a card: its site now shows summer 2026.
 - Stowe and Fairfax-Fletcher soccer cards dropped here; the northwest file has both.
+- Northern Vermont Wrestling Club starts at grade 7; kept as the only club wrestling card in the state with a working site.
+- Game On's page gives its spring Sundays a start date that falls on a Wednesday, so the card says only March.
+- Green Mountain Adaptive Sports is pinned to its office town; lessons are at partner pools, a climbing gym and a skatepark.
+- Central Vermont FC calls itself competitive, but takes preschoolers and turns no one away over money.
 
 ## nek
 
@@ -108,6 +112,11 @@
 - Northshire Youth Hockey and Burke Explorer use 2025-26 prices, labeled as such.
 - Woodstock Youth Hockey: the Windsor helper's card stands.
 - "Mansfield Ski Club" in search results is in Ontario and "Snowbowl Snowburners" is in Arizona: not ours.
+- Smugglers' Notch card uses winter 2026 sessions; Brattleboro Ski Hill lessons use the 2024-25 lessons page with the hill's current lift news. Confirm both before they go live.
+- Harris Hill junior jumping is an undated page with no price.
+- Northeast Kingdom hockey is written from its home rink's page because the club's site bars readers.
+- Street addresses not on the program's own page (Mad River Glen, Magic, Sugarbush, Bromley, Ole's, Trapp's, Viking, Burke) come from the map data or general knowledge; take the pin from the place card.
+- Quotes in _ev came through a page reader, so a few join two lines of a table.
 
 ## south
 

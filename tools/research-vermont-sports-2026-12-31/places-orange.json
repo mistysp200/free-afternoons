@@ -456,7 +456,7 @@
   "t": "Fairlee",
   "ll": null,
   "ac": null,
-  "kc": null,
+  "kc": 1280,
   "h": null,
   "m": "6-8",
   "s": "out",
@@ -470,10 +470,10 @@
   "cs": [
    "phys"
   ],
-  "ct": "Camp tuition; no price listed. Aid available",
-  "hs": "Summer day camp in four sessions: June 28 to July 9, July 12-23, a third ending August 6, and August 9-13. Sign-up for 2027 is open now.",
-  "pk": "2968 Lake Morey Road. We've checked but nowhere official lists this information.",
-  "ed": "A day camp on Lake Morey run by the Aloha Foundation, the nonprofit behind the overnight camps down the road. Kids who have finished kindergarten through seventh grade come for two weeks at a time, or one in August.",
+  "ct": "$1,280 for two weeks; $640 for the one-week session; aid available",
+  "hs": "Summer day camp, 8:45 am to 4:30 pm, in four sessions: June 28 to July 9, July 12-23, July 26 to August 6, and August 9-13. Sign-up for 2027 is open now.",
+  "pk": "Drop-off is by the tennis courts at 3878 VT Route 244. We've checked but nowhere official lists this information.",
+  "ed": "A day camp run by the Aloha Foundation, the nonprofit behind three overnight camps nearby. Kids who have finished kindergarten through seventh grade come for two weeks at a time, or one in August.",
   "tip": "Kindergarten and first grade are already full for 2027. Older grades still had room at the end of December, and applying for aid cuts the deposit to $25.",
   "wt": "Applying for aid cuts the deposit to $25.",
   "wg": [
@@ -492,10 +492,11 @@
   "xc": "sport",
   "web": "alohafoundation.org/horizons",
   "src": [
-   "https://alohafoundation.org/horizons-registration/"
+   "https://alohafoundation.org/horizons-registration/",
+   "https://alohafoundation.org/horizons/"
   ],
-  "_address": "2968 Lake Morey Road, Fairlee, VT 05045",
-  "_pin": "Aloha Foundation office; camp itself may be at 867 VT Route 244",
+  "_address": "3878 VT Route 244, Fairlee, VT 05045",
+  "_pin": "Camp drop-off by the tennis courts, 3878 VT Route 244",
   "_tier": 1,
   "_su": [
    {
@@ -511,21 +512,39 @@
     "Horizons summer program for kindergarten – 7th grade graduates"
    ],
    "hs": [
-    "https://alohafoundation.org/horizons-registration/",
-    "Session 1: June 28 – July 9; Session 2: July 12–23; Session 3: July 16 – August 6; Session 4: August 9–13"
+    "https://alohafoundation.org/horizons/",
+    "Session 3: July 26 – August 6; Drop-off 8:30–8:40 am; Pickup 4:30 pm"
    ],
    "ct": [
-    "https://alohafoundation.org/horizons-registration/",
-    "deposit is reduced to $25 for families applying for aid"
+    "https://alohafoundation.org/horizons/",
+    "$1,280; $640"
    ],
    "ag": [
     "https://alohafoundation.org/horizons-registration/",
     "kindergarten – 7th grade graduates"
    ]
   },
-  "_note": "The page prints session 3 as July 16 - August 6, plainly a typo for July 26, so only its end is given.",
-  "checked": "2026-12-31",
-  "_county": "Orange"
+  "_note": "The Aloha Foundation's office is at 2968 Lake Morey Road; the camp's drop-off is on Route 244.",
+  "checked": "2027-01-01",
+  "_county": "Orange",
+  "cm": [
+   [
+    "Two-week sessions",
+    "Finished grades K-7",
+    "June 28 to July 9, July 12-23 or July 26 to August 6",
+    "$1,280",
+    "https://alohafoundation.org/horizons/",
+    "2027-08-06"
+   ],
+   [
+    "One-week session",
+    "Finished grades K-7",
+    "August 9-13",
+    "$640",
+    "https://alohafoundation.org/horizons/",
+    "2027-08-13"
+   ]
+  ]
  },
  {
   "n": "Camp Farnsworth (Girl Scout overnight camp)",
@@ -624,7 +643,7 @@
  },
  {
   "n": "Camp Billings",
-  "t": "Fairlee",
+  "t": "Thetford",
   "ll": null,
   "ac": null,
   "kc": 2700,
@@ -642,7 +661,7 @@
   ],
   "ct": "$2,400 for the first two-week session, $2,700 for the others",
   "hs": "Four two-week overnight sessions: June 27 to July 10, July 11-24, July 25 to August 7 and August 8-21.",
-  "pk": "1452 Route 244. We've checked but nowhere official lists this information.",
+  "pk": "1452 Route 244 in Thetford, with a Fairlee mailing address. We've checked but nowhere official lists this information.",
   "ed": "A nonprofit sleepaway camp on Lake Fairlee for ages 8 to 15, run two weeks at a time.",
   "tip": "The June session costs $300 less than the rest.",
   "wt": "The June session costs $300 less.",
@@ -690,7 +709,7 @@
   "src": [
    "https://campbillings.org"
   ],
-  "_address": "1452 Route 244, Fairlee, VT 05045",
+  "_address": "1452 VT Route 244, Thetford (mail: Fairlee, VT 05045)",
   "_pin": "Camp Billings",
   "_tier": 2,
   "_ev": {
@@ -711,7 +730,7 @@
     "ages 8 to 15"
    ]
   },
-  "_note": "Lake Fairlee from the address, second reader to confirm. Sign-up status not stated on the home page.",
+  "_note": "State address data puts 1452 VT Route 244 in Thetford. 'Lake Fairlee' from the road, second reader to confirm. Sign-up status not stated on the home page.",
   "checked": "2027-01-01",
   "_county": "Orange"
  },

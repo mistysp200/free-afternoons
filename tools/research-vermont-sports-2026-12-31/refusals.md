@@ -4,6 +4,7 @@
 
 - www.lyrictheatrevt.org | 2027-01-01 | robots rules disallow
 - www.burlingtoncityarts.org/kids | 2027-01-01 | no such page (not a refusal; the rest of the site opens)
+- marblecitydance.weebly.com | 2027-01-01 | robots rules disallow
 
 ## central
 
@@ -55,6 +56,8 @@ northherovt.com | 2027-01-01 | robots_disallowed (activities page)
 
 - csbhockey.sportngin.com | 2027-01-01 | robots_disallowed (Chittenden South Burlington hockey)
 - stoweyouthhockey.com | 2027-01-01 | robots_disallowed (Stowe Youth Hockey, card is in northwest-places.json)
+- layha.org | 2027-01-01 | robots_disallowed (Northeast Kingdom hockey)
+- waitingroom.snow.com | 2027-01-01 | robots_disallowed (Okemo product page redirects there; already on the list)
 
 ## south
 

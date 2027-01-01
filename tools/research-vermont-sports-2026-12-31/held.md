@@ -164,11 +164,14 @@
 - Little Bellas, Williston | https://littlebellas.configio.com/search?cid=2483 | three Vermont 2027 listings exist by name (weekly for ages 7-13, half-day camps for ages 8-10, full-day camp for ages 11-13) but the site shows the reader only its first page, without them. Other states' weekly programs open January 13 or February 10 at 9am and cost $192 to $258 | a browser with State set to Vermont, BEFORE JANUARY 13
 - Woodstock Area Mountain Bike Association kids' rides | Woodstock | May to September in its 2025 report, no age or day | its own page
 - Craftsbury Cycling Development | Craftsbury | https://www.craftsbury.com/craftsbury-cycling-development | grades 5-12, late June to late August, $150 | add to the Craftsbury bike card (nek), not a card of its own
+- Mad River Rippers | Waitsfield | https://village.valleyreporter.com/community/activity/mad-river-rippers/ | free Tuesday rides 5 to 7pm, late May through September, from age 2 on strider bikes through high school; that listing is undated and the riders' own site doesn't answer (central holds it too) | madriverriders.org opened in a browser. Strong free card
+- St. Johnsbury Academy Mountain Bike Club | St. Johnsbury | school-run, but news in September 2026 says its grades 5-12 program takes riders from any school | owner's call on school-run programs; its own page
 ## Other sports
-- Northern Vermont Wrestling Club | Essex Junction | http://www.vtwrestling.org | grades 7-12, spring and fall sessions at $100, aid on request; no address or dates, and its two notes on a grades 3-6 group disagree | location page
+- Middlebury Indoor Tennis | Middlebury | https://www.middleburytennis.com/ | 360 Boardman Street, nonprofit-backed with scholarships and a Tiger Tennis group for young kids, but its youth page won't open | ages, session dates, prices. Strong card once read
+- Junior Team Tennis, ages 5-18, plays from Burlington Tennis Club, The Edge (Essex and South Burlington) and Montpelier, per USTA's Vermont page; no sign-up sites given
+- Talent Skatepark's 2027 summer camp weeks | Burlington | https://talentskatepark.org/summercamp2027 | page up, text not readable | browser; add to its card
 - Franklin County Nomadic Yetis Wrestling | St. Albans | http://www.yetiwrestling.org | no answer
 - Essex Youth Wrestling (Facebook only), No Limits Wrestling (Middlebury), Kingdom Ridge Wrestling (Morgan), Castleton RTC | on USA Wrestling's Vermont list, no sites
-- Vibe Volleyball Club | South Burlington | https://www.vibevolleyballclub.com/ | its 2027 in-house team has no tryout but is for ages 15 and up with high school team experience; the rest are travel teams | a clinic for younger kids
 - Fusion Volleyball Club | tryout teams only, left out
 - 802 Rugby | South Burlington | https://www.sbvt.gov/news_detail_T7_R335.php | coed flag rugby for grades 4-7, no year, price or place | its own page
 - Golf Garage junior program | Burlington | https://clients.uschedule.com/golfgarage/booking/event/eventdates/62613 | ages 12 and under and 13 and up, $300 a month June to September 2026 | for-profit and pricey; owner's call
@@ -179,12 +182,13 @@
 - Brattleboro Outing Club rowing | juniors start at 16, so no card of its own
 - Ultimate: the Vermont Youth Ultimate League is school teams; the state group's site gave an error.
 - High Horses | Sharon | https://www.highhorses.org | no answer | ages, session dates, prices. Likely a strong card
-- Northeast Disabled Athletics Association | Burlington | https://disabledathletics.org/ | sled hockey, sailing, power soccer; no ages, times or places | its programs page
+- Northeast Disabled Athletics Association | Burlington | https://disabledathletics.org/ | sled hockey, sailing, power soccer; sled hockey page (Cairns Arena) is from 2019, sailing page (Moorings Marina, Colchester) from 2019 | a 2026 or 2027 schedule
 - Partners in Adventure | Essex area | https://www.partnersinadventure.org/ | camps for young people with and without disabilities; summer page still shows 2022 | a 2027 camp page
 - Healthy Kids Running Series: Bennington is the only Vermont site found, and it has a card (south).
 ## Lists walked
 Vermont Soccer Association club list (42 names), Northern Vermont Youth Lacrosse sign-up finder (10) and field list (about 20 towns), Northern Vermont Youth Football team list (17), USA Wrestling's Vermont clubs (6), three regional pages of an adaptive sports list (about 30), Vermont Youth Cycling's 2024-2026 races, CVU's volleyball club list (3). New England Swimming's Vermont list is closed to automated readers.
 ## For others
+- places: Talent Skatepark, 266 Queen City Park Road, Burlington, indoor, open daily sessions, https://talentskatepark.org/hours
 - snow: Bart Adaptive Sports Center, Bromley and Stratton, https://www.bartadaptive.org/winter-program.html ; Mount Snow Adaptive, https://adaptiveatsnow.org/ ; Smugglers' Notch adaptive, https://www.smuggs.com/lessons/adaptive-programs/ ; Green Mountain Adaptive Sports ski and Nordic programs, https://greenmtnadaptive.org/
 - events: Girls on the Run 5Ks, June 5, 2027 in Essex Junction and June 6 in Manchester, open to community runners, sign-up from March 29, https://www.gotrvt.org/5K-Essex
 
@@ -264,7 +268,6 @@ For others
 - Mad River Valley Bill Koch League | Waitsfield | https://www.mrvrd.org/bill-koch-league | names four places, gives no ages, days or price | a current sign-up page
 - Marlboro Nordic Ski Club | Marlboro | https://marlboronordicskiclub.org/ | says youth programs, no details; its .com address could not be read | a youth page
 - Middlebury Snowbowl kids' season programs and Wednesday HOMESCHOOLERS group (ages 7 to 16) | Hancock | https://www.middleburysnowbowl.com/?p=31 | newest dates on the page read are winter 2025 | the 2027 Snow School page or a call to 802-443-7669
-- Smugglers' Notch multi-week programs (Mini Mites, Mitey Mites, Freeriders; Tiny Mites for Vermont kids 3 to 4) | Cambridge | https://www.smuggs.com/?p=127 | no days, ages or 2027 dates on the pages read | the program pages
 - Stowe Mountain Resort Stowe Busters | Stowe | https://www.stowe.com/plan-your-trip/ski-and-ride-lessons/seasonal-early-registration.aspx | ages 5 to 16, no dates or price | the program page
 - Killington and Pico seasonal programs | Killington | https://killington.helpjuice.com/kl-season-pass/2425-seasonal-lesson-programs | newest page found is 2024-25 | a 2026-27 page
 - Quechee Ski and Sports School | Hartford | https://quecheeskiandsportsschool.squarespace.com | 2025-26 dates, members first, no season group | a 2027 kids' program open to everyone
@@ -279,6 +282,21 @@ For others
 - Brattleboro Outing Club | Brattleboro | https://brattleborooutingclub.org/winter-programs-events/ | no kids' programs listed
 - Central Vermont Pioneers sled hockey | Northfield | news stories only | an official page with ages
 - Lyndon Outing Club | Lyndon | https://skilyndon.com | page comes back empty
+- Green Mountain Valley School U8 and U10 weekend programs | Waitsfield | https://gmvs.org/u8s/ | needs intermediate skiing down to black diamonds, no fee posted; reads as a race academy, not a family pick
+- Stratton Cub Club (ages 3 to 6, December 12 to April 5) and its other season groups | Stratton | https://www.stratton.com/plan-your-trip/snowboarding-ski-lessons/seasonal-programs-camps | $3,900 a winter | owner's call on price
+- Bromley Mighty Moose Club (ages 3 to 6, $2,759) and JETS (ages 6 to 14) | Peru | https://shop.bromley.com/seasonal-programs/ | price; the outing club's $150 program has the card
+- Okemo Amplitude season program | Ludlow | https://www.okemo.com/plan-your-trip/ski-and-ride-lessons | its page goes to a refused waiting-room host
+- Upper Valley Hockey Association (Storm) | Hartford | https://www.uvha.org/ | home page shows only a gear shop, newest team page is 2020-21 | a 2026-27 page that names Wendell Barwood Arena
+- Rutland Figure Skating Club | Rutland Town | named on the Spartan Arena page, no site found
+- Vermont Skating Academy | Essex | named only by directories and Front Porch Forum; the school district's rink pages come back empty to the reader | the academy's own site
+- Burke Mountain Mini Explorer (ages 3 and 4) | Burke | https://skiburke.com/skiing-and-riding/lessons-and-rentals/childrens-programs/mini-explorer-program | newest season is 2024 | a 2026-27 page
+- Adaptive Sports Partners at Burke | Burke | https://adaptivesportspartners.org/participate/ | runs at Burke, no ages, price or dates posted | the Jay program has a card
+- Smugglers' Notch adaptive program | Cambridge | https://www.smuggs.com/lessons/adaptive-programs/ | all ages, no price or booking steps | could be a line on the Smugglers' Notch card
+- Ascutney learn-to-ski | West Windsor | news story only: free, after school, for pupils of two schools
+- For the places job: Riley Rink at Hunter Park (Manchester), Spartan Arena (Rutland Town), Sleepy Hollow (Huntington) and Chip Kenyon '85 Arena (Middlebury) host cards here but aren't on the places list yet.
+- Lists walked: New England Nordic Ski Association's club directory and its four Vermont district pages (17 youth clubs, all opened or held); Ski Vermont's member finder (46 entries); Bruins learn-to-play rinks (8 in Vermont). The state hockey body's own member list wasn't readable, so clubs came from rinks and search. Learn to Skate USA's club finder gave nothing in search.
+- Not reached: Green Mountain girls' hockey, Missisquoi hockey, speed skating, Giorgetti Arena and Leddy lesson catalogs (secure.rec1.com loads by script), Grafton, Viking, Wild Wings and Mountain Top lesson pages. All 40 searches are used.
+- For others: Jay Peak, Stowe and Bolton summer camps, https://www.boltonvalley.com/summer/summer-camps/
 
 ## south
 
