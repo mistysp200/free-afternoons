@@ -1,0 +1,168 @@
+# What the second reading changed
+
+- **Davis Studio art classes and camps** (fixed: tip, xt): Camps also meet at Vermont Commons School; added a lapse for the 2027 camp dates. Dates, prices, grades all match.
+- **Community Sailing Center (youth sailing camps)** (fixed: hs, tip, wt, xt): Lottery (January 7-11) ends before January 12, so it came out. All else matches.
+- **Crow's Path nature camps and Field School** (fixed: hsp, f, pk): Field School page never mentions homeschoolers, so hsp and its flag came out (owner may want it back: it is a weekday 9 to 3 program). Summer camps use three parks.
+- **Shelburne Farms summer camps and youth programs** (fixed: hs, ed, tip, wt, wg, xt): The January 10-11 application window ends before January 12, so it came out. Junior Iron Chef is only for Shelburne Community School students; no drawing or preschool mornings stated.
+- **Shelburne Craft School kids' classes and camps** (fixed: hs, wg, xt): Only the teen wheel class (March 19) is listed for March; small class size is not stated. Page shows some January classes open already and some not, so January 12 is worded as the next sign-up.
+- **Nordic Soccer Club MLS GO rec league** (fixed: pk, xt): Added the building, from the club's indoor league page, and reworded two lapses that left a January 24 date behind. Street number is the fairground's, not on the club's pages. Dates, prices and uniform match.
+- **ECHO vacation and summer camps** (fixed: ed): "Get the run of the science center" is not on the page. Dates, prices, lottery match.
+- **Special Olympics Vermont Young Athletes** (fixed: ed): Page says with and without intellectual disabilities.
+- **Girls on the Run Vermont** (fixed: pk, tip): The page counts 120+ teams, not sites; buddies can be any family or friends, for a fee.
+- **Vermont 4-H (UVM Extension)** (fixed: hs, xt): Lapse dropped the May 15 date in February; split in two. Clubs, phone and address match; the two event dates rest on the _ev and _su quotes from the December newsletter.
+- **Boys & Girls Club of Burlington** (fixed: ed, hu): The K-3 site takes only Integrated Arts Academy students; the card read as open to all.
+- **Buccaneers Youth Football** (unread): The club's site came back as a 2016 stored copy, and without www it refuses automated readers (robots rules). Williston's page confirms the club, the towns and grades 1-4 flag, 5-8 tackle. _ev covers the season start and towns, not the practice hours or the 2800 Shelburne Falls Road field.
+- **Aikido of Champlain Valley (youth program)** (fixed: ct, tip, wt, wg): Family discounts and lent uniforms are not on the pages; families buy a uniform after the first month.
+- **Burlington Parks, Recreation & Waterfront (youth programs)** (fixed: tip): Scholarships opening each December is not on the pages read. Seasons, grades and parks match.
+- **Leddy Park skating lessons** (fixed: ed, tip): Group lessons and "downstairs" are not on the page. Page states no ages, so "kids and teens" is an inference.
+- **Catamount Trail Association Ski Cubs** (fixed: ed, wg): Who the program is meant for went beyond the page.
+- **Champlain Valley Little League** (fixed: ed): Charlotte is named as a league town on none of the pages. The league's home page came back as a 2023-24 copy; the town page carries the 2026 season.
+- **Charlotte Recreation (youth programs)** (fixed: tip): Early price ran October 14 to November 21, the late price from December 5. Fall soccer is not on this page and rests on a 2023 notice: weak.
+- **Cochran's Ski Area kids' lessons** (fixed: hu): Added the parent rule. Prices and ages match; the only four-day session listed is February 22-25, Level 3, with one spot left.
+- **Cochran's Ski Club** (fixed: wg, xt): Added lapses for the open sign-up; took the January 22 date out of a bullet, which xt may not reach. Aid and fee waiver rest on _ev.
+- **Essex Parks and Recreation (youth programs)** (fixed: ed, wg): Art and knitting are only for students of two schools; Bolton Valley trips are not in the winter brochure. Winter swim dates and price rest on _ev.
+- **Town of Essex Swim Team (TEST)** (fixed: hu): Added the prep team skill rule. Page dates (June 16 to July 24, Monday to Thursday) fit 2025, as the card says.
+- **Essex United Soccer Club** (fixed: tip): When cards are charged is not on the page read. Openings confirmed today.
+- **Girl Scouts in Vermont (troops and day camps)** (fixed: xt): Added a lapse for the 2027 camp dates. The join page gives dues as $80 at the top and $65 in its questions; $80 kept.
+- **Governor's Institutes of Vermont** (fixed: hs, tip, wg, xt): Page now gives January 5 as the opening date. Eligibility names students who go to school in Vermont, not homeschoolers; six campuses in five towns.
+- **Hinesburg Recreation Department (youth programs)** (fixed: wg): The guide gives a school bus for golf only, not riding. Web page lists the programs and takes sign-ups.
+- **Mansfield Nordic Club Bill Koch League** (fixed: tip, wg): Fee waivers are not on the page; it offers a sibling discount and aid for gear leases.
+- **Mansfield United Soccer Club** (fixed: ct, ed, wg): The Fall 2026 page says $35 and a $25 shirt; the older undated page said $30 and $15.
+- **Regal Gymnastics Academy** (fixed: wg, hsp): Homeschool gymnastics is listed for girls; "no tryout" is not stated. Open gym hours and price rest on _ev.
+- **Iroquois Soccer Club** (fixed: web, tip): The old link was for the closed 2026 season on a host that refuses readers. No club site found, so the town page stands in: weak card.
+- **Vibe Volleyball Club (Minis and Juniors)** (fixed: tip, wt, wg): Page says no tryout for Minis and In-House; it says nothing either way for Juniors. In-House dates and gym rest on _ev.
+- **Bolton Valley season-long kids' programs** (fixed: ct, tip, wt, xt): Page says lift ticket, pass and rentals are not included; the card left out the ticket.
+- **Essex Chargers Youth Football** (fixed: web): Neither the card's site nor the one the town links (essexyouthfootball.com) would open, so the town page is the link. Grades and league match; season start rests on the _ev quote for 2025.
+- **Milton Recreation Department (youth programs)** (fixed: tip, wt): Refund terms are not on the page. Web page links the sign-up portal. Thin card: no program names, ages or prices.
+- **Murmurations Aerial Dance youth programs** (fixed: hs, tip, wt): First Saturday belongs to the fabric workshop, not the Little Flyers playshop.
+- **Northern Vermont Youth Football League** (fixed: wg): League site says 17 teams but is an older copy; Williston's October 2026 page says 15, so the count came out.
+- **Shelburne Parks & Recreation (youth programs)** (fixed: web): The card linked a questions page, not sign-up. New link is the town's own online catalog, as in the town rec entry; it refuses automated readers, so open it once in a browser.
+- **Special Olympics Vermont local teams** (fixed: ct): Page mentions no fee at all.
+- **Vermont Ballet Theater School** (fixed: tip, xt): Every class for ages 3 and 4 shows a wait list, not several. Prices, times and addresses match.
+- **Queen City Football Club** (fixed: ed, ag, hu): U8 is birth years 2017 and 2018. Costly travel club, the weakest family pick here: owner may prefer to drop it.
+- **Coutts Summer Camp (Siskin Coutts)** (fixed: hs, xt): All three sign-up forms are linked on the camp page, so the January 1 opening comes out
+- **Vermont Youth Orchestra Association** (fixed: ct, wg, cm, xt): Da Capo's January 4 deadline out; aid isn't stated for Music Together; 'nobody is turned away' goes past the page. Da Capo's $180 rests on the writer's own read
+- **Williston Recreation & Parks (youth programs)** (fixed: ): January 5 deadline out (ends before January 12); prices, grades and lacrosse and camp sign-up timing confirmed
+- **St. Albans Recreation Department (youth programs)** (fixed: hs, xt): Sign-up opens Monday, January 11 at 10 am, before the January 12 cutoff, so it reads as past: tell the owner if anything goes live sooner. Every camp date and price confirmed
+- **Radiate Art Space kids' programs** (fixed: hs): January's Fridays are the 8th and 22nd, not the first and third
+- **Greater Burlington Children's Chorus** (fixed: wg): 'Open to kids from any school' isn't on the page
+- **The Current youth classes and camps** (fixed: hs, xt): Dates and grades confirmed; added lapses for the spring dates. $200, $425 and the 12-spot limit rest on _ev and the writer's product pages
+- **The Ballet School of Vermont** (fixed: hs, xt): January 11 restart comes out (ends before January 12)
+- **Circus Smirkus Camp** (fixed: tip): Skills intensive needs a video too
+- **Old Stone House Museum homeschool workshops and day camp** (fixed: wg): 'Siblings can come along' isn't on the page; newest list read ends December 12, 2026
+- **Craftsbury Outdoor Center Summer Bike Club** (fixed: wg): One of the nine dates may be a week off
+- **Caspian Lake Swim Program** (fixed: tip): How the code gets applied isn't on the page; 2026 season
+- **Fairfax Fletcher Soccer Club** (fixed: ): State address file puts 340 School Road in Fletcher. Site's newest season is fall 2025
+- **St. Albans Recreation swim lessons and Sharks swim team** (fixed: hs): Reef Sharks practice two days with an optional Saturday, Great Whites four
+- **Fairfax Fletcher Youth Basketball** (fixed: ct, hs, tip, wt): Page read twice: kindergarten is $38, and the cutoff was October 13, not 15
+- **The Cafe Youth Center** (fixed: tip): 'Don't have to join anything' isn't on the page
+- **Lamoille County Conservation District forest camps** (fixed: pk, hu): 'No power or running water' is a guess from 'off grid'; 2026 season
+- **Champlain Adaptive Mounted Program (CHAMP)** (fixed: pk): The equestrian center's name isn't on the program's page
+- **Hyde Park Youth Sports** (fixed: ct, tip, wt): 2024 price dropped. The sign-up site still shows spring 2024; only the March 2026 minutes show it running now
+- **Morrisville Soccer Club** (fixed: wg): 'Every fall game stays in the county' isn't on the page
+- **Northwest Little League** (fixed: hs, tip, pk, xt): Page is titled 2027 but its text gives 2026 fees and dates: open the league's own site in a browser, sign-up is probably open now
+- **YWCA Camp Hochelaga** (fixed: ): November 15 opening is past; every date and price confirmed
+- **Ballet Wolcott** (unread): Site's robots.txt failed on every other page, and /classes came only as an undated stored copy with different classes, ages (4 to 16) and days (Tuesdays, Fridays) from the card. _ev covers ages, price and sign-up but not the days: open in a browser before it goes up
+- **Craftsbury Outdoor Center youth ski programs** (fixed: ct): Membership is required. Biathlon from age 10 means rifles: owner's call whether to mention it
+- **St. Albans Nordic youth ski program** (fixed: xt): Added lapses for after the season
+- **Stowe Nordic youth winter ski program** (fixed: xt): Added a lapse for after the season
+- **Stowe Mountain Bike Academy** (fixed: ct, hs, xt): Prices are fall 2026, not 2025. Page footer gives 1878 Mountain Road; camps page gives Cady Hill Lodge at 511
+- **Craftsbury Recreation Committee (youth programs)** (fixed: ct): The committee's page says little or no cost
+- **Summit Path Jiu-Jitsu (kids' class)** (fixed: hu): Gear requirement added
+- **Highgate Parks and Recreation (youth programs)** (fixed: hs): The youngest group runs to February 13
+- **Lamoille Valley Dance Academy** (fixed: hs, xt): January 11 term start comes out (ends before January 12)
+- **Fairfax Parks and Recreation (youth programs)** (fixed: ct, hs, pk, wg, xt): Every Kid's Club date is a Monday, which the card left out; held at BFA Fairfax
+- **Mud City Adventures** (fixed: ed, wg, ag): A new trip every day isn't on the pages; campouts start at 6; no top age on the current pages. 2026 season
+- **Stowe Children's Theatre** (fixed: wg): No class size given, so 'small' comes out. 2026 season
+- **Little Dragons at the Cambridge Community Center** (fixed: tip, wt): The page sends Little Dragons sign-ups to villaricenter.com
+- **Humble Heart Homestead farm camp** (drop): Small private business on a homestead (also called RadFarm) that looks like someone's home, no license or camp hours shown; 2026 facts on the card are right if the owner wants it
+- **Urban Dance Complex** (fixed: n, ct): The site now calls itself Unity Dance Complex (the address still says urbandancecomplex), and payments are due the 1st of each month
+- **Cedar Circle Farm homeschool classes and camps** (fixed: tip, wt, cm, xt): January 3 opening passes before January 12, so it now reads open; the discount code is only for aid families.
+- **EarthWalk Vermont forest school and summer camps** (fixed: ): Sessions' January 5 start passes before January 12; the winter dates stay in the card because they run to February 10. All facts match.
+- **Fenton Chester Skating School** (fixed: tip, ed, xt): Start date passes before January 12. Homeschool skate price and time rest on _ev, page not reopened.
+- **Green Mountain Youth Symphony** (fixed: ct, hs, xt): January 10 start is over before January 12; tuition page prices the orchestras only. Prelude grades rest on _ev.
+- **ROOTS School weekly homeschool program and summer camps** (fixed: wg): 'Pay now' reads as if a 2027 semester were on sale; none is posted.
+- **Fairbanks Museum homeschool classes and vacation camps** (fixed: cm): Camp's printed name used. April camp sign-up is still 'coming soon'.
+- **Monteverdi Music School** (fixed: hs, tip): January 7 start passes before January 12; piano's supported price isn't near half.
+- **Scouting in Vermont (Green Mountain Council)** (fixed: wg, cm): The camp page takes scouts on their own, placed with a host troop. Fees, grades and Frontiers dates rest on _ev and its own source page.
+- **Mad River Valley Soccer Association** (fixed: wg): Page says practices, not every home game, are at Mad River Park.
+- **The Hub: Bradford Teen Center** (fixed: wg): Nothing on the page says what the council does.
+- **East Montpelier Recreation (youth programs)** (fixed: hs, xt): The line about places left at the end of the year will be stale; the page gives one closing date for all grades.
+- **Basement Teen Center** (fixed: hs, ed, tip, wt, xt): January 4 reopening is over; 802-229-9151 is the agency's 24/7 help line, not a number for hours.
+- **Rivendell Recreation Association** (drop): School-run: the page is the Rivendell school district's, for 'the students in our District', run by its athletic director. Keep it as a town rec entry only.
+- **Sage Mountain after-school program and summer camp** (fixed: tip): Optional swap: the page offers rides from three schools, more useful than repeating the aid line. Everything else matches; 2026 camp weeks rest on their own page.
+- **All Together Now school-break and summer camps** (fixed: ct, hs, cm): $88 is the price of the one-day camps; the same figure sits beside the week-long February and April camps, which are still marked 'stay tuned for details'. The last 2026 week ended August 21.
+- **Horizons Day Camp** (fixed: tip, xt, kc): K and grade 1 are full only in sessions 1 to 3; session 4 has space. The page gives no opening date for sign-up. It prints Session 3 as July 16, a typo for July 26 (the other page). Dates, prices and the Route 244 address rest on _ev.
+- **Camp Farnsworth (Girl Scout overnight camp)** (fixed: ct): The $700 sessions are four nights and one five-night session is $1,000. Deposit question can't be settled: the page says both 'PLUS' and 'including the deposit, is shown above', so the card rightly says neither.
+- **St. Johnsbury Recreation Department (youth programs)** (fixed: wg): Voice ('something for every'). Sports, fees and ages rest on the 2025 planner in _ev.
+- **Vermont Children's Theater** (fixed: tip): The song is optional. 2026 season; no 2027 dates yet.
+- **WonderKids after-school and summer program (Rural Arts Collaborative)** (fixed: hs, ed, tip): Wolcott's days added; 'late forms aren't taken' isn't on the page. Summer facts rest on the nonprofit's own page.
+- **Caledonia Flood Soccer Club** (fixed: hs, tip, wt, xt): The dates are announced in January; the tryouts themselves may fall later. The page ties the deposit to the invitation, not to January.
+- **Ole's free skiing for local kids** (fixed: tip, wt): The page asks kids to check in and get a pass before skiing. Street address isn't on it.
+- **Moving Light Dance** (fixed: xt): Facts match; added lapses, since the $80 late fee and the term dates go stale in June.
+- **Barre City Recreation (youth programs)** (fixed: web): The recreation page only links onward; the camps page is where parents see the programs and the sign-up link. Swim lesson price and dates rest on _ev.
+- **Camp Billings** (fixed: kc, wg): Two prices, so no single kc; the page credits an annual fund, not alumni. Lake Fairlee confirmed.
+- **Powers Park swim and tennis lessons** (fixed: hs, tip, src): Active.com isn't an allowed source, so its exact 2026 dates are out. The page doesn't say to sign up by phone.
+- **Mad River Glen seasonal kids' programs** (fixed: ct, tip, pk, xt): Page prints 57 Schuss Pass Road; 5697 McCullough Turnpike isn't on it or in the state address list. High school racing is $355, so 'from $895' was wrong, and price steps run $20 to $200. 'Groups can fill' isn't on the page.
+- **Barre Figure Skating Club** (fixed: hs, tip, wt): The page gives a closing date but no opening one.
+- **Villari's Martial Arts of Barre (kids' classes)** (fixed: hs): There's a Friday kids' class, and Saturday runs into the afternoon.
+- **Kingdom Community Ballet** (drop): A business with no class days, times or dated season; the newest thing on the site is a 2024-25 pay table. Could come back if a 2026-27 schedule turns up.
+- **Sugarbush seasonal kids' programs** (fixed: ag): The freeski competition team takes ages 10 to 18.
+- **Montshire Museum of Science homeschool courses** (fixed: hs, ed, tip, dy, xt): January courses start before January 12; the rocket course is no longer on the page. Ages, times, price, March dates and address confirmed.
+- **Union Arena Skating Club** (fixed: wt, wg, dy, xt): Start dates are before January 12 and the closing date was a stand-in; page doesn't say the show is annual. If xt can't work on dy, drop the third xt entry.
+- **Farm & Wilderness overnight camps** (fixed: ): The January 15 in _su was a stand-in for 'mid January'. Dates, prices, aid range and address confirmed.
+- **Camp Downer** (fixed: kc): Three price tiers, so no single price. Ages, tiers, January 20, 2027 and February 6 confirmed; address is from the about page in _ev.
+- **Rutland Recreation and Parks Department (youth programs)** (fixed: tip, wt, xt): Scholarship page gives January 15 exactly (a standing yearly window). Programs page confirmed; no prices there.
+- **Rutland Town Recreation Department (youth programs)** (fixed: xt): Lapse dates only. Facts confirmed; the March 1 to April 1 window is a standing one with no year.
+- **Northern Stage youth theater classes and camps** (fixed: hs, tip, wt, xt): January 11 opening (confirmed) falls before January 12, so worded to hold either way; keep _su. All else confirmed.
+- **Hartford Parks & Recreation (youth programs)** (fixed: hs, tip, xt): Basketball sign-up closes January 5, before January 12; the free swim session is already full. Camp dates, grades, price and address confirmed; basketball dates and prices rest on _ev.
+- **Central Vermont FC youth soccer** (fixed: ): March 15 in _su was a stand-in for 'mid-March'. Ages, season and open sign-up confirmed; fees and aid are in the info sheet PDF quoted in _ev.
+- **Upper Valley Aquatic Center swim lessons, swim team and Splash Camp** (fixed: xt): Added a lapse for the January session. Dates, prices and ages confirmed; the page prints 2026 for the two spring sign-up dates, plainly a typo (weekdays fit 2027).
+- **Vermont Youth Cycling** (fixed: tip, wt): The July 1 number plate and what scholarships cover are on neither page read nor in _ev. Grades, practices, six races and sites confirmed.
+- **Woodstock Ski Runners kids' programs** (fixed: tip): Page asks every Nordic skier for the pass, not only K to 2. Dates, times, fees and ages confirmed; the $200 family club fee is on the register page, not reopened.
+- **Killington Parks and Recreation (youth programs)** (fixed: tip, wt): This winter's after-school round is over by January 12. Hockey confirmed; its page gives two end dates, and the card gives none.
+- **Vermont Adaptive Ski and Sports** (fixed: ed, wg): The winter location list on the booking page doesn't include Saskadena Six. Season, 14-day rule, sliding scale and address confirmed.
+- **Junction Arts & Media (JAM) youth film camps and club** (fixed: wg): The cap of 18 is for JAM Camp only, not the high school week. Dates, grades, prices and address confirmed.
+- **Barn Day Camp at Farm & Wilderness** (fixed: hs, hu): The 4pm end and the half-day last day aren't on the page. Ages, session dates, activities and prices confirmed.
+- **Woodstock Youth Hockey** (fixed: ct, wg): 'Free all season' is tied to 'this season's' sponsor on an undated page, so worded as such. Home page has no 2026-27 news; newest dated page is 2025-26.
+- **Northern Lights Gymnastics** (fixed: ct): Me & My Shadow is $154, not $175. Session dates, ages and homeschool price confirmed.
+- **Bethany Birches Camp** (fixed: ed): Home page has a 'Camp Is Faith-Based' section, so it's said plainly. 2027 dates are posted but not readable as text; prices rest on _ev.
+- **Rutland Amateur Hockey Association Jr. Spartans** (fixed: ag): No lowest age on the form. 2025-26 fees and dates confirmed and labeled as last season's; rink address rests on the Vermont State page.
+- **West Rutland Recreation Department (youth programs)** (fixed: pk): Boardman Hill Road is both entrance and exit. Winter sign-up, paper form and lockbox confirmed; prices and grades rest on the PDFs in _ev.
+- **Kinhaven Music School junior session** (fixed: wg): Grades 4 and 5 aren't middle school. Dates, tuition, aid and address confirmed.
+- **Junior Horsemanship Clinic at the Green Mountain Horse Association** (fixed: hs, tip, wt, wg): Page doesn't give an April scholarship deadline, and it says both April 17 and June 15 for closing. 2027 entries may be open soon; worth a look before it goes live.
+- **Manchester Parks and Recreation (youth programs)** (fixed: tip): line about separate spring and fall clubs isn't on either page
+- **Brattleboro Skating FUNdamentals** (fixed: hs, tip, wt, xt): session 2 starts before January 12, so the start-date lines came out; page names the office phone, no online sign-up
+- **Northshire Skating Academy at Riley Rink** (fixed: ): start date is before January 12; all else checks
+- **New England Center for Circus Arts youth classes and camps** (fixed: ed): only summer weeks list a show; winter class sign-up closes January 11
+- **Bennington Area Robotics (FIRST Tech Challenge)** (fixed: xt): page doesn't say it hosts a qualifier every winter
+- **Bristol Recreation Department (youth programs)** (fixed: hs, tip, wt, xt): all after-school pottery sessions show full with no wait list
+- **Town Hall Theater youth classes** (fixed: xt): facts check; added a lapse for the spring dates
+- **Vermont Folklife youth music (Fiddleheads and Touring Group)** (fixed: hs, ag, m): touring group page says 13 to 19 on April 15, 2027, and rehearsals September to April
+- **Southern Vermont Arts Center youth classes and camps** (fixed: hsp, xt): acting and woodshop both full, wait list only
+- **Middlebury Parks and Recreation (youth programs)** (fixed: hu): February camp checks; 'already full' line would go stale
+- **GNAT-TV youth media camps and club** (fixed: ed, ag, cm): field trips are for schools, not camp; youth page says 8 and up, only summer says 9
+- **Twin Falls Training Center** (fixed: cm): facts check; added the April camps the page lists
+- **Addison United Soccer Club** (fixed: hs): one May game date is a Saturday
+- **New England Youth Theatre** (fixed: ct, tip): show prices are posted; 'a few weeks ahead' isn't
+- **Brattleboro Music Center youth classes and ensembles** (fixed: ct): choir price isn't given per term
+- **Vermont Wilderness School weekday programs and camps** (fixed: hsp, f): neither page names homeschoolers, so the homeschool line and flag came out; Retreat Farm isn't named as an address
+- **Lake Champlain Maritime Museum day camps and teen expeditions** (fixed: hs, tip, cm, xt): four of seven day camp weeks are full
+- **Common Ground Center day camps** (fixed: ed): page does describe activities
+- **Prospect Mountain Bill Koch Youth Ski League** (fixed: dy, xt): festival fact now rests on a page that was read, and lapses after March
+- **Middlebury Amateur Hockey Association** (fixed: ed): girls' house league and house teams aren't on the page
+- **Bromley Outing Club Junior Instructional Ski Program** (fixed: wg): eight lesson weeks once the February break is out; joins through participating schools only, homeschoolers not mentioned
+- **Middlebury winter skating program** (fixed: xt): facts check; added a lapse for the season dates. It's run with the Middlebury Figure Skating Club, so watch for a second card
+- **Brattleboro Recreation and Parks (youth programs)** (fixed: ct): gymnastics is the dearest program and wasn't in the price line; prices are from fall 2025
+- **Brattleboro Swim Team** (fixed: kc, ct, ed): the $265 form says it is for swimmers who are not Brattleboro residents, though its title says Resident
+- **Northshire Basketball Association** (fixed: hs, pk, ed, wg, f): page puts practices at the middle school and says nothing of games at the rink
+- **Bennington Tennis Center junior programs** (fixed: hs, wg): camp is at Bennington College; year-round play isn't stated
+- **Boys & Girls Club of Brattleboro** (fixed: wg): 'most families qualify' isn't on the page
+- **The Teen Center, Middlebury** (fixed: tip, wg): page doesn't say whether teens sign up
+- **Lincoln Sports** (fixed: ct, hs, tip, wg): camp page now shows 2026, no price and a wait list
+- **Vergennes Swim Team** (fixed: hs, tip): page says no Saturday practice, and a beginner group takes 25-yard swimmers
+- **Point CounterPoint chamber music camp** (fixed: cm): sessions 2 and 3 were missing
+- **Brattleboro Ski Hill kids' lessons** (fixed: hs): lessons page is still 2024-25 and the home page gives no lesson dates for this winter: owner may want to hold it until confirmed
+- **Rouleau-Holley's Martial Arts** (fixed: ed): teens share a class with adults
+- **Kimberly Farms riding programs** (fixed: hs): camp weeks are four days
+- **Magic Mountain youth seasonal programs** (fixed: xt): facts check; added a lapse for the dates
