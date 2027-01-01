@@ -256,8 +256,8 @@
    "phys"
   ],
   "xc": "sport",
-  "ct": "Juniors $100 a season, or $175 for winter and spring together. Winter futsal $105 a session.",
-  "hs": "Juniors play indoors on Sundays, noon to 1pm, January 3 to March 7, then outdoors one weeknight a week from late April to early June. Travel teams play fall and spring.",
+  "ct": "Juniors $100 a season, or $175 for winter and spring together. Spring travel teams $275 to $450 by age.",
+  "hs": "Juniors play indoors on Sundays, noon to 1pm, January 3 to March 7, then outdoors one weeknight a week from late April to early June. Travel teams play fall and spring, with spring practice two weeknights a week and Sunday league games in May. Spring travel sign-up is open now.",
   "m": "all",
   "s": "both",
   "f": "sched",
@@ -275,7 +275,7 @@
   "src": [
    "https://addisonunitedvt.com/juniors",
    "https://addisonunitedvt.com/programs/",
-   "https://addisonunitedvt.com/futsal"
+   "https://addisonunitedvt.com/travel"
   ],
   "_address": "50 Monkton Road, Vergennes, VT 05491",
   "_pin": "Vergennes Union High School",
@@ -305,7 +305,21 @@
     "hs",
     " indoors on Sundays, noon to 1pm, January 3 to March 7, then",
     " indoors on Sundays in winter, then"
+   ],
+   [
+    "2027-05-01",
+    "hs",
+    " Spring travel sign-up is open now.",
+    ""
    ]
+  ],
+  "_su": [
+   {
+    "what": "Spring travel soccer, first league games",
+    "starts": "2027-05-02",
+    "u": "https://addisonunitedvt.com/travel",
+    "q": "May 2, 9, 16, and 23"
+   }
   ],
   "_note": "Spring juniors dates still say 2026 on the page, so only the season is given. School address to confirm at pin check.",
   "ll": null,
@@ -555,6 +569,66 @@
   "_note": "2026 was the last posted registration. League is CVSL on the page.",
   "ll": null,
   "kc": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "n": "Eddy Farm School riding lessons",
+  "t": "Middlebury",
+  "ty": "lesson",
+  "tp": [
+   "pe",
+   "animals"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "xc": "sport",
+  "ct": "Group lesson $45, private lesson $50 for 30 minutes or $65 for an hour",
+  "hs": "Group and private lessons all year, outdoors in good weather and in the indoor arena the rest of the time.",
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "1815 South Street Extension. We've checked but nowhere official lists this information.",
+  "ed": "Horseback riding lessons for beginners through advanced riders, with an indoor arena for winter.",
+  "tip": "Forms for new riders are on the school's contact page.",
+  "wt": "New rider forms are on the contact page.",
+  "wg": [
+   "Lessons from age 6",
+   "Indoor arena in winter",
+   "Beginners welcome"
+  ],
+  "ag": "ages 6 and up",
+  "web": "eddyfarmschool.org/services",
+  "src": [
+   "https://eddyfarmschool.org/services",
+   "https://eddyfarmschool.org/"
+  ],
+  "_address": "1815 South Street Extension, Middlebury, VT 05753",
+  "_pin": "1815 South Street Extension",
+  "_county": "Addison",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://eddyfarmschool.org/services",
+    "We offer private and group lessons for ages 6+, year-round, beginning through advanced abilities."
+   ],
+   "hs": [
+    "https://eddyfarmschool.org/services",
+    "year-round"
+   ],
+   "ct": [
+    "https://eddyfarmschool.org/services",
+    "Group lesson: $45"
+   ],
+   "ag": [
+    "https://eddyfarmschool.org/services",
+    "ages 6+"
+   ]
+  },
+  "kc": 45,
+  "ll": null,
   "ac": null,
   "h": null,
   "checked": "2027-01-01"

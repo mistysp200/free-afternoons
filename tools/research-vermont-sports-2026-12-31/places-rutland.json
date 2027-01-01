@@ -559,6 +559,7 @@
     "q": "all camp weeks must be paid in full no later than May 27, 2027"
    }
   ],
+  "_note": "Price table lists $80 for one child without repeating per week; second reader to confirm it is the weekly price. Late registration fee is $25.",
   "ll": null,
   "kc": null,
   "ac": null,
@@ -864,7 +865,252 @@
    ]
   },
   "hsp": "Daytime karate class for homeschoolers of all ages and abilities; ask for the current time.",
-  "_note": "Homeschool class is on the classes page but not on the posted weekly schedule. Business.",
+  "_note": "Homeschool class is on the classes page but not on the posted weekly schedule. Pricing page gives no separate price for the youngest or homeschool classes. Business.",
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "n": "Barstow Youth Club",
+  "t": "Chittenden",
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "xc": "sport",
+  "ct": "Free through grade 2, $40 a sport for grades 3-4 and $50 a sport for grades 5-6",
+  "hs": "Soccer and flag football in fall, basketball and indoor soccer in winter, baseball and softball in spring through Rutland County Little League.",
+  "m": "all",
+  "s": "both",
+  "f": "sched",
+  "pk": "Fields and gyms around Chittenden and Mendon; fall practices are at the Mendon Recreation Area. We've checked but nowhere official lists this information.",
+  "ed": "Volunteer club for Chittenden and Mendon kids. The youngest get free weekend workshops in soccer, football and basketball, and teams start in grade 3.",
+  "tip": "Sign up for each season on the club's site.",
+  "wt": "Sign up by season on the club's site.",
+  "wg": [
+   "Free weekend workshops through grade 2",
+   "Six sports over the year",
+   "One set price per sport"
+  ],
+  "ag": "prekindergarten to grade 6",
+  "web": "barstow-youth-club.sportngin.com",
+  "src": [
+   "https://barstow-youth-club.sportngin.com/",
+   "https://mendonvt.gov/?p=2786",
+   "https://mendonvt.gov/?p=2778"
+  ],
+  "_address": "223 Chittenden Road, Chittenden, VT 05737",
+  "_pin": "Barstow Memorial School, Chittenden",
+  "_county": "Rutland",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://barstow-youth-club.sportngin.com/",
+    "children from PreK-6th grade"
+   ],
+   "hs": [
+    "https://mendonvt.gov/?p=2786",
+    "Spring: T-ball and Coach Pitch through Rutland County Little League"
+   ],
+   "ct": [
+    "https://mendonvt.gov/?p=2786",
+    "$40 per sport per player"
+   ],
+   "ag": [
+    "https://barstow-youth-club.sportngin.com/",
+    "PreK-6th grade"
+   ]
+  },
+  "rec": 1,
+  "pa": 1,
+  "_note": "The Mendon town page carries the price list; it has no year. The club names no fixed field, so the pin is the school it is named for; school address from the map data.",
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "n": "Castleton Recreation Department (youth programs)",
+  "t": "Castleton",
+  "ty": "rec",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "xc": "sport",
+  "ct": "Registration fee; no price listed",
+  "hs": "Soccer in fall, with a clinic for the youngest, and Adventure Camp in summer. Soccer sign-up closed August 9 in 2026.",
+  "m": "6-10",
+  "s": "both",
+  "f": "sched",
+  "pk": "Castleton Recreation and Activity Center, 47 Mechanic Street. We've checked but nowhere official lists this information.",
+  "ed": "Boys' and girls' soccer teams for grades 3-4, a soccer clinic for kindergarten to grade 2 and a town day camp through grade 6.",
+  "tip": "Programs fill first come, first served, and sign-up is online. New ones go up on the department's page through the year.",
+  "wt": "Programs fill first come, first served.",
+  "wg": [
+   "Soccer clinic from kindergarten",
+   "Summer Adventure Camp for K-6",
+   "Run from the town's own activity center"
+  ],
+  "ag": "kindergarten to grade 6",
+  "web": "castletonvermont.org/home/castleton-parks-and-recreation",
+  "src": [
+   "https://www.castletonvermont.org/home/castleton-parks-and-recreation",
+   "https://www.castletonvermont.org/castleton-recreation-commission/pages/youth-sports"
+  ],
+  "_address": "47 Mechanic Street, Castleton, VT 05735",
+  "_pin": "47 Mechanic Street",
+  "_county": "Rutland",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://www.castletonvermont.org/home/castleton-parks-and-recreation",
+    "Soccer 2026, Grades 3 and 4 Boys"
+   ],
+   "hs": [
+    "https://www.castletonvermont.org/home/castleton-parks-and-recreation",
+    "Soccer Registration Closing August 9!"
+   ],
+   "ag": [
+    "https://www.castletonvermont.org/home/castleton-parks-and-recreation",
+    "Adventure Camp (K-6), Summer 2026"
+   ]
+  },
+  "rec": 1,
+  "_note": "Prices sit in HeyGov forms that need scripts. August 9 is from a news item next to the 2026 listings.",
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "n": "Killington Sharks Swim Team",
+  "t": "Killington",
+  "ty": "swim",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "xc": "swim",
+  "ct": "Team fee, no price listed. Junior Sharks is free.",
+  "hs": "June to early August. In 2026, younger swimmers practiced weekday mornings at 9am and older ones in the evening, with a meet or two a week.",
+  "m": "6-8",
+  "s": "out",
+  "f": "sched",
+  "pk": "Johnson Recreation Center pool, 2782 River Road. We've checked but nowhere official lists this information.",
+  "ed": "Summer team for ages 5-18 at the town's outdoor pool, racing other Vermont teams through districts in late July.",
+  "tip": "Kids need to swim one 25-yard length on their own. Junior Sharks is a free group for kids who are curious but not there yet.",
+  "wt": "Junior Sharks is free for kids not ready to race.",
+  "wg": [
+   "Free tryout group for new swimmers",
+   "Morning or evening practice",
+   "One length of the pool is enough to join"
+  ],
+  "ag": "ages 5-18",
+  "web": "killingtonsharks.swimtopia.com",
+  "src": [
+   "https://killingtonsharks.swimtopia.com/",
+   "https://killingtonsharks.swimtopia.com/registration",
+   "https://killingtonsharks.swimtopia.com/location"
+  ],
+  "_address": "2782 River Road, Killington, VT 05751",
+  "_pin": "Johnson Recreation pool",
+  "_county": "Rutland",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://killingtonsharks.swimtopia.com/location",
+    "Johnson Recreation Center, 2782 River Rd, Killington"
+   ],
+   "hs": [
+    "https://killingtonsharks.swimtopia.com/",
+    "5–10 years: Practice Monday–Friday, 9:00–9:45 am"
+   ],
+   "ct": [
+    "https://killingtonsharks.swimtopia.com/",
+    "there is no fee"
+   ],
+   "ag": [
+    "https://killingtonsharks.swimtopia.com/registration",
+    "Swimmers aged 5 to 18"
+   ]
+  },
+  "_host": "Herbert I. Johnson Recreation Area",
+  "_hostTown": "Killington",
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01"
+ },
+ {
+  "n": "Slate Valley Trails youth mountain biking",
+  "t": "Poultney",
+  "ty": "lesson",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "xc": "sport",
+  "ct": "Team practices are free. Racing is $50 a race or $150 for the season. Camp fee; no price listed",
+  "hs": "Mountain bike camp in July and early August, 9am to 2pm. The youth team practices Monday and Thursday evenings from July to mid-October, with races from late August.",
+  "m": "6-10",
+  "s": "out",
+  "f": "sched",
+  "pk": "Fairgrounds Trailhead, 131 Town Farm Road, which has its own parking lot.",
+  "ed": "Week-long bike camps for ages 7-12 and a Vermont Youth Cycling team for grades 5-12, beginners included. Teens 13-18 can apply for a paid trail-building job in early summer.",
+  "tip": "Ask ahead for a loaner bike or helmet, since there are only a few. Camp has financial aid.",
+  "wt": "Loaner bikes and helmets are available if you ask early.",
+  "wg": [
+   "Free team practices for grades 5-12",
+   "Loaner bikes and helmets",
+   "Camp weeks for ages 7-12"
+  ],
+  "ag": "ages 7-18",
+  "web": "slatevalleytrails.org/svt-summer-youth-programming",
+  "src": [
+   "https://slatevalleytrails.org/youth-mountain-bike-camp/",
+   "https://slatevalleytrails.org/taconic-cycling-club-vermont-youth-cycling/",
+   "https://slatevalleytrails.org/teen-trail-blazers/"
+  ],
+  "_address": "131 Town Farm Road, Poultney, VT 05764",
+  "_pin": "Fairgrounds Trailhead",
+  "_county": "Rutland",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://slatevalleytrails.org/taconic-cycling-club-vermont-youth-cycling/",
+    "Grades 5–12, from novice to advanced riders"
+   ],
+   "hs": [
+    "https://slatevalleytrails.org/taconic-cycling-club-vermont-youth-cycling/",
+    "Mondays and Thursdays, 5:30–7:30 PM, July 6 through October 15"
+   ],
+   "ct": [
+    "https://slatevalleytrails.org/taconic-cycling-club-vermont-youth-cycling/",
+    "A VTYC membership for racing is $150"
+   ],
+   "ag": [
+    "https://slatevalleytrails.org/youth-mountain-bike-camp/",
+    "Kids ages 7-12"
+   ]
+  },
+  "_host": "Slate Valley Trails, Fairgrounds Trailhead",
+  "_hostTown": "Poultney",
+  "_note": "All dates are 2026's. Parking lot is on the state/open map data, not the program page.",
   "ll": null,
   "kc": null,
   "ac": null,

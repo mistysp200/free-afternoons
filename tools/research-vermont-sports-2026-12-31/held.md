@@ -112,14 +112,14 @@
 - Kingdom East after-school (KEAP), free cross-country skiing from January 5 | Burke and district | https://www.kingdomeast.org/keap-xc-skiing-2027 | school-district run | no card
 - Northeast Kingdom Hockey Association, NEKHA Guardians (was LAYHA) | Lyndon | https://www.chesterarena.org/youth-hockey/ | the arena page says 8U to 16U, beginner to advanced; the club's own site https://www.layha.org/ stops in September 2024 | a current club page with registration or learn-to-play
 - Northeast Kingdom Aquatics swim team | Lyndon | https://northeastkingdomaquatics.org/ | ages 6-18, September to February at the Lyndon college pool, but the site's text looks like 2022 and the newest sign-up seen was 2024-25 | a 2026-27 date
-- NEK Warriors Soccer Club | Craftsbury, Hardwick area | https://www.facebook.com/NortheastKingdomWarriors | U8 to U14+, six teams in June 2026 by the Hardwick Gazette, home games at Dustan Field in Craftsbury; no website, only Facebook | the Facebook page opened in a browser
+- NEK Warriors Soccer Club | Craftsbury, Hardwick area | https://www.facebook.com/NortheastKingdomWarriors | U8 to U14+, six teams in June 2026 by the Hardwick Gazette, home games at Dustan Field in Craftsbury; no website, only Facebook | the Facebook page opened in a browser; Facebook doesn't allow our reader. Vermont Soccer lists it as a member, Northeast Kingdom SC
 - Craftsbury Little League | Craftsbury | https://clubs.bluesombrero.com/craftsburybaseball | site opens with only a field and an address; a 2025 news piece says T-ball to Majors, ages 4-12, as a division of Lamoille County Little League | ages and 2027 sign-up on its own page
 - St. Johnsbury Baseball & Softball | St. Johnsbury | https://www.stjbaseballsoftball.com/ | linked from the town page, but the site would not open | the site opened in a browser; likely a strong card with a spring sign-up
 - Lyndon Area Youth Soccer | Lyndon | http://www.lyndonareayouthsoccer.com | named on the town page, site did not answer | a working page
 - Lyndon Youth Baseball & Softball | Lyndon | Facebook only | named on the town page | a recent post
 - Kingdom Trails youth programs (bike club, KT Kids Ride, Singletrack Sisters) | Burke | https://www.kingdomtrails.org/youth-programming | after-school clubs run through schools; no dates, ages or prices for the summer rides | a 2027 summer page
 - Derby Wildcats Soccer Club, North Country Jr Hoops, Junior Falcon Football | Derby and Newport | no website found | Derby approved more soccer fields for the Wildcats in November 2026, so they're active | any page of their own
-- Orleans County FC, Caledonia Flood | Orleans and Caledonia | no website found | soccer clubs named as opponents in a June 2026 Hardwick Gazette piece | their own pages
+- Orleans County FC | Orleans County | no website found | soccer club named as an opponent in a June 2026 Hardwick Gazette piece | their own pages
 - Coventry basketball camps | Coventry | https://coventryvt.org/basketball-camps-2/ | a picture flyer with no readable text | the flyer read by eye
 - Dynamic Defensive Dojo | Glover | Facebook only | kids' karate at Glover Town Hall, newest word 2014 | a recent post
 - Lyndon Outing Club kids' lessons | Lyndon | https://skilyndon.com | page comes back empty | a browser
@@ -130,6 +130,7 @@
 - Coutts-Moriarty Camp | Derby | no site opened | 4-H camp, age and dates not read
 
 ## For others
+- league: Northern Vermont Youth Football League https://www.northernvermontyouthfootball.com/ has the Lyndon Vikings, St. Johnsbury Raiders and North Country Falcons; flag grades 1-4, tackle grades 5-8, mid-August to early November. Caledonia Flood Soccer Club is in nek-places.json. Vermont Soccer member list: https://www.vermontsoccer.org/club-membership/
 - snow: Burke Mountain and Jay Peak seasonal kids' programs, Lyndon Outing Club https://skilyndon.com , Adaptive Sports Partners at Burke and Jay https://adaptivesportspartners.org/ , Memphremagog Ski Touring Foundation (Derby), Ice Haus learn-to-skate (private rentals only on its page)
 - snow: skating school, girls' hockey and the Craftsbury bike club are already in nek-places.json
 - arts: EPIC Music, Circus Smirkus Camp, Vermont Children's Theater and Kingdom Community Ballet are in nek-places.json. North Country Chorus youth chorus (Wells River area) https://www.vermontpublic.org/vermont-events-calendar/event/north-country-chorus-holiday-concerts-with-royal-towne-brass-quintet-and-youth-chorus-14-11-2026-18-27-03
@@ -145,22 +146,24 @@
 Lists walked: official map names for the three counties (about 6,000 rows filtered to kids' programs), Morristown's summer camp and youth resource page, Champlain Islands resource guide.
 Also walked January 1, 2027: St. Albans, Swanton, Highgate, Fairfax, Enosburgh and Cambridge Community Center MyRec lists; Stowe and Morristown rec catalogs (run on scripts, read empty); St. Albans Town's league links; Healthy Lamoille Valley's youth sports directory (about 30 names); Northern Vermont Youth Football's team list (17).
 - Dance in the Isle | Grand Isle | https://danceintheislevt.com/timetable/ | real kids' classes with ages and times at 6 Reynolds Road, but its home page carries a hidden-looking block of links to illegal marketplaces, so the site looks hacked | settle: owner looks at the site, or the studio cleans it
-- Lyra Dance Company | Enosburgh | https://www.lyradancecompany.com/ | site wouldn't open | one more try
 - The Roxy Dance Studio | Swanton | http://www.theroxydancestudio.com/ | site wouldn't open | one more try
-- Ballet Wolcott | Wolcott | http://www.balletwolcott.com/ | site wouldn't open | one more try
 - Martial Way Self Defense Center | St. Albans Town | http://vtmartialarts.com | site wouldn't open | one more try
 - Dunlavey's Black Belt Academy | Morristown | http://www.dunlaveybba.com | says classes from age 3 and a new home at 559 Harrel Street, but no year, times or prices | a dated schedule
 - Method Brazilian Jiu Jitsu | Morristown | http://methodjiujitsuvt.com | site wouldn't open | a live page
-- Northwest Little League | Swanton | leagues.bluesombrero.com/northwestlittleleaguevt | page errors; the newest word is Swanton Rec's January 2024 note that sign-up closes March 1 | a live 2027 page
-- St. Albans Little League | St. Albans | https://www.stabaseball.org/ | named by St. Albans Town as the town's league; site wouldn't open | one more try
+- St. Albans Little League | St. Albans | https://www.stabaseball.org/ | named by St. Albans Town as its league; site would not open on three tries | open it in a browser
 - St. Albans Steelers youth football | St. Albans | northernvermontyouthfootball.com | named by St. Albans Town; team tab wouldn't open | the team page with a season
 - Patriots Youth Football | Fairfax | https://sites.google.com/view/patriotsyouthfootball/home | takes 14 towns (Fairfax, Georgia, Fletcher, Fairfield, Bakersfield, Enosburg, Waterville, Westford, Cambridge, Jeffersonville, Johnson, Hyde Park, Morrisville, Stowe) but its newest date is August 2021; still on the league's team list | any 2026 page
 - Morrisville Baseball Softball Association | Morristown | https://mbsavt.wordpress.com/ | newest date is 2018 | a 2026 page or post
-- Cambridge Youth Soccer | Cambridge | http://www.cambridgeyouthsoccer.net/ | site wouldn't open | one more try
 - Morrisville Basketball Association | Morristown | https://www.morrisvillebasketballassociation.com/ | site wouldn't open | one more try
 - Frequency & Sound music lessons | South Hero | http://www.frequencyandsound.com/lessons | private lessons from age 6 by a small studio, no prices | owner's call, reads like private teaching
 - Mary Elizabeth Farm School farm and forest programs | Cambridge | http://maryelizabethfarmschool.com/ | after school, vacation days and camps through age 15 at 1867 Lower Pleasant Valley Road; the program pages wouldn't open | the after-school page with days and price
 - Northwestern Riding and Driving Club | Fairfax | http://www.nwrdcvt.com | a Pee Wee Gymkhana is named with no dates or ages | a 2027 calendar
+- Cambridge Youth Soccer | Cambridge | http://www.cambridgeyouthsoccer.net/ | site wouldn't open; it books the Cambridge Community Center for futsal on Tuesdays, so it's running | its own page with grades and season
+- Johnson Recreation | Johnson | https://www.johnsonrecreationvt.com/ | lists soccer, basketball, futsal, ski and ride and Little League, but its newest date is August 2023 and the town's coordinator job is vacant | any 2026 program page
+- Georgia United Soccer Club | Georgia | no page of its own found | ran a 22-team youth tournament in September 2025 (local paper) | its sign-up page, then it's Georgia's town rec line too
+- LEAPS after-school and Lamoille North's Afterschool Connection are school-run: town rec lines for Berkshire and Waterville only, no cards
+- Swanton gymnastics | Swanton | swantonvt.myrec.com ProgramID=29857 | marked unavailable | a new session
+- Islands rec soccer sign-up | South Hero | https://2026-islands-recreation-soccer.cheddarup.com | page errors; would settle North Hero, Isle La Motte, Alburgh and Grand Isle | open it in a browser
 - FNESU LEAPS after-school and summer camps (Bakersfield, Berkshire, Enosburgh, Montgomery, Richford, Sheldon) | https://sites.google.com/fnesu.org/fnesuleapsafterschool/summer-camps | run by the school district, so no card
 For others
 - arts: Spruce Peak Arts (Stowe), https://sprucepeakarts.org/arts-in-education/
@@ -213,10 +216,33 @@ For others
 ## west
 
 # west held (Rutland and Addison counties)
-## Leads lined up, not opened yet
-- rec sites: bristolvt.myrec.com, middleburyvt.myrec.com, vergennesvt.myrec.com, pittsfordvt.myrec.com, killingtonvt.myrec.com (info/activities/default.aspx?type=activities)
-- poultneyvt.gov news (Poultney Rec), fairhavenvt.gov/?p=3415, shorehamvt.us/rec-department, starksborovt.org/starksboro-sports-program, monktonvt.com/monkton-rec/programs/, sites.google.com/view/monktonlittleleague, wallingfordvt.com/summer-recreation-program/, middlax.com, vergennesdowntown.org/recreation, downtownrutland.com/servicesdowntown/vtmartialarts
-- program sites to open: rutlandrec.com/aquatics /scholarship /wrestling /goplay, rutlandbgclub.org, bgcvergennes.org, teencentervt.org, mentorconnector.com, addisonunitedvt.com, starksborosports.com, bristolrecclub.org, headoverheelsvt.com, portal.iclasspro.com/cobragymnastics, peakallstars.com, vermontclimbing.com, koroken.com (VT Martial Arts Academy), lorerutland.com, dasilvaskarate.com, rutlandjiujitsu.com, mbjiujitsu.com, tkdkicks.net, aikidovermont.org, rutlandarearobotics.org, starbasevt.org, maltvt.org, willowell.org, eddyfarmschool.org, reinbowridingcenter.org, smokeyhouse.org, slatevalleytrails.org, killingtonmountainbikeclub.org, castletonvermont.org/home/castleton-parks-and-recreation, westrutlandvt.org/recreation, forgetmenotfarmvt.org, triplethreatvt.com, warriorspathmma.com, sunnyslopefarm.wixsite.com, bristol-pack-543.square.site
+## Held, with what would settle it
+- Commodore Club | Vergennes | https://vergennesvt.myrec.com/info/activities/program_details.aspx?ProgramID=30131 | free after-school club, grade 5 and up, 20 Armory Lane, open to Vergennes, Ferrisburgh, Panton, Waltham, Addison; listing still dated September 2025 to March 2026 and closed | a call or a 2026-27 listing. Strong card if running. It seems to follow the old Boys & Girls Club of Greater Vergennes at the same address (bgcvergennes.org would not open)
+- The Bristol Hub teen center and skatepark | Bristol | https://bristolvt.myrec.com/info/facilities/details.aspx?FacilityID=15697 | open, 110 Airport Drive, but the town's pages give no teen hours, ages or cost | hours from the town
+- Poultney Recreation | Poultney | https://www.poultneyvt.gov/boards-meetings/recreation-commission | summer tennis, basketball, soccer, arts; newest news is 2025 and poultneyrecreation.com errors for the reader | its site in a browser
+- Fair Haven Recreation | Fair Haven | https://www.fairhavenrec.com/ | names seasonal sports and summer camp, no list, dates or ages | a program list
+- Salisbury swim program and Little League | Salisbury | https://www.townofsalisbury.org/recreation | both pages open empty | the pages in a browser
+- Middlebury Area Little League | Middlebury | https://www.middleburyarealittleleague.com/ | town page sends families there; site errors for the reader | 2027 sign-up dates in a browser
+- Mt. Abe Little League | Bristol, Lincoln, Monkton, New Haven, Starksboro | https://clubs.bluesombrero.com/mtabell | site errors for the reader | same
+- Rutland County Little League | Rutland | no site of its own found, only a donation page | its sign-up site. Mendon, Clarendon and Barstow kids play in it
+- Vergennes Area Youth League Baseball & Softball | Vergennes | named on vergennesdowntown.org, no site found
+- Bristol Youth Sports (football, field hockey, lacrosse, wrestling) | Bristol | Google site asks for a sign-in | a public page
+- Rutland Area Robotics | Rutland area | https://rutlandarearobotics.org/ | LEGO robot teams for ages 9-16 and high school teams; no address, season or cost | any of those
+- TaeKwon Do KICKS | Middlebury, Vergennes, Orwell | https://www.tkdkicks.net/ | family classes, no times or addresses | a class schedule
+- Peak All Star Cheer | Rutland area | https://peakallstars.com/ | no address, ages in pictures only | address and a class list
+- Warrior's Path MMA | Killington | https://warriorspathmma.com/ | kids' classes named, no ages or times
+- Smokey House Center | Danby | https://smokeyhouse.org/ | youth program works through groups; no sign-up seen
+- Reinbow Riding Center | Shrewsbury and Danby | https://www.reinbowridingcenter.org/ | moving, no ages or prices
+- Lore Rutland, Triple Threat Sports, Mentor Connector | no kids' class list, one private coach, and one-to-one mentoring only
+- Rutland Jiu Jitsu, MB Jiu Jitsu, Atletico Middlebury, Weybridge, Pawlet and Middletown Springs town sites | would not open
+- Rutland Recreation prices and dates | secure.rec1.com runs on scripts | the catalog in a browser
+## For others
+- snow: Middlebury Amateur Hockey Association, https://www.middhockey.com/program/maha-youth-hockey/33572 (ages 5 up, Memorial Sports Center, learn to play in October and November); Middlebury winter skating program, https://middleburyvt.myrec.com/info/activities/program_details.aspx?ProgramID=29930; Rutland skating lessons, https://www.rutlandrec.com/icearena; Rutland Amateur Hockey (site bars readers); Starksboro ski and ride
+- arts: Middlebury Studio School kids' classes, https://www.middleburystudioschool.org/kids-teens (clay from age 5 and 8, drawing and painting ages 7-11, sessions from January 11, $75 to $175, two addresses); Bristol after-school clay and dance are on the Bristol Recreation card
+- league: Northern Vermont Youth Lacrosse, https://leagues.teamlinkt.com/nvtyll/About
+## Walked
+- MyRec lists for Bristol, Middlebury, Vergennes, Pittsford, Killington, Brandon, in full. Town sites for all but Goshen, Granville, Hubbardton, Ira, Sudbury, West Haven and Whiting (not looked up) and those that would not open. Rutland Rec program list, Boys & Girls Club sites.
+- Not reached: Forget-Me-Not Farm, Sunny Slope Farm, Middlebury College lessons and camps, Castleton college camps, Starbase, Brandon and Pittsford summer programs (not posted yet).
 
 ## windsor
 
@@ -226,30 +252,36 @@ For others
 - Springfield Parks & Recreation | Springfield | https://www.springfieldvtparksandrec.com/ | its program pages are closed to automated readers; the one page that answered shows fall 2024 (soccer and flag football $20, tackle football $50) | a browser look at its 2026-27 list; it should get a card
 - Ludlow Parks & Recreation | Ludlow | https://ludlow.vt.us/parks-rec | sign-up site closed to automated readers; the only form found is from 2018 | a browser look at ludlowvtparksandrec.com; it should get a card (91 kids in fall 2026 soccer)
 - Cavendish, Royalton and Sharon recreation | pages name the sports but no dates, and Sharon and Royalton show no season year | a 2026 or 2027 date, or a phone call; cards after that
-- Woodstock Youth Hockey | Woodstock | https://www.woodstockyouthhockey.org/ | undated learn-to-play page (ages 4-8, free) beside a 2025-26 girls' page; rink is Union Arena | a 2026-27 date
 - Dreamz in Motion Dance | Springfield | http://www.dreamzinmotion.com/ | 2026-27 sign-up open, but no children's ages or class times on the page; would be a third dance studio in town
-- Northern Lights Gymnastics | Hartford | https://portal.iclasspro.com/northernlights | the class portal runs on scripts | a browser look; likely a good card (94 Olcott Drive)
 - White River Ballet Academy | Hartford | http://wrbacademy.org | no classes, ages or times on the home page | its class page
 - Dancer's Corner | Hartford | http://www.dancerscorner.net | site would not open | try again
 - USA Karate | Hartford | http://www.sullivansusakarate.com/whiteriverjunction | site would not open
 - JLS Martial Arts | Springfield | http://www.jlsmartialarts.vpweb.com/ | site would not open
 - The Junction teen center (LISTEN) | Hartford | http://www.listencommunityservices.org/junction | old address is dead | LISTEN's present site
-- CraftStudies | Hartford | https://craftstudies.org/ | server error | try again
 - BarnArts Summer Youth Theater | Barnard | https://barnarts.org/summer-youth-theater/ | newest season on the page is 2025, sign-up opens in February | a 2026 or 2027 show
 - Fletcher Farm School (Create Together) youth camps | Ludlow | https://createtogethervt.org/youth-camps | ages 8-14 camps, no dates, places or prices | 2027 dates
 - Okemo Mountain School adventure camp | Ludlow | newest dates are 2018
 - Green Mountain Bible Camp | Bethel | http://www.gmbcvt.org/ | a one-week family camp, 2026 dates only, no ages
 - Seven Stars Arts Center | Sharon | https://www.sevenstarsarts.org/music-instruction.html | private teachers, no kids' class listed
-- StoneLedge Stables farm school | Norwich | http://www.stoneledgestables.org/ | Monday Farm School and Fridays on the Farm, no ages, times or prices | its program page
 - Delaney Stables | West Windsor | http://www.delaneystables.com/ | lessons and camps for kids, no ages, prices or dates
 - Children's Art Studio of Norwich | http://www.childrensartstudionorwich.com/ | one teacher's studio, moving in spring, no class list
 - Change the World Kids | Woodstock | http://www.changetheworldkids.org/ | site would not open | try again
-- Shobu Aikido | Woodstock | http://www.shobuaikidovermont.com/ | no kids' class on the home page
 - Archytas Robotics | Bethel, Sharon | https://www.archytas.org/ | DON'T LINK: the address now belongs to someone else who says they aren't the team (FRC 6933)
 - Bald Mountain Theater | Rochester | DON'T LINK: its address now leads to an unrelated site
+- StoneLedge Stables | Norwich | https://stoneledgestables.org/summer-farm-school | newest dates are 2025 (Fridays on the Farm ages 2-5, $385; farm camp weeks $385) | 2026 or 2027 dates
+- Rochester Recreation (basketball grades 3-6 $25, soccer pre-K to 5, Tri-Town Baseball ages 4-12 $30 to $45) | https://rochestervermont.org/recreation-department/ | no season year on any page | a date; then it should get a card
+- Hartford youth football | Hartford | no site found beyond a league finder entry
+- Shobu Aikido | no kids' class on its schedule
+- TRSU after-school and summer program | Ludlow, Chester | https://sites.google.com/trsu.org/trsu-asp/summer | run by the school district, so no card
+- Weston Theater Company | its page says children's and teen programs are suspended
+- Ascutney Trails youth bike club | West Windsor | https://www.ascutneytrails.com/youth-programs/youth-bike-club-sign-up | ages 3-17, rides 5 to 6:30pm at the Ascutney Outdoors lower lot, free for members; no year or day given and the club's present menu has no youth section | a 2026 or 2027 ride date
 
 ## For others
-- snow: Saskadena Six Pre-Runners, Pomfret, ages 4-6, Sundays January 3 to February 7, $599 plus a season pass, https://www.woodstockinn.com/do/events/saskadena-six-pre-runners-development-program ; Saskadena Six lessons, https://www.saskadenasix.com/winter/winter-lessons-programs ; Ascutney Outdoors T-bar (no lessons, ages 6 and under free), https://www.ascutneyoutdoors.org/skiing/ ; Hartland Winter Trails ski club is in the Hartland Recreation card
-- arts: Kinhaven junior session, Weston, https://kinhaven.org/junior-session/ ; Weston Theater Company education, https://westontheater.org/philosophy-programs
-- club: Farm & Wilderness camps, Plymouth, https://www.farmandwilderness.org/camps/barn-day-camp ; BSA Troop 260, Wilder
+- snow: Saskadena Six Pre-Runners (skiers ages 4-6) and Ride Crew (snowboarders ages 6-12), Pomfret, Sundays January 3 to February 7, $599 plus a season pass, https://www.woodstockinn.com/do/events/saskadena-six-pre-runners-development-program ; Saskadena Six lessons, https://www.saskadenasix.com/winter/winter-lessons-programs ; Ascutney Outdoors T-bar (no lessons, ages 6 and under free), https://www.ascutneyoutdoors.org/skiing/ ; Hartland Winter Trails ski club is in the Hartland Recreation card
+- club: Farm & Wilderness overnight camps for ages 9-17, Plymouth (the day camp has a card), https://farmandwilderness.org/ ; BSA Troop 260, Wilder
 - New Hampshire, no Vermont card: Upper Valley Circus Camp (West Lebanon; camps February 22-26, April 19-23, July and August 2027; summer sign-up opens February 1, https://uvcircus.com/camps) and New England School of the Arts (Lebanon; camps February 22-26 and April 19-23, $650 a week, https://www.nesarts.org/about-springcamp). Neither has a live New Hampshire card.
+
+## Lists walked
+- Program lists of Norwich (26 names), Hartland (10), Windsor (10), Woodstock (5) and Hartford; Norwich's list of area vacation camps (about 30); Woodstock chamber's camp list (6); the youth, sport, arts and riding names on the local map for the county (read all, opened about 25 sites); town sites of Andover, Baltimore, Barnard, Plymouth, Pomfret, Reading, Stockbridge and Weathersfield.
+- Not reached: Springfield's and Ludlow's own program lists, Windsor's spring list, King Arthur Baking's kids' camps in Norwich (calendar runs on scripts: https://www.kingarthurbaking.com/baking-school/calendar), High Horses in Sharon, Hartford's youth skating and hockey at Barwood Arena, martial arts in Hartford and Springfield.
+- Town rec lines left empty: Andover, Baltimore, Plymouth, Stockbridge, Weathersfield.

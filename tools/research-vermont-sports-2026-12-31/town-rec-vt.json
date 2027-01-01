@@ -24,6 +24,11 @@
   "listing": "Northwest Valley Ducks Youth Football",
   "checked": "2027-01-01"
  },
+ "Andover": {
+  "none": 1,
+  "looked": "Town website home page, Chester's recreation page and its 2026 program sheet. Andover kids go to school with Chester's, but neither page says the program takes them.",
+  "checked": "2027-01-01"
+ },
  "Arlington": {
   "by": "Arlington Soccer Club",
   "kind": "league",
@@ -62,6 +67,22 @@
   "listing": "Northwest Valley Ducks Youth Football",
   "checked": "2027-01-01"
  },
+ "Baltimore": {
+  "none": 1,
+  "looked": "Town website; Springfield and Chester recreation pages don't name Baltimore.",
+  "checked": "2027-01-01"
+ },
+ "Barnard": {
+  "kind": "league",
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://www.woodstockvtbaseball.com/about",
+  "listing": "Woodstock Area Youth Baseball",
+  "by": "Woodstock Area Youth Baseball, with T-ball at the Woodstock Recreation Center",
+  "_note": "Named on the league's own page. For other sports nothing names the town; the town's recreation committee looks after the fields only.",
+  "checked": "2027-01-01"
+ },
  "Barnet": {
   "none": 1,
   "looked": "Town website: beach and school, no youth program named."
@@ -92,6 +113,11 @@
   "none": 1,
   "looked": "Village Pageant Park page and Orleans Central Supervisory Union athletics page: no youth program named."
  },
+ "Belvidere": {
+  "none": 1,
+  "looked": "No town recreation page found, and the county's youth sports directory has no Belvidere entry.",
+  "checked": "2027-01-01"
+ },
  "Bennington": {
   "by": "Bennington Recreation Center, run by the Berkshire Family YMCA",
   "kind": "own",
@@ -110,6 +136,18 @@
   "_note": "Baseball through Bennington Little League, fall soccer through Southshire Youth Soccer, each with its own card.",
   "checked": "2027-01-01"
  },
+ "Benson": {
+  "none": 1,
+  "looked": "Town site address now belongs to someone else. Boys & Girls Club of Rutland County runs an after-school club there, not sports. Searches with Fair Haven and Castleton found no team page.",
+  "checked": "2027-01-01"
+ },
+ "Berkshire": {
+  "by": "LEAPS, the free after-school program at Berkshire Elementary",
+  "kind": "school",
+  "sports": [],
+  "url": "https://sites.google.com/fnesu.org/fnesuleapsafterschool/home",
+  "checked": "2027-01-01"
+ },
  "Berlin": {
   "by": "Paine Mountain Little League",
   "kind": "regional",
@@ -120,6 +158,16 @@
   "url": "https://sites.google.com/view/painemtnll/programs/registration",
   "listing": "Paine Mountain Little League",
   "_note": "The league says West Berlin. The rest of Berlin may go to Central Vermont Little League.",
+  "checked": "2027-01-01"
+ },
+ "Bethel": {
+  "by": "Bethel Recreation",
+  "kind": "own",
+  "sports": [
+   "swim lessons"
+  ],
+  "url": "https://townofbethelvt.com/index.asp?SEC=D4BD6582-C569-4E9A-92DE-85DD05EB34EB",
+  "_note": "Weak: the page's rates are headed 2019. No team sports named.",
   "checked": "2027-01-01"
  },
  "Bloomfield": {
@@ -188,6 +236,16 @@
   ],
   "url": "https://vtbrattleboroweb.myvscloud.com/webtrac/web/",
   "listing": "Brattleboro Recreation and Parks (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Bridgewater": {
+  "kind": "league",
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://www.woodstockvtbaseball.com/about",
+  "listing": "Woodstock Area Youth Baseball",
+  "by": "Woodstock Area Youth Baseball, with T-ball at the Woodstock Recreation Center",
   "checked": "2027-01-01"
  },
  "Bridport": {
@@ -262,7 +320,7 @@
    "basketball",
    "cheer"
   ],
-  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "url": "https://www.kingdomeast.org/athletics",
   "checked": "2027-01-01",
   "_note": "School-district teams, PreK-8, run through the town's own school. "
  },
@@ -301,9 +359,30 @@
   "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
   "checked": "2027-01-01"
  },
+ "Cambridge": {
+  "by": "Cambridge Youth Soccer, which plays indoors at the Cambridge Community Center",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "futsal"
+  ],
+  "url": "https://cambridgeccvt.myrec.com/info/facilities/details.aspx?FacilityID=14696",
+  "checked": "2027-01-01"
+ },
  "Canaan": {
   "none": 1,
   "looked": "Town recreation park and calendar pages and Canaan Schools clubs page: fields, no youth program named."
+ },
+ "Castleton": {
+  "by": "Castleton Recreation Department",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "summer camp"
+  ],
+  "url": "https://www.castletonvermont.org/home/castleton-parks-and-recreation",
+  "listing": "Castleton Recreation Department (youth programs)",
+  "checked": "2027-01-01"
  },
  "Cavendish": {
   "by": "the Cavendish Recreation Department",
@@ -319,8 +398,21 @@
   "checked": "2027-01-01"
  },
  "Charleston": {
-  "none": 1,
-  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page."
  },
  "Charlotte": {
   "by": "Charlotte Recreation",
@@ -359,6 +451,29 @@
   "listing": "Chester Recreation Department (youth programs)",
   "checked": "2027-01-01"
  },
+ "Chittenden": {
+  "by": "Barstow Youth Club",
+  "kind": "regional",
+  "serves": [
+   "Mendon"
+  ],
+  "sports": [
+   "soccer",
+   "flag football",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://barstow-youth-club.sportngin.com/",
+  "listing": "Barstow Youth Club",
+  "checked": "2027-01-01"
+ },
+ "Clarendon": {
+  "none": 1,
+  "looked": "Town site and recreation committee pages: the committee keeps the park and a baseball field used by Rutland County Little League, but no kids' program or sign-up is listed.",
+  "checked": "2027-01-01"
+ },
  "Colchester": {
   "by": "Colchester Parks & Recreation",
   "kind": "own",
@@ -380,7 +495,7 @@
    "basketball",
    "cheer"
   ],
-  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "url": "https://www.kingdomeast.org/athletics",
   "checked": "2027-01-01",
   "_note": "School-district teams, PreK-8, run through the town's own school. "
  },
@@ -404,8 +519,21 @@
   "checked": "2027-01-01"
  },
  "Coventry": {
-  "none": 1,
-  "looked": "Town recreation committee and community center pages: one basketball camp flyer with no readable text or date."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page."
  },
  "Craftsbury": {
   "by": "Craftsbury Recreation Committee",
@@ -420,6 +548,11 @@
   "listing": "Craftsbury Recreation Committee (youth programs)",
   "_note": "Craftsbury Schools run K-6 soccer and basketball: https://craftsbury.ossu.org/en-us/athletics"
  },
+ "Danby": {
+  "none": 1,
+  "looked": "Town site, its community organizations and things to do pages; two searches.",
+  "checked": "2027-01-01"
+ },
  "Danville": {
   "by": "Danville School athletics",
   "kind": "school",
@@ -431,8 +564,21 @@
   "_note": "Grades 3-4 and 5-6 basketball schedules, 2025-26."
  },
  "Derby": {
-  "none": 1,
-  "looked": "Town recreation page (fields, courts, rink and beach, no kids' programs). Derby Wildcats Soccer Club, North Country Jr Hoops and Junior Falcon Football exist but no site of theirs was found."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page. Derby Wildcats Soccer Club, North Country Jr Hoops and the North Country Falcons football team also exist, with no site found. The town page lists only fields, courts and a rink."
  },
  "Dorset": {
   "by": "Manchester Parks and Recreation",
@@ -508,6 +654,16 @@
   "listing": "Eden Youth Sports Committee",
   "checked": "2027-01-01"
  },
+ "Elmore": {
+  "by": "the Morrisville Soccer Club",
+  "kind": "neighbor",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.morrisvillesoccerclub.com/fall-program",
+  "listing": "Morrisville Soccer Club",
+  "checked": "2027-01-01"
+ },
  "Enosburgh": {
   "by": "the Northwest Valley Ducks for football, run through Swanton Recreation",
   "kind": "regional",
@@ -564,6 +720,13 @@
   ],
   "url": "https://fairfaxvt.myrec.com/info/activities/default.aspx?type=activities",
   "listing": "Fairfax Parks and Recreation (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Fairfield": {
+  "by": "the volunteer Fairfield Recreation Committee",
+  "kind": "own",
+  "sports": [],
+  "url": "https://fairfieldvermont.us/recreation-committee",
   "checked": "2027-01-01"
  },
  "Fairlee": {
@@ -624,13 +787,20 @@
   "checked": "2027-01-01"
  },
  "Franklin": {
-  "by": "the Northwest Valley Ducks for football, run through Swanton Recreation",
+  "by": "Northwest Little League for baseball and softball, and the Northwest Valley Ducks for football",
   "kind": "regional",
   "sports": [
+   "baseball",
+   "softball",
    "football"
   ],
-  "url": "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30073",
-  "listing": "Northwest Valley Ducks Youth Football",
+  "url": "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30217",
+  "listing": "Northwest Little League",
+  "checked": "2027-01-01"
+ },
+ "Georgia": {
+  "none": 1,
+  "looked": "The town's recreation page names no kids' sports. A volunteer Georgia United Soccer Club ran a youth tournament in September 2025 and Georgia teams play in the area's grade 3-4 basketball, but no sign-up page turned up for either.",
   "checked": "2027-01-01"
  },
  "Glastenbury": {
@@ -662,6 +832,13 @@
   "none": 1,
   "looked": "Searches for Essex County recreation and youth sports: nothing that names the town."
  },
+ "Grand Isle": {
+  "by": "the Grand Isle Recreation Committee",
+  "kind": "own",
+  "sports": [],
+  "url": "https://grandislevt.org/boards-minutes-agendas/recreation-committee/",
+  "checked": "2027-01-01"
+ },
  "Granville": {
   "by": "Addison United Soccer Club",
   "kind": "league",
@@ -689,8 +866,15 @@
   "_note": "The town's own recreation committee is restarting and lists no kids' programs."
  },
  "Groton": {
-  "none": 1,
-  "looked": "Town website didn't load; a search for Groton, Ryegate and Blue Mountain youth sports found nothing."
+  "by": "Blue Mountain Union School athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://www.bmuschool.org/departments/athletics",
+  "checked": "2027-01-01",
+  "_note": "School serves Groton, Ryegate and Wells River. Middle school teams and a youth sports coordinator are named; no elementary list."
  },
  "Guildhall": {
   "none": 1,
@@ -767,10 +951,12 @@
   "checked": "2027-01-01"
  },
  "Highgate": {
-  "by": "Highgate Parks and Recreation",
+  "by": "Highgate Parks and Recreation, with Northwest Little League for baseball and softball",
   "kind": "own",
   "sports": [
-   "basketball"
+   "basketball",
+   "baseball",
+   "softball"
   ],
   "url": "https://highgatevt.myrec.com/info/activities/default.aspx",
   "listing": "Highgate Parks and Recreation (youth programs)",
@@ -793,6 +979,11 @@
  "Holland": {
   "none": 1,
   "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+ },
+ "Hubbardton": {
+  "none": 1,
+  "looked": "Castleton Recreation's pages don't name Hubbardton; one search.",
+  "checked": "2027-01-01"
  },
  "Huntington": {
   "by": "the Huntington Recreation Committee, with Mansfield United Soccer Club for older players",
@@ -817,13 +1008,18 @@
   "listing": "Hyde Park Youth Sports",
   "checked": "2027-01-01"
  },
+ "Ira": {
+  "none": 1,
+  "looked": "No page names Ira. West Rutland's forms take non-residents for $5 more, and Rutland Town takes them with permission.",
+  "checked": "2027-01-01"
+ },
  "Irasburg": {
   "none": 1,
   "looked": "County-wide searches and the Orleans Central Supervisory Union athletics page: no youth program named."
  },
  "Isle La Motte": {
   "none": 1,
-  "looked": "The town recreation department's page lists meetings, board games and adult classes but no kids' sports.",
+  "looked": "The town recreation department's page lists meetings, board games and adult classes but no kids' sports. Islands rec soccer, run from South Hero, was open to all island kids in 2023; no newer page says so.",
   "checked": "2027-01-01"
  },
  "Jamaica": {
@@ -843,8 +1039,21 @@
   "checked": "2027-01-01"
  },
  "Jay": {
-  "none": 1,
-  "looked": "Town website and Jay Community Recreational Centre: trails, no kids' programs."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page."
  },
  "Jericho": {
   "by": "the Mount Mansfield Youth Basketball League and Mansfield United Soccer Club",
@@ -864,18 +1073,19 @@
   "checked": "2027-01-01"
  },
  "Johnson": {
-  "by": "the Johnson Recreation Committee",
+  "by": "Johnson Recreation",
   "kind": "own",
-  "serves": [],
   "sports": [
-   "basketball",
    "soccer",
-   "gymnastics",
-   "archery",
-   "skiing"
+   "basketball",
+   "futsal",
+   "skiing",
+   "snowboarding",
+   "baseball",
+   "softball"
   ],
-  "url": "https://johnsonrecreationvt.sportngin.com/",
-  "checked": "2026-12-31"
+  "url": "https://www.johnsonrecreationvt.com/",
+  "checked": "2027-01-01"
  },
  "Killington": {
   "by": "Killington Parks and Recreation",
@@ -963,8 +1173,21 @@
   "checked": "2027-01-01"
  },
  "Lowell": {
-  "none": 1,
-  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page."
  },
  "Ludlow": {
   "by": "Ludlow Parks & Recreation",
@@ -988,7 +1211,7 @@
    "basketball",
    "cheer"
   ],
-  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "url": "https://www.kingdomeast.org/athletics",
   "checked": "2027-01-01",
   "_note": "School-district teams, PreK-8, run through the town's own school. "
  },
@@ -1001,9 +1224,9 @@
    "basketball",
    "cheer"
   ],
-  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "url": "https://www.kingdomeast.org/athletics",
   "checked": "2027-01-01",
-  "_note": "School-district teams, PreK-8, run through the town's own school. Lyndon Area Youth Soccer and Lyndon Youth Baseball & Softball are named on the town page, but neither has a working site."
+  "_note": "School-district teams, PreK-8, run through the town's own school. Lyndon Area Youth Soccer and Lyndon Youth Baseball & Softball are named on the town page, but neither has a working site. Caledonia Flood Soccer Club (own card) also plays here."
  },
  "Maidstone": {
   "none": 1,
@@ -1051,6 +1274,24 @@
   "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
   "checked": "2027-01-01"
  },
+ "Mendon": {
+  "by": "Barstow Youth Club",
+  "kind": "regional",
+  "serves": [
+   "Chittenden"
+  ],
+  "sports": [
+   "soccer",
+   "flag football",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://barstow-youth-club.sportngin.com/",
+  "listing": "Barstow Youth Club",
+  "checked": "2027-01-01"
+ },
  "Middlebury": {
   "by": "Middlebury Parks and Recreation",
   "kind": "own",
@@ -1072,6 +1313,11 @@
   ],
   "url": "https://www.cvtll.org/",
   "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
+  "checked": "2027-01-01"
+ },
+ "Middletown Springs": {
+  "none": 1,
+  "looked": "Town site would not open. Boys & Girls Club of Rutland County runs an after-school club at the elementary school, not sports.",
   "checked": "2027-01-01"
  },
  "Milton": {
@@ -1097,9 +1343,10 @@
   "checked": "2027-01-01"
  },
  "Montgomery": {
-  "by": "the Northwest Valley Ducks for football, run through Swanton Recreation",
-  "kind": "regional",
+  "by": "the Montgomery Recreation Board for soccer and the Northwest Valley Ducks for football",
+  "kind": "own",
   "sports": [
+   "soccer",
    "football"
   ],
   "url": "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30073",
@@ -1130,6 +1377,30 @@
   "none": 1,
   "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
  },
+ "Morristown": {
+  "by": "the Morrisville Soccer Club",
+  "kind": "league",
+  "serves": [
+   "Elmore",
+   "Wolcott"
+  ],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.morrisvillesoccerclub.com/fall-program",
+  "listing": "Morrisville Soccer Club",
+  "checked": "2027-01-01"
+ },
+ "Mount Holly": {
+  "none": 1,
+  "looked": "Town site, community association and Star Lake pages list no kids' sports. Ludlow's recreation page doesn't name Mount Holly.",
+  "checked": "2027-01-01"
+ },
+ "Mount Tabor": {
+  "none": 1,
+  "looked": "Danby's town site, which covers both towns' groups; two searches.",
+  "checked": "2027-01-01"
+ },
  "New Haven": {
   "by": "Addison United Soccer Club",
   "kind": "league",
@@ -1150,7 +1421,7 @@
    "basketball",
    "cheer"
   ],
-  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "url": "https://www.kingdomeast.org/athletics",
   "checked": "2027-01-01",
   "_note": "School-district teams, PreK-8, run through the town's own school. "
  },
@@ -1175,8 +1446,21 @@
   "checked": "2027-01-01"
  },
  "Newport Town": {
-  "none": 1,
-  "looked": "County-wide searches for recreation and youth leagues: nothing that names the town."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page."
  },
  "Newport": {
   "by": "Newport Recreation Department",
@@ -1189,6 +1473,11 @@
   "url": "https://newportvt.myrec.com/info/activities/default.aspx?type=activities",
   "checked": "2027-01-01",
   "listing": "Newport Recreation Department (youth programs)"
+ },
+ "North Hero": {
+  "none": 1,
+  "looked": "The town's activities page refuses readers. Islands rec soccer, run from South Hero, was open to all island kids in 2023; no newer page names North Hero.",
+  "checked": "2027-01-01"
  },
  "Northfield": {
   "by": "Paine Mountain Little League, with the volunteer Dynamos club for soccer",
@@ -1243,6 +1532,11 @@
   "_note": "The club says it is for every player in Addison County. No town program found.",
   "checked": "2027-01-01"
  },
+ "Pawlet": {
+  "none": 1,
+  "looked": "Town site would not open; two searches.",
+  "checked": "2027-01-01"
+ },
  "Peacham": {
   "none": 1,
   "looked": "Town website: town gym calendar, no youth program named."
@@ -1264,6 +1558,11 @@
   "listing": "Mountain Towns Recreation (youth programs)",
   "checked": "2027-01-01"
  },
+ "Pittsfield": {
+  "none": 1,
+  "looked": "Town site, recreation commission and community groups pages list no kids' sports.",
+  "checked": "2027-01-01"
+ },
  "Pittsford": {
   "by": "Pittsford Recreation Department",
   "kind": "own",
@@ -1283,6 +1582,24 @@
   ],
   "url": "https://www.cvtll.org/",
   "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
+  "checked": "2027-01-01"
+ },
+ "Plymouth": {
+  "none": 1,
+  "looked": "Town website (lists a volunteer recreation coordinator opening, no kids' sports); Woodstock and Ludlow pages don't name Plymouth.",
+  "checked": "2027-01-01"
+ },
+ "Pomfret": {
+  "by": "the Woodstock Recreation Center",
+  "kind": "neighbor",
+  "sports": [
+   "basketball",
+   "swimming",
+   "baseball"
+  ],
+  "url": "https://woodstockvt.myrec.com/info/activities/default.aspx",
+  "listing": "Woodstock Recreation Center (youth programs)",
+  "_note": "Vermont 211 lists Pomfret in Woodstock Recreation's service area: https://search.vermont211.org/search/decddbb3-dbc6-5ff3-b7fe-64ca9b244c84 ; the baseball league names Pomfret too: https://www.woodstockvtbaseball.com/about",
   "checked": "2027-01-01"
  },
  "Poultney": {
@@ -1342,6 +1659,16 @@
   "listing": "Randolph Recreation Department (youth programs)",
   "checked": "2027-01-01"
  },
+ "Reading": {
+  "kind": "league",
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://www.woodstockvtbaseball.com/about",
+  "listing": "Woodstock Area Youth Baseball",
+  "by": "Woodstock Area Youth Baseball, with T-ball at the Woodstock Recreation Center",
+  "checked": "2027-01-01"
+ },
  "Readsboro": {
   "by": "Wings Community Programs at Readsboro's school",
   "kind": "school",
@@ -1389,6 +1716,19 @@
   "url": "https://addisonunitedvt.com/programs/",
   "listing": "Addison United Soccer Club",
   "_note": "The club says it is for every player in Addison County. No town program found.",
+  "checked": "2027-01-01"
+ },
+ "Rochester": {
+  "by": "the Rochester Recreation Department",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "basketball",
+   "baseball",
+   "tennis"
+  ],
+  "url": "https://rochestervermont.org/recreation-department/",
+  "_note": "Baseball is Tri-Town Baseball, ages 4-12; its page doesn't name the other towns. Pages carry no season year, but the February 2026 town report budgets for youth sports.",
   "checked": "2027-01-01"
  },
  "Rockingham": {
@@ -1472,8 +1812,15 @@
   "checked": "2027-01-01"
  },
  "Ryegate": {
-  "none": 1,
-  "looked": "A search for Groton, Ryegate and Blue Mountain youth sports found nothing."
+  "by": "Blue Mountain Union School athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://www.bmuschool.org/departments/athletics",
+  "checked": "2027-01-01",
+  "_note": "School serves Groton, Ryegate and Wells River. Middle school teams and a youth sports coordinator are named; no elementary list."
  },
  "Salisbury": {
   "by": "Town of Salisbury",
@@ -1547,7 +1894,7 @@
    "basketball",
    "cheer"
   ],
-  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "url": "https://www.kingdomeast.org/athletics",
   "checked": "2027-01-01",
   "_note": "School-district teams, PreK-8, run through the town's own school. Miller's Run School is the town's school."
  },
@@ -1583,6 +1930,11 @@
   ],
   "url": "https://shorehamvt.us/rec-department",
   "listing": "Shoreham Recreation Department youth soccer",
+  "checked": "2027-01-01"
+ },
+ "Shrewsbury": {
+  "none": 1,
+  "looked": "Town site and community resources page; two searches.",
   "checked": "2027-01-01"
  },
  "Somerset": {
@@ -1634,10 +1986,13 @@
   "by": "St. Albans Recreation Department, at the same rates as city kids",
   "kind": "neighbor",
   "sports": [
+   "soccer",
+   "basketball",
+   "lacrosse",
+   "street hockey",
    "swimming",
    "skiing",
-   "snowboarding",
-   "street hockey"
+   "snowboarding"
   ],
   "url": "https://stalbansvt.myrec.com/info/activities/default.aspx?type=activities",
   "listing": "St. Albans Recreation Department (youth programs)",
@@ -1647,10 +2002,13 @@
   "by": "St. Albans Recreation Department",
   "kind": "own",
   "sports": [
+   "soccer",
+   "basketball",
+   "lacrosse",
+   "street hockey",
    "swimming",
    "skiing",
-   "snowboarding",
-   "street hockey"
+   "snowboarding"
   ],
   "url": "https://stalbansvt.myrec.com/info/activities/default.aspx?type=activities",
   "listing": "St. Albans Recreation Department (youth programs)",
@@ -1708,6 +2066,11 @@
   "listing": "Starksboro Sports Program",
   "checked": "2027-01-01"
  },
+ "Stockbridge": {
+  "none": 1,
+  "looked": "Town website and its school page; Rochester's recreation pages don't name Stockbridge, though the two towns share a school district.",
+  "checked": "2027-01-01"
+ },
  "Stowe": {
   "by": "Stowe Parks and Recreation, with the Stowe Soccer Club for soccer",
   "kind": "own",
@@ -1742,6 +2105,11 @@
   "_note": "Town page lists fields, a rink and trails but no youth programs. Stratton isn't named by Mountain Towns Recreation.",
   "checked": "2027-01-01"
  },
+ "Sudbury": {
+  "none": 1,
+  "looked": "No page names Sudbury. Brandon's basketball takes non-residents for $9 more.",
+  "checked": "2027-01-01"
+ },
  "Sunderland": {
   "by": "Arlington Soccer Club",
   "kind": "neighbor",
@@ -1763,17 +2131,20 @@
    "basketball",
    "cheer"
   ],
-  "url": "https://www.kingdomeast.org/copy-of-athletics",
+  "url": "https://www.kingdomeast.org/athletics",
   "checked": "2027-01-01",
   "_note": "School-district teams, PreK-8, run through the town's own school. "
  },
  "Swanton": {
-  "by": "Swanton Recreation Department",
+  "by": "Swanton Recreation Department, with Northwest Little League for baseball and softball",
   "kind": "own",
   "sports": [
    "soccer",
+   "field hockey",
    "basketball",
    "football",
+   "baseball",
+   "softball",
    "jiu-jitsu"
   ],
   "url": "https://swantonvt.myrec.com/info/activities/default.aspx?type=activities",
@@ -1790,6 +2161,11 @@
   ],
   "url": "https://thetfordvt.myrec.com/info/activities/default.aspx?type=activities",
   "listing": "Thetford Recreation Department (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Tinmouth": {
+  "none": 1,
+  "looked": "Town site, community center and camp scholarship pages. The town helps pay for summer camp but lists no kids' program of its own.",
   "checked": "2027-01-01"
  },
  "Topsham": {
@@ -1809,8 +2185,21 @@
   "checked": "2027-01-01"
  },
  "Troy": {
-  "none": 1,
-  "looked": "Town website doesn't allow automated reading; one county-wide search found nothing."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page."
  },
  "Tunbridge": {
   "by": "the Tunbridge Recreation Committee",
@@ -1844,7 +2233,7 @@
   ],
   "url": "https://addisonunitedvt.com/programs/",
   "listing": "Addison United Soccer Club",
-  "_note": "City recreation lists no youth sports now beyond the summer swim team and the Commodore Club for grade 5 and up.",
+  "_note": "City recreation lists no youth sports now beyond the summer swim team and the Commodore Club for grade 5 and up (2025-26 dates).",
   "serves": [
    "Addison",
    "Ferrisburgh",
@@ -1996,6 +2385,23 @@
   "checked": "2027-01-01",
   "_note": "Six Thursdays from January 2026, K-8."
  },
+ "Waterville": {
+  "by": "Afterschool Connection at Waterville Elementary",
+  "kind": "school",
+  "sports": [],
+  "url": "https://www.lnsd.org/departments/afterschool-connection",
+  "checked": "2027-01-01"
+ },
+ "Weathersfield": {
+  "none": 1,
+  "looked": "Town site, Parks and Recreation Commission page and the school's site. An old school letter mentions Weathersfield Athletics, a $10 spring sign-up run through the school, with no current page.",
+  "checked": "2027-01-01"
+ },
+ "Wells": {
+  "none": 1,
+  "looked": "Town site opens empty; two searches.",
+  "checked": "2027-01-01"
+ },
  "West Fairlee": {
   "by": "Rivendell Recreation Association",
   "kind": "regional",
@@ -2014,6 +2420,11 @@
   "_note": "Page says it serves students in the Rivendell district and is posted by the schools in Fairlee and West Fairlee.",
   "checked": "2027-01-01"
  },
+ "West Haven": {
+  "none": 1,
+  "looked": "Fair Haven Recreation's site doesn't name West Haven; one search.",
+  "checked": "2027-01-01"
+ },
  "West Rutland": {
   "by": "West Rutland Recreation Department",
   "kind": "own",
@@ -2028,9 +2439,34 @@
   "listing": "West Rutland Recreation Department (youth programs)",
   "checked": "2027-01-01"
  },
+ "West Windsor": {
+  "by": "the Windsor Recreation Department",
+  "kind": "neighbor",
+  "sports": [
+   "basketball",
+   "cheerleading"
+  ],
+  "url": "https://windsorvt.myrec.com/info/activities/default.aspx",
+  "listing": "Windsor Recreation Department (youth programs)",
+  "_note": "Vermont 211 lists West Windsor in the department's service area: https://search.vermont211.org/search/409aee42-ecb3-5c56-b980-d7d2a00b72bd",
+  "checked": "2027-01-01"
+ },
  "Westfield": {
-  "none": 1,
-  "looked": "Town recreation page: courts and playground, no kids' programs."
+  "by": "North Country middle level athletics",
+  "kind": "school",
+  "sports": [
+   "cross country running",
+   "field hockey",
+   "disc golf",
+   "cross country skiing",
+   "ice skating",
+   "track and field",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/ncsuvt.org/ncsu-ms-athletics/home",
+  "checked": "2027-01-01",
+  "_note": "Grades 4-8 by sport, home school students included. Town named on the page."
  },
  "Westford": {
   "by": "the Westford Recreation Department",
@@ -2082,8 +2518,17 @@
   "checked": "2027-01-01"
  },
  "Wheelock": {
-  "none": 1,
-  "looked": "Kingdom East athletics page names Miller's Run School, but not Wheelock."
+  "by": "Kingdom East School District athletics",
+  "kind": "school",
+  "sports": [
+   "soccer",
+   "cross country",
+   "basketball",
+   "cheer"
+  ],
+  "url": "https://www.kingdomeast.org/athletics",
+  "checked": "2027-01-01",
+  "_note": "School-district teams, PreK-8, run through the town's own school. The district page names Wheelock as a member town."
  },
  "Whiting": {
   "by": "Addison United Soccer Club",
@@ -2183,7 +2628,10 @@
   ],
   "url": "https://windsorvt.myrec.com/info/activities/default.aspx",
   "listing": "Windsor Recreation Department (youth programs)",
-  "checked": "2027-01-01"
+  "checked": "2027-01-01",
+  "serves": [
+   "West Windsor"
+  ]
  },
  "Winhall": {
   "by": "Mountain Towns Recreation",
@@ -2218,8 +2666,13 @@
   "checked": "2027-01-01"
  },
  "Wolcott": {
-  "none": 1,
-  "looked": "The town recreation committee's page lists only meetings and trail maps; Hyde Park's minutes say some players come from other towns but name none.",
+  "by": "the Morrisville Soccer Club",
+  "kind": "neighbor",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.morrisvillesoccerclub.com/fall-program",
+  "listing": "Morrisville Soccer Club",
   "checked": "2027-01-01"
  },
  "Woodbury": {
@@ -2242,11 +2695,17 @@
   "by": "the Woodstock Recreation Center",
   "kind": "own",
   "sports": [
-   "basketball"
+   "basketball",
+   "swimming",
+   "baseball"
   ],
   "url": "https://woodstockvt.myrec.com/info/activities/default.aspx",
   "listing": "Woodstock Recreation Center (youth programs)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01",
+  "serves": [
+   "Pomfret"
+  ],
+  "_note": "Baseball for grades 3-6 is Woodstock Area Youth Baseball; hockey is Woodstock Youth Hockey."
  },
  "Worcester": {
   "by": "Central Vermont Little League",

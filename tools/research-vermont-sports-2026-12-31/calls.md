@@ -49,6 +49,7 @@
 - WonderKids: kept as a card because the nonprofit Rural Arts Collaborative runs it, though it meets in public schools.
 - Brighton Recreation: weekly gym facts come from the town's 2025 annual report.
 - Kingdom Gymnastics and Kingdom Community Ballet are businesses. The ballet school shows no dated 2026-27 schedule (tier 3).
+- Caledonia Flood: travel teams are by tryout, kept because the fall Sunday league is open to all. Tryout sign-up is "by mid-January" in the club's words, so no exact date is entered.
 - Town rec entries of kind "school" are used only where the school's own page names youth sports for that town.
 
 ## northwest
@@ -62,6 +63,10 @@
 - Conservation district, animal league, Humble Heart and Mud City cards rest on 2026 camp pages.
 - Hyde Park's sports pages are from 2023-24; its March 2026 minutes show the seasons still run.
 - St. Albans Skating Association written here though hockey belongs to the snow helper.
+- Camp Abnaki (boys) and Camp Hochelaga (girls and gender-expansive kids) are written here because they're in Grand Isle County; the club helper should skip them.
+- St. Albans homeschool line: Sports Spectacular is for ages 3 and a half to 5 not yet in school or homeschooled.
+- Town rec lines on thin evidence: Cambridge (community center booking), Johnson (site last dated 2023), Montgomery (board minutes of December 7, 2026), Grand Isle and Fairfield (committee pages that name no sport).
+- Northwest Little League: 2026 dates only, from Swanton Rec's page; 2027 sign-up probably opened January 1.
 
 ## south
 
@@ -86,6 +91,12 @@
 - Shoreham soccer page shows fall 2025 dates; kept because the page plainly runs year to year.
 - Boys & Girls Club of Rutland County is one card for about a dozen school sites; only the downtown club has its own building.
 - Bristol Rec is half dance, pottery and gymnastics; filed under sport because it is the town department.
+- Sixteen Addison County towns rest their town rec line on Addison United Soccer Club, which says it is for every player in Addison County. For Granville, Hancock, Goshen, Leicester and Whiting that is a long drive, so an owner may prefer "nothing found".
+- Fair Haven, Poultney and Salisbury town rec lines come from town pages that name sports but show no sign-up.
+- Fifteen Rutland County towns are marked none. Mount Holly: another helper's Ludlow note says its soccer draws Mount Holly kids, but no page I opened says so.
+- Vermont Sun lessons are pinned at Middlebury from the phone number; its page doesn't say which club has the pool.
+- Rutland has two martial arts schools and one gymnastics and one climbing business listed.
+- MISTAKE: I opened one file on cdn3.sportngin.com (a Little League rules PDF), a host on the refused list. Nothing from it was used.
 
 ## windsor
 
@@ -95,7 +106,12 @@
 - Northern Stage: January 11 for summer camp sign-up comes from its elementary page; its camps page only says early 2027.
 - JAM's camp page calls two different weeks "Session 2"; read as sessions 2 and 3.
 - Artistree: prices and the sign-up date are 2026's and say so.
-- Ascutney Trails bike club: no year or ride day on its sign-up page; the months are common sense.
-- Springfield's second dance business: The Dance Factory and Uplift, both post ages and times. The limit of two is then used up.
 - Ludlow, Springfield, Cavendish, Sharon and Royalton have a town rec line but no card yet.
 - Weston rests on the south helper's reading of Mountain Towns Recreation.
+- Pomfret and West Windsor: the town rec line rests on Vermont 211's service area lists for Woodstock and Windsor, not on the departments' own pages.
+- Barnard, Bridgewater and Reading: the baseball league names them; nothing does for other sports.
+- Bethel: only swim lessons, and that page's rates are headed 2019. Weak.
+- Woodstock Youth Hockey: free Learn to Play comes from an undated page; an older page charged $150 for a 2024 session. Newest dated pages are 2025-26.
+- Kinhaven is an overnight music camp at $4,400 that takes players by application: owner's choice whether it fits.
+- Two for-profit dance studios in Springfield and one gymnastics gym in Hartford are in, each with posted ages and times.
+- Uplift's schedule is read from its second address (uplift-site.pages.dev); the card links upliftacro.com.

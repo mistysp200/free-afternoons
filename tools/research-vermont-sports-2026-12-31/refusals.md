@@ -28,6 +28,8 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 - troyvt.org | 2027-01-01 | robots rules
 - pinwheel.us (WonderKids sign-up) | 2027-01-01 | robots rules
 - gomotionapp.com, one page only (class-schedule) | 2027-01-01 | robots rules; its other pages open
+- layha.org | 2027-01-01 | robots rules on the second visit, opened on the first
+- facebook.com | 2027-01-01 | robots rules
 
 ## northwest
 

@@ -204,32 +204,50 @@
    "phys"
   ],
   "ct": "Basketball $30 to $60 for Swanton residents, $5 more for others",
-  "hs": "Fall soccer from late August to mid-October and winter basketball from December to mid-February. In 2026, soccer sign-up closed August 2 and basketball sign-up ran September 1 to November 2.",
+  "hs": "Fall soccer and field hockey from late August into October, and winter basketball from December to mid-February. Fall sports sign-up opens June 1 and closes the first weekend in August; basketball sign-up runs September 1 to November 1.",
   "m": "8-2",
   "s": "both",
   "pk": "Recreation office at 16 Jewett Street; basketball is in the Missisquoi Valley Union, Swanton Elementary and Mary S. Babcock gyms. We've checked but nowhere official lists this information.",
-  "ed": "Town teams for the younger grades: Ravens soccer in fall and Owls basketball in winter, starting with Itty Bitty groups for ages 3 and 4. Football for grades 1-8 and kids' jiu-jitsu sign up through the same office.",
-  "tip": "Soccer sign-up closes at the start of August, so put it on the calendar before school lets out.",
-  "wt": "Fall soccer sign-up closes early in August.",
+  "ed": "Town teams for the younger grades: Ravens soccer and Jays field hockey in fall and Owls basketball in winter, starting with Itty Bitty groups for ages 3 and 4. Football and kids' jiu-jitsu sign up through the same office.",
+  "tip": "No late sign-ups, for any sport, so put the August and November closing dates on the calendar.",
+  "wt": "No late sign-ups: early August for fall, November 1 for basketball.",
   "wg": [
    "Itty Bitty groups for ages 3 and 4",
    "Saturday mornings only for the youngest",
    "Low fees, with a small add-on for other towns"
   ],
-  "ag": "age 3 to grade 4",
+  "ag": "age 3 to grade 6",
   "xc": "sport",
   "rec": 1,
   "web": "swantonvt.myrec.com",
   "src": [
    "https://swantonvt.myrec.com/info/activities/default.aspx?type=activities",
    "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30253",
-   "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30246"
+   "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30246",
+   "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30069",
+   "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30072",
+   "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30070"
   ],
   "_address": "16 Jewett Street, Swanton, VT 05488",
   "_pin": "Swanton Recreation office",
   "_county": "Franklin",
   "_tier": 1,
-  "_su": [],
+  "_su": [
+   {
+    "what": "Fall soccer and field hockey sign-up",
+    "opens": "2027-06-01",
+    "closes": "2027-08-01",
+    "u": "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30069",
+    "q": "Registration opens June 1st and closes the first weekend in August."
+   },
+   {
+    "what": "Basketball sign-up",
+    "opens": "2027-09-01",
+    "closes": "2027-11-01",
+    "u": "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30070",
+    "q": "Registration is open September 1 to November 1."
+   }
+  ],
   "_ev": {
    "what": [
     "https://swantonvt.myrec.com/info/activities/default.aspx?type=activities",
@@ -253,7 +271,8 @@
   "ac": null,
   "h": null,
   "checked": "2027-01-01",
-  "f": "sched"
+  "f": "sched",
+  "_note": "Yearly sign-up windows carry no year on the page. In 2026 they were August 2 and November 2. First weekend of August 2027 ends Sunday, August 1."
  },
  {
   "n": "Northwest Valley Ducks Youth Football",
@@ -318,7 +337,8 @@
   "ac": null,
   "h": null,
   "checked": "2027-01-01",
-  "f": "sched"
+  "f": "sched",
+  "rec": 1
  },
  {
   "n": "Summit Path Jiu-Jitsu (kids' class)",
@@ -452,34 +472,41 @@
   "cs": [
    "phys"
   ],
-  "ct": "Running club $25; home-alone safety class $25",
-  "hs": "Running club Tuesdays and Thursdays from 3 to 4 pm in September and early October, with a spring round planned for 2027. A home-alone safety class for grades 3-6 is Friday, March 12, 2027, from 3 to 4:30 pm.",
+  "ct": "Kid's Club from $50 a month, or $30 a day; running club and safety class $25; school holiday camp $60 a day",
+  "hs": "Kid's Club runs after school from 3 to 5 pm, month by month through April 2027. Running club is Tuesdays and Thursdays in September and early October, with a spring round planned. A home-alone safety class for grades 3-6 is Friday, March 12, 2027.",
   "m": "all",
   "s": "both",
   "pk": "Town recreation office, 12 Buck Hollow Road. We've checked but nowhere official lists this information.",
-  "ed": "A fall running club for grades 4 and 5, where coaches meet the kids at school, plus an open tot gym and one-time classes like Safe at Home. Soccer, basketball and football for Fairfax kids are run by volunteer clubs.",
+  "ed": "After-school Kid's Club for grades K-4, day camp on school holidays, a fall running club for grades 4 and 5, open tot gym, and one-time classes like Safe at Home. Volunteer clubs run soccer, basketball and football for Fairfax kids.",
   "tip": "Make a MyRec account before sign-up opens, since kids' activities and camp both go through it.",
   "wt": "Set up a MyRec account before sign-up opens.",
   "wg": [
-   "Coaches walk runners over from school",
-   "A tot gym for the little ones",
-   "Same $25 fee for kids from other towns at the safety class"
+   "Same price for kids from other towns",
+   "Single-day Kid's Club when you only need one afternoon",
+   "Coaches walk runners over from school"
   ],
   "ag": "toddlers to grade 6",
   "xt": [
    [
     "2027-03-13",
     "hs",
-    " A home-alone safety class for grades 3-6 is Friday, March 12, 2027, from 3 to 4:30 pm.",
+    " A home-alone safety class for grades 3-6 is Friday, March 12, 2027.",
     ""
+   ],
+   [
+    "2027-04-13",
+    "hs",
+    " after school from 3 to 5 pm, month by month through April 2027",
+    " after school from 3 to 5 pm, sold month by month"
    ]
   ],
   "xc": "sport",
   "rec": 1,
   "web": "fairfaxvt.myrec.com",
   "src": [
-   "https://www.fairfax-vt.gov/departments/parks___recreation/weekly_programs.php",
+   "https://fairfaxvt.myrec.com/info/activities/program_details.aspx?ProgramID=29830",
    "https://fairfaxvt.myrec.com/info/activities/program_details.aspx?ProgramID=29831",
+   "https://www.fairfax-vt.gov/departments/parks___recreation/weekly_programs.php",
    "https://www.fairfax-vt.gov/departments/parks___recreation/index.php"
   ],
   "_address": "12 Buck Hollow Road, Fairfax, VT 05454",
@@ -497,21 +524,31 @@
     "Safe@Home March 12th, 2027 ... 03:00 PM - 04:30 PM"
    ],
    "ct": [
-    "https://www.fairfax-vt.gov/departments/parks___recreation/weekly_programs.php",
-    "$25 per participant"
+    "https://fairfaxvt.myrec.com/info/activities/program_details.aspx?ProgramID=29830",
+    "January 2027 $75.00; April 2027 $50.00; Single Day $30.00; Day Camp $60.00"
    ],
    "ag": [
     "https://fairfaxvt.myrec.com/info/activities/program_details.aspx?ProgramID=29831",
     "Grades 3 - 6"
    ]
   },
-  "_note": "Tot gym age and schedule are only in a picture. 'Toddlers' comes from the name Open Tot Gym.",
+  "_note": "Kid's Club months cover only a few dates each (they look like Mondays), which is why a month is $50 to $125. Tot gym age and schedule are only in a picture.",
   "ll": null,
   "kc": null,
   "ac": null,
   "h": null,
   "checked": "2027-01-01",
-  "f": "sched"
+  "f": "sched",
+  "cm": [
+   [
+    "Fairfax day camp",
+    "kindergarten to grade 6",
+    "January 18, 8 am to 4 pm",
+    "$60",
+    "https://fairfaxvt.myrec.com/info/activities/program_details.aspx?ProgramID=29830",
+    "2027-01-18"
+   ]
+  ]
  },
  {
   "n": "Fairfax Fletcher Youth Basketball",
@@ -891,6 +928,127 @@
    ]
   },
   "_note": "A second cafe in Richford was hoped for by September 2026; its page still has no address. 'Don't have to join' is from 'open to all youth' and the drop-in format: second reader to check.",
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01",
+  "f": "sched"
+ },
+ {
+  "n": "Northwest Little League",
+  "t": "Swanton",
+  "ty": "game",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "ct": "T-ball $40, all other levels $65. Early-bird and family discounts",
+  "hs": "Practices from mid to late April and games from May to mid-June. In 2026, sign-up ran January 1 to March 1.",
+  "m": "4-6",
+  "s": "out",
+  "pa": 1,
+  "pk": "Swanton Recreation fields. We've checked but nowhere official lists this information.",
+  "ed": "Baseball and softball for ages 4-12, from tee ball through coach pitch, player pitch and Majors, built around Swanton, Highgate and Franklin and open to kids from any town.",
+  "tip": "You sign up with the league itself now, not your town's rec department. In 2026, signing up by mid-February took $10 off, except for T-ball.",
+  "wt": "Sign up with the league itself, not your town rec.",
+  "wg": [
+   "Open to kids from any town",
+   "Both baseball and softball",
+   "$5 off for each extra player in the family"
+  ],
+  "ag": "ages 4-12",
+  "xc": "sport",
+  "rec": 1,
+  "web": "leagues.bluesombrero.com/northwestlittleleaguevt",
+  "src": [
+   "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30217",
+   "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30071"
+  ],
+  "_address": "Swanton, VT 05488",
+  "_pin": "town",
+  "_county": "Franklin",
+  "_tier": 1,
+  "_su": [],
+  "_ev": {
+   "what": [
+    "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30217",
+    "T-Ball; Minors: Coaches Pitch and Player Pitch; Majors ... regardless of the town they live in"
+   ],
+   "hs": [
+    "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30071",
+    "Practices start in mid-to-late April; games run from May to mid-June"
+   ],
+   "ct": [
+    "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30217",
+    "T-Ball: $40; All other levels: $65"
+   ],
+   "ag": [
+    "https://swantonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30071",
+    "Tee Ball: league age 4-6 ... Major: league age 9-12"
+   ]
+  },
+  "_note": "From Swanton Rec's two league pages; the league's own site gives the reader an error. 2027 sign-up is probably open now (it opened January 1 in 2026): open the league's site in a browser for the 2027 dates.",
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01",
+  "f": "sched"
+ },
+ {
+  "n": "Lyra Dance Company",
+  "t": "Enosburgh",
+  "ty": "lesson",
+  "tp": [
+   "perf",
+   "art"
+  ],
+  "cs": [
+   "fine"
+  ],
+  "ct": "Class fees; no price listed",
+  "hs": "School-year classes, Monday to Friday in the late afternoon and evening.",
+  "m": "9-6",
+  "s": "in",
+  "pk": "349 Main Street in Enosburg Falls. We've checked but nowhere official lists this information.",
+  "ed": "For-fun dance classes from age 2 up, starting with parent and child and creative movement, then jazz, hip-hop, lyrical and modern.",
+  "tip": "Call 802-322-4881 to ask which class fits your child's age.",
+  "wt": "Call 802-322-4881 to find the right class.",
+  "wg": [
+   "Dance with your two-year-old",
+   "For fun, not for competition",
+   "Right in Enosburg Falls"
+  ],
+  "ag": "ages 2 and up",
+  "xc": "art",
+  "web": "lyradancecompany.com",
+  "src": [
+   "https://www.lyradancecompany.com/",
+   "https://www.lyradancecompany.com/currentseason"
+  ],
+  "_address": "349 Main Street, Enosburg Falls, VT 05450",
+  "_pin": "349 Main Street",
+  "_county": "Franklin",
+  "_tier": 3,
+  "_su": [],
+  "_ev": {
+   "what": [
+    "https://www.lyradancecompany.com/",
+    "Recreational dance classes from ages 2 to adults in the heart of Enosburg Falls, VT."
+   ],
+   "hs": [
+    "https://www.lyradancecompany.com/currentseason",
+    "Classes are held Monday- Friday in the late afternoons and evenings."
+   ],
+   "ag": [
+    "https://www.lyradancecompany.com/",
+    "from ages 2 to adults"
+   ]
+  },
+  "_note": "Schedule is in a picture, so class ages and times need a browser. June end is assumed. Phone is the studio's listed number: check it isn't a personal one.",
   "ll": null,
   "kc": null,
   "ac": null,
