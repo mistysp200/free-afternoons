@@ -1,0 +1,301 @@
+# Pins to look at
+
+Name | town | address | pin | source
+
+## Approximate, already marked "pa": 1 (29)
+
+- Pirate Cove Park | Lodi | Passaic Avenue, Lodi, NJ 07644 | 40.87282, -74.0892 | Overture place; the building the page says it is across from; approximate
+- Carolyn Schultz Park | Cresskill | End of Fifth Street, by the Municipal Pool parking lot, Cresskill, NJ 07626 | 40.93678, -73.96567 | Overture place; the pool the page says it is beside; approximate
+- Memorial Park (Closter) | Closter | 150 Harrington Avenue, Closter, NJ 07624 | 40.97771, -73.96859 | official address, 6 numbers away; approximate
+- Palisades Park Town Pool | Palisades Park | End of Roosevelt Place, Palisades Park, NJ 07650 | 40.85036, -74.00264 | official addresses; Roosevelt Place, a short street; approximate
+- Rutherford Farmers Market | Rutherford | Lincoln Park, across from Borough Hall, 176 Park Avenue, Rutherford, NJ 07070 | 40.82767, -74.10283 | Overture place (BrightQuery, 0.9); name only; approximate
+- Sunnyside Park (Tenafly) | Tenafly | Oak Avenue, Tenafly, NJ 07670 | 40.91339, -73.97471 | Overture place (meta, 0.95); park name and town; approximate
+- Trumble Park | Englewood | Broad Avenue and Rockwood Place, Englewood, NJ 07631 | 40.87598, -73.97802 | official addresses; the two streets named; approximate
+- Walter Lubbe, Jr. Playground at Memorial Field | Bergenfield | Memorial Field, New Bridge Road, Bergenfield, NJ 07621 | 40.91419, -74.00244 | Overture place; the memorial park in Bergenfield; approximate
+- Harrington Park Farmers Market | Harrington Park | Hoelscher Field (formerly Highland Field), Tappan Road, Harrington Park, NJ 07640 | 40.98679, -73.97897 | Overture place (meta, 0.95); name only; approximate
+- Vogt Park | Ridgefield Park | Lincoln Avenue at Grove Street, Ridgefield Park, NJ 07660 | 40.85802, -74.02674 | official addresses; the two streets named; approximate
+- TreEscape Adventure Park | Vernon | 414 County Road 517, Vernon Township, NJ 07462 | 41.18483, -74.53212 | Overture place (meta, 0.97); name only; approximate
+- Lake Neepaulin | Wantage | 47 South Shore Drive, Wantage, NJ | 41.21617, -74.62651 | Overture place (meta, 0.97); name only; approximate
+- Ogdensburg Old Schoolhouse and Firehouse Museum | Ogdensburg | Passaic Avenue just off Main Street, by the Ogdensburg Elementary School, Ogdensburg, NJ 07439 | 41.08078, -74.59315 | official addresses; the two streets named; approximate
+- Ungerman Memorial Park | Sparta | Woodport Road, off Sparta Avenue, Sparta, NJ 07871 | 41.0359, -74.63712 | official addresses; the two streets named; approximate
+- Memorial Park and Caterpillar Cove Playground (Lebanon Township) | Lebanon Township | Bunnvale Road, in front of Woodglen School, Lebanon Township, NJ | 40.71565, -74.88939 | OpenStreetMap; the playground nearest Woodglen School; approximate
+- Hofstra Park | Prospect Park | Hofstra Park, Prospect Park, NJ 07508 | 40.93797, -74.17092 | Overture place (Foursquare, 0.77); park name and town; approximate
+- Passaic County Arts Center at the John W. Rea House | Hawthorne | 675 Goffle Road, Hawthorne, NJ 07506 | 40.95723, -74.16249 | official address, 11 numbers away; street; approximate
+- Denville Museum | Denville | 113 Diamond Spring Road, Denville, NJ 07834 | 40.89647, -74.47348 | official address (National Address Database); the nearest official address, a few numbers away; approximate
+- Bernardsville Farmers Market | Bernardsville | Route 202 and Claremont Road, Bernardsville, NJ 07924 | 40.71716, -74.57129 | Overture place (meta, 0.97); name only; approximate
+- Boynton Park | Port Reading | North Grand Avenue, Port Reading, NJ | 40.56681, -74.26172 | Overture place (meta, 1); park name and town; approximate
+- Knights of Columbus Green Acres Park | Jamesburg | Augusta Street, next to Grace M. Breckwedel Middle School, Jamesburg, NJ | 40.35241, -74.43806 | official addresses; middle of a short street; approximate
+- Mundy Road Park | Spotswood | Mundy and DeVoe Avenue, across from DeVoe Lake, Spotswood, NJ | 40.38573, -74.38808 | official addresses; middle of a short street; approximate
+- Ideal Beach | North Middletown | Bayside Parkway, North Middletown, NJ 07718 | 40.4446, -74.11189 | Overture place (meta, 0.93); park name and town; approximate
+- McMahon Park | North Middletown | Alberta Avenue, North Middletown, NJ 07718 | 40.4367, -74.12136 | Overture place (meta, 0.99); park name and town; approximate
+- Recreation Way Park | Marlboro | Recreation Way Park, at the Community Center, Wyncrest Road, Marlboro, NJ | 40.32743, -74.26494 | official addresses; the two streets named; approximate
+- Raymond J. McDonough Riverside Park | Harrison | Cape May Street, Harrison, NJ | 40.7392, -74.14897 | official addresses; middle of a short street; approximate
+- Schmidt's Woods | Secaucus | Millridge Road, Secaucus, NJ | 40.8016, -74.04832 | Overture place (Foursquare, 0.77); park name and town; approximate
+- Duck Pond (Secaucus) | Secaucus | Metro Way, Secaucus, NJ | 40.77204, -74.06942 | Overture place (meta, 0.83); park name and town; approximate
+- Al Kalla Park | Linden | Between Wickersham and Highland Avenue, Linden, NJ | 40.63955, -74.28387 | Overture place (meta, 0.99); park name and town; approximate
+
+## Chosen by rule, one at a time (17)
+
+- Memorial Park (Rutherford) | Rutherford | Darwin Avenue and Washington Avenue, Rutherford, NJ 07070 | 40.8439, -74.1201 | Overture place; name and street; by hand check
+- Cliffside Park Public Library | Cliffside Park | 742 Anderson Avenue, Cliffside Park, NJ 07010 | 40.83006, -73.98545 | Overture place; name and house number; by hand check
+- Cresskill Farmers Market | Cresskill | 53 Union Avenue, Cresskill, NJ 07626 | 40.94184, -73.96039 | Overture place; same address as the library; by hand check
+- Lyndhurst Farmers Market | Lyndhurst | Town Hall Park, Delafield Avenue, Lyndhurst, NJ 07071 | 40.81308, -74.12447 | Overture place; park name and street; by hand check
+- Town Hall Park (Lyndhurst) | Lyndhurst | Delafield Avenue by Town Hall, 367 Valley Brook Avenue, Lyndhurst, NJ 07071 | 40.81308, -74.12447 | Overture place; park name and street; by hand check
+- Veterans Field (Edgewater) | Edgewater | 55 River Road, Edgewater, NJ 07020 | 40.83273, -73.97033 | Overture place; name and road; the printed 55 River Road is elsewhere; by hand check
+- Winter Park (Mahwah) | Mahwah | East Ramapo Avenue, Mahwah, NJ 07430 | 41.09374, -74.14924 | Overture place; name and street; by hand check
+- Sandyston Walking Path and Playground | Sandyston | 133 Route 645, Sandyston, NJ 07826 | 41.25195, -74.80483 | OpenStreetMap; the only playground beside 133 County Road 645; by hand check
+- West Ann Memorial Park | Milford | 5th Street at West Ann Street, Milford, PA 18337 | 41.32463, -74.80392 | OpenStreetMap; name; by hand check
+- Big Bear Gear River Tubing | Frenchtown | 2876 River Drive (Route 29), Kingwood Township, NJ | 40.49911, -75.06108 | OpenStreetMap; name; by hand check
+- Rockingham State Historic Site | Kingston | 84 Laurel Avenue, Franklin Township, NJ | 40.38521, -74.61775 | official address (National Address Database); number and street; by hand check
+- Lakeview, the Buckelew Mansion | Jamesburg | Buckelew Park, Buckelew Avenue (County Route 522), Jamesburg, NJ | 40.3471, -74.43352 | Overture place; name and street; by hand check
+- Colts Neck Branch, Monmouth County Library | Colts Neck | 2 Veterans Way, Colts Neck, NJ 07722 | 40.29587, -74.19043 | Overture place; name and house number; by hand check
+- Kunkel Park Skatepark | Leonardo | Brevent Avenue, Leonardo, NJ 07737 | 40.41493, -74.05572 | Overture place; name and street; by hand check
+- Lion Gate Park | Bloomfield | 1 Lion Gate Drive, Bloomfield, NJ 07003 | 40.81693, -74.19011 | OpenStreetMap; name, and Lions Gate Drive addresses beside it; by hand check
+- Memorial Park (Linden) | Linden | Between Wood Avenue and Lower Road, Linden, NJ | 40.61646, -74.23249 | Overture place; name and road; by hand check
+- Woodrow Wilson Memorial Park | Linden | Academy between Orchard and Summit, Linden, NJ | 40.63616, -74.26802 | OpenStreetMap; name; Summit Terrace; by hand check
+
+## One source, name and town fit (17)
+
+- Roosevelt Common | Tenafly | Riveredge Road, Tenafly, NJ 07670 | 40.93448, -73.96699 | OpenStreetMap park; park name and town; exact, one source
+- Ackerman Park | Emerson | Off Ackerman Avenue, Emerson, NJ 07630 | 40.975212, -74.035995 | OpenStreetMap park; park name and town; exact, one source
+- Haworth Municipal Library | Haworth | 165 Stevens Place, Haworth, NJ 07641 | 40.96029, -73.98866 | Overture place (meta, 0.99); name and house number; exact, one source
+- Hillman Park | Emerson | Thomas Street, between the Emerson Public Library and the fire house, Emerson, NJ 07630 | 40.97357, -74.02673 | OpenStreetMap recreation_ground + OpenStreetMap playground there; park name and town; exact, one source
+- Mountain Creek Waterpark | Vernon | 200 Route 94, Vernon, NJ 07462 | 41.18845, -74.50733 | OpenStreetMap water_park; park name and town; exact, one source
+- Perfect Christmas Tree Farm | Phillipsburg | 999 US Route 22, Phillipsburg, NJ 08865 | 40.6979, -75.16178 | Overture place (meta, 0.99); name and house number; exact, one source
+- Field of Dreams Park | Independence | Field of Dreams Park, Cemetery Road, Independence Township, NJ | 40.86941, -74.90432 | OpenStreetMap; name and town; exact, one source
+- Ramsaysburg Homestead | Knowlton | 140 Route 46, Delaware, NJ 07833 | 40.87708, -75.05494 | Overture place (meta, 0.92); name and house number; exact, one source
+- Washington Public Library | Washington | 20 West Carlton Avenue, Washington, NJ 07882 | 40.76316, -74.98523 | Overture place (meta, 0.92); name and house number; exact, one source
+- Teetertown Preserve Campsites | Lebanon Township | 20 Pleasant Grove Road, Port Murray, NJ 07865 | 40.7444, -74.8442 | OpenStreetMap; name and town; exact, one source
+- JFK Memorial Commons Park | Dover | JFK Commons, Dover, NJ 07801 | 40.88721, -74.55657 | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, one source
+- Water Works Park | Dover | Princeton Avenue, Dover, NJ 07801 | 40.8898, -74.56937 | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, one source
+- Eastern Branch, Monmouth County Library | Shrewsbury | 1001 Route 35, Shrewsbury, NJ 07702 | 40.31825, -74.06133 | Overture place (meta, 0.99); name and house number; exact, one source
+- Fair Haven Fields | Fair Haven | Fair Haven Fields, Ridge Road, Fair Haven, NJ 07704 | 40.35518, -74.03588 | OpenStreetMap recreation_ground; park name and town; exact, one source
+- Lake Lefferts | Matawan | Lake Lefferts, Ravine Drive, Matawan, NJ | 40.41551, -74.23442 | OpenStreetMap; name and town; exact, one source
+- Acorn Park (Secaucus) | Secaucus | 1199 Farm Road, Secaucus, NJ | 40.80513, -74.05596 | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, one source
+- Washington Park (Union City and Jersey City) | Union City | Washington Park, Union City, NJ | 40.75232, -74.04147 | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, one source
+
+## The other 223: two sources agree (192), or the official address itself (31)
+
+- Continental Soldiers Park | Mahwah | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Demarest Public Library | Demarest | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Dixon Homestead Library | Dumont | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Fort Lee Public Library | Fort Lee | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Foschini Park | Hackensack | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Graydon Pool | Ridgewood | OpenStreetMap park; park name and town; exact, two sources
+- Hillsdale Free Public Library | Hillsdale | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Historic New Bridge Landing | River Edge | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Ice House (Hackensack) | Hackensack | official address (National Address Database); number, street and town; exact, two sources
+- Mackay Park and Ice Rink | Englewood | official address (National Address Database); number, street and town; exact, two sources
+- Maywood Public Library | Maywood | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Milton A. Votee Park | Teaneck | official address (National Address Database) + OpenStreetMap playground there; number, street and town; exact, two sources
+- Saddle Brook Free Public Library | Saddle Brook | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Second Ward Park (Polifly Road Park) | Hackensack | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Veterans Memorial Park (River Edge) | River Edge | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Westvale Park | Westwood | Overture place (meta, 0.99) + OpenStreetMap playground there; park name and town; exact, two sources
+- Wood Park (Leonia) | Leonia | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Worth-Pinkham Memorial Library | Ho-Ho-Kus | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Bergenfield Public Library | Bergenfield | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Bogota Public Library | Bogota | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Borough Park (Waldwick) | Waldwick | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Carver Park | Hackensack | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Closter Public Library | Closter | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Columbus Park (Hackensack) | Hackensack | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Constitution Park (Fort Lee) | Fort Lee | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Cresskill Public Library | Cresskill | Overture place (meta, 0.99) + next official address on the street; name and house number; exact, two sources
+- Davis Johnson Park & Gardens | Tenafly | Overture place (meta, 0.99); park name and town; exact, two sources
+- Denning Park | Englewood | OpenStreetMap park; park name and town; exact, two sources
+- Doug Parcells Athletic Complex & Playground | Oradell | Overture place (meta, 0.99) + OpenStreetMap playground there; park name and town; exact, two sources
+- East Rutherford Memorial Library | East Rutherford | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Edgewater Free Public Library | Edgewater | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Fairview Free Public Library | Fairview | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Finch Park | Ramsey | OpenStreetMap park; park name and town; exact, two sources
+- Fritz Behnke Historical Museum | Paramus | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Garfield Free Public Library | Garfield | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Garretson Forge and Farm | Fair Lawn | Overture place (meta, 0.92) + next official address on the street; name and house number; exact, two sources
+- Harrington Park Public Library | Harrington Park | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Hasbrouck Heights Free Public Library | Hasbrouck Heights | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Lee Memorial Library | Allendale | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Leonia Public Library | Leonia | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Leonia Swim Club | Leonia | official address (National Address Database); number, street and town; exact, two sources
+- Little Ferry Free Public Library | Little Ferry | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Lodi Memorial Library | Lodi | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Lyndhurst Free Public Library | Lyndhurst | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Mahwah Municipal Pool | Mahwah | official address (National Address Database); number, street and town; exact, two sources
+- Meadowlands Museum | Rutherford | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Memorial Field & Playground (Oradell) | Oradell | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Memorial Park (Fair Lawn) | Fair Lawn | Overture place (meta, 0.88); park name and town; exact, two sources
+- Montvale Public Library | Montvale | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- North Arlington Public Library | North Arlington | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Norwood Public Library | Norwood | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Oakland Outdoor Market | Oakland | Overture place (meta, 0.74) + next official address on the street; name and house number; exact, two sources
+- Old Tappan Public Library | Old Tappan | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Oradell Public Library | Oradell | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Palisades Park Free Public Library | Palisades Park | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Paramus Public Library | Paramus | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Park Ridge Public Library | Park Ridge | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Pascack Historical Society Museum | Park Ridge | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Petruska Park | Paramus | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Phelps Park (Teaneck) | Teaneck | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Reid Park | Paramus | OpenStreetMap park; park name and town; exact, two sources
+- Richard A. Mola Public Library | Elmwood Park | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Ridgefield Park Public Library | Ridgefield Park | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Ridgefield Public Library | Ridgefield | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- River Edge Farmers Market | River Edge | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- River Edge Public Library | River Edge | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- River Vale Public Library | River Vale | Overture place (meta, 0.99) + next official address on the street; name and house number; exact, two sources
+- Rochelle Park Library | Rochelle Park | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Ruckman Park | Closter | OpenStreetMap park; park name and town; exact, two sources
+- Rutherford Public Library | Rutherford | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Schoolhouse Museum (Ridgewood) | Ridgewood | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Stonybrook Swim Club (Hillsdale) | Hillsdale | official address (National Address Database); number, street and town; exact, two sources
+- Wilde Memorial Playground | Glen Rock | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Wood-Ridge Memorial Library | Wood-Ridge | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Charles E. Reid Branch Library | Paramus | Overture place (Foursquare, 0.92) + next official address on the street; name and house number; exact, two sources
+- Northvale Public Library | Northvale | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Newton Town Pool | Newton | official address (National Address Database); number, street and town; exact, two sources
+- Station Park (Sparta) | Sparta | OpenStreetMap park; park name and town; exact, two sources
+- Tomahawk Lake Water Park | Sparta | OpenStreetMap water_park; park name and town; exact, two sources
+- Brodhecker Farm | Hampton | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Historical Society of Stillwater Museum | Stillwater | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Lodestar Park | Fredon | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Lusscroft Farm | Wantage | Overture place (meta, 0.92) + next official address on the street; name and house number; exact, two sources
+- Modick Park | Hopatcong | OpenStreetMap recreation_ground + OpenStreetMap playground there; park name and town; exact, two sources
+- The Great Divide Campground | Green | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Delaware River Park (Phillipsburg) | Phillipsburg | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Hackettstown Community Pool | Hackettstown | official address (National Address Database); number, street and town; exact, two sources
+- Race Farm | Blairstown | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Villa Roller Rink | Washington | Overture place (meta, 1); park name and town; exact, two sources
+- Washington Borough Park and Pool | Washington | Overture place (meta, 0.95); park name and town; exact, two sources
+- Alpha Community Park | Alpha | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Apple Mountain Mini Golf | White | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Blairstown Farmers' Market | Blairstown | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Country Fresh Farm | Washington Township | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Delaware Heights Park | Phillipsburg | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Evergreen Valley Christmas Tree Farm | Washington | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Lopatcong Park | Lopatcong | OpenStreetMap park; park name and town; exact, two sources
+- Oxford Public Library | Oxford | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Phillipsburg Free Public Library | Phillipsburg | Overture place (meta, 0.92) + next official address on the street; name and house number; exact, two sources
+- Walters Park and Pool | Phillipsburg | OpenStreetMap park; park name and town; exact, two sources
+- Well-Sweep Herb Farm | Mansfield | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Sarah Dilts Farm Park | Stockton | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Bernadette Morales Nature Preserve | Raritan Township | OpenStreetMap nature_reserve; park name and town; exact, two sources
+- Califon Island Park | Califon | Overture place (meta, 0.97); park name and town; exact, two sources
+- Cavallo Park | Lambertville | OpenStreetMap park; park name and town; exact, two sources
+- Ely Field | Lambertville | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Flemington Free Public Library | Flemington | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Frenchtown Boro Park | Frenchtown | OpenStreetMap park; park name and town; exact, two sources
+- Hunterdon Land Trust Farmers' Market | Flemington | Overture place (meta, 0.99) + next official address on the street; name and house number; exact, two sources
+- Lenape Park (Raritan Township) | Raritan Township | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Prallsville Mills | Stockton | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Samuel Fleming House Museum and Gardens | Flemington | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Haledon Public Library | Haledon | Overture place (meta, 1) + next official address on the street; name and house number; exact, two sources
+- Highlands Natural Pool | Ringwood | official address (National Address Database); number, street and town; exact, two sources
+- Alfred H. Baumann Free Public Library | Woodland Park | Overture place (meta, 1) + next official address on the street; name and house number; exact, two sources
+- Clifton Skatezone | Clifton | OpenStreetMap pitch; park name and town; exact, two sources
+- Main Memorial Park | Clifton | OpenStreetMap park; park name and town; exact, two sources
+- Nash Park | Clifton | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Passaic Public Library (Julius Forstmann Library) | Passaic | Overture place (meta, 0.99) + next official address on the street; name and house number; exact, two sources
+- Totowa Public Library | Totowa | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Wayne Museum | Wayne | Overture place (meta, 0.92) + next official address on the street; name and house number; exact, two sources
+- West Milford Museum | West Milford | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Bee Meadow Park | Whippany | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Black Brook Park (Whippany) | Whippany | Overture place (meta, 0.95) + OpenStreetMap playground there; park name and town; exact, two sources
+- Bridget Smith House | Mine Hill | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Central Park (Hanover Township) | Whippany | Overture place (meta, 0.95) + OpenStreetMap playground there; park name and town; exact, two sources
+- Dover Free Public Library | Dover | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Malapardis Park | Cedar Knolls | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Montville Museum | Montville | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Mount Olive Public Library | Flanders | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Rockaway Borough Public Library | Rockaway | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- The Museums at Drakesville (King House, King Store and Silas Riggs House) | Ledgewood | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Washington Township Historical Museum | Long Valley | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Billian Legion Park | Bound Brook | Overture place + OpenStreetMap park; name, town and street; exact, two sources
+- Burnt Mills Park | Bedminster | OpenStreetMap park; park name and town; exact, two sources
+- Codrington Park | Bound Brook | OpenStreetMap park; park name and town; exact, two sources
+- Green Acres Park | North Plainfield | OpenStreetMap park; park name and town; exact, two sources
+- Memorial Park (Manville) | Manville | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Mill Pond Park (Belle Mead) | Belle Mead | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Norz Hill Farm & Market | Hillsborough | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Old Millstone Forge | Millstone | Overture place (Foursquare, 0.77) + next official address on the street; name and house number; exact, two sources
+- Somerset County Regional Farmers Market | Somerville | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Thomae Park | Bridgewater | OpenStreetMap park; park name and town; exact, two sources
+- USGA Golf Museum | Liberty Corner | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Warren Municipal Complex Playground | Warren | official address (National Address Database) + OpenStreetMap playground there; number, street and town; exact, two sources
+- White Oak Park | Branchburg | OpenStreetMap recreation_ground + OpenStreetMap playground there; park name and town; exact, two sources
+- Geick Park | Old Bridge | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Albert Avenue Park | Milltown | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Carteret Park | Carteret | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Columbus Park (Piscataway) | Piscataway | OpenStreetMap park; park name and town; exact, two sources
+- Kennedy Park (Sayreville) | Sayreville | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Plainsboro Public Library | Plainsboro | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Quibbletown Park | Piscataway | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Riverside Park (Piscataway) | Piscataway | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Veteran's Park (Old Bridge) | Old Bridge | OpenStreetMap park; park name and town; exact, two sources
+- Happy Day Farm | Manalapan | Overture place (meta, 0.92) + next official address on the street; name and house number; exact, two sources
+- Manalapan Recreation Center | Manalapan | OpenStreetMap recreation_ground; park name and town; exact, two sources
+- Marine Park (Red Bank) | Red Bank | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Monmouth County Library Headquarters | Manalapan | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Sea Bright Municipal Beach | Sea Bright | official address (National Address Database); number, street and town; exact, two sources
+- Burrowes Mansion Museum | Matawan | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Covenhoven House | Freehold | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Gravelly Brook Park | Matawan | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Marlboro Municipal Park Complex | Marlboro | OpenStreetMap dog_park + OpenStreetMap playground there; park name and town; exact, two sources
+- Meadow Ridge Park | Rumson | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Michael J. Tighe Park | Freehold Township | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Monmouth County Historical Association Museum | Freehold | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Opatut Park | Freehold Township | official address (National Address Database); number, street and town; exact, two sources
+- Phillips Park | Holmdel | OpenStreetMap recreation_ground; park name and town; exact, two sources
+- Red Bank Public Library | Red Bank | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Strauss Mansion Museum | Atlantic Highlands | official address (National Address Database) + Overture place; number, street and town; exact, two sources
+- Thompson Grove Park | Manalapan | OpenStreetMap recreation_ground; park name and town; exact, two sources
+- Victory Park (Rumson) | Rumson | OpenStreetMap recreation_ground + OpenStreetMap playground there; park name and town; exact, two sources
+- Juan Pablo Duarte Park | Union City | OpenStreetMap park; park name and town; exact, two sources
+- Stephen R. Gregg Park (Bayonne Park) | Bayonne | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- 14th Street Viaduct Park | Hoboken | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Bayside Park | Jersey City | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Edward Clark Park | Bayonne | Overture place (meta, 0.95) + OpenStreetMap playground there; park name and town; exact, two sources
+- Elysian Park | Hoboken | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Firefighters Memorial Pool | Union City | OpenStreetMap water_park; park name and town; exact, two sources
+- Gunnell Oval Complex | Kearny | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Louisa Park | Weehawken | OpenStreetMap park; park name and town; exact, two sources
+- Police Park Playground | Harrison | Overture place (Foursquare, 0.77) + OpenStreetMap playground there; park name and town; exact, two sources
+- Stevens Park | Hoboken | OpenStreetMap park + OpenStreetMap playground there; park name and town; exact, two sources
+- Union City Skate Park | Union City | Overture place + OpenStreetMap 38th Street Skate Park; name and house number; exact, two sources
+- Glotzbach Memorial Park | Nutley | OpenStreetMap recreation_ground; park name and town; exact, two sources
+- Brookside Park (Bloomfield) | Bloomfield | official address (National Address Database) + OpenStreetMap playground there; number, street and town; exact, two sources
+- Clark's Pond South | Bloomfield | official address (National Address Database); number, street and town; exact, two sources
+- East Hills Park | Livingston | OpenStreetMap nature_reserve; park name and town; exact, two sources
+- Oval Playground | East Orange | Overture place (meta, 0.99); park name and town; exact, two sources
+- Soverel Field | East Orange | OpenStreetMap park; park name and town; exact, two sources
+- Garwood Sports and Recreation Complex | Garwood | Overture place (meta, 0.99) + OpenStreetMap playground there; park name and town; exact, two sources
+- Montvale Environmental Learning Center Trail | Montvale | official address (National Address Database); number, street and town; exact
+- Adventure Zone Splash Park at Kennedy Park | Lodi | official address (National Address Database); number, street and town; exact
+- Borough Park and Spray Park (Elmwood Park) | Elmwood Park | OpenStreetMap recreation ground; name and town
+- Huff Park | Montvale | official address (National Address Database); number, street and town; exact
+- Old Mill Pool | Woodcliff Lake | official address (National Address Database); number, street and town; exact
+- Teaneck Community Pool | Teaneck | official address (National Address Database); number, street and town; exact
+- Wallington Veterans Memorial Library | Wallington | official address (National Address Database); number, street and town; exact
+- William E. Dermody Library (Carlstadt) | Carlstadt | official address (National Address Database); number, street and town; exact
+- Wyckoff Community Playground | Wyckoff | official address (National Address Database) + OpenStreetMap playground there; number, street and town; exact
+- Kymer's Camping Resort | Frankford | official address (National Address Database); number, street and town; exact
+- Sun Retreats Pleasant Acres Farm | Wantage | official address (National Address Database); number, street and town; exact
+- Sparta Farmers Market | Sparta | official address (National Address Database); number, street and town; exact
+- Stillwater Park | Stillwater | official address (National Address Database); number, street and town; exact
+- Corrado's Farm | Mansfield | official address (National Address Database); number, street and town; exact
+- Heritage Museum at Meadow Breeze Park | Washington Township | official address (National Address Database); number, street and town; exact
+- Rydell Park | Frelinghuysen | official address (National Address Database); number, street and town; exact
+- NJAA Observatory (Voorhees State Park) | Glen Gardner | printed on its own directions page (njaa.org)
+- Alexandria Township Park | Milford | official address (National Address Database) + OpenStreetMap playground there; number, street and town; exact
+- Lambertville Farmers Market | Lambertville | official address (National Address Database); number, street and town; exact
+- Lone Cedar Park and Preserve | Raritan Township | official address (National Address Database); number, street and town; exact
+- City Green Farm Eco-Center | Clifton | official address (National Address Database); number, street and town; exact
+- Abma's Farm (Hillsborough) | Hillsborough | official address (National Address Database); number, street and town; exact
+- Branchburg Library | Neshanic Station | official address (National Address Database); number, street and town; exact
+- Montgomery Friends Farmers Market | Montgomery | official address (National Address Database); number, street and town; exact
+- Pluckemin School House Park | Bedminster | official address (National Address Database); number, street and town; exact
+- Watchung Farmers Market | Watchung | official address (National Address Database); number, street and town; exact
+- Woodsedge Park | Montgomery | official address (National Address Database); number, street and town; exact
+- South Brunswick Public Library | Monmouth Junction | official address (National Address Database); number, street and town; exact
+- Marlboro Branch, Monmouth County Library | Marlboro | official address (National Address Database); number, street and town; exact
+- Marlpit Hall and Taylor-Butler House | Middletown | official address (National Address Database); number, street and town; exact
+- Columbia Park (Union City) | Union City | official address (National Address Database); number, street and town; exact

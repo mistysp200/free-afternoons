@@ -47,3 +47,16 @@ Greentown PA (Promised Land), Hardwick trails, Butler Road Natural Area. West Po
 ## Sites that did not answer (robots file unreadable, not a clear refusal)
 frenchtownnj.com, magnificosicecream.com, chrisandginascafe.com, maddysdiner.com, villagefarmerbakery.com.
 Empty pages (built by script): sandyscoops.com, thestillwatercafe.com (town not confirmed), poconogo.com, village-farmer-and-bakery.square.site.
+
+
+# Second reading, January 1, 2027
+13 picks stand in FOOD-food.json (11 kept, 2 new: Hot Dog Johnny's, Village Farmer and Bakery). 4 moved to FOOD-held2.json for want of a 2026 sign. 15 searches, 45 page reads. This section replaces the older lines above where they differ.
+- Back to bare with no pick: Holland Free Public Library, Phillips Farms (Frenchtown Cafe may reach Holland; measure), and the two New Paltz climbing cards.
+- Race Farm, Blairstown: still held. Farm stand "9-6 daily", but the home page's last notice is the 2025 season and the events page is from 2016.
+- Emily's Ice Cream, Nazareth: still held. Own site and the Lehigh Valley tourism page are up with different hours (noon to 8 or noon to 9) and no date; it went up for sale.
+- Walpack Inn: still held. Own site prints only happy hour times, no meal hours and no children's menu.
+- Golden Star Diner, Ringoes: still held. Own site now prints no hours and no date.
+- Chris & Gina's Café, Dingmans Ferry: tourism page says comfort food for lunch and dinner, no hours, no date. Still held.
+- Harper's Grill, 320 Front St, Belvidere: new lead on the Warren County tourism site ("small town diner feel"), no hours or date.
+- Not read for want of page reads: Cliff's (Ledgewood), Lakeview Dairy Bar, Mackey's Orchard. Not searched: Oak Ridge/Jefferson, Old Tappan/Northvale, Stillwater/Green beyond Race Farm.
+- visitbelvidere.com did not answer (robots file unreadable).
