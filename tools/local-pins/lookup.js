@@ -209,6 +209,15 @@ function decide(X, j) {
   return { ...base, ...out, moved_m: moved, note: notes.join("; "), ok: good, clear: out.conf === "high" };
 }
 
+/* ---------- the second source (overture-match.js holds the rules): only for places with a building that nothing above could place ---------- */
+async function second(key, rows, places, X) {
+  const O = require("./overture-match.js"), at = rows.map((r, i) => i).filter(i => /^(miss|low|rough)$/.test(rows[i].conf) && O.hasBuilding(places[i])); if (!at.length) return rows;
+  const got = await O.find(key, at.map(i => places[i]), X, module.exports); if (!got) { console.log("(no Overture Maps file here; overture.js downloads it)"); return rows; }
+  at.forEach((i, k) => { const g = got[k], r = rows[i]; if (!g) return; const say = `Overture Maps: "${g.as}", ${g.at}, at ${g.ll.join(", ")} (${g.note})`;
+    if (g.grade === "good") rows[i] = { site: r.site, n: r.n, t: r.t, old: r.old, pa: r.pa, new: g.ll, conf: "medium", what: "name and street address, " + g.at, src: g.src, as: g.as, second: "good", moved_m: r.old ? Math.round(metres(r.old, g.ll)) : null, note: g.note + (r.new ? `; first pass (${r.conf}): ${r.new.join(", ")} ${r.what}, ${Math.round(metres(r.new, g.ll))} m from this` : ""), ok: false, clear: true };
+    else { r.second = g.grade; r.hint = g.ll; r[r.conf === "miss" ? "why" : "note"] = [r.conf === "miss" ? r.why : r.note, say].filter(Boolean).join("; "); } }); return rows;
+}
+
 /* ---------- the run ---------- */
 async function lookup(key, places, X) {
   X = X || await load(key);
@@ -230,12 +239,12 @@ function report(name, rows) {
 }
 async function main() {
   const a = process.argv.slice(2), opt = k => { const i = a.indexOf(k); return i < 0 ? null : a[i + 1]; }, key = a[0], g = REGIONS[key]; if (!g) { console.log("Say which region first: " + Object.keys(REGIONS).join(", ")); process.exit(1); }
-  if (a.includes("--find")) { const p = { n: opt("--find"), t: opt("--town") || "", address: opt("--address") || "", ty: opt("--type") || "", s: opt("--s") || "both" }; const [r] = await lookup(key, [p]); console.log(JSON.stringify(r, null, 1)); return; }
+  if (a.includes("--find")) { const p = { n: opt("--find"), t: opt("--town") || "", address: opt("--address") || "", ty: opt("--type") || "", s: opt("--s") || "both" }; const X = await load(key), [r] = await second(key, await lookup(key, [p], X), [p], X); console.log(JSON.stringify(r, null, 1)); return; }
   let P, name = key; if (opt("--file")) { P = JSON.parse(fs.readFileSync(opt("--file"), "utf8")); name = key + "-" + path.basename(opt("--file"), ".json"); }
   else { if (g.dir == null) throw new Error(`${g.name} has no site folder yet; use --find or --file.`); P = L.loadJs(path.join(L.ROOT, g.dir, "places.js"), "PLACES"); if (!a.includes("--all")) P = P.filter(p => p.pa); const out = P.filter(p => p.st && p.st !== g.st); if (out.length) console.log(`${out.length} skipped, in another state's files: ${out.map(p => p.n + " (" + p.st + ")").join(", ")}`); P = P.filter(p => !p.st || p.st === g.st); }
-  const t0 = Date.now(), rows = manual(key, await lookup(key, P), P), dir = opt("--out") || path.join(L.ROOT, "research", "pins", "local"); fs.mkdirSync(dir, { recursive: true });
+  const t0 = Date.now(), X = await load(key), rows = manual(key, await second(key, await lookup(key, P, X), P, X), P), dir = opt("--out") || path.join(L.ROOT, "research", "pins", "local"); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, name + ".json"), "[\n" + rows.map(r => " " + JSON.stringify(r)).join(",\n") + "\n]\n"); fs.writeFileSync(path.join(dir, name + ".md"), report(g.name, rows));
   const n = c => rows.filter(r => r.conf === c).length; console.log(`${g.name}: ${rows.length} places in ${((Date.now() - t0) / 1000).toFixed(1)} s. ${n("high")} high, ${n("medium")} medium, ${n("rough")} rough, ${n("low")} low, ${n("miss")} not found.\nReview ${path.join(dir, name + ".md")}`);
 }
 if (require.main === module) main().catch(e => { console.error(e.message); process.exit(1); });
-module.exports = { load, lookup, townOf, inTown, report, manual };
+module.exports = { load, lookup, second, townOf, inTown, report, manual };
