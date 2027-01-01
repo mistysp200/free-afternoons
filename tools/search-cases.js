@@ -264,7 +264,7 @@ module.exports = {
     ["revolutionary war", 0, ["Dey Mansion"], 3],
     ["science center", 0, ["Watchung Reservation (Trailside Nature & Science Center)"], 1],
     ["planetarium", 0, ["Longo Planetarium at County College of Morris", "Newark Museum of Art"], 3],
-    ["hockey", 0, ["Prudential Center"], 4],
+    ["hockey", 0, ["Prudential Center"], 16],
     ["ice skating", 0, ["Warinanco Park Ice Skating Center", "Mennen Sports Arena"], 5],
     ["kinnelon", 0, ["Kinnelon Public Library", "KFRESH Kinnelon Farmers Market"], 2],
     ["skylands", 0, ["New Jersey Botanical Garden at Skylands", "Skylands Ice World"], 2],
