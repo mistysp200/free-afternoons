@@ -164,3 +164,39 @@ Lists walked: official map names for the three counties (about 6,000 rows filter
 - rec sites: bristolvt.myrec.com, middleburyvt.myrec.com, vergennesvt.myrec.com, pittsfordvt.myrec.com, killingtonvt.myrec.com (info/activities/default.aspx?type=activities)
 - poultneyvt.gov news (Poultney Rec), fairhavenvt.gov/?p=3415, shorehamvt.us/rec-department, starksborovt.org/starksboro-sports-program, monktonvt.com/monkton-rec/programs/, sites.google.com/view/monktonlittleleague, wallingfordvt.com/summer-recreation-program/, middlax.com, vergennesdowntown.org/recreation, downtownrutland.com/servicesdowntown/vtmartialarts
 - program sites to open: rutlandrec.com/aquatics /scholarship /wrestling /goplay, rutlandbgclub.org, bgcvergennes.org, teencentervt.org, mentorconnector.com, addisonunitedvt.com, starksborosports.com, bristolrecclub.org, headoverheelsvt.com, portal.iclasspro.com/cobragymnastics, peakallstars.com, vermontclimbing.com, koroken.com (VT Martial Arts Academy), lorerutland.com, dasilvaskarate.com, rutlandjiujitsu.com, mbjiujitsu.com, tkdkicks.net, aikidovermont.org, rutlandarearobotics.org, starbasevt.org, maltvt.org, willowell.org, eddyfarmschool.org, reinbowridingcenter.org, smokeyhouse.org, slatevalleytrails.org, killingtonmountainbikeclub.org, castletonvermont.org/home/castleton-parks-and-recreation, westrutlandvt.org/recreation, forgetmenotfarmvt.org, triplethreatvt.com, warriorspathmma.com, sunnyslopefarm.wixsite.com, bristol-pack-543.square.site
+
+## windsor
+
+# windsor: held (Windsor County)
+
+## Held, with what would settle it
+- Springfield Parks & Recreation | Springfield | https://www.springfieldvtparksandrec.com/ | its program pages are closed to automated readers; the one page that answered shows fall 2024 (soccer and flag football $20, tackle football $50) | a browser look at its 2026-27 list; it should get a card
+- Ludlow Parks & Recreation | Ludlow | https://ludlow.vt.us/parks-rec | sign-up site closed to automated readers; the only form found is from 2018 | a browser look at ludlowvtparksandrec.com; it should get a card (91 kids in fall 2026 soccer)
+- Cavendish, Royalton and Sharon recreation | pages name the sports but no dates, and Sharon and Royalton show no season year | a 2026 or 2027 date, or a phone call; cards after that
+- Woodstock Youth Hockey | Woodstock | https://www.woodstockyouthhockey.org/ | undated learn-to-play page (ages 4-8, free) beside a 2025-26 girls' page; rink is Union Arena | a 2026-27 date
+- Dreamz in Motion Dance | Springfield | http://www.dreamzinmotion.com/ | 2026-27 sign-up open, but no children's ages or class times on the page; would be a third dance studio in town
+- Northern Lights Gymnastics | Hartford | https://portal.iclasspro.com/northernlights | the class portal runs on scripts | a browser look; likely a good card (94 Olcott Drive)
+- White River Ballet Academy | Hartford | http://wrbacademy.org | no classes, ages or times on the home page | its class page
+- Dancer's Corner | Hartford | http://www.dancerscorner.net | site would not open | try again
+- USA Karate | Hartford | http://www.sullivansusakarate.com/whiteriverjunction | site would not open
+- JLS Martial Arts | Springfield | http://www.jlsmartialarts.vpweb.com/ | site would not open
+- The Junction teen center (LISTEN) | Hartford | http://www.listencommunityservices.org/junction | old address is dead | LISTEN's present site
+- CraftStudies | Hartford | https://craftstudies.org/ | server error | try again
+- BarnArts Summer Youth Theater | Barnard | https://barnarts.org/summer-youth-theater/ | newest season on the page is 2025, sign-up opens in February | a 2026 or 2027 show
+- Fletcher Farm School (Create Together) youth camps | Ludlow | https://createtogethervt.org/youth-camps | ages 8-14 camps, no dates, places or prices | 2027 dates
+- Okemo Mountain School adventure camp | Ludlow | newest dates are 2018
+- Green Mountain Bible Camp | Bethel | http://www.gmbcvt.org/ | a one-week family camp, 2026 dates only, no ages
+- Seven Stars Arts Center | Sharon | https://www.sevenstarsarts.org/music-instruction.html | private teachers, no kids' class listed
+- StoneLedge Stables farm school | Norwich | http://www.stoneledgestables.org/ | Monday Farm School and Fridays on the Farm, no ages, times or prices | its program page
+- Delaney Stables | West Windsor | http://www.delaneystables.com/ | lessons and camps for kids, no ages, prices or dates
+- Children's Art Studio of Norwich | http://www.childrensartstudionorwich.com/ | one teacher's studio, moving in spring, no class list
+- Change the World Kids | Woodstock | http://www.changetheworldkids.org/ | site would not open | try again
+- Shobu Aikido | Woodstock | http://www.shobuaikidovermont.com/ | no kids' class on the home page
+- Archytas Robotics | Bethel, Sharon | https://www.archytas.org/ | DON'T LINK: the address now belongs to someone else who says they aren't the team (FRC 6933)
+- Bald Mountain Theater | Rochester | DON'T LINK: its address now leads to an unrelated site
+
+## For others
+- snow: Saskadena Six Pre-Runners, Pomfret, ages 4-6, Sundays January 3 to February 7, $599 plus a season pass, https://www.woodstockinn.com/do/events/saskadena-six-pre-runners-development-program ; Saskadena Six lessons, https://www.saskadenasix.com/winter/winter-lessons-programs ; Ascutney Outdoors T-bar (no lessons, ages 6 and under free), https://www.ascutneyoutdoors.org/skiing/ ; Hartland Winter Trails ski club is in the Hartland Recreation card
+- arts: Kinhaven junior session, Weston, https://kinhaven.org/junior-session/ ; Weston Theater Company education, https://westontheater.org/philosophy-programs
+- club: Farm & Wilderness camps, Plymouth, https://www.farmandwilderness.org/camps/barn-day-camp ; BSA Troop 260, Wilder
+- New Hampshire, no Vermont card: Upper Valley Circus Camp (West Lebanon; camps February 22-26, April 19-23, July and August 2027; summer sign-up opens February 1, https://uvcircus.com/camps) and New England School of the Arts (Lebanon; camps February 22-26 and April 19-23, $650 a week, https://www.nesarts.org/about-springcamp). Neither has a live New Hampshire card.

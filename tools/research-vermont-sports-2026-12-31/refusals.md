@@ -39,6 +39,5 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 ## windsor
 
 hartfordvt.gov | 2026-12-31 | Access Denied, 'Something went wrong while checking your browser' (CivicPlus browser check) on the Fall/Winter program guide PDF. The town's myrec site reads fine.
-
 ludlowvtparksandrec.com | 2027-01-01 | robots_disallowed
 springfieldvtparksandrec.com | 2027-01-01 | robots_disallowed on the programs, sport camps and Valley league pages (home page and fall page had answered from stored copies before)

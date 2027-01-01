@@ -63,3 +63,16 @@
 - Shoreham soccer page shows fall 2025 dates; kept because the page plainly runs year to year.
 - Boys & Girls Club of Rutland County is one card for about a dozen school sites; only the downtown club has its own building.
 - Bristol Rec is half dance, pottery and gymnastics; filed under sport because it is the town department.
+
+## windsor
+
+# windsor: edge cases
+- Upper Valley Aquatic Center prints two spring sign-up dates with the year 2026; the weekdays fit 2027, so they are used as 2027 (February 16 and April 13).
+- VINS: a hidden line on its camp page still says January 21; the visible 2027 list says January 22 for everyone and January 20 for members, and that is what the card says.
+- Northern Stage: January 11 for summer camp sign-up comes from its elementary page; its camps page only says early 2027.
+- JAM's camp page calls two different weeks "Session 2"; read as sessions 2 and 3.
+- Artistree: prices and the sign-up date are 2026's and say so.
+- Ascutney Trails bike club: no year or ride day on its sign-up page; the months are common sense.
+- Springfield's second dance business: The Dance Factory and Uplift, both post ages and times. The limit of two is then used up.
+- Ludlow, Springfield, Cavendish, Sharon and Royalton have a town rec line but no card yet.
+- Weston rests on the south helper's reading of Mountain Towns Recreation.
