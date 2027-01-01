@@ -1,0 +1,185 @@
+[
+ {
+  "n": "Sunup Bakery",
+  "t": "Killington",
+  "v": "fix",
+  "set": {
+   "w": "Muffins, pastries and breakfast sandwiches to take along on the access road"
+  },
+  "why": "Address with ZIP printed; regular hours from January 2, 2027. Page says 'complete take-out breakfast and lunch menu', so the line now says take-along",
+  "url": "http://sunupbakery.com/"
+ },
+ {
+  "n": "Killington Deli & Marketplace",
+  "t": "Killington",
+  "v": "fix",
+  "set": {
+   "w": "Family-run deli on Route 4 with made-to-order sandwiches and baked goods"
+  },
+  "why": "Address with ZIP, 'A family business re-established in 2024', 'seven days a week', nothing seasonal. Page says baked goods, not fresh-baked cookies",
+  "url": "http://kdeli.com/"
+ },
+ {
+  "n": "The Bakery",
+  "t": "Rutland",
+  "v": "ok",
+  "set": {},
+  "why": "122 West Street, Tue-Sat hours, breakfast, sandwiches, smoothies, © 2026, no closing notice. ZIP 05701 matches the state address point",
+  "url": "https://www.thebakeryrutland.com/"
+ },
+ {
+  "n": "Birdseye Diner",
+  "t": "Castleton",
+  "v": "fix",
+  "set": {
+   "w": "Main Street diner with pancakes, burgers and a children's menu"
+  },
+  "why": "Address with ZIP, children's menu link, 'Hello, we are open!', © 2026. Took the opening days out of the line",
+  "url": "http://www.birdseyediner.com/"
+ },
+ {
+  "n": "Mach's Market",
+  "t": "Pawlet",
+  "v": "fix",
+  "set": {
+   "w": "Village market with house-made sourdough and pizza from a wood-fired brick oven",
+   "note": "Page prints only Pawlet VT; number and ZIP match the state address point at 18 School Street"
+  },
+  "why": "Open every day, page modified February 27, 2026. Opening days taken out of the line",
+  "url": "https://machsmarket.com/"
+ },
+ {
+  "n": "Wallingford Village Market",
+  "t": "Wallingford",
+  "v": "ok",
+  "set": {},
+  "why": "15 South Main Street, hours and changing takeout deli printed, 'Pizza Thursday–Saturday', no closing notice. ZIP 05773 matches the state address point",
+  "url": "https://www.wallingfordvillagemarket.com/"
+ },
+ {
+  "n": "The Cluckin' Café",
+  "t": "Pittsford",
+  "v": "ok",
+  "set": {},
+  "why": "Page says 'our full menu' is at Pittsford; kids menu, chicken and waffle, rice and beans and ice cream listed; winter hours up",
+  "url": "http://thecluckincafe.com/"
+ },
+ {
+  "n": "The Cluckin' Café",
+  "t": "Killington",
+  "v": "fix",
+  "set": {
+   "w": "Chicken and waffles and more at Killington Resort, with weekend breakfast in winter",
+   "note": "Open evenings on weekdays in winter; summer hours not posted. Kids menu is listed for the business, not by branch. ZIP matches the state address point"
+  },
+  "why": "Address and winter hours printed, 'Come visit our new location at Killington Ski Resort'. Menus are not split by branch, so the line claims less",
+  "url": "http://thecluckincafe.com/"
+ },
+ {
+  "n": "The Cluckin' Café at Cones Point",
+  "t": "Poultney",
+  "v": "fix",
+  "set": {
+   "w": "Café and general store at Cones Point with breakfast, lunch, ice cream and mini golf",
+   "note": "Kids menu is listed for the business, not by branch; mini golf is surely a warm-weather thing"
+  },
+  "why": "Page calls this branch 'our cafe, general store, ice cream and mini golf'; kids menu not tied to this branch; winter hours up",
+  "url": "http://thecluckincafe.com/"
+ },
+ {
+  "n": "Kamuda's Country Market",
+  "t": "Pittsford",
+  "v": "ok",
+  "set": {},
+  "why": "Address with ZIP, hours, hot sandwiches, homemade soups, macaroni and cheese and quiche all printed; seafood order dates January 2 and 5",
+  "url": "https://www.kamudas.com/offerings"
+ },
+ {
+  "n": "Morningside Bakery",
+  "t": "Brandon",
+  "v": "ok",
+  "set": {},
+  "why": "Chamber page prints 37 Center St., 05733, pastries, paninis, soups and pizza, and links the same website. Public radio story of September 4, 2026 says it expanded this summer. Hours still not seen",
+  "url": "https://brandon.org/business/gourmet-provence-bakery-wine-shop/"
+ },
+ {
+  "n": "22 Park Eatery & Scoop Shop",
+  "t": "Brandon",
+  "v": "ok",
+  "set": {},
+  "why": "Address with ZIP, Thursday to Monday hours, smash burgers, rice bowls, hard ice cream, wrap-around porch, 'relax indoors any time of the year'; named in a September 2026 story",
+  "url": "https://22park.com/"
+ },
+ {
+  "n": "Mae's Place",
+  "t": "Brandon",
+  "v": "ok",
+  "set": {
+   "note": "Medium: chamber page was last edited August 15, 2022 and nothing dated 2026 was found. Phone or Facebook check wanted. Serves beer and wine with breakfast and lunch"
+  },
+  "why": "Still in the chamber's dining list, which also has the newer Brandon spots; address with ZIP, breakfast and lunch daily. No sign of closing in two searches",
+  "url": "https://brandon.org/business/maes-place/"
+ },
+ {
+  "n": "Rutland Restaurant",
+  "t": "Rutland",
+  "v": "drop",
+  "set": {},
+  "why": "No proof it is open: missing from the downtown office's current dining list of 26 places. Only an undated page of its own and an older breakfast list still show it. Could come back after a phone call",
+  "url": "https://downtownrutland.com/dine"
+ },
+ {
+  "n": "Prouty's Parlor",
+  "t": "Rutland",
+  "v": "fix",
+  "set": {
+   "m": "5-9",
+   "hours": "Undated listing: Fri-Sat 12-5pm, Sun 10am-3pm; summer 2025: Thu-Sat 4-9pm, Sun 12-5pm",
+   "note": "Winter opening not proven, so months cut to the sure ones. Not in the downtown office's current dining list, only its social feed. Phone check wanted; widen the months if they say yes"
+  },
+  "why": "No page says year-round. Business story gives summer hours only; the listing's shorter hours have no date or season. Address and mother-daughter wording hold; ZIP matches the state address point",
+  "url": "https://downtownrutland.com/dinedowntown/proutysparlor"
+ },
+ {
+  "n": "Snowshed Lodge",
+  "t": "Killington",
+  "v": "ok",
+  "set": {},
+  "why": "'Mid-December to mid-April', pizza, carvery and deli, 'options for the whole family'. Kept at March because April is only half open",
+  "url": "https://killington.com/resort-dining"
+ },
+ {
+  "n": "Preston's",
+  "t": "Killington",
+  "v": "fix",
+  "set": {
+   "w": "Hotel restaurant at Killington Resort with breakfast and a kids' menu",
+   "note": "A dearer hotel dining room. Page gives no street address; 228 East Mountain Road, 05751 matches the state address point. Breakfast and dinner daily in winter, summer hours not posted"
+  },
+  "why": "Holiday hours to January 3, 2027, kids menu linked, 'patio seating in the summer'. Took the daily wording out of the line",
+  "url": "https://killington.com/prestons-restaurant"
+ },
+ {
+  "n": "Pierce's Store",
+  "t": "Shrewsbury",
+  "v": "fix",
+  "set": {
+   "hours": "Tue-Sat 7:30am-6pm; Sun 8am-6pm; closed Mon",
+   "note": "Closed Mondays; its own page writes the town as N. Shrewsbury"
+  },
+  "why": "Hours page now read; address with ZIP, baking, sandwiches and salads printed; 2027 events page up",
+  "url": "https://www.piercesstore.com/hours--address.html"
+ },
+ {
+  "n": "Fair Haven Inn",
+  "t": "Fair Haven",
+  "v": "fix",
+  "set": {
+   "hours": "Thu-Mon; closed Tue and Wed; clock times not listed",
+   "note": "Dearer at dinner, no kids menu seen, clock times not listed",
+   "now": "Own site modified January 1, 2027, © 2027"
+  },
+  "why": "Settled: its own menu page prints 5 Adams Street, Fair Haven, VT 05743; contact page says Thursday to Monday. Family-run and lunch menu confirmed, no sale or closing found",
+  "url": "https://fairhaveninn.com/menu/"
+ }
+]
