@@ -57,7 +57,7 @@ async function table(src, dst) {
 async function build(dir, all) {
   const P = places(dir), R = all ? new Map() : rows(dir), full = state(), S = all ? {} : full[dir] || {};
   const d = due(dir, P, R, S), todo = new Set([...d.none, ...d.moved]), start = new Set(todo);
-  const wet = [...R].some(([i, r]) => r && live(P[i]) && (boat(dir, P[i]) || S[i] && S[i][2] > OFFROAD) || r && live(P[i]) && r.some((q, k) => k % 2 === 0 && isle(dir, P[q]) !== isle(dir, P[i])));   // a new island or boat-only place on the lists above
+  const wet = [...R].some(([i, r]) => r && live(P[i]) && (boat(dir, P[i]) || S[i] && S[i][2] > OFFROAD) || r && live(P[i]) && r.some((q, k) => k % 2 === 0 && (!live(P[q]) || isle(dir, P[q]) !== isle(dir, P[i]))));   // a new island or boat-only place on the lists above, or a neighbor since taken off the site
   if (!todo.size && !wet) { console.log(`${dir}: nearby minutes up to date (${R.size} places)`); return; }
   console.log(`${dir}: nearby minutes for ${todo.size} places`);
   for (const i of start) { R.delete(i); delete S[i]; }
