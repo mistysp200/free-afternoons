@@ -72,7 +72,6 @@
 {"host":"Dorothy Alling Memorial Library","t":"Williston","county":"Chittenden","url":"https://damlvt.org/index.php/calendar-of-events","type":"Joomla calendar","readable":"not tried","note":""},
 {"host":"Fletcher Free Library","t":"Burlington","county":"Chittenden","url":"https://fletcherfree.libcal.com/calendars?cid=21587&t=d&d=0000-00-00&cal=21587&inc=0","type":"LibCal","readable":"not tried","note":""},
 {"host":"Huntington Public Library","t":"Huntington","county":"Chittenden","url":"https://huntingtonlibraryvt.org/programs-and-events/","type":"WordPress page","readable":"not tried","note":""},
-{"host":"Milton (town, includes the library)","t":"Milton","county":"Chittenden","url":"https://www.miltonvt.gov/calendar.aspx","type":"CivicPlus","readable":"not tried","note":"library's own site is closed to automated readers"},
 {"host":"Pierson Library","t":"Shelburne","county":"Chittenden","url":"https://piersonlibrary.org/events/","type":"WordPress","readable":"not tried","note":""},
 {"host":"South Burlington Public Library","t":"South Burlington","county":"Chittenden","url":"https://southburlingtonlibrary.org/events/","type":"WordPress events plugin","readable":"not tried","note":"home page lists many events with little date text"},
 {"host":"Westford Public Library","t":"Westford","county":"Chittenden","url":"https://www.westfordpubliclibrary.org/events","type":"Squarespace or similar","readable":"not tried","note":""},
@@ -90,7 +89,6 @@
 {"host":"Aldrich Public Library","t":"Barre","county":"Washington","url":"https://www.aldrichpubliclibrary.org/events","type":"own page, system not seen","readable":"not tried","note":""},
 {"host":"Brown Public Library","t":"Northfield","county":"Washington","url":"https://brownpubliclibrary.org/","type":"WordPress; menu has an Events Calendar link, address not captured","readable":"not tried","note":"also https://brownpubliclibrary.org/category/events/"},
 {"host":"Cabot Public Library","t":"Cabot","county":"Washington","url":"https://www.cabotlibrary.com/programs","type":"Squarespace or similar plain page","readable":"not tried","note":"also /general-7 (News and Programs)"},
-{"host":"Cutler Memorial Library","t":"Plainfield","county":"Washington","url":"https://www.cutlerlibrary.org/news-programs","type":"Google Sites page of pictures","readable":"no","note":"text is only in images"},
 {"host":"Jaquith Public Library","t":"Marshfield","county":"Washington","url":"https://www.jaquithpubliclibrary.org/","type":"Weebly-style page, no calendar","readable":"no","note":"programs shown as pictures with times in file names"},
 {"host":"Joslin Memorial Library","t":"Waitsfield","county":"Washington","url":"https://www.joslinmemoriallibrary.com/upcoming-programs.html","type":"Weebly plain page","readable":"not tried","note":"also /community-events.html and /storytime.html"},
 {"host":"Kellogg-Hubbard Library","t":"Montpelier","county":"Washington","url":"https://kellogghubbard.org/calendar/","type":"WordPress events calendar","readable":"yes","note":"home page and children's programs page list the week with times"},
@@ -119,7 +117,6 @@
 {"host":"Jones Memorial Library","t":"Orleans","county":"Orleans","url":"https://jonesmemoriallibrary.org/events_calendar/","type":"WordPress","feed":"","readable":"no","note":"Server error on Dec 31"},
 {"host":"Alice M. Ward Memorial Library","t":"Canaan","county":"Essex","url":"https://www.aliceward.org/calendar","type":"Wix with an embedded widget","feed":"","readable":"no","note":"Events load by script"},
 {"host":"Island Pond Public Library","t":"Island Pond","county":"Essex","url":"https://www.islandpondpubliclibrary.com/events1","type":"Wix month grid","feed":"","readable":"yes","note":"One adult event in December"},
-{"host":"Town of Concord","t":"Concord","county":"Essex","url":"https://www.concordvt.us/my-calendar/","type":"WordPress My Calendar","feed":"","readable":"not tried","note":""},
 {"host":"Town of Lunenburg","t":"Lunenburg","county":"Essex","url":"https://www.lunenburg-gilmanvt.gov/","type":"town news posts","feed":"","readable":"yes","note":"Library programs appear as posts"},
 {"host":"Barnet Public Library","t":"Barnet","county":"Caledonia","url":"https://barnetpubliclibrary.com/events","type":"GoDaddy-style page","feed":"","readable":"not tried","note":""},
 {"host":"Brainerd Memorial Library","t":"Danville","county":"Caledonia","url":"https://www.brainerdmemoriallibraryvt.org/","type":"plain list on home page","feed":"","readable":"yes","note":"Next month listed with dates"},
@@ -153,7 +150,6 @@
 {"host":"Northeast Kingdom regional calendar","t":"","county":"Essex","url":"https://www.northeastkingdom.com/event-calendar","type":"tourism site","feed":"","readable":"not tried","note":"region-wide; tourism source"},
 {"host":"Vermont State Parks","t":"Statewide","county":"","url":"https://www.vtstateparks.com/calendar","type":"Drupal calendar (state site)","feed":"","readable":"not tried","note":"vtstateparks.com fails in WebFetch, opens normally in a browser. Naturalist programs at Groton Nature Center, Little River, Lake Carmi, Brighton, Burton Island, Smugglers' Notch"},
 {"host":"Vermont Rail Trails status","t":"Statewide","county":"","url":"https://railtrails.vermont.gov/trail-updates/","type":"plain page","feed":"","readable":"yes","note":"closures and detours, not events"},
-{"host":"Vermont Historical Society","t":"Montpelier","county":"Washington","url":"https://vermonthistory.org/calendar/","type":"own site","feed":"","readable":"not tried","note":""},
 {"host":"North Branch Nature Center","t":"Montpelier","county":"Washington","url":"https://northbranchnaturecenter.org/events","type":"own site","feed":"","readable":"not tried","note":""},
 {"host":"Vermont Granite Museum","t":"Barre","county":"Washington","url":"https://www.vtgranitemuseum.org/events/","type":"WordPress","feed":"","readable":"not tried","note":""},
 {"host":"Barre City Recreation","t":"Barre","county":"Washington","url":"https://www.barrecity.org/bor-schedules.html","type":"flyer images","feed":"","readable":"no","note":"Flyers are pictures; public skate times are in words on the BOR page"},
@@ -166,6 +162,5 @@
 {"host":"Waitsfield Farmers' Market","t":"Waitsfield","county":"Washington","url":"http://www.waitsfieldfarmersmarket.com/","type":"plain page","feed":"","readable":"yes","note":"Storytime and music posts"},
 {"host":"Morse Farm","t":"Montpelier","county":"Washington","url":"https://www.morsefarm.com/events","type":"WordPress","feed":"","readable":"not tried","note":""},
 {"host":"Lost Nation Theater","t":"Montpelier","county":"Washington","url":"https://lostnationtheater.org/lost-nation-theater-calendar/","type":"WordPress","feed":"","readable":"not tried","note":""},
-{"host":"T.W. Wood Museum","t":"Montpelier","county":"Washington","url":"https://twwoodmuseum.org/events/","type":"own site","feed":"","readable":"not tried","note":""},
 {"host":"Millstone Trails Association","t":"Barre Town","county":"Washington","url":"https://www.millstonetrails.org/","type":"own site","feed":"","readable":"not tried","note":""}
 ]

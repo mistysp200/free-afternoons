@@ -1,4 +1,4 @@
-# Notes from the first reading, by batch
+# Notes by batch
 
 ## Batch C1
 
