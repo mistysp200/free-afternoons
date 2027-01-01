@@ -33,6 +33,8 @@ montpelier-vt.org | 2027-01-01 | "Something went wrong while checking your brows
 ## west
 
 # west refusals
+- raha.sportngin.com | 2027-01-01 | robots_disallowed (Rutland Amateur Hockey, for the snow helper)
+- sites.google.com/view/bristolyouthsports | 2027-01-01 | home page goes to a Google sign-in, so it isn't public
 
 ## windsor
 

@@ -59,3 +59,7 @@
 ## west
 
 # west calls
+- Wallingford's only kids' program found is the summer day camp, so the town rec line rests on that alone.
+- Shoreham soccer page shows fall 2025 dates; kept because the page plainly runs year to year.
+- Boys & Girls Club of Rutland County is one card for about a dozen school sites; only the downtown club has its own building.
+- Bristol Rec is half dance, pottery and gymnastics; filed under sport because it is the town department.

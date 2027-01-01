@@ -1,6 +1,6 @@
 # Vermont kids' sports, classes, clubs and town rec: hand-off (PARTIAL)
 
-Snapshot 2027-01-01T12:10Z. Nothing here is live. Built for a future `vt/` folder in the shape `nh/` uses, on main at f7f14373.
+Snapshot 2027-01-01T12:18Z. Nothing here is live. Built for a future `vt/` folder in the shape `nh/` uses, on main at f7f14373.
 
 **State: first reading only.** 155 programs and 127 town rec entries, no map pins yet and not read a second time. Don't add these files to a site before that is done; a later push replaces this note.
 
