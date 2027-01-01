@@ -662,11 +662,13 @@
   "inside": "",
   "covers": [
    "Bennington Museum",
-   "Bennington Free Library",
-   "Covered Bridge Museum",
-   "Willow Park",
-   "Memorial Park",
-   "Park-McCullough, Historic Governor's Mansion"
+   "Bennington Skatepark",
+   "Walloomsac Valley Path",
+   "Downtown Bennington Splash Pad",
+   "Bennington Recreation Center",
+   "Mount Anthony Trails (BATS)",
+   "Willow Park, Bennington",
+   "Bennington Battle Monument"
   ],
   "src": [
    {
@@ -705,9 +707,13 @@
   "inside": "",
   "covers": [
    "Bennington Museum",
-   "Bennington Free Library",
-   "Covered Bridge Museum",
-   "Willow Park"
+   "Greenberg Reserve Trails (One World)",
+   "Mount Anthony Trails (BATS)",
+   "Norman and Selma Greenberg Headwaters Park",
+   "Downtown Bennington Splash Pad",
+   "Bennington Fish Culture Station",
+   "Walloomsac Valley Path",
+   "Bennington Skatepark"
   ],
   "src": [
    {
@@ -746,8 +752,13 @@
   "inside": "",
   "covers": [
    "Bromley Mountain",
-   "Peru Town Forest",
-   "Hapgood Pond"
+   "Hapgood Pond",
+   "Wild Wings Ski Touring Center",
+   "Pingree Park",
+   "West River Farmers Market",
+   "Mad Tom Orchard",
+   "Memorial Park, Londonderry",
+   "Viking Nordic Center"
   ],
   "src": [
    {
@@ -785,9 +796,12 @@
   "nearSrc": "leads",
   "inside": "",
   "covers": [
-   "Stratton Mountain Resort",
-   "Winhall Memorial Library",
-   "Gale Meadows Wildlife Management Area"
+   "Mountain School Playground, Winhall",
+   "Stratton Mountain",
+   "Memorial Park, Londonderry",
+   "Bromley Mountain",
+   "Jamaica State Park",
+   "Jamaica Memorial Library"
   ],
   "src": [
    {
@@ -831,7 +845,8 @@
    "Pastime Pinball",
    "American Museum of Fly Fishing",
    "Southern Vermont Arts Center",
-   "Equinox Preserve"
+   "Equinox Preserve",
+   "Manchester Farmers Market"
   ],
   "src": [
    {
@@ -874,7 +889,9 @@
    "Hildene, The Lincoln Family Home",
    "Pastime Pinball",
    "American Museum of Fly Fishing",
-   "Southern Vermont Arts Center"
+   "Southern Vermont Arts Center",
+   "Manchester Farmers Market",
+   "Equinox Preserve"
   ],
   "src": [
    {
@@ -886,54 +903,6 @@
    "location": "4935 Main St, Manchester Center, VT 05255",
    "menu": "fluffy pancakes",
    "hours": "7 a.m. to 12:30 p.m.",
-   "season": ""
-  },
-  "status": "UNCHECKED: read once, no pin"
- },
- {
-  "n": "H.N. Williams Store",
-  "t": "Dorset",
-  "county": "Bennington",
-  "k": "general store",
-  "w": "Country store deli with breakfast sandwiches, subs and chicken tenders",
-  "m": "all",
-  "web": "hnwilliams.com",
-  "addr": "2732 Route 30, Dorset, VT 05251",
-  "hours": "Sat-Thu 7:15am-4pm; closed Fri (ordering page)",
-  "season": "none stated",
-  "kids": "not stated",
-  "now": "Current ordering page; chamber listing",
-  "conf": "medium",
-  "note": "Friday closing may be for online orders only; check its own page",
-  "near": [
-   43.2473,
-   -73.0921
-  ],
-  "nearSrc": "leads",
-  "inside": "",
-  "covers": [
-   "Freedley Quarry",
-   "Dorset Village Library",
-   "Dorset Farmers Market",
-   "Cutler Memorial Forest",
-   "Owls Head Town Forest",
-   "The Pinnacle",
-   "Emerald Lake State Park"
-  ],
-  "src": [
-   {
-    "fact": "address, hours, menu",
-    "url": "https://toast.app/r/h-n-williams-store/order"
-   },
-   {
-    "fact": "full deli, daily specials",
-    "url": "https://dorsetvt.com/business-category/where-to-eat"
-   }
-  ],
-  "quotes": {
-   "location": "2732 Route 30, Dorset, VT 05251",
-   "menu": "Breakfast Burrito",
-   "hours": "7:15 am to 4:00 pm",
    "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
@@ -966,7 +935,8 @@
    "Cutler Memorial Forest",
    "The Pinnacle",
    "Dorset Farmers Market",
-   "Merck Forest & Farmland Center"
+   "Merck Forest & Farmland Center",
+   "Equinox Highlands Natural Area (Pew Forest Trail)"
   ],
   "src": [
    {
@@ -1013,7 +983,9 @@
    "Robert Frost Stone House Museum",
    "Cleveland Avenue Park, Shaftsbury",
    "Howard Park, Shaftsbury",
-   "Arlington Recreation Park"
+   "Arlington Recreation Park",
+   "Martha Canfield Memorial Free Library",
+   "Robert Frost Trail, North Bennington to Shaftsbury"
   ],
   "src": [
    {
@@ -1053,7 +1025,10 @@
   "covers": [
    "Prospect Mountain Nordic Center",
    "Woodford State Park",
-   "Little Pond Trail"
+   "Little Pond Trail",
+   "Bennington Fish Culture Station",
+   "Norman and Selma Greenberg Headwaters Park",
+   "Bennington Recreation Center"
   ],
   "src": [
    {
@@ -1066,6 +1041,241 @@
    "menu": "burgers and sandwiches",
    "hours": "9 AM - 5 PM",
    "season": "will have new staff this season"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "H.N. Williams Store",
+  "t": "Dorset",
+  "county": "Bennington",
+  "k": "general store",
+  "w": "Country store deli with breakfast sandwiches, subs and chicken tenders",
+  "m": "all",
+  "web": "hnwilliams.com",
+  "addr": "2732 Route 30, Dorset, VT 05251",
+  "hours": "Store 7:30am-6pm; deli ordering 7:15am-4pm",
+  "season": "none stated; closed New Year's Day",
+  "kids": "not stated",
+  "now": "Notice for the January 1 closing and Fall 2026 arrivals",
+  "conf": "high",
+  "note": "The ordering page showed Friday closed only because January 1 was a Friday",
+  "near": [
+   43.2473,
+   -73.0921
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Freedley Quarry",
+   "Dorset Village Library",
+   "Dorset Farmers Market",
+   "Cutler Memorial Forest",
+   "Owls Head Town Forest",
+   "The Pinnacle",
+   "Emerald Lake State Park",
+   "Equinox Highlands Natural Area (Pew Forest Trail)"
+  ],
+  "src": [
+   {
+    "fact": "address, store hours, holiday notice",
+    "url": "http://www.hnwilliams.com/"
+   },
+   {
+    "fact": "deli menu and hours",
+    "url": "https://toast.app/r/h-n-williams-store/order"
+   }
+  ],
+  "quotes": {
+   "location": "2732 RT 30, Dorset, VT 05251",
+   "menu": "Breakfast Burrito",
+   "hours": "Hours: 7:30AM-6:00PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Dorset Bakery",
+  "t": "Dorset",
+  "county": "Bennington",
+  "k": "bakery café",
+  "w": "Breakfast, soups and warm sandwiches, plus cupcakes and cookies from scratch",
+  "m": "all",
+  "web": "dorsetbakeryvt.com",
+  "addr": "3239 VT-30, Dorset, VT 05251",
+  "hours": "Sun-Thu 7:30am-3pm; Fri-Sat 7:30am-4pm",
+  "season": "none stated",
+  "kids": "\"picking up cupcakes for the kids\"",
+  "now": "Fall 2026 menus",
+  "conf": "high",
+  "note": "Its map link shows Pawlet 05761; the printed address is Dorset 05251",
+  "near": [
+   43.2533,
+   -73.0976
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Dorset Village Library",
+   "Freedley Quarry",
+   "Dorset Farmers Market",
+   "Owls Head Town Forest",
+   "Cutler Memorial Forest",
+   "The Pinnacle",
+   "Merck Forest & Farmland Center",
+   "Equinox Highlands Natural Area (Pew Forest Trail)"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "http://www.dorsetbakeryvt.com/"
+   },
+   {
+    "fact": "made from scratch",
+    "url": "https://dorsetvt.com/business-category/where-to-eat"
+   }
+  ],
+  "quotes": {
+   "location": "3239 VT-30, Dorset, VT 05251",
+   "menu": "picking up cupcakes for the kids",
+   "hours": "7:30 AM to 3 PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "The Angry Egg Two",
+  "t": "Bennington",
+  "county": "Bennington",
+  "k": "breakfast",
+  "w": "Family-run, family-minded breakfast and lunch café on Main Street",
+  "m": "all",
+  "web": "angryeggcafe.com/-vt",
+  "addr": "467 Main Street, Bennington, VT 05201",
+  "hours": "Thu-Tue 7am-3pm; closed Wed",
+  "season": "none stated",
+  "kids": "\"family run, family oriented casual breakfast and lunch cafe\"",
+  "now": "Current hours on its own page, no date",
+  "conf": "high",
+  "note": "Serves beer and wine too",
+  "near": [
+   42.8781,
+   -73.1951
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Bennington Museum",
+   "Willow Park, Bennington",
+   "Downtown Bennington Splash Pad",
+   "Bennington Recreation Center",
+   "Walloomsac Valley Path",
+   "Bennington Battle Monument",
+   "Bennington Skatepark",
+   "Mount Anthony Trails (BATS)"
+  ],
+  "src": [
+   {
+    "fact": "address, hours",
+    "url": "https://www.angryeggcafe.com/-vt"
+   },
+   {
+    "fact": "family wording",
+    "url": "https://betterbennington.com/directory/the-angry-egg-two"
+   }
+  ],
+  "quotes": {
+   "location": "467 Main Street, Bennington, VT 05201",
+   "menu": "family oriented casual breakfast and lunch cafe",
+   "hours": "7am to 3pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "The Local & Co.",
+  "t": "Bennington",
+  "county": "Bennington",
+  "k": "café",
+  "w": "Bagels, breakfast sandwiches, wraps and homemade soup on Main Street",
+  "m": "all",
+  "web": "thelocal802.com",
+  "addr": "434 Main Street, Bennington, VT 05201",
+  "hours": "Mon-Sat 7am-3pm; Sun 8am-3pm",
+  "season": "none stated",
+  "kids": "not stated",
+  "now": "Current downtown listing",
+  "conf": "medium",
+  "note": "Own site not read; ZIP is the town ZIP",
+  "near": [
+   42.8783,
+   -73.1961
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Bennington Museum",
+   "Willow Park, Bennington",
+   "Downtown Bennington Splash Pad",
+   "Bennington Recreation Center",
+   "Walloomsac Valley Path",
+   "Bennington Battle Monument",
+   "Bennington Skatepark",
+   "Mount Anthony Trails (BATS)"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://betterbennington.com/directory/the-local"
+   }
+  ],
+  "quotes": {
+   "location": "434 Main Street, Bennington, VT",
+   "menu": "housemade soup, and wraps",
+   "hours": "7 AM to 3 PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Ramunto's Brick Oven Pizza",
+  "t": "Arlington",
+  "county": "Bennington",
+  "k": "pizza",
+  "w": "Pizza, hoagies and pasta, with noodles and tenders on a kids' menu",
+  "m": "all",
+  "web": "arlingtonramuntosbrickoven.com",
+  "addr": "29 Sugar Shack Lane, Arlington, VT 05250",
+  "hours": "not listed on the page",
+  "season": "none stated",
+  "kids": "\"Kids Meals\": buttered noodles, chicken tenders, spaghetti",
+  "now": "Copyright 2026, online menu up",
+  "conf": "medium",
+  "note": "Every item read \"Out of stock\" early on New Year's Day, likely just closed, but phone or look again before it goes live; the only kids menu found in Arlington",
+  "near": [
+   43.085,
+   -73.1444
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Arlington Recreation Park",
+   "Covered Bridge at the Green, West Arlington",
+   "Martha Canfield Memorial Free Library",
+   "Arlington Village Farmers Market",
+   "Lake Shaftsbury State Park",
+   "Hildene, The Lincoln Family Home"
+  ],
+  "src": [
+   {
+    "fact": "address, menu, kids meals",
+    "url": "http://arlingtonramuntosbrickoven.com/"
+   }
+  ],
+  "quotes": {
+   "location": "29 Sugar Shack Lane, Arlington, VT 05250",
+   "menu": "Kid's Buttered Noodles with a Garlic Knot",
+   "hours": "",
+   "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
  },
@@ -5199,11 +5409,11 @@
   "inside": "",
   "covers": [
    "Killington Resort",
-   "Beast Mountain Coaster",
    "Pico Mountain",
-   "Sherburne Memorial Library",
    "Gifford Woods State Park",
-   "Valley Park"
+   "Herbert I. Johnson Recreation Area",
+   "Kent Pond",
+   "Thundering Falls Boardwalk"
   ],
   "src": [
    {
@@ -5244,8 +5454,9 @@
    "Gifford Woods State Park",
    "Pico Mountain",
    "Killington Resort",
-   "Sherburne Memorial Library",
-   "Valley Park"
+   "Kent Pond",
+   "Herbert I. Johnson Recreation Area",
+   "Thundering Falls Boardwalk"
   ],
   "src": [
    {
@@ -5284,11 +5495,13 @@
   "inside": "",
   "covers": [
    "Wonderfeet Kids' Museum",
-   "Rutland Free Library",
    "Pine Hill Park",
-   "White Memorial Park Pool",
-   "Spartan Arena",
-   "Norman Rockwell Museum"
+   "Rutland County Farmers Market",
+   "Vermont Farmers Market, Rutland",
+   "Main Street Park",
+   "Justin Thomas Memorial Park",
+   "Chaffee Art Center",
+   "Monsignor Thomas Connor Memorial Park"
   ],
   "src": [
    {
@@ -5329,7 +5542,11 @@
    "Castleton Free Library",
    "Bomoseen State Park",
    "Hubbardton Battlefield State Historic Site",
-   "Calvin Coolidge Library"
+   "D&H Rail Trail, Castleton to Poultney",
+   "Crystal Beach, Lake Bomoseen",
+   "Fair Haven Free Library",
+   "Taconic Mountains Ramble State Park",
+   "West Rutland Marsh Boardwalk"
   ],
   "src": [
    {
@@ -5368,8 +5585,9 @@
   "inside": "",
   "covers": [
    "Pawlet Public Library",
-   "North Pawlet Hills Natural Area",
-   "Merck Forest & Farmland Center"
+   "Merck Forest & Farmland Center",
+   "D&H Rail Trail, West Pawlet to Rupert",
+   "Wells Village Library"
   ],
   "src": [
    {
@@ -5408,7 +5626,13 @@
   "inside": "",
   "covers": [
    "Gilbert Hart Library",
-   "Circle F Stables"
+   "Stone Meadow Park and Meadow Street Playground",
+   "Elfin Lake Beach",
+   "White Rocks Ice Beds Trail",
+   "Tinmouth Library",
+   "Clarendon Gorge Suspension Bridge",
+   "Shrewsbury Historical Society Museum",
+   "Shrewsbury Library"
   ],
   "src": [
    {
@@ -5452,7 +5676,8 @@
    "Split Rock and High Meadows Trails",
    "Maclure Library",
    "Baird Farm",
-   "Chittenden Public Library"
+   "Chittenden Public Library",
+   "Proctor Free Library"
   ],
   "src": [
    {
@@ -5494,7 +5719,8 @@
    "Pico Mountain",
    "Gifford Woods State Park",
    "Kent Pond",
-   "Thundering Falls Boardwalk"
+   "Thundering Falls Boardwalk",
+   "Herbert I. Johnson Recreation Area"
   ],
   "src": [
    {
@@ -5537,7 +5763,9 @@
    "Deane Osborne Preserve",
    "Poultney Public Library",
    "Poultney River and Rail Trail Loop",
-   "Slate Valley Trails, Fairgrounds Trailhead"
+   "Slate Valley Trails, Fairgrounds Trailhead",
+   "Slate Quarry Park",
+   "Wells Village Library"
   ],
   "src": [
    {
@@ -5580,7 +5808,9 @@
    "Covered Bridges of Pittsford",
    "Maclure Library",
    "Baird Farm",
-   "Split Rock and High Meadows Trails"
+   "Split Rock and High Meadows Trails",
+   "Proctor Free Library",
+   "Proctor Skating Rink"
   ],
   "src": [
    {
@@ -5621,7 +5851,9 @@
    "Brandon Free Public Library",
    "Seminary Hill Park",
    "Brandon Museum at the Stephen A. Douglas Birthplace",
-   "Brandon Farmers Market"
+   "Brandon Farmers Market",
+   "Covered Bridges of Pittsford",
+   "Baird Farm"
   ],
   "src": [
    {
@@ -5666,7 +5898,9 @@
    "Brandon Free Public Library",
    "Seminary Hill Park",
    "Brandon Museum at the Stephen A. Douglas Birthplace",
-   "Brandon Farmers Market"
+   "Brandon Farmers Market",
+   "Covered Bridges of Pittsford",
+   "Baird Farm"
   ],
   "src": [
    {
@@ -5711,7 +5945,9 @@
    "Brandon Free Public Library",
    "Seminary Hill Park",
    "Brandon Museum at the Stephen A. Douglas Birthplace",
-   "Brandon Farmers Market"
+   "Brandon Farmers Market",
+   "Covered Bridges of Pittsford",
+   "Baird Farm"
   ],
   "src": [
    {
@@ -5723,6 +5959,278 @@
    "location": "10 Park St., Brandon, Vermont 05733",
    "menu": "daily specials",
    "hours": "Breakfast and lunch served daily from 7:00am – 2:00pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Rutland Restaurant",
+  "t": "Rutland",
+  "county": "Rutland",
+  "k": "diner",
+  "w": "Family-owned downtown diner with Greek touches, serving all three meals",
+  "m": "all",
+  "web": "downtownrutland.com/dinedowntown/rutlandrestaurant",
+  "addr": "57 Merchants Row, Rutland, VT 05701",
+  "hours": "Mon-Sat 7am-8pm; closed Sun",
+  "season": "none stated",
+  "kids": "\"family-owned and operated\"",
+  "now": "Current downtown listing, no date",
+  "conf": "medium",
+  "note": "No site of its own found; ZIP is the downtown ZIP, not printed on that page; a 2026 sign of life not seen",
+  "near": [
+   43.6064,
+   -72.9797
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Wonderfeet Kids' Museum",
+   "Pine Hill Park",
+   "Giorgetti Arena",
+   "Northwood Pool and Park",
+   "Rutland Bowlerama",
+   "Rutland County Farmers Market",
+   "Vermont Farmers Market, Rutland",
+   "Justin Thomas Memorial Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, style",
+    "url": "https://downtownrutland.com/dinedowntown/rutlandrestaurant"
+   }
+  ],
+  "quotes": {
+   "location": "57 Merchants Row",
+   "menu": "Classic family-owned and operated diner with a Greek twist.",
+   "hours": "Monday through Saturday, 7am to 8pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Prouty's Parlor",
+  "t": "Rutland",
+  "county": "Rutland",
+  "k": "ice cream",
+  "w": "Mother-daughter ice cream parlor downtown with sundaes, shakes and sodas",
+  "m": "all",
+  "web": "downtownrutland.com/dinedowntown/proutysparlor",
+  "addr": "62 Merchants Row, Rutland, VT 05701",
+  "hours": "Fri-Sat 12-5pm; Sun 10am-3pm (listing); longer in summer 2025",
+  "season": "none stated; listing shows shorter hours than summer",
+  "kids": "not stated",
+  "now": "Moved to this address spring 2025; listing shows cold-season style hours",
+  "conf": "medium",
+  "note": "Open only Fri-Sun; winter opening rests on the short listing hours, second reader please check; ZIP not printed on that page",
+  "near": [
+   43.6066,
+   -72.9798
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Wonderfeet Kids' Museum",
+   "Pine Hill Park",
+   "Giorgetti Arena",
+   "Northwood Pool and Park",
+   "Rutland Bowlerama",
+   "Rutland County Farmers Market",
+   "Vermont Farmers Market, Rutland",
+   "Justin Thomas Memorial Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://downtownrutland.com/dinedowntown/proutysparlor"
+   },
+   {
+    "fact": "moved to 62 Merchants Row in spring 2025 (sign it is open)",
+    "url": "https://vermontbiz.com/node/239088"
+   }
+  ],
+  "quotes": {
+   "location": "62 Merchants Row",
+   "menu": "Specialty sundaes, shakes, sodas, and ice cream cakes",
+   "hours": "Fri & Sat 12pm-5pm; Sun 10am-3pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Snowshed Lodge",
+  "t": "Killington",
+  "county": "Rutland",
+  "k": "cafeteria",
+  "w": "Base lodge with pizza, carvery and deli stations for the whole family",
+  "m": "12-3",
+  "web": "killington.com/resort-dining",
+  "addr": "Snowshed Base Lodge, Killington Resort, Killington, VT 05751",
+  "hours": "Daily, from 30 minutes before the lifts to 30 minutes after",
+  "season": "\"mid-December to mid-April\"",
+  "kids": "options for the whole family",
+  "now": "Winter 2026-27 dining page",
+  "conf": "medium",
+  "note": "No street address printed; runs only to mid-April",
+  "near": [
+   43.6262,
+   -72.7957
+  ],
+  "nearSrc": "inside Killington Resort",
+  "inside": "Killington Resort",
+  "covers": [
+   "Killington Resort",
+   "Pico Mountain",
+   "Gifford Woods State Park",
+   "Kent Pond",
+   "Herbert I. Johnson Recreation Area",
+   "Thundering Falls Boardwalk"
+  ],
+  "src": [
+   {
+    "fact": "stations, season, hours",
+    "url": "https://killington.com/resort-dining"
+   }
+  ],
+  "quotes": {
+   "location": "Snowshed Base Lodge",
+   "menu": "pizza, carvery and deli stations",
+   "hours": "",
+   "season": "mid-December to mid-April"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Preston's",
+  "t": "Killington",
+  "county": "Rutland",
+  "k": "family restaurant",
+  "w": "Hotel restaurant at Killington with breakfast daily and a kids' menu",
+  "m": "all",
+  "web": "killington.com/prestons-restaurant",
+  "addr": "228 E Mountain Rd, Killington, VT 05751",
+  "hours": "Winter: breakfast 7-10:30am and dinner 4-10pm daily; lunch Fri-Sun 11am-2pm",
+  "season": "menu \"evolves with the seasons\"; patio seating in summer",
+  "kids": "Kids Menu linked",
+  "now": "Holiday hours Dec 25, 2026 to Jan 3, 2027",
+  "conf": "medium",
+  "note": "A dearer hotel dining room; street address comes from map data, not an official page, please confirm",
+  "near": [
+   43.6267,
+   -72.7942
+  ],
+  "nearSrc": "leads",
+  "inside": "Killington Grand Resort Hotel",
+  "covers": [
+   "Killington Resort",
+   "Pico Mountain",
+   "Gifford Woods State Park",
+   "Kent Pond",
+   "Thundering Falls Boardwalk",
+   "Herbert I. Johnson Recreation Area"
+  ],
+  "src": [
+   {
+    "fact": "hours, kids menu, seasons",
+    "url": "https://killington.com/prestons-restaurant"
+   }
+  ],
+  "quotes": {
+   "location": "Killington Grand Resort Hotel",
+   "menu": "Kids Menu",
+   "hours": "Breakfast: daily, 7:00–10:30 a.m.",
+   "season": "evolves with the seasons"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Pierce's Store",
+  "t": "Shrewsbury",
+  "county": "Rutland",
+  "k": "general store",
+  "w": "Village store with fresh baking and grab-and-go sandwiches and salads",
+  "m": "all",
+  "web": "piercesstore.com",
+  "addr": "2658 Northam Road, Shrewsbury, VT 05738",
+  "hours": "not read (Hours page would not load)",
+  "season": "none stated",
+  "kids": "not stated",
+  "now": "Own site lists 2027 events",
+  "conf": "medium",
+  "note": "Hours not seen",
+  "near": [
+   43.5287,
+   -72.8273
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Shrewsbury Library",
+   "Shrewsbury Historical Society Museum",
+   "Clarendon Gorge Suspension Bridge",
+   "Mendon Recreation Area",
+   "Plymouth Cheese Factory",
+   "President Calvin Coolidge State Historic Site"
+  ],
+  "src": [
+   {
+    "fact": "address, food, 2027 events link",
+    "url": "http://www.piercesstore.com/"
+   }
+  ],
+  "quotes": {
+   "location": "2658 Northam Road, Shrewsbury, VT 05738",
+   "menu": "Freshly baked goods, grab-and-go sandwiches and salads",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Fair Haven Inn",
+  "t": "Fair Haven",
+  "county": "Rutland",
+  "k": "family restaurant",
+  "w": "Family-run dining room with gyros, Greek salad, soups and sandwiches at lunch",
+  "m": "all",
+  "web": "fairhaveninn.com",
+  "addr": "5 Adams St, Fair Haven, VT 05743",
+  "hours": "not listed on its page; an older story says closed Tuesdays",
+  "season": "none stated",
+  "kids": "not stated",
+  "now": "Own page modified January 2027",
+  "conf": "medium",
+  "note": "Dearer at dinner, no kids menu seen; street number from a 2021 news story, ZIP is the town ZIP; kept because West Haven has nothing nearer",
+  "near": [
+   43.5919,
+   -73.2672
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Fair Haven Free Library",
+   "Helen W. Buckner Preserve at Bald Mountain",
+   "Castleton Free Library",
+   "Bomoseen State Park",
+   "D&H Rail Trail, Castleton to Poultney",
+   "Poultney River and Rail Trail Loop",
+   "Slate Quarry Park",
+   "Poultney Public Library"
+  ],
+  "src": [
+   {
+    "fact": "menu, location, family",
+    "url": "http://www.fairhaveninn.com/"
+   },
+   {
+    "fact": "street number (older news story)",
+    "url": "https://mountaintimes.info/fair-haven-inn-serves-up-global-fine-dining-in-western-vermont/"
+   }
+  ],
+  "quotes": {
+   "location": "located in the center of Fair Haven Town",
+   "menu": "grilled chicken gyro",
+   "hours": "",
    "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
@@ -6656,9 +7164,9 @@
  {
   "county": "Windham",
   "season": "Open April to October",
-  "kids": "family friendly, affordable diner",
+  "kids": "family friendly, affordable; family run",
   "conf": "medium",
-  "note": "",
+  "note": "ZIP is Bellows Falls', not printed. Map data says 140 Rockingham Road",
   "nearSrc": "leads",
   "inside": "",
   "n": "Dari Joy",
@@ -6667,7 +7175,7 @@
   "w": "Seasonal stand since 1952 with burgers, fish, hot dogs, wraps and ice cream",
   "m": "4-10",
   "web": "bellowsfallsvt.org/business/dari-joy",
-  "addr": "",
+  "addr": "140 Rockingham Street, Bellows Falls, VT 05101",
   "hours": "not stated",
   "now": "Listed on the downtown alliance's Eat page",
   "near": [
@@ -6685,11 +7193,15 @@
    {
     "fact": "season, food, family wording",
     "url": "https://bellowsfallsvt.org/business/dari-joy/"
+   },
+   {
+    "fact": "address, season, food, family wording",
+    "url": "https://vermontjournal.com/area-guide/dari-joy/"
    }
   ],
   "quotes": {
-   "location": "",
-   "menu": "",
+   "location": "140 Rockingham Street",
+   "menu": "tasty burgers, fries, hot dogs, wraps, and ice cream",
    "hours": "",
    "season": "April to October"
   },
@@ -6880,8 +7392,8 @@
   "m": "all",
   "web": "mktgrafton.com",
   "addr": "162 Main Street, Grafton, VT 05146",
-  "hours": "",
-  "now": "",
+  "hours": "not stated",
+  "now": "Listed on the downtown alliance site",
   "near": [
    43.1721,
    -72.6079
@@ -7078,13 +7590,13 @@
   "w": "Homemade ice cream and U-pick blueberries at the original shop on Guilford Center Road",
   "m": "4-9",
   "web": "blueberryhaus.com",
-  "addr": "",
+  "addr": "809 Guilford Center Rd, Guilford, VT 05301",
   "hours": "Closed for the season; summer hours not posted yet",
   "season": "We will reopen April 9th, 2027",
   "kids": "not stated",
   "now": "Hours page gives the April 9, 2027 reopening",
   "conf": "high",
-  "note": "Closing date not printed, so months end in September. The downtown Brattleboro shop is a separate spot",
+  "note": "Closing date not printed, so months end in September. Street number is from map data; its page only gives directions (Guilford Center Road, 8/10 mile from Route 5). The downtown Brattleboro shop is a separate spot, open now",
   "near": [
    42.8096,
    -72.5866
@@ -7413,16 +7925,16 @@
   "w": "Breakfast, lunch and grab-and-go food inside the Main Base Lodge",
   "m": "12-3",
   "web": "mountsnow.com/explore-the-resort/during-your-stay/dining/marketfresh.aspx",
-  "addr": "",
+  "addr": "39 Mount Snow Road, West Dover, VT 05356",
   "hours": "Mon-Fri 8:30am-4:30pm, Sat, Sun and holidays 7:30am-4:30pm",
   "season": "Winter Only",
   "kids": "not stated",
-  "now": "Menu labeled Winter 2026-2027",
+  "now": "Menu labeled Winter 2026-2027; on the resort's current hours page",
   "conf": "high",
   "note": "",
   "near": [
-   42.9636,
-   -72.8953
+   42.9674,
+   -72.8943
   ],
   "nearSrc": "inside Mount Snow",
   "inside": "Mount Snow",
@@ -7435,10 +7947,14 @@
    {
     "fact": "hours, season, food",
     "url": "https://www.mountsnow.com/explore-the-resort/during-your-stay/dining/marketfresh.aspx"
+   },
+   {
+    "fact": "address",
+    "url": "https://www.mountsnow.com/explore-the-resort/about-the-resort/getting-here.aspx"
    }
   ],
   "quotes": {
-   "location": "",
+   "location": "39 Mount Snow Road, West Dover, VT 05356",
    "menu": "",
    "hours": "Mon-Fri 8:30am-4:30pm, Sat, Sun and holidays 7:30am-4:30pm",
    "season": "Winter Only"
@@ -7492,21 +8008,21 @@
   "t": "Wilmington",
   "county": "Windham",
   "k": "pizza",
-  "w": "Pizza and a big menu with bowling, an arcade and an outdoor mini golf course",
+  "w": "Family-friendly pizza place with candlepin bowling and a covered 18-hole mini golf course",
   "m": "all",
   "web": "northstarpizzawilmington.com",
-  "addr": "30 West Main Street, Wilmington, VT 05363",
-  "hours": "Open from 10:30 am to 11 pm, daily",
+  "addr": "179 VT-100, Wilmington, VT 05363",
+  "hours": "Open daily, 11:30 AM to 10:00 PM",
   "season": "not stated",
-  "kids": "something for everyone",
-  "now": "Chamber listing updated September 2025",
+  "kids": "true family-friendly space",
+  "now": "Own site: footer 2027, menu labeled Apr-2026",
   "conf": "medium",
-  "note": "Street address from the downtown dining guide; map data had the old Route 100 spot. NEVER link northstarpizza.com: domain is for sale. Has a small bar",
+  "note": "The page carries a 'Turnkey Business For Sale' banner: check again in spring. Another guide prints 30 West Main Street; its own site says 179 Route 100. NEVER link northstarpizza.com: that domain is for sale",
   "near": [
-   42.8693,
-   -72.8732
+   42.8776,
+   -72.8621
   ],
-  "nearSrc": "estimate",
+  "nearSrc": "leads",
   "inside": "",
   "covers": [
    "Hoot, Toot and Whistle Trail",
@@ -7516,19 +8032,157 @@
   ],
   "src": [
    {
-    "fact": "hours, food, bowling, mini golf",
-    "url": "https://www.visitvermont.com/listing/north-star-bowl-pizza/"
+    "fact": "address, hours, food, family wording, bowling, mini golf",
+    "url": "http://northstarpizzawilmington.com/"
    },
    {
-    "fact": "address",
-    "url": "https://drum-parrotfish-maa6.squarespace.com/shop-dine-1"
+    "fact": "bowling, arcade, mini golf",
+    "url": "https://www.visitvermont.com/listing/north-star-bowl-pizza/"
    }
   ],
   "quotes": {
-   "location": "30 West Main Street, Wilmington, VT 05363",
-   "menu": "",
-   "hours": "Open from 10:30 am to 11 pm, daily",
+   "location": "179 VT-100, Wilmington",
+   "menu": "Family-friendly pizza in Wilmington, VT since 1979",
+   "hours": "11:30 AM to 10:00 PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Guilford Country Store",
+  "t": "Guilford",
+  "county": "Windham",
+  "k": "general store",
+  "w": "Breakfast all week with pancakes and egg sandwiches, plus lunch from the deli",
+  "m": "all",
+  "web": "guilfordcountrystore.com",
+  "addr": "475 Coolidge Highway, Guilford, VT 05301",
+  "hours": "Mon-Fri 6am-6pm, Sat 7am-5pm, Sun 8am-4pm; breakfast to 11, noon on weekends",
+  "season": "not stated",
+  "kids": "not stated",
+  "now": "Closed January 1-3, 2027 for inventory; events listed for January 14",
+  "conf": "high",
+  "note": "Seating not stated",
+  "near": [
+   42.818,
+   -72.5753
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Guilford Community Park",
+   "Sweet Pond State Park",
+   "Guilford Center Village Natural Playscape",
+   "Vernon Recreation Area and Pool",
+   "Living Memorial Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, dates",
+    "url": "https://www.guilfordcountrystore.com/"
+   },
+   {
+    "fact": "dishes",
+    "url": "https://www.guilfordcountrystore.com/menu"
+   }
+  ],
+  "quotes": {
+   "location": "475 Coolidge Highway, Guilford, VT 05301",
+   "menu": "Buttermilk Pancakes (stack of 3)",
+   "hours": "Mon-Fri 6am-6pm, Sat 7am-5pm, Sun 8am-4pm; breakfast to 11, noon on weekends",
    "season": "not stated"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Village Trading Post",
+  "t": "Jacksonville",
+  "county": "Windham",
+  "k": "general store",
+  "w": "Hot breakfast, deli sandwiches and soft-serve ice cream on Route 100",
+  "m": "all",
+  "web": "whitinghamvt.gov/local-businesses/village-trading-post",
+  "addr": "3054 Vermont RT 100, Jacksonville, VT 05342",
+  "hours": "not stated",
+  "season": "not stated",
+  "kids": "not stated",
+  "now": "The only eatery on the Town of Whitingham eat and drink page",
+  "conf": "medium",
+  "note": "Sits at the old North River Bakery address. Hours not printed; own page is Facebook only. Worth a phone call",
+  "near": [
+   42.7971,
+   -72.8217
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Town Hill Common, Whitingham",
+   "Readsboro Family Park"
+  ],
+  "src": [
+   {
+    "fact": "address, food",
+    "url": "https://whitinghamvt.gov/local-businesses/village-trading-post"
+   }
+  ],
+  "quotes": {
+   "location": "3054 Vermont RT 100, Jacksonville, VT 05342",
+   "menu": "hot breakfast favorites, custom deli creations, classic soft-serve ice cream",
+   "hours": "not stated",
+   "season": "not stated"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Grand Country Deli",
+  "t": "West Dover",
+  "county": "Windham",
+  "k": "deli",
+  "w": "Quick breakfast and lunch on the ground floor of the Grand Summit Hotel at Mount Snow",
+  "m": "all",
+  "web": "mountsnow.com/explore-the-resort/during-your-stay/dining.aspx",
+  "addr": "89 Grand Summit Way, West Dover, VT 05356",
+  "hours": "7 AM - 3 PM daily (winter 2026-27)",
+  "season": "The one Mount Snow spot the resort lists as year-round",
+  "kids": "not stated",
+  "now": "Resort hours page headed Winter 2026 - 2027",
+  "conf": "high",
+  "note": "Address is the hotel's, from the chamber venue page. Summer hours may differ",
+  "near": [
+   42.9665,
+   -72.8945
+  ],
+  "nearSrc": "leads",
+  "inside": "Mount Snow",
+  "covers": [
+   "Mount Snow",
+   "Dover Free Library",
+   "Valley Trail at Dover Town Park",
+   "Grout Pond"
+  ],
+  "src": [
+   {
+    "fact": "hours",
+    "url": "https://www.mountsnow.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+   },
+   {
+    "fact": "location, food",
+    "url": "https://www.mountsnow.com/explore-the-resort/during-your-stay/dining.aspx"
+   },
+   {
+    "fact": "year-round",
+    "url": "https://www.mountsnow.com/explore-the-resort/during-your-stay/dining/marketfresh.aspx"
+   },
+   {
+    "fact": "address",
+    "url": "https://www.visitvermont.com/venue/grand-summit-hotel-at-mount-snow/"
+   }
+  ],
+  "quotes": {
+   "location": "89 Grand Summit Way, West Dover, VT 05356",
+   "menu": "A great spot to grab a quick breakfast or lunch",
+   "hours": "7 AM - 3 PM daily (winter 2026-27)",
+   "season": "The one Mount Snow spot the resort lists as year-round"
   },
   "status": "UNCHECKED: read once, no pin"
  },
@@ -7541,10 +8195,10 @@
   "m": "all",
   "web": "visitvermont.com/listing/dots-restaurant",
   "addr": "3 West Main Street, Wilmington, VT 05363",
-  "hours": "not stated; breakfast and lunch",
+  "hours": "Opens at 6 a.m. for breakfast; serves lunch",
   "season": "not stated",
   "kids": "not stated",
-  "now": "Chamber listing and the downtown dining guide",
+  "now": "State tourism Wilmington guide and chamber listing",
   "conf": "medium",
   "note": "Own page is Facebook only; dotsofvermont.com does not answer. Address is from map data and must be confirmed",
   "near": [
@@ -7564,6 +8218,10 @@
    {
     "fact": "food",
     "url": "https://www.visitvermont.com/listing/dots-restaurant/"
+   },
+   {
+    "fact": "breakfast from 6, lunch, still recommended",
+    "url": "https://vermontvacation.com/things-to-do-in-wilmington/"
    }
   ],
   "quotes": {
