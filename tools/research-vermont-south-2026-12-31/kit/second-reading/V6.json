@@ -1,0 +1,926 @@
+[
+ {
+  "n": "Elfin Lake Beach",
+  "v": "ok",
+  "read": [
+   "https://www.wallingfordvt.com/elfin-lake/"
+  ]
+ },
+ {
+  "n": "Clarendon Gorge Suspension Bridge",
+  "v": "ok",
+  "read": [
+   "https://appalachiantrail.org/hikes/clarendon-gorge/",
+   "https://www.greenmountainclub.org/?p=12376"
+  ]
+ },
+ {
+  "n": "Covered Bridges of Pittsford",
+  "v": "fixed",
+  "read": [
+   "https://brandon.org/things-to-do/covered-bridges/"
+  ],
+  "fix": {
+   "hu": [
+    "Most of these bridges are one lane, so watch for cars on the three still open to traffic"
+   ],
+   "wg": [
+    "Hammond Bridge has no cars on it",
+    "The same crisscross lattice to look for in all four",
+    "The oldest, Depot Bridge, went up in 1840"
+   ]
+  },
+  "why": "Watch line now carries the page's one-lane warning; 'four bridges within a few miles' repeated ed"
+ },
+ {
+  "n": "Brandon Free Public Library",
+  "v": "fixed",
+  "read": [
+   "https://brandonpubliclibrary.org/"
+  ],
+  "fix": {
+   "ed": "More than 5,000 books for children, a toddler play time and a storytime each week, and a lending shelf that runs from snowshoes to lawn games."
+  },
+  "why": "Page shows toddler play and storytime, nothing for babies"
+ },
+ {
+  "n": "Crystal Beach, Lake Bomoseen",
+  "v": "ok",
+  "read": [
+   "https://www.castletonvermont.org/crystal-beach",
+   "https://www.castletonvermont.org/crystal-beach/news/crystal-beach"
+  ]
+ },
+ {
+  "n": "Bailey Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://baileylibraryvt.wordpress.com/",
+   "https://www.clarendonvt.gov/library/"
+  ],
+  "fix": {
+   "ed": "The town library sits on the first floor of the Clarendon Grange building, with fiction and nonfiction for kids next to the grown-up shelves.",
+   "tip": "Monday is evening only, 5 to 7pm. Saturday is the one weekend day.",
+   "wg": [
+    "A live reptile show came through in September 2026",
+    "DVDs and music CDs as well as books"
+   ]
+  },
+  "why": "One reptile event is not a habit of live visitors; advice about the easiest day was made up"
+ },
+ {
+  "n": "Brandon Museum at the Stephen A. Douglas Birthplace",
+  "v": "ok",
+  "read": [
+   "https://brandon.org/things-to-do/the-brandon-museum/",
+   "https://brandon.org/?p=244"
+  ]
+ },
+ {
+  "n": "Castleton Free Library",
+  "v": "ok",
+  "read": [
+   "https://castletonfreelibrary.org/childrens-services-2/",
+   "https://castletonfreelibrary.org/"
+  ]
+ },
+ {
+  "n": "Chittenden Public Library",
+  "v": "fixed",
+  "read": [
+   "https://chittendenpubliclibrary.com/"
+  ],
+  "fix": {
+   "ed": "The town library is inside Barstow Memorial School, with craft time on Thursdays and a good stack of museum passes.",
+   "tip": "Crafty Thursdays run 4 to 5:30pm. The library posts snow closings on its home page, so look before you drive up.",
+   "wg": [
+    "A Thursday craft circle after school",
+    "Museum passes in every season, not only summer",
+    "Saturday hours too"
+   ]
+  },
+  "why": "Page gives no ages for the craft circle and doesn't say it opens as classes let out"
+ },
+ {
+  "n": "Killington Resort",
+  "v": "fixed",
+  "read": [
+   "https://killington.com/lift-tickets",
+   "https://killington.com/hours",
+   "https://killington.com/snow-tubing?season=winter"
+  ],
+  "fix": {
+   "ct": "Ages 6 and under ski free; a $6 ticket card is extra if you don't have one. Vermont and New Hampshire residents pay $92 on Tuesdays and Wednesdays and $116 on Sundays, any age, December 18 to April 4, and less before and after. Other day tickets are priced by date. Tubing, booked ahead: ages 17 and under $25-29, adults $30-34, plus tax; about $5 more the same day.",
+   "hs": "Lifts Mon-Fri 9-4, weekends and peak days 8-4, through early May. Tubing to March 21: Fri 3-6, Sat 10-7, Sun 10-5, with extra days in vacation weeks. Coaster and summer rides 10-5, late May to mid-October: weekends in spring and fall, Thu-Mon in July and August.",
+   "tip": "Lift tickets are sold online only. Kids who ski free still need one, so order it and stop at a Guest Services window. Tubers have to be 36 inches tall.",
+   "wt": "Bring a Vermont or New Hampshire license for the resident price.",
+   "wg": [
+    "Little kids ski free",
+    "Tubing until 7 on Saturdays",
+    "Mountain coaster in summer"
+   ]
+  },
+  "why": "Resident price dates, same-day tubing price, online-only tickets and the summer days were missing; page asks for a state ID, not proof of address"
+ },
+ {
+  "n": "Pico Mountain",
+  "v": "fixed",
+  "read": [
+   "https://picomountain.com/lift-tickets"
+  ],
+  "fix": {
+   "ct": "Ages 6 and under ski free; a $6 ticket card is extra if you don't have one. Beginner carpet ticket $49 for ages 7 and up. Vermont and New Hampshire residents pay $56 on Mondays, Thursdays and Fridays outside holidays. Other day tickets are priced by date.",
+   "tip": "New skiers who won't leave the carpet can take the carpet ticket in place of a full one. Kids who ski free still need a ticket, ordered online and checked at the window.",
+   "wg": [
+    "Ages 6 and under ski free",
+    "A cheaper ticket for the beginner carpet",
+    "$56 weekdays for Vermont and New Hampshire residents"
+   ]
+  },
+  "why": "Card fee applies only without a card; kids' free ticket has to be ordered online; the resident price covers New Hampshire too"
+ },
+ {
+  "n": "Wonderfeet Kids' Museum",
+  "v": "fixed",
+  "read": [
+   "https://plums-seadragon-wkat.squarespace.com/play",
+   "https://plums-seadragon-wkat.squarespace.com/faqs",
+   "https://plums-seadragon-wkat.squarespace.com/exhibits"
+  ],
+  "fix": {
+   "wg": [
+    "Built for ages 0 to 8",
+    "Open weekends all year",
+    "A maker room called Jr. Mint for art projects",
+    "Shoes can come off while they play"
+   ],
+   "wt": "Eat snacks in the lobby; strollers can be left just inside.",
+   "hu": [
+    "Adults need to come with a child",
+    "Bad weather can change the hours"
+   ]
+  },
+  "why": "WIC and SNAP price stood in both the price and the reasons; shoes rule added from the page"
+ },
+ {
+  "n": "Star Lake Recreation Area",
+  "v": "drop",
+  "read": [
+   "https://www.mounthollyvt.org/wp-content/uploads/2023/09/Belmont-Village-Plan_Draft-v2.0r.pdf",
+   "https://www.mounthollyvt.org/?p=124"
+  ],
+  "why": "The town's own 2023 village plan says the spot is regularly closed for algae and fish kills, paddling has been unreasonable since 2016, and the water needs fixing before swimming could work"
+ },
+ {
+  "n": "Olympus Pool",
+  "v": "fixed",
+  "read": [
+   "https://proctorvermont.com/?p=26",
+   "https://proctorvermont.com/recreation/"
+  ],
+  "fix": {
+   "ed": "The town's swimming spot beside the skating rink, with docks, a diving board and room for kayaks.",
+   "tip": "Sign in and sign the waiver when you arrive. Kids under 16 take a swim test before they can use the whole pool.",
+   "wg": [
+    "A diving board and docks to jump from",
+    "Kayaks and small boats allowed in the water"
+   ],
+   "hu": [
+    "Under 10 must come with someone 14 or older",
+    "No pets and no glass",
+    "No food or drink in the water",
+    "Life jackets required in boats and kayaks"
+   ]
+  },
+  "why": "No page calls it a pond, that came from the map; days and hours are still the 2025 ones"
+ },
+ {
+  "n": "Proctor Skating Rink",
+  "v": "fixed",
+  "read": [
+   "https://proctorvermont.com/recreation/"
+  ],
+  "fix": {
+   "tip": "Call 802-459-2819 for the day's hours. Skate sharpening is on site. If the Open sign isn't out, the rink is closed.",
+   "hu": [
+    "Both seasons depend on the weather"
+   ]
+  },
+  "why": "Page says the seasons hang on weather and that no Open sign means closed"
+ },
+ {
+  "n": "Fair Haven Free Library",
+  "v": "ok",
+  "read": [
+   "https://fairhavenfree.org/",
+   "https://fairhavenfree.org/family-passes-to-attractions-available/"
+  ]
+ },
+ {
+  "n": "Maclure Library",
+  "v": "ok",
+  "read": [
+   "https://maclurelibrary.org/admission-passes/"
+  ]
+ },
+ {
+  "n": "Middletown Springs Public Library",
+  "v": "fixed",
+  "read": [
+   "https://middletownspringslibrary.org/"
+  ],
+  "fix": {
+   "tip": "The graphic novel club starts at 3:15pm and the Reading Rebels book club at 3:30pm, each on set dates. January 2027 has them on Thursday the 14th and Friday the 8th."
+  },
+  "why": "Reworded so it stays true after January; book title gone"
+ },
+ {
+  "n": "Mountain Top Resort Winter Trails",
+  "v": "fixed",
+  "read": [
+   "https://mountaintopinn.com/things-to-do/activity-rates"
+  ],
+  "fix": {
+   "ct": "Ski or snowshoe day pass $30, ages 7-17 and 65 and up $20, 6 and under free with an adult; rentals $30, and $20 for ages 17 and under. Skating rink $10. Sleigh rides $50, ages 4-14 $25, under 4 free. Last posted for winter 2025-26.",
+   "tip": "Sleigh rides last half an hour. Ski lessons start at age 6.",
+   "wg": [
+    "Skiing, skating and a sleigh ride in one stop",
+    "Free trail pass for the youngest skiers",
+    "One skating pass lasts all day"
+   ],
+   "wt": "The skating pass is $10 for the full day, any age."
+  },
+  "why": "Season pass prices on the page name 2025-26, so the year is now on the card; repeats removed"
+ },
+ {
+  "n": "Hubbardton Battlefield State Historic Site",
+  "v": "fixed",
+  "read": [
+   "https://historicsites.vermont.gov/hubbardton-battlefield/hours-admissions-directions",
+   "https://historicsites.vermont.gov/event-locations/hubbardton-battlefield?page=0",
+   "https://accd.vermont.gov/press-releases/six-state-historic-sites-open-2026-season"
+  ],
+  "fix": {
+   "tip": "On the July encampment weekend there are hands-on activities for kids in a tent by the museum. You park off site and ride a shuttle, and it cost $8 for adults and $1 for kids in 2026.",
+   "wg": [
+    "Reenactors camp on the field each July",
+    "Trails across the battlefield",
+    "Free admission on September 11"
+   ],
+   "hs": "10 am to 5 pm Wednesday to Sunday, late May to mid October (2024 days; 2026 opened May 22)"
+  },
+  "why": "Tip and its short line repeated each other; 2026 days and prices are still not printed anywhere that opens"
+ },
+ {
+  "n": "Mount Holly Town Library",
+  "v": "ok",
+  "read": [
+   "https://mounthollytownlibrary.org/"
+  ]
+ },
+ {
+  "n": "Pawlet Public Library",
+  "v": "ok",
+  "read": [
+   "https://pawlet.vt.gov/community/pawlet-library/",
+   "https://pawletpubliclibrary.com/"
+  ]
+ },
+ {
+  "n": "Roger Clark Memorial Library",
+  "v": "ok",
+  "read": [
+   "https://www.pittsfieldlibrary.com/"
+  ]
+ },
+ {
+  "n": "Split Rock and High Meadows Trails",
+  "v": "ok",
+  "read": [
+   "https://pittsfordvermont.com/trail-maps/"
+  ]
+ },
+ {
+  "n": "Proctor Free Library",
+  "v": "ok",
+  "read": [
+   "https://proctorvermont.com/library/"
+  ]
+ },
+ {
+  "n": "Slate Quarry Park",
+  "v": "fixed",
+  "read": [
+   "https://www.poultneyrecreation.com/outdoor-rec-guide/picnic-areas"
+  ],
+  "fix": {
+   "hs": "Open April through October. No hours posted, so plan a daylight visit",
+   "m": "4-10",
+   "hu": [
+    "Closed November through March"
+   ],
+   "tip": "Ask kids how many colors of slate they can find, and look for the plaques carved on the three slabs. It's a short walk from the rail trail."
+  },
+  "why": "Page says the park is open April through October only"
+ },
+ {
+  "n": "Middletown Springs Historical Society and Mineral Springs Park",
+  "v": "fixed",
+  "read": [
+   "https://mshsvt.org",
+   "https://vermonthistory.org/rutland-county-museum-directory"
+  ],
+  "fix": {
+   "ed": "A village museum with an exhibit meant for kids as much as grown-ups, lately a room of curiosities where you guess what each odd object was for. The little park at the old mineral springs is open every day.",
+   "tip": "The park is at 11 Burdock Avenue, so a Sunday covers both. The society also runs maple and strawberry festivals.",
+   "wg": [
+    "A guessing game with strange old objects",
+    "The springs that gave the town its name",
+    "Maple and strawberry festivals"
+   ]
+  },
+  "why": "Neither page puts the Strawberry Festival on a June Sunday; the guessing game is what the page describes"
+ },
+ {
+  "n": "Helen W. Buckner Preserve at Bald Mountain",
+  "v": "fixed",
+  "read": [
+   "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/helen-w-buckner-preserve-at-bald-mountain/",
+   "https://www.trailfinder.info/trails/trail/helen-w-buckner-memorial-preserve-at-bald-mountain"
+  ],
+  "fix": {
+   "ed": "Wild country in the far corner of Vermont, home to peregrine falcons, rare snakes and a lizard called the five-lined skink. Two moderate trails, 2.5 and 2.8 miles, and a one mile link between them.",
+   "tip": "Best with kids old enough to watch where they step. Take a brochure from the kiosk at either lot. Canoes can go in just past the Poultney River bridge.",
+   "hu": [
+    "Snakes live here, so wear boots and long pants and watch your feet and hands",
+    "Hunters are about in May and from October 1 to December 31, so wear bright clothes then"
+   ]
+  },
+  "why": "Real and open to all, kept; boots advice stood three times, bright clothing in hunting season was missing"
+ },
+ {
+  "n": "Pine Hill Park",
+  "v": "fixed",
+  "read": [
+   "https://www.rutlandrec.com/pine-hill-park",
+   "https://www.trailfinder.info/trails/trail/pine-hill-park-pedestrian-trails",
+   "https://pinehillpartnership.org/suggested-routes/",
+   "https://pinehillpartnership.org/history/"
+  ],
+  "fix": {
+   "tip": "Every junction is numbered and maps are at the trailhead. The suggested beginner ride is a 2.1 mile loop that starts and ends on Escalator. Some trails close when wet.",
+   "wt": "Look for the walkers-only paths on the trailhead map"
+  },
+  "why": "The beginner loop uses seven trails, not the four listed"
+ },
+ {
+  "n": "Pittsford Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://pittsfordvermont.com/recreation/",
+   "https://pittsfordvermont.com/trail-maps/",
+   "https://www.trailfinder.info/trails/trail/pittsford-recreation-area-trails"
+  ],
+  "fix": {
+   "f": "playground picnic dogs bath",
+   "ed": "A town park in the pines with a playground, a swim area, ball courts, sand volleyball and an 18-hole disc golf course. Six short trails loop off from it, and two of them follow Sugar Hollow Brook."
+  },
+  "why": "Six trails, not five; the page lists a picnic pavilion and tables"
+ },
+ {
+  "n": "Poultney Public Library",
+  "v": "ok",
+  "read": [
+   "https://poultneypubliclibrary.com/passes/",
+   "https://poultneypubliclibrary.com/"
+  ]
+ },
+ {
+  "n": "D&H Rail Trail, Castleton to Poultney",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/dh-rail-trail-north",
+   "https://railtrails.vermont.gov/trails/delaware-hudson-rail-trail/"
+  ]
+ },
+ {
+  "n": "D&H Rail Trail, West Pawlet to Rupert",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/dh-rail-trail-south",
+   "https://railtrails.vermont.gov/trails/delaware-hudson-rail-trail/"
+  ]
+ },
+ {
+  "n": "Justin Thomas Memorial Park",
+  "v": "fixed",
+  "read": [
+   "https://www.rutlandrec.com/justinthomasmemorialpark"
+  ],
+  "fix": {
+   "hu": [
+    "The play structure and fence are due to be replaced, so parts may be closed off"
+   ],
+   "tip": "Bring a bag for trash, since everything carried in goes back out. Cans and plastic bottles only, no glass."
+  },
+  "why": "A rebuild fundraiser is on the page; no-dogs rule stood twice"
+ },
+ {
+  "n": "Rutland Recreation Community Center",
+  "v": "fixed",
+  "read": [
+   "https://www.rutlandrec.com/communitycenter"
+  ],
+  "fix": {
+   "pk": "Large lot on site, 134 Community Drive, Rutland",
+   "tip": "Kids 11 and under need an adult with them. A walking track runs around the edge of the gym."
+  },
+  "why": "Page does state a large lot; the Wii is lent to members, not day visitors"
+ },
+ {
+  "n": "Herbert I. Johnson Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://www.killingtontown.com/parksrec",
+   "https://killingtonvt.myrec.com/info/facilities/details.aspx?FacilityID=9268",
+   "https://killingtonvt.myrec.com/info/facilities/default.aspx"
+  ],
+  "fix": {
+   "kc": 5,
+   "ac": 10,
+   "ct": "Playground and courts free. Pool: free for Killington residents and second homeowners; others pay $10 a day, or $5 for ages 12 and under. Season pass $100 for a family of four from out of town. Cash or check",
+   "hs": "Grounds in daylight, kept up from April 15 to October 15. Pool from mid June to the third weekend of August: Monday to Thursday noon to 5:30 pm, Friday to Sunday 11:15 am to 7 pm",
+   "tip": "Call the pool at 802-289-8806 before you come, since hours depend on lifeguards. A town summer camp swims from 1:30 to 3:30 pm on weekdays.",
+   "wg": [
+    "Outdoor pool in the mountains with a diving board",
+    "Playground and fields beside it",
+    "A lift chair for swimmers who need one"
+   ],
+   "hu": [
+    "Killington residents bring ID the first time to swim free"
+   ],
+   "pk": "Pool at 2782 River Road, recreation office at 2706 River Road, Killington. We've checked but nowhere official lists this information.",
+   "src": [
+    "https://killingtonvt.myrec.com/info/facilities/details.aspx?FacilityID=9268",
+    "https://www.killingtontown.com/parksrec",
+    "https://www.killingtontown.com/vertical/sites/%7BE4345A2E-9636-47A3-9B74-2E6220745729%7D/uploads/Killington_Municipal_Plan_ADOPTED_08.28.2023.pdf"
+   ],
+   "_address": "2782 River Road, Killington, VT 05751"
+  },
+  "why": "The town's recreation site opens after all and prints pool hours, season, prices and a newer pool phone; the card said no price was known"
+ },
+ {
+  "n": "Mendon Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://www.mendonvt.gov/wp-content/uploads/2025/10/Mendon-Recreation-Minutes.10.14.2025.pdf",
+   "https://mendonvt.gov/?p=2778"
+  ],
+  "fix": {
+   "tip": "Little League has the ball field in spring, and youth soccer and flag football use it in fall, so expect company then.",
+   "wg": [
+    "Swings and a climbing set off the main road",
+    "Basketball hoop beside the playground"
+   ]
+  },
+  "why": "Advice about quiet summers was made up. The recreation page now answers with the town home page; 2025 town minutes confirm the playground, ball field and court"
+ },
+ {
+  "n": "Kent Pond",
+  "v": "ok",
+  "read": [
+   "https://www.rutlandcountyaudubon.org/kentpond"
+  ]
+ },
+ {
+  "n": "West Rutland Marsh Boardwalk",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/west-rutland-marsh"
+  ]
+ },
+ {
+  "n": "Baxter Street Park",
+  "v": "ok",
+  "read": [
+   "https://www.rutlandrec.com/baxterstreetpark"
+  ]
+ },
+ {
+  "n": "Main Street Park",
+  "v": "ok",
+  "read": [
+   "https://www.rutlandrec.com/main-street-park"
+  ]
+ },
+ {
+  "n": "Monsignor Thomas Connor Memorial Park",
+  "v": "ok",
+  "read": [
+   "https://www.rutlandrec.com/monsignor-thomas-connor-park"
+  ]
+ },
+ {
+  "n": "Rotary Park, Rutland",
+  "v": "ok",
+  "read": [
+   "https://www.rutlandrec.com/rotarypark",
+   "https://www.rutlandrec.com/whitememorialpark"
+  ]
+ },
+ {
+  "n": "West Rutland Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://westrutlandvt.org/?p=908",
+   "https://www.westrutlandvt.org/?p=60",
+   "https://www.westrutlandvt.org/wp-content/uploads/2026/02/TownofWestRutland_2025_VermontMunicipalReport.pdf"
+  ],
+  "fix": {
+   "f": "picnic dogs",
+   "ed": "The town's recreation park, with ball fields, a walking path, a picnic area and a dog park run by volunteers.",
+   "tip": "Cars can only come in on Fairview Avenue; leave by Boardman Hill Road. In the dog park, kids under 13 need an adult with them.",
+   "dg": [
+    "yes",
+    "Off leash inside the dog park only, leashed on the way in and out",
+    "https://www.westrutlandvt.org/?p=60"
+   ],
+   "src": [
+    "https://westrutlandvt.org/?p=908",
+    "https://www.westrutlandvt.org/?p=60",
+    "https://outside.vermont.gov/agency/ACCD/bylaws/Bylaws%20and%20Plans%20Approved/WestRutlandAdoptedTownPlanNov13_2013.pdf"
+   ]
+  },
+  "why": "Current town pages confirm the area, its entrances and the dog park; fields, path and picnic area still rest on the 2013 plan alone"
+ },
+ {
+  "n": "River Street Park",
+  "v": "ok",
+  "read": [
+   "https://www.rutlandrec.com/river-street-park"
+  ]
+ },
+ {
+  "n": "White Memorial Park",
+  "v": "fixed",
+  "read": [
+   "https://www.rutlandrec.com/pool",
+   "https://www.rutlandrec.com/whitememorialpark"
+  ],
+  "fix": {
+   "hu": [
+    "Under 12 must come with someone 18 or older",
+    "No swim rings or other air-filled floats; Coast Guard approved vests are fine"
+   ]
+  },
+  "why": "The no-floats rule was missing; prices and hours match the page"
+ },
+ {
+  "n": "Northwood Pool and Park",
+  "v": "ok",
+  "read": [
+   "https://www.rutlandtown.com/wp-content/uploads/2026/04/Northwood-Pool-schedule-2026.pdf",
+   "https://www.rutlandtown.com/recreation"
+  ]
+ },
+ {
+  "n": "Shrewsbury Library",
+  "v": "fixed",
+  "read": [
+   "https://www.shrewsburylibrary.org/",
+   "https://www.shrewsburylibrary.org/location-hours-contact.html"
+  ],
+  "fix": {
+   "ed": "The old Cuttingsville schoolhouse, now the town library and gathering place, run entirely by volunteers.",
+   "wg": [
+    "A library inside a village schoolhouse",
+    "Open six days a week, even if some are short"
+   ]
+  },
+  "why": "Kids Corner is a page on the website, not a corner of the room"
+ },
+ {
+  "n": "Slate Valley Trails, Fairgrounds Trailhead",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/slate-valley-trails",
+   "https://slatevalleytrails.org/parking/"
+  ]
+ },
+ {
+  "n": "S.L. Griffith Memorial Library",
+  "v": "ok",
+  "read": [
+   "https://slgriffithlibrary.wordpress.com/"
+  ]
+ },
+ {
+  "n": "Tinmouth Library",
+  "v": "ok",
+  "read": [
+   "https://tinmouthvt.gov/tinmouth-library/"
+  ]
+ },
+ {
+  "n": "Seminary Hill Park",
+  "v": "fixed",
+  "read": [
+   "https://www.townofbrandon.com/wp-content/uploads/2026/01/final-2025-Brandon-Report-Jan-2026.pdf"
+  ],
+  "fix": {
+   "ed": "The village playground, up the hill from downtown Brandon, with room to run and new drinking fountains."
+  },
+  "why": "The ball court comes from a list shared with another park, so it is off the card"
+ },
+ {
+  "n": "Cadwell Trail",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/cadwell-trail",
+   "https://pittsfordvermont.com/trail-maps/"
+  ]
+ },
+ {
+  "n": "Deane Osborne Preserve",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/deane-osborne-preserve"
+  ]
+ },
+ {
+  "n": "Lefferts Pond",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/leffert-s-pond-loop",
+   "https://www.rutlandcountyaudubon.org/leffertspond"
+  ],
+  "fix": {
+   "tip": "Come early in the day for moose, beaver and otter. Paddle before July, while the water is still open and not full of plants. The Wildcat Road sign is often missing, so watch for the right turn about 1.3 miles up Dam Road.",
+   "wg": [
+    "One of the better bets for a moose",
+    "A loon or a grebe now and then",
+    "Launch a canoe or just walk"
+   ],
+   "hu": [
+    "Cross-country skiing and horseback riding need a day pass from the Mountain Top resort"
+   ]
+  },
+  "why": "Audubon says loons are only occasional; missing road sign added"
+ },
+ {
+  "n": "Poultney River and Rail Trail Loop",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/poultney-river-and-rail-trail"
+  ]
+ },
+ {
+  "n": "Taconic Mountains Ramble State Park",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/taconic-mountains-ramble-state-park"
+  ],
+  "fix": {
+   "tip": "Don't turn onto the battlefield road. The park is 0.2 miles down St. John Road, on the left.",
+   "wt": "Turn on St. John Road, not the battlefield road",
+   "wg": [
+    "A Japanese garden in the middle of the woods",
+    "Cliffs and big views for climbers",
+    "Odd rock shapes all along the way"
+   ]
+  },
+  "why": "Advice about turning back at the garden and carrying a phone map was made up; the page's own driving warning is used instead"
+ },
+ {
+  "n": "Thundering Falls Boardwalk",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/thundering-falls"
+  ],
+  "fix": {
+   "f": "acc freepark",
+   "wg": [
+    "The sixth tallest waterfall in Vermont",
+    "Part of the real Appalachian Trail",
+    "Wildflowers and birds in the marsh in August"
+   ],
+   "tip": "Start at River Road for the smooth way in; the other lot means a rougher path. Most of it is nearly level, with a few short ramps that are steeper."
+  },
+  "why": "Page says nothing of strollers; exact rank and slope used"
+ },
+ {
+  "n": "White Rocks Ice Beds Trail",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/ice-bed-trail",
+   "https://www.trailfinder.info/trails/trail/white-rocks"
+  ]
+ },
+ {
+  "n": "Vermont Farmers Market, Rutland",
+  "v": "ok",
+  "read": [
+   "https://www.vtfarmersmarket.org",
+   "https://www.nofavt.org/vermont-farmers-market"
+  ]
+ },
+ {
+  "n": "Bomoseen State Park",
+  "v": "ok",
+  "read": [
+   "https://vtstateparks.com/Bomoseen.html",
+   "https://www.trailfinder.info/trails/trail/bomoseen-state-park",
+   "https://www.vtstateparks.com/day-use",
+   "https://www.vtstateparks.com/fees"
+  ]
+ },
+ {
+  "n": "Gifford Woods State Park",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/gifford-woods-state-park",
+   "https://vtstateparks.com/gifford.html",
+   "https://www.vtstateparks.com/day-use",
+   "https://www.vtstateparks.com/fees"
+  ],
+  "fix": {
+   "f": "playground picnic libpass",
+   "ed": "A short trail with signs leads through one of the few old-growth hardwood forests in Vermont that is easy to walk to. The Kent Brook Trail makes a 1.1 mile loop from the office, and there's a play area by the picnic spot in the woods.",
+   "web": "vtstateparks.com/gifford.html",
+   "src": [
+    "https://vtstateparks.com/gifford.html",
+    "https://www.trailfinder.info/trails/trail/gifford-woods-state-park",
+    "https://www.vtstateparks.com/fees",
+    "https://www.vtstateparks.com/day-use",
+    "https://libraries.vermont.gov/services/public-libraries/state-park-and-historic-site-passes"
+   ]
+  },
+  "why": "The park's own page lists a play area and the loop's length, and makes a better link"
+ },
+ {
+  "n": "Lake St. Catherine State Park",
+  "v": "ok",
+  "read": [
+   "https://vtstateparks.com/catherine.html",
+   "https://www.trailfinder.info/trails/trail/lake-st-catherine-state-park"
+  ]
+ },
+ {
+  "n": "Gilbert Hart Library",
+  "v": "ok",
+  "read": [
+   "https://www.wallingfordvt.com/community/gilbert-hart-library/"
+  ]
+ },
+ {
+  "n": "Stone Meadow Park and Meadow Street Playground",
+  "v": "ok",
+  "read": [
+   "https://www.wallingfordvt.com/recreation/"
+  ]
+ },
+ {
+  "n": "Wells Village Library",
+  "v": "fixed",
+  "read": [
+   "http://www.wellsvillagelibrary.com/",
+   "https://wellsvt.com/?p=106624"
+  ],
+  "fix": {
+   "ed": "Fiction and nonfiction for kids of every age, family movies, and a shelf of Vermont history.",
+   "pk": "37 East Wells Rd, Wells. The library has its own parking area."
+  },
+  "why": "Town page mentions a library parking area; nothing read shows work tables or the village green"
+ },
+ {
+  "n": "Wells Lakeside Park and Delaney Woods",
+  "v": "ok",
+  "read": [
+   "https://vlt.org/featured-properties/wells-lakeside-park-delaney-woods/",
+   "https://slatevalleytrails.org/parking/"
+  ]
+ },
+ {
+  "n": "West Rutland Free Library",
+  "v": "ok",
+  "read": [
+   "https://www.westrutlandfreelibrary.com/borrow-family-recreation-passes.html",
+   "https://www.westrutlandfreelibrary.com/"
+  ]
+ },
+ {
+  "n": "Chaffee Art Center",
+  "v": "ok",
+  "read": [
+   "https://www.chaffeeartcenter.org/new-at-the-chaffee/",
+   "https://www.chaffeeartcenter.org/visit/"
+  ]
+ },
+ {
+  "n": "Hathaway Farm & Corn Maze",
+  "v": "ok",
+  "read": [
+   "https://www.hathawayfarm.com/hours-and-rates/",
+   "http://www.hathawayfarm.com/",
+   "https://www.hathawayfarm.com/corn-maze/the-dos-and-donts/"
+  ]
+ },
+ {
+  "n": "Brandon Farmers Market",
+  "v": "ok",
+  "read": [
+   "https://www.nofavt.org/brandon-farmers-market"
+  ]
+ },
+ {
+  "n": "Rutland County Farmers Market",
+  "v": "ok",
+  "read": [
+   "https://www.nofavt.org/rutland-county-farmers-market"
+  ]
+ },
+ {
+  "n": "Rutland Youth Theatre",
+  "v": "fixed",
+  "read": [
+   "https://www.rutlandrec.com/ryt"
+  ],
+  "fix": {
+   "ed": "The city recreation department's theater program, where local kids put on full musicals on the Paramount's big stage. Trolls Jr. was the December 2026 show, after Matilda Jr. the year before.",
+   "tip": "If your child is cast, a parent has to come to one required meeting. In fall 2026 rehearsals ran Tuesday and Thursday evenings and Saturday afternoons from early October.",
+   "pk": "Shows at the Paramount Theatre, 30 Center Street, Rutland. Rehearsals in fall 2026 were at the Courcelle Building. We've checked but nowhere official lists this information.",
+   "ct": "No cast fee or ticket price listed. Shows are ticketed by the Paramount box office.",
+   "_address": "Paramount Theatre, 30 Center Street, Rutland, VT 05701 (shows)"
+  },
+  "why": "Card was a year old: the page now shows Trolls Jr. and rehearsals at the Courcelle Building, not the community center"
+ },
+ {
+  "n": "Shrewsbury Historical Society Museum",
+  "v": "ok",
+  "read": [
+   "https://www.shrewsburyhistoricalsociety.com",
+   "https://vermonthistory.org/rutland-county-museum-directory"
+  ]
+ },
+ {
+  "n": "Green Mountain Rock Climbing Center",
+  "v": "ok",
+  "read": [
+   "https://www.vermontclimbing.com/rates/",
+   "http://www.vermontclimbing.com/"
+  ]
+ },
+ {
+  "n": "Giorgetti Arena",
+  "v": "fixed",
+  "read": [
+   "https://www.rutlandrec.com/icearena",
+   "https://www.rutlandrec.com/giorgetti",
+   "https://www.rutlandrec.com/"
+  ],
+  "fix": {
+   "hu": [
+    "Buses and anything with more than four wheels can't use the lower lot"
+   ],
+   "wt": "Call for skate times before you load the car",
+   "tip": "Check in at the front desk when you arrive, and phone 802-775-7976 for the day's skate times and prices. Skating lessons run here too."
+  },
+  "why": "Skate price is only a 2024-25 picture that would not open, so kc and ac stay empty; lot rule and lessons added"
+ },
+ {
+  "n": "Baird Farm",
+  "v": "fixed",
+  "read": [
+   "https://vermontmaple.org/visit/find-a-sugarhouse/baird-farm",
+   "https://vermontmaple.org/visit/maple-open-house-weekend",
+   "http://www.bairdfarm.com/"
+  ],
+  "fix": {
+   "f": "bath dogs picnic",
+   "dy": null,
+   "wg": [
+    "Sugarhouse tours by appointment",
+    "A picnic area and restrooms",
+    "Four generations of sugaring"
+   ],
+   "src": [
+    "https://vermontmaple.org/visit/find-a-sugarhouse/baird-farm",
+    "https://vermontmaple.org/visit/maple-open-house-weekend",
+    "http://www.bairdfarm.com/"
+   ]
+  },
+  "why": "The fact repeated the description; picnic area is listed; open house dates confirmed"
+ },
+ {
+  "n": "Rutland Bowlerama",
+  "v": "unread",
+  "read": [
+   "http://www.rutlandbowlerama.com/",
+   "https://www.rutlandbowlerama.com/rutland-bowlerama-hours-pricing.html"
+  ],
+  "fix": {
+   "tip": "Hours change with the season and with leagues, so call 802-773-7707 before you go to be sure a lane is free. Friday from 8 to 10 pm is Cosmic Bowl."
+  },
+  "why": "Only older copies were served to me: an October home page (Friday and Saturday from 4 pm, Sunday from 2) and a summer price page ($4.50 a game, $2.75 shoes). The card's winter hours and $7 and $4 look newer but I could not see them"
+ }
+]

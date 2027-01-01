@@ -1,0 +1,301 @@
+# What the second reading changed
+
+- Bixby Memorial Free Library (Vergennes): LEGO robotics teams are on neither page read; the calendar has LEGO Open Play (Saturday, January 2) and the kids' page has summer reading. Hours confirmed.
+- Blueberry Management Area, Moosalamoo (Goshen): Low bushes, 'late July' and 'picnic spot with a view' are on neither official page.
+- Branbury State Park (Salisbury): Campsite 41 and the lake view from the cliffs weren't on the page read. Rental prices are the state park table, not Branbury's own.
+- Bristol Recreation Park (Bristol): The Hub's lending is for ages 12 to 19, which the card left out; the rebuild was told twice (wg and fact).
+- Bristol Town Green and Playground (Bristol): 'Free' concerts, 'built for little legs' and a library 'across the street' aren't on any page (the library is about 200 m up North Street).
+- Button Bay State Park (Ferrisburgh): Fact reworded; it read as if the two came in different years. The page still carries a 2021 pool closing line, plainly old.
+- Champlain Orchards (Shoreham): Raspberries start in late June, and nectarines were missing. Prices, crops and winter market hours match; picking is closed until spring 2027.
+- Dead Creek Goose Viewing Area (Addison): 'Watch from the car' isn't in the brochure; migration window and dog rule are.
+- Dead Creek Visitor Center (Addison): Season settled: the official page shows only Aug 27 to Nov 23, 2026. May opening and summer weekends come from a May 2019 state release. 2027 dates not posted.
+- Falls of Lana and Silver Lake (Salisbury): 'No lifeguard' was a guess; the slick roots are on the page. Distance to the falls and picnic areas added.
+- Maple Landmark Toy Workshop Tours (Middlebury): All correct; tour length added.
+- Memorial Sports Center (Middlebury): Prices hold. The calendar page, unread before, gives January days and times: weekday mornings, no weekend skating listed.
+- Middlebury Snowbowl (Hancock): Open for 2026-27, but the price page lists January 19 and February 14-22 as peak, which is the 2025-26 calendar. An older copy shows 2024-25 rates ($55 and $45).
+- Moss Glen Falls, Granville (Granville): Page says 'path'; the rest holds.
+- Mount Independence State Historic Site (Orwell): The August camp weekend was dated 2025 and the spring walks carry no year, so they go. Six miles and the Baldwin Trail come from the site's own page. Prices stay labeled 2024, the newest posted.
+- Robert Frost Interpretive Trail (Ripton): Toilet appears only as a generic map legend item, so bath comes off. The Moosalamoo Association lists this trail for picnics.
+- Sunset Ledge (Lincoln): Everything holds; h was empty though hs says plan a daylight visit.
+- Texas Falls (Hancock): Glacier potholes were told in ed, wg and the fact; the bridge was missing.
+- UVM Morgan Horse Farm (Weybridge): Senior and military rate was missing. Dates, hours and tours match.
+- Bartlett Falls (Bristol): Morning and crowd advice was made up; 'no lifeguard' isn't printed, 'at your own risk' is.
+- Battell Woods and Means Woods (Middlebury): 'Singletrack' isn't on the page; the Route 7 crossing warning is.
+- Chimney Point State Historic Site (Addison): The site's page now says closed for the season; the 2026 student exhibit has ended.
+- Cota Recreation Area (Starksboro): The page names a nature trail and creek access, not a trail that ends at the creek. It speaks to residents but sets no residents-only rule.
+- Eagle Park (Bristol): 'No lifeguard' isn't on the page for this park; swimming and the pack-out rule are.
+- Henry Sheldon Museum (Middlebury): The Children's Room is known only from a photo caption, and tours are paused. Hours, prices and closings match.
+- Middlebury College Museum of Art (Middlebury): Martin Luther King Day, Memorial Day and Labor Day closings were missing (MLK and Memorial Day are Mondays, closed anyway).
+- Morse Park, Monkton (Monkton): The path's surface isn't stated, so 'flat, for scooters and strollers' goes.
+- Otter Creek Gorge Preserve (Weybridge): Jog stroller spur and gorge views were on the page and missing; the horse farm was told twice.
+- Platt Memorial Library (Shoreham): Maple Fest and Apple Fest are menu names with no details, so they give way to what the pages do describe.
+- Rokeby Museum (Ferrisburgh): Prices, dates and nine buildings confirmed. House tour times were missing; mud season was told twice.
+- Salisbury Free Public Library (Salisbury): Events page has storytime every Tuesday at the library and January 7, 16 and 18, 2027 events; the undated home page line says closed until unpacked. Carded as open with a call-first line.
+- Sam Fishman Pool (Vergennes): Opening date and rental prices added. Daily price and hours sit on vergennesrec.org/pool, which robots rules keep shut (not retried); still unknown.
+- Silent Cliff and Silent Cave (Hancock): Blazes were told in ed, tip, wt and wg; the view is on the page.
+- Snake Mountain (Addison): Stagecoaches were told three times, and 'Grand View Mountain' wasn't on the page read. Hunting line kept: page says part is a state wildlife area paid for by hunting licenses.
+- Starksboro Public Library (Starksboro): The story time line dates from September 2024 and asks for readers, so the tip says 'listed for'.
+- Sycamore Park (Bristol): 'No lifeguard' and sycamores sprouting 'after the flood' aren't in the sources; brochure gives ten homes and June 1998.
+- The Watershed Center (Bristol): Beavers are shown on the center's home page; the old tip was filler. Dog and hunting rules still not stated anywhere read.
+- Town Hall Theater (Middlebury): $35 was the family price, not a child's. Workshop list is from December 2025; 2027 classes not posted on it.
+- Willard's Woods Town Forest (Lincoln): 'Kept in good shape year round' ran two pages together; views and fields added from the town and land trust pages.
+- Wright Park, Middlebury (Middlebury): The bridge is the Arnold Suspension Bridge, worth naming; posted maps added.
+- D.A.R. State Park (Addison): The page says swimming is difficult there, not banned.
+- Goshen Dam (Sugar Hill Reservoir) (Goshen): The page's '15 acres' doesn't fit the mapped water (roughly 700 by 800 m), so the size and 'small enough to paddle across' go. Picnic added from the berry page. No swimming named, rightly left off.
+- Harold Curtiss Park, East Middlebury (Middlebury): Grass to run on came from a map, not a page. Real and open. Street number 52 is about a kilometer north of the mapped park, so keep the map's park pin by the library.
+- John Strong Mansion Museum (Addison): $10 was told in tip, wg and wt. Hours, dates and prices match; the samplers are the 2026 exhibit, from the mansion's own collection.
+- MacIntosh Bike Park (Vergennes): Comfort Hill is named on neither city page, so it goes. The city's link gives map coordinates about 400 m north of the current pin. The map picture itself would not open (robots rules).
+- Bennington Fish Culture Station (Bennington): Public restrooms, ponds and visitor center were missing; phone number and "be quiet" taken off
+- Bennington Museum (Bennington): Phone audio is on neither museum page read, so it and the headphones are gone; fall Wednesday hours were missing
+- Bennington Recreation Center (Bennington): The $11 resident rate was good only to July 1, 2026; playground, tennis courts and the swim cap rule were missing
+- Bromley Mountain (Peru): 2026-27 winter prices confirmed (any day of the season). The treetop course is not in the park pass; single prices and ride rules added
+- Dana L. Thompson Memorial Park (Manchester): "Flat" and strollers were not on the page; early closing time added; repeats removed
+- Emerald Lake State Park (Dorset): The trail page warns of an active railroad crossing, and the card did not; no motors was said three times
+- Equinox Preserve (Manchester): Pond loop length and overflow parking added; no swimming was said twice
+- Hapgood Pond (Peru): The $4 is still the only official figure: undated page with the Forest Service as contact, and recreation.gov names none, so "last listed" stays. Shelters are for groups by reservation
+- Hildene, The Lincoln Family Home (Manchester): Wetland animals corrected; "not groomed" was not on the pages read
+- Lake Paran (North Bennington): "Almost no houses" is not on the pages; winter suppers and a better fact added. The town page still promises lifeguards, the lake's own pages do not
+- Lake Shaftsbury State Park (Shaftsbury): Paddleboards are not on the park page
+- Manchester Community Library (Manchester): Parking was said twice; no-holds rule added
+- Merck Forest & Farmland Center (Rupert): Current closure and stroller note added; the 1950 line was dull
+- Mountain Meadow Preserve (Pownal): Bike ban was missing; lot size was said twice
+- Norman and Selma Greenberg Headwaters Park (Bennington): "So it's level" was a guess; the canoe launch was said twice
+- Owls Head Town Forest (Dorset): Art's Bench is at Gettysburg Quarry, not over the valley floor; gentler Yellow Trail added; repeats removed
+- Robert Frost Trail, North Bennington to Shaftsbury (North Bennington): Filler reason swapped for facts from the page; two-mile loop added. Hunting policy itself not opened
+- The Pinnacle (Dorset): Town page says 250 feet of climb, its brochure under 100, so the figure is off; the ruin was told twice
+- Walloomsac Valley Path (Bennington): The town names a public lot on Depot Street; flat and stroller claims are not on its page; the Ninja Trail line repeated the fact
+- Willow Park, Bennington (Bennington): The 1999 date is not on the page; winter note added; swing and spinner wording matched to the page
+- Arlington Recreation Park (Arlington): No golf fee is stated (the town books golf donations). The rink line in the town budget is zero for 2025 and 2026, so it no longer leads the card
+- Bennington Battle Monument (Bennington): Hours and price page is still the 2025 season. The 2026 state press releases would not open (client error); 2026 opening day and closed elevator agree with a May 2026 local news report read as a lead. State slides (April 2026) show cable replacement unfunded and fencing at the tower. Recheck in May 2027
+- Center Street Park and Skatepark (Pownal): The town report only speaks of working on a bike repair station, not that it is in
+- Cleveland Avenue Park, Shaftsbury (Shaftsbury): T-ball field was said four times
+- Covered Bridge at the Green, West Arlington (Arlington): Iron rods and the lived-in homes were each said twice or more
+- Covered Bridges of Bennington (Bennington): The source says the father probably built another of the three, not which or when; half-mile distance dropped; warning was said twice
+- Cutler Memorial Forest (Dorset): The donation fact was dull; the rest matches
+- Dorset Farmers Market (Dorset): Winter dates confirmed through May 2, 2027. The market site only came back to me as copies from 2015 and 2019, so the 2027 move rests on the first reader's exact quote: confirm in April. The Mettowee Mint street number was not on a page read
+- Equinox Highlands Natural Area (Pew Forest Trail) (Manchester): "No turns to miss" was made up; repeats removed
+- Freedley Quarry (Dorset): Town page and map give no danger warning beyond "explore carefully", and say it is a tunnel, not an open pit, so it stays; "drops" and "edges" were not on the page
+- Greenberg Reserve Trails (One World) (Bennington): The trail page warns of poison parsnip, and the card did not
+- Hoosic Bend Trail (Pownal): No page says the lot is free, flag removed; the rest matches
+- Howard Park, Shaftsbury (Shaftsbury): Trail and tennis were repeated; the rest matches
+- Mad Tom Orchard (Dorset): Weekend cider donuts were missing
+- Martha Canfield Memorial Free Library (Arlington): WRONG HOURS: new hours start January 2027, closing at 6, not 8, Tuesday and Thursday. Russell Collection is by appointment
+- Mount Anthony Trails (BATS) (Bennington): Lot size was said twice. Carriage Road, overlook, leash and no fee all match
+- Pastime Pinball (Manchester): WRONG HOURS: daily opening was the December 17 to January 3 holiday notice; the regular week is Thursday to Sunday
+- Prospect Rock, Manchester (Manchester): "Straight down" is not on the page
+- Readsboro Family Park (Readsboro): The 2023 town plan plainly says open to the public, with a playground; the town site has no parks page. Playground by the road, woods right behind it and summer weekends were guesses. An undated local headline about the Lions Club building a playground would not open
+- Robert Frost Stone House Museum (Shaftsbury): Winter appointments carry an extra fee; the poem was told twice
+- Solomon Wright Public Library (Pownal): Microscope loan for a weekend was made up; the accessible space was said twice
+- Stamford Community Library (Stamford): January dates would go stale in weeks; nothing calls the book group a kids' group
+- American Museum of Fly Fishing (Manchester): "Small enough to see in an hour" was made up, $20 price said four times, the 1500s fact is about objects in the collection
+- Arlington Village Farmers Market (Arlington): The one-day November 2026 market has passed
+- Mountain School Playground, Winhall (Winhall): The 2025 town plan says twice that it is open to the public when school is out; picnic tables added, repeated line replaced
+- Brookfield Floating Bridge (Brookfield): Takes in the swimming from Hippo Park Beach, which is the same spot. Keep this card.
+- Cedar Circle Farm (Thetford): Flowers 'from $6' hid the usual $20; cafe closes for winter on November 1; apples are mostly cooking quality; 'both berry seasons cut short' was not on the page.
+- Cobb Town Forest and Wild Orchid Sanctuary (Strafford): The town page says hunting is allowed and gives bloom dates; bikes are allowed but the trails don't suit wheels, and no page bans strollers.
+- Kimball Public Library (Randolph): Calendar also prints January 18 and February 15 closings.
+- Lake Morey Skating Trail (Fairlee): Access moved from the resort to the town beach, so MOVE THE PIN to find.py row f45167; prices, trail hours and the leash rule added; cleared hockey rinks by the start not on any page.
+- Northeast Slopes (Corinth): The 1936 tow was in Bradford, not on this hill; 'weekends' is not stated anywhere, and open days and hours are not posted. Restroom by the ski area rule.
+- Old City Falls Nature Preserve (Strafford): Access settled: the town plans say Strafford owns it as a recreation area with a path to the falls. No page gives the entrance or parking, so the pin stays approximate; 'short' and 'at the top' were guesses.
+- Randolph Ice Rink (Randolph): Page is from about 2022 (mask rule; March 6 was a Sunday) and nothing newer exists; prices now shown with their year. The town still lists the rink among its facilities; 'closed' there is today's status only.
+- Randolph Town Pool and Playfields (Randolph): Hours and prices are on a page with 2023 memberships and nothing newer is posted, so both now carry the year. Nonresidents may swim by the day. Recheck in June.
+- Silloway Maple (Randolph): Creemees are posted for certain days only, up to Christmas; winter hours are the only ones posted.
+- Treasure Island Beach (West Fairlee): Settled: nonresidents welcome, with their own day and season pass prices. The 2026 prices exist only as pictures on the linked page and the pictures would not open; someone looking at that page in a browser can fill in kc and ac.
+- Tucker Mountain Town Forest (Newbury): StoryWalk was missing; Oliver Spring is rated moderate, not for the smallest legs.
+- Union Village Dam Recreation Area (Thetford): The Corps closes the gates and recreation areas for the season and the card had no season; Trail Finder says no fee. Mid-September end is the Corps' 2022 general rule for its areas.
+- Wright's Mountain and Devil's Den (Bradford): Flashlight was said twice; winter access added.
+- Ashley Community Forest (Strafford): 'Old farm roads', stone walls and 'height of land' are not on either page.
+- Blake Memorial Library (Corinth): Homeschool meet-ups, films and storytelling are on none of its pages, so they and the hsprog flag go; start time, toy lending and outdoor play area added from its kids' page.
+- Bradford Public Library (Bradford): Home page carries a December 2026 picture named CLOSED-FOR-NEW-CARPET that would not open, so the closing dates are unknown: check before publishing. Story hour page is undated (2020 links).
+- Chandler Center for the Arts (Randolph): The page prints Tuesday to Saturday hours without saying they are the gallery's.
+- Ellis Lot Town Forest (Randolph): 'Good first mountain bike rides' and 'steep bike runs' were guesses.
+- Fairlee Public Library (Fairlee): Reasons repeated the description word for word.
+- George Peabody Library (Thetford): Its page says a grant-funded foundation and indoor climate project starts in 2027, so a closing is possible; one card for both libraries not confirmed on the pages read.
+- Mimi's Trail (Thetford): Guide says the switchbacks are the steep part, not the easy one.
+- Morey Mountain Conservation Area (Fairlee): The land trust's brochure says hunting is encouraged on all land it owns; the card said nothing. Signs are not said to be numbered.
+- Tunbridge Covered Bridges (Tunbridge): 'Most are a turn off the main road' is not on the town page. Route 110 bridge near Monarch Hill Road is due for replacement, no closing posted.
+- Valley Bowl (Randolph): Arcade and birthday parties were on the page and left out.
+- West Fairlee Public Library (West Fairlee): The page gives the same hours as its regular ones, so 'winter hours' misleads; story time has no day posted.
+- Woods Trail at Thetford Academy (Thetford): The guide does not say the lower loop is a shorter way round.
+- Boch Park (Bradford): Rule on fires and camping was missing; lunch line was in tip and wt both.
+- Calef Memorial Library (Washington): The free school supplies post is from August 2025, too old to promise.
+- Chelsea Public Library (Chelsea): 'Longer than most' was the first reader's own claim.
+- Morrill Memorial & Harris Library (Strafford): Reasons repeated the description; the paintings can be seen on request.
+- Post Mills Nature Area (Thetford): Open to all, owned by the town; no formal trails or lot, hunting allowed. Kept, but the thinnest card in the batch: first to go if you want fewer.
+- Randolph Farmers Market (Randolph): 'Steps from downtown' was not on the page.
+- Brandon Free Public Library (Brandon): Page shows toddler play and storytime, nothing for babies
+- Giorgetti Arena (Rutland): Skate price is only a 2024-25 picture that would not open, so kc and ac stay empty; lot rule and lessons added
+- Killington Resort (Killington): Resident price dates, same-day tubing price, online-only tickets and the summer days were missing; page asks for a state ID, not proof of address
+- Lefferts Pond (Chittenden): Audubon says loons are only occasional; missing road sign added
+- Pico Mountain (Killington): Card fee applies only without a card; kids' free ticket has to be ordered online; the resident price covers New Hampshire too
+- Pine Hill Park (Rutland): The beginner loop uses seven trails, not the four listed
+- Pittsford Recreation Area (Pittsford): Six trails, not five; the page lists a picnic pavilion and tables
+- Proctor Skating Rink (Proctor): Page says the seasons hang on weather and that no Open sign means closed
+- Rutland Bowlerama (Rutland): Only older copies were served to me: an October home page (Friday and Saturday from 4 pm, Sunday from 2) and a summer price page ($4.50 a game, $2.75 shoes). The card's winter hours and $7 and $4 look newer but I could not see them
+- Rutland Recreation Community Center (Rutland): Page does state a large lot; the Wii is lent to members, not day visitors
+- Thundering Falls Boardwalk (Killington): Page says nothing of strollers; exact rank and slope used
+- White Memorial Park (Rutland): The no-floats rule was missing; prices and hours match the page
+- Wonderfeet Kids' Museum (Rutland): WIC and SNAP price stood in both the price and the reasons; shoes rule added from the page
+- Bailey Memorial Library (Clarendon): One reptile event is not a habit of live visitors; advice about the easiest day was made up
+- Baird Farm (Chittenden): The fact repeated the description; picnic area is listed; open house dates confirmed
+- Chittenden Public Library (Chittenden): Page gives no ages for the craft circle and doesn't say it opens as classes let out
+- Covered Bridges of Pittsford (Pittsford): Watch line now carries the page's one-lane warning; 'four bridges within a few miles' repeated ed
+- Gifford Woods State Park (Killington): The park's own page lists a play area and the loop's length, and makes a better link
+- Herbert I. Johnson Recreation Area (Killington): The town's recreation site opens after all and prints pool hours, season, prices and a newer pool phone; the card said no price was known
+- Hubbardton Battlefield State Historic Site (Hubbardton): Tip and its short line repeated each other; 2026 days and prices are still not printed anywhere that opens
+- Justin Thomas Memorial Park (Rutland): A rebuild fundraiser is on the page; no-dogs rule stood twice
+- Mendon Recreation Area (Mendon): Advice about quiet summers was made up. The recreation page now answers with the town home page; 2025 town minutes confirm the playground, ball field and court
+- Middletown Springs Historical Society and Mineral Springs Park (Middletown Springs): Neither page puts the Strawberry Festival on a June Sunday; the guessing game is what the page describes
+- Middletown Springs Public Library (Middletown Springs): Reworded so it stays true after January; book title gone
+- Mountain Top Resort Winter Trails (Chittenden): Season pass prices on the page name 2025-26, so the year is now on the card; repeats removed
+- Olympus Pool (Proctor): No page calls it a pond, that came from the map; days and hours are still the 2025 ones
+- Rutland Youth Theatre (Rutland): Card was a year old: the page now shows Trolls Jr. and rehearsals at the Courcelle Building, not the community center
+- Seminary Hill Park (Brandon): The ball court comes from a list shared with another park, so it is off the card
+- Taconic Mountains Ramble State Park (Hubbardton): Advice about turning back at the garden and carrying a phone map was made up; the page's own driving warning is used instead
+- Helen W. Buckner Preserve at Bald Mountain (West Haven): Real and open to all, kept; boots advice stood three times, bright clothing in hunting season was missing
+- Shrewsbury Library (Shrewsbury): Kids Corner is a page on the website, not a corner of the room
+- Slate Quarry Park (Poultney): Page says the park is open April through October only
+- Wells Village Library (Wells): Town page mentions a library parking area; nothing read shows work tables or the village green
+- West Rutland Recreation Area (West Rutland): Current town pages confirm the area, its entrances and the dog park; fields, path and picnic area still rest on the 2013 plan alone
+- Bonnyvale Environmental Education Center (Brattleboro): Length is 2 to 2.3 miles, not 2.5; wood thrush line wasn't on the page; hunting settled: not allowed here
+- Brattleboro Outing Club Ski Trails (Brattleboro): Page doesn't say the trails cross the golf course; sign-in and honor box added
+- Brattleboro Ski Hill (Brattleboro): Page is silent on rentals, it only says lesson kids bring their own gear; page names bathrooms; still showed closed for the season on Dec 31
+- Brooks Memorial Library (Brattleboro): Main St door notice isn't on the page now and the January dates would be stale in two weeks
+- Dunn Nature Trail (Westminster): The owner rates it moderate with a couple of steep sections, not easy, and has a children's brochure for 14 signposts. Hunting is banned, both pages agree.
+- Grafton Trails & Outdoor Center (Grafton): Prices were last season's: the 2026-27 page says $25 and $15, not $20 and $10. Rental cutoff, half-day price, pulk price and mud closing are no longer on either page.
+- Green Mountain Orchards (Putney): The picking calendar has blueberries into late September, peaches in August and pumpkins, all missing.
+- Guilford Center Village Natural Playscape (Guilford): 'Instead of a plastic structure' was made up; the fact repeated the description
+- Hogback Mountain Conservation Area (Marlboro): Hunting settled: allowed, with the town's request for verbal permission; tower warning and winter lot added; one fact repeated a reason to go
+- Holden Trail to the Pinnacle (Westminster): Printed guides are at the trailhead kiosk, no need to print one. Hunting confirmed allowed.
+- Hoot, Toot and Whistle Trail (Wilmington): The update page names a dedicated lot on Fairview Avenue; fact reworded so it does not repeat ed.
+- J. Maynard Miller Town Forest and Black Gum Swamp (Vernon): Monadnock and Mount Snow views are on none of the pages; the map says views to the east. Loop lengths and picnic tables added. Dropped the "only place in Vermont" line, which only the town claims. No page mentions hunting.
+- Jamaica State Park (Jamaica): 125 foot falls height is on no page read; the park says 3 miles one way. Dogs barred at Salmon Hole. An old copy of the park page says the trail is closed past the Dumplings, but the state reopened all of it in August 2025.
+- Living Memorial Park (Brattleboro): Evening swim has its own 18-and-over rule for kids below 7th grade; meet closings added; 2026 prices
+- Memorial Park, Londonderry (Londonderry): Trail Finder names a playground the card missed; lifeguard line was there three times
+- Molly Stark State Park (Wilmington): All claims hold; restrooms in the camping loops and the tower fact added.
+- New England Center for Circus Arts (Brattleboro): Camp prices are per day, which the card didn't say
+- Pingree Park (Londonderry): Dog park rules for kids added; trail start was told twice
+- Putney Mountain (Putney): The summit nature loop and the hawk count kiosk were missing; no page read mentions hunting
+- Putters Miniature Golf (Dummerston): 18 holes and the ice cream stand are on the page; added.
+- Retreat Farm Trails and Forest Playground (Brattleboro): Hunting settled: the land trust page allows bow hunting and asks for orange or red in fall, which the card left out
+- Rockingham Free Public Library (Bellows Falls): The card carried the fall 2026 schedule; the winter 2027 page drops the homeschool club, teen Friday nights and storytime times
+- Rockingham Recreation Center (Bellows Falls): Scooters and ball fields weren't in what the page says
+- Scott Farm Orchard (Dummerston): The market is closed until summer 2027 and has a 1.25 mile Loop Trail. Its page and the owner's page both still offer picking, so the old 2024 wording on the picking page is not a problem. Film line repeated the fact.
+- Valley Trail at Dover Town Park (Dover): The page says the park has a play area, benches, picnic tables and a gazebo; added, with the bridge fact.
+- Viking Nordic Center (Londonderry): Boot sizes start at a child's 28 (European), not size 1. The night skiing page still describes last winter, so no weekday is promised. Junior ski price added.
+- Weeks Forest Carriage Trail (Guilford): The springs are dry, so 'ends near the springs' misled; the stream crossing and the harder second trail are now stated
+- West River Trail, Lower Section (Brattleboro): Riverstone is 1 mile in, not halfway, and the page warns the Marina entrance is 24 inches wide. Dull railroad fact replaced.
+- Withington Skating Facility (Brattleboro): Price numbers were the residents' rate, unlike the pool card; now the public rate
+- Bald Hill Reserve (Westminster): The page warns of a "HIGHLY DANGEROUS" 35 foot drop and bans swimming at Twin Falls; the card had neither. No hunting confirmed.
+- Beaver Brook Trail (Wilmington): Town page recommends the park for parking and for kids to play; the old tip repeated "flat" a third time.
+- Bellows Falls Fish Ladder Visitor Center (Bellows Falls): The page has changed: Friday and Saturday only (card had Sunday), program is Friday at 10, no closure notice, parking stated
+- Bellows Falls Riverfront Park and Adams Grist Mill (Bellows Falls): Canal Street museum also opens Fridays. The page calls the pool geothermal, not spring-fed, and carries a hydro safety notice.
+- Big Picture Farm Goat Hangouts (Townshend): Price found; booking link wouldn't open so it came off; caramels-from-their-own-milk line wasn't on a page read
+- Brattleboro Museum & Art Center (Brattleboro): Thanksgiving closing added; the attention-span line was made up; shanty dates confirmed.
+- Brattleboro Winter Farmers Market (Brattleboro): Crafts and 'local cooks' weren't on either page
+- Creamery Covered Bridge (Brattleboro): Card said cars share the bridge; it was slated to close to cars in 2009-10, and the color wasn't on the page
+- Dover Free Library (Dover): Tween Trivia isn't on the January 2027 calendar, so 'trivia nights' came off
+- Estey Organ Museum (Brattleboro): The page says allow at least 30 minutes, not that half an hour covers it.
+- Guilford Free Library (Guilford): Added that passes can't be reserved and that the library lends kids' skis and snowshoes
+- Herricks Cove (Rockingham): The festival page is from a May 6 Sunday, most likely 2018, so it came off; hunting settled: listed as a use of the company's Bellows Falls land, with no word on the cove itself
+- Horace Hill Recreation Area (Dover): 'Paved' and 'for little riders' weren't on a page; the library's walking club does start the Valley Trail here
+- Jamaica Memorial Library (Jamaica): The schoolhouse was told three times over
+- Latchis Theatre (Brattleboro): The Kids Flix page still says it returns in January 2026 and the home page lists none now
+- Lowell Lake State Park (Londonderry): Was shown as free. The park's own page says day use fees apply, 9 am to sunset, Memorial Day weekend to mid October, and the lot closes when full.
+- Magic Mountain (Londonderry): Thursday deal is also off on powder days. The sunset ticket shows two prices on the page and is not sold Saturdays or holidays, so it was dropped.
+- Mount Snow (Dover): The early and late tubing times belong to the Covered Bridge lift row; the tubing hill's own ticket window is listed as Fri-Sun and holidays 11-3:30. The tubing page itself answers with an error.
+- Pettee Memorial Library (Wilmington): Storytime, Lego Club and the telescope loan (18 and over to borrow) were missing
+- Prospect Hill (Dummerston): The view and the nature guide were missing; 'first real climb for ages 6 and up' was made up, and the page calls it steep
+- Putney Farmers Market (Putney): Winter dates made exact.
+- Putney Town Pool (Putney): The two-week pass lists only a resident price; the school-hill line wasn't on the page; prices now carry their year
+- Rockingham Covered Bridges (Rockingham): The seventeen included railroad bridges, not only roads; 'one lane' isn't stated; window line was there twice
+- Southern Vermont Natural History Museum (Marlboro): The page offers animal meetings through guided hikes and arranged visits, so a walk-in is not promised one. The storage fact was visitor news, not a fact, and partly a guess.
+- Stratton Mountain (Stratton): Summit lifts including the gondola close at 3:30 until January 15, 2027; height rule put where restrictions go. The tube park hours table showed closed on every day when read.
+- Town Hill Common, Whitingham (Whitingham): Hilltop and above the village are not on the page.
+- Townshend Lake Recreation Area (Townshend): Hunting settled: allowed throughout the reservoir under state rules; the 'off the beach' dog line isn't on the page; swim warning was there three times
+- Vernon Dam Beach (Vernon): The dam owner warns that flows change during the day; added. Neither page mentions swimming.
+- Vernon Free Library (Vernon): LEGO team is a 12-session season already under way that ends March 5, not a new one starting January 8; moved out of the lasting text.
+- West Dummerston Covered Bridge (Dummerston): Cornish-Windsor is longer and shared with New Hampshire, so the claim needed 'wholly'
+- West River Farmers Market (Londonderry): The market's own site opens, agrees on day and hours, and gives the season by holiday weekend.
+- Bellows Falls Farmers Market (Bellows Falls): The market's own site opens and keeps a list of its 2026 musicians; music added.
+- Deer Run Nature Preserve (Dummerston): Real distances replace a made-up age line; cliffs added; 'a new trail each year' wasn't in what I read
+- Moore Free Library (Newfane): Card had nothing but hours; the library's own page lists four passes (list headed 2020)
+- Townshend Public Library (Townshend): Town page prints 2006 Route 30, which the first reader says is the Town Hall; 1971 Route 30 rests on map data only
+- West Townshend Farmers Market (Townshend): The store's own market page adds donation wood-fired pizza and live music, the best reasons for a family to go.
+- Bethel Drive-In (Bethel): page asks for control of pets, says nothing of a leash
+- Buttermilk Falls (Ludlow): owner gives a half-mile trail, not a two-minute walk; fact softened
+- Camp Plymouth State Park (Plymouth): snack bar and beach matting (the only park with it) were missing; walk time not checked, so dropped
+- Cathedral Rocks (Springfield): Town gives directions for finding the rocks, which the card left out; 'stand under' unsupported
+- East End Park and Ottauquechee River Trail (Woodstock): the nickname in the second fact is not on the page it cites
+- Eshqua Bog Natural Area (Hartland): orchid count was said twice
+- Fletcher Memorial Library (Ludlow): Dates, ages and snowshoe sizes added from the youth page; Monday stories line needs taking off after January 25
+- Gile Mountain Trail and Fire Tower (Norwich): ticketing line came from a 2020 visitor comment, not the trail's managers
+- Hartness Park (Springfield): 'Oaks too big for a family to hug' is made up (they're 10 feet around); picnic tables on the Blue loop added
+- Hurricane Forest Wildlife Refuge (White River Junction): the fact was good enough to sharpen; rest holds
+- Lost Mine Trail (Chester): kids were invited to look into the pit; plain caution added instead
+- Marsh-Billings-Rockefeller National Historical Park (Woodstock): The fees page says entry is free and prints tour prices ($1 for kids); Junior Ranger signs and booklet are only out late May to October
+- Mount Ascutney State Park (Windsor): shelter is along the road, not stated as halfway; facts made exact; no beach
+- Mount Peg (Woodstock): time estimate was made up
+- North Springfield Bog (Springfield): 'Single file' and 'wet sneaker' advice was invented; the loop wasn't mentioned
+- Norwich Farmers Market (Norwich): restroom tag had no source
+- Paradise Park and Lake Runnemede (Windsor): fishing is not on any page read; the covered picnic area was missing
+- President Calvin Coolidge State Historic Site (Plymouth): Bridge detour warning on the official page was missing. The boyhood home closing rests on the state's press release, which would not open for me (client error), so its line about furniture in the museum is off
+- Quechee Green (Quechee): scooter advice on crushed stone was made up
+- Quechee State Park and Quechee Gorge (Quechee): gorge trail page lists pets as unknown
+- Springfield Town Library (Springfield): 'Each month' isn't stated, the pass is for the pool and open play, and the December 31 early close has passed. January event line comes off after January 26
+- Springweather Nature Area (Weathersfield): Winter road closing to the lot, the mislabeled map and hunting on Corps land were missing
+- Sugarbush Farm (Woodstock): month of boiling was a guess; page says spring
+- Sumner's Falls (Hartland): 'A flood took it all away' clashes with lock remains still there; the trail past the remains wasn't supported, the marked portage trail is
+- The Pinnacle and Chester Town Pool (Chester): shelter was said twice; pass price added
+- Union Arena (Woodstock): hockey games as the reason for changes is not on the page; only one theme skate is left
+- Vail Field and Ice Rink (Woodstock): string lights are still on this winter's to-do list, so no promise of night skating; rink was not built yet on Dec 23
+- Wellwood Orchards (Springfield): petting zoo price found ($1); picking months corrected from its seasons page
+- Whiting Library, Chester (Chester): first-Friday noon openings added; Dec 31 2026 has passed; dull fact out
+- Woodstock Recreation Center Pools (Woodstock): small pool is not described as kids only; heated pool and snack bar added from the tourism site
+- Baxter Memorial Library (Sharon): Play group is part of the half hour, not after it
+- Bill Ballard Trail (Norwich): old stone walls not on the page; difficulty explained
+- Black River Academy Museum (Ludlow): Closed now, and its May 2026 post said closed for the season too, so hours lead with the May 2027 reopening; 'no step-free way in' wasn't the page's wording
+- Brookside Trail, Chester (Chester): the mile starts at the cemetery, not the green
+- Carla's Meadow (Bethel): food at the fields not on the page
+- Carpenter Field and Playground (Royalton): 'Keep going to the end' isn't on the page; directions repeated in three places
+- Cavendish Fletcher Community Library (Cavendish): 'So the kids' shelves go deep' is not on any page
+- Coolidge State Park (Plymouth): no beach here, so the beach line came out of the dog rule
+- Dorsey Park (Ludlow): "main" park not stated; restrooms said twice
+- Downer State Forest (Sharon): Logging truck and snowmobile traffic were missing; 'look for frogs', 'wagon' and the quarter-mile turnout weren't confirmed
+- Eureka Schoolhouse and Baltimore Covered Bridge (Springfield): 'Usually locked' was a guess; the page says closed for 2024
+- Hardy Hill (Cavendish): The page says 'we are installing a trail network'; the card read as finished
+- Hartford Library (Hartford): Only the children's area is in the basement, not a kids-and-teens floor; the age range belongs to the reading club alone
+- Hartford Town Forest (White River Junction): page says about 4 miles, not over; reservoir fact was said twice
+- Joseph Smith Birthplace Memorial (Royalton): old cellar holes not on the page; remark about how the church tells its story taken out; height was said three times
+- Ludlow Farmers Market (Ludlow): street is South Depot Street
+- Lyman Point Park (White River Junction): 'A stage for kids to run up onto' was invented
+- Mary L. Blood Memorial Library (West Windsor): Every hour on the card was wrong (first reader had an old stored copy), and the Tuesday craft program is gone
+- North Hartland Lake Recreation Area (Hartland): Season wasn't stated in the hours (the Corps guide gives Memorial Day to mid-September); carry-out rule added
+- Northern Stage (White River Junction): Age line mixed grades and ages
+- Okemo Mountain Resort (Ludlow): tubing price page is from the 2022-23 season. Winter hours and dates could not be rechecked: the hours page came back as an October 2026 copy
+- Old Mill Museum and Farrar-Mansur House (Weston): waterfall was said twice; hours on the town page are for summer 2025
+- Paine's Beach (Royalton): 'No lifeguard named' is a research note, not a rule on the page
+- Plymouth Cheese Factory (Plymouth): Closed on major holidays, which the card left out
+- Reading Public Library (Reading): Thanksgiving closing was missing
+- Riverside Park, Springfield (Springfield): repeat of the newest-playground line
+- Rochester Public Library (Vermont) (Rochester): December 31 closing has passed; January 8 family dance party added. Dated lines come off after January 22
+- Rochester Valley Trails (Rochester): "No fee" repeated the price line
+- Saskadena Six (Pomfret): exact holiday dates added; $35 and $59 were repeated in three places
+- Sherman Manning Pool (White River Junction): Found the town's own price page: $5 a day, season pass rates, and the high school location
+- Simon Pearce Glassblowing (Quechee): Glassblowing hours were wrong: the page (Dec 31 copy, read twice) says every day 10 to 4; the 2 pm weekend warning would have misled people
+- Ski Quechee (Quechee): Ticket table gives the day's span (9 am to 4 pm), which the card left out
+- Springfield Museum of History and Telescope Making (Springfield): made-up stargazing line out; wording brought to what the page says
+- Twenty-Foot Hole (Reading): river name is not on the page; ownership line dropped (state is caretaker)
+- Weathersfield Proctor Library (Weathersfield): what the backpacks are for is not on the page; repeats and a dull fact out
+- Weathersfield Town Forest (Weathersfield): safety: the trail is reached by a stretch of state highway, which the card left out. Trail Finder calls the road VT-44; the park gate address is on 44A
+- West Hartford Library (Hartford): market runs June through September, not August; the trustees are reviewing open hours, so look again in spring
+- West Hill Recreation Area (Ludlow): hilltop and the backup-table advice were made up
+- Wilder Memorial Library (Weston): Hoopla not on the pages read; window is painted glass; snack line was said three times. Hours come from the town page only
+- Wilgus State Park (Weathersfield): no beach here
+- Woodstock Covered Bridges (Woodstock): pegs said twice; odd advice replaced
+- Bethel Public Library (Bethel): The page names an art display but doesn't say it changes
+- Hartland Covered Bridges (Hartland): 'Neither one crowded with cars' unsupported for Martin's Mill; 'own bridge design' not confirmed; dull dam fact dropped
+- Marx Park and Foxstand River Access (Royalton): The page lists no parking lot at either spot, and doesn't mention tubing
+- Royalton Farmers Market (Royalton): line about who lists it was no use to a family
+- The Commons, Springfield (Springfield): little league evenings and quiet mornings were made up
+- Tyson Library (Plymouth): ed, tip and wg said the same things; no change to hours
