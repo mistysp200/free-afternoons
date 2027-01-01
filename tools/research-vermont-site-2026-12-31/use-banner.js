@@ -25,5 +25,5 @@ im.resize((1260,630),Image.LANCZOS).crop((30,0,1230,630)).save(vt+"/preview.jpg"
 const r = ["python3", "python"].map(p => spawnSync(p, ["-c", py, full || path.join(HERE, "banners", n + ".jpg"), VT, b.crop, b.y], { encoding: "utf8" })).find(x => x.status === 0);
 if (!r) { console.error("Python with Pillow is needed"); process.exit(1); }
 const a = (u, t) => `<a href="${u.replace(/"/g, "&quot;").replace(/'/g, "%27")}" rel="noopener">${t}</a>`, pd = /public domain/i.test(b.license);
-fs.writeFileSync(path.join(VT, "hero.json"), JSON.stringify({ y: b.y, by: b.author, credit: `${a(b.page, b.where)} by ${b.author}, ${pd || !b.licenseUrl ? "public domain" : a(b.licenseUrl, b.license)}${pd ? "" : ", cropped"}.` }) + "\n");
+fs.writeFileSync(path.join(VT, "hero.json"), JSON.stringify({ y: b.y, by: b.author, page: b.page, lic: pd ? "" : b.license, credit: `${a(b.page, b.where)} by ${b.author}, ${pd || !b.licenseUrl ? "public domain" : a(b.licenseUrl, b.license)}${pd ? "" : ", cropped"}.` }) + "\n");
 console.log("Banner " + n + ": " + b.where + ", " + b.author + ", " + b.license);

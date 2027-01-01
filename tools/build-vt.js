@@ -60,7 +60,7 @@ rep(`var(--hi) center 70%/cover`, `var(--hi) center ${HERO.y}%/cover`);
 /* the wash over the photo is a neutral dusk blue: this site's own maple red would muddy it */
 rep(`linear-gradient(color-mix(in srgb,var(--sea) 40%,transparent),color-mix(in srgb,var(--sea) 20%,transparent)),var(--hi)`, `linear-gradient(rgba(16,26,34,.34),rgba(16,26,34,.12)),var(--hi)`);
 /* the photographer's name on the banner, as the license asks; the full credit is in About */
-rep(`Photo: Ryan Knaus</span>`, `Photo: ${HERO.by}</span>`);
+rep(`Photo: Ryan Knaus</span>`, `<a href="${HERO.page}" rel="noopener" style="color:inherit;text-decoration:none">Photo: ${HERO.by}${HERO.lic ? ", " + HERO.lic : ""}</a></span>`);
 /* Sugar maple in October, light and dark */
 repRe(/:root{color-scheme:light dark;[^}]*}/, `:root{color-scheme:light dark;--bg:light-dark(#fcfaf6,#17110d);--ink:light-dark(#2c211b,#f3ebe4);--mute:light-dark(#6b5a50,#bfaea2);--line:light-dark(#e8ddd2,#48382e);--soft:light-dark(#f7efe7,#221914);--card:light-dark(#ffffff,#1d1511);--sea:light-dark(#863618,#4a2010);--sea2:light-dark(#9c421d,#f0b08c);--spruce:var(--sea2);--buoy:var(--sea2);--buoyBg:light-dark(#fbece2,#2e1c13);--gold:light-dark(#9c421d,#b0562f);--onGold:#fff;--mapb:var(--gold);--onMap:#fff;--hlB:#ffd9a8;--cntc:var(--gold)}`);
 
