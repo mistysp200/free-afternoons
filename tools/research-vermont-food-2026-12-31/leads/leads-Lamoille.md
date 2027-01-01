@@ -1,15 +1,17 @@
 # Lamoille County: likely family places by town, then eateries on open map data (LEADS ONLY)
 
-## Likely family places
-- Stowe: Jackson Arena Skating Rink (fun); Stowe Historical Society (museum); The Bryan Fine Art Gallery (museum); Stowe Cinema 3Plex (theater); The Ski Trooper: 10th Mountain Soldier Statue (museum); Trapp Family Lodge (ski); Chase Park (park); Thompson Park (park); Stowe Mountain Resort (ski); Smuggler's Notch State Park (state park); Lintilhac Park (park); Field "G" (the Dog Park) (park); West Branch Sculpture Park (park); Barnes Camp at Smugglers' Notch (landmark); Trapp Family Guest House - 9A (landmark); Smugglers' Notch State Park (landmark); Moss Glenn Falls Stowe Vt (landmark)
-- Cambridge: Varnum Memorial Library (library); Courtside Pool (pool); North Hill pool (pool); Krusch Nature Preserve (preserve); Smugglers' Notch Resort (ski); Wyndham Smugglers' Notch (landmark); Club Wyndham Smugglers' Notch (landmark); Smugglers' Notch Vermont (landmark); Smugglers' Notch (landmark); Smugglers Notch (landmark)
-- Johnson: Vermont State College System Libraries (library); Johnson Historical Society (museum); Johnson Public Library (library); Cold Spring Park (park); Sculpture Park (park); Dewey Green (park); Beard Park (park); Muncipal Green (park); The Old Mill Park (park); Johnson Skate Park (park)
-- Hyde Park: Lanpher Memorial Library (library); Hyde Park Rail Trail Park (park); Cricket Hill Park and Trails (park); Green River Reservoir State Park (state park); Hyde Park Baseball Fields (park)
-- Morristown: Morristown Centennial Library (library); Noyes House Museum (museum); Bijou Cineplex 4 Theater (theater); Oxbow Riverfront Park (park); Morristown Town Forest (preserve)
-- Elmore: Elmore State Park Campground (state park); Elmore State Park (state park); Woodbury Mountain Wilderness Preserve (preserve); Lake Elmore Beach (beach)
-- Eden: Vermont International Museum of Contemporary Art + Design (museum); Wild Branch Wildlife Management Area (preserve)
-- Wolcott: Wolcott Public Library (library); East Hill Wildlife Management Area (preserve)
+## Places the site will list (from the places research, first reading)
+- Stowe: North Hollow Berry Farm (farm, open months 7-8); Stowe Historical Society Schoolhouses (museum); Stowe Free Library (library); Stowe Recreation Path (trail); Stowe Quiet Path (trail); Memorial Park and Stowe Community Playground (play); Wiessner Woods (trail); Sunset Rock (trail); Cady Hill Forest (trail); Mill Trail (trail); Kirchner Woods (trail); Vermont Ski and Snowboard Museum (museum); Stowe Arena (skate); Spruce Peak Ice Rink (skate, open months 12-3); Stowe Mountain Resort (rec, open months 12-4); Mount Mansfield Gondola SkyRide and Auto Toll Road (rec, open months 6-10); von Trapp Family Lodge Outdoor Center and Trails (rec); von Trapp Farm and Maple Tours (farm); Stowe Bowl (rec); Stowe Golf Park (rec, open months 4-10); Spruce Peak Performing Arts Center (arts); The Swimming Hole (swim); Stowe Farmers' Market (market, open months 5-10); Barnes Camp Visitor Center and Boardwalk (trail, open months 5-10); The Current (museum); Moss Glen Falls (Stowe) (trail); Bingham Falls (trail); Smugglers' Notch and Sterling Pond Trail (trail, open months 5-10)
+- Johnson: Johnson Public Library (library); Old Mill Park and Lea's Playground (play); Johnson Skatepark and Bike Track (play, open months 5-10); Beard Recreation Park (swim); Dog's Head Falls (trail); Prospect Rock (Johnson) (trail); Waterman Orchards (farm, open months 7-8); Lamoille Valley Rail Trail: Johnson trailhead (Old Mill Park) (trail)
+- Jeffersonville: FunZone 2.0 at Smugglers' Notch (rec); Varnum Memorial Library (library); ArborTrek Canopy Adventures (rec); Brewster Uplands (trail); Smugglers' Notch Resort (rec); Lamoille Valley Rail Trail: Cambridge Junction (trail)
+- Hyde Park: Lanpher Memorial Library (library); Green River Reservoir State Park (beach)
+- Morrisville: Morristown Centennial Library (library); Oxbow Park (Morrisville) (play)
+- Morristown: Lamoille County Nature Center (trail); Morristown Town Forest (trail)
+- Wolcott: Sandiwood Farm (farm, open months 5-10); Lamoille Valley Rail Trail: Wolcott trailhead (trail)
 - Waterville: Waterville Town Library (library)
+- Eden: Lake Eden Recreation Area (beach, open months 5-9)
+- Cambridge: Peter A. Krusch Nature Preserve (trail)
+- Elmore: Elmore State Park (beach)
 
 ## Stowe (up to 25 places within 6 mi)
 - Cliff House Restaurant | restaurant | None | http://www.stowe.com/explore/dining | 44.5374,-72.8143

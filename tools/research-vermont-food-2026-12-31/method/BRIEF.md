@@ -42,3 +42,10 @@ Check that each file parses with node or python. Final message, 8 lines at most:
 ## Already have, don't research again (they count toward coverage)
 Vermont: King Arthur Baking Café (Norwich), Windsor Station (Windsor), Brattleboro Food Co-op, Vermont Country Deli (Brattleboro), Brownsville Butcher & Pantry (West Windsor), Ranch Camp and Mon Vert Cafe (Woodstock), Howie's Diner (winter) and Warming Shelter Snack Bar (Jay Peak), DeBanville's (Bloomfield), Colatina Exit (Bradford), Sunnyside Coffee (Fairlee).
 Just over the river in New Hampshire: Lou's (Hanover), 4 Aces Diner (West Lebanon), Lucky's (Lebanon), Mac's Maple (Plainfield, summer), Stella's (Lyme), Shiloh's (Woodsville), Polish Princess and Miggy's (Lancaster), Linda's Diner (Colebrook), The Hungry Diner (Walpole), Stuart & John's and Barn and Thistle (Westmoreland), Charlestown House of Pizza, Tremont House of Pizza and Odd Duck Diner (Claremont).
+
+## Carrying on, January 1, 2027
+- Today is January 1, 2027. The leads files now list the REAL places the site will have in each town, with their open months. Aim at those.
+- If /home/claude/w/food/out/<County>.json already exists, keep its picks and add to it. Notes left from the first try (already read, still need a full record): `cat /home/claude/w/food/tmp-cal/interim.txt /home/claude/w/food/wip-wash-lam/facts.md` and, for Chittenden, Chittenden.partial-notes.txt in the shared out/ folder.
+- See what is still bare at any time: `python3 /home/claude/w/food/cov.py <County> ...` prints, by town, the places with no pick within 6 miles in January and in July, counting everyone's saved picks. Work down that list. Run it before you finish.
+- Save the county file after every 4 or 5 picks: it is pushed for you every few minutes.
+- If the hourly read limit stops you, save, then `sleep 590` in Bash up to 6 times and carry on; don't give up on the rest of your counties because of it.

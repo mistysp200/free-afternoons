@@ -1,11 +1,11 @@
 # Grand Isle County: likely family places by town, then eateries on open map data (LEADS ONLY)
 
-## Likely family places
-- South Hero: South Hero Community Library (library); Worthen Library (library); South Hero Town (library); South Hero Bicentennial Museum (museum); White's Beach (park)
-- North Hero: North Hero Public Library (library); Knight Point State Park (state park); Knight Island State Park (state park); North Hero State Park (state park)
-- Grand Isle: Swimming Area (pool); Grand Isle Free Library (library); Grand Isle State Park Campground (state park); Grand Isle State Park (state park)
-- Isle La Motte: Isle La Motte Public Library (library); Fisk Quarry Preserve (preserve); Goodsell Ridge Fossil Preserve (preserve); Isle La Motte Monument Park (park)
-- Alburgh: Alburgh Library (library); Alburg Dunes State Park (state park); Mud Creek Wildlife Management Area (preserve); Alburg Dunes (beach)
+## Places the site will list (from the places research, first reading)
+- South Hero: Landon Community Trail (trail); Round Pond State Park Trails (trail); Tracy Woods (trail); South Hero Recreation Park (trail); Snow Farm Summer Concerts (arts, open months 6-9); Roy Marsh Trail (trail); Champlain Islands Farmers' Market (South Hero) (market, open months 5-9); Hackett's Orchard (farm, open months 9-10); Worthen Library (library)
+- Grand Isle: Grand Isle to Plattsburgh Ferry (rec); Ed Weed Fish Culture Station (museum); Champlain Islands Farmers' Market (Grand Isle) (market, open months 5-10); Hyde Log Cabin and Corners Schoolhouse (historic, open months 5-10); Grand Isle Free Library (library)
+- Isle La Motte: Goodsell Ridge Fossil Preserve (trail); Fisk Quarry Preserve (trail); Saint Anne's Shrine Beach and Grounds (beach); Isle La Motte Historical Society (museum, open months 7-8)
+- North Hero: Hookenspoon Museum (historic, open months 7-9); North Hero Public Library (library); Knight Point State Park (beach); North Hero State Park (beach)
+- Alburgh: Alburgh Historical Society Museum (museum, open months 6-8); Alburgh Public Library (library); Alburgh Dunes State Park (beach)
 
 ## South Hero (up to 17 places within 6 mi)
 - The Hive CafÃ© | cafe | 111 South St |  | 44.6315,-73.3023

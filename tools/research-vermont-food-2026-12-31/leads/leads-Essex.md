@@ -1,18 +1,15 @@
 # Essex County: likely family places by town, then eateries on open map data (LEADS ONLY)
 
-## Likely family places
-- Brighton: Island Pond Public Library (library); Brighton Town Forest (preserve); Brighton State Park Day Use Area (state park); Brighton State Park Campground (state park); Brighton State Park (state park); Campers' Beach (beach)
-- Canaan: Canaan Historical Society (museum); Fletcher Park (park); Johnson Farm Wildlife Management Area (preserve)
-- Norton: Bill Sladyk Wildlife Management Area (preserve); Averill Mountain State Wildlife Management Area (preserve)
-- Lemington: Canaan Town Forest (preserve); Lemington Town Forest (preserve)
+## Places the site will list (from the places research, first reading)
+- Island Pond: Island Pond Historical Society Museum (museum, open months 6-10); Island Pond Public Library (library); Bluff Mountain Community Trail (trail); Lakeside Park (Island Pond) (play); Brighton State Park (beach); Mollie Beattie Bog Boardwalk (trail); Moose Bog Trail (Wenlock Wildlife Management Area) (trail)
+- Canaan: Canaan Historical Society Museum (museum); Alice M. Ward Memorial Library (library); Canaan Recreation Park (play); Fletcher Park Ice Rink (Canaan) (skate, open months 12-3); Canaan Community Forest (trail)
+- Concord: Concord Public Library (Concord) (library)
 - Lunenburg: Alden Balch Memorial Library (library)
-- Brunswick: Silvio O. Conte National Fish and Wildlife Refuge (fun)
-- Guildhall: Guildhall Public Library (library)
-- Victory: Victory Basin Wildlife Management Area (preserve)
-- Ferdinand: Wenlock Wildlife Management Area (preserve)
-- Bloomfield: Bloomfield Town Forest (preserve)
-- Maidstone: Maidstone State Park (state park)
-- Averill: Sandy Beach (beach)
+- Guildhall: Guildhall Public Library (library, open months 6-8)
+- Norton: Brousseau Mountain (trail, open months 8-3)
+- Victory: Victory Basin and Damon's Crossing (trail)
+- Maidstone: Maidstone State Park (beach)
+- Brunswick: Nulhegan Basin Visitor Contact Station (Silvio O. Conte Refuge) (museum)
 
 ## Concord (up to 11 places within 6 mi)
 - Mooselook Diner | casual_eatery | 1058 Main St | http://www.MooselookDiner.com/ | 44.4345,-71.8792
