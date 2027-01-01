@@ -1,0 +1,9 @@
+In tools/restroom-rule.js, inside const HOLD, replace
+
+  vt: {}
+
+with
+
+  vt: { "Enosburgh Historical Society Museum": FEW, "Ronald F. Kilburn Transportation Museum": FEW, "Isle La Motte Historical Society": FEW, "Peacham Historical House and Blacksmith Shop": FEW, "Bread and Puppet Museum": "self-serve barn", "Museum of Everyday Life": "self-serve, no staff", "Northern Skies Observatory": "open on posted nights only" }
+
+If the southern places are added first, keep their entries and add these to the same braces.

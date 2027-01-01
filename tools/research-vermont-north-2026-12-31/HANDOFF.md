@@ -1,52 +1,78 @@
-# Northern Vermont family places: hand-off (PARTIAL, paused December 31, 2026, about 5:30 PM Eastern)
+# Northern Vermont family places: hand-off (finished January 1, 2027)
 
-**Do not add these files to a site yet.** All 420 records were read once only. None has a map pin (`ll` is null everywhere), and none was tested with `check.js`. File names start with `unchecked-` for that reason, and each record carries `_second:false` and `_pinned:false`. Built for a future `vt/` folder in New Hampshire's record shape, against `main` at `f7f14373e`. `main` was not touched.
+**Ready to add to the Vermont page: 434 places in eight counties.** Every card was read twice and every one has a map pin. The Vermont page itself is not public yet and lives on branch `research/vermont-site-dec-31`, so this waits for that branch. `main` was not touched, nothing was published, and no database was changed.
 
 | County | Libraries | Places to visit | File |
 |---|---|---|---|
-| Chittenden | 16 | 89 | `unchecked-chittenden.json` |
-| Washington | 13 | 55 | `unchecked-washington.json` |
-| Lamoille | 6 | 48 | `unchecked-lamoille.json` |
-| Orleans | 13 | 45 | `unchecked-orleans.json` |
-| Caledonia | 12 | 41 | `unchecked-caledonia.json` |
-| Franklin | 10 | 28 | `unchecked-franklin.json` |
-| Grand Isle | 4 | 21 | `unchecked-grand-isle.json` |
-| Essex | 5 | 14 | `unchecked-essex.json` |
-| **All** | **79** | **341** | |
+| Chittenden | 16 | 94 | `places-chittenden.json` |
+| Washington | 13 | 60 | `places-washington.json` |
+| Franklin | 10 | 32 | `places-franklin.json` |
+| Grand Isle | 4 | 20 | `places-grand-isle.json` |
+| Lamoille | 6 | 47 | `places-lamoille.json` |
+| Orleans | 13 | 42 | `places-orleans.json` |
+| Essex | 4 | 16 | `places-essex.json` |
+| Caledonia | 12 | 45 | `places-caledonia.json` |
+| **All** | **78** | **356** | |
 
-Counted without libraries, six counties are past the site's 25 places to visit. Grand Isle is at 21 and Essex at 14.
+Orleans shows 42 because the Jay Peak water park is already on the Vermont page (43 with it). Grand Isle and Essex stay under 25: their towns' own pages gave nothing more worth a card.
 
-Also here:
-- `held.json`: 336 looked at and left out, or not opened yet, with the reason.
-- `calendars.json`: 169 event calendar entries (address, type, readable or not), for the events job. Some hosts may appear twice.
-- `library-passes.json`: pass lists of 34 libraries. Null words mean the page names a pass but not its terms.
-- `state-park-corrections.json`: 12 fixes from a second look at the 24 state park pages. **Not applied yet.**
-- `notes.md`: each batch's doubts, weak picks and refusals. "Read" the F1 and M1 sections of batch GB: they correct the Saint Albans Museum and Smugglers' Notch Resort cards.
+Other files: `held.json` (328 left out, with reasons), `calendars.json` (169 event calendars, for the events job), `library-passes.json` (37 libraries' museum passes), `evidence.json` and `evidence-by-hand.json` (exact page words), `notes.md` (doubts and refusals by batch), `restroom-hold.txt` (one edit for step 4).
 
-## What's next, in order
+## Steps on the PC
 
-1. Apply `state-park-corrections.json` (two Molly's Falls rows edit the same fact list, so replace exact text), then the Saint Albans Museum and Smugglers' Notch facts in `notes.md`, batch GB.
-2. Second reading of every record against its page. State park cards are the only ones already looked at twice, once step 1 is done.
-3. Pins, from the shared Vermont map data (official addresses from the National Address Database, OpenStreetMap, Overture places). About 250 of the first 387 records have a street number, about 34 print a point on their own page, and about 103 give only a road, park or landmark. The last group is mostly approximate (`"pa": 1`).
-4. Drop overlaps: the FunZone 2.0 card and the Smugglers' Notch Resort card; Newport's path and Beebe Spur; anything else that shares a door.
-5. Build on a copy of the `vt/` folder, `node tools/check.js`, then rewrite this file with the order and commands for the PC. The PC's steps start with `node tools/agenda-backup.js`, and `AGENDA.md` is only appended to or changed by exact text.
-6. If there is room: gaps in Essex, Grand Isle and Franklin, a town playground for the small towns that have none, then a few food picks.
+Run from `Project Free Afternoons`, on a working branch that already has `research/vermont-site-dec-31` merged with current `main`. Bring this folder over with `git fetch origin research/vermont-north-dec-31` and `git checkout origin/research/vermont-north-dec-31 -- tools/research-vermont-north-2026-12-31`.
 
-Kids' sports, classes and clubs are a separate job (`research/vermont-sports-dec-31`), and so are the six southern counties.
+1. `node tools/agenda-backup.js`. Only append to `AGENDA.md` or replace exact text in it.
+2. Add the places, one county at a time (the tool stops on a name that is already there):
+   ```
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-chittenden.json
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-washington.json
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-franklin.json
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-grand-isle.json
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-lamoille.json
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-orleans.json
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-essex.json
+   node tools/add-places.js vt/places.js tools/research-vermont-north-2026-12-31/places-caledonia.json
+   ```
+   `vt/places.js` goes from 5 to 439. Add the southern places after these, never in between: place IDs go by position.
+3. `node tools/build-drive.js vt` (drive times and nearby minutes; needs the internet, about one request a second).
+4. Make the edit in `restroom-hold.txt`, then `node tools/restroom-rule.js --write`. It adds the restroom tag to one place, the Old Red Mill.
+5. `node tools/season-check.js --list`. Five Vermont lines are right as they are (Catamount, Shelburne Museum, Capital City Farmers Market, Hazen's Notch, FunZone 2.0): accept them.
+6. `node tools/why-go.js --accept` as the tool describes, after a look at the bullets.
+7. `node tools/check.js`. Commit only on All clear. Vermont stays hidden until Ryan says to show it.
+8. Trip lists: the Vermont names go in with the Vermont database setup, on Ryan's yes.
 
-## Confirmed at the source
+## Test result
 
-- Every Vermont public library lends state park and state historic site passes: one car, up to eight people, free (Department of Libraries). The flag is `libpass`.
-- State park day entry: ages 14 and up $5, ages 4 to 13 $2, 3 and under free (Vermont State Parks).
+On a copy of the Vermont site branch with all 434 added, `node tools/check.js` ended "All clear. Preview, then publish." Steps 2, 4 and 7 were run there. Steps 3 and 6 were not, and nobody has looked at the cards in a browser. The check warned that no Vermont place has a food pick nearby yet: that is the food job (`research/vermont-food-dec-31`). No search test was changed.
 
-## Calls to know about
+## Pins
 
-- Rock of Ages in Graniteville ended public access in January 2025, and Morse Farm's ski trails have closed for good. Neither is listed that way.
-- Arvin A. Brown Library in Richford closed for renovation in July with no reopening notice found, so it is held.
-- Willoughby State Forest's card should keep to the family trails and the main beach.
-- Many season months are estimates, and many `_ev` quotes are the page reader's paraphrase, so the second reading matters.
-- Never link `flemingmuseum.org` or `hardwicktownhouse.com`: both are now unrelated gambling pages.
+407 exact, 27 approximate (`"pa": 1`), none missing. Each card's `_pin_src` says where its pin came from: the National Address Database, OpenStreetMap or Overture Maps (December 16, 2026 release), or the point printed on the trail's own page. The approximate ones worth a look first: Fox Field (Gilman), Swanton and Cambridge Junction rail trail lots, Ticklenaked Pond beach, Chester Arthur site. Credit for the three map sources belongs wherever the other sites give theirs.
 
-## Sites that refused
+## Calls made, worth knowing
 
-`colchestervt.gov` and `montpelier-vt.org` (access denied), `birdsofvermont.org`, `ejrp.org` and `essexjunction.org` (human check). That leaves Montpelier's pool, playgrounds and rink, most Colchester parks, and Essex Junction's Maple Street Park and Pool unread. `vtstateparks.com` and the state library directory fail in the plain reader but open in a browser. Others are in `notes.md`.
+- **Lake Willoughby:** the card covers Mount Pisgah and Mount Hor only. The south shore loop is left out because it ends at a cove known for nude bathing.
+- **Newport path and Beebe Spur:** one trail, two cards, and each names the other.
+- **Left out:** Bayside Park in Colchester (the town's site refuses our readers, so it could not be read twice; facts are in `held.json`), Shelburne Town Beach (residents and their guests), White's Beach in South Hero (permit by lottery for visitors), Prospect Rock in Johnson (no official parking, falcon closures), Guildhall library (summer hours only, from a town report).
+- **Yates Family Orchard** uses a Hinesburg address, but its pin is just over the line in Monkton, Addison County. It is not in the southern files.
+- **Waterville library:** winter hours are not posted, so the card says to email the library.
+- **Thin cards kept:** Sheldon school playground and forest, Kiwanis Pool, MAC Center for the Arts, Spruce Peak Performing Arts Center, York Branch library.
+- **Never link** flemingmuseum.org or hardwicktownhouse.com. Both old addresses now lead to gambling pages. The Fleming Museum card links uvm.edu.
+
+## Dates that go stale
+
+- January 8: Sam Mazza's reopens. January 12 and 26: Warren library's Tuesdays. January 16: Fairbanks Museum's new exhibits (closed for some weeks before). January 24: Barre Opera House show. January 29: Spruce Peak sing-along. February 27: the last theme skate at the BOR Ice Arena in Barre.
+- March 31: Jay Peak's posted schedule ends. April 3: Smugglers' Notch closes for the season.
+- May: Burlington's North Beach fee (two city pages disagree), Red Rocks parking, Hyde Log Cabin and Stowe schoolhouse hours, Stowe gondola and toll road prices, ArborTrek prices.
+
+## Sites that refused or failed
+
+- Refused, left alone: colchestervt.gov, montpelier-vt.org, birdsofvermont.org, ejrp.org and essexjunction.org (a "prove you're human" check), cambridge.vermont.gov, walden.mimas.opalsinfo.net, grotonlibrary.kohavt.org, and inner pages of skilyndon.com, miltonlibraryvt.org and essexfreelibrary.org.
+- Would not load: allenholm.com, enosburgoperahouse.org, champlainlanes.com, wolcottvtpubliclibrary.com, noyeshousemuseum.org, wayneslanesvt.com, mrvrd.org, cabotrecsports.com, riverberryfarm.com, morristownvt.org, vtfishandwildlife.com.
+- **Biggest hole:** Essex Junction's Maple Street Park and Pool, Cascade Park, Stevens Park and the Essex skatepark, because the city's sites refuse our readers. Worth trying from the PC.
+- vtstateparks.com and smuggs.com only open in a browser; those cards were read there.
+
+## Later, if wanted
+
+Lyndon State Forest (facts in `held.json`, ready to write up), Montgomery's covered bridges, Northfield's pool and parks (one call to the town), Wolcott's rink, St. Johnsbury's skatepark. Kids' sports and classes are on `research/vermont-sports-dec-31`.

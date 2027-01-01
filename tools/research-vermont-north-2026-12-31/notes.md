@@ -190,6 +190,13 @@ About 65 fetches and all 18 searches used. The shared hourly fetch limit stopped
 - LA-passes.json: 14 libraries. Words starting "[para]" are paraphrase, not exact. ECHO is $7 a person at most libraries but $4 at Brownell; Rokeby extras and VINS differ by library.
 - Parking: only Richmond, Winooski and Milton state it. The other cards carry the street address alone, as the brief allows.
 - Not read for lack of fetches: pass pages at Varnum, Worthen, Alburgh, Stowe; storytime pages at Westford, Charlotte, Carpenter-Carse, Huntington; Lanpher snowshoe page; Brownell children's page.
+## Second reader, Jan 1 2027
+- Alburgh: the first reader used the old 2017 site. The current one is alburghlibrary.com; address is 128 South Main Street, not 16. Re-pin.
+- Waterville: only August hours exist on the site, so h is now null; needs an email to librarian@watervillelib.org.
+- State pass page opened: every public library circulates state park and historic site passes, one car with up to eight people.
+- LA-passes.json: no "[para]" lines left; Worthen Library added. Pierson, Morristown, and Williston's ECHO and Shelburne Museum entries: the page itself does not say what the pass gives.
+- Did not answer at first (ROBOTS_UNREACHABLE), then read on a later try: carpentercarse.org, varnumlibrary.org. State library directory page failed (client_error).
+- Williston has an expansion project, Jericho Town Library has structural repairs planned, Johnson's moved building is near completion: recheck in spring.
 
 
 ## Batch LB
@@ -209,6 +216,14 @@ About 65 fetches and all 18 searches used. The shared hourly fetch limit stopped
 - Aldrich's children's page is undated and mentions 2020, so confirm the club names (Lego, chess, kid yoga, STEAM) against its events page before leaning on them.
 - Weakest cards: York Branch, Sheldon, Cabot, Moretown, Woodbury (hours are solid, little said about children).
 
+### Second reading, January 1, 2027
+- All 22 re-read on the library's own page; every set of hours held. 21 stay, 1 (York Branch, East Barre) moved to held.
+- State directory (libraries.vermont.gov) answered client_error twice today. Addresses were checked on each library's own page except Brown (Northfield) and Montgomery, whose pages don't print one; Swanton's is in its map link only.
+- Joslin's catalog (joslinmemorial-aspen.bywatersolutions.com) refuses readers by robots: left alone, so its pass terms stay null.
+- Passes still null because the page names them without terms: Granite Museum at Kellogg-Hubbard, all of Joslin's, all of St. Albans', three at Bakersfield. Fairfax and Cabot passes added.
+- Hard'ack pool pass: Fairfax lends it too (up to 4). Limits differ by library.
+- Refresh in spring: Warren's Takeover Tuesdays dates, Moretown's winter dances.
+
 
 ## Batch LC
 
@@ -225,6 +240,15 @@ About 65 fetches and all 18 searches used. The shared hourly fetch limit stopped
 - Guildhall: hours from the 2025 town report (summer only, months not named).
 - Greensboro prints winter hours only.
 - Lead for another batch: a "Children's Museum of the NEK" is thanked on Cobleigh's kids page; Old Stone House Museum grounds (Brownington) are open year-round for self-guided walks, per Rand's pass page.
+
+Second reading (Jan 1 2027):
+- Athenaeum: open Wednesdays until 7 from January 2027; storytimes three days a week; closed January 18.
+- Old posts taken off cards: Lunenburg story hour (August 2023), Walden storytime (August 2024), Barton story time hours (2022).
+- Guildhall moved to held: summer hours only, nothing for kids on any page; its own site asks for a sign-in.
+- Not opened: state library directory (error at the site, three tries), craftsburypubliclibrary.org/calendars (robots file unreachable, three tries). So the Concord and Island Pond street numbers, and the Albany and Davies conflicts, still rest on the first reading.
+- Old copies were served for the home pages of Craftsbury, Dailey (www), Greensboro and Simpson; hours were confirmed on other pages of the same sites.
+- Parking: no page names a lot except Haskell and Greensboro (its lot is mentioned only for Wi-Fi), so the other cards carry the fixed line from RULES.md. Batches LA and LB do not.
+- State Parks and State Historic Sites passes are collected by the state at the end of each season, so they are a warm-weather loan.
 
 
 ## Batch M1
