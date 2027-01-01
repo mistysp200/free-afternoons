@@ -26,6 +26,14 @@ For other batches
 - Old Mill Park in Jericho is a Winooski Valley Park District park (wvpd.org/old-mill-park), for C2.
 - Winooski has only its pool here. A playground card there still needs an official page (Landry Park).
 
+Second reader, Jan 1 2027
+- Burlington Farmers' Market is at 345 Pine Street (summer) and Burlington Beer Co., 180 Flynn Avenue (winter). Its old About page still says City Hall Park and the Davis Center: do not use it.
+- Woodside's lot is on Woodside Drive; Colchester Pond's lot is at the end of Depot Road; Winooski Gorge has a lot by the bridge on Lime Kiln Road.
+- Ethan Allen's house is dated 1785 on the museum's own pages, not 1787.
+- Bayside Park not read: colchestervt.gov refuses. Nothing newer than the first reader's stored copy of Dec 11 2026.
+- Cairns Arena: skate times and prices are in an image and a booking calendar, not readable.
+- Moved to held: The Overlook at Underwood Park.
+
 
 ## Batch C2
 
@@ -56,6 +64,14 @@ For other batches
 - Hazen's Notch page mixes 2025-26 and 2026-27 winter dates; the 2026-27 set was used.
 - Saint Albans Museum: weekly hours are from its 2024 season notice; reconfirm before May.
 - Most small Franklin County towns and Alburgh/North Hero have no card yet: see held list.
+
+### Second read, January 1 2027
+- Cleared: Highgate Arena season is October 11, 2026 to March 7, 2027, Saturdays and Sundays. Saint Albans Museum hours and free entry are current. Enosburgh museum is free at 55 Railroad Street. Shrine beach allows swimming. Snow Farm concerts are free.
+- Still open: public skate times and fee at Collins Perley, skate fee and hours at Highgate, pool day rate, this winter's ski hill at Hard'ack, non-resident rule at Georgia Beach (page silent). Phones are on the cards.
+- St. Albans Bay Park street number (579 Lake Road) comes from the Highgate recreation facility list.
+- New cards rest partly on the state maple association's listings, which the farms fill in themselves (Benoit, Branon).
+- No answer from the site again: allenholm.com (server error), enosburgoperahouse.org, riverberryfarm.com (robots file unreachable).
+- Ready to add if wanted (facts in the held list): Swanton depot museum, Montgomery covered bridges.
 
 
 ## Batch GB
@@ -229,6 +245,17 @@ Refuge batch: Eagle Point (Newport/Derby) and Moose Bog (Wenlock WMA, Ferdinand)
 Weakest: Lake Eligo beach, Greensboro Historical Society, Crystal Lake Falls museum, Fletcher Park rink.
 Best next lookups: Moose Bog, Concord parks page, Craftsbury town beach location, MAC Center, Northern Star cruises, City Cinema, Glover's Shadow Lake beach.
 
+### Second reader, Jan 1 2027
+- SAME TRAIL: O1's "Newport Recreation Path and Boardwalk" and PK's "Beebe Spur Rail Trail". Trail Finder treats them as one 6.1-mile route (downtown Newport to the border); the Beebe Spur is its northern 4 miles, from North Country Hospital. Keep one card, or keep both only as two halves that name each other. PK not edited.
+- Willoughby card now covers only Mount Pisgah and Mount Hor; every south shore and beach mention is gone. PK has its own South Shore and South Beach card: the owner's call. The card's _coords falls partway up the lake, so pin the CCC Road lot.
+- Moose Bog is already in PK; the Canaan and Island Pond historical museums are already in GB. Not added again.
+- Added: MAC Center for the Arts (Newport), Fox Field Accessible Trail (Gilman), Guildhall Common and Guild Hall. Guildhall rests on the 2024 town plan alone: confirm this winter's concerts.
+- Moved to held: Lake Eligo beach, Greensboro Historical Society (full records kept inside the held file).
+- Essex gaps left: Concord (Miles Pond beach being rebuilt, Folsom Common has no street), Maidstone, Norton, Averill, Lake Wallace (no public beach found), no farmers' market page.
+- Barton museum site: two stored copies give different phones (522-6010 used, 525-3084 on /home).
+- Not readable: Trail Finder's Mount Hor page (address gave a general list), a guessed Barton museum hours page (client error). No host refused. The hourly fetch limit was hit twice.
+- Six searches used for the check; about 23 fetches on the gaps.
+
 
 ## Batch PK
 
@@ -271,3 +298,10 @@ For other batches:
 - barretown.org MyRec and Barre City share barrevt.myrec.com.
 - VLT PYO list names northern farms outside this county: Adam's Berry Farm (Charlotte), Berry Creek Farm (Westfield), Chandler Pond Farm (Wheelock).
 - Hope Cemetery: the street name is general knowledge, not from a page read; confirm the gate for the pin.
+
+## Second read, January 1, 2027
+- All 41 records opened at their pages; 5 added (Green Mountain Club, Plainfield, Moretown, Curtis Pond, Irish Hill). Old doubts settled: Mad River Glen bans snowboards; Hope Cemetery is on Maple Avenue (city plan); Cabot Smith Farm is 412 Smith Road (farm page).
+- Still from the open map leads only: State House 115 State St, Wait House 4061 Main St, Ole's 2355 Airport Rd, Plainfield's Recreation Field Road.
+- Waitsfield market: the page copy read shows 2026 dates only; the 2027 dates in the first read could not be found.
+- Time-limited words: BOR theme skates (to February 27, 2027), Barre Opera House (January 24, 2027), Skatium opening (December 31, 2026), Mad River Glen holiday dates.
+- Fetch failures: mrvrd.org and cabotrecsports.com (robots.txt could not be read). Northfield park map PDF is a picture with no text.
