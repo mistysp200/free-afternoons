@@ -1,5 +1,17 @@
 # held
 
+## central
+
+# Central held (Washington and Orange counties)
+- thetfordrec.com | Thetford | robots.txt could not be read on Jan 1; the town points to it for sign-up | would settle Thetford Recreation's 2027 sports list and prices
+- Barre Youth Sports Association | Barre | https://barrecity.org/barre-youth-sports-association.html | copy read is the 2024 lacrosse season
+- Cabot Recreation Committee | Cabot | https://cabotvt.us/cabot-recreation-committee/ | runs K-6 team sports for Cabot and Walden, no sports, dates or prices named | its own website or a season post would make a card
+- Strafford Recreation Board | Strafford | https://straffordvt.org/recreation-board | lends gear from the Red Barn; baseball and soccer named as athletic programs, no sign-up page
+- Mad River Riders Rippers and Devos | Waitsfield | https://www.madriverriders.org/youth-cycling-programs.html | newest dates are summer 2024 | a 2026 or 2027 page
+- Montpelier Marlins Swim Team | Montpelier | https://montpeliermarlins.swimtopia.com/ | ages 5-18, no year, dates or price on the copy read | season page for 2026 or 2027
+- Acorn Youth Arts | Corinth | http://www.acornyoutharts.org/ | newest show undated, looks like 2024 | a current program
+- Villari's Martial Arts of Barre | Barre | https://villarisvt.com/ | franchise-style studio, kids' schedule at /schedules/ still to read
+
 ## nek
 
 # NEK held (Orleans, Essex, Caledonia)

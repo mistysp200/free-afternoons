@@ -1,5 +1,103 @@
 [
  {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched bath",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Manchester Parks and Recreation (youth programs)",
+  "t": "Manchester",
+  "ty": "rec",
+  "rec": 1,
+  "xc": "sport",
+  "ct": "Camp $250 to $300 a week; swim lessons $40 to $65 a session",
+  "hs": "Summer day camp from late June to mid-August, and swim lessons starting Saturday, June 19. Camp sign-up opened January 1 for Manchester families and January 8 for everyone else. Swim lesson sign-up opens May 1 for residents and May 8 for others.",
+  "m": "6-8",
+  "s": "out",
+  "pk": "Dana L. Thompson Memorial Park, 340 Recreation Park Road, Manchester Center. We've checked but nowhere official lists this information.",
+  "ed": "Summer at the Rec Park: a weekly day camp in two age groups, and Red Cross swim lessons in the outdoor pool from parent-and-child up through Level 4.",
+  "tip": "Camp holds 50 kids a week, so sign up in January if your weeks can't move. Spring and fall leagues here are run by separate volunteer clubs.",
+  "wt": "Camp is capped at 50 kids: sign up in January.",
+  "wg": [
+   "Swim lessons on weekday evenings or Saturday mornings",
+   "Camp is at the park with the pool, playgrounds and fields",
+   "Parent-and-child swim class for the smallest"
+  ],
+  "ag": "toddlers with a parent through camp age",
+  "xt": [
+   [
+    "2027-05-01",
+    "hs",
+    " Camp sign-up opened January 1 for Manchester families and January 8 for everyone else.",
+    " Camp sign-up opened in January."
+   ],
+   [
+    "2027-06-19",
+    "hs",
+    " Swim lesson sign-up opens May 1 for residents and May 8 for others.",
+    ""
+   ]
+  ],
+  "_su": [
+   {
+    "what": "Summer camp sign-up, residents",
+    "opens": "2027-01-01",
+    "u": "https://manchester-vt.gov/summer-programs",
+    "q": "Opens January 1st for Manchester residents"
+   },
+   {
+    "what": "Summer camp sign-up, non-residents",
+    "opens": "2027-01-08",
+    "u": "https://manchester-vt.gov/summer-programs",
+    "q": "January 8th for non-residents"
+   },
+   {
+    "what": "Swim lesson sign-up, residents",
+    "opens": "2027-05-01",
+    "u": "https://manchester-vt.gov/summer-programs",
+    "q": "Opens May 1 for residents and May 8 for non-residents"
+   }
+  ],
+  "web": "manchester-vt.gov/summer-programs",
+  "src": [
+   "https://manchester-vt.gov/summer-programs",
+   "https://manchester-vt.gov/park-rec",
+   "https://manchestertritons.swimtopia.com/"
+  ],
+  "_address": "340 Recreation Park Road, Manchester Center, VT 05255",
+  "_pin": "Dana L. Thompson Memorial Park pool",
+  "_county": "Bennington",
+  "_host": "Dana L. Thompson Memorial Park",
+  "_hostTown": "Manchester",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://manchester-vt.gov/summer-programs",
+    "Swim lessons follow American Red Cross guidelines."
+   ],
+   "hs": [
+    "https://manchester-vt.gov/summer-programs",
+    "Summer camp will begin on Monday June 22nd and run through Friday August 14th."
+   ],
+   "ct": [
+    "https://manchester-vt.gov/summer-programs",
+    "Weekly rates are $250-$300, based on residency and subject to change."
+   ],
+   "ag": [
+    "https://manchester-vt.gov/summer-programs",
+    "both age groups"
+   ]
+  },
+  "_note": "The 2027 page says camp starts Monday June 22, which is a 2026 weekday (June 22, 2027 is a Tuesday), so no camp dates given and no cm row. Saturday June 19 does match 2027."
+ },
+ {
   "n": "Cedar Circle Farm homeschool classes and camps",
   "t": "Thetford",
   "ll": null,
@@ -105,6 +203,88 @@
   },
   "checked": "2026-12-31",
   "_county": "Orange"
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "f": "sched",
+  "xc": "sport",
+  "checked": "2027-01-01",
+  "_county": "Chittenden",
+  "_su": [
+   {
+    "what": "K-2 basketball sign-up",
+    "closes": "2027-01-05",
+    "u": "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30452",
+    "q": "Registration Deadline- Tuesday, January 5."
+   }
+  ],
+  "_note": "After Jan 5, K-2 basketball sign-ups are in person at the office if there is room. Not put in visitor text because it lapses Jan 9. Lacrosse goes to grade 8. Track season months not stated.",
+  "n": "Williston Recreation & Parks (youth programs)",
+  "t": "Williston",
+  "ty": "rec",
+  "rec": 1,
+  "ct": "$58 for the K-2 winter basketball season and $78 for grades 3-6, with $10 off for residents who sign up early",
+  "hs": "Year-round. Rec soccer in September and October, basketball from December to mid-February, lacrosse April through June, and track and field for ages 6-14. Saturday basketball for K-2 runs January 9 to February 13.",
+  "m": "all",
+  "s": "both",
+  "pk": "Williston Central School, 195 Central School Drive, for K-2 basketball; grades 3-4 practice at Allen Brook School. The rec office is in the Town Annex at 7878 Williston Road. We've checked but nowhere official lists this information.",
+  "ed": "Town seasons of soccer, basketball, lacrosse and track, starting with parent-and-child sessions at ages 4-5 and building to grade-school teams that play nearby towns. Learn to ski and ride, knitting and summer day camps round out the year.",
+  "tip": "Spring lacrosse sign-up opens in February, and fall soccer opens around August 1. Summer camp sign-up runs from January on. Residents can apply for financial assistance.",
+  "wt": "Lacrosse sign-up opens in February, soccer around August 1.",
+  "wg": [
+   "Parent-and-child basketball and lacrosse at ages 4-5",
+   "Same $58 or $78 basketball price for non-residents",
+   "Financial assistance for Williston families"
+  ],
+  "ag": "ages 4-14",
+  "xt": [
+   [
+    "2027-02-14",
+    "hs",
+    " Saturday basketball for K-2 runs January 9 to February 13.",
+    ""
+   ]
+  ],
+  "web": "willistonvt.myrec.com/info/activities/default.aspx?type=activities",
+  "src": [
+   "https://willistonvt.myrec.com/info/activities/default.aspx?type=activities",
+   "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30452",
+   "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30239",
+   "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30232",
+   "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30230",
+   "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30310",
+   "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30213"
+  ],
+  "_address": "195 Central School Drive, Williston, VT 05495",
+  "_pin": "Williston Central School gym",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://willistonvt.myrec.com/info/activities/default.aspx?type=activities",
+    "Williston Rec. Soccer; Williston Rec. Basketball; Williston Rec. Lacrosse; Williston Rec. Track & Field"
+   ],
+   "hs": [
+    "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30452",
+    "Saturdays, 01/09/2027 to 02/13/2027, at Williston Central School"
+   ],
+   "ct": [
+    "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30452",
+    "$58.00 Res, $58.00 Non-Res"
+   ],
+   "ag": [
+    "https://willistonvt.myrec.com/info/activities/program_details.aspx?ProgramID=30310",
+    "Coed program for Ages 6-14"
+   ]
+  }
  },
  {
   "n": "Montshire Museum of Science homeschool courses",
@@ -548,6 +728,99 @@
   ]
  },
  {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "f": "sched",
+  "xc": "sport",
+  "checked": "2027-01-01",
+  "_county": "Chittenden",
+  "_su": [
+   {
+    "what": "Winter rec soccer sign-up",
+    "closes": "2027-01-24",
+    "u": "https://nordicsoccer.ottosport.ai/",
+    "q": "$129 early bird (through January 3), $149 regular (January 4 to 17), $169 final call (January 18 to 24)"
+   }
+  ],
+  "_note": "Club also has costly tryout teams ($1,780 up); card is for the rec league only.",
+  "n": "Nordic Soccer Club MLS GO rec league",
+  "t": "Essex Junction",
+  "ty": "game",
+  "ct": "$129 through January 3, $149 from January 4 to 17, $169 from January 18 to 24",
+  "hs": "Winter season indoors, February 6 to March 27, 2027. Sign-up closes January 24.",
+  "m": "2-3",
+  "s": "in",
+  "pk": "Nordic Soccer Indoor Center at the Champlain Valley Exposition, 105 Pearl Street. We've checked but nowhere official lists this information.",
+  "ed": "Indoor rec soccer for boys and girls from U6 to U12, run by a club better known for its travel teams.",
+  "tip": "The price goes up $20 on January 18.",
+  "wt": "The price goes up $20 on January 18.",
+  "wg": [
+   "Soccer in the middle of winter",
+   "Rec teams, separate from the club's tryout teams",
+   "An eight-week season"
+  ],
+  "ag": "U6 to U12",
+  "xt": [
+   [
+    "2027-01-18",
+    "ct",
+    "$129 through January 3, $149 from January 4 to 17, $169 from January 18 to 24",
+    "$169 for the winter season"
+   ],
+   [
+    "2027-01-25",
+    "hs",
+    " Sign-up closes January 24.",
+    ""
+   ],
+   [
+    "2027-01-18",
+    "tip",
+    "The price goes up $20 on January 18.",
+    "Sign-up for the winter season closes January 24."
+   ],
+   [
+    "2027-01-18",
+    "wt",
+    "The price goes up $20 on January 18.",
+    "Winter sign-up closes January 24."
+   ]
+  ],
+  "web": "nordicsoccer.ottosport.ai",
+  "src": [
+   "https://nordicsoccer.ottosport.ai/"
+  ],
+  "_address": "105 Pearl Street, Essex Junction, VT 05452",
+  "_pin": "Nordic indoor center at Champlain Valley Exposition",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://nordicsoccer.ottosport.ai/",
+    "Nordic MLS GO Rec League (U6 to U12)"
+   ],
+   "hs": [
+    "https://nordicsoccer.ottosport.ai/",
+    "February 6 to March 27, 2027"
+   ],
+   "ct": [
+    "https://nordicsoccer.ottosport.ai/",
+    "$129 early bird (through January 3), $149 regular (January 4 to 17), $169 final call (January 18 to 24)"
+   ],
+   "ag": [
+    "https://nordicsoccer.ottosport.ai/",
+    "boys and girls, U6 to U12"
+   ]
+  }
+ },
+ {
   "n": "Fairbanks Museum homeschool classes and vacation camps",
   "t": "St. Johnsbury",
   "ll": null,
@@ -912,5 +1185,92 @@
   "h": null,
   "checked": "2026-12-31",
   "_county": "Windsor"
+ },
+ {
+  "n": "Greater Burlington YMCA (youth programs)",
+  "t": "Burlington",
+  "ty": "lesson",
+  "tp": [
+   "pe",
+   "perf"
+  ],
+  "cs": [
+   "phys",
+   "fine"
+  ],
+  "kc": null,
+  "ct": "$98 for members, $160 for others, for a winter session of Saturday classes. Swim lesson prices vary. Financial aid available.",
+  "hs": "Tumbling and dance classes meet Saturday mornings in sessions through the year, and swim lessons run in six- to eight-week sessions. Sign-up for the early spring session (March 1 to April 18) opens at noon February 7 for members and February 14 for everyone else.",
+  "m": "all",
+  "s": "in",
+  "f": "sched bath",
+  "pk": "298 College Street, at the Pomerleau Family Y. We've checked but nowhere official lists this information.",
+  "ed": "Babies from 6 months start in the pool with a parent, and kids go on to lessons by age up to 16. Saturday mornings bring tumbling, ballet, tap, jazz and hip hop for toddlers through age 7.",
+  "tip": "Members sign up a week before everyone else, so popular Saturday classes can go early. Ask about financial assistance when you join.",
+  "wt": "Members get a one-week head start on sign-up.",
+  "wg": [
+   "Swim lessons from 6 months to 16 years",
+   "Tumbling and dance for ages 2 to 7 on one morning",
+   "Vacation and summer camps too"
+  ],
+  "ag": "ages 6 months-16",
+  "xc": "club",
+  "web": "gbymca.org",
+  "src": [
+   "http://www.gbymca.org/",
+   "https://www.gbymca.org/programs/aquatics/swim-lessons/",
+   "https://www.gbymca.org/programs/youth-and-adult-classes/youth-movement/"
+  ],
+  "xt": [
+   [
+    "2027-02-15",
+    "hs",
+    " Sign-up for the early spring session (March 1 to April 18) opens at noon February 7 for members and February 14 for everyone else.",
+    ""
+   ]
+  ],
+  "_su": [
+   {
+    "what": "Early spring tumbling and dance, members",
+    "opens": "2027-02-07",
+    "u": "https://www.gbymca.org/programs/youth-and-adult-classes/youth-movement/",
+    "q": "Early Spring Session: Mar 1 - Apr 18. Member registration opens at noon on Feb 7"
+   },
+   {
+    "what": "Early spring tumbling and dance, non-members",
+    "opens": "2027-02-14",
+    "u": "https://www.gbymca.org/programs/youth-and-adult-classes/youth-movement/",
+    "q": "non-member registration opens at noon on Feb 14"
+   }
+  ],
+  "_address": "298 College Street, Burlington, VT 05401",
+  "_pin": "Greater Burlington YMCA",
+  "_host": "Greater Burlington YMCA",
+  "_hostTown": "Burlington",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://www.gbymca.org/programs/aquatics/swim-lessons/",
+    "Caregiver + Child: Ages 6 to 36 months; Preschool: Ages 3 to 5 years; Youth: Ages 6 to 16 years"
+   ],
+   "hs": [
+    "https://www.gbymca.org/programs/youth-and-adult-classes/youth-movement/",
+    "Early Spring Session: Mar 1 - Apr 18 ... Member registration opens at noon on Feb 7, non-member registration Feb 14"
+   ],
+   "ct": [
+    "https://www.gbymca.org/programs/youth-and-adult-classes/youth-movement/",
+    "$98 members, $160 non-members"
+   ],
+   "ag": [
+    "https://www.gbymca.org/programs/aquatics/swim-lessons/",
+    "Ages 6 to 36 months ... Ages 6 to 16 years"
+   ]
+  },
+  "_note": "The dates carry no year; class Saturdays starting January 9 match 2027.",
+  "ll": null,
+  "ac": null,
+  "h": null,
+  "checked": "2027-01-01",
+  "_county": "Chittenden"
  }
 ]

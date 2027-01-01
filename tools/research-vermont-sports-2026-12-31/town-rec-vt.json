@@ -1,4 +1,41 @@
 {
+ "Burlington": {
+  "by": "Burlington Parks, Recreation & Waterfront",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "track and field",
+   "tennis"
+  ],
+  "url": "https://secure.rec1.com/VT/burlington-vt/catalog",
+  "listing": "Burlington Parks, Recreation & Waterfront (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Cabot": {
+  "by": "the Cabot Recreation Committee",
+  "kind": "own",
+  "serves": [
+   "Walden"
+  ],
+  "sports": [],
+  "url": "https://cabotvt.us/cabot-recreation-committee/",
+  "checked": "2027-01-01"
+ },
+ "Charlotte": {
+  "by": "Charlotte Recreation",
+  "kind": "own",
+  "sports": [
+   "basketball",
+   "soccer",
+   "skiing"
+  ],
+  "url": "https://charlottevt.myrec.com/info/activities/default.aspx?type=activities",
+  "listing": "Charlotte Recreation (youth programs)",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
  "Eden": {
   "by": "the Eden Youth Sports Committee",
   "kind": "own",
@@ -8,6 +45,31 @@
   ],
   "url": "https://www.edenvt.org/boards_commissions/237-2/eden-youth-sports-committee/announcements-eysc",
   "checked": "2026-12-31"
+ },
+ "Essex Junction": {
+  "by": "Essex Junction Recreation & Parks",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://rec.us/essexjunction",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Essex": {
+  "by": "Essex Parks and Recreation",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "skiing",
+   "swimming",
+   "martial arts"
+  ],
+  "url": "https://essex.org/161/Programs",
+  "listing": "Essex Parks and Recreation (youth programs)",
+  "serves": [],
+  "checked": "2027-01-01"
  },
  "Fairfax": {
   "by": "Fairfax Parks & Recreation",
@@ -55,6 +117,28 @@
   "url": "https://highgatevt.myrec.com/info/activities/default.aspx",
   "checked": "2026-12-31"
  },
+ "Hinesburg": {
+  "by": "the Hinesburg Recreation Department",
+  "kind": "own",
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://hinesburgvt.myrec.com/info/activities/default.aspx?type=activities",
+  "listing": "Hinesburg Recreation Department (youth programs)",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Huntington": {
+  "by": "the Huntington Recreation Committee",
+  "kind": "own",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.huntingtonvt.org/?p=261",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
  "Johnson": {
   "by": "the Johnson Recreation Committee",
   "kind": "own",
@@ -69,6 +153,17 @@
   "url": "https://johnsonrecreationvt.sportngin.com/",
   "checked": "2026-12-31"
  },
+ "Northfield": {
+  "by": "Paine Mountain Little League",
+  "kind": "league",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/view/painemtnll/programs/registration",
+  "listing": "Paine Mountain Little League",
+  "checked": "2027-01-01"
+ },
  "Proctor": {
   "by": "Proctor Youth League",
   "kind": "league",
@@ -80,6 +175,27 @@
   "url": "https://proctorvermont.com/recreation/",
   "listing": "Proctor Youth League",
   "checked": "2026-12-31"
+ },
+ "Randolph": {
+  "by": "Randolph Recreation Department",
+  "kind": "own",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://randolphvt.myrec.com/info/activities/default.aspx",
+  "listing": "Randolph Recreation Department (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Roxbury": {
+  "by": "Paine Mountain Little League",
+  "kind": "league",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/view/painemtnll/programs/registration",
+  "listing": "Paine Mountain Little League",
+  "checked": "2027-01-01"
  },
  "Rutland Town": {
   "by": "Rutland Town Recreation Department",
@@ -95,6 +211,20 @@
   "url": "https://www.rutlandtown.com/recreation",
   "listing": "Rutland Town Recreation Department (youth programs)",
   "checked": "2026-12-31"
+ },
+ "Shelburne": {
+  "by": "Shelburne Parks & Recreation",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "basketball",
+   "lacrosse",
+   "skiing"
+  ],
+  "url": "https://vtshelburneweb.myvscloud.com/webtrac/web/splash.html",
+  "listing": "Shelburne Parks & Recreation (youth programs)",
+  "serves": [],
+  "checked": "2027-01-01"
  },
  "South Hero": {
   "by": "the South Hero Recreation Commission",
@@ -119,6 +249,17 @@
   "url": "https://stalbansvt.myrec.com/info/activities/default.aspx?type=activities",
   "checked": "2026-12-31"
  },
+ "St. George": {
+  "by": "the Buccaneers for football, with neighboring Williston and Hinesburg rec for other sports",
+  "kind": "regional",
+  "sports": [
+   "football"
+  ],
+  "url": "https://www.buccaneersfootballvt.org/",
+  "listing": "Buccaneers Youth Football",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
  "Stowe": {
   "by": "Stowe Parks & Recreation",
   "kind": "own",
@@ -136,6 +277,48 @@
   "sports": [],
   "url": "https://swantonvt.myrec.com/info/activities/default.aspx?type=activities",
   "checked": "2026-12-31"
+ },
+ "Waitsfield": {
+  "by": "the Mad River Valley Soccer Association",
+  "kind": "regional",
+  "serves": [
+   "Waitsfield",
+   "Warren",
+   "Fayston",
+   "Moretown"
+  ],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://madrivervalleysoccer.org/programs/",
+  "listing": "Mad River Valley Soccer Association",
+  "checked": "2027-01-01"
+ },
+ "Westford": {
+  "by": "the Westford Recreation Department",
+  "kind": "own",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://westfordvt.us/recreation/",
+  "listing": "Westford Recreation Department (youth programs)",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Williston": {
+  "by": "Williston Recreation & Parks",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "basketball",
+   "lacrosse",
+   "track and field",
+   "skiing"
+  ],
+  "url": "https://willistonvt.myrec.com/info/activities/default.aspx?type=activities",
+  "listing": "Williston Recreation & Parks (youth programs)",
+  "serves": [],
+  "checked": "2027-01-01"
  },
  "Woodstock": {
   "by": "the Woodstock Recreation Center",
