@@ -28,9 +28,9 @@ The ask, in the owner's words: "let's research anywhere that's thin".
 
 The 200 trails on `research/nj-trails-preserves-dec-25` and the 143 kids' programs on `research/kids-programs-ready-dec-31` come on top. None of these repeats them.
 
-By kind: 126 parks with playgrounds, 63 libraries (43 in Bergen, which had 17), 16 places to swim, 16 museums, 14 historic sites, 14 farmers' markets, 11 farms, 8 trails, 6 family fun places, 5 for skating, 4 campgrounds, 2 beaches, 1 arts center.
+By kind: 126 parks with playgrounds, 63 libraries (44 in Bergen, which had 17), 16 places to swim, 16 museums, 14 historic sites, 14 farmers' markets, 11 farms, 8 trails, 6 family fun places, 5 for skating, 4 campgrounds, 2 beaches, 1 arts center.
 
-Food picks: 108 to 121. Live places with none within 6 miles: 46 to 20.
+Food picks: 108 to 121. Live places with none within 6 miles: 46 to 17.
 
 ## Files
 
