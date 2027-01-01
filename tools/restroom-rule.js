@@ -52,7 +52,7 @@ const HOLD = {
   nj: { "Whippany Railway Museum": FEW, "Canal Museum at Waterloo Village": FEW, "Hope Historical Society Museum": TINY },
   ab: { "Alliance and District Museum": FEW, "Edmonton Radial Railway Society Museum": FEW, "Breton and District Historical Museum": "two-room schoolhouse, by appointment", "Irma Museum": OLD, "Ryley District Museum": FEW, "Holden Historical Society Museum": FEW, "Alberta Beach Heritage Village and Museum": FEW,
     "Red Deer Catalina Swim Club": CLUB, "Red Deer Silhouettes Artistic Swim Club": CLUB, "Camrose Sea Serpents Swim Club": CLUB, "Innisfail Dolphins Swim Club": CLUB, "Stettler Swim Club": CLUB, "Wetaskiwin Orcas Lifesaving Club": CLUB },
-  vt: {}
+  vt: { "Enosburgh Historical Society Museum": FEW, "Ronald F. Kilburn Transportation Museum": FEW, "Isle La Motte Historical Society": FEW, "Peacham Historical House and Blacksmith Shop": FEW, "Bread and Puppet Museum": "self-serve barn", "Museum of Everyday Life": "self-serve, no staff", "Northern Skies Observatory": "open on posted nights only" }
 };
 
 /* "no restrooms", "no public washrooms", "there is no toilet"; "nearest restroom is…" says no too */
