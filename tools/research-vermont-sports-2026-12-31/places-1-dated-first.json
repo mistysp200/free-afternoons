@@ -754,25 +754,25 @@
   "n": "Nordic Soccer Club MLS GO rec league",
   "t": "Essex Junction",
   "ty": "game",
-  "ct": "$129 through January 3, $149 from January 4 to 17, $169 from January 18 to 24",
-  "hs": "Winter season indoors, February 6 to March 27, 2027. Sign-up closes January 24.",
+  "ct": "$149 through January 17, then $169 until sign-up closes January 24",
+  "hs": "Winter season indoors, February 6 to March 27, 2027, on Saturdays. U9 and up also practice one weekday. Sign-up closes January 24.",
   "m": "2-3",
   "s": "in",
   "pk": "Nordic Soccer Indoor Center at the Champlain Valley Exposition, 105 Pearl Street. We've checked but nowhere official lists this information.",
-  "ed": "Indoor rec soccer for boys and girls from U6 to U12, run by a club better known for its travel teams.",
+  "ed": "Indoor rec soccer for boys and girls from Pre-K to grade 6. The youngest practice and play in one Saturday block; U9 through U12 get a weekday practice and a Saturday game.",
   "tip": "The price goes up $20 on January 18.",
   "wt": "The price goes up $20 on January 18.",
   "wg": [
    "Soccer in the middle of winter",
    "Rec teams, separate from the club's tryout teams",
-   "An eight-week season"
+   "Jersey, shorts and socks come with the fee"
   ],
-  "ag": "U6 to U12",
+  "ag": "Pre-K to grade 6",
   "xt": [
    [
     "2027-01-18",
     "ct",
-    "$129 through January 3, $149 from January 4 to 17, $169 from January 18 to 24",
+    "$149 through January 17, then $169 until sign-up closes January 24",
     "$169 for the winter season"
    ],
    [
@@ -796,7 +796,8 @@
   ],
   "web": "nordicsoccer.ottosport.ai",
   "src": [
-   "https://nordicsoccer.ottosport.ai/"
+   "https://nordicsoccer.ottosport.ai/",
+   "https://club-files.ottosport.ai/1em3wkaoeau83/55cfa5f2636f7528c7f40000/MLSGO.html?CacheKey=1793666732"
   ],
   "_address": "105 Pearl Street, Essex Junction, VT 05452",
   "_pin": "Nordic indoor center at Champlain Valley Exposition",
@@ -1054,6 +1055,97 @@
   "_county": "Chittenden"
  },
  {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe",
+   "early"
+  ],
+  "cs": [
+   "soc",
+   "phys"
+  ],
+  "n": "The Collaborative (after-school and camp)",
+  "t": "Londonderry",
+  "ty": "group",
+  "xc": "club",
+  "ct": "$40 yearly registration for after-school, waived for families on state child care aid; tuition not listed",
+  "hs": "After-school on school days from dismissal to 5:30 pm, starting at noon on half days. Camp runs in summer and school breaks. Camp sign-up opens again February 1.",
+  "m": "all",
+  "s": "both",
+  "pk": "Flood Brook School, 91 Route 11, Londonderry. We've checked but nowhere official lists this information.",
+  "ed": "A nonprofit that looks after kids from Londonderry and the towns around it once school lets out, with an after-school program, camp weeks in small age groups, and mentors who meet kids at Flood Brook School.",
+  "tip": "Put February 1 on the calendar for camp, and sign up through the Camp Portal, where the weekly rates are.",
+  "wt": "Camp sign-up opens again February 1.",
+  "wg": [
+   "After-school takes grades K-8",
+   "State child care help accepted",
+   "Free-standing camp weeks in school breaks as well as summer"
+  ],
+  "ag": "grades K-8; camp ages 5-12",
+  "xt": [
+   [
+    "2027-02-02",
+    "hs",
+    " Camp sign-up opens again February 1.",
+    ""
+   ],
+   [
+    "2027-02-02",
+    "tip",
+    "Put February 1 on the calendar for camp, and sign up",
+    "Sign up for camp"
+   ],
+   [
+    "2027-02-02",
+    "wt",
+    "Camp sign-up opens again February 1.",
+    "Camp sign-up is through the Camp Portal."
+   ]
+  ],
+  "_su": [
+   {
+    "what": "Summer camp sign-up",
+    "opens": "2027-02-01",
+    "u": "https://www.thecollaborative.us/collaborative-camp.html",
+    "q": "opens again on February 1st, 2027"
+   }
+  ],
+  "web": "thecollaborative.us",
+  "src": [
+   "https://thecollaborative.us",
+   "https://www.thecollaborative.us/extended-day-program.html",
+   "https://www.thecollaborative.us/collaborative-camp.html",
+   "https://www.thecollaborative.us/mentor-program.html"
+  ],
+  "_address": "91 Route 11, Londonderry, VT 05148",
+  "_pin": "Flood Brook School",
+  "_county": "Windham",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://www.thecollaborative.us/extended-day-program.html",
+    "from dismissal until pickup before 5:30 PM"
+   ],
+   "hs": [
+    "https://www.thecollaborative.us/collaborative-camp.html",
+    "opens again on February 1st, 2027"
+   ],
+   "ct": [
+    "https://www.thecollaborative.us/extended-day-program.html",
+    "$40 per Child Non-refundable Registration Fee"
+   ],
+   "ag": [
+    "https://www.thecollaborative.us/collaborative-camp.html",
+    "youth (ages 5-12)"
+   ]
+  }
+ },
+ {
   "n": "Upper Valley Aquatic Center swim lessons, swim team and Splash Camp",
   "t": "Hartford",
   "ty": "swim",
@@ -1211,7 +1303,7 @@
   "wg": [
    "Swim lessons from 6 months to 16 years",
    "Tumbling and dance for ages 2 to 7 on one morning",
-   "Vacation and summer camps too"
+   "Dungeons & Dragons club for ages 8 to 14, free for members"
   ],
   "ag": "ages 6 months-16",
   "xc": "club",
@@ -1219,7 +1311,8 @@
   "src": [
    "http://www.gbymca.org/",
    "https://www.gbymca.org/programs/aquatics/swim-lessons/",
-   "https://www.gbymca.org/programs/youth-and-adult-classes/youth-movement/"
+   "https://www.gbymca.org/programs/youth-and-adult-classes/youth-movement/",
+   "https://www.gbymca.org/programs/youth-and-adult-classes/youth-clubs/"
   ],
   "xt": [
    [

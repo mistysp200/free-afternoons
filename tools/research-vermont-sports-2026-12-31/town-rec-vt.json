@@ -1,4 +1,150 @@
 {
+ "Arlington": {
+  "by": "Arlington Soccer Club",
+  "kind": "league",
+  "serves": [
+   "Sandgate",
+   "Sunderland"
+  ],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.arlingtonvtsoccer.com",
+  "listing": "Arlington Soccer Club",
+  "_note": "Soccer only. Town runs Arlington Recreation Park but no youth program page was found. The Bennington Y's Camp Green Mountain also has an Arlington Rec Park site in summer.",
+  "checked": "2027-01-01"
+ },
+ "Athens": {
+  "none": 1,
+  "looked": "Town name in searches, Rockingham Recreation, West River and Mountain Towns pages: nothing names Athens.",
+  "checked": "2027-01-01"
+ },
+ "Barre Town": {
+  "by": "the Barre Youth Sports Association",
+  "kind": "regional",
+  "sports": [
+   "lacrosse",
+   "wrestling"
+  ],
+  "url": "https://www.barrecity.org/barre-youth-sports-association.html",
+  "_note": "Association says it is for Barre and for kids whose own town has no program; the town's own department runs fields, not leagues.",
+  "checked": "2027-01-01"
+ },
+ "Barre": {
+  "by": "the Barre Youth Sports Association",
+  "kind": "league",
+  "sports": [
+   "lacrosse",
+   "wrestling"
+  ],
+  "url": "https://www.barrecity.org/barre-youth-sports-association.html",
+  "_note": "Newest season on the copy read was 2024.",
+  "checked": "2027-01-01"
+ },
+ "Bennington": {
+  "by": "Bennington Recreation Center, run by the Berkshire Family YMCA",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "swim lessons",
+   "soccer",
+   "basketball",
+   "baseball",
+   "flag football",
+   "volleyball",
+   "tumbling"
+  ],
+  "url": "https://bfymca.org/locations-0/bennington-rec-branch-berkshire-family-ymca",
+  "listing": "Bennington Recreation Center (youth programs)",
+  "_note": "Baseball through Bennington Little League, fall soccer through Southshire Youth Soccer, each with its own card.",
+  "checked": "2027-01-01"
+ },
+ "Berlin": {
+  "by": "Paine Mountain Little League",
+  "kind": "regional",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/view/painemtnll/programs/registration",
+  "listing": "Paine Mountain Little League",
+  "_note": "The league says West Berlin. The rest of Berlin may go to Central Vermont Little League.",
+  "checked": "2027-01-01"
+ },
+ "Bolton": {
+  "by": "Mansfield United Soccer Club and the Mount Mansfield Youth Basketball League",
+  "kind": "regional",
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://www.mansfieldunitedsoccerclub.com/play-for-musc",
+  "listing": "Mansfield United Soccer Club",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Bradford": {
+  "by": "Bradford Youth Sports",
+  "kind": "league",
+  "sports": [],
+  "url": "https://www.bradfordyouthsportsvt.com/",
+  "_note": "Town links it as its youth sports group; newest date on the copy read is November 2022.",
+  "checked": "2027-01-01"
+ },
+ "Braintree": {
+  "by": "Randolph Recreation Department",
+  "kind": "neighbor",
+  "sports": [
+   "basketball"
+  ],
+  "url": "https://randolphvt.myrec.com/info/activities/default.aspx",
+  "listing": "Randolph Recreation Department (youth programs)",
+  "_note": "Inferred: non-residents join at the same fee. Braintree is not named and its town site did not open.",
+  "checked": "2027-01-01"
+ },
+ "Brattleboro": {
+  "by": "Brattleboro Recreation and Parks",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "field hockey",
+   "flag football",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball",
+   "lacrosse",
+   "gymnastics",
+   "skating",
+   "swimming"
+  ],
+  "url": "https://vtbrattleboroweb.myvscloud.com/webtrac/web/",
+  "listing": "Brattleboro Recreation and Parks (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Brookfield": {
+  "by": "Paine Mountain Little League",
+  "kind": "regional",
+  "sports": [
+   "softball"
+  ],
+  "url": "https://sites.google.com/view/painemtnll/programs/registration",
+  "listing": "Paine Mountain Little League",
+  "checked": "2027-01-01"
+ },
+ "Brookline": {
+  "by": "Mountain Towns Recreation (West River soccer)",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/youthsoccer",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "_note": "NewBrook School, shared by Newfane and Brookline, hosts West River soccer practice.",
+  "checked": "2027-01-01"
+ },
  "Burlington": {
   "by": "Burlington Parks, Recreation & Waterfront",
   "kind": "own",
@@ -23,6 +169,17 @@
   "url": "https://cabotvt.us/cabot-recreation-committee/",
   "checked": "2027-01-01"
  },
+ "Calais": {
+  "by": "Central Vermont Little League",
+  "kind": "regional",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.cvtll.org/",
+  "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
+  "checked": "2027-01-01"
+ },
  "Charlotte": {
   "by": "Charlotte Recreation",
   "kind": "own",
@@ -34,6 +191,95 @@
   "url": "https://charlottevt.myrec.com/info/activities/default.aspx?type=activities",
   "listing": "Charlotte Recreation (youth programs)",
   "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Chelsea": {
+  "by": "the Chelsea Recreation Committee",
+  "kind": "own",
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://www.chelseavt.org/community/recreation-sports/",
+  "checked": "2027-01-01"
+ },
+ "Colchester": {
+  "by": "Colchester Parks & Recreation",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "basketball",
+   "lacrosse"
+  ],
+  "url": "https://colchestervt.gov/335/Program-Registration",
+  "note": "Town site refused another job Dec 31, so the page was not opened; address, name and the two sports come from search result titles only.",
+  "checked": "2027-01-01"
+ },
+ "Corinth": {
+  "by": "Bradford Parks and Recreation",
+  "kind": "neighbor",
+  "sports": [],
+  "url": "https://bradford-vt.us/parks_and_recreation/recreation/",
+  "_note": "Vermont 211 lists Bradford, Corinth and Newbury as the area served. Lead only; confirm.",
+  "checked": "2027-01-01"
+ },
+ "Dorset": {
+  "by": "Manchester Parks and Recreation",
+  "kind": "neighbor",
+  "serves": [],
+  "sports": [
+   "swim lessons",
+   "day camp"
+  ],
+  "url": "https://secure.rec1.com/VT/manchester-vt/catalog",
+  "listing": "Manchester Parks and Recreation (youth programs)",
+  "_note": "Dorset pays its residents back 25 percent of Manchester program costs, up to $150 a child, with a form from the town office: https://dorsetvt.org/recreation.html",
+  "checked": "2027-01-01"
+ },
+ "Dover": {
+  "by": "Twin Valley Youth Sports",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.twinvalleyyouthsports.com/",
+  "listing": "Twin Valley Youth Sports",
+  "_note": "Site says Twin Valley area and doesn't list towns. Dover's town site has trails and parks but no youth programs. Needs the club or Dover School to confirm.",
+  "checked": "2027-01-01"
+ },
+ "Dummerston": {
+  "by": "Dummerston Recreation Board",
+  "kind": "own",
+  "serves": [],
+  "sports": [],
+  "url": "https://dummerston.org/boards/recreation.asp",
+  "_note": "Page says it provides sporting opportunities for the town's young people but names none. Call the town clerk, 802-257-1496.",
+  "checked": "2027-01-01"
+ },
+ "Duxbury": {
+  "by": "Waterbury Youth Soccer",
+  "kind": "neighbor",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://waterburysoccer.com/",
+  "_note": "A local news notice says it takes surrounding towns; Duxbury is not named. Inferred.",
+  "checked": "2027-01-01"
+ },
+ "East Montpelier": {
+  "by": "East Montpelier Recreation",
+  "kind": "own",
+  "sports": [
+   "soccer",
+   "basketball",
+   "lacrosse"
+  ],
+  "url": "https://www.eastmontpelierrecreation.org/home",
+  "listing": "East Montpelier Recreation (youth programs)",
   "checked": "2027-01-01"
  },
  "Eden": {
@@ -50,10 +296,12 @@
   "by": "Essex Junction Recreation & Parks",
   "kind": "own",
   "sports": [
+   "swimming",
    "soccer",
    "basketball"
   ],
   "url": "https://rec.us/essexjunction",
+  "listing": "Essex Junction Recreation & Parks (youth programs)",
   "serves": [],
   "checked": "2027-01-01"
  },
@@ -62,9 +310,9 @@
   "kind": "own",
   "sports": [
    "soccer",
-   "skiing",
    "swimming",
-   "martial arts"
+   "martial arts",
+   "skiing"
   ],
   "url": "https://essex.org/161/Programs",
   "listing": "Essex Parks and Recreation (youth programs)",
@@ -79,6 +327,34 @@
   "url": "https://fairfaxvt.myrec.com/info/default.aspx",
   "checked": "2026-12-31"
  },
+ "Fairlee": {
+  "by": "Rivendell Recreation Association",
+  "kind": "regional",
+  "sports": [
+   "soccer",
+   "basketball",
+   "skiing",
+   "snowboarding",
+   "skating",
+   "baseball",
+   "softball",
+   "t-ball"
+  ],
+  "url": "https://vtwestshirees.schoolinsites.com/rivendellrec",
+  "listing": "Rivendell Recreation Association",
+  "_note": "Page says it serves students in the Rivendell district and is posted by the schools in Fairlee and West Fairlee.",
+  "checked": "2027-01-01"
+ },
+ "Fayston": {
+  "by": "the Mad River Valley Soccer Association",
+  "kind": "regional",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://madrivervalleysoccer.org/programs/",
+  "listing": "Mad River Valley Soccer Association",
+  "checked": "2027-01-01"
+ },
  "Fletcher": {
   "by": "the Fairfax Fletcher Soccer Club",
   "kind": "regional",
@@ -91,6 +367,37 @@
   "url": "https://sites.google.com/view/ffscvt/home",
   "listing": "Fairfax Fletcher Soccer Club",
   "checked": "2026-12-31"
+ },
+ "Glastenbury": {
+  "none": 1,
+  "looked": "Five addresses in the town. It sits inside the Bennington school district area that Bennington Little League names, but nothing official mentions it.",
+  "checked": "2027-01-01"
+ },
+ "Grafton": {
+  "none": 1,
+  "looked": "graftonvt.org and searches for Grafton and Saxtons River youth sports: nothing on kids' sports.",
+  "checked": "2027-01-01"
+ },
+ "Guilford": {
+  "by": "Guilford Recreation Commission",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "nordic skiing"
+  ],
+  "url": "https://guilfordvt.gov/sports/",
+  "_note": "Lends children's Nordic skis from early December to spring by form. A free four-week youth soccer league met Thursdays at Guilford Community Park in May and June 2025; no 2026 listing found.",
+  "checked": "2027-01-01"
+ },
+ "Halifax": {
+  "by": "Wings Community Programs at Halifax Elementary",
+  "kind": "school",
+  "serves": [],
+  "sports": [],
+  "url": "https://sites.google.com/wswsu49.org/wingscommunityprograms/home",
+  "_note": "After-school sessions run by the Windham Southwest school district; no sports named.",
+  "checked": "2027-01-01"
  },
  "Hartford": {
   "by": "Hartford Parks & Recreation",
@@ -122,7 +429,9 @@
   "kind": "own",
   "sports": [
    "basketball",
-   "soccer"
+   "lacrosse",
+   "soccer",
+   "track and field"
   ],
   "url": "https://hinesburgvt.myrec.com/info/activities/default.aspx?type=activities",
   "listing": "Hinesburg Recreation Department (youth programs)",
@@ -130,13 +439,46 @@
   "checked": "2027-01-01"
  },
  "Huntington": {
-  "by": "the Huntington Recreation Committee",
+  "by": "the Huntington Recreation Committee, with Mansfield United Soccer Club for older players",
   "kind": "own",
   "sports": [
    "soccer"
   ],
   "url": "https://www.huntingtonvt.org/?p=261",
   "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Jamaica": {
+  "by": "Mountain Towns Recreation",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "_note": "Jamaica's town site pointed families to West River Youth Soccer, which Mountain Towns Recreation now runs.",
+  "checked": "2027-01-01"
+ },
+ "Jericho": {
+  "by": "the Mount Mansfield Youth Basketball League and Mansfield United Soccer Club",
+  "kind": "league",
+  "serves": [
+   "Underhill",
+   "Richmond",
+   "Huntington",
+   "Bolton"
+  ],
+  "sports": [
+   "basketball",
+   "soccer"
+  ],
+  "url": "https://www.mmybl.org/Default.aspx?tabid=1166023",
+  "listing": "Mount Mansfield Youth Basketball League",
   "checked": "2027-01-01"
  },
  "Johnson": {
@@ -153,15 +495,201 @@
   "url": "https://johnsonrecreationvt.sportngin.com/",
   "checked": "2026-12-31"
  },
- "Northfield": {
-  "by": "Paine Mountain Little League",
-  "kind": "league",
+ "Landgrove": {
+  "by": "Mountain Towns Recreation",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "nordic skiing",
+   "t-ball",
+   "baseball",
+   "softball",
+   "swim lessons"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Londonderry": {
+  "by": "Mountain Towns Recreation",
+  "kind": "regional",
+  "serves": [
+   "Winhall",
+   "Landgrove",
+   "Peru",
+   "Weston"
+  ],
+  "sports": [
+   "soccer",
+   "basketball",
+   "nordic skiing",
+   "t-ball",
+   "baseball",
+   "softball",
+   "swim lessons"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Manchester": {
+  "by": "Manchester Parks and Recreation",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "swim lessons",
+   "day camp"
+  ],
+  "url": "https://secure.rec1.com/VT/manchester-vt/catalog",
+  "listing": "Manchester Parks and Recreation (youth programs)",
+  "_note": "League sports are run by separate groups: Manchester Youth Soccer League, Northshire Basketball Association, Vermont Fusion, Manchester Tritons.",
+  "checked": "2027-01-01"
+ },
+ "Marlboro": {
+  "by": "Brattleboro Recreation and Parks",
+  "kind": "neighbor",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "field hockey",
+   "basketball",
+   "t-ball",
+   "softball",
+   "lacrosse",
+   "gymnastics"
+  ],
+  "url": "https://vtbrattleboroweb.myvscloud.com/webtrac/web/",
+  "listing": "Brattleboro Recreation and Parks (youth programs)",
+  "_note": "Town programs take non-residents for $15 more. Marlboro isn't named.",
+  "checked": "2027-01-01"
+ },
+ "Marshfield": {
+  "by": "Central Vermont Little League",
+  "kind": "regional",
   "sports": [
    "baseball",
    "softball"
   ],
+  "url": "https://www.cvtll.org/",
+  "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
+  "checked": "2027-01-01"
+ },
+ "Middlesex": {
+  "by": "Central Vermont Little League",
+  "kind": "regional",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.cvtll.org/",
+  "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
+  "checked": "2027-01-01"
+ },
+ "Milton": {
+  "by": "Milton Recreation Department",
+  "kind": "own",
+  "serves": [],
+  "sports": [],
+  "url": "https://secure.rec1.com/VT/town-of-milton-vt/catalog",
+  "listing": "Milton Recreation Department (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Montpelier": {
+  "by": "the Montpelier Recreation Department",
+  "kind": "own",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.montpelier-vt.org/838/Montpelier-Recreation",
+  "_note": "City site refused the reader, so the link and current sports are unread. Soccer comes from the department's own 2022 notice. Needs a look from the PC.",
+  "checked": "2027-01-01"
+ },
+ "Moretown": {
+  "by": "the Mad River Valley Soccer Association",
+  "kind": "regional",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://madrivervalleysoccer.org/programs/",
+  "listing": "Mad River Valley Soccer Association",
+  "checked": "2027-01-01"
+ },
+ "Newbury": {
+  "by": "Bradford Parks and Recreation",
+  "kind": "neighbor",
+  "sports": [],
+  "url": "https://bradford-vt.us/parks_and_recreation/recreation/",
+  "_note": "Vermont 211 lists Bradford, Corinth and Newbury as the area served. Lead only; confirm.",
+  "checked": "2027-01-01"
+ },
+ "Newfane": {
+  "by": "Mountain Towns Recreation (West River soccer)",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/youthsoccer",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "_note": "NewBrook School's soccer page: weekday practice at the school, Saturday games at Leland and Gray, grades K-6, $35, open to all local youth.",
+  "checked": "2027-01-01"
+ },
+ "Northfield": {
+  "by": "Paine Mountain Little League, with the volunteer Dynamos club for soccer",
+  "kind": "league",
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer"
+  ],
   "url": "https://sites.google.com/view/painemtnll/programs/registration",
   "listing": "Paine Mountain Little League",
+  "checked": "2027-01-01"
+ },
+ "Orange": {
+  "none": 1,
+  "looked": "orangevt.org and its recreation committee page: ball fields and trails, no kids' programs"
+ },
+ "Peru": {
+  "by": "Mountain Towns Recreation",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "nordic skiing",
+   "t-ball",
+   "baseball",
+   "softball",
+   "swim lessons"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Plainfield": {
+  "by": "Central Vermont Little League",
+  "kind": "regional",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.cvtll.org/",
+  "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
+  "checked": "2027-01-01"
+ },
+ "Pownal": {
+  "by": "Bennington Little League",
+  "kind": "league",
+  "serves": [],
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://clubs.bluesombrero.com/benningtonll",
+  "listing": "Bennington Little League",
+  "_note": "The league takes the whole Bennington School District area. Its page doesn't name Pownal; Pownal Elementary is named as a local district school on the tennis center's page.",
   "checked": "2027-01-01"
  },
  "Proctor": {
@@ -176,6 +704,17 @@
   "listing": "Proctor Youth League",
   "checked": "2026-12-31"
  },
+ "Putney": {
+  "by": "Putney Recreation League",
+  "kind": "league",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.putneyrecreationleague.org/",
+  "_note": "Linked from the town's recreation page, but the league's site couldn't be opened. Soccer for pre-K to grade 6 was in its 2022 notice; other sports unknown.",
+  "checked": "2027-01-01"
+ },
  "Randolph": {
   "by": "Randolph Recreation Department",
   "kind": "own",
@@ -184,6 +723,45 @@
   ],
   "url": "https://randolphvt.myrec.com/info/activities/default.aspx",
   "listing": "Randolph Recreation Department (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Readsboro": {
+  "by": "Wings Community Programs at Readsboro's school",
+  "kind": "school",
+  "serves": [],
+  "sports": [],
+  "url": "https://sites.google.com/wswsu49.org/wingscommunityprograms/home",
+  "_note": "After-school sessions and summer camp run by the Windham Southwest school district; no sports named. Nothing found for a town league.",
+  "checked": "2027-01-01"
+ },
+ "Richmond": {
+  "by": "Mansfield United Soccer Club, Camels Hump Little League and the Mount Mansfield Youth Basketball League",
+  "kind": "league",
+  "serves": [
+   "Jericho",
+   "Underhill",
+   "Huntington",
+   "Bolton"
+  ],
+  "sports": [
+   "soccer",
+   "baseball",
+   "softball",
+   "basketball"
+  ],
+  "url": "https://www.mansfieldunitedsoccerclub.com/play-for-musc",
+  "listing": "Mansfield United Soccer Club",
+  "checked": "2027-01-01"
+ },
+ "Rockingham": {
+  "by": "Rockingham Recreation Department",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "swimming"
+  ],
+  "url": "https://www.rockinghamvt.org/recreationcenter",
+  "_note": "Page lists the pool, rink, fields and a scholarship of 50 percent up to $50 a family, but no named youth sports. Programs go out on its Facebook page; call 802-463-9732.",
   "checked": "2027-01-01"
  },
  "Roxbury": {
@@ -195,6 +773,19 @@
   ],
   "url": "https://sites.google.com/view/painemtnll/programs/registration",
   "listing": "Paine Mountain Little League",
+  "checked": "2027-01-01"
+ },
+ "Rupert": {
+  "by": "Manchester Parks and Recreation",
+  "kind": "neighbor",
+  "serves": [],
+  "sports": [
+   "swim lessons",
+   "day camp"
+  ],
+  "url": "https://secure.rec1.com/VT/manchester-vt/catalog",
+  "listing": "Manchester Parks and Recreation (youth programs)",
+  "_note": "Weak: Manchester takes non-residents, but nothing names Rupert. Drop it if the site would rather leave the line blank.",
   "checked": "2027-01-01"
  },
  "Rutland Town": {
@@ -212,6 +803,46 @@
   "listing": "Rutland Town Recreation Department (youth programs)",
   "checked": "2026-12-31"
  },
+ "Sandgate": {
+  "by": "Arlington Soccer Club",
+  "kind": "neighbor",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.arlingtonvtsoccer.com",
+  "listing": "Arlington Soccer Club",
+  "_note": "Club takes kids from Arlington and the surrounding areas; Sandgate isn't named.",
+  "checked": "2027-01-01"
+ },
+ "Searsburg": {
+  "by": "Twin Valley Youth Sports",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.twinvalleyyouthsports.com/",
+  "listing": "Twin Valley Youth Sports",
+  "_note": "Site says Twin Valley area and doesn't list towns; Searsburg is next door to Wilmington.",
+  "checked": "2027-01-01"
+ },
+ "Shaftsbury": {
+  "by": "Bennington Little League",
+  "kind": "league",
+  "serves": [],
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://clubs.bluesombrero.com/benningtonll",
+  "listing": "Bennington Little League",
+  "_note": "Two of the league's fields are in Shaftsbury and North Bennington. The town's Recreation Committee keeps Howard Park and lists no youth programs.",
+  "checked": "2027-01-01"
+ },
  "Shelburne": {
   "by": "Shelburne Parks & Recreation",
   "kind": "own",
@@ -224,6 +855,25 @@
   "url": "https://vtshelburneweb.myvscloud.com/webtrac/web/splash.html",
   "listing": "Shelburne Parks & Recreation (youth programs)",
   "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Somerset": {
+  "none": 1,
+  "looked": "36 addresses in the town and no town programs found.",
+  "checked": "2027-01-01"
+ },
+ "South Burlington": {
+  "by": "South Burlington Recreation & Parks",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "flag football",
+   "track and field"
+  ],
+  "url": "https://secure.rec1.com/VT/south-burlington-vt-recreation-parks/catalog",
+  "listing": "South Burlington Recreation & Parks (youth programs)",
   "checked": "2027-01-01"
  },
  "South Hero": {
@@ -250,7 +900,7 @@
   "checked": "2026-12-31"
  },
  "St. George": {
-  "by": "the Buccaneers for football, with neighboring Williston and Hinesburg rec for other sports",
+  "by": "Buccaneers Youth Football, along with Williston and Hinesburg rec programs that take non-residents",
   "kind": "regional",
   "sports": [
    "football"
@@ -258,6 +908,15 @@
   "url": "https://www.buccaneersfootballvt.org/",
   "listing": "Buccaneers Youth Football",
   "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Stamford": {
+  "by": "Wings Community Programs at Stamford Elementary",
+  "kind": "school",
+  "serves": [],
+  "sports": [],
+  "url": "https://sites.google.com/wswsu49.org/wingscommunityprograms/home",
+  "_note": "After-school sessions run by the Windham Southwest school district; no sports named. Nothing found for a town league.",
   "checked": "2027-01-01"
  },
  "Stowe": {
@@ -270,6 +929,41 @@
   "url": "https://secure.rec1.com/VT/stowe-vt/catalog",
   "checked": "2026-12-31"
  },
+ "Strafford": {
+  "by": "the Strafford Recreation Board",
+  "kind": "own",
+  "sports": [
+   "baseball",
+   "soccer"
+  ],
+  "url": "https://straffordvt.org/recreation-board",
+  "_note": "Board stores gear for the baseball and soccer programs; no sign-up page found.",
+  "checked": "2027-01-01"
+ },
+ "Stratton": {
+  "by": "Mountain Towns Recreation (West River soccer)",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/youthsoccer",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "_note": "Town page lists fields, a rink and trails but no youth programs. Stratton isn't named by Mountain Towns Recreation.",
+  "checked": "2027-01-01"
+ },
+ "Sunderland": {
+  "by": "Arlington Soccer Club",
+  "kind": "neighbor",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.arlingtonvtsoccer.com",
+  "listing": "Arlington Soccer Club",
+  "_note": "Club takes kids from Arlington and the surrounding areas; Sunderland isn't named.",
+  "checked": "2027-01-01"
+ },
  "Swanton": {
   "by": "Swanton Recreation Department",
   "kind": "own",
@@ -277,6 +971,93 @@
   "sports": [],
   "url": "https://swantonvt.myrec.com/info/activities/default.aspx?type=activities",
   "checked": "2026-12-31"
+ },
+ "Thetford": {
+  "by": "Thetford Recreation Department",
+  "kind": "own",
+  "sports": [
+   "basketball",
+   "skiing",
+   "snowboarding"
+  ],
+  "url": "https://thetfordvt.myrec.com/info/activities/default.aspx?type=activities",
+  "listing": "Thetford Recreation Department (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Topsham": {
+  "none": 1,
+  "looked": "town site did not open; no league names Topsham"
+ },
+ "Townshend": {
+  "by": "Mountain Towns Recreation (West River soccer)",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/youthsoccer",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "_note": "West River youth soccer plays grade K-3 games at Leland and Gray in Townshend.",
+  "checked": "2027-01-01"
+ },
+ "Tunbridge": {
+  "by": "the Tunbridge Recreation Committee",
+  "kind": "own",
+  "sports": [
+   "baseball",
+   "swimming",
+   "skiing"
+  ],
+  "url": "https://tunbridgevt.org/recreation/",
+  "_note": "Newest sign-up on the page is baseball 2022.",
+  "checked": "2027-01-01"
+ },
+ "Underhill": {
+  "by": "Mansfield United Soccer Club and the Mount Mansfield Youth Basketball League",
+  "kind": "regional",
+  "sports": [
+   "soccer",
+   "basketball"
+  ],
+  "url": "https://www.mansfieldunitedsoccerclub.com/play-for-musc",
+  "listing": "Mansfield United Soccer Club",
+  "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Vernon": {
+  "by": "Vernon Recreation Department",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "baseball",
+   "softball",
+   "soccer",
+   "basketball",
+   "gymnastics",
+   "swim lessons",
+   "tennis"
+  ],
+  "url": "https://vernonvt.org/recreation-department",
+  "listing": "Vernon Recreation Department (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Vershire": {
+  "by": "Rivendell Recreation Association",
+  "kind": "regional",
+  "sports": [
+   "soccer",
+   "basketball",
+   "skiing",
+   "snowboarding",
+   "skating",
+   "baseball",
+   "softball",
+   "t-ball"
+  ],
+  "url": "https://vtwestshirees.schoolinsites.com/rivendellrec",
+  "listing": "Rivendell Recreation Association",
+  "_note": "Page says it serves students in the Rivendell district and is posted by the schools in Fairlee and West Fairlee.",
+  "checked": "2027-01-01"
  },
  "Waitsfield": {
   "by": "the Mad River Valley Soccer Association",
@@ -294,15 +1075,103 @@
   "listing": "Mad River Valley Soccer Association",
   "checked": "2027-01-01"
  },
+ "Wardsboro": {
+  "by": "Mountain Towns Recreation (West River soccer)",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/youthsoccer",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "_note": "A Wardsboro business sponsors West River soccer; the town isn't named as a member.",
+  "checked": "2027-01-01"
+ },
+ "Warren": {
+  "by": "the Mad River Valley Soccer Association",
+  "kind": "regional",
+  "sports": [
+   "soccer"
+  ],
+  "url": "https://madrivervalleysoccer.org/programs/",
+  "listing": "Mad River Valley Soccer Association",
+  "checked": "2027-01-01"
+ },
+ "Washington": {
+  "none": 1,
+  "looked": "washingtonvt.org recreation department page: meeting notes only, no kids' programs named"
+ },
+ "Waterbury": {
+  "by": "Waterbury Recreation",
+  "kind": "own",
+  "sports": [
+   "swimming"
+  ],
+  "url": "https://waterburyvt.myrec.com/info/activities/default.aspx?type=activities",
+  "_note": "Town department runs camp and swim lessons; soccer is the separate Waterbury Youth Soccer, waterburysoccer.com.",
+  "checked": "2027-01-01"
+ },
+ "West Fairlee": {
+  "by": "Rivendell Recreation Association",
+  "kind": "regional",
+  "sports": [
+   "soccer",
+   "basketball",
+   "skiing",
+   "snowboarding",
+   "skating",
+   "baseball",
+   "softball",
+   "t-ball"
+  ],
+  "url": "https://vtwestshirees.schoolinsites.com/rivendellrec",
+  "listing": "Rivendell Recreation Association",
+  "_note": "Page says it serves students in the Rivendell district and is posted by the schools in Fairlee and West Fairlee.",
+  "checked": "2027-01-01"
+ },
  "Westford": {
   "by": "the Westford Recreation Department",
   "kind": "own",
   "sports": [
-   "basketball"
+   "basketball",
+   "soccer"
   ],
   "url": "https://westfordvt.us/recreation/",
   "listing": "Westford Recreation Department (youth programs)",
   "serves": [],
+  "checked": "2027-01-01"
+ },
+ "Westminster": {
+  "none": 1,
+  "looked": "westminstervt.org and its Activities Committee list no youth sports. Twin Falls Training Center (gymnastics) and the Boys & Girls Club's after-school site at Westminster Central School are in town.",
+  "checked": "2027-01-01"
+ },
+ "Whitingham": {
+  "by": "Twin Valley Youth Sports",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.twinvalleyyouthsports.com/",
+  "listing": "Twin Valley Youth Sports",
+  "_note": "Whitingham's town site lists Twin Valley Youth Sports among its civic groups.",
+  "checked": "2027-01-01"
+ },
+ "Williamstown": {
+  "by": "Paine Mountain Little League",
+  "kind": "league",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://sites.google.com/view/painemtnll/programs/registration",
+  "listing": "Paine Mountain Little League",
+  "_note": "The town also links a Williamstown Youth Sports Association Facebook page, not read.",
   "checked": "2027-01-01"
  },
  "Williston": {
@@ -320,6 +1189,88 @@
   "serves": [],
   "checked": "2027-01-01"
  },
+ "Wilmington": {
+  "by": "Twin Valley Youth Sports",
+  "kind": "league",
+  "serves": [
+   "Whitingham"
+  ],
+  "sports": [
+   "soccer",
+   "basketball",
+   "t-ball",
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.twinvalleyyouthsports.com/",
+  "listing": "Twin Valley Youth Sports",
+  "checked": "2027-01-01"
+ },
+ "Windham": {
+  "by": "Mountain Towns Recreation",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "nordic skiing",
+   "t-ball",
+   "baseball",
+   "softball",
+   "swim lessons"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "_note": "Windham isn't named; Londonderry is next door and the program takes West River kids.",
+  "checked": "2027-01-01"
+ },
+ "Winhall": {
+  "by": "Mountain Towns Recreation",
+  "kind": "regional",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "basketball",
+   "nordic skiing",
+   "t-ball",
+   "baseball",
+   "softball",
+   "swim lessons"
+  ],
+  "url": "https://www.mountaintownsrecreation.org/",
+  "listing": "Mountain Towns Recreation (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Winooski": {
+  "by": "Winooski Recreation and Parks",
+  "kind": "own",
+  "serves": [],
+  "sports": [
+   "soccer",
+   "field hockey",
+   "sailing",
+   "swimming"
+  ],
+  "url": "https://secure.rec1.com/VT/winooski-vt/catalog",
+  "listing": "Winooski Recreation and Parks (youth programs)",
+  "checked": "2027-01-01"
+ },
+ "Woodbury": {
+  "none": 1,
+  "looked": "woodburyvt.org: an ice rink and school links only"
+ },
+ "Woodford": {
+  "by": "Bennington Little League",
+  "kind": "league",
+  "serves": [],
+  "sports": [
+   "baseball"
+  ],
+  "url": "https://clubs.bluesombrero.com/benningtonll",
+  "listing": "Bennington Little League",
+  "_note": "The league takes the whole Bennington School District area; Woodford isn't named.",
+  "checked": "2027-01-01"
+ },
  "Woodstock": {
   "by": "the Woodstock Recreation Center",
   "kind": "own",
@@ -329,5 +1280,16 @@
   "url": "https://woodstockvt.myrec.com/info/activities/default.aspx",
   "listing": "Woodstock Recreation Center (youth programs)",
   "checked": "2026-12-31"
+ },
+ "Worcester": {
+  "by": "Central Vermont Little League",
+  "kind": "regional",
+  "sports": [
+   "baseball",
+   "softball"
+  ],
+  "url": "https://www.cvtll.org/",
+  "_note": "Site did not open. Town list comes from a February 2023 newspaper notice, used as a lead only. Confirm before it goes live.",
+  "checked": "2027-01-01"
  }
 }

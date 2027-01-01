@@ -204,7 +204,7 @@
  },
  {
   "ll": null,
-  "kc": null,
+  "kc": 200,
   "ac": null,
   "h": null,
   "f": "sched bath",
@@ -219,7 +219,7 @@
   "t": "Manchester",
   "ty": "swim",
   "xc": "swim",
-  "ct": "Team fee plus a pool pass; no price listed. Financial aid available.",
+  "ct": "$200 a swimmer for the season, plus a town pool pass; financial aid available",
   "hs": "Summer season starting in mid-June, Monday through Friday mornings between 8 and 11 am in three groups by ability.",
   "m": "6-8",
   "s": "out",
@@ -235,7 +235,8 @@
   "ag": "ages 6-18",
   "web": "manchestertritons.swimtopia.com",
   "src": [
-   "https://manchestertritons.swimtopia.com/"
+   "https://manchestertritons.swimtopia.com/",
+   "https://manchestertritons.swimtopia.com/manchester-parks-and-rec"
   ],
   "_address": "340 Recreation Park Road, Manchester Center, VT 05255",
   "_pin": "Town pool, Dana L. Thompson Memorial Park",
@@ -253,15 +254,15 @@
     "Monday-Friday mornings 8am-11am: three sessions per morning, based on ability level."
    ],
    "ct": [
-    "https://manchestertritons.swimtopia.com/",
-    "May 1: First day to purchase pool passes."
+    "https://manchestertritons.swimtopia.com/manchester-parks-and-rec",
+    "$200 per swimmer for the season"
    ],
    "ag": [
     "https://manchestertritons.swimtopia.com/",
     "age 6-18"
    ]
   },
-  "_note": "Dates are from the 2026 season page. Fee page not read yet."
+  "_note": "Dates and dues are from the 2026 season pages."
  },
  {
   "ll": null,
@@ -387,5 +388,574 @@
    ]
   },
   "_note": "U10-U12 2027 sign-up is open on GotSport. Ages to 18 inferred from U13 and up teams. One club page says ages 4-8 for the youngest group, undated; the home page says 6-8."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Southshire Youth Soccer",
+  "t": "Bennington",
+  "ty": "game",
+  "rec": 1,
+  "xc": "sport",
+  "ct": "Registration fee; no price listed",
+  "hs": "Fall season of league games.",
+  "m": "8-10",
+  "s": "out",
+  "pk": "Middle Willow Park, Performance Drive, Bennington. From Kocher Drive take the second left, then the third right, and follow the road uphill past the red building to park by the fields.",
+  "ed": "Bennington's fall recreational soccer club. Boys' and girls' teams in grades 3-4 and 5-6 play 8 on 8 against clubs from Arlington, Manchester, Wilmington, the West River towns and nearby New York.",
+  "tip": "The club's own site has sign-up; look there in summer, ahead of the fall schedule.",
+  "wt": "Look for sign-up in summer.",
+  "wg": [
+   "Recreational play, with no tryout level in the league",
+   "Home games all at one park",
+   "Separate boys' and girls' teams from grade 3"
+  ],
+  "ag": "grades 3-6 in league play",
+  "web": "southshireyouthsoccer.org",
+  "src": [
+   "https://johnwernerysl.org/league-members/southshire-youth-soccer/",
+   "https://johnwernerysl.org/",
+   "https://johnwernerysl.org/rules-of-play/",
+   "https://johnwernerysl.org/field-locations/"
+  ],
+  "_address": "Performance Drive, Bennington, VT 05201",
+  "_pin": "Middle Willow Park fields",
+  "_county": "Bennington",
+  "_host": "Willow Park, Bennington",
+  "_hostTown": "Bennington",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://johnwernerysl.org/",
+    "Fall recreational soccer in Southern Vermont and nearby New York."
+   ],
+   "hs": [
+    "https://johnwernerysl.org/",
+    "Fall recreational soccer in Southern Vermont and nearby New York."
+   ],
+   "ct": [
+    "https://johnwernerysl.org/league-members/southshire-youth-soccer/",
+    "www.southshireyouthsoccer.org/"
+   ],
+   "ag": [
+    "https://johnwernerysl.org/rules-of-play/",
+    "3rd/4th Grade and 5th/6th Grade"
+   ]
+  },
+  "_note": "The club's own site gave an error, so this rests on the league's page with the 2026 schedule. Younger grades may play too; check the club site."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Arlington Soccer Club",
+  "t": "Arlington",
+  "ty": "game",
+  "rec": 1,
+  "xc": "sport",
+  "ct": "Registration fee; no price listed",
+  "hs": "Recreational league in fall, spring teams, and a summer camp.",
+  "m": "4-10",
+  "s": "out",
+  "pk": "Fisher Elementary School, 504 East Arlington Road, Arlington, about half a mile from Route 7A. We've checked but nowhere official lists this information.",
+  "ed": "Soccer for kids from Arlington and the towns around it. Fall teams in grades 3 to 6 play in the John Werner league, and spring brings boys' and girls' teams from U8 up through U18.",
+  "tip": "Spring is planned around other sports, so a baseball or lacrosse player can often do both. Register online from the club's home page.",
+  "wt": "Spring soccer is planned around other sports.",
+  "wg": [
+   "Teams from under 8 through high school",
+   "Fall league stays local",
+   "Summer camp through the same club"
+  ],
+  "ag": "under 8 to under 18",
+  "web": "arlingtonvtsoccer.com",
+  "src": [
+   "https://www.arlingtonvtsoccer.com",
+   "https://arlingtonvtsoccer.com/programs/spring-soccer/",
+   "https://johnwernerysl.org/league-members/arlington-soccer-club/"
+  ],
+  "_address": "504 East Arlington Road, Arlington, VT 05250",
+  "_pin": "Fisher Elementary School fields",
+  "_county": "Bennington",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://www.arlingtonvtsoccer.com",
+    "Arlington Vermont and the surrounding areas"
+   ],
+   "hs": [
+    "https://arlingtonvtsoccer.com/programs/spring-soccer/",
+    "Our spring offerings keep players active while intentionally avoiding conflicts with other sports and activities."
+   ],
+   "ct": [
+    "https://www.arlingtonvtsoccer.com",
+    "Register for Spring Soccer"
+   ],
+   "ag": [
+    "https://arlingtonvtsoccer.com/programs/spring-soccer/",
+    "U8, U10, U12, U14, and U18"
+   ]
+  },
+  "_note": "The spring page is still headed 2025. Spring fields may differ from the fall home field."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Manchester Youth Soccer League",
+  "t": "Manchester",
+  "ty": "game",
+  "xc": "sport",
+  "rec": 1,
+  "ct": "Registration fee; no price listed",
+  "hs": "Fall season of league games.",
+  "m": "8-10",
+  "s": "out",
+  "pk": "Dana L. Thompson Memorial Park, 340 Recreation Park Road, Manchester Center. We've checked but nowhere official lists this information.",
+  "ed": "Manchester's fall recreational soccer, going since 1980. Boys' and girls' teams in grades 3-4 and 5-6 play 8 on 8 against clubs around southern Vermont and nearby New York.",
+  "tip": "The John Werner league's site lists the club's contact for sign-up along with the fall schedule.",
+  "wt": "Sign-up contact is on the league's site.",
+  "wg": [
+   "A recreational choice beside the travel club in town",
+   "Home games at the Rec Park",
+   "Enough players for two teams in some grades"
+  ],
+  "ag": "grades 3-6 in league play",
+  "web": "johnwernerysl.org/league-members/manchester-youth-soccer",
+  "src": [
+   "https://johnwernerysl.org/league-members/manchester-youth-soccer/",
+   "https://johnwernerysl.org/",
+   "https://johnwernerysl.org/rules-of-play/",
+   "https://coachhouseman.typepad.com/mysl/main-page/"
+  ],
+  "_address": "340 Recreation Park Road, Manchester Center, VT 05255",
+  "_pin": "Soccer fields at Dana L. Thompson Memorial Park",
+  "_county": "Bennington",
+  "_host": "Dana L. Thompson Memorial Park",
+  "_hostTown": "Manchester",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://johnwernerysl.org/league-members/manchester-youth-soccer/",
+    "Dana Thompson Memorial Park on the McClellan Fields"
+   ],
+   "hs": [
+    "https://johnwernerysl.org/",
+    "Fall recreational soccer in Southern Vermont and nearby New York."
+   ],
+   "ct": [
+    "https://johnwernerysl.org/league-members/manchester-youth-soccer/",
+    "coachhouseman.typepad.com/mysl/main-page/"
+   ],
+   "ag": [
+    "https://johnwernerysl.org/rules-of-play/",
+    "3rd/4th Grade and 5th/6th Grade"
+   ]
+  },
+  "_note": "The club's own page is an old blog. 1980 comes from it: joined the league in the 1980 fall season."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Northshire Youth Field Hockey at Riley Rink",
+  "t": "Manchester",
+  "ty": "game",
+  "xc": "sport",
+  "ct": "Registration fee; no price listed",
+  "hs": "September 1 to October 15 in 2026: grades K-2 on Thursdays, grades 3-6 on Tuesdays and Thursdays, all 5:30 to 6:30 pm.",
+  "m": "9-10",
+  "s": "out",
+  "pk": "Soccer field beside Riley Rink, 410 Hunter Park Road, Manchester Center. We've checked but nowhere official lists this information.",
+  "ed": "A short fall season for kids who want to try field hockey before middle school, with practices on the grass beside the rink and some games for the older group.",
+  "tip": "Sign-up is through the rink's site, usually before school starts.",
+  "wt": "Sign up before school starts.",
+  "wg": [
+   "Open from kindergarten",
+   "One evening a week for the youngest",
+   "Done by mid-October"
+  ],
+  "ag": "grades K-6",
+  "web": "rileyrink.com/program/youth-field-hockey/35696",
+  "src": [
+   "https://www.rileyrink.com/program/youth-field-hockey/35696"
+  ],
+  "_address": "410 Hunter Park Road, Manchester Center, VT 05255",
+  "_pin": "Field next to Riley Rink",
+  "_county": "Bennington",
+  "_host": "Riley Rink at Hunter Park",
+  "_hostTown": "Manchester",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://www.rileyrink.com/program/youth-field-hockey/35696",
+    "Youth Field hockey begins on September 1st, 2026 and will end on October 15th, 2026."
+   ],
+   "hs": [
+    "https://www.rileyrink.com/program/youth-field-hockey/35696",
+    "Players in 3rd-6th grade will practice twice a week on Tues/Thurs from 5:30-6:30."
+   ],
+   "ct": [
+    "https://www.rileyrink.com/program/youth-field-hockey/35696",
+    "The season game schedule is TBD."
+   ],
+   "ag": [
+    "https://www.rileyrink.com/program/youth-field-hockey/35696",
+    "Players in K-2nd grade will practice once a week on Thursdays from 5:30-6:30."
+   ]
+  }
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Vermont Martial Arts Academy (Manchester dojo)",
+  "t": "Manchester",
+  "ty": "lesson",
+  "xc": "sport",
+  "ct": "Class fees; no price listed",
+  "hs": "Year-round. Beginner kids' class Tuesdays and Thursdays, 4 to 4:30 pm.",
+  "m": "all",
+  "s": "in",
+  "pk": "280 Airport Road, Manchester Center. We've checked but nowhere official lists this information.",
+  "ed": "Traditional karate for kids, taught in short beginner classes that work on focus, fitness and everyday safety along with the moves.",
+  "tip": "New students can try two weeks of classes free by filling out the form on the school's site.",
+  "wt": "Two free weeks for new students.",
+  "wg": [
+   "Half-hour classes suit short attention spans",
+   "Right after school, two days a week",
+   "Adults can train at the same dojo"
+  ],
+  "ag": "ages 5 and up",
+  "web": "koroken.com",
+  "src": [
+   "http://www.koroken.com/",
+   "https://koroken.com/schedule/schedule-manchester-dojo/"
+  ],
+  "_address": "280 Airport Road, Manchester, VT 05255",
+  "_pin": "280 Airport Road",
+  "_county": "Bennington",
+  "_tier": 3,
+  "_ev": {
+   "what": [
+    "http://www.koroken.com/",
+    "taught in a traditional atmosphere, with emphasis on positive reinforcement"
+   ],
+   "hs": [
+    "https://koroken.com/schedule/schedule-manchester-dojo/",
+    "Kids Level 1, 4:00 pm - 4:30 pm"
+   ],
+   "ct": [
+    "http://www.koroken.com/",
+    "Submit the form below and receive 2 weeks of classes FREE!"
+   ],
+   "ag": [
+    "http://www.koroken.com/",
+    "classes for children ages five and up"
+   ]
+  },
+  "_note": "One line on the site says as young as 4, another five and up. Also has a Rutland dojo (other helper's county). 280 Airport Road isn't in the state address file; nearest is 330."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Bennington Tennis Center junior programs",
+  "t": "Bennington",
+  "ty": "lesson",
+  "xc": "sport",
+  "ct": "Clinics $27.50 a class, $22.50 for members; junior membership $150 a year",
+  "hs": "Year-round. Ages 6-10 on Saturdays 3 to 4 pm; ages 10-16 on Wednesdays 4:30 to 5:30 pm. A tennis after-school hour for grades K-8 meets Wednesdays at 3:30 pm in sessions starting in October and May, and week-long camps for grades 3-8 run in summer.",
+  "m": "all",
+  "s": "both",
+  "pk": "200 Lovers Lane, Bennington. We've checked but nowhere official lists this information.",
+  "ed": "Weekly junior clinics by age, plus an after-school program and summer camps that bring tennis to local public school kids at little or no cost.",
+  "tip": "Summer camp is free for students in the Southwest Vermont Supervisory Union and includes breakfast and lunch. Others pay $300 a week.",
+  "wt": "Camp is free for local public school students.",
+  "wg": [
+   "Weekly clinics start at age 6",
+   "Free camp weeks with meals for local students",
+   "Play goes on through winter"
+  ],
+  "ag": "ages 6-16",
+  "web": "benningtontennisclub.org",
+  "src": [
+   "https://benningtontennisclub.org/",
+   "https://benningtontennisclub.org/services/",
+   "https://benningtontennisclub.org/aces-programs/"
+  ],
+  "_address": "200 Lovers Lane, Bennington, VT 05201",
+  "_pin": "Bennington Tennis Center",
+  "_county": "Bennington",
+  "_tier": 1,
+  "_ev": {
+   "what": [
+    "https://benningtontennisclub.org/aces-programs/",
+    "Grades K-8"
+   ],
+   "hs": [
+    "https://benningtontennisclub.org/services/",
+    "Ages 6-10: Saturdays, 3:00-4:00 p.m."
+   ],
+   "ct": [
+    "https://benningtontennisclub.org/services/",
+    "Members pay $22.50; public pays $27.50."
+   ],
+   "ag": [
+    "https://benningtontennisclub.org/services/",
+    "Ages 10-16"
+   ],
+   "tip": [
+    "https://benningtontennisclub.org/aces-programs/",
+    "Free to students in the SVSU"
+   ]
+  },
+  "_note": "The site uses both Tennis Club and Tennis Center. After-school hour is free for Molly Stark Elementary students; terms for others not stated. One clinic line gives $20."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Catamount BMX",
+  "t": "Bennington",
+  "ty": "game",
+  "xc": "sport",
+  "ct": "Race fees; no price listed. First-day trial membership is free.",
+  "hs": "May through October. May 2027 has practice on Wednesdays (May 12, 19 and 26) and races on Saturdays (May 15, 22 and 29).",
+  "m": "5-10",
+  "s": "out",
+  "pk": "Willow Park, off East Road, Bennington. We've checked but nowhere official lists this information.",
+  "ed": "A dirt BMX track at Willow Park with weekly practices and local races. Riders go by age group, so a first-timer lines up with kids their own age.",
+  "tip": "Take a free one-day membership to try some laps before you join USA BMX.",
+  "wt": "Try it with a free one-day membership.",
+  "wg": [
+   "A free day to see if they like it",
+   "Practice and race nights every week in season",
+   "Grown-ups can ride too"
+  ],
+  "ag": "all ages",
+  "web": "usabmx.com/tracks/vt-catamount-bmx",
+  "src": [
+   "https://www.usabmx.com/tracks/vt-catamount-bmx"
+  ],
+  "xt": [
+   [
+    "2027-05-30",
+    "hs",
+    " May 2027 has practice on Wednesdays (May 12, 19 and 26) and races on Saturdays (May 15, 22 and 29).",
+    ""
+   ]
+  ],
+  "_address": "472 East Road, Bennington, VT 05201",
+  "_pin": "BMX track at Willow Park",
+  "_county": "Bennington",
+  "_host": "Willow Park, Bennington",
+  "_hostTown": "Bennington",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://www.usabmx.com/tracks/vt-catamount-bmx",
+    "Willow Park, Bennington, VT 05201"
+   ],
+   "hs": [
+    "https://www.usabmx.com/tracks/vt-catamount-bmx",
+    "Practice: May 12, May 19, May 26, 2027"
+   ],
+   "ct": [
+    "https://www.usabmx.com/tracks/vt-catamount-bmx",
+    "Come try out any track free for one day! Take a few laps and see how you like it."
+   ],
+   "ag": [
+    "https://www.usabmx.com/tracks/vt-catamount-bmx",
+    "Leaderboard age groups 9 and 36-40"
+   ]
+  },
+  "_note": "Season end from 2026 results running to October 24. Gear rules and loaner bikes not on the page."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe"
+  ],
+  "cs": [
+   "phys"
+  ],
+  "n": "Healthy Kids Running Series Bennington",
+  "t": "Bennington",
+  "ty": "game",
+  "xc": "sport",
+  "pa": 1,
+  "ct": "Registration fee; no price listed",
+  "hs": "Weekly fun races over about five dates, most recently in September and October 2026.",
+  "m": "9-10",
+  "s": "out",
+  "pk": "Mount Anthony Union High School, 301 Park Street, Bennington. We've checked but nowhere official lists this information.",
+  "ed": "A short run of Sunday races for little kids on up, from a 50-yard dash for toddlers to a mile for the big kids.",
+  "tip": "You can sign up for the whole series or a single race day, where sign-up opens an hour before the start. Join the email list to hear when the next series opens.",
+  "wt": "Single race days open an hour before the start.",
+  "wg": [
+   "Distances set by age, starting at 2",
+   "A Challenger race for kids with disabilities",
+   "Drop in for just one race if that's all you can manage"
+  ],
+  "ag": "age 2 to grade 8",
+  "web": "runsignup.com/Race/VT/Bennington/HealthyKidsRunningSeriesBenningtonVT",
+  "src": [
+   "https://runsignup.com/Race/VT/Bennington/HealthyKidsRunningSeriesBenningtonVT"
+  ],
+  "_address": "301 Park Street, Bennington, VT 05201",
+  "_pin": "Mount Anthony Union High School",
+  "_county": "Bennington",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://runsignup.com/Race/VT/Bennington/HealthyKidsRunningSeriesBenningtonVT",
+    "Pre-K 2/3-year-olds: 50-yard dash"
+   ],
+   "hs": [
+    "https://runsignup.com/Race/VT/Bennington/HealthyKidsRunningSeriesBenningtonVT",
+    "9/13, 9/20, 9/27, 10/04, and 10/31"
+   ],
+   "ct": [
+    "https://runsignup.com/Race/VT/Bennington/HealthyKidsRunningSeriesBenningtonVT",
+    "Registration for this season is now closed."
+   ],
+   "ag": [
+    "https://runsignup.com/Race/VT/Bennington/HealthyKidsRunningSeriesBenningtonVT",
+    "4th through 8th grade: 1 mile"
+   ]
+  },
+  "_note": "No 2027 series posted yet. The first four dates were Sundays, the last a Saturday."
+ },
+ {
+  "ll": null,
+  "kc": null,
+  "ac": null,
+  "h": null,
+  "f": "sched",
+  "checked": "2027-01-01",
+  "tp": [
+   "pe",
+   "animals"
+  ],
+  "cs": [
+   "phys",
+   "sci"
+  ],
+  "n": "Kimberly Farms riding programs",
+  "t": "Shaftsbury",
+  "ty": "lesson",
+  "xc": "sport",
+  "ct": "Horsemanship Club $45 a week, $25 for siblings; private half-hour lesson $40; day camp $320 a week mornings or $475 all day (2026)",
+  "hs": "Horsemanship Club on Saturdays, 10 am to noon. Riding lessons by appointment. Week-long day camps from mid-June to August.",
+  "m": "all",
+  "s": "both",
+  "pk": "1214 Cross Hill Road, Shaftsbury, near North Bennington. We've checked but nowhere official lists this information.",
+  "ed": "A riding stable where kids learn to groom, lead and care for horses as well as ride. The Saturday club is a steady way in, and summer day camps mix riding with crafts and barn games.",
+  "tip": "No horse experience needed. Kids under 6 do best in the mornings-only camp, and scholarships are available.",
+  "wt": "Under 6? Pick the morning camp.",
+  "wg": [
+   "Takes kids from age 5",
+   "Hands-on horse care, with riding as part of it",
+   "A weekly club that costs less than private lessons"
+  ],
+  "ag": "ages 5 and up",
+  "web": "kimberlyfarms.org",
+  "src": [
+   "https://www.kimberlyfarms.org/",
+   "https://kimberlyfarms.org/riding-lessons/",
+   "https://kimberlyfarms.org/camps/day-camp/"
+  ],
+  "_address": "1214 Cross Hill Road, Shaftsbury, VT 05257",
+  "_pin": "Kimberly Farms",
+  "_county": "Bennington",
+  "_tier": 2,
+  "_ev": {
+   "what": [
+    "https://www.kimberlyfarms.org/",
+    "Summer day camp for kids, teens, and adults"
+   ],
+   "hs": [
+    "https://kimberlyfarms.org/riding-lessons/",
+    "Saturday mornings from 10 am to 12 noon"
+   ],
+   "ct": [
+    "https://kimberlyfarms.org/riding-lessons/",
+    "$40 for a 30 minute private lesson, $70 for a full hour private lesson."
+   ],
+   "ag": [
+    "https://kimberlyfarms.org/camps/day-camp/",
+    "Fun For All Ages 5 Years To Adult"
+   ]
+  },
+  "_note": "A family business, not a nonprofit. Camp page still carries a 2020 notice beside its 2026 weeks. The address file puts it in Shaftsbury; its mail comes through North Bennington."
  }
 ]

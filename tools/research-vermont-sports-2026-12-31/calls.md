@@ -1,5 +1,40 @@
 # calls
 
+## central
+
+- Rivendell Recreation Association: page lives on the school district's sites but calls itself an association open to everyone. Carded as the towns' youth sports body; drop if it counts as school-run.
+- The Mentoring Project of the Upper Valley: one-to-one mentoring, not a class. Carded because it takes kids from ten communities in thin Orange County.
+- Green Mountain Community Fitness, Sunrise Gymnastics, Green Mountain Dojo, Bradford Blue Wave and Villari's are businesses, each with real kids' classes at a fixed address. Villari's is the weakest.
+- Capital Soccer Club: card is about its open clinics and camps; its teams are picked by tryout.
+- Thetford ski Fridays are at the Dartmouth Skiway in New Hampshire, run by the Vermont town.
+- Central Vermont Little League town list and the Newbury, Corinth, Braintree and Duxbury entries rest on leads or inference; each has a _note.
+
+## chita
+
+- Petra Cliffs is a for-profit gym; kept for its homeschool hour, after-school classes from age 5 and posted times.
+- Queen City FC is a travel club with fees near $900; kept at tier 3 because of the short U8 sessions and spring-only plan. Easy to drop.
+- Greater Burlington Girls Soccer League: newest season on its page is 2025; kept because 2025 is recent, needs a look for 2027.
+- Far Post prices and dates are from spring 2026 and say so.
+- Milton Recreation Department card is thin: program names couldn't be read.
+- Colchester has a town rec entry but no card, and its sign-up page wasn't opened.
+- RunVermont Mini Milers meets inside schools but is run by a nonprofit running group; town pin.
+- Dynamo Swim Team has its own card apart from the Y's classes, since it signs up separately.
+- Thrive Afterschool is city-run inside a public school; kept as a city program.
+
+## chitb
+
+# chitb edge-case calls
+- Essex and Essex Junction are kept apart: Memorial Hall, Sand Hill, Regal and MetroRock are in the Town of Essex by address data, though their mail says Essex Junction.
+- Champlain Valley Little League has the Shelburne town office as its address, so it's pinned to a Shelburne field as a best guess ("pa").
+- "Champlain Little League" (bluesombrero) is St. Albans and Georgia, a different league.
+- Mount Mansfield Youth Basketball prices are from a page whose dates fit 2024-25, so they say "about".
+- Camels Hump Little League dates are 2025's and say so. It won a state title in summer 2026, so it's active.
+- Nordic Soccer Club gets a card for its winter rec league only; its tryout teams cost $1,780 and up.
+- Two for-profit gyms kept: Regal Gymnastics (homeschool classes, prices, ages) and MetroRock (ages, times, prices, aid). Villari's and Green Mountain Training Center left out.
+- Iroquois Soccer Club's sign-up link is last spring's; swap it when the 2027 one appears.
+- Essex swim team price and dates look like 2025's.
+- The Conestoga Valley lacrosse page, which comes up in Vermont searches, is in Pennsylvania.
+
 ## nek
 
 - 2026-12-31 fetch limit used up within 2 minutes of the hour (22:00 UTC); shared, not a refusal
