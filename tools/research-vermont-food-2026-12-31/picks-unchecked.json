@@ -13,7 +13,7 @@
   "kids": "\"family-style establishment\"; no kids' menu shown",
   "now": "Own site has daily hours and live online ordering; on Experience Middlebury's current list",
   "conf": "high",
-  "note": "",
+  "note": "Creemee window opened in May 2025 (Seven Days); its months are not on the restaurant's page",
   "near": [
    43.9968,
    -73.1459
@@ -147,7 +147,7 @@
   "t": "Vergennes",
   "county": "Addison",
   "k": "café",
-  "w": "Breakfast and lunch all day on Main Street, with a page for the kids' menu",
+  "w": "Breakfast and lunch all day on Main Street, with its own kids' menu",
   "m": "all",
   "web": "threesquarescafe.com",
   "addr": "141 Main Street, Vergennes, VT 05491",
@@ -351,8 +351,7 @@
    "John Strong Mansion Museum",
    "Dead Creek Goose Viewing Area",
    "Dead Creek Visitor Center",
-   "Snake Mountain",
-   "Arnold Bay"
+   "Snake Mountain"
   ],
   "src": [
    {
@@ -375,7 +374,7 @@
   "k": "cafeteria",
   "w": "Breakfast, chili, soups and sandwiches in the ski lodge at the Snowbowl",
   "m": "12-3",
-  "web": "middleburysnowbowl.com",
+  "web": "middleburysnowbowl.com/dining",
   "addr": "6886 Rt 125, Hancock, VT 05748",
   "hours": "Wed-Fri lunch 11-2, dinner 4-7; Sat-Sun breakfast 9-10:30, lunch 11-4",
   "season": "2026-27 winter season",
@@ -404,7 +403,237 @@
   ],
   "quotes": {
    "location": "6886 Rt 125",
-   "menu": "breakfast, chili, soups, sandwiches, salads",
+   "menu": "",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Vermont Cookie Love",
+  "t": "North Ferrisburgh",
+  "county": "Addison",
+  "k": "ice cream",
+  "w": "Fresh-baked cookies, hard ice cream and creemees at the Love Shack on Route 7",
+  "m": "all",
+  "web": "vermontcookielove.com",
+  "addr": "6915 Route 7, N. Ferrisburgh, VT 05473",
+  "hours": "11:00 am-6:00 pm; page says both 7 days a week and Friday-Sunday",
+  "season": "Hard ice cream year-round; creemees May through October",
+  "kids": "\"We love to make kids smile!\"",
+  "now": "Seven Days visited in April 2026 and says it is open year-round",
+  "conf": "high",
+  "note": "Creemees are seasonal; winter days may be Friday to Sunday only",
+  "near": [
+   44.2584,
+   -73.2286
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Rokeby Museum",
+   "Kingsland Bay State Park",
+   "Raven Ridge Natural Area"
+  ],
+  "src": [
+   {
+    "fact": "address, hours",
+    "url": "https://www.vermontcookielove.com/"
+   },
+   {
+    "fact": "creemee season, hard ice cream all year",
+    "url": "https://www.vermontcookielove.com/creemees"
+   },
+   {
+    "fact": "open in 2026, year-round",
+    "url": "https://www.sevendaysvt.com/food-drink/restaurantreviews/tasting-new-versions-of-three-addison-county-food-businesses/"
+   }
+  ],
+  "quotes": {
+   "location": "6915 Route 7",
+   "menu": "hard ice cream, cookies & more",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Vermont Cookie Love Middlebury",
+  "t": "Middlebury",
+  "county": "Addison",
+  "k": "ice cream",
+  "w": "Cookies, creemees and ice cream sandwiches beside the Vermont Book Shop",
+  "m": "all",
+  "web": "vermontcookielove.com",
+  "addr": "40 Main Street, Middlebury, VT 05753",
+  "hours": "11:00 am-5:00 pm; page says both 7 days a week and Friday-Sunday",
+  "season": "Hard ice cream year-round; creemees May through October",
+  "kids": "\"We love to make kids smile!\"",
+  "now": "Opened October 2025; Seven Days visited in April 2026",
+  "conf": "high",
+  "note": "Creemees are seasonal",
+  "near": [
+   44.0131,
+   -73.169
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Ilsley Public Library",
+   "Maple Landmark Toy Workshop Tours",
+   "Middlebury Recreation Park",
+   "Middlebury Town Pool",
+   "UVM Morgan Horse Farm",
+   "Memorial Sports Center",
+   "Middlebury College Museum of Art",
+   "Town Hall Theater"
+  ],
+  "src": [
+   {
+    "fact": "address, hours",
+    "url": "https://www.vermontcookielove.com/"
+   },
+   {
+    "fact": "creemee season",
+    "url": "https://www.vermontcookielove.com/creemees"
+   },
+   {
+    "fact": "opened October 2025, open in 2026",
+    "url": "https://www.sevendaysvt.com/food-drink/restaurantreviews/tasting-new-versions-of-three-addison-county-food-businesses/"
+   }
+  ],
+  "quotes": {
+   "location": "40 Main Street",
+   "menu": "",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Vergennes Laundry",
+  "t": "Vergennes",
+  "county": "Addison",
+  "k": "bakery café",
+  "w": "Sourdough and chocolate croissants, baguettes and brunch on Main Street",
+  "m": "all",
+  "web": "vergenneslaundry.co",
+  "addr": "205 Main St, Vergennes, VT 05491",
+  "hours": "",
+  "season": "no closing stated",
+  "kids": "not stated",
+  "now": "Moved up Main Street and reopened by early 2026; on the Vergennes Partnership's dining list",
+  "conf": "high",
+  "note": "Its own page would not show hours to a reader; check them before pinning",
+  "near": [
+   44.1671,
+   -73.2529
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Bixby Memorial Free Library",
+   "Vergennes Falls Park",
+   "Veterans' Memorial Park, Vergennes",
+   "Sam Fishman Pool",
+   "Button Bay State Park",
+   "Lake Champlain Maritime Museum",
+   "Rokeby Museum",
+   "Kingsland Bay State Park"
+  ],
+  "src": [
+   {
+    "fact": "address, food",
+    "url": "https://www.vergennesdowntown.org/dine1"
+   },
+   {
+    "fact": "new spot, menu, open April 2026",
+    "url": "https://www.sevendaysvt.com/food-drink/restaurantreviews/tasting-new-versions-of-three-addison-county-food-businesses/"
+   }
+  ],
+  "quotes": {
+   "location": "205 Main St, Vergennes, VT 05491",
+   "menu": "",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Whiting General Store",
+  "t": "Whiting",
+  "county": "Addison",
+  "k": "general store",
+  "w": "Deli sandwiches, hot dogs and an ice cream counter on Route 30",
+  "m": "all",
+  "web": "toast.app/r/whiting-general-store-3-south-main-street/order",
+  "addr": "3 South Main Street, Whiting, VT 05778",
+  "hours": "Sun 9-5, Mon-Wed 7:30-6, Thu-Fri 7:30-7, Sat 9-7",
+  "season": "no closing stated",
+  "kids": "not stated",
+  "now": "Online ordering page live with hours and menu",
+  "conf": "high",
+  "note": "",
+  "near": [
+   43.8638,
+   -73.2003
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Whiting Free Library",
+   "Salisbury Free Public Library"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://toast.app/r/whiting-general-store-3-south-main-street/order"
+   }
+  ],
+  "quotes": {
+   "location": "3 South Main Street",
+   "menu": "Ice Cream Counter; Design Your Own sandwiches",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Champlain Orchards Farm Market",
+  "t": "Shoreham",
+  "county": "Addison",
+  "k": "farm store",
+  "w": "Pies, pastries and donuts baked every day at a family-owned orchard",
+  "m": "all",
+  "web": "champlainorchards.com/pages/farm-market",
+  "addr": "3597 VT-74 W, Shoreham, VT 05770",
+  "hours": "Monday and Wednesday through Sunday, 10am to 4pm",
+  "season": "Market open in winter; no seasonal closing printed",
+  "kids": "\"family-owned orchards\"",
+  "now": "Posts New Year's Day 2027 closing and a January 4 shipping date",
+  "conf": "high",
+  "note": "Closed Tuesday; baked goods and fruit, no lunch kitchen shown",
+  "near": [
+   43.8569,
+   -73.353
+  ],
+  "nearSrc": "inside Champlain Orchards",
+  "inside": "Champlain Orchards",
+  "covers": [
+   "Champlain Orchards",
+   "Mount Independence State Historic Site",
+   "Platt Memorial Library",
+   "Orwell Free Library"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, baked goods",
+    "url": "https://champlainorchards.com/pages/farm-market"
+   }
+  ],
+  "quotes": {
+   "location": "3597 VT-74 W, Shoreham, VT 05770",
+   "menu": "Pies, pastries and donuts are baked fresh on-site daily.",
    "hours": "",
    "season": ""
   },
@@ -633,7 +862,7 @@
   "kids": "has a Kids menu page; \"bring the family\"",
   "now": "Footer 2026",
   "conf": "high",
-  "note": "The Scoop (ice cream) is a sister shop next door: its winter hours not checked",
+  "note": "",
   "near": [
    44.3978,
    -73.2203
@@ -997,7 +1226,7 @@
   "kids": "not stated",
   "now": "Opened for the 2026 season April 15 (WCAX)",
   "conf": "medium",
-  "note": "Own page not read yet",
+  "note": "Its own page could not be read; hours, menu and address not confirmed",
   "near": [
    44.4819,
    -73.2202
@@ -1221,8 +1450,8 @@
   "season": "none stated",
   "kids": "not stated",
   "now": "Holiday notice on the page: \"JAN 1: CLOSED\"",
-  "conf": "high",
-  "note": "Street address is from map data, not read on an official page: confirm",
+  "conf": "medium",
+  "note": "Street address is from map data, not read on an official page: confirm the number (a state page puts it on Ferry Road)",
   "near": [
    44.3107,
    -73.2528
@@ -1348,7 +1577,7 @@
   "t": "Jericho",
   "county": "Chittenden",
   "k": "family restaurant",
-  "w": "Lunch and dinner every day, weekend brunch and dessert at the edge of town",
+  "w": "Lunch and dinner every day, weekend brunch and dessert on Route 15",
   "m": "all",
   "web": "jerichocafeandtavern.com",
   "addr": "30 Vermont Route 15, Jericho, Vermont 05489",
@@ -1430,51 +1659,6 @@
    "menu": "Sunbutter and jelly sandwich",
    "hours": "Daily, 11am to 3pm",
    "season": "June 13 to October 18"
-  },
-  "status": "UNCHECKED: read once, no pin"
- },
- {
-  "n": "Rustic Roots",
-  "t": "Shelburne",
-  "county": "Chittenden",
-  "k": "breakfast",
-  "w": "Breakfast and lunch made from scratch, minutes from the museum",
-  "m": "all",
-  "web": "rusticrootsvt.com",
-  "addr": "195 Falls Road, Shelburne, VT 05482",
-  "hours": "Wednesday to Sunday 9:00 AM to 2:00 PM",
-  "season": "none stated",
-  "kids": "not stated",
-  "now": "Footer 2026; Christmas closing notice",
-  "conf": "medium",
-  "note": "Small dining room likely; no kids' wording",
-  "near": [
-   44.378,
-   -73.2264
-  ],
-  "nearSrc": "leads",
-  "inside": "",
-  "covers": [
-   "Pierson Library",
-   "LaPlatte Nature Park",
-   "Davis Park",
-   "Shelburne Museum",
-   "Hullcrest Park",
-   "Vermont Teddy Bear Factory",
-   "Shelburne Farms",
-   "Shelburne Bay Park"
-  ],
-  "src": [
-   {
-    "fact": "address, hours, menu",
-    "url": "https://rusticrootsvt.com/"
-   }
-  ],
-  "quotes": {
-   "location": "195 Falls Road",
-   "menu": "made-from-scratch breakfast and lunch",
-   "hours": "Wednesday to Sunday 9:00 AM to 2:00 PM",
-   "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
  },
@@ -1566,95 +1750,867 @@
   "status": "UNCHECKED: read once, no pin"
  },
  {
-  "n": "Burlington Bay Market & Cafe",
-  "t": "Burlington waterfront",
+  "n": "The Scoop",
+  "t": "Shelburne",
   "county": "Chittenden",
-  "k": "deli",
-  "w": "Deli sandwiches and daily homemade specials by the lake, with creemees in summer",
+  "k": "ice cream",
+  "w": "Small-batch ice cream made in house and creemees all winter, beside Archie's Grill",
   "m": "all",
-  "web": "vtrga.org/burlington-bay-market-and-cafe",
-  "addr": "125 Battery Street, Burlington, VT 05401",
-  "hours": "not stated",
-  "season": "Creemees in the summer months",
+  "web": "thescoopvt.com",
+  "addr": "4066 Shelburne Road, Shelburne, Vermont, 05482",
+  "hours": "Sunday through Thursday 11:30 to 8:30, Friday and Saturday 11:30 to 9:00",
+  "season": "\"open year-round\"; creemees \"all year long\"",
   "kids": "not stated",
-  "now": "In the 2026 Creemee Challenge (to September 7, 2026)",
-  "conf": "medium",
-  "note": "No own page found: the link is the state retail association's. Call to confirm winter hours, (802) 864-0110",
+  "now": "Footer 2026",
+  "conf": "high",
+  "note": "",
   "near": [
-   44.4762,
-   -73.2197
+   44.3976,
+   -73.2207
   ],
-  "nearSrc": "estimate",
+  "nearSrc": "leads",
   "inside": "",
   "covers": [
-   "Waterfront Park",
+   "Hullcrest Park",
+   "Shelburne Bay Park",
+   "Pierson Library",
+   "Shelburne Farms",
+   "Davis Park",
+   "LaPlatte Nature Park",
+   "Shelburne Museum",
+   "Vermont Teddy Bear Factory"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://thescoopvt.com/"
+   }
+  ],
+  "quotes": {
+   "location": "4066 Shelburne Road",
+   "menu": "",
+   "hours": "",
+   "season": "open year-round"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Le Marché",
+  "t": "Shelburne",
+  "county": "Chittenden",
+  "k": "bakery café",
+  "w": "French-style bakery and café with sandwiches, salads and picnic things near the museum",
+  "m": "all",
+  "web": "lemarchevt.com",
+  "addr": "5597 Shelburne Road, Shelburne, Vermont 05482",
+  "hours": "Tuesday - Sunday 8:00 AM to 2:00 PM, closed Mondays",
+  "season": "none stated",
+  "kids": "not stated",
+  "now": "Lists a November 26, 2026 closing; footer 2026",
+  "conf": "high",
+  "note": "",
+  "near": [
+   44.376,
+   -73.2291
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Pierson Library",
+   "Shelburne Museum",
+   "LaPlatte Nature Park",
+   "Davis Park",
+   "Vermont Teddy Bear Factory",
+   "Hullcrest Park",
+   "Shelburne Farms",
+   "Shelburne Bay Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://lemarchevt.com/"
+   }
+  ],
+  "quotes": {
+   "location": "5597 Shelburne Road",
+   "menu": "a french-inspired market, bakery, and cafe",
+   "hours": "Tuesday - Sunday 8:00 AM to 2:00 PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Schaefer's",
+  "t": "Richmond",
+  "county": "Chittenden",
+  "k": "family restaurant",
+  "w": "Breakfast, lunch and dinner, with a kids' menu and a play area in the dining room",
+  "m": "all",
+  "web": "schaefersvt.com",
+  "addr": "30 Bridge Street, Richmond, VT 05477",
+  "hours": "Thursday to Tuesday 8:00 AM to 8:00 PM, closed Wednesday",
+  "season": "none stated",
+  "kids": "Kids menu and kids' play area; \"a warm, welcoming space where families and friends can gather\"",
+  "now": "Opened 2026; footer 2026; Now open Thursdays",
+  "conf": "high",
+  "note": "A standout for Cochran's families",
+  "near": [
+   44.405,
+   -72.9935
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Richmond Free Library",
+   "Old Round Church",
+   "Cochran's Ski Area",
+   "Mud Pond Country Park",
+   "Catamount Outdoor Family Center",
+   "Green Mountain Audubon Center",
+   "Jericho Town Library",
+   "Village Community Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, kids",
+    "url": "https://schaefersvt.com/"
+   }
+  ],
+  "quotes": {
+   "location": "30 Bridge Street",
+   "menu": "families and friends can gather",
+   "hours": "Thursday to Tuesday 8:00 AM to 8:00 PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Papa Frank's",
+  "t": "Winooski",
+  "county": "Chittenden",
+  "k": "family restaurant",
+  "w": "Spaghetti, ziti, calzones and pizza in a casual Italian place that likes families",
+  "m": "all",
+  "web": "papa-franks.com",
+  "addr": "13 W Center St, Winooski, Vermont 05404",
+  "hours": "Tuesday to Saturday 11:00 AM to 9:00 PM, closed Sunday and Monday",
+  "season": "none stated",
+  "kids": "\"a fun, family atmosphere\"",
+  "now": "Footer 2026",
+  "conf": "high",
+  "note": "",
+  "near": [
+   44.4908,
+   -73.1871
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Heritage Winooski Mill Museum",
+   "Winooski Memorial Library",
+   "Myers Memorial Pool",
+   "Perkins Museum of Geology",
+   "Fleming Museum of Art",
+   "Intervale Trail",
+   "Centennial Woods Natural Area",
+   "Winooski Gorge Natural Area"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://papa-franks.com/"
+   }
+  ],
+  "quotes": {
+   "location": "13 W Center St",
+   "menu": "a fun, family atmosphere",
+   "hours": "Tuesday to Saturday, 11:00 AM to 9:00 PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Pingala Café",
+  "t": "New North End, Burlington",
+  "county": "Chittenden",
+  "k": "café",
+  "w": "Casual all-vegan café between Leddy and Starr Farm, open breakfast through supper",
+  "m": "all",
+  "web": "pingalacafe.com",
+  "addr": "1353 North Ave, Burlington, VT 05408",
+  "hours": "Mon-Fri 7:30am-7:30pm, Sat-Sun 9:30am-7:30pm",
+  "season": "none stated",
+  "kids": "not stated",
+  "now": "Site live, no date",
+  "conf": "medium",
+  "note": "The only New North End spot with a readable page; check it is still open there. Also at One Mill St (Chace Mill)",
+  "near": [
+   44.5114,
+   -73.2513
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Fletcher Free Library New North End Branch",
+   "Gordon H. Paquette Ice Arena at Leddy Park",
+   "Leddy Park",
+   "Ethan Allen Park",
+   "Starr Farm Park",
+   "Ethan Allen Homestead Museum",
+   "Ethan Allen Homestead Park",
+   "Rock Point"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://pingalacafe.com/"
+   }
+  ],
+  "quotes": {
+   "location": "1353 North Ave",
+   "menu": "ALL VEGAN",
+   "hours": "Mon–Fri 7:30am–7:30pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Boxcar Bakery",
+  "t": "Essex Junction",
+  "county": "Chittenden",
+  "k": "bakery café",
+  "w": "Fresh pastries, cakes and coffee every day, near Brownell Library",
+  "m": "all",
+  "web": "boxcarbakeryvt.net",
+  "addr": "11 Park Street, Suite 101, Essex Junction, VT 05452",
+  "hours": "7AM-5PM every day",
+  "season": "none stated",
+  "kids": "not stated",
+  "now": "Page live December 31, 2026; footer 2022",
+  "conf": "medium",
+  "note": "",
+  "near": [
+   44.4897,
+   -73.1118
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Brownell Library",
+   "Champlain Valley Fair",
+   "Woodside Natural Area",
+   "Rossignol Community Park",
+   "Fort Ethan Allen Parade Grounds and Park",
+   "Brennan Community Park",
+   "Winooski Gorge Natural Area",
+   "Monkey Do!"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://boxcarbakeryvt.net/"
+   }
+  ],
+  "quotes": {
+   "location": "11 Park Street, Suite 101",
+   "menu": "fresh baked pastries, cakes, and coffee",
+   "hours": "7AM-5PM",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Uncommon Coffee",
+  "t": "Essex",
+  "county": "Chittenden",
+  "k": "café",
+  "w": "Breakfast, pastries and house-roasted coffee every day at the Essex Experience",
+  "m": "all",
+  "web": "uncommonvt.com",
+  "addr": "19 Essex Way, Essex, VT 05452",
+  "hours": "7a-3p Mon-Fri, 8a-4p Sat & Sun; kitchen open until 1pm daily",
+  "season": "none stated",
+  "kids": "not stated",
+  "now": "Footer 2027",
+  "conf": "high",
+  "note": "",
+  "near": [
+   44.5079,
+   -73.0807
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Essex Free Library",
+   "Sand Hill Park and Pool",
+   "Indian Brook Park",
+   "Brownell Library",
+   "Champlain Valley Fair",
+   "Woodside Natural Area",
+   "Fort Ethan Allen Parade Grounds and Park",
+   "Brennan Community Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://uncommonvt.com/"
+   }
+  ],
+  "quotes": {
+   "location": "19 Essex Way",
+   "menu": "Freshly roasted coffee, food, bakery, espresso",
+   "hours": "7a-3p Mon-Fri, 8a-4p Sat & Sun",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "The Spot on the Dock",
+  "t": "Burlington waterfront",
+  "county": "Chittenden",
+  "k": "family restaurant",
+  "w": "Summer restaurant on the lake with corn fritters, lobster rolls and a kids' menu",
+  "m": "6-9",
+  "web": "spotonthedock.com",
+  "addr": "1 King Street, Burlington VT 05401",
+  "hours": "7 days a week in season, rain or shine",
+  "season": "opens in mid-May and closes late September",
+  "kids": "menu has a \"Kids\" section",
+  "now": "\"See you in the spring of 2027\"; footer 2026",
+  "conf": "high",
+  "note": "Page lists hours on Instagram only",
+  "near": [
+   44.4744,
+   -73.2214
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
    "ECHO, Leahy Center for Lake Champlain",
    "Spirit of Ethan Allen",
+   "Waterfront Park",
    "Burlington Farmers' Market",
    "The Flynn",
+   "ReSOURCE Burlington",
    "Battery Park",
+   "Fletcher Free Library"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, menu",
+    "url": "https://spotonthedock.com/"
+   }
+  ],
+  "quotes": {
+   "location": "1 King Street",
+   "menu": "Lobster rolls: Yes we do!",
+   "hours": "",
+   "season": "opens in mid-May and closes late September"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Champ's Legendary Creemees",
+  "t": "ECHO, Burlington waterfront",
+  "county": "Chittenden",
+  "k": "ice cream",
+  "w": "Creemee truck beside ECHO, with the money going back to the science center",
+  "m": "6-9",
+  "web": "echovermont.org",
+  "addr": "1 College St., Burlington, VT 05401",
+  "hours": "Daily in season; hours not printed",
+  "season": "late May through early October; winter pop-up in ECHO's lobby December 26, 2026 to January 3, 2027, 11:00 AM to 4:30 PM",
+  "kids": "sprinkles, marshmallows and hot chocolate at the winter pop-up",
+  "now": "Winter pop-up running now; 2026 Creemee Challenge",
+  "conf": "high",
+  "note": "No museum ticket needed for the winter pop-up",
+  "near": [
+   44.4764,
+   -73.2212
+  ],
+  "nearSrc": "inside ECHO, Leahy Center for Lake Champlain",
+  "inside": "ECHO, Leahy Center for Lake Champlain",
+  "covers": [
+   "ECHO, Leahy Center for Lake Champlain",
+   "Spirit of Ethan Allen",
+   "Waterfront Park",
+   "Battery Park",
+   "Burlington Farmers' Market",
+   "The Flynn",
    "Fletcher Free Library",
    "ReSOURCE Burlington"
   ],
   "src": [
    {
-    "fact": "address, food",
-    "url": "https://vtrga.org/burlington-bay-market-and-cafe"
+    "fact": "summer season",
+    "url": "https://echovermont.org/?p=22488"
    },
    {
-    "fact": "2026, summer creemees",
-    "url": "https://www.helloburlingtonvt.com/creemee-challenge/"
+    "fact": "address, winter pop-up, no admission",
+    "url": "https://www.vermontpublic.org/vermont-events-calendar/event/champs-legendary-creemees-winter-pop-up-15-12-2026-14-02-19"
    }
   ],
   "quotes": {
-   "location": "125 Battery Street",
-   "menu": "Daily homemade specials",
+   "location": "1 College St.",
+   "menu": "Museum admission is not required",
+   "hours": "",
+   "season": "May 25 through early October"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Palmer Lane Maple",
+  "t": "Jericho",
+  "county": "Chittenden",
+  "k": "ice cream",
+  "w": "Maple shop with creemees on Route 15, close to the Old Red Mill",
+  "m": "6-9",
+  "web": "palmerlanemaple.com",
+  "addr": "19 Old Pump Road, Jericho, VT 05465",
+  "hours": "not stated",
+  "season": "Creemees late spring through fall, with occasional holiday offerings",
+  "kids": "not stated",
+  "now": "On the state maple association's creemee trail",
+  "conf": "medium",
+  "note": "Its own site could not be read",
+  "near": [
+   44.5066,
+   -72.9923
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Old Red Mill and Snowflake Bentley Exhibit",
+   "Mills Riverside Park",
+   "Jericho Farmers' Market",
+   "Deborah Rawson Memorial Library",
+   "Jericho Town Library",
+   "Sand Hill Park and Pool",
+   "Essex Free Library",
+   "Moore Park"
+  ],
+  "src": [
+   {
+    "fact": "address, season",
+    "url": "https://vermontmaple.org/visit/itineraries/vermont-maple-creemee-trail"
+   }
+  ],
+  "quotes": {
+   "location": "19 Old Pump Road",
+   "menu": "",
+   "hours": "",
+   "season": "Late spring through fall"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Sweetwaters",
+  "t": "Church Street, Burlington",
+  "county": "Chittenden",
+  "k": "family restaurant",
+  "w": "Church Street standby, back in 2026, with mac and cheese and tenders for kids",
+  "m": "all",
+  "web": "toasttab.com/local/order/sweetwaters-120-church-street",
+  "addr": "120 Church Street, Burlington, VT 05401",
+  "hours": "Sun, Mon, Wed, Thu 4-9 pm; Fri-Sat 11:30 am-10 pm; closed Tuesday",
+  "season": "none stated",
+  "kids": "Kids' menu: Kraft Mac & Cheese, Chicken Tenders, Hamburger, Grilled Cheese, Kid Nachos",
+  "now": "Reopened April 2026 (WCAX)",
+  "conf": "high",
+  "note": "Link is its own ordering page; no website found. Lunch only Friday and Saturday",
+  "near": [
+   44.4769,
+   -73.2125
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Burlington Farmers' Market",
+   "The Flynn",
+   "Fletcher Free Library",
+   "Waterfront Park",
+   "ECHO, Leahy Center for Lake Champlain",
+   "Spirit of Ethan Allen",
+   "Battery Park",
+   "ReSOURCE Burlington"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, kids' menu",
+    "url": "https://toast.app/r/sweetwaters-120-church-street/order"
+   },
+   {
+    "fact": "reopened",
+    "url": "https://www.wcax.com/2026/04/23/sweetwaters-is-back-after-4-year-hiatus/?outputType=amp"
+   }
+  ],
+  "quotes": {
+   "location": "120 Church Street",
+   "menu": "Kids: Grilled Cheese",
    "hours": "",
    "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
  },
  {
-  "n": "The Village Scoop",
-  "t": "Colchester village",
-  "county": "Chittenden",
-  "k": "ice cream",
-  "w": "Shakes, sundaes and ice cream cakes in the village",
-  "m": "6-8",
-  "web": "helloburlingtonvt.com/creemee-challenge",
-  "addr": "419 Main St, Colchester, VT",
-  "hours": "Open 7 days, 11 a.m. to 8:30 p.m. (summer 2026)",
-  "season": "none stated",
-  "kids": "not stated",
-  "now": "In the 2026 Creemee Challenge (to September 7, 2026)",
+  "n": "Maple City Diner",
+  "t": "St. Albans",
+  "county": "Franklin",
+  "k": "diner",
+  "w": "Family-owned diner with breakfast all day, by the start of the rail trail",
+  "m": "all",
+  "web": "maplecitydinervt.com",
+  "addr": "17 Swanton Road, St. Albans, VT 05478",
+  "hours": "7am-8pm per the Vermont Maple Festival's list",
+  "season": "no closing stated",
+  "kids": "\"Locally-owned Family Diner\"",
+  "now": "On the Maple Festival's current restaurant list; own site live",
   "conf": "medium",
-  "note": "The tourism page gives the street address without the shop's name or town in the text read; matched by address to map data. Opening and closing dates unknown: confirm",
+  "note": "ZIP is the city's; festival list prints none",
   "near": [
-   44.5477,
-   -73.1574
+   44.8258,
+   -73.0801
   ],
   "nearSrc": "leads",
   "inside": "",
   "covers": [
-   "Colchester Pond Natural Area",
-   "Colchester Causeway and Bike Ferry",
-   "Sam Mazza's Farm Market",
-   "Bayside Park",
-   "Spare Time Colchester",
-   "Fort Ethan Allen Parade Grounds and Park",
-   "Indian Brook Park",
-   "Woodside Natural Area"
+   "Missisquoi Valley Rail Trail: St. Albans trailhead",
+   "St. Albans Free Library",
+   "Welden Theatre",
+   "Saint Albans Museum",
+   "The Bright Side Play Place",
+   "Hard'ack Recreation Area and Aldis Hill",
+   "Hard'ack Pool",
+   "Collins Perley Sports and Fitness Center"
   ],
   "src": [
    {
-    "fact": "address, hours, 2026",
-    "url": "https://www.helloburlingtonvt.com/creemee-challenge/"
+    "fact": "family-owned, breakfast all day",
+    "url": "http://maplecitydinervt.com/"
+   },
+   {
+    "fact": "address, hours",
+    "url": "https://vtmaplefestival.org/lodging-restaurants"
+   },
+   {
+    "fact": "family-friendly, by the trail",
+    "url": "https://mvrailtrail.org/_files/ugd/cf375c_e86c34cfa4cf45f98dba81e2d6b81ad2.pdf"
    }
   ],
   "quotes": {
-   "location": "419 Main St",
+   "location": "17 Swanton Road, St. Albans, VT",
    "menu": "",
-   "hours": "Open 7 days",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "The Traveled Cup",
+  "t": "St. Albans",
+  "county": "Franklin",
+  "k": "café",
+  "w": "Pastries, lunch, smoothies and creemees next to Taylor Park",
+  "m": "all",
+  "web": "traveledcup.com",
+  "addr": "94 North Main Street, St. Albans, VT 05478",
+  "hours": "Mon-Fri 7am-5pm, Sat-Sun 8am-4pm",
+  "season": "no closing stated",
+  "kids": "not stated",
+  "now": "Own site posts current hours; on the Maple Festival's list",
+  "conf": "high",
+  "note": "Creemee months not posted",
+  "near": [
+   44.8132,
+   -73.0833
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "St. Albans Free Library",
+   "Welden Theatre",
+   "Saint Albans Museum",
+   "The Bright Side Play Place",
+   "Hard'ack Recreation Area and Aldis Hill",
+   "Hard'ack Pool",
+   "Collins Perley Sports and Fitness Center",
+   "St. Albans Bay Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours",
+    "url": "https://traveledcup.com/"
+   },
+   {
+    "fact": "lunch, ice cream, creemees",
+    "url": "https://mvrailtrail.org/_files/ugd/cf375c_e86c34cfa4cf45f98dba81e2d6b81ad2.pdf"
+   },
+   {
+    "fact": "next to Taylor Park",
+    "url": "https://vtmaplefestival.org/lodging-restaurants"
+   }
+  ],
+  "quotes": {
+   "location": "94 North Main Street",
+   "menu": "",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Trailside Baking Company",
+  "t": "St. Albans",
+  "county": "Franklin",
+  "k": "bakery",
+  "w": "Baguettes and butter croissants made with local grain, near the rail trail",
+  "m": "all",
+  "web": "trailsidebakingcompany.com",
+  "addr": "144 Sheldon Rd, St. Albans, VT 05478",
+  "hours": "6 a.m. to 6 p.m., closed Tuesdays (WCAX, April 2026)",
+  "season": "no closing stated",
+  "kids": "not stated",
+  "now": "Featured by WCAX on April 27, 2026",
+  "conf": "high",
+  "note": "Bread sells out early; page prints no ZIP (city's is 05478)",
+  "near": [
+   44.8264,
+   -73.0787
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Missisquoi Valley Rail Trail: St. Albans trailhead",
+   "St. Albans Free Library",
+   "Welden Theatre",
+   "Saint Albans Museum",
+   "The Bright Side Play Place",
+   "Hard'ack Recreation Area and Aldis Hill",
+   "Hard'ack Pool",
+   "Collins Perley Sports and Fitness Center"
+  ],
+  "src": [
+   {
+    "fact": "address",
+    "url": "https://www.trailsidebakingcompany.com/"
+   },
+   {
+    "fact": "open 2026, hours, trail",
+    "url": "https://www.wcax.com/2026/04/27/made-vermont-trailside-baking-company/?outputType=amp"
+   }
+  ],
+  "quotes": {
+   "location": "144 SHELDON RD",
+   "menu": "SOURDOUGH | PASTRY | LOCAL GRAINS",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Missing Piece Bakery",
+  "t": "Swanton",
+  "county": "Franklin",
+  "k": "bakery",
+  "w": "Scones, cupcakes, whoopie pies and cookies in the old Champlain Theatre",
+  "m": "all",
+  "web": "missingpiecebakery.com",
+  "addr": "3 Canada Street, Suite 2, Swanton, VT 05488",
+  "hours": "Tue-Fri 6am-2pm, Sat 7am-4pm, Sun 7am-1pm",
+  "season": "no closing stated",
+  "kids": "not stated",
+  "now": "Own page mentions 2027 cookie sale dates",
+  "conf": "high",
+  "note": "Closed Monday",
+  "near": [
+   44.9198,
+   -73.1252
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Swanton Public Library",
+   "Marble Mill Park",
+   "Swanton Recreation Park",
+   "Ronald F. Kilburn Transportation Museum",
+   "Lamoille Valley Rail Trail: Swanton trailhead",
+   "Swanton Beach",
+   "Highgate Library and Community Center",
+   "Highgate Arena"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, baked goods, 2027 note",
+    "url": "http://missingpiecebakery.com/"
+   },
+   {
+    "fact": "scones, theatre building",
+    "url": "https://www.swantonvt.gov/visit/eat-drink"
+   }
+  ],
+  "quotes": {
+   "location": "3 Canada Street, Suite 2",
+   "menu": "",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Steeple Market",
+  "t": "Fairfax",
+  "county": "Franklin",
+  "k": "deli",
+  "w": "Village market with a deli and food to go, a short way from the rec path",
+  "m": "all",
+  "web": "steeplemarket.com",
+  "addr": "1098 Main Street, Fairfax, VT 05454",
+  "hours": "Mon-Fri 6am-8pm, Sat 7am-8pm, Sun 7am-7:30pm; deli closes 30 minutes earlier",
+  "season": "no closing stated",
+  "kids": "not stated",
+  "now": "Page last modified May 2026",
+  "conf": "high",
+  "note": "Mostly takeout",
+  "near": [
+   44.6635,
+   -73.0087
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Fairfax Community Park and Recreation Path",
+   "Fairfax Community Library",
+   "Georgia Public Library"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, deli",
+    "url": "http://steeplemarket.com/"
+   }
+  ],
+  "quotes": {
+   "location": "1098 Main Street",
+   "menu": "Food To-Go",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Greenwood Bakery & Deli",
+  "t": "Richford",
+  "county": "Franklin",
+  "k": "deli",
+  "w": "Burgers, subs and a kids' menu with popcorn chicken and corn dogs",
+  "m": "all",
+  "web": "toast.app/r/greenwood-bakery-deli-101-main-st/order",
+  "addr": "101 Main St, Richford, VT 05476",
+  "hours": "Wed 11-2, Thu 11-7, Fri-Sat 7:30-7, Sun 7:30-2; closed Mon-Tue",
+  "season": "no closing stated",
+  "kids": "Kids Menu: chicken strips, nuggets, popcorn chicken, hot dog or corn dog, hamburger",
+  "now": "Online ordering menu live",
+  "conf": "high",
+  "note": "Closed Monday and Tuesday",
+  "near": [
+   44.9946,
+   -72.6731
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [],
+  "src": [
+   {
+    "fact": "address, hours, kids' menu",
+    "url": "https://toast.app/r/greenwood-bakery-deli-101-main-st/order"
+   }
+  ],
+  "quotes": {
+   "location": "101 Main St, Richford, VT 05476",
+   "menu": "Kids Menu",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Flower to Flour Bakery",
+  "t": "Enosburg Falls",
+  "county": "Franklin",
+  "k": "bakery",
+  "w": "Maple banana bread and other home baking on Enosburg's Main Street",
+  "m": "all",
+  "web": "flowertoflourbakeryllc.com",
+  "addr": "355 Main Street, Enosburg Falls, VT 05450",
+  "hours": "Mon-Wed 7am-7:30pm, Thu 4-8pm, Fri 7am-8:30pm, Sat 7am-3:30pm, closed Sun",
+  "season": "no closing stated",
+  "kids": "not stated",
+  "now": "Own site live and on the town's eat page; no 2026 date",
+  "conf": "medium",
+  "note": "Closed Sunday; call before pinning, page has no date and the copy read was of unknown age",
+  "near": [
+   44.9076,
+   -72.8049
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Enosburgh Public Library",
+   "Enosburgh Historical Society Museum",
+   "Lake Carmi State Park"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, banana bread",
+    "url": "http://flowertoflourbakeryllc.com/"
+   },
+   {
+    "fact": "on the town's list",
+    "url": "https://www.enosburghvt.org/eat"
+   }
+  ],
+  "quotes": {
+   "location": "355 Main Street",
+   "menu": "Homemade Maple Banana Bread",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Burton Island Bistro",
+  "t": "Burton Island State Park, St. Albans",
+  "county": "Franklin",
+  "k": "café",
+  "w": "Breakfast, lunch and to-go salads at the island's small store and café",
+  "m": "6-8",
+  "web": "vtstateparks.com/burton.html",
+  "addr": "2714 Hathaway Point Rd, St. Albans, VT 05481",
+  "hours": "",
+  "season": "Park runs Memorial Day weekend through Labor Day weekend; the bistro has no dates of its own",
+  "kids": "not stated",
+  "now": "On the state park's page",
+  "conf": "medium",
+  "note": "Island food: reached only by the ferry from Kill Kare, so show it only for Burton Island. Printed address is the ferry landing",
+  "near": [
+   44.7762,
+   -73.199
+  ],
+  "nearSrc": "leads",
+  "inside": "Burton Island State Park",
+  "covers": [
+   "Burton Island State Park",
+   "Kill Kare State Park"
+  ],
+  "src": [
+   {
+    "fact": "bistro, season, address",
+    "url": "https://vtstateparks.com/burton.html"
+   }
+  ],
+  "quotes": {
+   "location": "2714 Hathaway Point Rd",
+   "menu": "",
+   "hours": "",
    "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
@@ -1667,13 +2623,13 @@
   "w": "Bagels, soup and sandwiches on homemade bread, near the village center",
   "m": "all",
   "web": "wallysplacevt.com",
-  "addr": "260 Rte 2, South Hero, VT 05486",
-  "hours": "Mon-Fri 6-2, Sat-Sun 7-2",
+  "addr": "54 Community Ln, South Hero, VT 05486",
+  "hours": "7am-2pm every day",
   "season": "Salads, bialys and sticky buns \"year round\"",
   "kids": "not stated",
   "now": "In the islands chamber's 2025-26 guide",
   "conf": "high",
-  "note": "",
+  "note": "An older copy of its page and the chamber guide still print 260 Route 2",
   "near": [
    44.6466,
    -73.2972
@@ -1692,6 +2648,10 @@
   ],
   "src": [
    {
+    "fact": "address, hours",
+    "url": "https://www.wallysplacevt.com/"
+   },
+   {
     "fact": "address, hours, food, year round",
     "url": "http://www.wallysplacevt.com/"
    },
@@ -1701,9 +2661,9 @@
    }
   ],
   "quotes": {
-   "location": "260 Rte 2",
-   "menu": "sandwiches with homemade bread",
-   "hours": "",
+   "location": "54 Community Ln",
+   "menu": "",
+   "hours": "We are open 7am-2pm every day!",
    "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
@@ -1751,7 +2711,7 @@
   ],
   "quotes": {
    "location": "500 Route 2",
-   "menu": "hot and cold sandwiches",
+   "menu": "",
    "hours": "",
    "season": ""
   },
@@ -1762,16 +2722,16 @@
   "t": "Alburgh",
   "county": "Grand Isle",
   "k": "bakery café",
-  "w": "Bakery and country store with a dining room, ice cream and candy",
+  "w": "Breakfast sandwiches, subs, ice cream and kids' meals that come with a toy",
   "m": "all",
   "web": "vtbakehouse.com",
-  "addr": "74 South Main St, Alburgh, VT 05440",
+  "addr": "74 South Main Street, Alburgh, VT 05440",
   "hours": "Wed-Sat 9-6, Sun 9-2",
   "season": "no closing stated",
-  "kids": "\"we welcome diners young and old\"",
+  "kids": "Kids Meals: nuggets, burgers, PB&J, grilled cheese, each with fries, a toy and a cookie",
   "now": "Own site live; no 2026 date printed",
   "conf": "medium",
-  "note": "Closed Monday and Tuesday; hours are marked temporary; page prints no ZIP (town's is 05440)",
+  "note": "Closed Monday and Tuesday; hours are marked temporary; online ordering was off when read",
   "near": [
    44.9758,
    -73.3007
@@ -1787,6 +2747,10 @@
    {
     "fact": "address, hours, family wording",
     "url": "http://www.vtbakehouse.com/"
+   },
+   {
+    "fact": "menu, kids' meals, ZIP",
+    "url": "https://www.vtbakehouse.com/online-ordering"
    }
   ],
   "quotes": {
@@ -1794,6 +2758,107 @@
    "menu": "Vermont products, Ice Cream, Candy and More!",
    "hours": "",
    "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Hero's Welcome",
+  "t": "North Hero",
+  "county": "Grand Isle",
+  "k": "general store",
+  "w": "Century-old general store with a deli counter, a bakery and a café",
+  "m": "all",
+  "web": "heroswelcome.com",
+  "addr": "3537 US Route 2, North Hero, VT 05474",
+  "hours": "Store daily 8am-5pm; deli daily 10:30am-3:30pm",
+  "season": "Hours \"adjusted seasonally\"; closed Christmas, Easter and Thanksgiving",
+  "kids": "not stated",
+  "now": "Copyright 2027; in the islands chamber's 2025-26 guide",
+  "conf": "high",
+  "note": "",
+  "near": [
+   44.8163,
+   -73.2912
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "North Hero Public Library",
+   "Hookenspoon Museum",
+   "Knight Point State Park",
+   "Isle La Motte Historical Society",
+   "Goodsell Ridge Fossil Preserve",
+   "Alburgh Dunes State Park",
+   "Fisk Quarry Preserve"
+  ],
+  "src": [
+   {
+    "fact": "address",
+    "url": "https://www.heroswelcome.com/"
+   },
+   {
+    "fact": "hours, closings",
+    "url": "https://www.heroswelcome.com/hours"
+   },
+   {
+    "fact": "century-old, bakery and café",
+    "url": "https://www.champlainislands.com/img/ResourceGuide2025-26 Final.pdf"
+   }
+  ],
+  "quotes": {
+   "location": "3537 US Route 2",
+   "menu": "",
+   "hours": "Deli: Open daily, 10:30am to 3:30pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Seb's Snack Bar",
+  "t": "South Hero",
+  "county": "Grand Isle",
+  "k": "ice cream",
+  "w": "Snack bar food, maple creemees and more than 30 ice cream flavors",
+  "m": "5-9",
+  "web": "vivamarketplacevt.com/sebs-snack-bar.html",
+  "addr": "295 US-2, South Hero, VT 05486",
+  "hours": "",
+  "season": "Back April 28, 2027; closing date not printed",
+  "kids": "not stated",
+  "now": "Thanks customers for its 2026 season and gives its 2027 opening date",
+  "conf": "medium",
+  "note": "Fall closing date not printed; September is our last sure-enough month",
+  "near": [
+   44.6464,
+   -73.303
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Landon Community Trail",
+   "South Hero Recreation Park",
+   "Worthen Library",
+   "Hackett's Orchard",
+   "Snow Farm Summer Concerts",
+   "Ed Weed Fish Culture Station",
+   "Roy Marsh Trail",
+   "Grand Isle Free Library"
+  ],
+  "src": [
+   {
+    "fact": "2026 season, 2027 opening",
+    "url": "https://www.vivamarketplacevt.com/sebs-snack-bar.html"
+   },
+   {
+    "fact": "address, menu",
+    "url": "https://www.champlainislands.com/img/ResourceGuide2025-26 Final.pdf"
+   }
+  ],
+  "quotes": {
+   "location": "295 US-2, South Hero, VT 05486",
+   "menu": "",
+   "hours": "",
+   "season": "Thank you all for a fabulous 2026 season!"
   },
   "status": "UNCHECKED: read once, no pin"
  },
@@ -3242,6 +4307,649 @@
    "location": "244 River Street, Springfield, Vt.",
    "menu": "apple-stuffed French toast",
    "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Barnard General Store",
+  "t": "Barnard",
+  "county": "Windsor",
+  "k": "general store",
+  "w": "Breakfast and sandwiches from the deli, and ice cream in season, right on Silver Lake",
+  "m": "all",
+  "web": "bgsvt.com",
+  "addr": "6134 VT Route 12, Barnard, VT 05031",
+  "hours": "Mon-Sat 7am-7pm, Sun 8am-6pm; sandwiches 10-4, grill to 3",
+  "season": "Ice cream seasonal",
+  "kids": "not stated",
+  "now": "Own page live with daily hours and a note on a freezer repair; no printed date",
+  "conf": "high",
+  "note": "Number: 6134 matches the state address file and an older travel article; the Woodstock town site prints 6231. Freezer was down when read",
+  "near": [
+   43.7284,
+   -72.6187
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Silver Lake State Park, Barnard",
+   "Charles B. Danforth Library",
+   "Amity Pond Natural Area"
+  ],
+  "src": [
+   {
+    "fact": "hours, food, lake",
+    "url": "https://www.bgsvt.com/"
+   },
+   {
+    "fact": "ZIP, food (number differs)",
+    "url": "https://www.woodstockvt.com/the-town/blog/best-of-country-stores"
+   },
+   {
+    "fact": "street number",
+    "url": "https://happyvermont.com/?p=4653"
+   }
+  ],
+  "quotes": {
+   "location": "Located right on Silver Lake",
+   "menu": "Sandwiches made10am-4pm daily",
+   "hours": "7am - 7pm Monday- Saturday",
+   "season": "(seasonally)"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "The Original General Store",
+  "t": "Pittsfield",
+  "county": "Windsor",
+  "k": "general store",
+  "w": "Breakfast sandwiches, fresh juice and Friday-night pizza on Route 100",
+  "m": "all",
+  "web": "theoriginalgeneralstore.com",
+  "addr": "3963 Rte 100, Pittsfield, VT 05762",
+  "hours": "Mon-Thu 9-4, Fri 9-5, Sat 8-6, Sun 8-4",
+  "season": "not stated",
+  "kids": "not stated",
+  "now": "Own page live with full week hours; held vendor events in late 2025",
+  "conf": "medium",
+  "note": "Pittsfield is in Rutland County; listed here because it serves Stockbridge. Page has no date",
+  "near": [
+   43.7729,
+   -72.8132
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Belcher Library, Stockbridge",
+   "Stockbridge Common"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, food",
+    "url": "https://theoriginalgeneralstore.com/"
+   },
+   {
+    "fact": "open 7 days, food all day",
+    "url": "https://community.sevendaysvt.com/location/original-general-store-2523038"
+   }
+  ],
+  "quotes": {
+   "location": "3963 Rte 100, Pittsfield, VT, 05762",
+   "menu": "a breakfast sandwich",
+   "hours": "Monday-Thursday 9am until 4pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Big Fatty's BBQ",
+  "t": "White River Junction",
+  "county": "Windsor",
+  "k": "barbecue",
+  "w": "Ribs, pulled pork and mac and cheese, with mini burgers and tenders for kids",
+  "m": "all",
+  "web": "bigfattybbq.com",
+  "addr": "186 S. Main St., White River Junction, VT 05001",
+  "hours": "Wed-Sat 11:45am-8pm, Sun 11:45am-4:15pm, closed Mon-Tue",
+  "season": "not stated",
+  "kids": "Kid's Mac & Cheese, Kid's Chicken Tenders, 2 Mini Cheeseburgers and more",
+  "now": "Live online ordering page with current prices",
+  "conf": "high",
+  "note": "Headline on the ordering page says Sunday to 8; the table says 4:15",
+  "near": [
+   43.6461,
+   -72.3183
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Lyman Point Park",
+   "Wendell A. Barwood Arena",
+   "Northern Stage",
+   "Hartford Library",
+   "Ratcliffe Park, White River Junction",
+   "Hurricane Forest Wildlife Refuge",
+   "Sherman Manning Pool",
+   "Kilowatt Park, Wilder"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, kids' plates, dishes",
+    "url": "https://toast.app/r/big-fattys-bbq-186-s-main-st/order"
+   }
+  ],
+  "quotes": {
+   "location": "186 S. Main St., White River Junction, VT 05001",
+   "menu": "Kid's Mac & Cheese",
+   "hours": "11:45 am to 8:00 pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "The Whistle Stop",
+  "t": "Wilder",
+  "county": "Windsor",
+  "k": "ice cream",
+  "w": "Soft-serve creemees in 145 flavors, sundaes, shakes and hot sausages",
+  "m": "4-10",
+  "web": "thewhistlestopvt.com",
+  "addr": "50 Depot Street, Wilder, VT 05088",
+  "hours": "Mon-Thu 3-8pm, Fri-Sun 11am-9pm",
+  "season": "Closed December 20, 2026 for the winter; back in March, date to be posted",
+  "kids": "'The Whistle Stop Family'",
+  "now": "Posts from December 2026 about its first full season in 2027",
+  "conf": "high",
+  "note": "New owners in late 2026. Months held to April-October until the March date is posted; it may run March to December",
+  "near": [
+   43.673,
+   -72.3082
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Frost Park, Wilder",
+   "Wilder Club & Library",
+   "Kilowatt Park, Wilder",
+   "Hartford Library",
+   "Norwich Public Library",
+   "Barrett Playground and Pizza Oven",
+   "Milton Frye Nature Area",
+   "Maxfield Outdoor Sports Complex"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, season, menu",
+    "url": "http://www.thewhistlestopvt.com/"
+   }
+  ],
+  "quotes": {
+   "location": "50 Depot Street, Wilder, VT 05088",
+   "menu": "145 signature flavors",
+   "hours": "Mon - Thu: 3 PM - 8 PM",
+   "season": "We're closing up the station for our winter break"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Off the Rails",
+  "t": "Ludlow",
+  "county": "Windsor",
+  "k": "family restaurant",
+  "w": "Pizza, burgers and sandwiches near Okemo, with a game room for the kids",
+  "m": "all",
+  "web": "offtherailsvt.com",
+  "addr": "64 Pond Street, Ludlow, VT 05149",
+  "hours": "From 3pm Mon, Wed-Sat; from noon Sun; closed Tue; noon daily Dec 26-Jan 3",
+  "season": "Relax 'anytime of year'",
+  "kids": "family friendly dining room; a game room for the kids",
+  "now": "Menu file dated January 21, 2026; holiday-week hours posted",
+  "conf": "high",
+  "note": "Also a bar with live music; the page itself calls the dining room family friendly. Two sets of weekend hours on the page",
+  "near": [
+   43.4017,
+   -72.7075
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Okemo Mountain Resort",
+   "Fletcher Memorial Library",
+   "Dorsey Park",
+   "Black River Academy Museum",
+   "West Hill Recreation Area",
+   "Buttermilk Falls",
+   "Ludlow Farmers Market"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, game room, dishes",
+    "url": "http://www.offtherailsvt.com/"
+   }
+  ],
+  "quotes": {
+   "location": "64 Pond Street | Ludlow VT 05149",
+   "menu": "signature pizzas, sandwiches, and burgers",
+   "hours": "Open at noon daily with regular closing hours",
+   "season": "anytime of year"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Base Lodge Café at Okemo",
+  "t": "Ludlow",
+  "county": "Windsor",
+  "k": "cafeteria",
+  "w": "Burgers, mac and cheese and soup inside the Clock Tower lodge",
+  "m": "12-3",
+  "web": "okemo.com/explore-the-resort/during-your-stay/dining/base68.aspx",
+  "addr": "77 Okemo Ridge Road, Ludlow, VT 05149",
+  "hours": "Mon-Fri 8am-4pm, weekends and holidays 7am-4pm",
+  "season": "Winter only",
+  "kids": "not stated",
+  "now": "Menu labeled Winter 2026-2027",
+  "conf": "high",
+  "note": "Address is the Clock Tower base area's",
+  "near": [
+   43.4019,
+   -72.7173
+  ],
+  "nearSrc": "inside Okemo Mountain Resort",
+  "inside": "Okemo Mountain Resort",
+  "covers": [
+   "Okemo Mountain Resort",
+   "Fletcher Memorial Library",
+   "Dorsey Park",
+   "Black River Academy Museum",
+   "West Hill Recreation Area"
+  ],
+  "src": [
+   {
+    "fact": "hours, food, winter",
+    "url": "https://www.okemo.com/explore-the-resort/during-your-stay/dining/base68.aspx"
+   },
+   {
+    "fact": "address",
+    "url": "https://okemo.com/explore-the-resort/about-the-resort/getting-here.aspx"
+   }
+  ],
+  "quotes": {
+   "location": "Inside the Clock Tower Base Lodge",
+   "menu": "grab and go comfort food",
+   "hours": "Monday - Friday: 8am - 4pm",
+   "season": "Winter Only"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Cockadoodle Pizza Cafe",
+  "t": "Bethel",
+  "county": "Windsor",
+  "k": "pizza",
+  "w": "Pizza, panini, wraps and salads, with spaghetti and mac and cheese for kids",
+  "m": "all",
+  "web": "cockadoodlepizzacafe.com",
+  "addr": "235 Main St, Bethel, VT 05032",
+  "hours": "Wed-Thu 11:30-8, Fri 11:30-9, Sat 12-8, closed Sun-Tue",
+  "season": "not stated",
+  "kids": "For the Kids: spaghetti with marinara, spaghetti with meatball, mac & cheese",
+  "now": "2026 menu image and new November hours on its page; online ordering live",
+  "conf": "high",
+  "note": "Page also mentions Taco Tuesday 5-8, which conflicts with closed Tuesday",
+  "near": [
+   43.8313,
+   -72.6338
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Bethel Public Library",
+   "Bethel Recreation Center",
+   "Peavine Park",
+   "Bethel Woods Trails",
+   "Carla's Meadow",
+   "Bethel Drive-In"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, 2026 menu file",
+    "url": "http://cockadoodlepizzacafe.com/"
+   },
+   {
+    "fact": "kids' plates, dishes",
+    "url": "https://www.toasttab.com/local/order/cockadoodle-pizza-cafe-235-main-street"
+   }
+  ],
+  "quotes": {
+   "location": "235 Main St Bethel, VT 05032",
+   "menu": "For the Kids",
+   "hours": "Starting November 1st",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "White Cottage Snack Bar",
+  "t": "Woodstock",
+  "county": "Windsor",
+  "k": "takeout",
+  "w": "Burgers, onion rings and 30 ice cream flavors, with a shallow river to wade in",
+  "m": "5-9",
+  "web": "whitecottagesnackbar.com",
+  "addr": "863 W Woodstock Rd, Woodstock, VT 05091",
+  "hours": "Daily from 11am; to 10pm July and August",
+  "season": "First Friday in May to Columbus Day",
+  "kids": "Moms bring the towels and bathing suits – the kids are going in!",
+  "now": "Town listing updated June 2026 and named in May 2026 ice cream coverage",
+  "conf": "high",
+  "note": "Runs to about October 12; months end at September so October visitors aren't sent late. Number: 863 matches the state address file; other pages print 462 and 823",
+  "near": [
+   43.6173,
+   -72.5397
+  ],
+  "nearSrc": "estimate",
+  "inside": "",
+  "covers": [
+   "Norman Williams Public Library",
+   "Marsh-Billings-Rockefeller National Historical Park",
+   "Woodstock Recreation Center Pools",
+   "Vail Field and Ice Rink",
+   "Faulkner Trail",
+   "Mount Peg",
+   "Woodstock Covered Bridges",
+   "Union Arena"
+  ],
+  "src": [
+   {
+    "fact": "season, hours, food",
+    "url": "https://whitecottagesnackbar.com/"
+   },
+   {
+    "fact": "address, river",
+    "url": "https://www.woodstockvt.com/the-town/blog/best-of-iconic-ice-cream-stops"
+   }
+  ],
+  "quotes": {
+   "location": "863 W Woodstock Rd, Woodstock, VT 05091",
+   "menu": "30 ice cream flavors",
+   "hours": "Open Daily at 11:00am",
+   "season": "First Friday in May - Columbus Day"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Woodstock Farmers' Market",
+  "t": "Woodstock",
+  "county": "Windsor",
+  "k": "deli",
+  "w": "Grab-and-go sandwiches and salads, plus cookies and pies from its own bakehouse",
+  "m": "all",
+  "web": "woodstockfarmersmarket.com",
+  "addr": "979 W. Woodstock Road, Woodstock, VT 05091",
+  "hours": "Tue-Sun 8am-7pm, closed Mon",
+  "season": "Year-round",
+  "kids": "not stated",
+  "now": "Home page promotes ringing in 2027; town listing updated September 2026",
+  "conf": "high",
+  "note": "A year-round food store, not the outdoor Market on the Green. Seating not stated",
+  "near": [
+   43.6168,
+   -72.5422
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Norman Williams Public Library",
+   "Marsh-Billings-Rockefeller National Historical Park",
+   "Woodstock Recreation Center Pools",
+   "Vail Field and Ice Rink",
+   "Faulkner Trail",
+   "Mount Peg",
+   "Woodstock Covered Bridges",
+   "Union Arena"
+  ],
+  "src": [
+   {
+    "fact": "address, year-round, dates",
+    "url": "http://woodstockfarmersmarket.com/"
+   },
+   {
+    "fact": "hours, food",
+    "url": "https://www.woodstockvt.com/business/woodstock-farmers-market/"
+   }
+  ],
+  "quotes": {
+   "location": "979 W. Woodstock Road, Woodstock VT 05091",
+   "menu": "grab-and-go sandwiches and salads",
+   "hours": "",
+   "season": "a bustling, year-round store"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Boston Dreams",
+  "t": "Windsor",
+  "county": "Windsor",
+  "k": "café",
+  "w": "Bagels, waffles, panini and chili, and a dozen ice cream flavors",
+  "m": "all",
+  "web": "bostondreams.com",
+  "addr": "7 State St., Windsor, VT 05089",
+  "hours": "7:30am-4pm daily (May 2026 newspaper list)",
+  "season": "not stated",
+  "kids": "not stated",
+  "now": "Listed open daily in the Valley News, May 2, 2026; own page takes online orders",
+  "conf": "high",
+  "note": "Own page prints no hours",
+  "near": [
+   43.48,
+   -72.3869
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "American Precision Museum",
+   "Windsor Common",
+   "Paradise Park and Lake Runnemede",
+   "Mount Ascutney State Park",
+   "Hartland Public Library",
+   "Sumner's Falls",
+   "Hartland Covered Bridges"
+  ],
+  "src": [
+   {
+    "fact": "address, food",
+    "url": "http://bostondreams.com/"
+   },
+   {
+    "fact": "open in 2026, hours",
+    "url": "https://vnews.com/2026/05/02/ice-cream-shops-open-expand-hours-for-the-season/"
+   }
+  ],
+  "quotes": {
+   "location": "7 State St. Windsor, VT 05089",
+   "menu": "Bagels, Waffles, Paninis, and Award-Winning Chili",
+   "hours": "",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Frazer's Place",
+  "t": "Windsor",
+  "county": "Windsor",
+  "k": "family restaurant",
+  "w": "Family-run spot for breakfast, burgers, seafood and ice cream every day of the week",
+  "m": "all",
+  "web": "frazersplace.com",
+  "addr": "2066 Route 5 N, Windsor, VT 05089",
+  "hours": "7am-8pm daily (May 2026 newspaper list)",
+  "season": "not stated",
+  "kids": "a family run business",
+  "now": "Listed open daily in the Valley News, May 2, 2026",
+  "conf": "high",
+  "note": "North of town, handy for Hartland. Own page prints no hours",
+  "near": [
+   43.4955,
+   -72.3881
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "American Precision Museum",
+   "Windsor Common",
+   "Paradise Park and Lake Runnemede",
+   "Mount Ascutney State Park",
+   "Hartland Public Library",
+   "Sumner's Falls",
+   "Hartland Covered Bridges"
+  ],
+  "src": [
+   {
+    "fact": "address, food, every day",
+    "url": "https://frazersplace.com/"
+   },
+   {
+    "fact": "open in 2026, hours",
+    "url": "https://vnews.com/2026/05/02/ice-cream-shops-open-expand-hours-for-the-season/"
+   }
+  ],
+  "quotes": {
+   "location": "2066 Route 5 N, Windsor VT 05089",
+   "menu": "some of the best burgers, seafood, ice cream",
+   "hours": "breakfast, lunch and dinner seven days a week",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Corduroy Café at Saskadena Six",
+  "t": "South Pomfret",
+  "county": "Windsor",
+  "k": "cafeteria",
+  "w": "Grilled cheese with Vermont cheddar, chili, stew and fries at the ski hill",
+  "m": "12-3",
+  "web": "saskadenasix.com/more/dining",
+  "addr": "247 Stage Rd, South Pomfret, VT 05067",
+  "hours": "9am-4pm on all operating days",
+  "season": "Ski season operating days",
+  "kids": "not stated",
+  "now": "Menus labeled 2026-27",
+  "conf": "high",
+  "note": "Open only on ski operating days",
+  "near": [
+   43.6651,
+   -72.5432
+  ],
+  "nearSrc": "inside Saskadena Six",
+  "inside": "Saskadena Six",
+  "covers": [
+   "Saskadena Six",
+   "ArtisTree Community Arts Center",
+   "Abbott Memorial Library",
+   "Woodstock Nordic Center",
+   "Union Arena"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, dishes, menu year",
+    "url": "https://saskadenasix.com/more/dining"
+   }
+  ],
+  "quotes": {
+   "location": "247 Stage Rd, South Pomfret, Vermont, 05067",
+   "menu": "the classic grilled cheese with Vermont cheddar",
+   "hours": "Corduroy Café (9am–4pm)",
+   "season": "on all operating days"
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Route 106 North Market & Deli",
+  "t": "North Springfield",
+  "county": "Windsor",
+  "k": "deli",
+  "w": "Grinders and deli sandwiches on Route 106, on the way to Stoughton Pond",
+  "m": "all",
+  "web": "rt106market.com",
+  "addr": "112 Route 106 N, Springfield, VT 05150",
+  "hours": "Mon-Sat 8am-6pm (deli to 5), Sun 10am-3pm (deli to 2)",
+  "season": "not stated",
+  "kids": "not stated",
+  "now": "Own page live with full hours; no date",
+  "conf": "medium",
+  "note": "Page prints ZIP 05105, a slip: the state address file has 05150. Check the name and that it is not just a gas-station counter",
+  "near": [
+   43.344,
+   -72.532
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "Springweather Nature Area",
+   "North Springfield Bog",
+   "Stoughton Pond Recreation Area",
+   "Hartness Park",
+   "Riverside Park, Springfield",
+   "Weathersfield Town Forest"
+  ],
+  "src": [
+   {
+    "fact": "address, hours, sandwiches",
+    "url": "http://www.rt106market.com/"
+   }
+  ],
+  "quotes": {
+   "location": "112 Route 106 N, Springfield, VT 05105",
+   "menu": "Voted Best Grinder and Sandwiches by the Eagle Times",
+   "hours": "Deli closes at 5:00 pm",
+   "season": ""
+  },
+  "status": "UNCHECKED: read once, no pin"
+ },
+ {
+  "n": "Chloe's Market",
+  "t": "Plymouth",
+  "county": "Windsor",
+  "k": "general store",
+  "w": "Route 100 market with a deli, groceries and local goods, near the Coolidge site",
+  "m": "all",
+  "web": "chloesmarketvt.com",
+  "addr": "5543 Route 100, Plymouth, VT 05056",
+  "hours": "Mon-Thu 7:30-5:30, Fri 7:30-6:30, Sat 8-6:30, Sun 8-5:30",
+  "season": "not stated",
+  "kids": "not stated",
+  "now": "Own page live with full-week hours; no sign of closing in one search",
+  "conf": "medium",
+  "note": "Weakest pick: page dates from April 2024, it also sells gas, and the made food (breakfast sandwiches, soup) was only a plan in an October 2023 story. Worth a phone call",
+  "near": [
+   43.5329,
+   -72.7414
+  ],
+  "nearSrc": "leads",
+  "inside": "",
+  "covers": [
+   "President Calvin Coolidge State Historic Site",
+   "Plymouth Cheese Factory",
+   "Coolidge State Park",
+   "Camp Plymouth State Park",
+   "Tyson Library"
+  ],
+  "src": [
+   {
+    "fact": "hours, deli, address",
+    "url": "http://www.chloesmarketvt.com/"
+   },
+   {
+    "fact": "ZIP",
+    "url": "https://vtrga.org/chloes-market"
+   }
+  ],
+  "quotes": {
+   "location": "5543 Route 100, Plymouth, VT",
+   "menu": "Grocery items, deli, gas and more!",
+   "hours": "Mon to Thu: 7:30 am to 5:30 pm",
    "season": ""
   },
   "status": "UNCHECKED: read once, no pin"
