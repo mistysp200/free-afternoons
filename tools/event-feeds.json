@@ -1692,5 +1692,48 @@
    {"at":"Wiggin Memorial Library","type":"jsonld","url":"https://strathamnh.assabetinteractive.com/calendar/upcoming-events/","months":2,"skip":"\\bteens?\\b|adult|senior|closed|board|trustee|book (club|group|discussion)|esl|tech help|medicare|resume|job|mah ?jongg|yoga|knit|tax|meeting room|study room|quilt|bridge club|cribbage"}
  ]
 },
-"vt": {"tz": "America/New_York", "feeds": []}
+"vt": {
+    "tz": "America/New_York",
+    "feeds": [
+      {"at":"Bixby Memorial Free Library","type":"tribe","url":"https://bixbylibrary.org"},
+      {"at":"Lawrence Memorial Library","type":"squarespace","url":"https://www.lawrencelibraryvt.org/kids-events"},
+      {"at":"Middlebury Snowbowl","type":"tribe","url":"https://middleburysnowbowl.com"},
+      {"at":"Rikert Outdoor Center","type":"tribe","url":"https://rikertoutdoor.com"},
+      {"at":"Bennington Free Library","type":"gcal","url":"https://benningtonfreelibrary.org/calendar/","id":"asrvsk3dbe7743ephvpluii8ug@group.calendar.google.com"},
+      {"at":"Bennington Museum","type":"tribe","url":"https://benningtonmuseum.org"},
+      {"at":"Winhall Memorial Library","type":"gcal","url":"http://www.winhallmemoriallibrary.org/","id":"winhallmemoriallibrary@gmail.com"},
+      {"at":"Children's Museum of the Northeast Kingdom","type":"squarespace","url":"https://www.cmnekvermont.org/events"},
+      {"at":"Davies Memorial Library","type":"tribe","url":"https://daviesmemoriallibrary.org"},
+      {"at":"Bolton Valley","type":"tribe","url":"https://www.boltonvalley.com"},
+      {"at":"Brownell Library","type":"tribe","url":"https://brownelllibrary.org"},
+      {"at":"Carpenter-Carse Library","type":"squarespace","url":"https://www.carpentercarse.org/all-programs?category=Children's%20Programming"},
+      {"at":"Catamount Outdoor Family Center","type":"tribe","url":"https://catamountoutdoor.org"},
+      {"at":"Pierson Library","type":"tribe","url":"https://piersonlibrary.org"},
+      {"at":"Shelburne Museum","type":"tribe","url":"https://shelburnemuseum.org"},
+      {"at":"Haston Library","type":"gcal","url":"https://franklinhastonlibraryvt.org/news-and-events/","id":"librarian@hastonlibraryvt.org"},
+      {"at":"Swanton Public Library","type":"tribe","url":"https://swantonlibrary.org"},
+      {"at":"Worthen Library","type":"tribe","url":"https://worthenlibrary.org"},
+      {"at":"Smugglers' Notch Resort","type":"tribe","url":"https://www.smuggs.com"},
+      {"at":"Town of Wolcott","type":"tribe","url":"https://wolcottvt.org"},
+      {"at":"Ainsworth Public Library","type":"gcal","url":"https://ainworthpubliclibrary.org/","id":"ainsworthpubliclibrary@gmail.com"},
+      {"at":"Blake Memorial Library","type":"tribe","url":"https://blakememorial.org"},
+      {"at":"Tunbridge Public Library","type":"squarespace","url":"https://www.tunbridgelibrary.org/events"},
+      {"at":"John W. Simpson Memorial Library","type":"squarespace","url":"https://www.jwsimpsonmemorial.org/events-2"},
+      {"at":"Paramount Theatre","type":"tribe","url":"https://paramountvt.org"},
+      {"at":"Sherburne Memorial Library","type":"gcal","url":"https://www.sherburnelibrary.org/regular-programs/","id":"sherburnememorial@gmail.com"},
+      {"at":"Kellogg-Hubbard Library","type":"tribe","url":"https://kellogghubbard.org"},
+      {"at":"Mad River Glen","type":"tribe","url":"https://www.madriverglen.com"},
+      {"at":"Waterbury Winterfest","type":"tribe","url":"https://waterburywinterfest.com"},
+      {"at":"Bonnyvale Environmental Education Center","type":"tribe","url":"https://beec.org"},
+      {"at":"Brooks Memorial Library","type":"tribe","url":"https://brookslibraryvt.org"},
+      {"at":"Latchis Theatre","type":"tribe","url":"https://latchis.com"},
+      {"at":"Putney Public Library","type":"tribe","url":"https://putneylibrary.org"},
+      {"at":"Town of Wilmington","type":"tribe","url":"https://wilmingtonvermont.us"},
+      {"at":"Vernon Free Library","type":"tribe","url":"https://vernonfreelibrary.org"},
+      {"at":"Hartland Public Library","type":"gcal","url":"https://www.hartlandlibraryvt.org/calendar/","id":"042q6gmk2e8i40j3lrd763ca4c@group.calendar.google.com"},
+      {"at":"Montshire Museum of Science","type":"tribe","url":"https://montshire.org"},
+      {"at":"Norman Williams Public Library","type":"tribe","url":"https://normanwilliams.org"},
+      {"at":"VINS Nature Center","type":"tribe","url":"https://vinsweb.org"}
+    ]
+  }
 }
