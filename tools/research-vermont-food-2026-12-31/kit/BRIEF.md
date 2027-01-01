@@ -22,7 +22,7 @@ Leads: /home/claude/w/food/leads-<County>.md lists likely family places by town,
 - The repo is public: no private person's name or personal detail in any field (a business named after someone is fine).
 
 ## Output
-One file per county as soon as that county is done (another session may have to finish for you): /home/claude/w/food/out/<County>.json, plus the same file copied to /mnt/project-files/.task-notes/cmsg_01H82gNdG72QxSVM4dXJ7MZmA4kMLunGyuSrycUDCefXst/out/ . Shape: {"picks":[...],"held":[...],"refused":[{"host","reason"}],"thin":[places or areas still without January or July food],"notes":[...]}
+One file per county as soon as that county is done (another session may have to finish for you): /home/claude/w/food/out/<County>.json, plus the same file copied to THE SHARED NOTES FOLDER/out/ . Shape: {"picks":[...],"held":[...],"refused":[{"host","reason"}],"thin":[places or areas still without January or July food],"notes":[...]}
 pick = {
  "n": name, "t": town as a Vermonter would say it, "county": county,
  "k": short kind, lower case, one of: family restaurant, diner, café, bakery, bakery café, deli, sandwich shop, ice cream, general store, farm store, breakfast, takeout, pizza, barbecue, campus café, museum café, cafeteria, brewery (another only if none fits),

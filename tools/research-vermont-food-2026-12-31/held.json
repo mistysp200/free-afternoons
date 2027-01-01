@@ -1,13 +1,76 @@
 [
  {
-  "n": "Village Creeme Stand",
-  "t": "Bristol",
-  "county": "Addison",
-  "k": "ice cream",
-  "need": "browser",
-  "why": "Took 2024 off, reopened 2025 per Seven Days; hours only on its Facebook page. Would be Bristol's summer creemee",
-  "url": "https://www.facebook.com/VillageCreemeStand/",
-  "addr": "41 West Street, Bristol, VT 05443"
+  "n": "Kingdom Market",
+  "t": "Island Pond",
+  "county": "Essex",
+  "k": "deli",
+  "need": "phone",
+  "why": "Dropped at the second reading: A grocery store: its home, deli and about pages name only meats, cheeses and party trays, no sandwiches, hot food or kitchen, and print no hours. Left for Island Pond: The Essex House & Tavern, 138 Cross St. (open in a May 2026 ad, kitchen to 9, but no family wording; phone check), or the Yellow Deli if the owner wants it",
+  "url": "kingdommarket802.com",
+  "addr": "12 Railroad Street, Island Pond, VT 05846"
+ },
+ {
+  "n": "Trailside Baking Company",
+  "t": "St. Albans",
+  "county": "Franklin",
+  "k": "bakery",
+  "need": "left off",
+  "why": "Dropped at the second reading: Seven Days (December 2026): 'As of late September, the store is only open on Fridays but with added online preordering'. Real bakery, but a family would find it closed six days out of seven. The 6am-6pm hours were from April",
+  "url": "trailsidebakingcompany.com",
+  "addr": "144 Sheldon Rd, St. Albans, VT 05478"
+ },
+ {
+  "n": "Flower to Flour Bakery",
+  "t": "Enosburg Falls",
+  "county": "Franklin",
+  "k": "bakery",
+  "need": "left off",
+  "why": "Dropped at the second reading: Page read but it is an undated stored copy, and the town's list is from 2021; nothing shows it open in 2026 and nothing says closed. Hold it until a phone call to 802-933-3585 | Gap pass: Its website now shows Squarespace's 'Website Expired' page (January 1, 2027); no sign of life in 2026",
+  "url": "flowertoflourbakeryllc.com",
+  "addr": "355 Main Street, Enosburg Falls, VT 05450"
+ },
+ {
+  "n": "Burton Island Bistro",
+  "t": "Burton Island",
+  "county": "Franklin",
+  "k": "café",
+  "need": "site step",
+  "why": "Real and open June to August, but only the ferry reaches it. Add it when vt/places.js has BOATS for 'Burton Island' and the state park card carries bo:'Burton Island'; before that it would show as steps from the mainland parks.",
+  "url": "vtstateparks.com/burton.html",
+  "addr": "2714 Hathaway Point Rd, St. Albans, VT 05481",
+  "ready": {
+   "n": "Burton Island Bistro",
+   "t": "Burton Island",
+   "ll": [
+    44.77616,
+    -73.19902
+   ],
+   "k": "café",
+   "w": "Breakfast, lunch and to-go salads at the island's small store and café",
+   "m": "6-8",
+   "web": "vtstateparks.com/burton.html",
+   "pa": 1
+  }
+ },
+ {
+  "n": "Rutland Restaurant",
+  "t": "Rutland",
+  "county": "Rutland",
+  "k": "diner",
+  "need": "left off",
+  "why": "Dropped at the second reading: No proof it is open: missing from the downtown office's current dining list of 26 places. Only an undated page of its own and an older breakfast list still show it. Could come back after a phone call",
+  "url": "downtownrutland.com/dinedowntown/rutlandrestaurant",
+  "addr": "57 Merchants Row, Rutland, VT 05701"
+ },
+ {
+  "n": "Chloe's Market",
+  "t": "Plymouth",
+  "county": "Windsor",
+  "k": "general store",
+  "need": "left off",
+  "why": "Dropped at the second reading: Move to held, phone: own page (April 2024) says 'Grocery items, deli, gas and more'; nothing official shows made-to-eat food is served",
+  "url": "chloesmarketvt.com",
+  "addr": "5543 Route 100, Plymouth, VT 05056"
  },
  {
   "n": "Otter East Bakery & Deli",
@@ -137,16 +200,6 @@
   "why": "Best fit for the West Arlington covered bridge; its site could not be read",
   "url": "https://www.waysidestore.com/",
   "addr": "3307 VT-313, Arlington (map data)",
-  "county": "Bennington"
- },
- {
-  "n": "K's Creamery & Donut Shop",
-  "t": "Stamford",
-  "k": "ice cream",
-  "need": "browser",
-  "why": "Only food lead in Stamford besides a store; page shows nothing to a reader, season unknown",
-  "url": "https://kscreamery.square.site/",
-  "addr": "818 Main Rd, Stamford (map data)",
   "county": "Bennington"
  },
  {
@@ -500,22 +553,12 @@
   "addr": ""
  },
  {
-  "n": "The Essex House & Tavern",
-  "t": "Island Pond",
-  "county": "Essex",
-  "k": "family restaurant",
-  "need": "phone",
-  "why": "Village inn and tavern open for lunch and dinner (2026 ad) but no kids' menu or children-welcome wording on the page read; ask, and ask for winter hours",
-  "url": "https://www.essexhouseandtavern.com/",
-  "addr": "138 Cross St., Island Pond, VT 05846"
- },
- {
   "n": "Yellow Deli",
   "t": "Island Pond",
   "county": "Essex",
   "k": "deli",
-  "need": "left off",
-  "why": "Run by the Twelve Tribes religious community; left off by judgment, the site owner can overrule",
+  "need": "Ryan's call",
+  "why": "Open; left for Ryan to decide.",
   "url": "https://yellowdeli.com/islandpond",
   "addr": "28 Cross St., Island Pond, VT 05846"
  },
@@ -548,16 +591,6 @@
   "why": "Barbecue, breakfast, lunch and dinner per the local tourism page, but hours change by season and a real estate page marks the 18 Cross Street building sold, no date (802-723-4601)",
   "url": "https://visitislandpond.com/hobos-cafe/",
   "addr": "18 Cross Street, Island Pond, VT 05846"
- },
- {
-  "n": "The Belfry",
-  "t": "Montgomery Center",
-  "county": "Franklin",
-  "k": "family restaurant",
-  "need": "phone",
-  "why": "Open nightly from 4, but a pub: its page has no kids' menu or welcome for children. Only year-round place to eat in the village we could read",
-  "url": "http://www.belfryvt.com/",
-  "addr": "14 Amidon Rd, Montgomery Center, VT 05471"
  },
  {
   "n": "Bernie's Restaurant",
@@ -598,16 +631,6 @@
   "why": "No own page found and no 2026 sign",
   "url": "",
   "addr": "2865 VT Route 78, Highgate"
- },
- {
-  "n": "Stone's Throw Pizza",
-  "t": "Fairfax",
-  "county": "Franklin",
-  "k": "pizza",
-  "need": "left off",
-  "why": "Open daily 3-8, own page live; spare pizza for Fairfax",
-  "url": "https://stonesthrowpizzavt.com/",
-  "addr": "1123 Main St, Fairfax, VT 05454"
  },
  {
   "n": "Tim's Place",
@@ -738,16 +761,6 @@
   "why": "Chamber guide lists a café mid-May to mid-October; the shrine's own page does not mention it",
   "url": "https://www.saintannesshrine.org/",
   "addr": "92 St. Anne's Road, Isle La Motte, VT 05463"
- },
- {
-  "n": "The Elmore Store",
-  "t": "Lake Elmore",
-  "county": "Lamoille",
-  "k": "general store",
-  "need": "browser",
-  "why": "Reopened July 2025 with pizza, sandwiches and a creemee window; its own site would not open. Best food for Elmore State Park",
-  "url": "elmorestorevt.com",
-  "addr": "1208 Route 12"
  },
  {
   "n": "Eden General Store",
