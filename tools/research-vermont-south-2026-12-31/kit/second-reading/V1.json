@@ -1,0 +1,865 @@
+[
+ {
+  "n": "Abbott Memorial Library",
+  "v": "ok",
+  "read": [
+   "https://www.abbottmemoriallibrary.org/programs",
+   "https://www.abbottmemoriallibrary.org/",
+   "https://www.abbottmemoriallibrary.org/services"
+  ]
+ },
+ {
+  "n": "American Precision Museum",
+  "v": "ok",
+  "read": [
+   "https://americanprecision.org/category/visit_page/"
+  ]
+ },
+ {
+  "n": "ArtisTree Community Arts Center",
+  "v": "ok",
+  "read": [
+   "https://artistreevt.org/mission-and-accessibility",
+   "https://artistreevt.org/youth-classes"
+  ]
+ },
+ {
+  "n": "Charles B. Danforth Library",
+  "v": "ok",
+  "read": [
+   "https://barnardvt.us/index.asp?SEC=EA4E12DF-5C18-496F-901A-2A87BFD80F92"
+  ]
+ },
+ {
+  "n": "Bethel Public Library",
+  "v": "fixed",
+  "read": [
+   "https://bethelpubliclibrary.org/",
+   "https://bethelpubliclibrary.org/museum-pass-program"
+  ],
+  "fix": {
+   "ed": "An afternoon and evening library on Main Street, with books, DVDs and an art display. The pass shelf is long for a town this size."
+  },
+  "why": "The page names an art display but doesn't say it changes"
+ },
+ {
+  "n": "Bethel Recreation Center",
+  "v": "ok",
+  "read": [
+   "https://bethelstrong.squarespace.com/explore/reccenter",
+   "https://townofbethelvt.com/index.asp?SEC=D4BD6582-C569-4E9A-92DE-85DD05EB34EB"
+  ]
+ },
+ {
+  "n": "Black River Academy Museum",
+  "v": "fixed",
+  "read": [
+   "http://www.bramvt.org/",
+   "https://bramvt.org/exhibits-programs/",
+   "https://vermonthistory.org/windsor-county-museum-directory"
+  ],
+  "fix": {
+   "hs": "Closed for the season, reopening in May 2027. Usual season is June to Columbus Day, Tue-Sat 1-4 pm.",
+   "f": "bath",
+   "tip": "The exhibits are on three floors and the building isn't wheelchair accessible, so bring a carrier instead of a stroller.",
+   "dy": [
+    [
+     "Ludlow students built the indoor Main Street in 1997 and the 1870 house next to it the year before. Elementary kids made the barn exhibit in 2009.",
+     "https://bramvt.org/exhibits-programs/"
+    ],
+    [
+     "Calvin Coolidge went to school here, and he may have sat in the classroom on the third floor.",
+     "https://bramvt.org/exhibits-programs/"
+    ]
+   ]
+  },
+  "why": "Closed now, and its May 2026 post said closed for the season too, so hours lead with the May 2027 reopening; 'no step-free way in' wasn't the page's wording"
+ },
+ {
+  "n": "Hardy Hill",
+  "v": "fixed",
+  "read": [
+   "https://cavendishccca.org/cavendish-association-of-trails"
+  ],
+  "fix": {
+   "tip": "Start with the lower loop, and bring binoculars for the nests. The trails are still being built, much of them to be wheelchair friendly.",
+   "hu": [
+    "Trail network still under construction"
+   ]
+  },
+  "why": "The page says 'we are installing a trail network'; the card read as finished"
+ },
+ {
+  "n": "Greven Field Walking Path",
+  "v": "ok",
+  "read": [
+   "https://cavendishconnects.com/sports-outdoor-recreation"
+  ]
+ },
+ {
+  "n": "Cavendish Fletcher Community Library",
+  "v": "fixed",
+  "read": [
+   "https://www.cavendishlibrary.org/",
+   "https://www.cavendishlibrary.org/library-kits"
+  ],
+  "fix": {
+   "ed": "The town and the elementary school share this library. Theme kits go home with little ones: transportation, weather, counting, the alphabet and a toddler science center."
+  },
+  "why": "'So the kids' shelves go deep' is not on any page"
+ },
+ {
+  "n": "Hartland Covered Bridges",
+  "v": "fixed",
+  "read": [
+   "https://crjc.org/heritage/V10-3.htm",
+   "https://crjc.org/heritage/V10-2.htm"
+  ],
+  "fix": {
+   "wg": [
+    "Willard is 123 feet long, Martin's Mill 136",
+    "Two old bridges in one short drive"
+   ],
+   "wt": "Willard sits on the quieter road",
+   "tip": "Willard's road sees less traffic, so go there first with small kids.",
+   "dy": [
+    [
+     "James Tasker, who built Martin's Mill Bridge around 1880, couldn't read or write, yet he put up more covered bridges than anyone else in Windsor County.",
+     "https://crjc.org/heritage/V10-2.htm"
+    ]
+   ]
+  },
+  "why": "'Neither one crowded with cars' unsupported for Martin's Mill; 'own bridge design' not confirmed; dull dam fact dropped"
+ },
+ {
+  "n": "Edgar May Health and Recreation Center",
+  "v": "ok",
+  "read": [
+   "https://edgarmay.org/membership",
+   "https://edgarmay.org/",
+   "https://search.vermont211.org/search/d148706c-7a03-5ce8-9eb4-190ded17ec7f"
+  ]
+ },
+ {
+  "n": "Fletcher Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://www.fmlnews.org/youth.html",
+   "https://www.fmlnews.org/",
+   "https://www.fmlnews.org/history--pix.html",
+   "https://www.fmlnews.org/library-of-things.html",
+   "https://www.fmlnews.org/passes.html"
+  ],
+  "fix": {
+   "ed": "Ludlow's 1901 library has a marble spiral staircase and a children's wing with a play kitchen, Magna-Tiles and blocks. LEGO projects can be saved on Thursdays and finished the next week.",
+   "tip": "Playgroup for ages 0 to 5 is Tuesdays 10:30-12, and winter story time for ages 6 and under is Wednesdays 10:30-11:15 from January 6 to March 31. After school, Tuesdays are for crafts and Thursdays for LEGO, 3:15-4:30.",
+   "wg": [
+    "Snowshoes from toddler sizes up, a telescope and puzzles to borrow",
+    "Thursday LEGO and building club after school",
+    "Monday night stories January 11 and 25, for ages 3 and up"
+   ]
+  },
+  "why": "Dates, ages and snowshoe sizes added from the youth page; Monday stories line needs taking off after January 25"
+ },
+ {
+  "n": "Downer State Forest",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/downer-state-forest"
+  ],
+  "fix": {
+   "hs": "No hours posted, so plan a daylight visit. Gates are shut in mud season and usually open by mid-May.",
+   "pk": "Pullout on the left just before the camp entrance on Downer Road, Sharon. There are also several wide turnouts along the State Forest Highway.",
+   "ed": "Seven hundred acres of state woods with a two-mile gravel loop road for walking and biking, and a 10-acre pond with public access.",
+   "tip": "Stop if you hear a chainsaw, since this is a working forest and logging trucks use the narrow gravel road. Don't block the gates when you park.",
+   "wg": [
+    "A gravel loop wide enough to bike",
+    "A 10-acre pond in the woods",
+    "Ungroomed skiing and snowshoeing in winter"
+   ],
+   "hu": [
+    "Hunting is allowed in season, so wear bright colors",
+    "Gates close for mud season, with no bikes on the road until they open",
+    "Snowmobiles use the forest road in winter",
+    "Logging trucks use the road"
+   ]
+  },
+  "why": "Logging truck and snowmobile traffic were missing; 'look for frogs', 'wagon' and the quarter-mile turnout weren't confirmed"
+ },
+ {
+  "n": "Clifford Park, West Hartford",
+  "v": "ok",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14713"
+  ]
+ },
+ {
+  "n": "Frost Park, Wilder",
+  "v": "ok",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14700"
+  ]
+ },
+ {
+  "n": "Kilowatt Park, Wilder",
+  "v": "ok",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14699",
+   "https://www.trailfinder.info/trails/trail/kilowatt-north-and-south-parks"
+  ]
+ },
+ {
+  "n": "Lyman Point Park",
+  "v": "fixed",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14703"
+  ],
+  "fix": {
+   "wg": [
+    "Playground a few steps from the river",
+    "A bandstand on the grass",
+    "Picnic tables by the water"
+   ]
+  },
+  "why": "'A stage for kids to run up onto' was invented"
+ },
+ {
+  "n": "Maxfield Outdoor Sports Complex",
+  "v": "ok",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14774"
+  ]
+ },
+ {
+  "n": "Ratcliffe Park, White River Junction",
+  "v": "ok",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14706"
+  ]
+ },
+ {
+  "n": "Sherman Manning Pool",
+  "v": "fixed",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14701",
+   "https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=29957"
+  ],
+  "fix": {
+   "kc": 5,
+   "ac": 5,
+   "ct": "$5 a person for the day, bought at the pool (last posted price). Season passes: youth $45 for residents, $60 for others; family of four $95 or $110",
+   "ed": "Hartford's outdoor town pool, over at the high school, open for the summer.",
+   "wg": [
+    "$5 a day for anyone",
+    "Family pass for the summer covers four"
+   ],
+   "pk": "291 Highland Ave, White River Junction, at Hartford High School. We've checked but nowhere official lists this information.",
+   "src": [
+    "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14701",
+    "https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=29957"
+   ],
+   "_ev": [
+    {
+     "f": "what",
+     "u": "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14701",
+     "q": "Sherman Manning Aquatic Facility. Open for the 2026 summer season"
+    },
+    {
+     "f": "ct",
+     "u": "https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=29957",
+     "q": "Daily admission to the pool is $5 per-person and must be purchased at the Sherman Manning Pool."
+    }
+   ]
+  },
+  "why": "Found the town's own price page: $5 a day, season pass rates, and the high school location"
+ },
+ {
+  "n": "Watson Memorial Park",
+  "v": "ok",
+  "read": [
+   "https://hartfordvt.myrec.com/info/facilities/details.aspx?FacilityID=14707"
+  ]
+ },
+ {
+  "n": "Wendell A. Barwood Arena",
+  "v": "ok",
+  "read": [
+   "https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=29993",
+   "https://hartfordvt.myrec.com/info/activities/program_details.aspx?ProgramID=30066"
+  ]
+ },
+ {
+  "n": "Hartford Library",
+  "v": "fixed",
+  "read": [
+   "https://www.hartfordvtlibrary.org/",
+   "https://www.hartfordvtlibrary.org/programs",
+   "https://www.hartfordvtlibrary.org/about"
+  ],
+  "fix": {
+   "ed": "Hartford village's Victorian library still has its stained glass, fireplace and oak shelves from 1893. Kids get their own area downstairs, with puzzles on the shelf too.",
+   "tip": "Story hour is Thursdays at 10, with a craft and a snack. During the school year, Thursdays at 3 trade off between a LEGO club and a reading club, which is for ages 7 to 12."
+  },
+  "why": "Only the children's area is in the basement, not a kids-and-teens floor; the age range belongs to the reading club alone"
+ },
+ {
+  "n": "Hartland Public Library",
+  "v": "ok",
+  "read": [
+   "https://www.hartlandlibraryvt.org/",
+   "https://www.hartlandlibraryvt.org/youth-services/kids",
+   "https://www.hartlandlibraryvt.org/library-of-things/",
+   "https://www.hartlandlibraryvt.org/museum-park-passes/",
+   "https://www.hartlandlibraryvt.org/about-us/"
+  ]
+ },
+ {
+  "n": "17-Acre Wood",
+  "v": "ok",
+  "read": [
+   "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Guide_to_Parks_6-2025.pdf"
+  ]
+ },
+ {
+  "n": "Foster's Meadow",
+  "v": "ok",
+  "read": [
+   "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Guide_to_Parks_6-2025.pdf"
+  ]
+ },
+ {
+  "n": "Summarsell Gateway Preserve",
+  "v": "ok",
+  "read": [
+   "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Guide_to_Parks_6-2025.pdf"
+  ]
+ },
+ {
+  "n": "Sumner's Falls",
+  "v": "fixed",
+  "read": [
+   "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Guide_to_Parks_6-2025.pdf",
+   "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Sumner_Falls_Management_Plan_approved_by_SB_2-7-22.pdf"
+  ],
+  "fix": {
+   "ed": "Fifty-five acres on the Connecticut River where the water breaks over ledges. A marked portage trail goes around the falls, and cellar holes show where mills stood.",
+   "wg": [
+    "Fast water to watch from shore",
+    "Cellar holes and lock remains to spot",
+    "Fishing and boating on the Connecticut"
+   ],
+   "dy": [
+    [
+     "Loggers once drove logs through these rapids, all the way to sawmills in Massachusetts.",
+     "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Sumner_Falls_Management_Plan_approved_by_SB_2-7-22.pdf"
+    ],
+    [
+     "A canal with two locks once carried boats around the falls. A flood took it in 1856, along with a lumber mill.",
+     "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Sumner_Falls_Management_Plan_approved_by_SB_2-7-22.pdf"
+    ]
+   ]
+  },
+  "why": "'A flood took it all away' clashes with lock remains still there; the trail past the remains wasn't supported, the marked portage trail is"
+ },
+ {
+  "n": "Timotheus Pohl Conservation Area",
+  "v": "ok",
+  "read": [
+   "https://hartlandvt.gov/vertical/sites/%7B47DC8B4F-778B-408C-BB00-EA7AC4E090E5%7D/uploads/Guide_to_Parks_6-2025.pdf"
+  ]
+ },
+ {
+  "n": "Eureka Schoolhouse and Baltimore Covered Bridge",
+  "v": "fixed",
+  "read": [
+   "https://historicsites.vermont.gov/eureka-schoolhouse",
+   "https://historicsites.vermont.gov/eureka-schoolhouse/hours-admissions-directions"
+  ],
+  "fix": {
+   "tip": "Treat it as a leg stretch with a picnic: the school hasn't been open in recent seasons, and there are no restrooms. The Toonerville Trail is close by for bikes.",
+   "hu": [
+    "Schoolhouse not open to go inside in recent seasons",
+    "No restrooms"
+   ]
+  },
+  "why": "'Usually locked' was a guess; the page says closed for 2024"
+ },
+ {
+  "n": "President Calvin Coolidge State Historic Site",
+  "v": "fixed",
+  "read": [
+   "https://historicsites.vermont.gov/calvin-coolidge/hours-admissions-directions",
+   "https://historicsites.vermont.gov/calvin-coolidge",
+   "https://historicsites.vermont.gov/calvin-coolidge/exhibits"
+  ],
+  "fix": {
+   "tip": "The boyhood home itself was closed for repairs in 2026, while the other buildings were open. Look for the maple sugaring gear in the barn and the old cheese vats upstairs at the factory. Leashed dogs can come along outdoors.",
+   "hu": [
+    "Six bridge projects in the area in 2026 and 2027 can mean detours, so allow extra time"
+   ]
+  },
+  "why": "Bridge detour warning on the official page was missing. The boyhood home closing rests on the state's press release, which would not open for me (client error), so its line about furniture in the museum is off"
+ },
+ {
+  "n": "Mary L. Blood Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://www.marylbloodmemoriallibrary.org/",
+   "https://www.weathersfieldproctorlibrary.org/our-history/"
+  ],
+  "fix": {
+   "hs": "Tue and Wed 11-4, Thu 11-6, Fri 11-2, Sat 10-2; closed Sun and Mon",
+   "h": "2-3 11-16;4 11-18;5 11-14;6 10-14",
+   "ed": "A small brick library in the middle of Brownsville, with a story hour and an after-school fiber arts club for kids every week.",
+   "tip": "Story hour is Fridays at 10. The Fiber Arts Youth Club meets Thursdays at 2:30, except in school vacations.",
+   "wg": [
+    "Friday morning story hour",
+    "Yarn and thread projects for kids on Thursdays",
+    "A brick building with an identical twin in Ascutney"
+   ],
+   "wt": "Story hour is Fridays at 10, and the fiber arts club is Thursdays at 2:30.",
+   "hu": [
+    "Closed on town holidays except July 4"
+   ],
+   "dy": [
+    [
+     "The library has a twin: Benjamin Franklin Blood left money for this one and the one in Ascutney, with the same plan, brick and interior.",
+     "https://www.weathersfieldproctorlibrary.org/our-history/"
+    ]
+   ],
+   "_ev": [
+    {
+     "f": "what",
+     "u": "https://www.marylbloodmemoriallibrary.org/",
+     "q": "Fiber Arts Youth Club: Thursdays @ 2:30 pm; Story Hour: Fridays, 10 am"
+    },
+    {
+     "f": "hs",
+     "u": "https://www.marylbloodmemoriallibrary.org/",
+     "q": "Tuesday: 11-4; Wednesday: 11-4; Thursday: 11-6; Friday: 11-2; Saturday: 10-2"
+    },
+    {
+     "f": "pk",
+     "u": "https://www.marylbloodmemoriallibrary.org/",
+     "q": "41 Brownsville-Hartland Road, Brownsville, VT, 05037"
+    }
+   ]
+  },
+  "why": "Every hour on the card was wrong (first reader had an old stored copy), and the Tuesday craft program is gone"
+ },
+ {
+  "n": "North Hartland Lake Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://www.nae.usace.army.mil/Missions/Recreation/North-Hartland-Lake/",
+   "https://www.nae.usace.army.mil/Portals/74/docs/Recreation/Recreational-Opportunities-2022.pdf"
+  ],
+  "fix": {
+   "hs": "Open about Memorial Day to mid-September. No hours posted, so plan a daylight visit",
+   "tip": "Of the three shelters, the lower one is closest to the beach and the upper one is closest to the playground and the bathroom. Take your trash home with you.",
+   "wt": "Lower shelter for the beach, upper one for the playground"
+  },
+  "why": "Season wasn't stated in the hours (the Corps guide gives Memorial Day to mid-September); carry-out rule added"
+ },
+ {
+  "n": "Stoughton Pond Recreation Area",
+  "v": "ok",
+  "read": [
+   "https://www.nae.usace.army.mil/Missions/Recreation/North-Springfield-Lake/",
+   "https://www.nae.usace.army.mil/Portals/74/docs/Recreation/Recreational-Opportunities-2022.pdf"
+  ]
+ },
+ {
+  "n": "Norman Williams Public Library",
+  "v": "ok",
+  "read": [
+   "https://normanwilliams.org/",
+   "https://normanwilliams.org/youth",
+   "https://normanwilliams.org/about",
+   "https://normanwilliams.org/borrow/museum-passes"
+  ]
+ },
+ {
+  "n": "Northern Stage",
+  "v": "fixed",
+  "read": [
+   "https://northernstage.org/26-27edu/"
+  ],
+  "fix": {
+   "ag": "Vacation camps ages 6-12; classes from grade 1; summer programs to age 18"
+  },
+  "why": "Age line mixed grades and ages"
+ },
+ {
+  "n": "Milton Frye Nature Area",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/norwich-nature-area-trails"
+  ]
+ },
+ {
+  "n": "Norwich Public Library",
+  "v": "ok",
+  "read": [
+   "https://www.norwichlibrary.org/",
+   "https://www.norwichlibrary.org/about/",
+   "https://www.norwichlibrary.org/the-childrens-room/",
+   "https://www.norwichlibrary.org/oh-the-things-you-can-borrow/"
+  ]
+ },
+ {
+  "n": "Barrett Playground and Pizza Oven",
+  "v": "ok",
+  "read": [
+   "https://norwichvt.myrec.com/info/facilities/details.aspx?FacilityID=14702"
+  ]
+ },
+ {
+  "n": "Marsh-Billings-Rockefeller National Historical Park",
+  "v": "fixed",
+  "read": [
+   "https://www.nps.gov/mabi/planyourvisit/fees.htm",
+   "https://www.nps.gov/mabi/planyourvisit/hours.htm",
+   "https://www.nps.gov/mabi/planyourvisit/basicinfo.htm",
+   "https://home.nps.gov/mabi/planyourvisit/hike-1-junior-ranger-loop.htm"
+  ],
+  "fix": {
+   "kc": 0,
+   "ac": 0,
+   "ct": "Free to walk the grounds and trails. Mansion tours: one hour $13 for ages 16-61, $11 for 62 and up; half hour $6; ages 15 and under $1. Winter skiing and snowshoeing need a Nordic Center ticket.",
+   "tip": "Start the 1.25 mile Junior Ranger Loop at the flagpole in the Billings Farm lot. From late May to October 31, wooden signs mark the way and the Carriage Barn has the booklet for earning a badge. Mansion tours are limited, so reserve on Recreation.gov up to 60 days ahead.",
+   "src": [
+    "https://www.nps.gov/mabi/planyourvisit/fees.htm",
+    "https://www.nps.gov/mabi/planyourvisit/hours.htm",
+    "https://home.nps.gov/mabi/planyourvisit/hike-1-junior-ranger-loop.htm",
+    "https://www.nps.gov/mabi/planyourvisit/basicinfo.htm"
+   ]
+  },
+  "why": "The fees page says entry is free and prints tour prices ($1 for kids); Junior Ranger signs and booklet are only out late May to October"
+ },
+ {
+  "n": "Pentangle Arts at Woodstock Town Hall Theatre",
+  "v": "ok",
+  "read": [
+   "https://www.pentangle.org/",
+   "https://pentangle.org/theatre/visit"
+  ]
+ },
+ {
+  "n": "Plymouth Cheese Factory",
+  "v": "fixed",
+  "read": [
+   "https://plymouthcheese.com/pages/contact"
+  ],
+  "fix": {
+   "hs": "Every day 11 am-5 pm, all year except major holidays"
+  },
+  "why": "Closed on major holidays, which the card left out"
+ },
+ {
+  "n": "Quechee Library",
+  "v": "ok",
+  "read": [
+   "https://www.quecheeandwilderlibraries.com/",
+   "https://www.quecheeandwilderlibraries.com/home/?page_id=2",
+   "https://www.quecheeandwilderlibraries.com/home/?page_id=116",
+   "https://www.quecheeandwilderlibraries.com/home/?page_id=194"
+  ]
+ },
+ {
+  "n": "Wilder Club & Library",
+  "v": "ok",
+  "read": [
+   "https://www.quecheeandwilderlibraries.com/",
+   "https://www.quecheeandwilderlibraries.com/home/?page_id=10",
+   "https://www.quecheeandwilderlibraries.com/home/?page_id=194"
+  ]
+ },
+ {
+  "n": "Ski Quechee",
+  "v": "fixed",
+  "read": [
+   "https://quecheeclub.com/web/pages/season-passes-and-daily-rates",
+   "https://www.quecheeclub.com/skiquechee-hours-of-operation"
+  ],
+  "fix": {
+   "hs": "Winter Fridays to Sundays and holiday weeks, 9 am to 4 pm, once there's snow. This season's planned opening is January 8."
+  },
+  "why": "Ticket table gives the day's span (9 am to 4 pm), which the card left out"
+ },
+ {
+  "n": "Reading Public Library",
+  "v": "fixed",
+  "read": [
+   "https://readinglibrary.org/",
+   "https://readinglibrary.org/about/",
+   "https://readinglibrary.org/passes/"
+  ],
+  "fix": {
+   "cx": [
+    [
+     "01-01"
+    ],
+    [
+     "2027-03-02"
+    ],
+    [
+     "07-04"
+    ],
+    [
+     "11-11"
+    ],
+    [
+     "2027-11-25"
+    ],
+    [
+     "12-24",
+     "12-24",
+     "Closes early"
+    ],
+    [
+     "12-25"
+    ],
+    [
+     "12-31",
+     "12-31",
+     "Closes early"
+    ]
+   ]
+  },
+  "why": "Thanksgiving closing was missing"
+ },
+ {
+  "n": "Rochester Public Library (Vermont)",
+  "v": "fixed",
+  "read": [
+   "https://rochestervtpubliclibrary.com/",
+   "https://rochestervtpubliclibrary.com/about/about-the-library/",
+   "https://rochestervtpubliclibrary.com/services/passes/"
+  ],
+  "fix": {
+   "tip": "Coming up: Let the Wild Rumpus Start for under 6s on January 5, 3:30-4, a family dance and karaoke party on January 8, 6-8, and a free all-ages movie on Friday, January 22 at 5. There's a free snack program too.",
+   "cx": [
+    [
+     "2027-01-01"
+    ]
+   ]
+  },
+  "why": "December 31 closing has passed; January 8 family dance party added. Dated lines come off after January 22"
+ },
+ {
+  "n": "Carpenter Field and Playground",
+  "v": "fixed",
+  "read": [
+   "https://royaltonvt.gov/about/outdoor_recreation.php"
+  ],
+  "fix": {
+   "tip": "Leave the dog home, since the ball fields are off limits to them.",
+   "wt": "Follow Cameron Way past the law school fitness center."
+  },
+  "why": "'Keep going to the end' isn't on the page; directions repeated in three places"
+ },
+ {
+  "n": "Marx Park and Foxstand River Access",
+  "v": "fixed",
+  "read": [
+   "https://royaltonvt.gov/about/outdoor_recreation.php"
+  ],
+  "fix": {
+   "pk": "43 Royalton Hill Road, Royalton. We've checked but nowhere official lists this information.",
+   "tip": "Put a canoe in at Foxstand, then cook supper at the park."
+  },
+  "why": "The page lists no parking lot at either spot, and doesn't mention tubing"
+ },
+ {
+  "n": "Paine's Beach",
+  "v": "fixed",
+  "read": [
+   "https://royaltonvt.gov/about/outdoor_recreation.php"
+  ],
+  "fix": {
+   "hu": [
+    "Dogs are not allowed"
+   ]
+  },
+  "why": "'No lifeguard named' is a research note, not a rule on the page"
+ },
+ {
+  "n": "Royalton Town Forest",
+  "v": "ok",
+  "read": [
+   "https://royaltonvt.gov/about/outdoor_recreation.php"
+  ]
+ },
+ {
+  "n": "Baxter Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://sharonvtlibrary.com/",
+   "https://sharonvtlibrary.com/events/",
+   "https://sharonvtlibrary.com/about-2/",
+   "https://sharonvtlibrary.com/lot/"
+  ],
+  "fix": {
+   "tip": "Story time and play group is Thursdays 10:30-11 for toddlers and preschoolers, half an hour before the usual opening. There's a ramp at the back door; honk if you need a hand.",
+   "wg": [
+    "Story time and play group in one stop",
+    "Borrow a telescope, a thermal camera or games",
+    "Passes to VINS, ECHO and the Birds of Vermont Museum"
+   ]
+  },
+  "why": "Play group is part of the half hour, not after it"
+ },
+ {
+  "n": "Simon Pearce Glassblowing",
+  "v": "fixed",
+  "read": [
+   "https://simonpearce.com/pages/quechee-vt",
+   "https://woodstockvt.com/the-town/blog/4-covered-bridges-that-epitomize-vermont-charm-a-visual-tour"
+  ],
+  "fix": {
+   "hs": "Glassblowing: every day 10 am-4 pm",
+   "h": "* 10-16",
+   "ed": "Watch glassblowers gather, blow and shape molten glass beside the Ottauquechee River. The river drives the turbine that powers the studio.",
+   "tip": "The glassblowing stops at 4 pm even on days the shop stays open later. The covered bridge next door has a walkway with a view of the old dam and waterfall.",
+   "wg": [
+    "Glowing glass taking shape while you watch",
+    "Glassblowing every day of the week",
+    "A covered bridge walkway right outside"
+   ],
+   "wt": "Get there before 4 pm to see glass being made",
+   "dy": null,
+   "_ev": [
+    {
+     "f": "what",
+     "u": "https://simonpearce.com/pages/quechee-vt",
+     "q": "the place to watch artisans trained in Simon's techniques create functional works of art"
+    },
+    {
+     "f": "hs",
+     "u": "https://simonpearce.com/pages/quechee-vt",
+     "q": "GLASSBLOWING HOURS Monday - Sunday: 10am - 4pm"
+    }
+   ]
+  },
+  "why": "Glassblowing hours were wrong: the page (Dec 31 copy, read twice) says every day 10 to 4; the 2 pm weekend warning would have misled people"
+ },
+ {
+  "n": "Royalton Memorial Library",
+  "v": "ok",
+  "read": [
+   "https://sites.google.com/view/royalton-memorial-library",
+   "https://sites.google.com/view/royalton-memorial-library/events",
+   "https://sites.google.com/view/royalton-memorial-library/resources/museum-park-passes"
+  ]
+ },
+ {
+  "n": "Springfield Town Library",
+  "v": "fixed",
+  "read": [
+   "https://www.springfieldtownlibrary.org/",
+   "https://www.springfieldtownlibrary.org/about-us",
+   "https://www.springfieldtownlibrary.org/get-a-family-pass-museums"
+  ],
+  "fix": {
+   "ed": "The big downtown library runs STEM afternoons, board game sessions and a graphic novel book club, and teens have their own advisory board. A second-floor maker space has sewing machines, a Cricut and a heat press.",
+   "tip": "Bookworm Wiggle for little ones is Mondays and Fridays at 10. The pass list is one of the longest around, right down to the pool and open play at the Edgar May center across town.",
+   "wg": [
+    "Rocket building January 13 and Slimy Constellations January 26",
+    "Family passes to 13 places, including the Edgar May pool and Wonderfeet Kids' Museum",
+    "Maker space with sewing machines and a Cricut"
+   ],
+   "cx": [
+    [
+     "2027-01-01",
+     "2027-01-02"
+    ]
+   ]
+  },
+  "why": "'Each month' isn't stated, the pass is for the pool and open play, and the December 31 early close has passed. January event line comes off after January 26"
+ },
+ {
+  "n": "Cathedral Rocks",
+  "v": "fixed",
+  "read": [
+   "https://springfieldvt.gov/trails"
+  ],
+  "fix": {
+   "tip": "Take the woods road just right of the pasture gate. The rocks are on the left, about 200 feet from a stone wall, and leaves can hide them in summer. In winter the last quarter mile isn't plowed, so it's half a mile each way.",
+   "wg": [
+    "Two enormous boulders in the woods",
+    "Only 0.3 miles from the car",
+    "A real piece of the ice age"
+   ]
+  },
+  "why": "Town gives directions for finding the rocks, which the card left out; 'stand under' unsupported"
+ },
+ {
+  "n": "Comtu Cascade Park",
+  "v": "ok",
+  "read": [
+   "https://springfieldvt.gov/comtu-cascade-park"
+  ]
+ },
+ {
+  "n": "Hartness Park",
+  "v": "fixed",
+  "read": [
+   "https://springfieldvt.gov/trails"
+  ],
+  "fix": {
+   "f": "picnic",
+   "wg": [
+    "A flat loop short enough for a preschooler",
+    "Picnic tables on the Blue loop",
+    "The remains of an old ski jump"
+   ]
+  },
+  "why": "'Oaks too big for a family to hug' is made up (they're 10 feet around); picnic tables on the Blue loop added"
+ },
+ {
+  "n": "Muckross State Park",
+  "v": "ok",
+  "read": [
+   "https://springfieldvt.gov/trails",
+   "https://vtstateparks.com/park-finder"
+  ]
+ },
+ {
+  "n": "North Springfield Bog",
+  "v": "fixed",
+  "read": [
+   "https://springfieldvt.gov/trails"
+  ],
+  "fix": {
+   "tip": "Park just before the town garage. A 0.2-mile loop trail goes around the bog if the kids want a little more."
+  },
+  "why": "'Single file' and 'wet sneaker' advice was invented; the loop wasn't mentioned"
+ },
+ {
+  "n": "Springweather Nature Area",
+  "v": "fixed",
+  "read": [
+   "https://springfieldvt.gov/trails",
+   "https://www.nae.usace.army.mil/Portals/74/docs/Recreation/Recreational-Opportunities-2022.pdf"
+  ],
+  "fix": {
+   "pk": "Springweather lot, on a short road off Reservoir Road on the east side of North Springfield Lake, Weathersfield. That road is closed in winter; the East Access lot nearby also reaches the trails.",
+   "tip": "The paths are blazed red, green and blue, but the larger loop shown as Red on the printed map is really blazed green. They don't circle the lake, since no trail bridge crosses the Black River at the north end.",
+   "wt": "Follow green blazes for the big loop the map calls Red.",
+   "hu": [
+    "The road to the Springweather lot is closed in winter",
+    "Trails can close when the lake floods, so respect closed gates",
+    "Hunting is allowed on the Corps land in season"
+   ]
+  },
+  "why": "Winter road closing to the lot, the mislabeled map and hunting on Corps land were missing"
+ },
+ {
+  "n": "Toonerville Trail",
+  "v": "ok",
+  "read": [
+   "https://springfieldvt.gov/trails"
+  ]
+ }
+]

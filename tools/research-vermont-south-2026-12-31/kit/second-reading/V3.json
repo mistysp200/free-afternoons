@@ -1,0 +1,836 @@
+[
+ {
+  "n": "Bonnyvale Environmental Education Center",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/bonnyvale-environmental-education-center",
+   "https://www.beec.org/?p=5943"
+  ],
+  "fix": {
+   "ed": "About 2 miles of trails through woods and fields to a wide view from Heifer Hill, with printed nature guides to carry along.",
+   "tip": "Maps are at the kiosk. People and dogs are asked to wear blaze orange in hunting season, even though hunting isn't allowed on this land.",
+   "wg": [
+    "Guide sheets that tell you what you're looking at",
+    "Huge old sugar maples, one of them named Grandmother Tree",
+    "Dorothea's Way, a 1-mile loop"
+   ],
+   "wt": "Take a nature guide along"
+  },
+  "why": "Length is 2 to 2.3 miles, not 2.5; wood thrush line wasn't on the page; hunting settled: not allowed here"
+ },
+ {
+  "n": "Big Picture Farm Goat Hangouts",
+  "v": "fixed",
+  "read": [
+   "https://bigpicturefarm.com/pages/visiting-the-farm",
+   "https://bigpicturefarm.com/collections/farm-store",
+   "https://bigpicturefarm.com/pages/farm-stays"
+  ],
+  "fix": {
+   "ct": "Goat time is ticketed and booked online, from $13 in fall 2026",
+   "ed": "Spend a Sunday morning hanging out with a herd of dairy goats. The farm makes caramels, chocolates and cheese, sold at its shop down in the village.",
+   "tip": "Look for Goat Snuggles in the farm's online store to book, because the farm isn't open for drop-in visits. Farm stays can be booked too.",
+   "wg": [
+    "Time with the goats, not just a look over the fence",
+    "Caramels and chocolates in the village shop on weekdays"
+   ],
+   "res": null,
+   "src": [
+    "https://bigpicturefarm.com/pages/visiting-the-farm",
+    "https://bigpicturefarm.com/collections/farm-store",
+    "https://bigpicturefarm.com/pages/farm-stays"
+   ],
+   "_note": "The booking pages (goat-hangout, private-goat-snuggle) would not open, so ages, winter dates and the exact price are unchecked. Price is 'From $13.00' on a store page stored October 25, 2026, where the listing is called Goat Snuggles. Farm address is printed on the farm stays page."
+  },
+  "why": "Price found; booking link wouldn't open so it came off; caramels-from-their-own-milk line wasn't on a page read"
+ },
+ {
+  "n": "Living Memorial Park",
+  "v": "fixed",
+  "read": [
+   "https://brattleboro.gov/departments/recreation/pool",
+   "https://brattleboro.gov/departments/recreation/recreation-parks-history"
+  ],
+  "fix": {
+   "hs": "Pool in summer: weekdays 1 to 4 pm, weekends 1 to 6:30 pm, family and teen swim weekdays 6 to 8 pm. Closed until summer 2027",
+   "tip": "Evening family swim costs less than the afternoon: $2 for students, $3 for adults. Kids not yet in 7th grade need someone 18 or older with them in the evening.",
+   "hu": [
+    "Under 10s must be with someone 12 or older",
+    "Closed to the public during swim team home meets"
+   ]
+  },
+  "why": "Evening swim has its own 18-and-over rule for kids below 7th grade; meet closings added; 2026 prices"
+ },
+ {
+  "n": "Living Memorial Park Perseverance Skatepark",
+  "v": "ok",
+  "read": [
+   "https://brattleboro.gov/departments/recreation/skatepark"
+  ]
+ },
+ {
+  "n": "Withington Skating Facility",
+  "v": "fixed",
+  "read": [
+   "https://brattleboro.gov/skating-facility"
+  ],
+  "fix": {
+   "kc": 5,
+   "ac": 6,
+   "ct": "Students $5, adults $6; Brattleboro residents $4 and $5. Skate rental $3. Monday evenings and Saturday afternoons are dollar sessions.",
+   "wg": [
+    "Dollar skating twice a week",
+    "Figure and hockey skates to rent for $3",
+    "Birthday party rentals with cake and a private room"
+   ]
+  },
+  "why": "Price numbers were the residents' rate, unlike the pool card; now the public rate"
+ },
+ {
+  "n": "Brattleboro Area Farmers Market",
+  "v": "ok",
+  "read": [
+   "https://www.nofavt.org/brattleboro-area-farmers-market",
+   "https://www.brattleboroareafarmersmarket.com"
+  ]
+ },
+ {
+  "n": "Brattleboro Outing Club Ski Trails",
+  "v": "fixed",
+  "read": [
+   "https://brattleborooutingclub.org/?p=570"
+  ],
+  "fix": {
+   "ed": "Cross country trails that start at the Brattleboro Country Club, with separate snowshoe trails and a weekend hut that rents gear.",
+   "tip": "Rentals only happen when the hut is staffed, so come on a weekend if you need skis. Other days, sign the register at the trailhead and leave the fee in the honor box."
+  },
+  "why": "Page doesn't say the trails cross the golf course; sign-in and honor box added"
+ },
+ {
+  "n": "Brattleboro Winter Farmers Market",
+  "v": "fixed",
+  "read": [
+   "https://www.brattleborowinterfarmersmarket.org",
+   "https://www.nofavt.org/brattleboro-winter-farmers-market"
+  ],
+  "fix": {
+   "ed": "A Saturday market inside the Croker Hall gym on the Winston Prouty campus, with produce, local meats, fresh baking and lunch."
+  },
+  "why": "Crafts and 'local cooks' weren't on either page"
+ },
+ {
+  "n": "Brattleboro Ski Hill",
+  "v": "fixed",
+  "read": [
+   "https://brattski.org"
+  ],
+  "fix": {
+   "hs": "Only when there's snow, usually December through March. Opening days are set by the weather",
+   "f": "bath",
+   "tip": "Kids in the Thursday evening beginner lessons need their own gear. Lessons are for ages 7-14, run from January 7 to February 11, and cost $11 plus the lift ticket.",
+   "wg": [
+    "Skiing for $5",
+    "Warming hut with $2 snacks and warm drinks",
+    "Free for ages 5 and under"
+   ],
+   "wt": "Bring cash or a check, no cards"
+  },
+  "why": "Page is silent on rentals, it only says lesson kids bring their own gear; page names bathrooms; still showed closed for the season on Dec 31"
+ },
+ {
+  "n": "Brooks Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://brookslibraryvt.org/about-us/visit/",
+   "https://brookslibraryvt.org/kids/welcome/",
+   "https://brookslibraryvt.libcal.com/passes",
+   "https://brookslibraryvt.org/use-the-library/museum-passes/",
+   "https://brookslibraryvt.org/use-the-library/library-of-things/"
+  ],
+  "fix": {
+   "pk": "Free 2-hour spaces, a limited number, in the Municipal Center lot by the rear entrance, with two accessible spaces. Turn onto Grove St from Main St. 224 Main St, Brattleboro.",
+   "tip": "The accessible entrance is on the parking lot side. Museum passes that have to come back go out for 3 days, and a late one costs $5 a day.",
+   "wt": "Park off Grove Street, by the rear entrance"
+  },
+  "why": "Main St door notice isn't on the page now and the January dates would be stale in two weeks"
+ },
+ {
+  "n": "Creamery Covered Bridge",
+  "v": "fixed",
+  "read": [
+   "https://crjc.org/heritage/V02-9.htm",
+   "https://www.brattleborochamber.org/covered-bridges/",
+   "https://vermontbridges.org/news_items_2009/vermont/creamery_covered_bridge_to_close.shtml"
+  ],
+  "fix": {
+   "ed": "A covered bridge from 1879 over Whetstone Brook, with its own covered sidewalk along one side.",
+   "wg": [
+    "A roofed sidewalk more than 5 feet wide",
+    "Lattice beams to trace with a finger",
+    "The last covered bridge left in Brattleboro"
+   ],
+   "dy": [
+    [
+     "The bridge is spruce, and it went without a sidewalk for about 40 years.",
+     "https://crjc.org/heritage/V02-9.htm"
+    ]
+   ],
+   "_note": "The Vermont Covered Bridge Society wrote in 2009 that the bridge was to close to cars once the bypass span was ready in 2010, so the card no longer talks about cars beside the sidewalk. Main source is a 1973 nomination. No fee named."
+  },
+  "why": "Card said cars share the bridge; it was slated to close to cars in 2009-10, and the color wasn't on the page"
+ },
+ {
+  "n": "Rockingham Covered Bridges",
+  "v": "fixed",
+  "read": [
+   "https://crjc.org/heritage/V06-52.htm",
+   "https://crjc.org/heritage/V06-38.htm"
+  ],
+  "fix": {
+   "tip": "At Worrall, find the window cut in the side so drivers can see who's coming. The roadway is only 14 feet wide, so step aside for cars.",
+   "wg": [
+    "A three-bridge scavenger hunt in one town",
+    "Stone slabs stacked with no mortar at Worrall's south end"
+   ],
+   "dy": [
+    [
+     "Rockingham once had seventeen covered bridges, counting the ones built for trains.",
+     "https://crjc.org/heritage/V06-52.htm"
+    ],
+    [
+     "An overloaded truck wrecked the Hall Bridge in 1980. The copy you see now went up in 1982.",
+     "https://crjc.org/heritage/V06-38.htm"
+    ]
+   ]
+  },
+  "why": "The seventeen included railroad bridges, not only roads; 'one lane' isn't stated; window line was there twice"
+ },
+ {
+  "n": "West Dummerston Covered Bridge",
+  "v": "fixed",
+  "read": [
+   "https://crjc.org/heritage/V03-5.htm",
+   "https://www.brattleborochamber.org/covered-bridges/"
+  ],
+  "fix": {
+   "ed": "The longest covered bridge wholly in Vermont that still carries cars, crossing the West River in two long hops with a pier in the middle."
+  },
+  "why": "Cornish-Windsor is longer and shared with New Hampshire, so the claim needed 'wholly'"
+ },
+ {
+  "n": "Dover Free Library",
+  "v": "fixed",
+  "read": [
+   "http://www.doverfree.org/",
+   "https://doverfree.org/events/"
+  ],
+  "fix": {
+   "ed": "Preschoolers have a play club here on Friday mornings, and new readers get a first book club of their own after school.",
+   "tip": "My First Book Club meets Wednesday, January 20 from 4:45 to 5:30pm. The Library of Things, a shelf of loans that are not books, can be browsed in the online catalog.",
+   "wg": [
+    "Free play for preschoolers every Friday, 10 to 11am",
+    "A walking club that meets Wednesdays at noon for the Valley Trail",
+    "Passes to Magic Wings and the Eric Carle Museum"
+   ],
+   "wt": "Preschool play club Friday at 10am"
+  },
+  "why": "Tween Trivia isn't on the January 2027 calendar, so 'trivia nights' came off"
+ },
+ {
+  "n": "Horace Hill Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://www.doververmont.com/community/page/horace-hill-recreation-area",
+   "https://doverfree.org/events/"
+  ],
+  "fix": {
+   "ed": "53 acres of town land with hiking and biking trails and 18 holes of disc golf, wound through a sugar bush from the 1800s.",
+   "wg": [
+    "Play disc golf among old maples",
+    "Find where the sugarhouse stood",
+    "Valley Trail walks start from this lot too"
+   ],
+   "src": [
+    "https://www.doververmont.com/community/page/horace-hill-recreation-area",
+    "https://doverfree.org/events/"
+   ]
+  },
+  "why": "'Paved' and 'for little riders' weren't on a page; the library's walking club does start the Valley Trail here"
+ },
+ {
+  "n": "Lydia Taft Pratt Library",
+  "v": "ok",
+  "read": [
+   "https://dummerstonlibrary.org/childrens-programs-events/",
+   "https://dummerstonlibrary.org/hours-and-location/",
+   "https://dummerstonlibrary.org/history/"
+  ]
+ },
+ {
+  "n": "Grafton Village Park",
+  "v": "ok",
+  "read": [
+   "https://graftonvt.org/wp-content/uploads/2025/05/Village-Park-map-Nov-2024.pdf",
+   "https://graftonvt.org/wp-content/uploads/2025/05/Grafton-Kiosk-Narrative.pdf"
+  ]
+ },
+ {
+  "n": "Herricks Cove",
+  "v": "fixed",
+  "read": [
+   "https://www.ctriver.org/event-details/paddle-at-herricks-cove-vt",
+   "https://www.greatriverhydro.com/recreation-location/bellows-falls-project-recreation/",
+   "https://www.greatriverhydro.com/conservation-and-recreation",
+   "https://anr.vermont.gov/node/1155"
+  ],
+  "fix": {
+   "tip": "There were several portable toilets in summer 2025, one of them wheelchair accessible. Some of the power company's sites only open from Memorial Day to Columbus Day.",
+   "wt": "Bring binoculars and a snack",
+   "hu": [
+    "The power company lists hunting among the uses of its land here",
+    "Fires only in the fireplaces or grills"
+   ],
+   "src": [
+    "https://www.ctriver.org/event-details/paddle-at-herricks-cove-vt",
+    "https://www.greatriverhydro.com/recreation-location/bellows-falls-project-recreation/",
+    "https://www.greatriverhydro.com/conservation-and-recreation"
+   ]
+  },
+  "why": "The festival page is from a May 6 Sunday, most likely 2018, so it came off; hunting settled: listed as a use of the company's Bellows Falls land, with no word on the cove itself"
+ },
+ {
+  "n": "Guilford Free Library",
+  "v": "fixed",
+  "read": [
+   "https://www.guilfordfreelibraryvt.org/",
+   "https://www.guilfordfreelibraryvt.org/museum-passes",
+   "https://guilfordvt.gov/guilford-free-library/"
+  ],
+  "fix": {
+   "tip": "Storytime is Tuesday at 2pm and lasts half an hour. Passes can't be reserved, so it's first come, first served, and they go out for 4 days.",
+   "wg": [
+    "Kids' skis, boots and poles to borrow, and snowshoes for all sizes",
+    "Coupons for skating in Brattleboro with rental skates included",
+    "Open until 8pm on Wednesday"
+   ],
+   "wt": "Storytime on Tuesday at 2pm"
+  },
+  "why": "Added that passes can't be reserved and that the library lends kids' skis and snowshoes"
+ },
+ {
+  "n": "Guilford Center Village Natural Playscape",
+  "v": "fixed",
+  "read": [
+   "https://guilfordvt.gov/parks-places-activities/",
+   "https://www.trailfinder.info/trails/trail/weeks-forest-carriage-trail"
+  ],
+  "fix": {
+   "wg": [
+    "Splash in Broad Brook",
+    "Berry bushes growing in the garden beds",
+    "Gazebo and picnic tables for lunch"
+   ],
+   "dy": null
+  },
+  "why": "'Instead of a plastic structure' was made up; the fact repeated the description"
+ },
+ {
+  "n": "Guilford Community Park",
+  "v": "ok",
+  "read": [
+   "https://guilfordvt.gov/parks-places-activities/"
+  ]
+ },
+ {
+  "n": "Weeks Forest Carriage Trail",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/weeks-forest-carriage-trail",
+   "https://guilfordvt.gov/parks-places-activities/"
+  ],
+  "fix": {
+   "ed": "An easy old carriage road along the brook, 0.4 mile each way under sugar maples, with 11 numbered posts to find along the way.",
+   "tip": "Trail maps are in a mailbox at the start. The path narrows in spots and crosses a stream on a rock. The second trail, across the brook, is for experienced hikers.",
+   "wg": [
+    "Short and nearly flat for new walkers",
+    "Natural stone benches to rest on",
+    "Numbered posts that match the trail guide"
+   ],
+   "dy": [
+    [
+     "Carriages once brought visitors here for the mineral springs. A springs company ran on this land from 1869 to 1875, and the springs have long since dried up.",
+     "https://www.trailfinder.info/trails/trail/weeks-forest-carriage-trail"
+    ]
+   ]
+  },
+  "why": "The springs are dry, so 'ends near the springs' misled; the stream crossing and the harder second trail are now stated"
+ },
+ {
+  "n": "Hogback Mountain Conservation Area",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/hogback-mountain-conservation-area-south-side",
+   "https://www.hogbackvt.org",
+   "https://www.hogbackvt.org/history",
+   "https://www.hogbackvt.org/permit-info"
+  ],
+  "fix": {
+   "pk": "Big lot on the north side of Route 9 just west of the gift shop, Marlboro. When it isn't plowed in winter, use the gift shop lot on the south side",
+   "tip": "The Tower Trail is the wide one, moderate most of the way, up to the Mount Olga fire tower. The climb up the tower itself isn't for anyone uneasy with heights.",
+   "hu": [
+    "Hunting is allowed here in season",
+    "No fires or overnight camping"
+   ],
+   "dy": [
+    [
+     "The ski area here once ran a single rope tow, a Poma lift and a T-bar.",
+     "https://www.hogbackvt.org/history"
+    ],
+    [
+     "Every Easter the ski hill held a costume parade, and the prize was a season pass for the whole family.",
+     "https://www.hogbackvt.org/history"
+    ]
+   ],
+   "src": [
+    "https://www.trailfinder.info/trails/trail/hogback-mountain-conservation-area-south-side",
+    "https://www.hogbackvt.org",
+    "https://www.hogbackvt.org/history",
+    "https://www.hogbackvt.org/permit-info"
+   ]
+  },
+  "why": "Hunting settled: allowed, with the town's request for verbal permission; tower warning and winter lot added; one fact repeated a reason to go"
+ },
+ {
+  "n": "Jamaica Memorial Library",
+  "v": "fixed",
+  "read": [
+   "http://jamaicavtlibrary.org/"
+  ],
+  "fix": {
+   "ed": "A village library with a Library of Things to borrow from and a summer reading program for kids.",
+   "wg": [
+    "Two evenings a week, until 7pm",
+    "Open six days a week in a very small town"
+   ],
+   "tip": "Monday, Wednesday and Friday it closes at 1pm, so go in the morning.",
+   "wt": "Open until 7pm Tuesday and Thursday"
+  },
+  "why": "The schoolhouse was told three times over"
+ },
+ {
+  "n": "Latchis Theatre",
+  "v": "fixed",
+  "read": [
+   "https://latchis.com/visit/",
+   "https://latchis.com/kids-flix/",
+   "https://latchis.com",
+   "https://latchis.com/events-2/"
+  ],
+  "fix": {
+   "hs": "Movies by schedule. Kids Flix runs on weekend mornings for part of the year.",
+   "ed": "A four-screen downtown movie house that plays the big family releases and has its own kids' film series on weekend mornings, where you pay what you can.",
+   "tip": "Matinees are $8 for everyone, parents included. Look at the theater's calendar before you plan on a Kids Flix morning.",
+   "wg": [
+    "Kids Flix picks, some suggested by local kids",
+    "Free headphones and captioning goggles to borrow",
+    "Wheelchair access in all four theaters"
+   ],
+   "wt": "Matinees are $8 at any age"
+  },
+  "why": "The Kids Flix page still says it returns in January 2026 and the home page lists none now"
+ },
+ {
+  "n": "Memorial Park, Londonderry",
+  "v": "fixed",
+  "read": [
+   "https://www.londonderryvt.gov/departments/recreation_director/town_parks/index.php",
+   "https://www.trailfinder.info/trails/trail/memorial-park"
+  ],
+  "fix": {
+   "f": "playground freepark nodogs",
+   "ed": "A swimming pond for summer, a playground, a pavilion, and an easy 0.2-mile loop along the hillside above Cook Brook.",
+   "tip": "Carry out your trash, and leave the dog home.",
+   "wg": [
+    "Swim without a state park fee",
+    "A loop short enough for small legs",
+    "Pavilion for a rainy lunch"
+   ]
+  },
+  "why": "Trail Finder names a playground the card missed; lifeguard line was there three times"
+ },
+ {
+  "n": "Pingree Park",
+  "v": "fixed",
+  "read": [
+   "https://www.londonderryvt.gov/departments/recreation_director/town_parks/index.php",
+   "https://www.trailfinder.info/trails/trail/pingree-park-trail"
+  ],
+  "fix": {
+   "ed": "A playground, a ball field, a pavilion, and courts for tennis, pickleball and basketball, with an easy 0.4-mile loop along Utley Brook.",
+   "tip": "There's a porta-potty. In the separate dog park, kids under 12 need an adult along, and food and glass aren't allowed."
+  },
+  "why": "Dog park rules for kids added; trail start was told twice"
+ },
+ {
+  "n": "Moore Free Library",
+  "v": "fixed",
+  "read": [
+   "https://moorefreelibrary.org/",
+   "https://moorefreelibrary.org/calendar/",
+   "https://moorefreelibrary.org/library-perks/"
+  ],
+  "fix": {
+   "ed": "A village library with its own art gallery and a handful of museum and park passes to borrow.",
+   "tip": "Passes go out for three days with a library card.",
+   "wg": [
+    "Free entry to the American Precision Museum for a family of up to five",
+    "Changing art in the Crowell Gallery",
+    "After-school hours Tuesday through Friday"
+   ],
+   "wt": "Afternoons midweek, all day Friday",
+   "_passes": [
+    [
+     "Brattleboro Museum & Art Center",
+     "free for one household",
+     "https://moorefreelibrary.org/library-perks/"
+    ],
+    [
+     "American Precision Museum",
+     "free for one family, up to 5 people",
+     "https://moorefreelibrary.org/library-perks/"
+    ],
+    [
+     "Vermont State Historic Sites",
+     "free for one car, up to 8 people",
+     "https://moorefreelibrary.org/library-perks/"
+    ],
+    [
+     "Vermont State Parks",
+     "free for one car, up to 8 people",
+     "https://moorefreelibrary.org/library-perks/"
+    ]
+   ],
+   "src": [
+    "https://moorefreelibrary.org/",
+    "https://moorefreelibrary.org/library-perks/",
+    "https://moorefreelibrary.org/calendar/",
+    "https://libraries.vermont.gov/services/public-libraries/state-park-and-historic-site-passes"
+   ],
+   "_note": "The January 2027 calendar has nothing for children. The pass list is headed 2020, so confirm the terms. No fee named."
+  },
+  "why": "Card had nothing but hours; the library's own page lists four passes (list headed 2020)"
+ },
+ {
+  "n": "Townshend Lake Recreation Area",
+  "v": "fixed",
+  "read": [
+   "https://www.nae.usace.army.mil/Missions/Recreation/Townshend-Lake/"
+  ],
+  "fix": {
+   "ed": "Playground, volleyball courts, horseshoes and shady picnic lawns beside the West River, at a flood control dam.",
+   "tip": "There are no trash bins, so pack everything out. In winter people ski and snowshoe here.",
+   "wg": [
+    "Big grassy play areas",
+    "Shelters with power and grills for a crowd",
+    "A stretch of the West River Trail to walk"
+   ],
+   "wt": "Come to play and picnic, not to swim",
+   "hu": [
+    "No set swimming area, and floods left silt in the water, so swimming is at your own risk",
+    "High water can cover the access road and parts of the grounds",
+    "Hunting is allowed in season"
+   ],
+   "dg": [
+    "leash",
+    "Dogs on a 6 foot leash",
+    "https://www.nae.usace.army.mil/Missions/Recreation/Townshend-Lake/"
+   ]
+  },
+  "why": "Hunting settled: allowed throughout the reservoir under state rules; the 'off the beach' dog line isn't on the page; swim warning was there three times"
+ },
+ {
+  "n": "Bellows Falls Fish Ladder Visitor Center",
+  "v": "fixed",
+  "read": [
+   "https://www.nature-museum.org/bellow-falls-visitor-center"
+  ],
+  "fix": {
+   "hs": "Friday and Saturday, 10 am to 4 pm, Memorial Day to Labor Day weekend",
+   "h": "5,6 10-16",
+   "m": "5-9",
+   "ct": "Free nature programs; no admission fee named",
+   "f": "bath freepark acc",
+   "pk": "Free parking on site, with accessible spaces, 17 Bridge Street, Bellows Falls",
+   "ed": "Exhibits about the river and its fish, and a fish ladder you can look at from above and from below.",
+   "tip": "The free nature program for kids was on Friday from 10 to 10:45 am in summer. The top floor and the viewing balcony are wheelchair accessible.",
+   "wg": [
+    "See a fish ladder from two levels",
+    "Free nature program for kids on Friday mornings",
+    "Free parking right there"
+   ],
+   "wt": "Go on a Friday at 10 for the kids' program",
+   "hu": [],
+   "ag": null,
+   "_ev": [
+    {
+     "f": "hs",
+     "u": "https://www.nature-museum.org/bellow-falls-visitor-center",
+     "q": "Open on Fridays and Saturdays from Memorial Day through Labor Day Weekend from 10AM - 4PM"
+    },
+    {
+     "f": "what",
+     "u": "https://www.nature-museum.org/bellow-falls-visitor-center",
+     "q": "Observe the fish ladder from above and below"
+    },
+    {
+     "f": "prog",
+     "u": "https://www.nature-museum.org/bellow-falls-visitor-center",
+     "q": "Join us at the Fish Ladder for Free Nature Programs for Kids; Fridays 10:00AM - 10:45AM"
+    },
+    {
+     "f": "pk",
+     "u": "https://www.nature-museum.org/bellow-falls-visitor-center",
+     "q": "Free parking is available on-site"
+    }
+   ],
+   "_note": "The page now gives Friday and Saturday only and no longer mentions a fish ladder closure. Summer 2026 schedule; confirm in May 2027."
+  },
+  "why": "The page has changed: Friday and Saturday only (card had Sunday), program is Friday at 10, no closure notice, parking stated"
+ },
+ {
+  "n": "New England Center for Circus Arts",
+  "v": "fixed",
+  "read": [
+   "https://necenterforcircusarts.org/day-visit",
+   "https://necenterforcircusarts.org/programs/youth-session-classes/",
+   "https://necenterforcircusarts.org/programs/youth-camps/"
+  ],
+  "fix": {
+   "ct": "Classes are priced in tiers, with a 20% off rate for anyone who needs it. School break camp, per day: $65 half day, $85 full day.",
+   "wg": [
+    "Flying trapeze at camp for ages 7 and up",
+    "Tots' classes start at 18 months",
+    "Student shows through the year"
+   ],
+   "cm": [
+    [
+     "February Break Camp",
+     "3-17",
+     "February 22-26, 2027",
+     "$65 half day, $85 full day, per day",
+     "https://necenterforcircusarts.org/programs/youth-camps/",
+     "2027-02-26"
+    ]
+   ]
+  },
+  "why": "Camp prices are per day, which the card didn't say"
+ },
+ {
+  "n": "New England Youth Theatre",
+  "v": "ok",
+  "read": [
+   "https://neyt.org/our-programs"
+  ]
+ },
+ {
+  "n": "Pettee Memorial Library",
+  "v": "fixed",
+  "read": [
+   "https://petteelibrary.org/find_us/",
+   "https://petteelibrary.org/passes-2/",
+   "https://petteelibrary.org/",
+   "https://petteelibrary.org/telescope/",
+   "https://petteelibrary.org/events-and-programs/"
+  ],
+  "fix": {
+   "ed": "One of the few libraries around with Sunday hours, right in the middle of Wilmington, with a weekly storytime and a Lego Club.",
+   "tip": "Adults can sign out a telescope or a museum pass for five days at a time. It closes for half the day before Thanksgiving, Christmas and New Year's Day.",
+   "wg": [
+    "Open seven days a week",
+    "A telescope to take home for five days",
+    "Passes to MASS MoCA and the Bennington Museum"
+   ],
+   "wt": "Open on Sunday, noon to 2pm",
+   "src": [
+    "https://petteelibrary.org/passes-2/",
+    "https://petteelibrary.org/find_us/",
+    "https://petteelibrary.org/",
+    "https://petteelibrary.org/telescope/",
+    "https://petteelibrary.org/events-and-programs/",
+    "https://libraries.vermont.gov/services/public-libraries/state-park-and-historic-site-passes"
+   ],
+   "_note": "Storytime and Lego Club are named in the Weekly Programs pictures; their days sit inside the pictures and weren't read. State park and historic site passes are marked coming soon for the season. No fee named."
+  },
+  "why": "Storytime, Lego Club and the telescope loan (18 and over to borrow) were missing"
+ },
+ {
+  "n": "Putney Public Library",
+  "v": "ok",
+  "read": [
+   "https://putneylibrary.org/",
+   "https://putneylibrary.org/borrow-and-download/park-and-museum-passes/",
+   "https://putneylibrary.org/youth-services/childrens-room/"
+  ]
+ },
+ {
+  "n": "Putney Mountain",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/putney-mountain-association-putney-mountain-trails",
+   "https://www.windmillhillpinnacle.org/windmill-ridge"
+  ],
+  "fix": {
+   "tip": "Go on a clear day in September or October, when hawk watchers are up there most days. A kiosk on the summit lists the daily and season counts.",
+   "wg": [
+    "Watch migrating hawks in fall",
+    "A self-guided nature trail loop over the summit",
+    "The car does most of the climbing"
+   ],
+   "hu": [
+    "The ridge drops steeply on the west side"
+   ]
+  },
+  "why": "The summit nature loop and the hawk count kiosk were missing; no page read mentions hunting"
+ },
+ {
+  "n": "Putney Town Pool",
+  "v": "fixed",
+  "read": [
+   "http://putneyvt.gov/Pool"
+  ],
+  "fix": {
+   "ct": "Per day in 2026: child or student $3, adult $4, ages 5 and under $1. Putney residents pay $1 less, except for the $1 rate",
+   "ed": "The town's outdoor summer pool, open to out-of-towners by the day or with a season membership.",
+   "tip": "The lot is small, so share a ride if you can. Weather closings go up on the Friends of Putney Pool page.",
+   "wg": [
+    "Little ones swim for $1",
+    "A household membership covers up to four for $105, or $90 in town"
+   ]
+  },
+  "why": "The two-week pass lists only a resident price; the school-hill line wasn't on the page; prices now carry their year"
+ },
+ {
+  "n": "Retreat Farm Trails and Forest Playground",
+  "v": "fixed",
+  "read": [
+   "https://www.retreatfarm.org/trails-waters",
+   "https://vlt.org/featured-properties/retreat-farm/"
+  ],
+  "fix": {
+   "hu": [
+    "Bow hunting is allowed in season, so wear orange or red on the trails in fall",
+    "No dogs at public events or in the buildings"
+   ],
+   "tip": "Older kids can climb the stairs of the Harris Hill Ski Jump, or follow 18 nature signs on the one-mile Woodlands loop from the Solar Hill trailhead. Keep dogs leashed and away from the farm animals."
+  },
+  "why": "Hunting settled: the land trust page allows bow hunting and asks for orange or red in fall, which the card left out"
+ },
+ {
+  "n": "River Gallery School of Art",
+  "v": "ok",
+  "read": [
+   "https://rivergalleryschool.org/classes/camp/",
+   "https://rivergalleryschool.org/classes/kidsoverview/"
+  ]
+ },
+ {
+  "n": "Rockingham Free Public Library",
+  "v": "fixed",
+  "read": [
+   "https://rockinghamlibrary.org/youth-dept/",
+   "https://rockinghamlibrary.org/",
+   "https://rockinghamlibrary.org/about-us/",
+   "https://rockinghamlibrary.org/calendar-2/"
+  ],
+  "fix": {
+   "f": "bath libpass",
+   "ed": "A youth department with something after school every weekday at 3:30pm: two open hangouts, a creative drop-in, a Roblox and game lab, and a tabletop adventure group.",
+   "tip": "The winter programs run from January 25 to March 12. Junior Adventurers' Guild is Thursday at 3:30pm for ages 9 to 13 and needs registration.",
+   "wg": [
+    "Weekly playgroup for little ones, 10:30am to noon",
+    "Dice and storytelling for ages 9 to 13",
+    "Park and museum passes for three days, reserved up to a month ahead"
+   ],
+   "wt": "After-school programs start at 3:30pm",
+   "_note": "Youth page now shows winter and spring 2027. Storytime is only a menu label there, the homeschool club and Friday teen nights are gone from it, and playgroup's day isn't given, so those came off. Passes are borrowed by cardholders 18 and older; list updated February 2023. No fee named."
+  },
+  "why": "The card carried the fall 2026 schedule; the winter 2027 page drops the homeschool club, teen Friday nights and storytime times"
+ },
+ {
+  "n": "Rockingham Recreation Center",
+  "v": "fixed",
+  "read": [
+   "https://www.rockinghamvt.org/recreation-center"
+  ],
+  "fix": {
+   "ed": "An outdoor pool, a small playground and a bike pump track at the bottom of the hill, plus a skating rink and a ski tow when winter cooperates.",
+   "tip": "From noon to 1 pm the pool is adults only, so plan lunch under the pavilion then. A hiking trail starts here, and you can connect to the county's bike trails.",
+   "wg": [
+    "Pump track for bikes",
+    "Rink and ski tow in the snowy months",
+    "Shade by the playground for lunch"
+   ]
+  },
+  "why": "Scooters and ball fields weren't in what the page says"
+ },
+ {
+  "n": "Stratton Recreation Area",
+  "v": "ok",
+  "read": [
+   "https://townofstrattonvt.com/recreation"
+  ]
+ },
+ {
+  "n": "Townshend Public Library",
+  "v": "ok",
+  "read": [
+   "https://www.townshendvt.gov/services/townshend-public-library"
+  ],
+  "why": "Town page prints 2006 Route 30, which the first reader says is the Town Hall; 1971 Route 30 rests on map data only"
+ },
+ {
+  "n": "Deer Run Nature Preserve",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/deer-run-nature-preserve"
+  ],
+  "fix": {
+   "ed": "954 acres of woods above the West River, with stone walls, vernal pools and a rock structure known as the monument. The hikes are long, for kids who already like to walk.",
+   "tip": "The shortest full hike is the Shagbark Trail, 3.5 miles round trip to a grove of shagbark hickories. The summit is 4 miles round trip with a 930-foot climb.",
+   "wg": [
+    "Look for the monument",
+    "Views over the West River Valley from the Shoulder Trail",
+    "Vernal pools where Jefferson salamanders live"
+   ],
+   "wt": "Plan on at least 3.5 miles",
+   "hu": [
+    "There are cliffs and a landslide area on the preserve"
+   ]
+  },
+  "why": "Real distances replace a made-up age line; cliffs added; 'a new trail each year' wasn't in what I read"
+ },
+ {
+  "n": "Grout Pond",
+  "v": "ok",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/grout-pond-trails",
+   "https://townofstrattonvt.com/recreation"
+  ]
+ },
+ {
+  "n": "Prospect Hill",
+  "v": "fixed",
+  "read": [
+   "https://www.trailfinder.info/trails/trail/prospect-hill"
+  ],
+  "fix": {
+   "ed": "A 2.1-mile round trip that starts with a walk through the old village center, then climbs to wide views of Mount Monadnock on one side and Mount Snow on the other.",
+   "tip": "The first 0.4 mile is on the road, so keep little ones close. Pick up a nature trail guide from the box at the small bridge, before the trail turns steep.",
+   "wg": [
+    "Two big mountains in one view",
+    "A nature trail guide to follow on the way up"
+   ]
+  },
+  "why": "The view and the nature guide were missing; 'first real climb for ages 6 and up' was made up, and the page calls it steep"
+ }
+]
