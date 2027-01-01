@@ -2,7 +2,7 @@
 
 Started and paused December 31, 2026. Nothing here is live and `main` was not touched. Built on `main` at `f7f14373e`.
 
-**91 events at 26 places, read once. None has had its second read, so none is ready to publish.** Every record carries `_second_read: "not yet"`. The work paused because the owner's plan was nearly used up, in the owner's words: "let's leave a tad to wrap things up and implement is all".
+**91 events at 27 places, read once. None has had its second read, so none is ready to publish.** Every record carries `_second_read: "not yet"`. The work paused because the owner's plan was nearly used up, in the owner's words: "let's leave a tad to wrap things up and implement is all".
 
 ## Counts by county
 
@@ -26,7 +26,7 @@ Started and paused December 31, 2026. Nothing here is live and `main` was not to
 | File | What |
 |---|---|
 | `events.json` | the 91 events, by county and then first date, in the shape `nh/events.js` uses. Fields that start with `_` are notes, and `t` is the town. `tools/add-events.js` leaves both out |
-| `hosts.json` | 29 places (3 have no events yet), named as their own sites write them, with town, county and address. Match `n` and `t` against the Vermont places batches before adding events, because `at` must equal a place's exact name |
+| `hosts.json` | 29 places (2 have no events yet), named as their own sites write them, with town, county and address. Match `n` and `t` against the Vermont places batches before adding events, because `at` must equal a place's exact name |
 | `feeds.json` | 17 calendars seen so far that the weekly scan may be able to read. Only two showed a feed address. None has been opened as a feed |
 
 ## Needs a closer look
