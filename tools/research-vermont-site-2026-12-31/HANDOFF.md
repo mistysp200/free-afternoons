@@ -13,7 +13,7 @@ The four main pages are byte for byte the same as `main`. Six files each gain th
 ## Steps for a PC session
 1. Read `CLAUDE.md`, `git pull`, `git status`, no other session in the folder, `node tools/agenda-backup.js`. Change `AGENDA.md` only by adding at the end or replacing exact text.
 2. `git fetch origin research/vermont-site-dec-31`, then `git merge origin/research/vermont-site-dec-31`. If `tools/place-order.json` or `tools/place-slugs.json` conflict, keep main's copy; `check.js` rebuilds them.
-3. Banner: if Ryan picks another number, `node tools/research-vermont-site-2026-12-31/use-banner.js <number>`. For the sharpest picture download the original ("file" in `banners.json`) and give its path second. Then `node tools/build-invite.js --images`, and put the other four `invite/card.jpg` files back with `git checkout`.
+3. Banner: Ryan chose Lake Willoughby (number 1) on January 1, 2027, and it is in place. For the sharpest picture, download the original ("file" of number 1 in `banners.json`) and run `node tools/research-vermont-site-2026-12-31/use-banner.js 1 <downloaded photo>`, then `node tools/build-invite.js --images`, and put the other four `invite/card.jpg` files back with `git checkout`.
 4. Southern places are in: skip steps 2 and 3 of the southern hand-off and the restroom and why-go parts of step 4. Still to run from it: `parking-hint.js --write`, `recheck.js add`.
 5. Add the other Vermont batches when their own hand-offs say they're ready: northern places, sports, food, events. `town-rec-vt.json` goes in `tools/town-rec.json` as `vt`.
 6. `node tools/build-drive.js vt` (drive times and nearby minutes; the cloud can't reach the road server).
@@ -29,7 +29,7 @@ The four main pages are byte for byte the same as `main`. Six files each gain th
 - Search tests for Vermont start by themselves at launch; add typed cases to `search-tests.js` then.
 
 ## Calls made
-- Banner in place: Lake Willoughby (1). It is the only one nothing like Maine's and New Hampshire's mountain views. Small campers show at its lower right.
+- Banner: Lake Willoughby, Ryan's pick. It is the only one nothing like Maine's and New Hampshire's mountain views. Small campers show at its lower right.
 - `banners.json` notes a doubt or two: photo 2's page says only "Vermont"; photo 8's page names Chittenden Reservoir, not the state.
 - "Barre" and "Barre Town" (also Rutland, St. Albans, Newport) are two towns each, as Vermont has them. Warner's Grant is left out: one address.
 - Story photos that aren't the very thing in the story say so in their description: Davenport's 1837 motor, the Philadelphia gunboat, belugas in Alaska, limestone photographed in Ohio. The turnip story and the maple story have no photo.
@@ -40,5 +40,4 @@ The four main pages are byte for byte the same as `main`. Six files each gain th
 ## Sites that turned the cloud away
 UPI (human check), nrm.org and vermont211.org (refused the browser). Nothing waits on them.
 
-## Clean-up after the pick
-`banners/` (5.5 MB) can be deleted once Ryan has chosen.
+The nine photos not chosen were taken out of `banners/`. Their sources stay in `banners.json`.
