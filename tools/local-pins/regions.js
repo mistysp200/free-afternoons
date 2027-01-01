@@ -72,8 +72,8 @@ module.exports = {
   pa: { name: "Pennsylvania (for North Jersey)", dir: null, towns: null, st: "PA", levels: [7, 8, 9], ruralKm: 0, box: [39.9, -76.2, 41.9, -74.6],
     osm: ["north-america/us/pennsylvania"], addr: null, areas: [] },
 
-  /* Vermont is ready to go but has no site yet: set `dir` once vt/places.js and vt/towns.js exist. */
-  vt: { name: "Vermont", dir: null, towns: "VT_TOWNS", st: "VT", levels: [7, 8, 9], ruralKm: 0, box: [42.7, -73.5, 45.1, -71.4],
+  /* Vermont: the site is in vt/, kept out of view until launch (HIDDEN in tools/build-lib.js). */
+  vt: { name: "Vermont", dir: "vt", towns: "VT_TOWNS", st: "VT", levels: [7, 8, 9], ruralKm: 0, box: [42.7, -73.5, 45.1, -71.4],
     osm: ["north-america/us/vermont"],
     addr: { kind: "arcgis", label: "Vermont E911 address points",
       layer: "https://services1.arcgis.com/BkFxaEFNwHqX3tAw/ArcGIS/rest/services/FS_VCGI_OPENDATA_Emergency_SiteStructureAddressPoint_point_SP_v1_VIEW/FeatureServer/0", where: "1=1",
