@@ -2,32 +2,34 @@
 
 Started and paused December 31, 2026. Nothing here is live and `main` was not touched. Built on `main` at `f7f14373e`.
 
-**91 events at 27 places, read once. None has had its second read, so none is ready to publish.** Every record carries `_second_read: "not yet"`. The work paused because the owner's plan was nearly used up, in the owner's words: "let's leave a tad to wrap things up and implement is all".
+**289 events, read once. None has had its second read, so none is ready to publish.** Every record carries `_second_read: "not yet"`. Work is going on (January 1, 2027).
 
 ## Counts by county
 
 | County | Events so far |
 |---|---|
-| Windsor | 18 |
-| Chittenden | 16 |
-| Windham | 16 |
-| Rutland | 11 (8 of them at Killington and Pico) |
-| Washington | 10 |
-| Franklin | 7 |
-| Caledonia | 4 |
-| Addison | 3 |
-| Grand Isle | 3 |
+| Chittenden | 53 |
+| Washington | 50 |
+| Rutland | 33 |
+| Caledonia | 27 |
+| Addison | 24 |
+| Bennington | 20 |
+| Windsor | 16 |
+| Windham | 15 |
+| Lamoille | 14 |
+| Franklin | 12 |
+| Orleans | 12 |
+| Grand Isle | 9 |
+| Essex | 2 |
 | Orange | 2 |
-| Orleans | 1 |
-| Bennington, Essex, Lamoille | 0 |
 
 ## Files
 
 | File | What |
 |---|---|
-| `events.json` | the 91 events, by county and then first date, in the shape `nh/events.js` uses. Fields that start with `_` are notes, and `t` is the town. `tools/add-events.js` leaves both out |
-| `hosts.json` | 29 places (2 have no events yet), named as their own sites write them, with town, county and address. Match `n` and `t` against the Vermont places batches before adding events, because `at` must equal a place's exact name |
-| `feeds.json` | 17 calendars seen so far that the weekly scan may be able to read. Only two showed a feed address. None has been opened as a feed |
+| `events.json` | the events, by county and then first date, in the shape `nh/events.js` uses. Fields that start with `_` are notes, and `t` is the town. `tools/add-events.js` leaves both out |
+| `hosts.json` | 86 places. Match `n` and `t` against the Vermont places batches before adding events, because `at` must equal a place's exact name |
+| `feeds.json` | 107 calendars the weekly scan may be able to read |
 
 ## Needs a closer look
 
