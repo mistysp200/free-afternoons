@@ -2,23 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-XsPFLmunX0acJqtkGXlAb3tKur3LTEMzCeLa/RZAAGU=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6w1CezW0HpIIxcxElXdyddenwSL9B1NKRQaD6rXlWYM=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="6af05e3dbc"><meta name="fa-more" content="places-more.js?v=71384f2ad7"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="76e1899be259">
-<title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>
-<meta name="description" content="1250+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta name="fa-data" content="6af05e3dbc"><meta name="fa-more" content="places-more.js?v=71384f2ad7"><meta name="fa-rec" content="rec.js?v=d35855bb58"><meta name="fa-build" content="7558230b15e7">
+<title>Central Alberta Family Adventures &amp; Day Trips · Free Afternoons</title>
+<meta name="description" content="1250+ places around central Alberta for family adventures and day trips, indoor and outdoor, many of them free. Plan a trip and bring friends old and new. Home-ed programs and resources, too.">
 <link rel="canonical" href="https://freeafternoons.org/reddeer/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">
 <meta property="og:title" content="Free Afternoons · Central Alberta">
-<meta property="og:description" content="1250+ places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new.">
+<meta property="og:description" content="1250+ places around central Alberta for family adventures and day trips, indoor and outdoor, many of them free. Plan a trip and bring friends old and new. Home-ed programs and resources, too.">
 <meta property="og:url" content="https://freeafternoons.org/reddeer/">
 <meta property="og:image" content="https://freeafternoons.org/reddeer/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Snow-capped Rockies above Abraham Lake, Alberta">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Free Afternoons: a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day and drive time to see 1250+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
+<meta name="claude:search" content="Free Afternoons: a planner for family adventures in central Alberta, around Red Deer. Pick a day and drive time to see 1250+ places that are open, with cost, learning topics and homeschool programs. Members plan trips, invite friends, chat with everyone going and get notified about trips at places they've starred.">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -1479,7 +1479,7 @@ svg.cpic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;str
     <div class="list" id="list"></div>
     <nav class="pager" id="pager" aria-label="More results" hidden></nav>
     <div class="scrow"><button type="button" class="scbtn" id="scBtn" hidden></button></div>
-    <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A homeschool day, a class series or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
+    <div class="suggbar"><p><b>Know <span class="vp">a place</span><span class="ve">an event</span> that should be here?</b> <span class="vp">A swimming hole, a homeschool class or a fix to a listing.</span><span class="ve">A class series, a homeschool day or a fix to a listing.</span> Every suggestion gets checked before it goes up.</p><button type="button" class="btn sm sea" id="suggBtn"><span class="vp">Suggest a place</span><span class="ve">Suggest an event</span></button></div>
   </main>
 
   <aside id="plans">
@@ -4572,7 +4572,7 @@ async function cancelSeries(sid){if(!ME)return;const t0=ymd(today()),l=S.trips.f
   tdlg.close();await loadTrips();toast("All upcoming dates cancelled")}
 /* Invite now: the shared picker, for any trip that isn't just your family. Picking someone first chooses "Only people I invite". */
 const myFriends=()=>[...FR].filter(([id,f])=>f.st==="friend").map(([id])=>id);
-const PLVN={invited:"Only the families you pick can see it.",friends:"All your friends can see it and join.",all:"Meet other home-ed families. Members see the place and time; names stay private.",private:"Only you can see it. Open it up any time."};
+const PLVN={invited:"Only the families you pick can see it.",friends:"All your friends can see it and join.",all:"Meet other families. Members see the place and time; names stay private.",private:"Only you can see it. Open it up any time."};
 /* the picker shows only for "Invite only"; open, friends and family trips get their invite step after posting */
 function renderPlanWho(){const w=$("#plWho"),v=planVis();if(!w)return;$("#plVisN").textContent=PLVN[v]||"";
   if(!FR_OK||!INV_OK||!myFriends().length||v!=="invited"){w.hidden=true;w.innerHTML="";if(PK.box===w){PK.box=null;PK.on.clear()}return}

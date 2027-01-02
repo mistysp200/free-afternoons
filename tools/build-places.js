@@ -154,7 +154,7 @@ ${near.length ? `<h2>Nearby</h2>\n<ul class="near">${near.map(({ q, d }) => `<li
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(t2)}</title>
-<meta name="description" content="${esc(`${n} places for family adventures and ${S.key === "ab" ? "home-ed" : "homeschool"} field trips around ${S.region}, town by town.`)}">
+<meta name="description" content="${esc(`${n} places for family adventures and day trips around ${S.region}, town by town.`)}">
 ${off ? `<meta name="robots" content="noindex">\n` : ""}<link rel="canonical" href="${home}places/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Afternoons">

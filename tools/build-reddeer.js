@@ -76,13 +76,13 @@ rep(`const fdist=mi=>mi<0.25?"steps away":(mi<9.95?mi.toFixed(1):Math.round(mi))
 // About dialog stays, with its own opening paragraph per region
 rep(`Free Afternoons was built by a homeschooling father of twins who wanted a simple way for families to find new places and explore Maine with friends, without digging through Facebook and Yelp to get there.`, `Free Afternoons was made as a gift, a simple way for families to find new places and explore central Alberta with friends, without digging through Facebook and Yelp to get there.`);
 /* privacy.html and terms.html here are this region's own pages (tools/build-legal.js) */
-rep(`<title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>`, `<title>Central Alberta Family Adventures &amp; Home-Ed Field Trips · Free Afternoons</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
-rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, `content="${NP} places around central Alberta for home-ed field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
+rep(`<title>Maine Family Adventures &amp; Day Trips · Free Afternoons</title>`, `<title>Central Alberta Family Adventures &amp; Day Trips · Free Afternoons</title>` + (RD.launched ? "" : `\n<meta name="robots" content="noindex">`));
+rep(`content="${MENP} places across Maine for family adventures and day trips, indoor and outdoor, many of them free. Plan a trip and bring friends old and new. Homeschool programs and resources, too."`, `content="${NP} places around central Alberta for family adventures and day trips, indoor and outdoor, many of them free. Plan a trip and bring friends old and new. Home-ed programs and resources, too."`, 2);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · Central Alberta">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/reddeer/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/reddeer/preview.jpg"`);
 rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="Snow-capped Rockies above Abraham Lake, Alberta"`);
-rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day and drive time to see ${MENP} places`, `a planner for family adventures in central Alberta, around Red Deer, made for home-educating families. Pick a day and drive time to see ${NP} places`);
+rep(`a planner for family adventures across Maine. Pick a day and drive time to see ${MENP} places`, `a planner for family adventures in central Alberta, around Red Deer. Pick a day and drive time to see ${NP} places`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
@@ -114,7 +114,6 @@ rep(`<span class="nplaces">${MENP}</span> places for Maine adventures, <span cla
 rep(`<h1>Plan your<br class="hbr"> <span class="hplace">Maine</span> adventures</h1>`, `<h1>Plan your<br class="hbr"> <span class="hplace">Alberta</span> adventures</h1>`);
 /* the Homeschool programs chip goes last in Show only */
 rep(`const HSLAST=false;`, `const HSLAST=true;`);
-rep(`all:"Meet other homeschool families.`, `all:"Meet other home-ed families.`);
 rep(`for places with free days, library passes or EBT discounts.`, `for places with free days, admission by donation or kids-free entry.`);
 rep(`the site keeps only your nearest Maine town.`, `the site keeps only your nearest Alberta town.`);
 rep(`<b>Weather, tides and the map</b>`, `<b>Weather and the map</b>`);

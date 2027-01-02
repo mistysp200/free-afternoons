@@ -32,17 +32,17 @@ rep(`Free Afternoons was built by a homeschooling father of twins who wanted a s
 if (!fs.existsSync(path.join(ROOT, "nnj/homeschool.js"))) repRe(/<script src="homeschool\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
 /* the reading column (reading.js) shows only where this region has its own reading.js */
 if (!fs.existsSync(path.join(ROOT, "nnj/reading.js"))) repRe(/<script src="reading\.js(\?v=[0-9a-f]*)?"><\/script>\n/, "");
-rep(`<title>Maine Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>`, `<title>North Jersey Family Adventures &amp; Homeschool Field Trips · Free Afternoons</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
-rep(`content="${MENP} places across Maine for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`,
-  `content="${NP} places around North Jersey for homeschool field trips and family adventures, free, indoor and outdoor. Plan a trip and bring friends old and new."`, 2);
+rep(`<title>Maine Family Adventures &amp; Day Trips · Free Afternoons</title>`, `<title>North Jersey Family Adventures &amp; Day Trips · Free Afternoons</title>` + (NJ.launched ? "" : `\n<meta name="robots" content="noindex">`));
+rep(`content="${MENP} places across Maine for family adventures and day trips, indoor and outdoor, many of them free. Plan a trip and bring friends old and new. Homeschool programs and resources, too."`,
+  `content="${NP} places around North Jersey for family adventures and day trips, indoor and outdoor, many of them free. Plan a trip and bring friends old and new. Homeschool programs and resources, too."`, 2);
 rep(`<meta name="theme-color" content="#0f5c3f"`, `<meta name="theme-color" content="#1b2a8a"`);
 rep(`<meta name="theme-color" content="#0b4330"`, `<meta name="theme-color" content="#152068"`);
 rep(`<meta property="og:title" content="Free Afternoons">`, `<meta property="og:title" content="Free Afternoons · North Jersey">`);
 rep(`content="https://freeafternoons.org/"`, `content="https://freeafternoons.org/nnj/"`);
 rep(`content="https://freeafternoons.org/preview.jpg"`, `content="https://freeafternoons.org/nnj/preview.jpg"`);
 rep(`content="Two hikers at Chimney Pond below Katahdin, Baxter State Park, Maine"`, `content="The swim dock at Fayson Lakes in Kinnelon, New Jersey"`);
-rep(`a planner for family adventures across Maine, made for homeschool families. Pick a day and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
-  `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties, made for homeschool families. Pick a day and drive time to see ${NP} places that are open, with cost, learning topics and homeschool programs.`);
+rep(`a planner for family adventures across Maine. Pick a day and drive time to see ${MENP} places that are open, with cost, learning topics and homeschool programs.`,
+  `a planner for family adventures across North Jersey, around Morris, Passaic, Sussex and Bergen counties. Pick a day and drive time to see ${NP} places that are open, with cost, learning topics and homeschool programs.`);
 rep(`href="fonts/`, `href="../fonts/`, 2);
 rep(`src:url(fonts/`, `src:url(../fonts/`, 2);
 /* the faith symbols in the footer stay on the Maine page only, along with the font that draws one of them */
