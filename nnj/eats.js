@@ -109,5 +109,18 @@ window.EATS=[
 {n:"John's Italian Restaurant",t:"Hamlin",ll:[41.40396,-75.40541],pa:1,k:"pizza",w:"Family-run since 1978, serving pizza, baked ziti and chicken parmigiana",m:"all",web:"www.johnsitalianrestaurant.com"},
 {n:"Main Street Coffee",t:"Staten Island",ll:[40.5718,-74.14566],k:"cafe",w:"Waffles, smoothies and toasts in one of Richmond Town's old village buildings",m:"all",web:"mainstreetcoffeeny.com"},
 {n:"NYSCI Café",t:"Queens",ll:[40.74742,-73.85169],k:"cafe",w:"Snacks, drinks and weekly specials for kids and grown-ups, inside the science museum",m:"all",web:"nysci.org/visit"},
-{n:"Sugar Hill Creamery",t:"Manhattan",ll:[40.82934,-73.94866],k:"ice cream",w:"Family-owned Harlem scoop shop with small-batch flavors, and hot chocolate in winter",m:"all",web:"sugarhillcreamery.com"}
+{n:"Sugar Hill Creamery",t:"Manhattan",ll:[40.82934,-73.94866],k:"ice cream",w:"Family-owned Harlem scoop shop with small-batch flavors, and hot chocolate in winter",m:"all",web:"sugarhillcreamery.com"},
+{n:"Frenchtown Cafe",t:"Frenchtown",ll:[40.52632,-75.06118],k:"breakfast",w:"Breakfast and lunch in an 1897 building, with a menu for 10 and under",m:"all",web:"thefrenchtowncafe.com"},
+{n:"OwowCow Creamery",t:"Lambertville",ll:[40.37529,-74.94812],k:"ice cream",w:"The only New Jersey shop of this five-shop ice cream maker",m:"all",web:"owowcow.com"},
+{n:"Stockton Market",t:"Stockton",ll:[40.40598,-74.97792],k:"cafe",w:"Bakery and cafe under one roof, with a pizza night each month",m:"all",web:"stocktonmarket.com"},
+{n:"Magnifico's Ice Cream",t:"East Brunswick",ll:[40.44127,-74.39386],k:"ice cream",w:"Soft serve, banana splits and hot waffle ice cream sandwiches, 45 seasons in",m:"all",web:"magnificosicecream.com"},
+{n:"Colonial Diner",t:"East Brunswick",ll:[40.43786,-74.39171],k:"diner",w:"Route 18 diner serving families since 1959, open every day from 8 am",m:"all",web:"colonialdiner.com"},
+{n:"Bear Mountain Inn: Hiker's Café",t:"Bear Mountain",ll:[41.31321,-73.98987],k:"cafe",w:"Grab-and-go sandwiches, salads and breakfast right in Bear Mountain State Park",m:"all",web:"visitbearmountain.com/hikers-cafe-and-stand-10"},
+{n:"Maddy's Diner",t:"Middletown",ll:[41.46255,-74.41251],k:"diner",w:"Homestyle breakfast, lunch and dinner from 6 am most days",m:"all",web:"maddysdiner.com"},
+{n:"Nicholas Creamery (Middletown)",t:"Middletown",ll:[40.40402,-74.12767],k:"ice cream",w:"Homemade small batch ice cream, plus milkshakes, cakes and pies",m:"all",web:"nicholascreamery.com/middletown"},
+{n:"Shivers Ice Cream",t:"Howell",ll:[40.15429,-74.22773],k:"ice cream",w:"Ice cream and cakes homemade fresh right on the premises",m:"all",web:"shiversicecream.com"},
+{n:"Stony Point Family Diner",t:"Stony Point",ll:[41.22417,-73.98443],k:"diner",w:"All-day breakfast and classic diner plates, open every day from 8 am",m:"all",web:"stonypointfamilydiner.com"},
+{n:"Andover Diner",t:"Andover",ll:[40.99427,-74.74351],k:"diner",w:"Classic diner plates and Mexican dishes, breakfast through dinner every day",m:"all",web:"theandoverdiner.com"},
+{n:"Hot Dog Johnny's",t:"Belvidere",ll:[40.83485,-75.01319],k:"hot dogs",w:"Route 46 roadside stand in Buttzville since 1944, open daily until 8 pm",m:"all",web:"hotdogjohnny.com"},
+{n:"Village Farmer and Bakery",t:"Delaware Water Gap",ll:[40.98601,-75.14455],k:"bakery",w:"Watch pies being made, then pick up pot pies, sandwiches or weekend barbecue",m:"all",web:"poconomountains.com/listing/village-farmer-and-bakery/2739"}
 ];
