@@ -195,9 +195,13 @@ function run(only) {
       n++; const got = search(D, q, 0, want, true).map(r => r.p.n), errs = [];
       if (!far.every(m => got.slice(0, 2).includes(m))) errs.push("starred matches not first: " + got.slice(0, 3).join("; "));
       if (got.length !== plain.length) errs.push("star changed what matches");
-      n++; const res2 = search(D, q, 0, want, false), out2 = res2.map(r => r.p.n);
-      /* (the small bonus is capped at 10 minutes, so it may never pass a place that much closer; same rank only, as a small museum gives way by itself) */
-      if (far.some(m => { const i = out2.indexOf(m); return res2.slice(i + 1).some(r => r.v === res2[i].v && r.p.min < res2[i].p.min - 10); })) errs.push("signed out, a star jumped the list");
+      /* Signed out, each star on its own (two at once also shift the variety mix around each other). On the scores: a star adds
+         at most the small bonus (10 minutes) to its own place and nothing to any other. On the list: it never passes a place of the
+         same rank that was ahead of it and is more than 10 minutes closer. */
+      n++; const was = search(D, q), s0 = new Map(was.map(r => [r.p.n, r.s])), at0 = new Map(was.map((r, i) => [r.p.n, i]));
+      for (const m of far) { const res2 = search(D, q, 0, new Set([m]), false), i = res2.findIndex(r => r.p.n === m);
+        if (res2.some(r => { const up = r.s - s0.get(r.p.n); return r.p.n === m ? up < -1e-6 || up > 10 + 1e-6 : Math.abs(up) > 1e-6; })) errs.push("signed out, a star is worth more than the small bonus: " + m);
+        if (res2.slice(i + 1).some(r => r.v === res2[i].v && r.p.min < res2[i].p.min - 10 && at0.get(r.p.n) < at0.get(m))) errs.push("signed out, a star jumped the list: " + m); }
       if (errs.length) { bad++; out.push(`  ${k} want to go "${q}": ${errs.join(", ")}`); }
     }
     /* Want to go, browsing (Suggested): a starred place that fits the view (open, in range, not outdoors in the rain) is lifted
