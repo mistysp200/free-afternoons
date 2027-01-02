@@ -14,7 +14,7 @@ window.EATS=[
 {n:"Edgar Farms Country Store",t:"Innisfail",ll:[51.9981,-114.11667],k:"farm stand",w:"Family farm store since 1907 with asparagus, peas and pies",m:"5-9",web:"edgarfarms.com"},
 {n:"Boondox Family Restaurant",t:"Sundre",ll:[51.79575,-114.64246],k:"family restaurant",w:"Family-run restaurant with a kids' menu and house-made pizza",m:"all",web:"theboondox.ca"},
 {n:"Copper Creek Café",t:"Rocky Mountain House",ll:[52.3757,-114.91897],k:"café",w:"Scratch-made café with a summer soda shoppe and floats",m:"all",web:"coppercreekcafe.ca"},
-{n:"Nordegg Miner's Café",t:"Nordegg",ll:[52.47521,-116.07184],k:"café",w:"Homemade-pie café in the Nordegg museum building",m:"6-8"},
+{n:"Nordegg Miner's Café",t:"Nordegg",ll:[52.47521,-116.07184],k:"café",w:"Homemade pie and meals all year, Thursday to Monday 9 to 4:30",m:"all",web:"minerscafe.ca"},
 {n:"MainStreet 1908",t:"Camrose",ll:[53.02003,-112.825],k:"ice cream",w:"Ice cream parlour and tea room in a 1908 heritage building",m:"all",web:"mainstreet1908.com"},
 {n:"Bernie & the Boys Bistro",t:"Drumheller",ll:[51.46488,-112.71344],k:"diner",w:"Burger bistro with over 75 handcrafted milkshakes",m:"all",web:"bernieandtheboys.com"},
 {n:"Yavis Family Restaurant",t:"Drumheller",ll:[51.46382,-112.71797],k:"family restaurant",w:"Family dining since 1917, now in its fourth generation",m:"all",web:"yavisrestaurant.com"},
