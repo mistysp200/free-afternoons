@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yOoHDIBORtnNCqEKhA+MtYPLtSMI1at/vIMo5mNJrTc=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TDjRZP8O/yyo0D1CQY4mkIysJtdITHPASGUmUc/PliI=' https://cdn.jsdelivr.net https://unpkg.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://unpkg.com; font-src 'self'; img-src 'self' data: blob: https://i.ytimg.com https://tile.openstreetmap.org https://cdn.jsdelivr.net https://unpkg.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://api.tidesandcurrents.noaa.gov https://api.web3forms.com; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="fa-data" content="02cbfeacee"><meta name="fa-more" content="places-more.js?v=1250a57c4c"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="5d3d226a67c4">
+<meta name="fa-data" content="02cbfeacee"><meta name="fa-more" content="places-more.js?v=1250a57c4c"><meta name="fa-rec" content="rec.js?v=60de4251c9"><meta name="fa-build" content="6040b2710dcb">
 <title>Maine Family Adventures &amp; Day Trips · Free Afternoons</title>
 <meta name="description" content="2800+ places across Maine for family adventures and day trips, indoor and outdoor, many of them free. Plan a trip and bring friends old and new. Homeschool programs and resources, too.">
 <link rel="canonical" href="https://freeafternoons.org/">
@@ -2216,6 +2216,8 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
      a full visit and not with a room open one Sunday a month that happens to be a little nearer. Small: admission of $5 or less, or none
      known, and open two days a week or fewer for part of the year or without regular hours; or outdoors and free, with no restrooms. */
   const HEAD=10;
+  /* A search of two or three words that mean one thing ("botanical garden") gives a place with those very words in its name SAID minutes of driving over the others that match by meaning. */
+  const SAID=5;
   const days=h=>{const D=new Set();for(const g of String(h).split(";")){const[d,t]=g.trim().split(" ");if(t)for(const x of d==="*"?["0-6"]:d.split(",")){const[a,b=a]=x.split("-").map(Number);for(let i=a;i<=b;i++)D.add(i)}}return D.size};
   const small=p=>(p.ty==="museum"||p.ty==="historic")&&!(p.ac>5)&&(!p.h||(typeof p.h==="object"?Object.values(p.h):[p.h]).some(h=>days(h)<=2)||p.s==="out"&&p.kc===0&&p.ac===0&&!(p.fl||[]).includes("bath"));
   const memo=new WeakMap();
@@ -2238,7 +2240,7 @@ indigenous|native american|first nations|first nation|aboriginal|first peoples|n
   const wheels=x=>{const s=x.n+" "+(x.ed||"");return/skate ?park|skateboard|roller/i.test(s)&&!/\bice\b/i.test(s)};
   function find(q,list,f,TOP){const ice=f===placeF&&/\bice (skat|rink)/.test(fold(q));
     const fx=x=>f(x,TOP),V=vocab(list,fx),go=snd=>{const Q=compile(q,V,snd),r=new Map();if(!Q.C.length)return r;const rq=Q.C.some(c=>c.m.has("#rec"));
-      for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,f===placeF&&(org(x)&&!(rq&&x.rec)||ice&&wheels(x))?v/2:f===placeF&&small(x)?v-HEAD/1000:v)}return r};
+      for(const x of list){const v=rel(index(x,fx),Q);if(v>0)r.set(x,f===placeF&&(org(x)&&!(rq&&x.rec)||ice&&wheels(x))?v/2:v+(f!==placeF?0:(small(x)?-HEAD:0)+(Q.C.length===1&&/ /.test(Q.phrase)&&(" "+index(x,fx).nm+" ").includes(" "+Q.phrase+" ")?SAID:0))/1000)}return r};
     let res=go(false),sounds=false;if(!res.size){res=go(true);sounds=res.size>0}
     res.sounds=sounds;return res}
   /* Browsing (no search): drive time leads. Score = -(minutes of driving + minutes for not being open then, rain on an outdoor
